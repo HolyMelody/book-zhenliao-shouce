@@ -1,0 +1,1703 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>默沙东诊疗手册 · 家庭版 · 尿道疾患</title><style>
+:root{
+  --bg:#f5f6f8; --paper:#ffffff; --ink:#1b1f24; --ink2:#454c54; --muted:#8b929b;
+  --line:#e9ebef; --accent:#0b6b62; --accent-soft:#e9f4f1; --warn:#b42318; --warn-soft:#fff5f4;
+  --shadow:0 1px 2px rgba(16,24,40,.04), 0 10px 30px rgba(16,24,40,.05);
+  --fs:17px; --lh:1.9; --sw:304px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:var(--fs);line-height:var(--lh);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* 顶栏 */
+.topbar{position:fixed;inset:0 0 auto 0;height:56px;z-index:60;display:flex;align-items:center;gap:12px;
+  padding:0 18px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tb-back{font-size:13.5px;color:var(--ink2);white-space:nowrap;padding:6px 10px;border-radius:8px}
+.tb-back:hover{background:#f0f2f5;text-decoration:none}
+.tb-title{font-size:14.5px;font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+.tb-tools{display:flex;align-items:center;gap:4px}
+.tb-btn{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;height:30px;min-width:30px;
+  padding:0 8px;font-size:13px;cursor:pointer;line-height:1}
+.tb-btn:hover{background:#f4f6f8;border-color:#dfe3e8}
+.tb-btn.on{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:transparent}
+.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .1s linear}
+
+/* 侧栏 */
+.sidebar{position:fixed;top:56px;left:0;bottom:0;width:var(--sw);padding:16px 12px 48px;overflow-y:auto;
+  border-right:1px solid var(--line);background:var(--bg);z-index:40}
+.sidebar::-webkit-scrollbar{width:8px}
+.sidebar::-webkit-scrollbar-thumb{background:#d8dce1;border-radius:8px}
+.ol-head{font-size:12px;letter-spacing:.12em;color:var(--muted);margin:4px 0 8px 10px}
+.ol-filter{width:100%;padding:8px 11px;border:1px solid var(--line);border-radius:9px;margin-bottom:12px;
+  font-size:13px;background:#fff;color:var(--ink);outline:none}
+.ol-filter:focus{border-color:#bfe0d8;box-shadow:0 0 0 3px var(--accent-soft)}
+.outline{font-size:13.5px;line-height:1.55}
+.outline details{margin:0}
+.outline summary{list-style:none;cursor:pointer;padding:7px 10px;border-radius:8px;font-weight:600;color:#2b3238;
+  display:flex;gap:7px;align-items:flex-start}
+.outline summary::-webkit-details-marker{display:none}
+.outline summary:before{content:"▸";font-size:10px;color:#aab1b9;line-height:1.9;flex:none;display:inline-block;transition:transform .15s}
+.outline details[open]>summary:before{transform:rotate(90deg)}
+.outline summary:hover{background:#eceff2}
+.outline .leaf{display:block;padding:7px 10px;border-radius:8px;color:var(--ink2);font-weight:600}
+.outline .leaf:hover{background:#eceff2;text-decoration:none}
+.outline .sub{padding:2px 0 8px 0}
+.outline .sub a{display:block;padding:5px 10px 5px 22px;border-radius:8px;color:#3d444c;font-size:13px;
+  line-height:1.5;font-weight:600}
+.outline .sub a.lv4{padding-left:34px;font-size:12.5px;color:#6f777f;font-weight:400}
+.outline .sub a.lv4:hover{color:#2b3238}
+.outline .sub a.lv5,.outline .sub a.lv6{display:none}
+.outline .sub a:hover{background:#eceff2;text-decoration:none}
+.outline a.active{background:var(--accent-soft)!important;color:var(--accent)!important;font-weight:600}
+.outline .hidden{display:none}
+
+/* 正文 */
+.main{margin-left:var(--sw);padding:78px 32px 120px}
+.doc{width:100%;max-width:860px;margin:0 auto;word-wrap:break-word;overflow-wrap:break-word;background:var(--paper);border-radius:16px;padding:56px 64px 88px;box-shadow:var(--shadow)}
+.doc>:first-child{margin-top:0}
+.doc h1{font-size:31px;line-height:1.32;font-weight:700;letter-spacing:-.01em;margin:0 0 10px}
+.doc h2{font-size:23px;line-height:1.45;font-weight:700;margin:2.4em 0 .7em;padding-bottom:.45em;border-bottom:1px solid var(--line)}
+.doc h3{font-size:19.5px;line-height:1.5;font-weight:700;margin:2.1em 0 .5em;scroll-margin-top:72px}
+.doc h4{font-size:17.5px;line-height:1.55;font-weight:600;margin:1.8em 0 .4em;color:#20272e;scroll-margin-top:72px}
+.doc h5{font-size:16px;line-height:1.6;font-weight:600;margin:1.6em 0 .3em;color:#586470}
+.doc p.cap{font-size:15px;line-height:1.85;color:#59636d;margin:1.2em 0 .2em;font-weight:600}
+.doc p.cap+ p{margin-top:.2em}
+.doc h6{font-size:14px;line-height:1.6;font-weight:600;margin:1.4em 0 .2em;color:#7d8791}
+.doc h2:first-of-type{margin-top:1.4em}
+.doc [id]{scroll-margin-top:74px}
+.doc p:has(> a[id]:only-child){margin:0}
+.doc p{margin:0 0 1.05em}
+.doc ul,.doc ol{margin:0 0 1.15em;padding-left:1.45em}
+.doc li{margin:.28em 0}
+.doc li>p{margin:0 0 .3em}
+.doc strong{font-weight:600;color:#101418}
+.doc em{font-style:normal;color:#2a3138;background:#fbf7ea;padding:0 .1em;border-radius:2px}
+.doc blockquote{margin:1.4em 0;padding:14px 18px;background:#f7faf9;border-left:3px solid #9dd0c5;
+  border-radius:0 10px 10px 0;color:var(--ink2);font-size:15.5px;line-height:1.8}
+.doc blockquote p:last-child{margin-bottom:0}
+.doc h1+blockquote{margin:14px 0 30px;padding:14px 18px;background:#fafbfc;border:1px solid var(--line);
+  border-left:3px solid #e2e6ea;border-radius:10px;font-size:13px;line-height:2.05;color:var(--muted)}
+.doc code{background:#f1f3f5;padding:.12em .38em;border-radius:4px;font-size:.9em;font-family:ui-monospace,Consolas,monospace}
+.doc hr{border:none;border-top:1px solid var(--line);margin:2.2em 0}
+.doc img{max-width:100%;height:auto;border-radius:10px}
+.table-wrap{overflow-x:auto;margin:1.4em 0;border:1px solid var(--line);border-radius:10px;-webkit-overflow-scrolling:touch}
+.doc table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.7}
+.doc th,.doc td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.doc th{background:#f7f9fa;font-weight:600;white-space:nowrap}
+.doc tr:last-child td{border-bottom:none}
+
+/* 页码标记 */
+.pgmark{display:flex;align-items:center;gap:14px;margin:26px 0 18px;color:#c2c8cf;
+  font-size:11px;letter-spacing:.14em;user-select:none;font-variant-numeric:tabular-nums}
+.pgmark:before,.pgmark:after{content:"";flex:1;height:1px;background:var(--line)}
+body.hide-pg .pgmark{display:none}
+
+/* 前置页折叠 */
+.front{background:#fafbfc;border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin:18px 0 26px}
+.front summary{cursor:pointer;font-size:13.5px;color:var(--muted);list-style:none}
+.front summary::-webkit-details-marker{display:none}
+.front summary:before{content:"▸ "}
+.front[open] summary:before{content:"▾ "}
+.front .inner{margin-top:14px;font-size:14px;color:var(--muted);line-height:1.8}
+.front .inner h1,.front .inner h2,.front .inner h3{font-size:15px;margin:.8em 0 .3em;border:none;padding:0}
+.front .inner .pgmark{margin:12px 0 10px}
+
+/* 翻页 */
+.pager{max-width:860px;margin:22px auto 0;display:flex;gap:12px;justify-content:space-between}
+.pager a{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 18px;
+  font-size:14px;box-shadow:var(--shadow)}
+.pager a:hover{border-color:#bfe0d8;text-decoration:none}
+.pager .dir{display:block;font-size:12px;color:var(--muted);margin-bottom:2px}
+
+.totop{position:fixed;right:26px;bottom:26px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--ink2);font-size:17px;cursor:pointer;box-shadow:var(--shadow);z-index:50;display:none}
+.totop.show{display:block}
+
+/* 导航首页 */
+.nav{max-width:1080px;margin:0 auto;padding:52px 24px 96px}
+.hero{padding:8px 4px 26px}
+.hero .kicker{font-size:12.5px;letter-spacing:.16em;color:var(--accent);margin-bottom:10px}
+.hero h1{margin:0 0 10px;font-size:34px;line-height:1.3;letter-spacing:-.015em}
+.hero p{margin:0;color:var(--ink2);font-size:15.5px;max-width:640px}
+.searchbox{margin-top:22px;display:flex;gap:10px;max-width:720px}
+.searchbox input{flex:1;padding:15px 18px;border:1px solid var(--line);border-radius:12px;font-size:16px;
+  background:#fff;box-shadow:var(--shadow);outline:none;color:var(--ink)}
+.searchbox input:focus{border-color:#bfe0d8;box-shadow:0 0 0 4px var(--accent-soft)}
+.searchbox button{padding:15px 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer}
+.results{margin-top:14px;max-width:720px}
+.result{display:block;background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 15px;margin:7px 0;font-size:14.5px}
+.result:hover{border-color:#bfe0d8;text-decoration:none}
+.result .meta{color:var(--muted);font-size:12.5px;margin-left:8px}
+
+.danger{background:var(--warn-soft);border:1px solid #f6d5d2;border-radius:14px;padding:18px 22px;margin:8px 0 4px}
+.danger h3{color:var(--warn);margin:0 0 8px;font-size:15.5px}
+.danger ul{margin:0;padding-left:20px;font-size:14.5px;color:#5d3430;line-height:1.85}
+
+.sec{margin-top:44px}
+.sec h2{font-size:19px;margin:0 0 4px;font-weight:700}
+.sec .hint{font-size:13.5px;color:var(--muted);margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;color:var(--ink2);border:1px solid var(--line);border-radius:20px;padding:7px 15px;
+  font-size:13.5px;cursor:pointer}
+.chip:hover{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+.tile h3{margin:0 0 4px;font-size:15.5px;display:flex;align-items:center;gap:8px;font-weight:600}
+.tile h3 .ico{font-size:15px;opacity:.9}
+.tile p{margin:0;font-size:13px;color:var(--muted);line-height:1.65}
+.tile-link{display:block;position:relative;transition:border-color .15s,transform .15s}
+.tile-link:after{content:"→";position:absolute;right:16px;top:14px;color:#c8d0d4;font-size:15px}
+.tile-link:hover:after{color:var(--accent)}
+.tile-link:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px)}
+.tile-link h3{margin-bottom:6px}
+.crow{display:flex;gap:14px;padding:9px 2px;border-bottom:1px solid var(--line);font-size:14px;align-items:baseline}
+.crow:last-child{border-bottom:none}
+.cname{width:112px;flex:none;color:var(--ink);font-weight:600;font-size:13.5px}
+.clinks{display:flex;flex-wrap:wrap;gap:5px 7px}
+.clinks a{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;line-height:1.7;
+  background:#eff2f4;color:#5c656d;transition:background .12s,color .12s}
+.clinks a.l{background:#f6f1ea;color:#7b6a54}
+.clinks a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.catlist{background:#fff;border:1px solid var(--line);border-radius:13px;padding:6px 20px;box-shadow:var(--shadow)}
+.tile .links{display:flex;flex-wrap:wrap;gap:6px 12px}
+.tile .links a{font-size:13px;color:var(--ink2)}
+.tile .links a:hover{color:var(--accent)}
+
+/* 首页核心关注九宫格 */
+.coregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.core{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 16px 14px;
+  position:relative;transition:border-color .15s,transform .15s,box-shadow .15s}
+.core:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px);
+  box-shadow:0 6px 18px rgba(16,24,40,.06)}
+.core .n{display:block;font-size:11px;letter-spacing:.12em;color:#b0b7bf;margin-bottom:7px;
+  font-variant-numeric:tabular-nums}
+.core b{display:block;font-size:15.5px;font-weight:600;color:var(--ink)}
+.core em{display:block;font-style:normal;font-size:13px;color:var(--muted);line-height:1.6;margin-top:4px}
+.core:after{content:"→";position:absolute;right:14px;top:14px;color:#d2d8dd;font-size:13px}
+.core:hover:after{color:var(--accent)}
+.tailnote{margin:14px 0 0;font-size:13px;color:var(--muted);line-height:1.7}
+.tailnote a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+@media (max-width:760px){
+  .coregrid{grid-template-columns:repeat(2,1fr)}
+  .core{padding:13px 14px}
+}
+@media (max-width:470px){
+  .coregrid{grid-template-columns:1fr}
+}
+.bookrow{display:flex;align-items:flex-start;gap:16px;background:#fff;border:1px solid var(--line);
+  border-radius:13px;padding:18px 20px;margin-bottom:10px;box-shadow:var(--shadow)}
+.bookrow .num{font-size:12px;color:var(--muted);letter-spacing:.1em;padding-top:3px;width:26px;flex:none}
+.bookrow h3{margin:0 0 4px;font-size:16px}
+.bookrow p{margin:0 0 8px;font-size:13.5px;color:var(--muted);line-height:1.65}
+.bookrow .tag{color:#9aa2ab!important;font-size:12.5px!important;margin-top:6px!important}
+.bookrow .open{font-size:13.5px;white-space:nowrap;padding-top:2px}
+.steps{counter-reset:s}
+.steps li{margin:.5em 0;font-size:14.5px;color:var(--ink2)}
+.foot{margin-top:52px;font-size:12.5px;color:var(--muted);line-height:1.9;border-top:1px solid var(--line);padding-top:20px}
+.notice{font-size:13px;color:var(--muted);margin-top:8px}
+
+.menu-btn{display:none}
+@media (max-width:1000px){
+  :root{--sw:0px}
+  .sidebar{transform:translateX(-100%);transition:transform .22s ease;width:290px;background:#fff}
+  body.nav-open .sidebar{transform:none;box-shadow:0 10px 40px rgba(0,0,0,.14)}
+  .main{margin-left:0;padding:74px 14px 100px}
+  .doc{padding:30px 22px 56px;border-radius:12px}
+  .doc h1{font-size:25px}.doc h2{font-size:20px}.doc h3{font-size:18px}.doc h4{font-size:16.5px}
+  .tb-title{display:none}
+  .menu-btn{display:inline-block}
+  .nav{padding:34px 16px 80px}
+  .hero h1{font-size:26px}
+  .searchbox{flex-direction:column}
+  .bookrow{flex-direction:column;gap:10px}
+}
+@media print{
+  .topbar,.sidebar,.pager,.totop,.front{display:none}
+  .main{margin:0;padding:0}
+  .doc{box-shadow:none;padding:0;max-width:none}
+  .pgmark{color:#999}
+}
+</style></head><body class="hide-pg">
+<div class="topbar">
+  <button class="tb-btn menu-btn" onclick="document.body.classList.toggle('nav-open')" title="目录">☰</button>
+  <a class="tb-back" href="../index.html">← 首页</a>
+  <div class="tb-title">默沙东诊疗手册 · 家庭版 · 尿道疾患</div>
+  <div class="tb-tools">
+    <button class="tb-btn" onclick="setFs(-1)" title="缩小字号">A－</button>
+    <button class="tb-btn" onclick="setFs(1)" title="放大字号">A＋</button>
+    <button class="tb-btn" id="pgBtn" onclick="togglePg()" title="显示/隐藏原书页码">页码</button>
+  </div>
+  <div class="progress"><i id="bar"></i></div>
+</div>
+<aside class="sidebar" id="sidebar">
+  <div class="ol-head">本页目录</div>
+  <input id="olFilter" class="ol-filter" placeholder="筛选标题…">
+  <nav class="outline" id="outline"><details open><summary>尿道疾患</summary><div class="sub"><a class="lv3" href="#h04-h2">尿路疾病的症状</a><a class="lv4" href="#h04-h3">尿路疾病症状概述</a><a class="lv4" href="#h04-h4">尿液颜色或气味的变化</a><a class="lv4" href="#h04-h10">腰侧疼痛</a><a class="lv4" href="#h04-h14">尿液中带气体</a><a class="lv4" href="#h04-h15">排尿时伴有疼痛或灼烧感</a><a class="lv4" href="#h04-h27">尿急</a><a class="lv3" href="#h04-h28">尿路疾病的诊断</a><a class="lv4" href="#h04-h29">尿路系统概述</a><a class="lv4" href="#h04-h30">输尿管</a><a class="lv4" href="#h04-h31">膀胱</a><a class="lv4" href="#h04-h32">尿道</a><a class="lv4" href="#h04-h33">年龄因素</a><a class="lv4" href="#h04-h39">尿路疾病的评估</a><a class="lv4" href="#h04-h43">尿液分析和尿培养</a><a class="lv4" href="#h04-h44">尿路的成像测试</a><a class="lv4" href="#h04-h57">膀胱镜检查</a><a class="lv4" href="#h04-h58">组织和细胞取样</a><a class="lv3" href="#h04-h63">尿失禁</a><a class="lv4" href="#h04-h64">控制排尿</a><a class="lv4" href="#h04-h65">间质性膀胱炎</a><a class="lv4" href="#h04-h71">成人尿失禁</a><a class="lv4" href="#h04-h87">神经源性膀胱</a><a class="lv4" href="#h04-h92">尿潴留</a><a class="lv3" href="#h04-h97">尿路梗阻</a><a class="lv4" href="#h04-h98">尿路梗阻</a><a class="lv3" href="#h04-h108">尿路结石</a><a class="lv4" href="#h04-h109">尿路结石</a></div></details></nav>
+</aside>
+<div class="main">
+
+<div class="doc" id="doc"><h2 id="h04-h1">尿道疾患</h2>
+<h3 id="h04-h2">尿路疾病的症状</h3>
+<h4 id="h04-h3">尿路疾病症状概述</h4>
+<p>肾脏和泌尿道疾病可累及单侧肾或双侧肾、单侧输尿管或双侧输尿管、膀胱或尿道。在男性中，可能累及前列腺、单侧或双侧睾丸或附睾。男性生殖系统问题常表现为阴囊疼痛、阴囊肿胀或精液中有血或持续勃起。</p>
+<p>一些尿路疾病在病情进展到一定程度之前很少引起症状。其中包括</p>
+<ul>
+<li>
+<p>肾衰竭</p>
+</li>
+<li>
+<p>肿瘤</p>
+</li>
+<li>
+<p>不会阻碍尿流的结石</p>
+</li>
+<li>
+<p>一些轻度感染</p>
+</li>
+</ul>
+<p>有时，症状非常不具有特异性，临床医生很难将其与肾脏联系起来。例如，全身不适感（乏力）、食欲减退或恶心可以是晚期肾功能衰竭的唯一症状。在老年人中，神智混乱可能是感染或肾衰竭的首发症状。</p>
+<p>更强烈提示肾脏或泌尿问题的症状包括</p>
+<ul>
+<li>
+<p>后背或腰侧疼痛（腰部疼痛）</p>
+</li>
+<li>
+<p>双脚或双腿肿胀</p>
+</li>
+<li>
+<p>排尿问题（包括尿中有血、尿液颜色或气味变化、排尿过多或频繁、尿中出现气泡、排尿疼痛或烧灼感、尿急和排尿时停顿、费力和滴尿）</p>
+</li>
+</ul>
+<p><strong>尿失禁</strong> 是指尿液无法控制的排出，可能有多种原因。</p>
+<p>（也请参阅肾脏和尿路生物学。）</p>
+<h4 id="h04-h4">尿液颜色或气味的变化</h4>
+<p>（请参阅尿路疾病症状概述。）</p>
+<p>正常情况下，稀释后的尿液近乎无色。浓缩的尿液为深黄色。尿液呈现黄色以外的其他颜色均为异常。</p>
+<p>医生常常能够通过尿液的显微镜检或化学检查来明确尿色异常的原因。</p>
+<p>药物可导致尿液呈现各种颜色：褐色、黑色、蓝色、绿色、橙色或红色。</p>
+<p>除非需要治疗潜在的疾病，否则无需治疗。</p>
+<h5 id="h04-h5">褐色尿</h5>
+<p>褐色尿可能含有降解的血红蛋白（红细胞中携带氧的蛋白）。当肾脏、输尿管或膀胱出血时，降解的血红蛋白可以漏出至尿液；或某些疾病导致红细胞损伤或破坏（溶血性贫血）时，降解的血红蛋白也可以被分泌入尿液。严重肌肉损伤所产生的肌红蛋白被排泄到尿液时，尿液会呈褐色。</p>
+<h5 id="h04-h6">黑色尿</h5>
+<p>黑色素瘤产生的色素可以使尿液呈黑色。</p>
+<h5 id="h04-h7">赤尿</h5>
+<p>赤尿可能由尿液中带血引起，但也可能由食物色素（如甜菜）、人工食物着色剂和卟啉病（很少见）引起。</p>
+<h5 id="h04-h8">尿液混浊</h5>
+<p>尿液混浊提示尿路感染导致尿液中存在过量的白细胞，或存在尿酸盐或磷酸盐的结晶，或存在阴道分泌物。</p>
+<h5 id="h04-h9">恶臭尿</h5>
+<p>尿液的气味可以不同，通常并不提示疾病，除非患者有某种相当少见的代谢疾病。例如，浓缩尿液可能具有强烈的氨味。此外，尿路感染可导致尿液恶臭。</p>
+<h4 id="h04-h10">腰侧疼痛</h4>
+<p>因肾脏疾病而导致的疼痛一般见于腰侧或腰背部。疼痛偶有扩散至腹部中间。一般当肾脏的外层（肾囊）被引起肾脏迅速肿大的疾病牵拉或结石进入输尿管（连接肾脏和膀胱的管道）时，就会出现疼痛。严重的肾脏疼痛常伴随恶心和呕吐。</p>
+<p>（请参阅尿路疾病症状概述。）</p>
+<h5 id="h04-h11">腰侧疼痛的病因</h5>
+<p>当肾结石进入输尿管时会引起剧烈疼痛。结石会引起输尿管收缩，患者出现腰侧部或下腰部严重的痉挛痛（肾脏或输尿管结石），常扩散到腹股沟或睾丸（男性）。典型疼痛呈阵发性。一阵持续
+20～60 分钟，可自行停止。如果输尿管松弛或结石进入膀胱，则疼痛消失后不再出现。</p>
+<p>肾脏感染（肾盂肾炎）可以引起肾组织水肿，牵拉肾囊，引起持续酸痛。肾肿瘤不常引起疼痛，直到瘤体非常巨大。</p>
+<p>其他引起侧腹部疼痛的疾病包括肾脏或小肠血流急性中断、破裂和偶然未破裂的腹主动脉瘤、脊柱或脊神经疾病、肌肉骨骼损伤以及后腹部（腹膜后）肿瘤。</p>
+<h5 id="h04-h12">腰侧疼痛的评估</h5>
+<p>出现症状后，医生需要检查患者，通常进行尿液分析检查红细胞或白细胞增多。尿液中有白血细胞表示有感染。如果怀疑感染，一般会进行尿培养。有非常严重的绞痛且尿液带血的患者很可能有肾结石。如果患者有轻度、稳定的疼痛，一侧肾区有叩击痛，并有发热以及尿白细胞增多，多提示肾脏感染。</p>
+<p>如果疑诊肾结石，医生通常进行肾脏计算机断层扫描 (CT) 或超声检查，以明确病因是否为结石、结石的大小和位置以及是否引起明显的尿路梗阻。CT
+扫描不使用静脉造影剂。如果医生不确定疼痛的原因，通常可以进行增强 CT 或其他影像学检查。</p>
+<h5 id="h04-h13">腰侧疼痛的治疗</h5>
+<p>要治疗基础疾病。轻度疼痛可以服用对乙酰氨基酚或非甾体类抗炎药 (NSAID)。肾结石的疼痛非常严重，可以静脉或口服使用阿片类药物。</p>
+<h4 id="h04-h14">尿液中带气体</h4>
+<p>尿液中带气体（空气）非常少见，通常提示尿路和含气的肠道之间存在异常连接（瘘管）。瘘管可以是憩室炎、其他类型肠炎、脓肿或癌症的并发症。膀胱和阴道之间的瘘管也可能引起气体进入尿液。极少数情况下，尿液中的某些细菌可以产生气体。</p>
+<p>患病女性应进行盆腔检查。医生会向膀胱（膀胱镜检查）或结肠（乙状结肠镜检查）或两者中插入可弯曲的可视管对瘘管进行诊断。有时需要成像检查，如计算机断层扫描
+(CT)、磁共振成像 (MRI) 或超声检查。</p>
+<p>瘘管通常需要外科修补。</p>
+<p>（也请参阅尿路疾病症状概述。）</p>
+<h4 id="h04-h15">排尿时伴有疼痛或灼烧感</h4>
+<h5 id="h04-h16">（排尿困难）</h5>
+<p>排尿时的灼烧或疼痛感可见于尿道开口或膀胱（位于骨盆内，耻骨正上方的腹部下侧）中（较少见）。排尿时有灼烧或疼痛感是女性极为常见的症状，但也可影响男性以及见于任何年龄。</p>
+<p>（也请参阅尿路疾病症状概述。）</p>
+<h5 id="h04-h17">排尿时伴有疼痛或灼烧感的病因</h5>
+<p>排尿时的灼烧或疼痛感一般是由尿道或膀胱发炎引起的。若女性阴道或阴道口周围区域发炎（外阴阴道炎），则在接触尿液时可引起疼痛。导致灼烧或疼痛的炎症一般是由感染引起的，不过有时也因非感染性疾病所致。有时辛辣或酸性食物（如柑橘类水果）和某些饮料（如酒精和咖啡因）会导致排尿时刺激症状，引起排尿时灼热或疼痛。</p>
+<h6 id="h04-h18">常见原因</h6>
+<p>总的来说，导致排尿时有灼烧或痛感的最常见病因包括</p>
+<ul>
+<li>
+<p>膀胱感染（膀胱炎）</p>
+</li>
+<li>
+<p>由性传播感染 (STI) 引起的尿道感染（尿道炎）</p>
+</li>
+</ul>
+<h5 id="h04-h19">排尿时伴有疼痛或灼烧感的评估</h5>
+<p>并非每一位排尿时有灼烧或疼痛感的患者都需要立刻看医生。下面的信息可以帮助患者决定在多长时间内需要接受医生的评估，以及了解评估中的预期。</p>
+<h6 id="h04-h20">警示体征</h6>
+<p>在排尿时有灼烧或疼痛感的患者中，特定的症状和特点需要引起注意。它们包括</p>
+<ul>
+<li>
+<p>发热</p>
+</li>
+<li>
+<p>后背或腰侧疼痛（腰部疼痛）</p>
+</li>
+<li>
+<p>恶心和呕吐</p>
+</li>
+<li>
+<p>近期被插入了膀胱导管或其他仪器</p>
+</li>
+<li>
+<p>免疫系统疾病</p>
+</li>
+<li>
+<p>反复发作的疾病（包括频繁的儿童期感染）</p>
+</li>
+<li>
+<p>已知的尿路异常</p>
+</li>
+</ul>
+<h6 id="h04-h21">何时就医</h6>
+<p>对于有警示征象的患者，若其怀孕或患有免疫系统疾病，应在当日就医（或如果症状在夜间出现则应在次日上午就医），这是因为在此类患者中，可能有严重的尿路感染并发症。有警示征象的其他患者应在一两天内就医，而受到症状极大困扰的患者也应在一两天内就医。没有警示征象且症状不严重者，可延长
+2 到 3 天而无大碍。</p>
+<p>膀胱感染频繁的女性可辨别出表示疾病再次发作的典型症状。</p>
+<h6 id="h04-h22">医生会怎么做</h6>
+<p>医生首先询问患者的症状和病史，然后进行体格检查。在病史和体检时的发现通常提示排尿时有疼痛或灼烧感的病因和需要进行的检查（请参阅表）。</p>
+<p>医生可能会询问之前有无发生类似症状。医生会问及与疼痛一同出现并提供病因线索的症状。例如，医生可能会问</p>
+<ul>
+<li>
+<p>尿液是否带血、浑浊或有异味</p>
+</li>
+<li>
+<p>是否注意到了任何排泄物</p>
+</li>
+<li>
+<p>最近是否有无保护性交</p>
+</li>
+<li>
+<p>生殖器是否接触了潜在刺激物</p>
+</li>
+<li>
+<p>近期是否被插入了膀胱导管或进行了其他尿路手术</p>
+</li>
+</ul>
+<p>询问妇女是否可能怀孕。</p>
+<p>女性体检一般包括骨盆检查以及对宫颈和阴道液体取样以检查性传播感染。男性要检查阴茎有无分泌物，且医生还要进行直肠指检来检查前列腺。</p>
+<p>根据症状最严重的发生部位，医生有时可获得病因线索。例如，如果症状在耻骨上区域最严重，提示膀胱感染（膀胱炎）。如果症状在尿道口最严重，则提示尿道炎。对于男性，如果阴茎有分泌物，则提示发生了尿道炎。如果烧灼感主要在阴道，伴随分泌物增多，则提示阴道炎。宫颈分泌物提示宫颈炎。</p>
+<p>医生还可以查看患者的饮食史，以检查是否有可能引起症状的食物或饮料。</p>
+<p>排尿疼痛的一些病因和特征</p>
+<p>排尿疼痛的一些病因和特征</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>排尿疼痛的一些病因和特征病因</th>
+<th>临床特征*</th>
+<th>检查</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>感染†</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>膀胱炎（膀胱感染）</td>
+<td>常见于妇女与女孩尿频尿急起夜有时尿血或尿液有异味</td>
+<td>医生的检查一般进行尿液分析和尿培养</td>
+</tr>
+<tr>
+<td>附睾-睾丸炎（附睾和睾丸感染）</td>
+<td>睾丸触痛和肿胀可能尿频或尿道中有分泌物有时有发烧或恶心</td>
+<td>医生的检查有时进行尿液分析有时进行性传播感染检查</td>
+</tr>
+<tr>
+<td>前列腺炎（前列腺感染）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>在进行直肠指检时检查到前列腺有触痛常有发烧、排尿困难、尿频、起夜以及排尿时有灼烧或疼痛感有时尿中有血常有尿路长期阻塞的症状（包括尿流较小、排尿困难或排尿结束时滴尿）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>尿液分析和尿培养</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>尿道炎（尿道感染），一般由性传播感染导致</td>
+<td>男性尿道中通常有可见的分泌物女性阴道中有时有分泌物见于近期有无保护性交的人士</td>
+<td>性传播感染检测</td>
+</tr>
+<tr>
+<td>外阴阴道炎（外阴和阴道感染）</td>
+<td>阴道分泌物生殖器部位经常发红</td>
+<td>医生检查包括在显微镜下检查分泌物样本</td>
+</tr>
+<tr>
+<td>宫颈炎（子宫颈感染）</td>
+<td>通常有子宫颈分泌物有无保护性交史</td>
+<td>性传播感染检测</td>
+</tr>
+<tr>
+<td>引起炎症的疾病</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>引起炎症的结缔组织疾病（如反应性关节炎或 Behçet 综合征）‡</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>在排尿疼痛前出现的全身性症状（包括身体疼痛和关节疼痛）皮肤、口腔、眼睛或生殖器部位（包括阴道内）有时生疮</td>
+<td>性传播感染检测有时进行血检来检查这些结缔组织疾病</td>
+<td></td>
+</tr>
+<tr>
+<td>接触了刺激部位或引起过敏反应的物质（如杀精剂、润滑剂或乳胶避孕套）</td>
+<td>生殖器部位有时发红见于接触了引起刺激或过敏反应之物质的患者</td>
+<td>仅医生查体</td>
+</tr>
+<tr>
+<td>间质性膀胱炎（膀胱发炎但无感染）</td>
+<td>更常见于女性尿频尿急长期症状</td>
+<td></td>
+</tr>
+<tr>
+<td>尿液分析和尿培养使用可弯曲的可视管插入尿道（膀胱镜检查）来检查膀胱内部，通常要从中取出一块组织样本进行检查（膀胱活检）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>其他疾病</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>萎缩性阴道炎或尿道炎（阴道或尿道组织变薄）</td>
+<td>见于绝经妇女阴道干涩通常性交时疼痛阴道分泌物阴道内部发生改变（变得平滑而苍白）</td>
+<td>仅医生查体</td>
+</tr>
+<tr>
+<td>肿瘤（通常是膀胱癌、前列腺癌或尿道癌）</td>
+<td>长期症状，如尿流微弱或难以排尿常有尿血</td>
+<td>若怀疑有膀胱癌，则进行膀胱镜检查若怀疑有前列腺癌，则进行血检以测量</td>
+</tr>
+<tr>
+<td>PSA 水平若 PSA 水平上升，则进行前列腺活检</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>* 特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>† 一般导致排尿疼痛的传染性病原体包括性传播病原体（如导致淋病、衣原体感染和滴虫病的病原体）以及并非通过性传播的细菌，主要是 <em>大肠杆菌 (E.)</em> 。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>‡ 该病因很少见。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>PSA = 前列腺特异性抗原；STI = 性传播感染。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。
+† 一般导致排尿疼痛的传染性病原体包括性传播病原体（如导致淋病、衣原体感染和滴虫病的病原体）以及并非通过性传播的细菌，主要是 <em>大肠杆菌 (E.)</em> 。
+‡ 该病因很少见。
+PSA = 前列腺特异性抗原；STI = 性传播感染。</li>
+</ul>
+<h6 id="h04-h23">检查</h6>
+<p>对于有表明膀胱感染之症状的某些成人女性，医生通常并不赞同进行检查。一些医生会进行尿检，而另一些则不做任何检查。但若诊断不确定，所有医生都会做检查。第一项测试一般是尿液分析。在许多情况下，医生还会进行尿培养以确定导致感染的病原体，并确定抗生素是否有效。</p>
+<p>不确定是否怀孕的育龄女性须做妊娠检查。经常会进行 STI 检查，例如对阴茎有分泌物的男性以及阴道有分泌物的众多女性进行检查。</p>
+<p>膀胱镜检查和尿路成像可用于检查解剖异常或其他问题，尤其是抗生素无效者。男性、年长或怀孕的人可能需要更密切的关注和更彻底的调查。</p>
+<h5 id="h04-h24">排尿时伴有疼痛或灼烧感的治疗</h5>
+<p>治疗病因。病因通常是感染，而抗生素能在一两天内缓解症状。若疼痛难忍，医生可施以一两天剂量的非那吡啶来缓解不适，直至抗生素起作用为止。非那吡啶会使尿液呈橘红色并可使内衣染色。</p>
+<h5 id="h04-h25">关键点</h5>
+<ul>
+<li>
+<p>虽然膀胱感染是常见病因，但许多其他疾病也会导致尿痛。</p>
+</li>
+<li>
+<p>排尿时有灼烧或疼痛感可能是性传播感染 (STI) 的信号。</p>
+</li>
+<li>
+<p>有些医生对于有膀胱炎症状的女性直接进行治疗。</p>
+</li>
+</ul>
+<h4 id="h04-h26">排尿等待、费力和滴尿</h4>
+<p>排尿前等待、排尿时费力、尿流细弱以及排尿结束时尿液滴沥是部分尿路梗阻的常见症状。在男性中，引起这些症状最常见的原因是前列腺肥大，压迫尿道，少见原因有尿道狭窄（缩窄）。如果男孩出现类似症状多提示先天性尿道狭窄或尿道外口狭窄。这些症状在女性中较少见，但女性中也可能有尿道开口异常狭窄。</p>
+<p>医生可以将戴手套并润滑的手指插入男性患者的直肠来检查前列腺（直肠指检）。若前列腺增大，则要进行血检来测量前列腺特异性抗原 (PSA)
+的水平。有时还要进行前列腺超声检查。如果怀疑尿道狭窄，医生应通过向膀胱中插入一根可弯曲的可视管进行检查（膀胱镜检查）。</p>
+<p>可以用药物或外科手术治疗前列腺肥大。治疗男性尿道狭窄，可将导管经阴茎插入膀胱进行尿道扩张。必要时可以置入中空导管（尿道支架）以确保尿道通畅。手术可以重建尿道或完成其他外科治疗。</p>
+<p>（请参阅尿路疾病症状概述。）</p>
+<h4 id="h04-h27">尿急</h4>
+<p>急迫的排尿需求（尿急），是一种近乎持续疼痛坠胀感（里急后重），可由膀胱刺激引起。如果不能马上排尿，则会出现尿失禁（失禁）。尿急可以由膀胱感染引起。咖啡因和酒精可引起尿急但其本身引起的尿急并不严重。膀胱炎症（间质性膀胱炎）是尿急的少见原因。</p>
+<p>医生通常可以从患者症状、体格检查及尿液分析的结果来确定尿急的原因。如果怀疑感染，可进行尿液分析和尿培养。有时，尤其是当怀疑间质性膀胱炎时，医生会在膀胱中插入可弯曲的可视管进行检查（膀胱镜检查）或进行膀胱活检。</p>
+<p>医生治疗尿急的病因。</p>
+<p>（也请参阅尿路疾病症状概述。）</p>
+<h3 id="h04-h28">尿路疾病的诊断</h3>
+<h4 id="h04-h29">尿路系统概述</h4>
+<p>小知识</p>
+<p>肾脏和尿路概述</p>
+<p>视频</p>
+<p>正常情况下，一个人有两个肾脏。其余的尿路包括以下部分：</p>
+<ul>
+<li>
+<p>两条输尿管（将每个肾脏连接到膀胱的管道）</p>
+</li>
+<li>
+<p>膀胱（一个可膨胀的肌肉囊，可容纳尿液，直到它从体内排出）</p>
+</li>
+<li>
+<p>尿道（连接到膀胱并通向身体外部的管道）</p>
+</li>
+</ul>
+<p>每侧肾脏连续不断地产生尿液，尿液以较低的压力通过输尿管流入膀胱。然后从膀胱经由尿道，男性通过阴茎，女性通过外阴（女性外生殖器区域）排出体外。通常，尿液不含细菌及其他感染性微生物。</p>
+<p>泌尿道器官</p>
+<p>尿路包括肾脏、输尿管（将尿液从肾脏输送到膀胱的管道）、膀胱和尿道（将尿液排出体外的管道）。这些器官可能会因钝力（如在机动车交通事故或跌倒时）或穿刺力（如枪伤或刺伤所致）受损。手术期间也可能会意外发生损伤。</p>
+<p>泌尿系统</p>
+<p>3D 模型</p>
+<h4 id="h04-h30">输尿管</h4>
+<p>输尿管是一条长约 16 英寸 (40cm) 的肌性管道，它的上端与肾脏相连，下端连接膀胱。（也请参阅尿路系统概述。）</p>
+<p>肾脏形成的尿液沿着输尿管流入膀胱，但这并不是被动的。输尿管以较低的压力形成收缩波推动尿液向前流动。在膀胱壁上，每一侧输尿管均有开口，当膀胱收缩时，可以关闭防止尿液反流入输尿管。</p>
+<h4 id="h04-h31">膀胱</h4>
+<p>膀胱是一个可扩张的、肌性囊状器官。尿液从输尿管流入，积聚于此。</p>
+<p>随着尿液的增加，膀胱逐渐适应性变大。当膀胱充盈时，神经信号送入大脑传递排尿需求。当人排尿时，位于膀胱出口（膀胱与尿道连接处）的尿道括约肌开放允许尿液排出。同时，膀胱自动收缩，产生压力推动尿液流入尿道。主动收缩腹壁肌肉可以提供额外的压力。当膀胱收缩时，膀胱壁上的输尿管末端保持紧闭，防止尿液回流入输尿管及肾脏。</p>
+<p>（也请参阅尿路系统概述。）</p>
+<h4 id="h04-h32">尿道</h4>
+<p>尿道是一条将尿液由膀胱引流到体外的管道。在男性，尿道长约 20 cm，止于阴茎末端。在女性，尿道长约 4 cm，止于外阴（女性生殖器的外部区域）。</p>
+<p>男性尿道</p>
+<p>女性尿道</p>
+<p>（也请参阅尿路系统概述。）</p>
+<p>疾病</p>
+<h4 id="h04-h33">年龄因素</h4>
+<p>随着人们年龄的增长，整个泌尿生殖道发生了许多变化。</p>
+<h5 id="h04-h34">肾脏与年龄相关的变化</h5>
+<p>随着年龄的增长，肾脏的重量会缓慢而平稳地下降。在 30～40 岁以后，约 2/3 的人（即便没有肾脏疾病）其肾脏滤过血液的效率会逐渐下降。然而，在其余
+1/3 的老年人中，滤过率不会变化，提示还有年龄以外的因素影响着肾脏功能。</p>
+<p>随着人们逐渐变老，为肾脏供血的动脉逐渐变窄，肾脏因此而变小。由于动脉狭窄无法再为正常尺寸的肾脏供应足够的血液，因此肾脏会萎缩。同样，入球小动脉管壁增厚，导致肾小球的功能降低。与此相伴随，肾单位排泄废物和多种药物的能力也下降，并且无法浓缩或稀释尿液以及排酸。</p>
+<p>尽管发生了年龄相关的变化，肾功能依然可以满足机体的需求。年龄相关的变化本身并不会引发疾病，但是这些变化的确降低了肾功能储备。换句话说，需要两侧肾脏尽全力工作才能维持正常的肾功能。此时，即便是一侧或双侧肾脏微小的损伤也会导致肾功能的减退。</p>
+<h5 id="h04-h35">输尿管与年龄相关的变化</h5>
+<p>随着年龄的增长，输尿管的变化不大，但是膀胱和尿道却会有一些变化。</p>
+<h5 id="h04-h36">年龄相关性膀胱改变</h5>
+<p>膀胱能够储存尿液的最大量会降低。在接到排尿需求的第一信号后，人体延迟排尿的能力也会下降。尿液流出膀胱并流入尿道的速度降低。</p>
+<p>一生中，膀胱壁肌肉的不定时收缩不受任何排尿需求或适宜的排尿时机的影响。在年轻人中，这些收缩绝大多数因脊髓和大脑控制而受到阻滞，但是随着年龄的增长，不能被阻滞的不定时的收缩信号逐渐增多，导致有时会发生尿失禁。排尿结束后，膀胱内残留的尿量（残余尿）增加。因此排尿频率会更高，夜间需要醒来排尿，并且发生尿路感染的风险也更高。</p>
+<h5 id="h04-h37">尿道与年龄相关的变化</h5>
+<p>在女性中，尿道变短，壁变薄。尿道的这些改变使尿道括约肌紧闭的能力降低，导致尿失禁的风险增高。女性尿道的变化可能归因于绝经以后体内雌激素水平的降低。</p>
+<h5 id="h04-h38">前列腺与年龄相关的变化</h5>
+<p>在男性中，前列腺随着年龄而增大，可以逐渐阻塞尿流（请参阅良性前列腺增生）。如果不及时治疗，可能会几乎完全或完全阻塞，导致尿潴留，并可能损害肾脏。</p>
+<h4 id="h04-h39">尿路疾病的评估</h4>
+<p>肾脏或尿路疾病的评估首先为查看病史和体格检查。有时还需要进行其他检查或操作来诊断肾脏或尿路疾病。</p>
+<h5 id="h04-h40">病史</h5>
+<p>医生通过面谈患者来了解病史。面谈包括有关下列方面的问题：患者的症状、既往病史（患者以前得过哪些疾病）、药物（处方药和非处方药）、毒品和物质使用（娱乐性药物
+[包括酒精与烟草] 和非法药物）、过敏史和家族性疾病。一般而言，可能患有影响肾脏或尿路之疾病的人士会被问及：</p>
+<ul>
+<li>
+<p>排尿的量、频率和时间</p>
+</li>
+<li>
+<p>是否有尿痛或灼烧感</p>
+</li>
+<li>
+<p>尿液中是否有血</p>
+</li>
+<li>
+<p>是否有尿液泄漏（尿失禁）</p>
+</li>
+<li>
+<p>是否有排尿困难</p>
+</li>
+<li>
+<p>是否有膀胱尿不尽感</p>
+</li>
+<li>
+<p>他们以前是否有过尿路感染，以及是否接受过涉及尿路的医疗程序或手术</p>
+</li>
+<li>
+<p>他们的腰侧、下背、腹部或生殖器官（如腹股沟或阴唇）周围是否有痛感</p>
+</li>
+<li>
+<p>饮食以及摄入食物与液体的时间和类型（有时）</p>
+</li>
+</ul>
+<p>例如由于有些食物和药物可能会改变尿液颜色，医生可能会询问患者的饮食。某些食物，例如甜菜、大黄，有时甚至是食用色素，可能会使尿液呈红色。某些药物，最常见的是非那吡啶，但有时也包括鼠李皮、苯妥英、利福平、甲基多巴、苯茚二酮、酚酞、吩噻嗪类药物和番泻叶，可能会使尿液呈深黄色至橙色或红色。</p>
+<p>同样，某些食物，例如芦笋、大蒜和洋葱，以及某些药物，例如磺胺类药物、某些糖尿病药物和 B 族维生素，都可能导致尿液异味。</p>
+<p>有几种疾病会改变尿液的颜色和气味，包括糖尿病、肝病、泌尿系统感染和性传播感染，以及某些代谢性疾病。</p>
+<p>经常起夜的患者会被询问所摄入的液体的量、类型和时间。</p>
+<h5 id="h04-h41">体格检查</h5>
+<p>随后医生会对患者进行检查。他们会尝试触及肾脏。正常成人与儿童的肾脏一般无法触及到，但很瘦的人有时可以。正常新生儿的肾脏可以触及到。医生可能会轻轻按压患者的身侧或下背部（腰部）。在此动作期间发生疼痛可能表示肾脏有问题（如肿胀或感染）。若患者有排尿困难并伴有下腹部压力感，医生可能会把手指放在下腹部进行叩诊。若叩诊发出的声音有异常钝感，则可能表示膀胱肿胀（扩大）。</p>
+<p>肾脏和尿路概述</p>
+<p>视频</p>
+<p>医生可能会检查男性的生殖器官（包括睾丸），以确保睾丸无肿胀、压痛或位置异常。然后医生可能会进行直肠检查来确定前列腺是否有肿胀。前列腺增大可能会阻挡尿流。</p>
+<p>干皮病（干燥症）</p>
+<p>皮肤非常粗糙干燥。</p>
+<p>© Springer Science+Business Media</p>
+<p>对女性患者进行盆腔检查可以明确尿路症状是否由阴道壁（阴道炎）或生殖器官发炎或刺激所引起。</p>
+<p>医生还可能检查患者的皮肤，查看是否存在与肾脏疾病相关的变化，例如严重干燥、苍白、瘙痒引起的抓痕和指甲异常。他们会用听诊器听诊心脏和肺部，以检查异常的心肺音，这些异常心肺音可能表明肾脏疾病对这些器官的影响。若医生怀疑有慢性肾病，他们会进行检查以确保患者没有感觉到困倦或意识混乱。</p>
+<p>泌尿系统</p>
+<p>3D 模型</p>
+<h5 id="h04-h42">检查</h5>
+<p>医生完成体检后，他们通常需要检查尿样。若医生怀疑感染，他们还会要求实验室从尿样中培养微生物（这称为尿培养）。</p>
+<p>若怀疑尿道内部器官阻塞（梗阻）或异常，医生一般需要做成像检查。</p>
+<p>为确定肾脏从血液中过滤废物的能力，医生通常会进行血样与尿样检查（肾功能检查）。</p>
+<p>有时医生需要检查膀胱内部（膀胱镜检查）或检查从尿液、肾脏或前列腺中取出的细胞样本（活检）。</p>
+<h4 id="h04-h43">尿液分析和尿培养</h4>
+<p>可能需要进行<strong>尿液分析</strong>
+、尿液检查用于肾脏及尿路疾病的评估，也可以帮助评估全身疾病，如糖尿病或肝脏问题。尿液标本通常采用清洁或无菌方法。例如，将导管经尿道插入膀胱即导尿可以获得未被污染的尿液标本。</p>
+<p><strong>尿培养</strong>
+，是指在实验室中培养尿液标本中的细菌，可用于诊断尿路感染。尿培养不属于常规尿液分析。必须通过清洁收集方法（请参阅工具栏），或简单地经尿道将无菌导管插入膀胱获得尿液样本。尿培养可以提供有关哪些特定微生物正在生长的信息，并确定这些微生物对哪些抗生素敏感或耐药。详细检测结果可能需要至少
+2 至 3 天才能获得，而且并非所有微生物都能培养。但是，所提供的信息可能有助于医生选择最有效的药物。</p>
+<p>尿液试纸</p>
+<p>尿液试纸可用于鉴定和定量尿液中的多种物质。此试纸显示酮水平中等至较高。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>获取清洁或无菌的尿样</p>
+<ol>
+<li>用含有消毒剂物质的小垫片清洁男性阴茎头或女性尿道开口处。未行包皮环切的男性应翻起包皮以清洁阴茎头部。</li>
+<li>让前段尿排入厕所，以洗刷尿道。</li>
+<li>继续排尿，将标本收集在无菌尿杯中。通常在尿流终止前收集尿液样本（中段尿）。</li>
+</ol>
+<p>尿液分析涉及：</p>
+<ul>
+<li>
+<p>评估尿液外观</p>
+</li>
+<li>
+<p>检测和测量尿液中各种物质水平的化学检测</p>
+</li>
+<li>
+<p>通常在显微镜下检查尿液</p>
+</li>
+</ul>
+<p><strong>评估尿液外观</strong> 包括观察其颜色、是否清澈或浑浊，以及是否有任何异常气味。</p>
+<p><strong>化学检测</strong>
+检查蛋白质、葡萄糖（糖）、酮体、血液和其他物质。该检测使用了一种薄塑料片（试纸），其上浸满的化学品能与尿液中各种物质发生反应而快速变色。有时，这些检测结果需要经过更复杂、更准确的实验室尿液分析来证实。</p>
+<p><strong>尿液的显微镜检查</strong> 能够发现红细胞、白细胞、细菌、晶体和管型（由尿液中的细胞、蛋白质或二者同时在肾小管中沉淀析出并受肾小管挤压而形成，并进入尿液）。</p>
+<p>若量大，尿液中的<strong>蛋白</strong>
+（蛋白尿）通常能用试纸检测出来。蛋白质在尿液中持续或间断出现取决于基础病因。蛋白尿通常是肾脏疾病的一个标志，但在剧烈运动，如马拉松后出现的蛋白尿则属正常。尿液中有少量蛋白，可能是因糖尿病导致肾脏损伤的早期信号。如此少量的蛋白可能无法被试纸检测到。在这些情况下，需要在
+12 或 24 小时内收集尿液并送往实验室检查。</p>
+<p><strong>尿液中的葡萄糖</strong>
+（糖尿）可通过试纸准确检测。糖尿最常见的原因是糖尿病，但是尿糖阴性并不意味着没有糖尿病或糖尿病控制得很好。此外，有葡萄糖并不一定表示有糖尿病。某些肾脏疾病会导致葡萄糖进入尿液。</p>
+<p><strong>尿液中的酮体</strong>
+（酮尿）通常可通过试纸检测到。机体分解脂肪时形成酮体。由于饥饿或空腹、不受控制的糖尿病，或酒精使用过量（通常是酒精使用障碍患者），酮体可出现在尿液中。</p>
+<p><strong>尿液中的血</strong>
+（血尿）能够被试纸检测到，显微镜检和其他检测方法可进一步证实。如果尿液中含有足够多的血，则可被肉眼所见，此时尿液呈红色或褐色。出血可能来自尿路的任何部位。</p>
+<p><strong>尿液中的亚硝酸盐</strong> （亚硝酸盐尿）也可被试纸检测到。亚硝酸盐水平升高提示尿路感染。</p>
+<p>试纸同样可以检测出尿液中的<strong>白细胞酯酶</strong> （某些白细胞中存在的一种酶）。它是一个炎症标志物，最常见于尿路感染。</p>
+<p>尿液<strong>酸度</strong> (pH) 可用试纸测量。某些食物、化学失衡和代谢性疾病可以使尿液的酸度发生改变。有时酸度变化会使患者易于发生肾结石。</p>
+<p><strong>尿液浓度</strong>
+（可通过测量比重近似估算，或通过测定渗透压更直接地测定）会因脱水程度、饮水量和其他因素而有很大差异。有时，尿比重是诊断肾功能异常的重要指标。在可以导致肾衰竭的某种疾病早期，肾脏丧失了浓缩尿液的能力。一项试验中，受试者在12-14小时内不饮水或其他液体。在另一项试验中，受试者被注射抗利尿激素（也称为血管加压素）。随后测定尿比重。正常情况下，上述两项测试均都应该出现尿液高度浓缩。但是，在某些肾脏疾病（例如精氨酸加压素抵抗）中，尿液无法被浓缩，尽管其他肾脏功能都正常。</p>
+<p>通过显微镜检测尿液中的<strong>沉渣</strong>
+，能够为肾脏或尿路疾病提供信息。正常情况下，尿液中含有少量从尿路内壁脱落的细胞及其他碎屑。患有肾脏或尿路疾病的人一般会脱落更多的细胞，当尿液在离心机（使用离心力从液体中分离成份的实验室仪器）中旋转或被静置沉淀时，细胞会形成沉渣。</p>
+<h4 id="h04-h44">尿路的成像测试</h4>
+<p>有许多种测试可用于评估疑似肾脏或尿路疾病。（也请参阅尿路系统概述。）</p>
+<h5 id="h04-h45">X 线平片</h5>
+<p>腹部X线片通常无助于尿路疾病的评估。有时 X 线检查可帮助检测某些类型的类型肾结石并监测它们的位置和变化。X 线平片上无法显示某些类型的肾结石。</p>
+<h5 id="h04-h46">超声检查</h5>
+<p>超声检查是一种有用的成像技术，因为</p>
+<ul>
+<li>
+<p>其不需要使用电离辐射或不透射线的静脉造影剂（有时可损害肾脏）</p>
+</li>
+<li>
+<p>经济</p>
+</li>
+<li>
+<p>即时成像，如有需要技师可获取其他信息</p>
+</li>
+</ul>
+<p>超声检查常用于获取尿路结石以及尿路（如肾脏、膀胱、阴囊、睾丸、阴茎和尿道）肿胀和包块（肿块）的图像。超声检查还可用于检查肾脏或膀胱有无阻塞，确定排尿后膀胱是否有尿液潴留以及前列腺的大小，并提供帮助引导获取前列腺或肾脏活检样本的图像。多普勒超声检查通过分析反射声波形成图像。多普勒超声检查提供有关血流的信息，有助于医生确定勃起功能障碍和睾丸疾病（如睾丸扭转和附睾炎）的原因。</p>
+<h5 id="h04-h47">计算机断层扫描</h5>
+<p>计算机断层扫描 (CT) 能提供尿路及其周围结构的图像。CT
+血管造影（一种创伤性更小的传统血管造影的替代方案）可用于评估许多尿路疾病。有时需要通过静脉（静脉注射）注入不透射线的造影剂。注入造影剂后立即获取图像，以提供有关肾脏的更多详情，以及有时在
+10 分钟后获取图像，以提供有关输尿管（将尿液从肾脏输入膀胱的肌肉管）的更多详情。</p>
+<p>CT 的缺点包括接触大量的电离辐射以及（注射不透射线的造影剂时）存在肾脏损伤和过敏类型反应的风险。</p>
+<h5 id="h04-h48">磁共振成像</h5>
+<p>与 CT 类似，磁共振成像 (MRI) 提供尿路和周围结构的图像。但与 CT 不同的是，MRI 并不包括接触电离辐射。MRI
+可用于提供血管图像（磁共振动脉血管成像 (MRA)）。对于某些疾病，MRI 比 CT 要详细。但是，MRI 不能为尿路结石提供许多有用信息。</p>
+<p>通过静脉给药使用顺磁性造影剂可使 MRI 影像更清晰。这种造影剂与 CT
+扫描中使用的造影剂非常不同。但是，顺磁性造影剂通常不适用于肾功能较差者，因为在罕见情况下造影剂会对他们造成严重的不可逆疾病（称为肾源性系统性纤维化，可影响皮肤和其他器官）。</p>
+<h5 id="h04-h49">静脉尿路造影</h5>
+<p>静脉尿路造影（IVU，也称为排泄性尿路造影 [IVP]）是采用静脉注射不透射线的造影剂来提供肾脏、输尿管和膀胱的 X 线影像。该方法现在少用。一般情况下采用
+CT 与不透射线的造影剂来替代。</p>
+<h5 id="h04-h50">逆行尿路造影</h5>
+<p>在逆行尿路造影中，需要直接向输尿管或肾脏的集尿系统注入不透射线造影剂。该程序一般在进行膀胱镜检查或其他常规泌尿程序（如输尿管镜检查
+[向输尿管插入导管]）或在输尿管或肾脏中置入支架时完成。可对尿路进行检查，包括排尿的肾脏部位。</p>
+<p>逆行尿路造影可用于诊断疤痕、肿瘤或尿路与其他结构（瘘）之间的异常连接处。若不透射线的造影剂无法注入（例如肾功能较差），可进行逆行尿路造影。</p>
+<h5 id="h04-h51">经由表皮的前行性尿路造影</h5>
+<p>在经由表皮的前行性尿路造影中，不透射线的造影剂经由背部开口（称作肾造口开口）通过排尿通道直接注入肾脏的相关部位中。如无法进行逆行尿路造影（例如仪器的插入通道受阻）或患者已有治疗疾病（如肿瘤或阻塞尿路的结石）的肾造瘘管，则可进行此检查。</p>
+<h5 id="h04-h52">膀胱造影和膀胱尿道造影</h5>
+<p><strong>膀胱造影</strong>
+是指在向膀胱注入（例如通过膀胱镜或尿路导管）不透射线的造影剂后提供膀胱图像的任何检查。膀胱造影最常用于检测膀胱穿孔（可发生于受伤或手术后）。</p>
+<p>在<strong>膀胱尿道造影</strong>
+（有时称作逆行膀胱尿道造影）中，需要通过尿道向膀胱注入不透射线的造影剂。该程序用于确定尿道中的异常（如因伤害导致的瘢痕或撕裂）。在排尿中和排尿后立即摄取膀胱和尿道的
+X 线片，称为<strong>排泄性膀胱输尿管造影术</strong>
+。该程序为膀胱尿道造影的变体形式，用于评估阻止尿液在排尿时从膀胱回流到输尿管的瓣膜是否工作正常，以及用于检测影响尿道后部位（最靠近膀胱的部位）的变窄等异常。</p>
+<h5 id="h04-h53">逆行尿道造影</h5>
+<p>在逆行尿道造影中，使用具有特殊适配器的注射器或尿道导管将不透射线的造影剂直接引入尿道的末端，尿道导管仅放置在尿道内几厘米处，气囊部分充气使其紧密贴合。将不透射线的造影剂注入尿道，填充整个尿道，以观察任何损伤或狭窄。这种检查通常用于出现过可能损伤尿道的创伤的患者。医生进行逆行尿道造影以确保将尿道导管放入膀胱是安全的，并且不会损伤尿道。</p>
+<h5 id="h04-h54">正电子发射断层扫描</h5>
+<p>新上市的核正电子发射断层扫描 (PET) 造影剂可以检测前列腺癌是否已扩散（转移）到身体其他部位。这种核造影剂靶向前列腺癌细胞表面的
+PMSA（前列腺特异性膜抗原），可在 PET 扫描中显示。</p>
+<p>相比之下，常规 PET 扫描对大多数前列腺癌病例用处不大，但对其他泌尿生殖系统肿瘤（如肾脏肿瘤或睾丸肿瘤）较为有用。</p>
+<h5 id="h04-h55">放射性核素扫描</h5>
+<p>肾脏的放射性核素扫描是一种依靠专门的 γ 照相机探测注入体内的放射活性物质所释放的少量辐射的成像技术。该程序最常用于评估肾脏血流和尿液产生。</p>
+<h5 id="h04-h56">血管造影术</h5>
+<p>血管造影（为区别于 CT
+血管造影和磁共振血管造影，有时也称作常规血管造影）需要直接向动脉注入不透射线的造影剂。有尿路疾病的患者可接受该检查，因为它可以与修复特定疾病所影响之血管（如严重出血或血管间的异常连接（血管瘘））的治疗合并使用。</p>
+<p>血管造影术的并发症包括损伤注射动脉和邻近器官、出血以及造影剂过敏等。</p>
+<h4 id="h04-h57">膀胱镜检查</h4>
+<p>医生通过一个可弯曲的可视管道（膀胱镜，内镜的一种）可以诊断一些膀胱、前列腺和尿道疾病（如，膀胱肿瘤、膀胱结石或令人困扰的泌尿系统症状）。膀胱镜的直径与铅笔相仿，但只有约
+6-12 英寸 (15-30 cm)
+的内镜插入尿道和膀胱。大多数膀胱镜为光导纤维制成，带有一个光源和一个小型照相机，使得医生可以看到膀胱、前列腺和和尿道的内部。许多膀胱镜还带有一些工具，医生可以利用它们获取膀胱壁样本（活检）。或者，如果需要进行更复杂的操作，例如取出结石或治疗肿瘤，则可以使用直径更大的硬式金属膀胱镜。</p>
+<p>软式膀胱镜检查可在患者清醒状态下进行，仅会引起轻微不适。医生通常在操作前将麻醉凝胶插入尿道。可能的并发症包括少量出血、排尿时短暂灼痛感和感染。硬式膀胱镜检查通常需要全身麻醉，并在手术室进行。</p>
+<p>（也请参阅肾脏及尿路疾病的评估。）</p>
+<h4 id="h04-h58">组织和细胞取样</h4>
+<p>研究中心特定活检和细胞采样也用于对疑似肾脏及尿路疾病患者的评估。（也请参阅尿路系统概述。）</p>
+<h5 id="h04-h59">肾脏活检</h5>
+<p>肾脏活检（取出肾脏的一小部分组织样本并在显微镜下检查）主要用于帮助医生诊断影响肾脏特殊血管（肾小球）和肾小管的疾病以及引起急性肾损伤的少见原因。活检也常用于观察移植肾有无排异征象。</p>
+<p>进行肾活检时，受检人俯卧，局部麻醉背部肾脏上方的皮肤和肌肉。超声检查或计算机断层扫描 (CT) 用于确定肾小球的位置，并避开大血管。活检针经皮插入肾脏。</p>
+<p>对于未得到控制的高血压、出血性疾病、未治疗的尿路感染或孤立肾（移植肾除外）患者，一般不宜进行肾活检。并发症包括肾周出血造成血尿以及肾脏内形成小的动静脉瘘（肾脏极小动脉和静脉间的异常连接）。</p>
+<h5 id="h04-h60">膀胱活检</h5>
+<p>膀胱活检最常用于诊断膀胱癌。膀胱活检有时还用于诊断其他疾病，包括间质性膀胱炎，和在罕见情况下用于诊断血吸虫病等感染。有时医生使用膀胱活检来评估患者对治疗的应答（称作监测）。对于患有出血性疾病（例如血友病）的患者，通常不进行膀胱活检，或者仅在采取特殊预防措施时才进行膀胱活检。若患者有尿路感染，则一般要在感染得到治疗后才能进行膀胱活检。</p>
+<p>活检可以在医生诊室使用软式膀胱镜在局部麻醉下进行，也可以在手术室使用硬式膀胱镜在全身麻醉下进行。若摘除了大量组织或程序后可能出现流血，则可在膀胱内留置一根导尿管（导管）来排出血液和血块，并防止它们阻塞尿道。</p>
+<h5 id="h04-h61">前列腺活检</h5>
+<p>前列腺活检是确诊前列腺癌的必要步骤，目的是获取组织样本进行显微镜检查（例如，如果男性前列腺特异性抗原水平升高，或医生在直肠指检时触及结节，则怀疑患有前列腺癌）。前列腺活检的严重并发症很少。它们包括直肠过量出血以及全身性感染。因此，若男性有出血性疾病或尿路感染，通常不进行前列腺活检。在开始程序前，男性应停止使用损害血液凝固的药物（包括阿司匹林）。</p>
+<p>一些医生会在活检前后开立口服或注射抗生素，而一些医生建议活检前进行灌肠。医生在直肠中插入超声探头以获取前列腺图像，从而帮助引导活检针的置入。医生通常会为男性进行局部麻醉或镇静，再通过超声探头或通过会阴向前列腺中插入针，并取出许多组织样本。随后组织在实验室内检查以确定有无癌症征兆。</p>
+<p>MRI 融合活检是以前列腺活检为基础经修改的检查程序。男性接受前列腺 MRI 扫描，然后 1～2 周后进行超声引导下前列腺活检。在活检检查期间，MRI
+和超声图像的图片是数字合成（融合）的图像，以帮助创建更准确的活检异常区域图像。</p>
+<h5 id="h04-h62">尿细胞学检查</h5>
+<p>尿细胞学（尿液的显微镜检查以寻找癌细胞）有时有助于诊断肾脏和尿路肿瘤。对于高危患者——如吸烟、石油化工工人以及无痛出血患者——尿细胞学有助于筛查癌症。对于切除过膀胱或肾脏肿瘤的患者，尿细胞学可用于随访评估。但该检查有一定局限性，有时没有肿瘤的患者可能出现假阳性结果，而在肿瘤患者呈假阴性结果，尤其是新发肿瘤或生长缓慢的肿瘤。</p>
+<h3 id="h04-h63">尿失禁</h3>
+<h4 id="h04-h64">控制排尿</h4>
+<p>泌尿道</p>
+<p>肾脏持续产生尿液，经两侧管道（输尿管）流到膀胱，并在此贮存（请参阅图）。膀胱的最下端（膀胱颈）由肌肉（尿道括约肌）环绕，此肌肉持续收缩以确保将尿液排出体外的通道（尿道）关闭，这样尿可一直贮存在膀胱中直至膀胱被充满。</p>
+<p>膀胱充盈后，信号沿神经从膀胱传至脊髓。再进一步传递至大脑，这时人产生尿意。能正常控制排尿的人可以有意识的、自主决定是立即排尿还是暂缓。当决定排尿时，尿道括约肌松弛，允许尿液流经尿道排出体外，膀胱壁肌肉收缩推动尿液排出。腹壁和盆底肌收缩可以增加对膀胱的压力。</p>
+<p>许多疾病可以影响排尿的控制，包括：</p>
+<ul>
+<li>
+<p>间质性膀胱炎</p>
+</li>
+<li>
+<p>尿失禁（成人和儿童）</p>
+</li>
+<li>
+<p>神经源性膀胱</p>
+</li>
+<li>
+<p>尿潴留</p>
+</li>
+</ul>
+<h4 id="h04-h65">间质性膀胱炎</h4>
+<h5 id="h04-h66">（膀胱疼痛综合征）</h5>
+<p>间质性膀胱炎是一种非感染性膀胱炎症。</p>
+<ul>
+<li>
+<p>间质性膀胱炎可引起膀胱、盆腔内或下腹部疼痛，以及频繁和迫切地需要排尿，有时会出现尿失禁。</p>
+</li>
+<li>
+<p>医生可使用一个柔软的可视管道（膀胱镜）来检查膀胱内部，有时进行膀胱活检。</p>
+</li>
+<li>
+<p>目前无法治愈该病，但可以通过饮食和排尿习惯的改变来缓解症状，药物可减轻疼痛。</p>
+</li>
+</ul>
+<p>（也请参阅控制排尿。）</p>
+<p>泌尿道</p>
+<p>间质性膀胱炎曾被认为相对少见，但现在诊断率越来越高。医生认为它可能是其他问题的原因，例如慢性盆腔疼痛。虽然男性和儿童也可能会受到影响，但约90％的间质性膀胱炎病例都为女性。</p>
+<p>病因不明。但医生认为是膀胱内膜细胞损害导致尿中物质会刺激膀胱。参与过敏反应的细胞（肥大细胞）可能也参与膀胱的改变，但其确切作用尚不清楚。</p>
+<h5 id="h04-h67">间质性膀胱炎的症状</h5>
+<p>最初间质性膀胱炎患者可无任何症状。症状通常逐渐出现，并随着膀胱壁受损而恶化。患者膀胱上部、盆腔内或下腹部有疼痛或压迫感。患者还会感觉需要频繁而急迫地排尿，每小时数次。膀胱充盈时症状会加重，排尿后减轻。非常严重的病例，患者可坐在马桶上长达数小时，不断排出尿液。</p>
+<p>在排卵或月经期、季节性过敏、身体或情绪紧张、性交时，症状会加重。含钾量高的食物（例如柑橘类水果、巧克力和西红柿）、含咖啡因的饮料、辛辣食物、烟草和酒精可能会导致症状加重。</p>
+<h5 id="h04-h68">间质性膀胱炎的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>膀胱镜检查及可能的活检</p>
+</li>
+</ul>
+<p>间质性膀胱炎的诊断根据症状做出。医生需做全面检查，通常包括女性盆腔检查和直肠指检。需要进行检查来确定是否可能是其他疾病导致该症状。例如，医生进行尿液分析和尿培养以确定是否有尿路感染。</p>
+<p>通过柔软的可视管道（膀胱镜检查）检查膀胱，医生还可检查膀胱内膜。有时与此同时，医生还会做膀胱活检以排除癌症。</p>
+<p>有时医生会将含有钾的溶液直接注入膀胱，以确定膀胱内膜对钾的反应和其他潜在的刺激物。</p>
+<p>有时，医生还会进行其他检查以确定膀胱的储尿功能（尿动力学检查）。</p>
+<h5 id="h04-h69">间质性膀胱炎的治疗</h5>
+<ul>
+<li>
+<p>饮食改变</p>
+</li>
+<li>
+<p>减压</p>
+</li>
+<li>
+<p>盆底物理治疗</p>
+</li>
+<li>
+<p>药物治疗，包括口服或有时直接膀胱内给药</p>
+</li>
+<li>
+<p>神经刺激或膀胱扩张</p>
+</li>
+<li>
+<p>若其他治疗无效，有时需要进行手术</p>
+</li>
+</ul>
+<p>医生能够帮助到多达90％的间质性膀胱炎患者，但很少可以彻底根除症状。医生鼓励患者注意任何可能引发间质性膀胱炎症状的事情。</p>
+<p><strong>饮食改变</strong> 治疗的第一步。建议患者避免食用辛辣食物和高钾食物，因为这些食物可能会进一步刺激膀胱。还应避免烟和酒。</p>
+<p><strong>减压</strong> 和<strong>盆底物理治疗</strong> 可能有所帮助。</p>
+<p>人们还应学会改变排尿习惯。<strong>膀胱训练</strong>
+是一项使人在清醒时遵循固定时间表排尿的技术。医生与患者建立一个每2〜3小时排尿的时间表，并在其他时间抑制排尿的冲动（例如通过放松和深呼吸）。当患者变得能够更好地抑制排尿的冲动，间隔可逐渐延长。</p>
+<p>通常需要<strong>药物治疗</strong>
+。患者可服用镇痛药来减轻疼痛。抗抑郁药也可以减轻疼痛，并帮助放松膀胱。抗组胺药可能也有助于减轻尿急。可口服戊聚糖来帮助恢复膀胱内膜。如果口服戊聚糖无效，医生可以使用导管将戊聚糖溶液直接注入膀胱。医生还可向膀胱内滴注二甲亚砜溶液。将溶液在膀胱内停留15分钟，然后通过排尿排出溶液。这些方案可在一段时间内缓解疼痛和急迫感，但通常这些治疗需要重复进行。</p>
+<p>医生有时会尝试通过<strong>刺激脊髓发出的控制膀胱的神经</strong>
+（称为神经根），以减轻疼痛和紧迫感。另一种可能的选择是使用液体或气体拉伸膀胱。该治疗称为膀胱水扩张，可缓解症状。</p>
+<p>医生往往需要<strong>联合使用几种治疗</strong> ，以更好缓解症状。如果联合治疗均无效，可尝试手术治疗。</p>
+<h5 id="h04-h70">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>泌尿学护理基金会</li>
+</ol>
+<h4 id="h04-h71">成人尿失禁</h4>
+<p>小知识</p>
+<p>尿失禁是尿液不受控制的流出。</p>
+<p>泌尿道</p>
+<p>任何年龄的男性和女性均可发生尿失禁，但更常见于女性和老年人，全球约有 37% 的老年女性和美国约有 15%
+的老年男性受到影响。虽然尿失禁在中老年人中比较常见，但并不是衰老的正常表现。（也请参阅控制排尿。）
+当服用有利尿作用的药物时，尿失禁可能是突然和暂时的，或者它也可能是持久性的（慢性）。甚至慢性尿失禁有时也可能得到成功治疗。</p>
+<p>小儿尿失禁将进行单独讨论。</p>
+<h5 id="h04-h72">失禁类型</h5>
+<p>有几种类型的尿失禁：</p>
+<ul>
+<li>
+<p><strong>急迫性尿失禁</strong> 是在急迫而强烈的排尿欲望后立即发生的无法控制的尿液排出（中到大量）。夜间起床排尿（夜尿）和夜间尿失禁很常见。</p>
+</li>
+<li>
+<p><strong>张力性尿失禁</strong> 是指当咳嗽、用力、打喷嚏、举重物等任何突然增加腹压的动作时不能控制的尿液流出。流出量通常是少量到中等。</p>
+</li>
+<li>
+<p><strong>溢出性尿失禁</strong> 指尿液从溢满的膀胱漏泄。虽然量少，但泄漏可能是持续的，从而导致较大的总流失量。</p>
+</li>
+<li>
+<p><strong>功能性尿失禁</strong> 是由认知或无关于排尿控制的身体损伤引起的尿液流失。例如因阿尔茨海默氏病而患有痴呆的患者可能无法意识到需要排尿或不知道厕所在哪。卧床的人可能无法步行到厕所或便盆。</p>
+</li>
+</ul>
+<p>患者通常有多种失禁。然而，通常一个人有一种以上的尿失禁，通常称为混合性尿失禁。</p>
+<h5 id="h04-h73">尿失禁的病因</h5>
+<p>很多原因可导致尿失禁。通常存在一个以上的原因：</p>
+<ul>
+<li>
+<p>尿道括约肌或骨盆肌肉无力（称为膀胱出口功能不全）</p>
+</li>
+<li>
+<p>异物阻塞从膀胱排泄尿液的路径（被称为膀胱出口阻塞）</p>
+</li>
+<li>
+<p>膀胱壁肌肉的过度活跃或痉挛（有时也被称为膀胱过度活动症）</p>
+</li>
+<li>
+<p>膀胱壁肌肉无力或活动低下</p>
+</li>
+<li>
+<p>膀胱壁肌肉与尿道括约肌的协调性较差</p>
+</li>
+<li>
+<p>尿量增加</p>
+</li>
+<li>
+<p>功能问题</p>
+</li>
+</ul>
+<p>膀胱壁肌肉的无力或活动低下、膀胱出口阻塞，或者两者同时存在，导致无法排尿（尿潴留）。尿潴留导致膀胱过度充盈，可发生溢出性尿失禁。</p>
+<p>尿量增加（例如由糖尿病、使用利尿剂、过度摄入酒精或含咖啡因的饮料）可以增加失禁的尿量，引发尿失禁发作，甚至可导致暂时性尿失禁进一步进展。但是，它不会引起慢性尿失禁。功能问题，即影响身体其他器官功能的情况，通常会增加尿失禁患者的尿量。然而，功能性问题很少是永久性尿失禁的唯一病因。</p>
+<p>总体而言，尿失禁的<strong>常见病因</strong> 包括：</p>
+<ul>
+<li>
+<p>在儿童和青少年中为膀胱过度活动</p>
+</li>
+<li>
+<p>在妇女中为由于分娩导致的盆腔肌肉无力</p>
+</li>
+<li>
+<p>在中年男性中为膀胱出口梗阻</p>
+</li>
+<li>
+<p>在老年人中则为功能性疾病，如卒中和痴呆症</p>
+</li>
+</ul>
+<p>尿失禁的一些机制</p>
+<p>尿失禁的一些机制</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>尿失禁的一些机制机制</th>
+<th>举例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>尿道括约肌或盆腔肌肉无力（膀胱出口功能不全）</td>
+<td>萎缩性尿道炎、萎缩性阴道炎，或两者都有</td>
+</tr>
+<tr>
+<td>药物盆腔肌肉无力（例如由多次阴道分娩或盆腔手术引起）前列腺手术（最常见的是完全切除前列腺）</td>
+<td></td>
+</tr>
+<tr>
+<td>阻塞（膀胱出口梗阻）</td>
+<td>前列腺肥大（良性前列腺增生）或肿瘤膀胱结石粪便的影响 药物</td>
+</tr>
+<tr>
+<td>膀胱壁肌肉过度活动（膀胱过度活动症）</td>
+<td>膀胱刺激症状（例如由感染、结石或罕见情况下由肿瘤引起）可能影响控制排尿的大脑中枢的疾病（例如卒中、老年痴呆症或多发性硬化）颈椎病或脊髓功能障碍（可能压迫脊髓，从而影响膀胱功能）膀胱出口梗阻</td>
+</tr>
+<tr>
+<td>膀胱壁肌肉活动低下*</td>
+<td>神经损伤（例如，由椎间盘突出、其他脊髓疾病、手术、肿瘤、损伤、糖尿病或酒精使用障碍引起）药物长期膀胱出口梗阻</td>
+</tr>
+<tr>
+<td>某些女性常有无法确定的病因</td>
+<td></td>
+</tr>
+<tr>
+<td>膀胱壁与尿道括约肌的协调性较差</td>
+<td>损伤脊髓或大脑至膀胱的神经通路</td>
+</tr>
+<tr>
+<td>功能问题</td>
+<td>痴呆抑郁症</td>
+</tr>
+<tr>
+<td>可降低尿意感的精神治疗药物（如抗精神病药、苯二氮䓬类药物、引起睡意的药物（如镇静剂和安眠药）或三环类抗抑郁药）行动不便（例如由损伤、无力、约束、卒中、其他神经系统疾病或肌肉骨骼疾病所导致）环境的限制（例如附近没有厕所或在旅行）</td>
+<td></td>
+</tr>
+<tr>
+<td>尿量增加</td>
+<td>糖尿病或精氨酸血管加压素缺乏症（以前称为尿崩症)</td>
+</tr>
+<tr>
+<td>使用利尿剂（通常是呋塞​​米、布美他尼）摄入过多含咖啡因的饮料（例如咖啡、茶、可乐或其他一些软饮料）或酒精</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>可引起尿失禁的药物</p>
+<p>可引起尿失禁的药物</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>可引起尿失禁的药物机制</th>
+<th>举例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>尿道括约肌或盆腔肌肉无力（膀胱出口功能不全）</td>
+<td></td>
+</tr>
+<tr>
+<td>α-肾上腺素能受体阻滞剂（如阿夫唑嗪、多沙唑嗪、哌唑嗪、坦索罗辛或特拉唑嗪），可放松尿道括约肌激素治疗（通常为口服雌激素/孕激素治疗），可导致盆腔肌肉和支持组织变薄米索前列醇，可放松尿道括约肌</td>
+<td></td>
+</tr>
+<tr>
+<td>阻塞（膀胱出口梗阻）</td>
+<td>α-肾上腺素能受体激动剂（如伪麻黄碱），可导致膀胱和前列腺肌肉收缩</td>
+</tr>
+<tr>
+<td>膀胱壁肌肉活动低下*</td>
+<td></td>
+</tr>
+<tr>
+<td>有抗胆碱能作用的药物（如抗组胺剂、抗精神病药物、苯扎托品或三环类抗抑郁药），可抑制膀胱肌肉收缩钙通道阻滞剂（例如地尔硫卓、硝苯地平或维拉帕米），可抑制膀胱肌肉收缩阿片类药物，可能可抑制膀胱收缩</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>您知道吗……</p>
+<ul>
+<li>人们患有尿失禁却不治疗是因为他们错误的认为这是衰老的正常现象。</li>
+</ul>
+<h5 id="h04-h74">尿失禁的评估</h5>
+<p>尿失禁通常并不会危及生命，但尿失禁可能会引起尴尬或导致不必要的活动受限，从而使生活质量下降。在极少数情况之下，突然失禁可能是脊髓疾病的症状。下面的信息可以帮助患者决定何时就诊并且从医生那里了解到评估过程中的预期。</p>
+<h6 id="h04-h75">警示体征</h6>
+<p>在尿失禁的人群中，某些症状和特点应引起重视。它们包括：</p>
+<ul>
+<li>脊髓损伤的症状（例如腿无力、腿、生殖器或肛门周围的感觉丧失）</li>
+</ul>
+<h6 id="h04-h76">何时就医</h6>
+<p>出现警示症状的人应当立即去急诊室。没有警示体征的人应在下次例行就诊时告知医生自己的尿失禁情况，如果症状严重影响日常生活，则应尽快联系医生就诊。</p>
+<p>大多数人都不好意思向他们的医生提及尿失禁。有些人认为尿失禁是正常老化的一部分。然而，即使出现尿失禁已有一段时间，或发生在老年人，通过治疗也可以得到改善。如果尿失禁的症状比较严重，干扰了日常生活，或导致人们减少了社交活动，就应当去就诊了。</p>
+<h6 id="h04-h77">医生会怎么做</h6>
+<p>医生首先询问有关患者症状和病史的问题。医生接下来进行体检。通过询问病史和进行体格检查会发现引起尿失禁的病因以及进一步可能需要进行哪些检查。</p>
+<p>医生还会询问尿失禁的情况，包括量的多少、一天中发生的时间以及任何诱发因素（如咳嗽、打喷嚏或用力）。患者还会被问到他们是否能感觉到需要排尿，如果能感觉到这种感觉是正常的还是突发很紧迫。医生可能还会让患者估计漏尿量。医生还会询问患者是否有其他任何的排尿问题，如排尿时疼痛或烧灼感、频繁地需要排尿、开始排尿困难或尿流较细。</p>
+<p>有时医生可能会要求患者记录一两天的排尿习惯。这个记录称为排尿日记。患者每次排尿时，需记录尿量和时间。在尿失禁发作后，患者也可记录任何有关的活动，尤其是吃、喝、服用药物或睡眠。</p>
+<p>医生会询问此人是否有其他已知可引起尿失禁的疾病，如老年痴呆症、中风、尿路结石、脊髓或其他神经系统疾病及前列腺疾病。医生需要了解患者服用了哪些药物，因为某些药物会导致或促成失禁。妇女还会被问及分娩的次数和类型及所以并发症。所有的人都会被问及以前是否接受过盆腔和腹部手术，尤其是男性的前列腺手术。</p>
+<p>体格检查可以帮助医生缩小可能的原因范围。医生可测试腿的力量、感觉和反射以及生殖器和肛门周围的感觉，以发现可能使其难以控制尿液的神经和肌肉问题。</p>
+<p>在女性中，医生进行盆腔检查，以检测可能导致尿失禁的异常，例如阴道萎缩（绝经期变化，阴道内壁变薄、干燥、弹性降低，并可能伴随尿路变化）或盆腔肌肉无力。在男性和女性中，医生会进行直肠检查，以寻找便秘或支配直肠的神经损伤的迹象。在男性中，直肠检查时医生可以检查前列腺，因为前列腺肥大或偶然情况下前列腺癌可以导致尿失禁。患者可能会被要求在膀胱充盈的情况下进行咳嗽以检测是否存在张力性尿失禁。女性可能会被要求在盆腔检查时重复此过程，看支持某些盆腔结构（用医生的手指）是否可消除尿液漏出。</p>
+<h6 id="h04-h78">检查</h6>
+<p>在通常情况下，体格检查时的发现可以帮助医生确定病因或识别促发尿失禁的因素。然而，往往需要进行一些检查，以便医生能作出明确的诊断。常规进行的检查包括：</p>
+<ul>
+<li>
+<p>尿液分析和尿培养</p>
+</li>
+<li>
+<p>肾功能的血液检查，有时还进行其他检查</p>
+</li>
+<li>
+<p>残余尿量（使用导管或超声确定排尿后还有多少尿液残留在膀胱内）</p>
+</li>
+<li>
+<p>有时进行尿路动力学检查</p>
+</li>
+</ul>
+<p><strong>尿路动力学检查</strong> 包括膀胱测压、尿流率测试和膀胱内压描记法，当医生检查和初步检查未能发现尿失禁的原因时，会进行此项检查。</p>
+<ul>
+<li>
+<p>进行膀胱测压来确认急迫性尿失禁并确定病因是否为膀胱过度活动症。通过尿道放置膀胱导管。医生测量多少水注入膀胱后患者可感觉到急迫感或膀胱收缩。</p>
+</li>
+<li>
+<p>在男性中可测量最大尿流速以确定尿失禁是否由膀胱出口梗阻引起（通常由前列腺疾病导致）。男性患者将尿液排至一个可测量尿流速度和尿液量的特殊装置（尿流量计）中。</p>
+</li>
+<li>
+<p>如果所有其他评估均不能发现尿失禁的病因，则进行膀胱内压描记法。膀胱内压描记法是测量当膀胱被不同体积的水充盈时膀胱的压力。膀胱内压描记法往往通过肌电图完成，肌电图可以评估括约肌功能。在有专用设备的某些中心，在测量括约肌和其他膀胱压力的同时，测量膀胱收缩力。</p>
+</li>
+</ul>
+<p>尽管尿动力学检查非常重要，但结果并不是总能预测对药物的反应或表明多种病因的相对严重性。</p>
+<h5 id="h04-h79">尿失禁的治疗</h5>
+<ul>
+<li>
+<p>特定病因治疗</p>
+</li>
+<li>
+<p>有时通过药物治疗某类失禁</p>
+</li>
+<li>
+<p>减缓失禁不便的一般性措施</p>
+</li>
+</ul>
+<p>尿失禁的具体原因通常是可以治疗的。医生可能会建议一些适用于所有人的一般性措施，以减少尿失禁的不便。</p>
+<p>当<strong>病因是药物时</strong>
+，医生可能会让患者使用别的药物或改变给药方案来缓解病情（例如，利尿剂可以安排在药物生效时附近有卫生间的时间点用药）。然而，患者在停止服用一种药物或改变剂量或给药方案之前，应该与他们的医生进行沟通。</p>
+<p><strong>药物</strong>
+往往对某些类型的尿失禁有效，但这应是补充而不能取代一般措施。治疗药物包括可放松膀胱壁肌肉和增加括约肌张力的药物。放松尿道括约肌的药物可用于治疗急迫性或溢出性尿失禁男性的膀胱出口梗阻。</p>
+<h6 id="h04-h80">一般措施</h6>
+<p>无论尿失禁是那种类型和病因是什么，一些一般性的措施通常是有帮助的。</p>
+<ul>
+<li>
+<p>调整液体摄入</p>
+</li>
+<li>
+<p>膀胱训练</p>
+</li>
+<li>
+<p>盆腔肌肉锻炼</p>
+</li>
+</ul>
+<p><strong>液体摄入</strong>
+可限定在特定的时间内（例如，外出前或就寝前3〜4小时）。医生可能会建议人们避免刺激膀胱的液体（如含咖啡因的液体）。然而，人们每天应喝48〜64oz（1500-2000mL）的液体，因为浓缩的尿液会刺激膀胱。</p>
+<p><strong>膀胱训练</strong>
+是在人清醒时遵循一个固定的时间表排尿的一项技术。医生与患者建立每2〜3小时排尿的时间表，并在其他时间抑制排尿的冲动（例如，通过放松和深呼吸）。当患者变得能够更好地抑制排尿的冲动，间隔可逐渐延长。一项类似的技术被称为提醒排尿，照顾患有痴呆症或其他认知问题患者的人可以使用。通过这项技术，患者会被询问是否需要排尿，在特定的时间间隔内是否出现尿湿情况。</p>
+<p><strong>盆腔肌肉练习</strong> （Kegel
+练习）往往是有效的，尤其是对于张力性尿失禁患者。患者必须锻炼环绕在尿道及直肠周围可阻止尿液流动的正确的肌肉。可紧紧地收缩这些肌肉1至2秒，然后放松约10秒。该练习每次可重复约10次，每天共做3次。人们可逐渐增加肌肉收缩的时间，直到每次收缩可保持约10秒。由于学会控制正确的肌肉可能很难，可能需要医生提供指导或使用生物反馈或电刺激（用于盆腔肌肉练习的电子设备，其电流可刺激正确的肌肉）。</p>
+<p>除了 Kegel 锻炼外，其他盆底肌锻炼（通常由物理治疗师指导）也有助于增强盆底肌力量，从而减少尿失禁。</p>
+<p>治疗尿失禁的药物</p>
+<p>治疗尿失禁的药物</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>治疗尿失禁的药物药物</th>
+<th>如何起效</th>
+<th>注释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>对于尿道括约肌或盆腔肌肉（膀胱出口无能）无力导致的张力性尿失禁</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>度洛西汀</td>
+<td>有助于增强尿道括约肌的收缩</td>
+<td>不像其他很多药物那样经过了深入研究在美国未获批准用于此用途</td>
+</tr>
+<tr>
+<td>丙咪嗪（一种三环类抗抑郁药）</td>
+<td>有助于增强尿道括约肌的收缩并放松过度活动的膀胱（一种抗胆碱能作用*）</td>
+<td>也可用于膀胱过度活动症和急迫性尿失禁用于 6</td>
+</tr>
+<tr>
+<td>岁及以上儿童中减少夜间尿失禁（遗尿）的临时治疗</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>伪麻黄碱（一种 α-肾上腺素能受体激动剂）</td>
+<td>有助于加强尿道括约肌收缩</td>
+<td>可引起焦虑、失眠以及男性排尿无力主要用作减充血剂的非处方药</td>
+</tr>
+<tr>
+<td>对于膀胱出口梗阻导致的急迫性或溢出性尿失禁</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>α肾上腺能阻滞剂：</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Alfuzosin</li>
+<li>多沙唑嗪</li>
+<li>Prazosin</li>
+<li>Silodosin</li>
+<li>坦索罗辛</li>
+<li>特拉唑嗪</li>
+</ul>
+<p>| 有助于放松尿道括约肌 | 往往会增加尿流的速度，并有助于膀胱更彻底地排空可能会降低血压或引起疲乏
+5-α还原酶抑制剂：</p>
+<ul>
+<li>Dutasteride</li>
+<li>Finasteride</li>
+</ul>
+<p>| 有助于缩小肥大的前列腺 | 可能需要数周或数月才能生效有时降低性欲或导致勃起功能障碍
+磷酸二酯酶 5 类 (PDE5) 抑制剂：</p>
+<ul>
+<li>他达拉非</li>
+</ul>
+<p>| 医生还不确定该药物如何影响前列腺增生| 每日低剂量服用（还用于治疗勃起功能障碍）
+对于有急迫性或张力性尿失禁的膀胱过度活动症
+Darifenacin| 增强膀胱的充盈能力并降低膀胱壁肌肉痉挛（抗胆碱能作用†)| —
+Dicyclomine| 放松不随意肌 增强膀胱的充盈能力并降低膀胱壁肌肉痉挛（抗胆碱能作用<em>)| 不像其他很多药物那样经过了深入研究
+非索罗定| 增强膀胱的充盈能力并降低膀胱壁肌肉痉挛（抗胆碱能作用†)| 不像其他很多药物那样经过了深入研究
+Hyoscyamine| 增强膀胱的充盈能力并降低膀胱壁肌肉痉挛（抗胆碱能作用</em>)| 不像其他很多药物那样经过了深入研究
+丙咪嗪（一种三环类抗抑郁药）| 有助于加强尿道括约肌收缩增强膀胱的充盈能力并降低膀胱壁肌肉痉挛（抗胆碱能作用<em>)| 对夜间尿失禁尤其有效
+米拉贝隆（一种 β－肾上腺素能受体激动剂）| 放松膀胱壁 | 可能会升高血压
+肉毒杆菌毒素 A（一种肉毒杆菌毒素）| 阻断引起膀胱不自主收缩的膀胱肌肉内的神经活动 | 通过插入膀胱内的膀胱镜注射到膀胱壁内用于治疗由神经系统疾病（如多发性硬化）引起的膀胱过度活动症成人的尿失禁，或当其他药物无效或有太多副作用时
+奥昔布宁| 有很多作用，例如放松不随意肌和抗胆碱能作用</em>，可增强膀胱的充盈能力并降低膀胱壁肌肉痉挛| 可能是最有效的药物 可用的有片剂、皮肤贴剂、凝胶剂
+Solifenacin| 增强膀胱的充盈能力并降低膀胱壁肌肉痉挛（抗胆碱能作用†)| —
+托特罗定| 增强膀胱的充盈能力并降低膀胱壁肌肉痉挛（抗胆碱能作用†)| —
+Trospium| 增强膀胱的充盈能力并降低膀胱壁肌肉痉挛（抗胆碱能作用*)| —
+维贝格龙（一种 β－肾上腺素能受体激动剂）| 放松膀胱壁| 对血压无明显影响
+对于有溢出性尿失禁的膀胱壁肌肉无力
+乌拉胆碱| 有助于膀胱壁肌肉收缩 | 通常无效可引起潮红、腹部绞痛及心率加快
+* 抗胆碱能作用（如口干、便秘，有时出现视力模糊或意识模糊）可能会令人烦恼，特别是在老年人中。
+† 这些药物具有针对泌尿系统的抗胆碱能作用，所以与其他抗胆碱能作用药物相比，往往其他抗胆碱能副作用较少。</p>
+<ul>
+<li>抗胆碱能作用（如口干、便秘，有时出现视力模糊或意识模糊）可能会令人烦恼，特别是在老年人中。
+† 这些药物具有针对泌尿系统的抗胆碱能作用，所以与其他抗胆碱能作用药物相比，往往其他抗胆碱能副作用较少。</li>
+</ul>
+<h6 id="h04-h81">急迫性尿失禁</h6>
+<p>目标是放松膀胱壁肌肉。首先尝试膀胱训练、Kegel
+练习以及放松技巧。也可尝试生物反馈。有尿急的人士可尝试放松、站立、坐下或紧张骨盆肌肉。最常用的药物是奥昔布宁和托特罗定。奥昔布宁皮肤贴剂每周用2次，药物可直接膀胱内给药。米拉贝隆、vibegron、非索罗定、索利那新、达非那新和曲司氯铵是其他可选药物。</p>
+<p>对于急迫性尿失禁，如果其他治疗无效，可进一步可以尝试其它治疗，如使用一个类似于心脏起搏器的设备，给骶神经温和的电刺激（当原因是脊髓或大脑疾病时），还有手术（很少见）。</p>
+<h6 id="h04-h82">张力性尿失禁</h6>
+<p>治疗始于膀胱训练和 Kegel
+练习。避免可导致尿液流失的身体压力（如举重），减肥有助于控制失禁。伪麻黄碱可用于膀胱开口不全的女性。丙咪嗪可用于张力性与急迫性尿失禁兼具者，也可单独使用。Duloxetine
+也可用于张力性失禁。若张力性失禁是因萎缩性尿道炎或阴道炎导致的，则雌激素软膏通常有效。对于张力性尿失禁的患者，频繁排尿避免膀胱充盈以及盆腔肌肉（Kegel）训练常常很有效。</p>
+<p>对于无法用药物和行为措施缓解的张力性失禁，手术或子宫托等设备可能有帮助。阴道吊带手术建立了支持性的吊带，有助于防止咳嗽、喷嚏或大笑时尿道开放。最常见的是吊带是由合成性的网丝做成的。网丝植入物是有效的，但也有少数人接受网丝植入物会产生了严重的并发症。另外，医生可以使用腹壁或腿的组织制作一个吊带。女性可尝试使用的装置包括尿道口套、子宫托和其他阴道内和尿道内装置。在男性张力性尿失禁患者中，可以在尿道周围置入网丝吊带或人造尿道括约肌，防止尿液漏出。</p>
+<h6 id="h04-h83">溢出性尿失禁</h6>
+<p>治疗取决于病因是否为膀胱出口梗阻，膀胱壁肌肉无力，或两者兼而有之。对于由膀胱出口梗阻引起的溢出性尿失禁，特异性的治疗可能有助于缓解梗阻（如手术或药物治疗前列腺疾病，手术治疗膀胱膨出、以及扩张或支架置入术治疗尿道狭窄）。</p>
+<p>对于由膀胱壁肌肉无力造成的溢出性尿失禁，治疗方法可包括通过间歇性插入膀胱导管，减少膀胱中尿液的量；在极少数情况下，插入膀胱的导管可长期留置。治疗的目的是缩小膀胱的体积，让膀胱壁恢复一些能力，以防止尿液外溢。其他有助于排尿后排空膀胱的方法包括：排尿结束后再次尝试排尿（称为二次排尿）、在排尿结束时用力，和/或在排尿结束时按压下腹部。可偶尔使用电刺激以帮助更加完全地排空膀胱。</p>
+<h5 id="h04-h84">老年人须知：尿失禁</h5>
+<p>虽然尿失禁在中老年人中比较常见，但并不是衰老的正常表现。</p>
+<p>随着衰老，膀胱容量下降，延迟排尿的能力下降，更为频繁的发生膀胱不自主收缩，并且膀胱收缩无力。因此，排尿推迟变得更加困难且往往不能完全排尽尿液。骨盆的肌肉、韧带和结缔组织变得无力，导致尿失禁。在绝经后的妇女中，雌激素
+水平下降可导致萎缩性尿道炎和萎缩性阴道炎，并可降低尿道括约肌的力量。在男性中，前列腺增生可部分阻塞尿道，并可导致膀胱排空不完全及膀胱肌肉紧张。这些改变可发生在许多正常的老年人中，并可促进尿失禁，但不会导致其发生。</p>
+<p>尿失禁可严重地降低生活质量，造成尴尬、孤单和抑郁。尿失禁往往是老年人需要长期护理服务的一个原因。尿液刺激皮肤，会导致卧床者或坐轮椅者褥疮形成。急迫性尿失禁的老年人由于急于上厕所，跌倒和骨折的风险增加。</p>
+<p>治疗多种尿失禁最有效的药物均有抗胆碱能作用（请参阅工具栏抗胆碱能：这是什么意思？）。这些作用在老年人中可能特别棘手，如便秘、口干、视力模糊，有时甚至出现意识模糊。</p>
+<h5 id="h04-h85">关键点</h5>
+<ul>
+<li>
+<p>尿失禁很常见，可以显著降低人们的生活质量，所以应该由医生进行评估。</p>
+</li>
+<li>
+<p>虽然尿失禁在老年人更常见，但它不是衰老的正常结果。</p>
+</li>
+<li>
+<p>有些病因是可逆的，即使是长期性的尿失禁。</p>
+</li>
+</ul>
+<h5 id="h04-h86">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>国家尿控协会</p>
+</li>
+<li>
+<p>泌尿学护理基金会</p>
+</li>
+</ol>
+<h4 id="h04-h87">神经源性膀胱</h4>
+<p>小知识</p>
+<p>神经源性膀胱是由于神经疾病，如卒中、脊髓损伤或肿瘤而导致的膀胱控制能力不足的疾病。</p>
+<ul>
+<li>
+<p>无法控制排尿（尿失禁）是主要症状。</p>
+</li>
+<li>
+<p>可进行膀胱导管、影像和测量尿流检查。</p>
+</li>
+<li>
+<p>治疗的目的是定期排空膀胱（例如通过间歇性导尿）。</p>
+</li>
+</ul>
+<p>泌尿道</p>
+<p>控制排尿需要机体很多的肌肉和神经协同工作。</p>
+<p>神经源性膀胱可能是：</p>
+<ul>
+<li>
+<p><strong>松弛性：</strong> 松弛的膀胱不能收缩，膀胱会充盈直至其溢出。然后尿液会流出。</p>
+</li>
+<li>
+<p><strong>痉挛性：</strong> 即使膀胱内只有很少尿液或无尿，患者也会有膀胱的不自主收缩并感觉到需要排尿。膀胱收缩与关闭膀胱开口肌肉（尿道括约肌）之间的协调不佳引起。</p>
+</li>
+<li>
+<p><strong>混合型：</strong> 有些患者同时有弛缓性和痉挛性膀胱两种元素。</p>
+</li>
+</ul>
+<p>任何损害或干扰控制膀胱或膀胱出口神经的疾病都可引起神经源性膀胱。</p>
+<p><strong>常见病因</strong> 包括卒中、脊髓损伤或外伤、肌萎缩性脊髓侧索硬化症 (ALS)、帕金森病、多发性硬化、糖尿病性神经病变和盆腔手术引起的神经损伤。</p>
+<h5 id="h04-h88">神经源性膀胱的症状</h5>
+<p>主要症状是尿失禁。患者会频繁地流出少量的尿液。男性往往有勃起功能障碍。女性可能难以达到性高潮。一些痉挛性神经源性膀胱患者也需要频繁地排尿，往往很迫切，并需在夜间起床去排尿。痉挛性神经源性膀胱患者可能有其他神经的损害，可导致无力、肌肉痉挛和/或腿感觉丧失。</p>
+<p>神经源性膀胱患者有患尿路感染和尿路结石的风险。尿液在膀胱中滞留可导致尿液逆行至肾脏，因此患者还有肾盂积水的风险（请参阅图）。</p>
+<h5 id="h04-h89">神经源性膀胱的诊断</h5>
+<ul>
+<li>
+<p>测量排尿后膀胱中的残余尿量</p>
+</li>
+<li>
+<p>尿路超声检查</p>
+</li>
+<li>
+<p>有时要进行更详细的研究（如膀胱造影）</p>
+</li>
+</ul>
+<p>医生可能会怀疑有神经病变且有尿失禁的患者患有神经源性膀胱。通常，医生会在患者排尿后将导管插入膀胱内或使用超声检查来测量残留在膀胱内的尿液量（残余尿量）。也会对整个尿路进行超声检查以确定是否有异常情况，还会进行一些血液检测来评估肾功能（参阅尿路的影像学检查）。</p>
+<p>是否需要进一步的检查需要根据患者的状况来决定。可能需要进行更详细的尿路检查（例如膀胱造影、膀胱镜检查和膀胱内压描记法）以检查膀胱功能或帮助确定神经源性膀胱的病程和原因。</p>
+<h5 id="h04-h90">神经源性膀胱的治疗</h5>
+<ul>
+<li>
+<p>导管插入（长期间歇性导尿）</p>
+</li>
+<li>
+<p>维持液体摄入</p>
+</li>
+<li>
+<p>手术（很少）</p>
+</li>
+</ul>
+<p>及时治疗可以有助于防止永久性功能障碍和肾脏损害。导管插入术或触发排尿的技术有助于防止尿液在膀胱滞留过长时间。例如，有些痉挛性膀胱患者可以通过按压其下腹部或刮擦其大腿而引发排尿。尿液在膀胱中停留时间太长，会有尿路感染的风险。周期性地将导管插入膀胱内通常比长期留置导管更安全。</p>
+<p>鼓励患者饮用足够的液体并限制饮食中的钙，以防止产生结石。医生还会定期监测肾功能。</p>
+<p>有时用于治疗急迫性尿失禁的药物有帮助（参见表）。可以尝试骶神经刺激。在极少的情况下，患者需要手术来建立另一种排尿方式。</p>
+<h5 id="h04-h91">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>泌尿学护理基金会</li>
+</ol>
+<h4 id="h04-h92">尿潴留</h4>
+<p>小知识</p>
+<p>尿潴留是无法排尿或膀胱排空不全。</p>
+<ul>
+<li>
+<p>有膀胱排空不全的人可能有尿频或尿失禁。</p>
+</li>
+<li>
+<p>如果患者可以排尿，医生可测量排尿后膀胱内残余的尿液量。</p>
+</li>
+<li>
+<p>医生可用导管将膀胱内的尿液去除，然后治疗病因。</p>
+</li>
+</ul>
+<p>（也请参阅控制排尿。）</p>
+<p>泌尿道</p>
+<p>由于膀胱肌肉收缩受损、膀胱的开口被阻塞（膀胱出口梗阻）或者关闭膀胱开口的肌肉（尿道括约肌）收缩松弛不协调，人们可能发生尿潴留。因前列腺增大（如良性前列腺增生）可使将尿液排出体外的通道（尿道）变窄，尿潴留在男性中更为常见。</p>
+<p>药物，尤其是那些具有抗胆碱能作用的药物（如抗组胺剂和一些抗抑郁药），可引起男性和女性的尿潴留。其他原因，包括粪便的硬块充盈直肠并压迫尿道（粪便嵌塞），及患有糖尿病、多发性硬化、帕金森病或先前骨盆手术损伤膀胱神经患者的神经源性膀胱疾病。</p>
+<h5 id="h04-h93">尿潴留的症状</h5>
+<p>有时人们完全不能排尿。在这种情况下，由于充满尿液，膀胱强直会非常痛苦并会持续几个小时，下腹部会膨胀。</p>
+<p>更常见的是，人们能够排出一些尿液，但不能完全排空自己的膀胱。在这种情况下，膀胱会缓缓拉伸而不会引起疼痛。然而，人们可能有开始排尿困难、尿流较弱或者可感觉到膀胱未完全排空。由于膀胱保持相对充盈，人们有时会出现尿液漏出（溢出性尿失禁）、夜间排尿（夜尿）或尿频。因为尿潴留可能滋生细菌，人们可能会出现尿路感染。</p>
+<h5 id="h04-h94">尿潴留的诊断</h5>
+<ul>
+<li>测量排尿后膀胱中的残余尿量</li>
+</ul>
+<p>如果一个人无法排出任何尿液，可以确诊。</p>
+<p>在其他情况下，医生可以在一个人尽力排尿之后查看还有多少尿液留在膀胱内。在患者排尿后，医生或立即将一个导管插入膀胱看有多少尿液排出，或立即做膀胱超声检查，测量残留的尿液量。排尿后残留下的尿液量称为残余尿量。如果此量超过约半杯或
+100 毫升（老年人可能略多），则诊断为尿潴留。</p>
+<p>医生会进行体格检查，通常包括直肠检查。在男性，直肠指诊可明确男性前列腺是否增大。直肠指检有助于确定男性和女性是否有粪便嵌塞。医生可能会采取尿液样本，检查是否存在感染。可能需要进行血液检测和影像学检查以确定尿潴留的病因。</p>
+<h5 id="h04-h95">尿潴留的治疗</h5>
+<ul>
+<li>
+<p>插管</p>
+</li>
+<li>
+<p>病因治疗</p>
+</li>
+<li>
+<p>手术（偶有）</p>
+</li>
+</ul>
+<p>如果患者完全不能排尿，医生可立即将一个薄橡胶管（导尿管）插入膀胱内，排出潴留的尿液获得缓解。</p>
+<p>对尿潴留的病因要进行治疗。只要有可能，引起尿潴留的药物需停止使用。前列腺增大的男性可能需要前列腺手术或使用药物来缩小前列腺（例如非那雄胺或度他雄胺），或使用可放松膀胱颈肌肉的药物（例如特拉唑嗪或坦索罗辛）。有干扰膀胱收缩或功能的神经问题的患者可能需要定期使用导管，或永久放置导管。骶神经刺激可能对药物治疗无效、膀胱和尿道健康且无梗阻性尿潴留的患者有所帮助。偶尔需要手术将尿液排出膀胱，排出尿道及排出体外。</p>
+<h5 id="h04-h96">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>泌尿学护理基金会</li>
+</ol>
+<h3 id="h04-h97">尿路梗阻</h3>
+<h4 id="h04-h98">尿路梗阻</h4>
+<p>小知识</p>
+<p>尿路梗阻是指阻止尿液通过其正常通道（尿路，包括肾脏、输尿管、膀胱和尿道）之流动的阻塞。</p>
+<ul>
+<li>
+<p>阻塞可以是全部或部分的，</p>
+</li>
+<li>
+<p>并可引发肾脏损伤、肾结石以及感染。</p>
+</li>
+<li>
+<p>其症状可包括腹侧疼痛、尿流变小或变大以及夜尿。</p>
+</li>
+<li>
+<p>若阻塞为突发的全尿路阻塞，则症状更为常见。</p>
+</li>
+<li>
+<p>检测方法包括插入导尿管、向尿道中插入观察管以及成像检测。</p>
+</li>
+<li>
+<p>治疗可包括疏通阻塞通路的措施以及对阻塞病因的治疗。</p>
+</li>
+</ul>
+<p>尿路任何部位（从产生尿液的肾脏到尿液离开体内的尿道）的阻塞（梗阻）均可导致尿路内的压力上升，并减缓尿液的流动。尿路梗阻可以突然发生，或在数天、数周或甚至数月内缓慢发展。梗阻可以完全或部分阻塞尿路。有时候只有一侧肾脏受到影响，但梗阻也可影响双肾。</p>
+<p>儿童的梗阻主要是因为影响尿路的出生缺陷导致。就成年人来说，男性（尤其是 60
+岁以上的男性）更容易出现梗阻，原因是随着男性的衰老，前列腺更容易增生（一种称为良性前列腺增生的疾病）并阻塞尿流。</p>
+<p>肾盂积水 膨胀的肾脏</p>
+<p>出现肾盂积水的肾脏会因尿液受阻而膨胀（肿胀）。尿液从梗阻部位开始向后积聚并留在肾小管以及中央集尿区域（肾盂）中。</p>
+<p>正常情况下，尿液以很低的压力从肾脏中流出。如果流动受阻，尿液从梗阻部位开始向后积聚，最终到达肾小管和中央集尿区域（肾盂），造成肾脏肿大（膨胀）并压迫肾内结构。此类肾脏膨胀被称作肾盂积水。梗阻导致肾内压力升高，最终可损害肾脏，致使肾功能丧失。</p>
+<p>当尿液流出受阻时，石头（结石）更易于形成。若因为进入尿路的细菌未被冲洗出去而导致尿液受阻，则可能会发生感染。如果双侧肾脏梗阻，会导致肾衰竭。</p>
+<p>肾盂和输尿管的长期扩张还可以抑制正常情况下推动尿液从肾脏沿着输尿管流至膀胱的节律性肌肉收缩（蠕动）。瘢痕组织可能取代输尿管壁的正常肌肉组织，导致永久性损害。</p>
+<p>部分和全部梗阻可导致类似的问题，但对于多数问题而言（尤其是肾脏损害），全部梗阻时更严重。</p>
+<h5 id="h04-h99">尿路梗阻的病因</h5>
+<p>阻塞可以是部分或全部的，影响一侧或双侧肾脏，以及发展迅速（急性）或缓慢（慢性）。总体上看，最常见的产生原因是</p>
+<ul>
+<li>
+<p>儿童：结构异常——例如出生缺陷，如尿道后部内侧瓣膜（称为后尿道瓣膜，仅见于男孩——请参阅尿道缺陷）以及导致输尿管或尿道狭窄或阻塞的其他梗阻</p>
+</li>
+<li>
+<p>青年成人：肾结石或输尿管结石或尿路其他部位结石</p>
+</li>
+<li>
+<p>老年成人：良性前列腺增生 (BPH)、尿道狭窄或前列腺癌、肿瘤与结石</p>
+</li>
+</ul>
+<p>由于 BPH 常见于老年男性，因此梗阻在男性中更常见。梗阻的其他常见原因包括在尿路接受放疗、手术或某些程序后出现的尿道或输尿管狭窄（瘢痕组织导致的狭窄）。</p>
+<p>尿路梗阻还有多种其他的可能原因，包括：</p>
+<ul>
+<li>
+<p>输尿管息肉</p>
+</li>
+<li>
+<p>输尿管血栓</p>
+</li>
+<li>
+<p>输尿管内部或附近的肿瘤</p>
+</li>
+<li>
+<p>输尿管或膀胱的肌肉或神经疾病（如因具有抗胆碱能作用的药物导致的疾病 [参见侧栏]、出生缺陷或脊髓损伤）</p>
+</li>
+<li>
+<p>手术、放射治疗或药物（尤其是美西麦角）引起的输尿管内或周围纤维组织的形成（疤痕）</p>
+</li>
+<li>
+<p>输尿管下段凸入膀胱（输尿管疝）</p>
+</li>
+<li>
+<p>膀胱、子宫颈、子宫、前列腺或其他盆腔器官的恶性肿瘤</p>
+</li>
+<li>
+<p>直肠中有大量的大便阻塞（直肠便秘）</p>
+</li>
+</ul>
+<p>双侧肾盂积水可见于怀孕期间，由扩大的子宫压迫输尿管所致。怀孕时激素水平的变化也通过减弱正常情况下推动尿液流入输尿管的肌肉收缩力而加重病情。这种情况通常称为孕期肾盂积水，一般会随着妊娠的结束而结束，尽管肾盂和输尿管仍存在一定程度的后向性扩张（肿胀）。</p>
+<h5 id="h04-h100">尿路梗阻的症状</h5>
+<p>症状取决于梗阻的原因、部位及发病时间。梗阻迅速发作并扩张膀胱、输尿管和/或肾脏，通常会导致疼痛。若肾脏膨胀，会导致肾绞痛。肾绞痛是发生于肋骨和受影响侧髋部之间的难以忍受的疼痛，每隔几分钟便会发作一次。疼痛可能波及到睾丸或阴道。患者会有恶心与呕吐。</p>
+<p>单侧输尿管梗阻并不出现尿量减少。但是，如果梗阻影响双侧输尿管或影响尿道，排尿可完全受阻或减少。尿道或膀胱出口的梗阻可引起膀胱疼痛、压力升高以及尿潴留。</p>
+<p>缓慢发生的肾盂积水（慢性肾盂积水）患者，通常没有症状或出现受累侧腹部钝痛不适。有时，肾结石可暂时阻塞输尿管，导致间歇性疼痛。</p>
+<p>肾盂积水可引发一定的肠道症状，如恶心、呕吐和腹痛。这些症状也可见于因肾盂输尿管连接处先天狭窄而造成肾盂积水的儿童（肾盂输尿管连接处梗阻）。</p>
+<p>尿路感染 (UTI) 患者可出现脓尿或血尿、发热、膀胱或肾区不适。</p>
+<h5 id="h04-h101">尿路梗阻的诊断</h5>
+<ul>
+<li>
+<p>膀胱插管</p>
+</li>
+<li>
+<p>影像</p>
+</li>
+</ul>
+<p>早期诊断非常重要，因为大部分梗阻可以解除，延迟治疗会造成不可逆的肾脏损伤。医生可根据患者的症状（如肾绞痛、膀胱膨胀的症状或尿量减少）来推断梗阻。有时可在侧腹部触及扩大的肾脏，尤其当婴儿、儿童或较瘦成人的肾脏极度扩大时。有时，可以在下腹部耻骨上区域触及胀大的膀胱。</p>
+<p>需进行检查来做出诊断。</p>
+<h6 id="h04-h102">膀胱插管</h6>
+<p>对于具有可表明膀胱胀大之症状（如盆腔压力或膨胀）的患者，膀胱插管（通过尿道插入一个中空的软管）常作为首选诊断检查方法。如果导管从膀胱引流了大量尿液，则可能是膀胱出口或尿道梗阻。许多医生在导尿前会用超声明确膀胱是否充满了尿液。</p>
+<h6 id="h04-h103">影像学检查</h6>
+<p>如怀疑存在梗阻或其部位不明，可进行成像检查来明确是否发生了肾盂积水或其他部位的梗阻。例如，超声检查在大多数患者（尤其是儿童和妊娠妇女）中非常有效，因为它相当准确而且患者可免于辐射暴露。然而，超声检查在其定位阻塞部位的能力方面并不总是准确。</p>
+<p>也可以进行计算机断层扫描 (CT)。它快速、准确性高，尤其在识别结石方面。根据怀疑的梗阻潜在原因，CT
+可以在使用或不使用造影剂的情况下进行。相比之下，不透射线剂（染料）通过静脉给药，有助于勾画尿路内和附近的组织和结构。诊断肾结石首选非增强 CT，但增强 CT
+可能对评估其他梗阻原因有价值，如癌症引起的梗阻。</p>
+<p>磁共振成像 (MRI) 虽然不如超声检查或 CT 准确，尤其对于肾结石的检测，但可用于需要让患者避免接受辐射以及梗阻部位无法通过超声检查看到的情形。</p>
+<p>其他成像检查，例如排泄性膀胱尿道造影
+(VCUG)，可用于确定梗阻部位，且最常用于发生膀胱或尿道梗阻的儿童。该成像检查可确定这些结构内的梗阻（例如因出生缺陷导致的梗阻）。此外，如果尿液从膀胱回流到输尿管（称为膀胱输尿管返流），也可查明。在
+VCUG 中，当向膀胱中插入导管后，医生会通过导管注入不透射线的造影剂，然后进行 X 线检查。</p>
+<h6 id="h04-h104">内镜检查</h6>
+<p>通过特殊的硬质或可弯曲内镜（膀胱镜）进行的内镜检查可用于检查尿道、前列腺和膀胱。更长的硬质或可弯曲内镜（输尿管镜）可通过输尿管或肾脏以确定梗阻部位。有时候也可使用膀胱镜或输尿管镜（或一同使用）来摘除导致梗阻的物体。</p>
+<h6 id="h04-h105">血液和尿液检测</h6>
+<p>进行血液和尿液检查。血液检查结果通常正常（尤其是部分或急性梗阻时），但如果梗阻完全阻塞双肾超过几个小时，则检查结果可能会显示血液尿素氮
+(BUN)、肌酐或两者均升高。尿液分析结果（尿液分析）也多无异常，当结石或癌肿引起梗阻或梗阻伴发感染时，尿中可出现白细胞和红细胞。</p>
+<h5 id="h04-h106">尿路梗阻的治疗</h5>
+<ul>
+<li>梗阻的缓解</li>
+</ul>
+<p>治疗通常针对引起梗阻的病因。例如，如果尿道梗阻由良性肥大或癌变的前列腺引起，治疗包括药物（如前列腺癌的激素治疗）、外科手术或尿道扩张术。其他治疗，如碎石术或内镜下手术，可用于清除阻塞输尿管或肾脏尿流的结石。</p>
+<p>如果引起梗阻的病因无法尽快解除，尤其是当合并感染、急性肾衰竭或剧烈疼痛时，可进行尿路引流术。对于因无法轻易缓解的梗阻引起的急性肾盂积水，可通过经后背肾脏插入软管（肾造瘘管）或用塑料软管连接肾脏和膀胱（输尿管支架）引流梗阻部位以上尿路积聚的尿液。肾造瘘或输尿管支架术的并发症有导管位移、感染和不适。如果必须迅速缓解的梗阻部位在尿道，医生会向膀胱中插入一根塑胶软导管来引流尿液。</p>
+<p>导致慢性肾盂积水的梗阻通常无需紧急处置。尿路梗阻的并发症，如尿路感染和急性肾衰竭，一旦出现，应及时治疗。</p>
+<h5 id="h04-h107">尿路梗阻的预后</h5>
+<p>阻塞一般可以缓解，但若缓解的时间太长，则会对肾脏造成永久性损害。除非双侧尿路梗阻且持续至少数周，否则不易引起永久性肾损害。预后还取决于梗阻的病因。例如与肾结石相比，未治疗的感染更有可能导致肾损害。</p>
+<h3 id="h04-h108">尿路结石</h3>
+<h4 id="h04-h109">尿路结石</h4>
+<h5 id="h04-h110">（肾结石；尿石；尿石病）</h5>
+<p>小知识</p>
+<p>结石形成于尿路（肾脏、输尿管和膀胱），并可能导致疼痛、出血、感染或尿流阻塞。</p>
+<ul>
+<li>
+<p>微小的结石不会引起症状，但较大的结石可导致在肋骨与背部髋骨之间出现剧痛。</p>
+</li>
+<li>
+<p>通常，会进行影像学检查（例如计算机断层 (CT) 扫描）和尿液分析来诊断结石。</p>
+</li>
+<li>
+<p>有时，改变饮食可防止结石形成。</p>
+</li>
+<li>
+<p>未自行排出的结石用碎石术（使用冲击波粉碎结石）或内镜技术（使用专用工具观察和操作内脏器官，无需开大的切口也无需手术）取出。</p>
+</li>
+</ul>
+<p>尿路结石形成于肾脏，并可进入尿管或膀胱。根据结石所在的部位，尿路结石可分为肾结石、输尿管结石或膀胱结石。结石形成的过程被称为尿石病或肾石病。</p>
+<p>泌尿道</p>
+<p>每年，美国约有 1% 至 2% 的成年人诊断为尿路结石，并且 1,000 名确诊者中就有 1
+人需要住院。结石更常见于中老年人。结石尺寸不一，小型结石肉眼难以看见，而较大的结石直径可达 1 英寸（2.5
+厘米）或更长。较大的结石即所谓的鹿角形结石（因为它有许多类似鹿角的突起），可充满几乎整个肾盂（肾脏的中央集尿区域）和肾盏（将尿液引流到肾盂的管道）。</p>
+<p>肾脏的内部结构</p>
+<p>鹿角形结石</p>
+<p>这张照片显示肾脏内的结石。在下部中心，鹿角形结石充满整个肾盂（肾脏的中央集合腔室）。右侧是较小的结石。</p>
+<p>DR. E. WALKER/科学照片库</p>
+<p>当细菌存在于梗阻部位以上的尿路中时，容易引发尿路感染。若结石长时间阻塞尿路，尿液就会返流到肾脏内的小管中，使局部压力升高，造成肾脏肿胀（肾盂积水），最终导致肾损伤。</p>
+<p>输尿管中的肾结石</p>
+<p>3D 模型</p>
+<h5 id="h04-h111">结石的类型</h5>
+<p>结石由尿液中形成晶体的矿物质组成。有时晶体会生长为结石。约85%的结石由钙组成，其余15%由尿酸、胱氨酸和磷酸镁铵结石等物质组成。鸟粪石（镁、铵和磷酸盐的混合物）也称为感染性结石，这是因为它们仅在感染的尿液中形成。</p>
+<h5 id="h04-h112">尿路结石的病因</h5>
+<p>结石可能是因为尿液中可形成结石的盐分过于饱和，或尿液缺乏防止结石形成的正常抑制剂而导致。枸橼酸盐可抑制结石形成，因为正常情况下，它可以与参与结石形成的钙相结合。</p>
+<p>结石在患有某些疾病（如甲状旁腺功能亢进、脱水和肾小管酸中毒）、痛风和 2 型糖尿病的患者中更常见。饮食中含有大量动物源蛋白质或维生素 C
+的人以及饮水或钙摄入不足的人也会出现尿路结石。有结石形成家族史的人更容易形成钙结石，而且通常患有尿路结石。接受过减肥手术（减重手术）的人，其结石形成的风险更高。</p>
+<p>药物（包括茚地那韦）以及饮食中的物质（如三聚氰胺）也可引起结石，不过很少见。</p>
+<h5 id="h04-h113">尿路结石的症状</h5>
+<p>结石，尤其是微小结石，可无任何症状。膀胱结石可引起下腹疼痛。造成输尿管、肾盂或其他任何肾脏引流区域梗阻的结石都可引起背痛或肾绞痛。肾绞痛的特点为剧烈的、间歇性疼痛，通常位于一侧肋骨和髋骨之间部位，并遍及腹部以及常放射至会阴。疼痛像波浪一样阵阵袭来，逐渐增强达到顶峰，随后消退，周期为20-60min。疼痛可放散到腹股沟或睾丸或外阴。</p>
+<p>其他症状包括恶心和呕吐、烦躁不安和出汗。尿液中可能有血液、结石或结石碎片。患者可以有尿频、尿急，特别是当结石向下进入输尿管时。有时可发生寒战、发烧、排尿有灼烧感或痛感、尿液混浊有异味以及腹部肿胀。</p>
+<h5 id="h04-h114">尿路结石的诊断</h5>
+<ul>
+<li>
+<p>症状</p>
+</li>
+<li>
+<p>CT 扫描</p>
+</li>
+</ul>
+<p>肾绞痛常提示尿路结石。有时当患者有不明原因的腰背部和腹股沟压痛或会阴区疼痛时，医生也会怀疑尿路结石。发现尿液带血可支持诊断，不过并非所有结石都会导致尿液带血。有时症状和体检结果非常明显，无需再做检查，尤其是见于以前有过尿路结石的患者。但是，医生需要区分结石与其他可能引起严重腹痛的原因，包括</p>
+<ul>
+<li>
+<p>腹膜炎，这可能是由于阑尾炎、宫外孕或盆腔炎引起</p>
+</li>
+<li>
+<p>急性胆囊疾病（急性胆囊炎）</p>
+</li>
+<li>
+<p>肠梗阻</p>
+</li>
+<li>
+<p>胰腺炎</p>
+</li>
+<li>
+<p>主动脉夹层动脉瘤</p>
+</li>
+</ul>
+<p><strong>CT</strong>
+扫描通常是最好的诊断方法。CT可明确结石的位置及其阻塞尿路的程度。CT还可以发现许多引起类似结石疼痛的其他疾病。CT的缺点是患者需暴露于射线。但如果 CT
+确诊了包括另一种严重疾病等可能的病因，如主动脉瘤或阑尾炎，则这种风险就可以接受了。新式 CT 设备和方法能够限制辐射暴露。</p>
+<p><strong>超声</strong> 可作为 CT 的替代，且不会令患者暴露于辐射中。但是与 CT
+相比，超声更容易漏诊小结石（尤其是输尿管结石）、尿路梗阻的准确部位及可能引发症状的其他严重疾病。</p>
+<p>您知道吗……</p>
+<ul>
+<li>肾结石复发的患者应考虑限制接受 CT 扫描的次数，以防止辐射暴露过量。</li>
+</ul>
+<p>腹部 <strong>X 光</strong> 的辐射量比 CT 少，但在诊断结石方面准确度较低，且只能显示钙质结石。若医生怀疑患者有钙质结石，可采用 X
+光来确定结石是否存在，或查看结石在输尿管中的位置。</p>
+<p><strong>排泄性尿路造影</strong> （以前称为静脉尿路造影或静脉肾盂造影）是在静脉注射一种在 X 射线上可见的染料（“造影剂”）后进行的一系列 X
+线检查。该检查可检测结石并准确确定结石阻塞尿路的程度，但是其不仅耗时，还有接触造影剂的风险（如过敏反应或肾衰竭加重）。若可用 CT
+或超声检查，则很少使用排泄性尿路造影诊断结石。</p>
+<p>经常进行<strong>尿液分析</strong> 。无论是否出现症状，尿液分析均可提示血尿或脓尿。</p>
+<h6 id="h04-h115">确定结石的类型</h6>
+<p>一旦诊断出结石，医生通常会进行测试以确定结石的类型。患者应回收自行排出的结石，这可以通过用纸或网状过滤器滤过全部尿液而实现。可以分析发现的任何结石。根据结石的类型，可能需要进行尿检和血检来测量可能令结石形成风险上升的钙、尿酸、激素以及其他物质的水平。</p>
+<h5 id="h04-h116">尿路结石的治疗</h5>
+<ul>
+<li>
+<p>按需要给予非甾体类抗炎药 (NSAID) 或阿片类药物来缓解疼痛</p>
+</li>
+<li>
+<p>有时需要摘除结石</p>
+</li>
+</ul>
+<p>不引起症状、尿路梗阻或感染的小结石通常无需治疗，且通常可自行排出体外。较大的结石（超过 5 毫米）以及靠近肾脏的结石不太可能自行排出。</p>
+<h6 id="h04-h117">疼痛缓解</h6>
+<p>可以使用 NSAID 缓解肾绞痛。如果疼痛严重，有时需要使用阿片类药物等更强效的止痛药。</p>
+<h6 id="h04-h118">排石策略</h6>
+<p>建议饮用大量液体或静脉注射大量液体来帮助结石排出，但尚不清楚该方法是否有用。α 肾上腺能阻滞剂（如坦索罗辛）可帮助排出结石。结石排出后，无需立即治疗。</p>
+<h6 id="h04-h119">结石旁路程序</h6>
+<p>有时若阻塞严重，医生可在输尿管中插入一根临时管（支架）来绕过阻塞的结石。医生向膀胱中插入一种可伸缩的观察仪器（膀胱镜，内镜的一种），并通过膀胱镜推动支架至输尿管开口。随后，支架被推动绕过阻塞的结石。支架保持原位，直至结石可被摘除（如通过手术）为止。</p>
+<p>或者医生可从背部向肾脏的集尿区域插入排尿管（肾盂引流管），从而引流阻塞。</p>
+<h6 id="h04-h120">结石的摘除</h6>
+<p>医生通常使用<strong>冲击波碎石术</strong> 来粉碎肾盂或输尿管最上端内直径为 ½ 英寸（1
+厘米）或以下的结石。在该程序中，声波发生器向身体发射冲击波，以粉碎结石。结石碎片随后通过尿液排出。</p>
+<p>输尿管下段需要摘除的小结石可用<strong>输尿管镜</strong>
+（一种小型可视管，内镜的一种）插入尿道，通过膀胱，然后上行进入输尿管移除。有时，输尿管镜也可以和一个装置联合使用将结石打成小碎片，用输尿管镜将其移除或从尿液排出（体内碎石术）。最常用的装置是激光。该程序使用激光粉碎结石。</p>
+<p><strong>经皮肾取石术</strong>
+可用于摘除某些较大的肾结石。在经皮肾取石术中，医生通过患者背部的小切口向肾脏插入一根可伸缩的可视管（肾镜，内镜的一种）。医生通过肾镜插入探头将结石破坏成碎片，然后清除碎片（肾镜取石术）。</p>
+<p><strong>碱化尿液</strong> （如口服枸橼酸钾 4-6 个月）有时可以逐渐溶解尿酸结石。其他类型的结石不能以这种方式溶解。</p>
+<p><strong>手术摘除</strong> 有时可用于导致阻塞的较大结石。</p>
+<p><strong>内镜下手术</strong> 通常可用于摘除磷酸镁铵结石。在引起感染的结石被完全清除之前，抗生素对治疗尿路感染是无效的。</p>
+<p><strong>输尿管支架术</strong> 是放置一根柔软的中空管，以帮助尿液从肾脏排出到膀胱。手术取出结石后 4 至 7
+天内可能需要输尿管支架手术。如果因结石阻塞或结石脱落导致输尿管损伤，支架可以留置 1 至 2
+周。结石或取出手术的刺激可能导致输尿管出现一些炎症。支架有助于炎症消退。</p>
+<p>声波取石</p>
+<p>肾结石有时可被碎石器产生的声波震碎，该程序被称为体外震波碎石术
+(SWL)。当通过超声或造影明确结石位置后，碎石器放置于背部，声波对准结石将其震碎。这时患者大量饮水以将结石碎片冲出肾脏，随尿液排出。有时碎石术后可以出现血尿或腹部青紫，但是罕见严重并发症。</p>
+<h5 id="h04-h121">尿路结石的预防</h5>
+<p>第一次排出钙质结石的患者，再形成结石的几率为：2 年内约 11% 以及 15 年内约 39%。根据已有结石的成分，应采取不同措施来预防形成新的结石。</p>
+<p>大量饮水——8-10杯（300mL/杯）/天——推荐用于预防所有类型的结石，尽管疗效并不确切。患者应饮用足够的液体，每天产生超过约 2
+夸脱的尿液。其他预防性措施部分取决于结石的类型。</p>
+<h6 id="h04-h122">钙质结石</h6>
+<p>钙质结石患者可能发生称作高钙尿症（尿液中排出过量的钙）的病症。对于此类患者，降低尿液中钙含量的措施有助于防止新结石的形成。对他们而言，低钠高钾饮食可能有益。钙摄入量应保持正常，约为每日
+1,000 到 1,500 毫克（约每日 2 至 3
+份乳制品）。若饮食中的钙含量太少，形成新结石的风险实际上反而更高，因此患者不应在饮食中回避钙质。但是，可能需要避免摄入含钙过多的物质（如含钙抗酸药）。</p>
+<p>噻嗪类利尿剂，如氯噻酮或吲达帕胺，可降低尿液中钙浓度，有助于减少患者的新发结石。枸橼酸钾可以升高尿液中的枸橼酸浓度，从而抑制钙结石的形成。对于许多患有钙质结石的人士，限制饮食中的动物蛋白有助于降低尿钙和形成结石的风险。</p>
+<p>摄入富含草酸的食物（如大黄、菠菜、可可、坚果、胡椒和茶）或某些小肠疾病（包括某些类型的减肥手术）可引起尿液中草酸浓度过高，进而促进钙结石形成。枸橼酸钙、消胆胺和低草酸、低脂饮食可以降低一些患者尿液中的草酸浓度。吡哆醇（维生素
+B6）可降低机体生成草酸的量。</p>
+<p>在极少数病例中，钙结石由甲状旁腺功能亢进、结节病、维生素 D 毒性、肾小管性酸中毒或癌症引起，必须治疗这些基础疾病。</p>
+<p>您知道吗……</p>
+<ul>
+<li>患有钙结石的人如果饮食中钙含量太少或太多，就更有可能患上其他结石。</li>
+</ul>
+<h6 id="h04-h123">尿酸结石</h6>
+<p>尿酸结石几乎总是由尿中酸水平过高引起。所有尿酸结石患者均应服用枸橼酸钾以碱化尿液并中和高尿酸水平，因为尿液酸度增加时易形成尿酸结石。偶尔，低动物蛋白饮食或别嘌呤醇可用于降低尿中的尿酸水平。大量饮水仍然至关重要。</p>
+<h6 id="h04-h124">胱氨酸结石</h6>
+<p>胱氨酸结石患者，需要大量饮水并服用α-硫普罗宁或青霉胺。</p>
+<h6 id="h04-h125">磷酸镁铵结石</h6>
+<p>反复出现磷酸镁铵结石的患者可能需要持续使用抗生素以预防尿路感染。醋羟胺酸治疗可能有效。</p></div>
+<div class="pager"><a href="section_03.html"><span class="dir">上一节</span>女性健康</a><a href="section_05.html" style="text-align:right"><span class="dir">下一节</span>心理健康</a></div>
+</div>
+<button class="totop" id="totop" onclick="scrollTo(0,0)" title="回到顶部">↑</button>
+<script>
+(function(){
+  // 跨页锚点：直接定位，不要从顶部缓慢滑下来
+  if(location.hash){
+    var hit=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(hit){
+      var sb=document.documentElement.style.scrollBehavior;
+      document.documentElement.style.scrollBehavior='auto';
+      hit.scrollIntoView();
+      setTimeout(function(){document.documentElement.style.scrollBehavior=sb||'';},0);
+    }
+  }
+  var bar=document.getElementById('bar'),totop=document.getElementById('totop');
+  function onScroll(){
+    var h=document.documentElement;
+    var top=h.scrollTop||document.body.scrollTop;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(top/max*100):0)+'%';
+    totop.classList.toggle('show',top>600);
+    spy();
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // 字号
+  function setFs(d){
+    var cur=parseFloat(getComputedStyle(document.body).fontSize);
+    var n=Math.min(22,Math.max(14,cur+d*0.5));
+    document.body.style.fontSize=n+'px';
+    localStorage.setItem('docfs',n);
+  }
+  window.setFs=setFs;
+  var saved=localStorage.getItem('docfs');
+  if(saved) document.body.style.fontSize=saved+'px';
+
+  // 页码
+  var pgOn=localStorage.getItem('showpg')==='1';
+  function applyPg(){
+    document.body.classList.toggle('hide-pg',!pgOn);
+    document.getElementById('pgBtn').classList.toggle('on',pgOn);
+  }
+  window.togglePg=function(){pgOn=!pgOn;localStorage.setItem('showpg',pgOn?'1':'0');applyPg();};
+  applyPg();
+
+  // 目录筛选
+  var f=document.getElementById('olFilter');
+  f.addEventListener('input',function(){
+    var v=f.value.trim();
+    document.querySelectorAll('#outline details').forEach(function(d){
+      d.classList.toggle('hidden', v && d.textContent.indexOf(v)<0);
+      if(v) d.open=true;
+    });
+    document.querySelectorAll('#outline .leaf').forEach(function(a){
+      a.classList.toggle('hidden', v && a.textContent.indexOf(v)<0);
+    });
+  });
+
+  // 滚动高亮
+  var links={},ids=[];
+  document.querySelectorAll('#outline a[href^="#"]').forEach(function(a){
+    var id=a.getAttribute('href').slice(1); links[id]=a; ids.push(id);
+  });
+  var current=null;
+  function spy(){
+    var best=null;
+    for(var i=0;i<ids.length;i++){
+      var el=document.getElementById(ids[i]);
+      if(!el) continue;
+      if(el.getBoundingClientRect().top<120) best=ids[i]; else break;
+    }
+    if(best===current) return; current=best;
+    document.querySelectorAll('#outline a.active').forEach(function(a){a.classList.remove('active');});
+    if(best&&links[best]){
+      links[best].classList.add('active');
+      var d=links[best].closest('details'); if(d&&!d.open) d.open=true;
+    }
+  }
+
+  // 移动端点目录后关闭
+  document.querySelectorAll('#outline a').forEach(function(a){
+    a.addEventListener('click',function(){document.body.classList.remove('nav-open');});
+  });
+})();
+</script>
+</body></html>

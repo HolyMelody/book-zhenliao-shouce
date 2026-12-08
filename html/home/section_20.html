@@ -1,0 +1,5043 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>默沙东诊疗手册 · 家庭版 · 肾脏疾病</title><style>
+:root{
+  --bg:#f5f6f8; --paper:#ffffff; --ink:#1b1f24; --ink2:#454c54; --muted:#8b929b;
+  --line:#e9ebef; --accent:#0b6b62; --accent-soft:#e9f4f1; --warn:#b42318; --warn-soft:#fff5f4;
+  --shadow:0 1px 2px rgba(16,24,40,.04), 0 10px 30px rgba(16,24,40,.05);
+  --fs:17px; --lh:1.9; --sw:304px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:var(--fs);line-height:var(--lh);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* 顶栏 */
+.topbar{position:fixed;inset:0 0 auto 0;height:56px;z-index:60;display:flex;align-items:center;gap:12px;
+  padding:0 18px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tb-back{font-size:13.5px;color:var(--ink2);white-space:nowrap;padding:6px 10px;border-radius:8px}
+.tb-back:hover{background:#f0f2f5;text-decoration:none}
+.tb-title{font-size:14.5px;font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+.tb-tools{display:flex;align-items:center;gap:4px}
+.tb-btn{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;height:30px;min-width:30px;
+  padding:0 8px;font-size:13px;cursor:pointer;line-height:1}
+.tb-btn:hover{background:#f4f6f8;border-color:#dfe3e8}
+.tb-btn.on{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:transparent}
+.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .1s linear}
+
+/* 侧栏 */
+.sidebar{position:fixed;top:56px;left:0;bottom:0;width:var(--sw);padding:16px 12px 48px;overflow-y:auto;
+  border-right:1px solid var(--line);background:var(--bg);z-index:40}
+.sidebar::-webkit-scrollbar{width:8px}
+.sidebar::-webkit-scrollbar-thumb{background:#d8dce1;border-radius:8px}
+.ol-head{font-size:12px;letter-spacing:.12em;color:var(--muted);margin:4px 0 8px 10px}
+.ol-filter{width:100%;padding:8px 11px;border:1px solid var(--line);border-radius:9px;margin-bottom:12px;
+  font-size:13px;background:#fff;color:var(--ink);outline:none}
+.ol-filter:focus{border-color:#bfe0d8;box-shadow:0 0 0 3px var(--accent-soft)}
+.outline{font-size:13.5px;line-height:1.55}
+.outline details{margin:0}
+.outline summary{list-style:none;cursor:pointer;padding:7px 10px;border-radius:8px;font-weight:600;color:#2b3238;
+  display:flex;gap:7px;align-items:flex-start}
+.outline summary::-webkit-details-marker{display:none}
+.outline summary:before{content:"▸";font-size:10px;color:#aab1b9;line-height:1.9;flex:none;display:inline-block;transition:transform .15s}
+.outline details[open]>summary:before{transform:rotate(90deg)}
+.outline summary:hover{background:#eceff2}
+.outline .leaf{display:block;padding:7px 10px;border-radius:8px;color:var(--ink2);font-weight:600}
+.outline .leaf:hover{background:#eceff2;text-decoration:none}
+.outline .sub{padding:2px 0 8px 0}
+.outline .sub a{display:block;padding:5px 10px 5px 22px;border-radius:8px;color:#3d444c;font-size:13px;
+  line-height:1.5;font-weight:600}
+.outline .sub a.lv4{padding-left:34px;font-size:12.5px;color:#6f777f;font-weight:400}
+.outline .sub a.lv4:hover{color:#2b3238}
+.outline .sub a.lv5,.outline .sub a.lv6{display:none}
+.outline .sub a:hover{background:#eceff2;text-decoration:none}
+.outline a.active{background:var(--accent-soft)!important;color:var(--accent)!important;font-weight:600}
+.outline .hidden{display:none}
+
+/* 正文 */
+.main{margin-left:var(--sw);padding:78px 32px 120px}
+.doc{width:100%;max-width:860px;margin:0 auto;word-wrap:break-word;overflow-wrap:break-word;background:var(--paper);border-radius:16px;padding:56px 64px 88px;box-shadow:var(--shadow)}
+.doc>:first-child{margin-top:0}
+.doc h1{font-size:31px;line-height:1.32;font-weight:700;letter-spacing:-.01em;margin:0 0 10px}
+.doc h2{font-size:23px;line-height:1.45;font-weight:700;margin:2.4em 0 .7em;padding-bottom:.45em;border-bottom:1px solid var(--line)}
+.doc h3{font-size:19.5px;line-height:1.5;font-weight:700;margin:2.1em 0 .5em;scroll-margin-top:72px}
+.doc h4{font-size:17.5px;line-height:1.55;font-weight:600;margin:1.8em 0 .4em;color:#20272e;scroll-margin-top:72px}
+.doc h5{font-size:16px;line-height:1.6;font-weight:600;margin:1.6em 0 .3em;color:#586470}
+.doc p.cap{font-size:15px;line-height:1.85;color:#59636d;margin:1.2em 0 .2em;font-weight:600}
+.doc p.cap+ p{margin-top:.2em}
+.doc h6{font-size:14px;line-height:1.6;font-weight:600;margin:1.4em 0 .2em;color:#7d8791}
+.doc h2:first-of-type{margin-top:1.4em}
+.doc [id]{scroll-margin-top:74px}
+.doc p:has(> a[id]:only-child){margin:0}
+.doc p{margin:0 0 1.05em}
+.doc ul,.doc ol{margin:0 0 1.15em;padding-left:1.45em}
+.doc li{margin:.28em 0}
+.doc li>p{margin:0 0 .3em}
+.doc strong{font-weight:600;color:#101418}
+.doc em{font-style:normal;color:#2a3138;background:#fbf7ea;padding:0 .1em;border-radius:2px}
+.doc blockquote{margin:1.4em 0;padding:14px 18px;background:#f7faf9;border-left:3px solid #9dd0c5;
+  border-radius:0 10px 10px 0;color:var(--ink2);font-size:15.5px;line-height:1.8}
+.doc blockquote p:last-child{margin-bottom:0}
+.doc h1+blockquote{margin:14px 0 30px;padding:14px 18px;background:#fafbfc;border:1px solid var(--line);
+  border-left:3px solid #e2e6ea;border-radius:10px;font-size:13px;line-height:2.05;color:var(--muted)}
+.doc code{background:#f1f3f5;padding:.12em .38em;border-radius:4px;font-size:.9em;font-family:ui-monospace,Consolas,monospace}
+.doc hr{border:none;border-top:1px solid var(--line);margin:2.2em 0}
+.doc img{max-width:100%;height:auto;border-radius:10px}
+.table-wrap{overflow-x:auto;margin:1.4em 0;border:1px solid var(--line);border-radius:10px;-webkit-overflow-scrolling:touch}
+.doc table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.7}
+.doc th,.doc td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.doc th{background:#f7f9fa;font-weight:600;white-space:nowrap}
+.doc tr:last-child td{border-bottom:none}
+
+/* 页码标记 */
+.pgmark{display:flex;align-items:center;gap:14px;margin:26px 0 18px;color:#c2c8cf;
+  font-size:11px;letter-spacing:.14em;user-select:none;font-variant-numeric:tabular-nums}
+.pgmark:before,.pgmark:after{content:"";flex:1;height:1px;background:var(--line)}
+body.hide-pg .pgmark{display:none}
+
+/* 前置页折叠 */
+.front{background:#fafbfc;border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin:18px 0 26px}
+.front summary{cursor:pointer;font-size:13.5px;color:var(--muted);list-style:none}
+.front summary::-webkit-details-marker{display:none}
+.front summary:before{content:"▸ "}
+.front[open] summary:before{content:"▾ "}
+.front .inner{margin-top:14px;font-size:14px;color:var(--muted);line-height:1.8}
+.front .inner h1,.front .inner h2,.front .inner h3{font-size:15px;margin:.8em 0 .3em;border:none;padding:0}
+.front .inner .pgmark{margin:12px 0 10px}
+
+/* 翻页 */
+.pager{max-width:860px;margin:22px auto 0;display:flex;gap:12px;justify-content:space-between}
+.pager a{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 18px;
+  font-size:14px;box-shadow:var(--shadow)}
+.pager a:hover{border-color:#bfe0d8;text-decoration:none}
+.pager .dir{display:block;font-size:12px;color:var(--muted);margin-bottom:2px}
+
+.totop{position:fixed;right:26px;bottom:26px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--ink2);font-size:17px;cursor:pointer;box-shadow:var(--shadow);z-index:50;display:none}
+.totop.show{display:block}
+
+/* 导航首页 */
+.nav{max-width:1080px;margin:0 auto;padding:52px 24px 96px}
+.hero{padding:8px 4px 26px}
+.hero .kicker{font-size:12.5px;letter-spacing:.16em;color:var(--accent);margin-bottom:10px}
+.hero h1{margin:0 0 10px;font-size:34px;line-height:1.3;letter-spacing:-.015em}
+.hero p{margin:0;color:var(--ink2);font-size:15.5px;max-width:640px}
+.searchbox{margin-top:22px;display:flex;gap:10px;max-width:720px}
+.searchbox input{flex:1;padding:15px 18px;border:1px solid var(--line);border-radius:12px;font-size:16px;
+  background:#fff;box-shadow:var(--shadow);outline:none;color:var(--ink)}
+.searchbox input:focus{border-color:#bfe0d8;box-shadow:0 0 0 4px var(--accent-soft)}
+.searchbox button{padding:15px 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer}
+.results{margin-top:14px;max-width:720px}
+.result{display:block;background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 15px;margin:7px 0;font-size:14.5px}
+.result:hover{border-color:#bfe0d8;text-decoration:none}
+.result .meta{color:var(--muted);font-size:12.5px;margin-left:8px}
+
+.danger{background:var(--warn-soft);border:1px solid #f6d5d2;border-radius:14px;padding:18px 22px;margin:8px 0 4px}
+.danger h3{color:var(--warn);margin:0 0 8px;font-size:15.5px}
+.danger ul{margin:0;padding-left:20px;font-size:14.5px;color:#5d3430;line-height:1.85}
+
+.sec{margin-top:44px}
+.sec h2{font-size:19px;margin:0 0 4px;font-weight:700}
+.sec .hint{font-size:13.5px;color:var(--muted);margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;color:var(--ink2);border:1px solid var(--line);border-radius:20px;padding:7px 15px;
+  font-size:13.5px;cursor:pointer}
+.chip:hover{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+.tile h3{margin:0 0 4px;font-size:15.5px;display:flex;align-items:center;gap:8px;font-weight:600}
+.tile h3 .ico{font-size:15px;opacity:.9}
+.tile p{margin:0;font-size:13px;color:var(--muted);line-height:1.65}
+.tile-link{display:block;position:relative;transition:border-color .15s,transform .15s}
+.tile-link:after{content:"→";position:absolute;right:16px;top:14px;color:#c8d0d4;font-size:15px}
+.tile-link:hover:after{color:var(--accent)}
+.tile-link:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px)}
+.tile-link h3{margin-bottom:6px}
+.crow{display:flex;gap:14px;padding:9px 2px;border-bottom:1px solid var(--line);font-size:14px;align-items:baseline}
+.crow:last-child{border-bottom:none}
+.cname{width:112px;flex:none;color:var(--ink);font-weight:600;font-size:13.5px}
+.clinks{display:flex;flex-wrap:wrap;gap:5px 7px}
+.clinks a{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;line-height:1.7;
+  background:#eff2f4;color:#5c656d;transition:background .12s,color .12s}
+.clinks a.l{background:#f6f1ea;color:#7b6a54}
+.clinks a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.catlist{background:#fff;border:1px solid var(--line);border-radius:13px;padding:6px 20px;box-shadow:var(--shadow)}
+.tile .links{display:flex;flex-wrap:wrap;gap:6px 12px}
+.tile .links a{font-size:13px;color:var(--ink2)}
+.tile .links a:hover{color:var(--accent)}
+
+/* 首页核心关注九宫格 */
+.coregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.core{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 16px 14px;
+  position:relative;transition:border-color .15s,transform .15s,box-shadow .15s}
+.core:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px);
+  box-shadow:0 6px 18px rgba(16,24,40,.06)}
+.core .n{display:block;font-size:11px;letter-spacing:.12em;color:#b0b7bf;margin-bottom:7px;
+  font-variant-numeric:tabular-nums}
+.core b{display:block;font-size:15.5px;font-weight:600;color:var(--ink)}
+.core em{display:block;font-style:normal;font-size:13px;color:var(--muted);line-height:1.6;margin-top:4px}
+.core:after{content:"→";position:absolute;right:14px;top:14px;color:#d2d8dd;font-size:13px}
+.core:hover:after{color:var(--accent)}
+.tailnote{margin:14px 0 0;font-size:13px;color:var(--muted);line-height:1.7}
+.tailnote a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+@media (max-width:760px){
+  .coregrid{grid-template-columns:repeat(2,1fr)}
+  .core{padding:13px 14px}
+}
+@media (max-width:470px){
+  .coregrid{grid-template-columns:1fr}
+}
+.bookrow{display:flex;align-items:flex-start;gap:16px;background:#fff;border:1px solid var(--line);
+  border-radius:13px;padding:18px 20px;margin-bottom:10px;box-shadow:var(--shadow)}
+.bookrow .num{font-size:12px;color:var(--muted);letter-spacing:.1em;padding-top:3px;width:26px;flex:none}
+.bookrow h3{margin:0 0 4px;font-size:16px}
+.bookrow p{margin:0 0 8px;font-size:13.5px;color:var(--muted);line-height:1.65}
+.bookrow .tag{color:#9aa2ab!important;font-size:12.5px!important;margin-top:6px!important}
+.bookrow .open{font-size:13.5px;white-space:nowrap;padding-top:2px}
+.steps{counter-reset:s}
+.steps li{margin:.5em 0;font-size:14.5px;color:var(--ink2)}
+.foot{margin-top:52px;font-size:12.5px;color:var(--muted);line-height:1.9;border-top:1px solid var(--line);padding-top:20px}
+.notice{font-size:13px;color:var(--muted);margin-top:8px}
+
+.menu-btn{display:none}
+@media (max-width:1000px){
+  :root{--sw:0px}
+  .sidebar{transform:translateX(-100%);transition:transform .22s ease;width:290px;background:#fff}
+  body.nav-open .sidebar{transform:none;box-shadow:0 10px 40px rgba(0,0,0,.14)}
+  .main{margin-left:0;padding:74px 14px 100px}
+  .doc{padding:30px 22px 56px;border-radius:12px}
+  .doc h1{font-size:25px}.doc h2{font-size:20px}.doc h3{font-size:18px}.doc h4{font-size:16.5px}
+  .tb-title{display:none}
+  .menu-btn{display:inline-block}
+  .nav{padding:34px 16px 80px}
+  .hero h1{font-size:26px}
+  .searchbox{flex-direction:column}
+  .bookrow{flex-direction:column;gap:10px}
+}
+@media print{
+  .topbar,.sidebar,.pager,.totop,.front{display:none}
+  .main{margin:0;padding:0}
+  .doc{box-shadow:none;padding:0;max-width:none}
+  .pgmark{color:#999}
+}
+</style></head><body class="hide-pg">
+<div class="topbar">
+  <button class="tb-btn menu-btn" onclick="document.body.classList.toggle('nav-open')" title="目录">☰</button>
+  <a class="tb-back" href="../index.html">← 首页</a>
+  <div class="tb-title">默沙东诊疗手册 · 家庭版 · 肾脏疾病</div>
+  <div class="tb-tools">
+    <button class="tb-btn" onclick="setFs(-1)" title="缩小字号">A－</button>
+    <button class="tb-btn" onclick="setFs(1)" title="放大字号">A＋</button>
+    <button class="tb-btn" id="pgBtn" onclick="togglePg()" title="显示/隐藏原书页码">页码</button>
+  </div>
+  <div class="progress"><i id="bar"></i></div>
+</div>
+<aside class="sidebar" id="sidebar">
+  <div class="ol-head">本页目录</div>
+  <input id="olFilter" class="ol-filter" placeholder="筛选标题…">
+  <nav class="outline" id="outline"><details open><summary>肾脏疾病</summary><div class="sub"><a class="lv3" href="#h20-h2">肾脏疾病的症状</a><a class="lv4" href="#h20-h3">血尿</a><a class="lv4" href="#h20-h14">排尿过多或频繁</a><a class="lv3" href="#h20-h24">肾脏疾病的诊断</a><a class="lv4" href="#h20-h25">肾脏</a><a class="lv4" href="#h20-h31">肾脏疾病的评估</a><a class="lv4" href="#h20-h35">肾功能测定</a><a class="lv4" href="#h20-h36">肾脏活检</a><a class="lv3" href="#h20-h37">影响肾小管细胞的疾病</a><a class="lv4" href="#h20-h38">急性肾小管坏死</a><a class="lv4" href="#h20-h45">肾小管间质性肾炎</a><a class="lv4" href="#h20-h55">反流性肾病</a><a class="lv3" href="#h20-h60">肾血管疾病</a><a class="lv4" href="#h20-h61">肾血管疾病概述</a><a class="lv4" href="#h20-h63">动脉粥样栓塞性肾脏疾病</a><a class="lv4" href="#h20-h69">肾动脉阻塞</a><a class="lv4" href="#h20-h76">肾皮质坏死</a><a class="lv4" href="#h20-h82">高血压性小动脉性肾硬化症</a><a class="lv4" href="#h20-h88">肾静脉血栓形成</a><a class="lv3" href="#h20-h94">囊性肾病</a><a class="lv4" href="#h20-h95">获得性肾囊肿</a><a class="lv4" href="#h20-h97">肾脏的先天性囊性发育不良</a><a class="lv4" href="#h20-h100">髓质海绵肾</a><a class="lv4" href="#h20-h102">肾消耗病和常染色体显性肾小管间质性肾病</a><a class="lv3" href="#h20-h115">透析</a><a class="lv4" href="#h20-h116">透析</a><a class="lv4" href="#h20-h127">肾移植</a><a class="lv3" href="#h20-h133">肾小管疾病</a><a class="lv4" href="#h20-h134">肾小管疾病介绍</a><a class="lv4" href="#h20-h135">Fanconi 综合征</a><a class="lv4" href="#h20-h140">Liddle 综合征</a><a class="lv4" href="#h20-h144">精氨酸 加压素抵抗症</a><a class="lv4" href="#h20-h154">I 型假性低醛固酮血症</a><a class="lv4" href="#h20-h158">肾性糖尿</a><a class="lv3" href="#h20-h170">肾衰竭</a><a class="lv4" href="#h20-h171">肾衰竭概述</a><a class="lv4" href="#h20-h173">急性肾损伤</a><a class="lv4" href="#h20-h187">慢性肾病</a><a class="lv4" href="#h20-h201">横纹肌溶解</a><a class="lv3" href="#h20-h205">肾脏滤过疾病</a><a class="lv4" href="#h20-h206">肾脏滤过疾病概述</a><a class="lv4" href="#h20-h208">肾小球肾炎</a><a class="lv4" href="#h20-h222">肾病综合征</a><a class="lv4" href="#h20-h234">无症状性蛋白尿和血尿</a><a class="lv4" href="#h20-h237">家族性出血性肾炎</a><a class="lv3" href="#h20-h243">酸碱平衡</a><a class="lv4" href="#h20-h244">酸碱平衡概述</a><a class="lv4" href="#h20-h252">酸中毒</a><a class="lv4" href="#h20-h260">碱中毒</a><a class="lv3" href="#h20-h268">水平衡</a><a class="lv4" href="#h20-h269">关于体内的水分</a><a class="lv4" href="#h20-h271">脱水</a><a class="lv4" href="#h20-h276">水过多</a><a class="lv3" href="#h20-h280">电解质平衡</a><a class="lv4" href="#h20-h281">电解质概述</a><a class="lv4" href="#h20-h282">钠在人体内的作用概述</a><a class="lv4" href="#h20-h300">钾在人体内的作用概述</a><a class="lv4" href="#h20-h314">钙在人体内的作用概述</a><a class="lv4" href="#h20-h331">镁在人体内的作用概述</a><a class="lv4" href="#h20-h342">磷酸盐在人体内的作用概述</a></div></details></nav>
+</aside>
+<div class="main">
+
+<div class="doc" id="doc"><h2 id="h20-h1">肾脏疾病</h2>
+<h3 id="h20-h2">肾脏疾病的症状</h3>
+<h4 id="h20-h3">血尿</h4>
+<p>血尿可以使尿液呈红色或褐色，取决于尿液中的血含量、血在尿液中存在的时间以及尿液酸化的程度。化学检测或显微镜检查可发现改变尿液颜色的少量血液（镜下血尿）。镜下血尿可在因其他原因进行尿检时发现。（另见无症状性蛋白尿和血尿）。</p>
+<p>血尿患者可能还有腰侧或背部（侧腹）疼痛、下腹痛、尿急或难以排尿等尿路疾病的其他症状（取决于血尿的病因）。若尿液中的血量足够多，则会形成血块。血块会完全阻塞尿流，导致突发剧痛和无法排尿。严重出血可导致一般因尿路伤害而导致的血块。</p>
+<p><strong>赤尿</strong> 通常并非是由红血细胞导致。尿液发红或棕红可能是因为下列原因导致：</p>
+<ul>
+<li>
+<p>因红血细胞的破坏而进入尿液中的血红蛋白（负责在红血细胞中输送氧气）</p>
+</li>
+<li>
+<p>因肌肉细胞的破坏而进入尿液中的肌肉蛋白（肌红蛋白）</p>
+</li>
+<li>
+<p>卟啉病（因缺乏产生血红素（一种含有铁并令血液呈红色的化合物）的酶而导致的疾病）</p>
+</li>
+<li>
+<p>食物（如甜菜、大黄以及一些食物色素）</p>
+</li>
+<li>
+<p>药物（最常见的是非那吡啶，有时也包括鼠李制剂、二苯乙内酰脲、甲基多巴、利福平、非那西丁、吩噻嗪类药物和番泻叶）</p>
+</li>
+</ul>
+<h5 id="h20-h4">血尿的病因</h5>
+<p>血尿可以由膀胱、尿道、输尿管或肾脏的炎症、结石、肿瘤、外伤或其他疾病引起。有些女性起初会把阴道出血误认为是尿血。</p>
+<h6 id="h20-h5">常见原因</h6>
+<p>最常见的原因因患者年龄而不同，不过总的而言包括</p>
+<ul>
+<li>
+<p>膀胱感染（膀胱炎）</p>
+</li>
+<li>
+<p>前列腺感染（前列腺炎）</p>
+</li>
+<li>
+<p>尿路结石（见于成人）</p>
+</li>
+<li>
+<p>肾脏和尿路出生缺陷</p>
+</li>
+</ul>
+<h6 id="h20-h6">不常见原因</h6>
+<p>不太常见的病因包括</p>
+<ul>
+<li>
+<p>癌症（肾癌、膀胱癌或前列腺癌）</p>
+</li>
+<li>
+<p>非癌性前列腺增大（良性前列腺增生）</p>
+</li>
+<li>
+<p>肾脏小血管疾病（称为肾脏过滤疾病或肾小球疾病）</p>
+</li>
+<li>
+<p>肾囊肿（多囊性肾病）</p>
+</li>
+<li>
+<p>输尿管瘢痕狭窄（称为缩窄）或其他异常</p>
+</li>
+</ul>
+<p>癌症和良性前列腺增生可导致血尿。这些疾病主要见于 50 岁以上的人士，不过具有风险因素（如吸烟、家族病史或接触化学物质）的青年人也可能患癌。</p>
+<p>肾脏微小血管（肾小球）疾病可能是任何年龄人士的病因。</p>
+<p>肾脏过滤疾病（肾小球疾病）可能是肾脏疾病的一部分，也可以是身体其他部位疾病导致的。如果尿液有蛋白质、红细胞聚集（称为红细胞管型）或红细胞畸形，则更有可能发生这些疾病。这些疾病包括感染（如心脏瓣膜感染）、结缔组织疾病（如系统性红斑狼疮）和血管炎、血液疾病（如血清病）或某些慢性病（如糖尿病）。此外，几乎任何类型的肾损伤都会导致尿液中有少量血液。</p>
+<p>严重伤害（如跌落或车祸撞击）可伤及肾脏或膀胱并导致出血。各种操作和手术（例如插入导管或进行前列腺或肾脏活检）也会导致出血。</p>
+<p><em>埃及血吸虫</em>
+是一种寄生虫，可在非洲引起一种称为血吸虫病的疾病，并在印度和中东部分地区较小规模地引起这种疾病。这种蠕虫可侵入泌尿道，导致血尿。若患者去过有血吸虫的地区，医生则会考虑血吸虫病。结核病也可导致血尿。</p>
+<p>血尿的其他原因包括盆腔区域放疗引起的膀胱炎症、某些药物和肾脏血管疾病。</p>
+<p>因为使用抗凝药（一种防止血栓形成的“血液稀释剂”）的患者尿液中带血不一定是由该药物引起的，医生的评估将考虑所有其他潜在原因。</p>
+<h5 id="h20-h7">血尿的评估</h5>
+<p>医生首先会假定流血是血尿的原因。然后他们会寻找出血的原因，如出血来自尿路（或偶见于其他部位）何处。以下信息帮助人们了解何时就医及评估中的预期。</p>
+<h6 id="h20-h8">警示体征</h6>
+<p>在血尿患者中，特定的症状和特点应引起注意。它们包括</p>
+<ul>
+<li>
+<p>尿液中有大量的血</p>
+</li>
+<li>
+<p>年龄大于 50 岁</p>
+</li>
+<li>
+<p>腿脚肿胀外加高血压</p>
+</li>
+</ul>
+<h6 id="h20-h9">何时就医</h6>
+<p>发现尿液带血的患者应在一两天内看医生。但是排出大量血液、无法排尿或疼痛严重者应立即就医。</p>
+<h6 id="h20-h10">医生会怎么做</h6>
+<p>医生首先询问患者的症状和病史，然后进行体格检查。医生在询问病史和体格检查中的发现，经常可以提示出现血尿的病因和应该对患者所做的检查（请参阅表）。</p>
+<p>医生会询问流血多久了以及此前是否发生过出血。他们会问及患者是否出现发热、体重下降或尿道阻塞的症状，如排尿困难或无法完全清空膀胱。疼痛或不适是重要的发现。排尿时有灼烧感或耻骨正上方的下腹部钝痛表明膀胱感染。在男性中，后背下侧或骨盆有轻度到中度疼痛通常是由前列腺感染引起的。极度严重疼痛通常是由于阻塞尿流的结石或血液凝块导致的。</p>
+<p>医生接下来进行体检。一般有必要对女性进行骨盆检查。若女性阴道出血，则需要向膀胱插入导管以检查血液来自膀胱还是阴道。医生通常会对男性进行直肠指检来检查前列腺。</p>
+<p>血尿的一些病因和特征</p>
+<p>血尿的一些病因和特征</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>血尿的一些病因和特征病因</th>
+<th>临床特征*</th>
+<th>检查†</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>良性前列腺增生（非癌性前列腺增大）</td>
+<td>主要见于 50 岁以上的男性常有难以排尿、尿流较小、尿不尽感觉或排尿结束时滴尿在进行直肠指检时检查到前列腺有增大</td>
+<td></td>
+</tr>
+<tr>
+<td>检测 PSA 水平的血检膀胱镜检查通常对膀胱进行超声检查以测量在排空膀胱后还有多少尿液剩余（排尿后的残余尿量）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>膀胱癌症或肾脏癌症</td>
+<td>主要见于 50</td>
+<td></td>
+</tr>
+<tr>
+<td>岁以上或具有此类癌症风险因素（吸烟、家族癌症史或接触可能致癌的化学物质）的人士排尿时有时有灼烧感或痛感或尿急一般有影响全身的症状（如发烧、寒颤、体重减轻或出汗）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>使用可弯曲的可视管插入尿道检查膀胱内部（膀胱镜检查）可能进行膀胱活检有时 CT 或 MRI若怀疑有前列腺癌，则进行前列腺活检</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>膀胱炎（膀胱感染）</td>
+<td>常见于妇女与女孩尿频尿急排尿有灼烧感或疼痛感起夜有时尿血或尿液有异味</td>
+<td>医生的检查一般进行尿液分析和尿培养</td>
+</tr>
+<tr>
+<td>创伤</td>
+<td>一般为显著的损伤</td>
+<td>一般要进行腹部与骨盆的 CT 检查</td>
+</tr>
+<tr>
+<td>肾脏过滤疾病（肾小球疾病，如肾小球肾炎）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>有时有高血压和腿脚肿胀有时尿蛋白、红细胞畸形、红细胞聚集和／或肾功能下降尿液可能呈红色或暗色（可乐颜色）有时见于感染后有时见于其家属患有肾脏或结缔组织疾病的患者</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>尿液分析血液化验肾活检</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>多囊性肾病</td>
+<td>腰侧或腹部长时间疼痛高血压有时在因其他原因进行的成像检查或医生查体时发现肾脏肿大</td>
+<td>超声检查通常进行腹部的 CT 或 MRI 检查</td>
+</tr>
+<tr>
+<td>前列腺癌</td>
+<td>主要见于 50 岁以上的男性 在进行直肠指检时检查到前列腺内有肿块偶有尿流较小、难以排尿和排尿结束时滴尿</td>
+<td>检测 PSA 水平的血检 若 PSA</td>
+</tr>
+<tr>
+<td>水平上升，则进行前列腺活检</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>前列腺炎（前列腺感染）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>常有发烧、排尿困难、尿频、起夜以及排尿时有灼烧或疼痛感常有尿路长期阻塞的症状（包括尿流较小、排尿困难或排尿结束时滴尿）急性感染时，在进行直肠指检时检查到前列腺有增大和触痛感；而慢性前列腺炎，可能没有任何明显症状</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>医生的检查尿液分析和尿培养有时进行经直肠超声检查和膀胱镜检查</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>镰状细胞病或其特点</td>
+<td>通常发生于已知患有镰状细胞疾病的患者主要见于非洲或地中海血统的人士常见于儿童和青年人</td>
+<td>血检以发现血红细胞中的异常血红蛋白</td>
+</tr>
+<tr>
+<td>尿路结石</td>
+<td>突发性腰侧后下方严重疼痛或阵发性腹部或腹股沟疼痛有时尿急但无法排尿有时呕吐</td>
+<td>肾脏、输尿管和膀胱的 CT 或超声检查</td>
+</tr>
+<tr>
+<td>* 特点包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>† 检查包括尿液分析（适用于所有患者）、评估肾功能的血检（大多数患者）以及肾脏与骨盆的成像检查（大多数老年人）。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>CT = 计算机断层扫描；MRI = 磁共振成像；PSA = 前列腺特异性抗原。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>特点包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。
+† 检查包括尿液分析（适用于所有患者）、评估肾功能的血检（大多数患者）以及肾脏与骨盆的成像检查（大多数老年人）。
+CT = 计算机断层扫描；MRI = 磁共振成像；PSA = 前列腺特异性抗原。</li>
+</ul>
+<h6 id="h20-h11">检查</h6>
+<p>医生有时可通过患者的症状和体检结果做出诊断。由于许多疾病都有共同的症状，因此经常需要进行检查来确定尿液带血（或有血）的病因。首先进行尿液分析。尿液分析可检查血液（确定尿液中的红色是血液导致的）并揭示肾脏过滤疾病的证据。如果怀疑感染，一般会进行尿培养。</p>
+<p>对于有癌症风险因素的患者，医生一般会使用一根可弯曲的可视管检查膀胱内部（膀胱镜检查），以确定出血的原因。</p>
+<p>对于可见血尿的病因并非感染或肾脏过滤疾病的任何年龄的患者，一般会接受成像研究，如对腹部与骨盆进行计算机断层扫描 (CT)、超声检查或磁共振成像
+(MRI)。对于仅有镜下血尿且在体检、血检或尿液分析时未发现其他异常的 50 岁以下的患者，医生可在 6 或 12
+个月内重复进行尿液分析。若还有血，医生会进行其他检查。</p>
+<p>若医生怀疑患者有肾脏过滤疾病（根据尿液分析的结果），则他们通常会进行血检以评估肾功能，有时还会进行肾活检。对于未知是否患有镰状细胞疾病的非洲或地中海血统患者，可能需要进行血检。</p>
+<p>对于 50 岁或以上年龄的男性，医生一般会测量血液中的前列腺特异性抗原 (PSA) 水平。</p>
+<h5 id="h20-h12">血尿的治疗</h5>
+<p>治疗出血需针对其病因。不论原因为何，若尿流被血块阻塞，医生通常会向膀胱中插入一个可弯曲的导管（导尿管）并尝试将血块冲出体内。</p>
+<h5 id="h20-h13">关键点</h5>
+<ul>
+<li>
+<p>赤尿通常并非是由血液导致。</p>
+</li>
+<li>
+<p>尿中带血的许多原因并不严重。</p>
+</li>
+<li>
+<p>疾病的严重程度随着年龄以及血尿时长的增加而增加。</p>
+</li>
+<li>
+<p>癌症检查一般仅限于 50 岁以上的患者或有患癌风险的较年轻的患者。</p>
+</li>
+</ul>
+<h4 id="h20-h14">排尿过多或频繁</h4>
+<p>绝大多数人每天排尿4～6次，大多在日间。正常情况下，成人一天要排出 3 杯（700 毫升）到 3 夸脱（3 升）的尿液。排尿增多指</p>
+<ul>
+<li>
+<p>尿量增多（多尿）</p>
+</li>
+<li>
+<p>尿量正常但感觉需要更多次排尿（尿频）</p>
+</li>
+<li>
+<p>两者都有</p>
+</li>
+</ul>
+<p>尿频可伴随尿急感（尿急）。由于需要起夜（夜尿），因此许多人尤其担心多尿。若在临睡前喝下太多液体，则即便他们的总饮用量正常，也会有夜尿。</p>
+<p>（请参阅尿路疾病症状概述。）</p>
+<h5 id="h20-h15">排尿过多或频繁的病因</h5>
+<p>尿量增多的某些病因不同于尿频的病因。但是许多尿量过多的人也会尿频，因此这两种症状通常被一并看诊。</p>
+<p>尿频<strong>最常见的原因有</strong></p>
+<ul>
+<li>
+<p>膀胱感染（最常见于女性和儿童）</p>
+</li>
+<li>
+<p>小便失禁</p>
+</li>
+<li>
+<p>前列腺非癌变增生（良性前列腺增生，最常见于 50 岁以上的男性）</p>
+</li>
+<li>
+<p>尿路结石</p>
+</li>
+</ul>
+<p><strong>大多数成人与儿童多尿的</strong> 原因是</p>
+<ul>
+<li>
+<p>控制不佳的糖尿病（最常见）</p>
+</li>
+<li>
+<p>摄入液体太多（烦渴）</p>
+</li>
+<li>
+<p>精氨酸加压素缺乏症</p>
+</li>
+<li>
+<p>精氨酸加压素抵抗症</p>
+</li>
+<li>
+<p>服用利尿药物或物质（增加排尿），如酒精或咖啡因</p>
+</li>
+</ul>
+<p>抗利尿激素能帮助肾脏再吸收液体。如果产生的抗利尿激素过少（一种称为精氨酸加压素缺乏症的疾病）或肾脏无法对其做出适当反应（精氨酸加压素抵抗），则患者会过度排尿。</p>
+<p>患有某些肾脏疾病（如间质性肾炎或镰状细胞贫血导致的肾损伤）的人也可能尿多，因为这些疾病也能降低肾脏再吸收的液体量。</p>
+<p>罕见情况下，尿频是由脊髓损伤或疾病引起。</p>
+<h5 id="h20-h16">排尿过多或频繁的评估</h5>
+<p>许多人羞于和医生讨论有关排尿的问题。但一些导致排尿过多的疾病很严重，尿量过多的患者应该接受医生的评估。以下信息帮助人们了解何时就医及评估中的预期。</p>
+<h6 id="h20-h17">警示体征</h6>
+<p>在尿量过多的人群中，某些症状和特点应引起重视。它们包括</p>
+<ul>
+<li>
+<p>双腿无力</p>
+</li>
+<li>
+<p>发烧及背痛</p>
+</li>
+<li>
+<p>突然发作或在出生后几年发作</p>
+</li>
+<li>
+<p>盗汗、咳嗽和体重减轻（尤其是有重度吸烟史的患者）</p>
+</li>
+<li>
+<p>心理健康状况</p>
+</li>
+</ul>
+<h6 id="h20-h18">何时就医</h6>
+<p>腿部无力者应立即去医院就医，因为他们可能患有脊髓疾病。发烧及背痛者应在一天内就医，因为他们可能发生肾脏感染。有其他警示症状的患者应在一两天内看医生。没有警示症状的患者应在方便时尽快安排约诊，一般在几天到一周内（虽然若症状发展了数周或更长时间且不严重，等待更长时间也不会有问题）。</p>
+<h6 id="h20-h19">医生会怎么做</h6>
+<p>医生首先询问患者的症状和病史，然后进行体格检查。他们在病史采集和体格检查中的发现通常提示排尿过多的病因和可能需要进行的检查（请参阅表）。</p>
+<p>医生询问</p>
+<ul>
+<li>
+<p>摄入和排尿的液体量，以确定问题涉及尿频还是多尿</p>
+</li>
+<li>
+<p>症状的持续时间</p>
+</li>
+<li>
+<p>是否有其他泌尿问题</p>
+</li>
+<li>
+<p>患者是否正在使用利尿剂（增加尿液生成的药物和其他物质），包括含咖啡因的饮料</p>
+</li>
+</ul>
+<p>一些明显的结果为尿频的病因提供了一些线索。排尿时疼痛或灼烧感、发烧、背痛或腰侧痛可能指示感染。对于摄入大量含咖啡因饮料的人士或开始利尿剂治疗的人士，利尿药物可能是病因。有其他排尿问题（如开始排尿困难，弱尿流及排尿结束时滴尿）的男性最有可能患前列腺疾病。</p>
+<p>一些明显的结果为多尿的病因提供了一些线索。例如在出生后最初几年出现的多尿可能是遗传疾病（如精氨酸加压素缺乏症或精氨酸加压素抵抗或 1 型糖尿病）引起的。</p>
+<p>女性体检一般包括骨盆检查以及对宫颈和阴道液体取样以检查性传播感染。男性要检查阴茎有无分泌物，且医生还要进行直肠指检来检查前列腺。</p>
+<p>排尿过多的一些病因和特征</p>
+<p>排尿过多的一些病因和特征</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>排尿过多的一些病因和特征病因</th>
+<th>临床特征*</th>
+<th>检查</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>主要导致尿频的疾病</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>膀胱炎（膀胱感染）</td>
+<td>常见于妇女与女孩尿频尿急排尿有灼烧感或疼痛感 有时发烧以及后背下部或腰侧有痛感有时尿血或尿液有异味</td>
+<td>尿液分析和尿培养</td>
+</tr>
+<tr>
+<td>妊娠</td>
+<td>一般在妊娠的最后几个月</td>
+<td>医生的检查有时进行尿液分析（检查有无尿路感染）</td>
+</tr>
+<tr>
+<td>前列腺增生（良性或癌性）</td>
+<td>主要见于 50 岁以上的男性缓慢恶化的泌尿症状，如难以排尿、弱尿流及排尿结束时滴尿以及尿不尽感觉 通常在进行直肠指检时检查到</td>
+<td></td>
+</tr>
+<tr>
+<td>检测 PSA 水平的血检若 PSA 水平上升，则进行前列腺活检有时进行超声检查</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>前列腺炎（前列腺感染）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>在进行直肠指检时检查到前列腺有触痛常有发烧、难以排尿以及排尿有灼烧感或痛感有时尿中有血在某些情况下有尿路长期阻塞的症状（包括尿流较小、排尿困难或排尿结束时滴尿）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>尿液分析和尿培养以及直肠指检</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>放射性膀胱炎（因放射治疗导致的膀胱伤害）</td>
+<td>见于因癌症治疗而接受腹部下侧、前列腺或会阴（生殖器与肛门之间的部位）放射治疗的患者</td>
+<td></td>
+</tr>
+<tr>
+<td>医生的检查有时要向膀胱插入一根可弯曲的可视管（膀胱镜检查）并进行活检</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>脊髓功能障碍或受伤</td>
+<td>腿部无力与麻木尿液滞留或尿失禁或大便失禁（尿失禁或大便失禁）有时明显的伤害</td>
+<td>脊柱的 MRI 检查</td>
+</tr>
+<tr>
+<td>不阻塞尿流的尿路结石</td>
+<td>后背下侧、腰侧或腹股沟偶有时隐时现的压榨性疼痛取决于结石的位置，可能会有尿频或突然严重的尿急</td>
+<td>尿液分析肾脏、输尿管和膀胱的超声或</td>
+</tr>
+<tr>
+<td>CT 检查</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>增加排尿的物质，如咖啡因、酒精或利尿剂</td>
+<td>还见于不久前喝过含有咖啡因或酒精之饮料的健康人士，或近期开始服用利尿剂的人士</td>
+<td>仅医生查体</td>
+</tr>
+<tr>
+<td>小便失禁</td>
+<td>无意中排尿，最常见于弯腰、咳嗽、打喷嚏或举升时（压力性尿失禁）</td>
+<td>当把水注入膀胱后，测量膀胱内压力和尿量的变化（膀胱测压）</td>
+</tr>
+<tr>
+<td>主要导致尿量增多的疾病</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>糖尿病（若控制不佳）</td>
+<td>过度口渴 常见于小龄儿童 有时见于已知患有 2 型糖尿病的肥胖成年人</td>
+<td>测量血糖（葡萄糖）水平</td>
+</tr>
+<tr>
+<td>精氨酸加压素缺乏症</td>
+<td>突发或逐渐发展的过度干渴有时见于脑部损伤或做过手术的人</td>
+<td>在患者禁水前后进行血检和尿检，然后给予 ADH（禁水试验）有时进行测量</td>
+</tr>
+<tr>
+<td>ADH 水平的血检</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>精氨酸加压素抵抗症</td>
+<td>逐渐发展的过度干渴</td>
+<td></td>
+</tr>
+<tr>
+<td>见于患有可能影响肾脏的疾病（如镰状细胞病、干燥综合征或癌症、甲状旁腺功能亢进引起的高血钙、淀粉样变性、结节病或某些遗传病）的患者，或使用可能影响肾脏的药物（一般是锂剂、西多福韦、膦甲酸或异环磷酰胺）的患者在出生后最初几年或家庭成员喝过量水的儿童中发病</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>血液和尿液检测有时进行禁水试验</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>使用利尿剂</td>
+<td>也见于近期开始服用利尿剂的健康人士 有时见于私下服用利尿剂的人士（如竞技运动员或试图减肥的其他人士）</td>
+<td>通常只进行医生检查</td>
+</tr>
+<tr>
+<td>通常因为心理健康疾病而摄入太多液体（烦渴）</td>
+<td>有时见于已知患有精神健康疾病的人群当中</td>
+<td>与精氨酸加压素缺乏症的检测相似</td>
+</tr>
+<tr>
+<td>* 特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>ADH = 抗利尿激素；CT = 计算机断层扫描；MRI = 磁共振成像；PSA = 前列腺特异性抗原。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。
+ADH = 抗利尿激素；CT = 计算机断层扫描；MRI = 磁共振成像；PSA = 前列腺特异性抗原。</li>
+</ul>
+<h6 id="h20-h20">检查</h6>
+<p>医生开展尿液分析以及通常对大多数人执行尿培养。是否进行其他检查取决于医生在病史和体格检查中的发现（请参阅表）。若医生不确定患者的尿量是否超常，他们可以收集并测量
+24
+小时内产生的尿量。若确定患者多尿，医生会检测血糖水平。若糖尿病并非多尿的病因且没有找到其他显著的原因（如静脉注射液体过多），则需要进行其他检查。医生会检测血液、尿液或两者中的电解质水平与某些盐分的浓度（容量渗透摩尔浓度）（一般是在患者脱水一段时间后以及被施以抗利尿激素后）。</p>
+<h5 id="h20-h21">排尿过多或频繁的治疗</h5>
+<p>治疗多尿的最好办法是治疗基础疾病。例如糖尿病可用饮食控制和运动，外加注射胰岛素和/或口服药物来治疗。在某些情况下，人们可通过降低咖啡或酒精摄入来缓解多尿。因夜间醒来排尿（夜尿）而困扰的患者可能需要在睡前减少液体摄入。</p>
+<p>夜尿（遗尿）的儿童也可以通过激励疗法进行管理，在这种情况下，他们会因接受一些能够减少遗尿的行为训练而获得奖励（例如，在睡前去浴室的日历贴纸）。如果激励治疗不起作用，则可尝试排尿警报。如果其他措施失败，医生可开口服去氨加压素控制过度干渴和排尿</p>
+<p>医生还可调整导致多尿的利尿剂之剂量。患有夜尿的成人可以使用膀胱松弛剂和药物来预防膀胱痉挛。耐药病例也可用去氨加压素治疗。</p>
+<h5 id="h20-h22">老年人须知：排尿过多或频繁</h5>
+<p>由于前列腺通常会随着年龄的增长而增大（称为良性前列腺增生），因此老年男性更容易尿频。由于众多因素的影响（如分娩后骨盆支撑组织变弱以及绝经后雌激素消失），尿频更常见于老年女性。老年男性和女性都更有可能使用利尿剂，因此这些药物可导致尿多。排尿过多的老年人经常要起夜（夜尿）。夜尿可导致睡眠问题和跌倒（尤其是患者匆忙跑到厕所或区域照明不好时）。针对良性前列腺增生的治疗包括口服药物，某些病例也可采取手术治疗。</p>
+<h5 id="h20-h23">关键点</h5>
+<ul>
+<li>
+<p>尿路感染是儿童和女性尿频的最常见原因。</p>
+</li>
+<li>
+<p>控制不佳的糖尿病是多尿的最常见原因。</p>
+</li>
+<li>
+<p>良性前列腺增生是 50 岁以上男性的常见病因。</p>
+</li>
+<li>
+<p>过度摄入咖啡因可导致所有人群尿频。</p>
+</li>
+</ul>
+<h3 id="h20-h24">肾脏疾病的诊断</h3>
+<h4 id="h20-h25">肾脏</h4>
+<p>肾脏是豆形器官，是尿路的主要组成部分。每个长约 4-5 英寸（12 厘米），重约三分之一磅（150 克）。位于腹膜后脊柱的两侧，腹膜后还有消化器官。</p>
+<p>每侧肾脏都接受发自主动脉的肾动脉供血。肾动脉的血逐渐流入次级动脉，最小的为小动脉。血液经小动脉流入肾小球，形成微血管丛，称为毛细血管球。血液同样经小动脉流出肾小球，进入小静脉。若干小静脉汇合为一个大的肾静脉，血液经由它流出肾脏。</p>
+<p>查看泌尿道</p>
+<p><strong>肾单位</strong> 是滤过血液和产生尿液的微观单位。每个肾脏包含大约 100
+万个肾单位。每个肾单位包含一个肾小球，后者被壁薄、碗状结构（鲍曼囊）所包绕。另外，每个肾单位还包括从鲍曼囊腔（鲍曼腔）引流液体（不久变为尿液）的细小管道（肾小管）。每个肾小管有三个相互连接的部分：即近曲小管、亨利袢以及远曲小管。集合管将液体从肾小管中排出。液体离开集合管后，被视为尿液。</p>
+<p>肾脏由外层的皮质和内层的髓质组成。所有的肾小球都位于皮质，而肾小管则分布于皮质和髓质。尿液从成千上万个肾单位的集合管引流入一个杯状结构（肾小盏）。每个肾脏包含若干个肾盏，它们将尿液引流入一个中心腔称为肾盂。尿液从肾盂流入输尿管。</p>
+<h5 id="h20-h26">肾脏功能</h5>
+<p>正常情况下，两个肾脏的所有功能完全可以由一个健康肾脏完成。有些人天生只有一个肾脏，另有些人选择捐献一个肾脏，用于为患有肾衰竭的其他人做肾移植。在其他情况下，一侧肾脏还可能由于疾病或外伤而严重毁损，只留下一侧健康肾脏。</p>
+<p><strong>肾脏的主要功能</strong> 是</p>
+<ul>
+<li>保持机体中水和矿物质（包括电解质）的适当平衡</li>
+</ul>
+<p><strong>其他肾功能</strong> 包括</p>
+<ul>
+<li>
+<p>滤过和排泄机体对食物、药物及有害物质（毒素）进行处理产生的代谢废物</p>
+</li>
+<li>
+<p>血压调节</p>
+</li>
+<li>
+<p>分泌某些激素</p>
+</li>
+</ul>
+<h6 id="h20-h27">水和电解质平衡</h6>
+<p>人体需要规律摄取水以维持生命。食物的代谢过程也可以产生额外的水。如果机体摄入的水与排出的水不匹配，水平衡被打破，人会生病，甚至死亡。体内水过多会稀释电解质，而水过少又会使其浓缩。机体的电解质必须维持在一定的浓度范围。肾脏调节着并有助于维持水和电解质的恰当平衡。</p>
+<p>血液以较高的压力进入<strong>肾小球</strong>
+。血液中的液体成分大多经肾小球的小孔滤过，留下血细胞和绝大部分大分子物质，如蛋白质。清亮的滤过液流经鲍曼囊，进入与鲍曼囊腔连接的近曲小管。在健康成人，每天约有180L液体滤出到肾小管。其中绝大部分水和电解质被肾脏重吸收。只有
+1.5%～2%
+生成尿液被排泄。为了发生这种重吸收，肾单位的不同部分会主动分泌和重吸收不同的电解质，从而带动水的流动。肾单位的其他部分对水的渗透性不同，从而使得更多或更少的水返回血液循环中。</p>
+<p>在<strong>肾小管</strong>
+的第一部分（近曲小管），大部分钠、水、葡萄糖和其他滤过的物质被重吸收，最终重新进入血液。在肾小管的第二部分（亨利袢），钠、钾和氯化物被泵出（重吸收）。因此，剩余的液体会越来越稀释。稀释的液体通过肾小管的第三部分（远曲小管），其中钠进一步被泵出，作为交换，钾和酸被泵入。</p>
+<p>来自若干肾单位的小管液进入<strong>集合管</strong>
+。在集合管中，液体可以继续被稀释，或者水分也可以被重吸收入血，使得尿液浓缩。水的重吸收受抗利尿激素（垂体产生）和其他激素的调节。这些激素有助于调节肾脏功能、控制尿液成分，从而保持机体的水、电解质平衡。</p>
+<p>泌尿系统视图</p>
+<h6 id="h20-h28">滤过和排泄</h6>
+<p>在机体代谢食物时，产生一定的废物，需要被清除到体外。蛋白质代谢的废物主要以尿素氮的形式排泄。尿素氮可以自由通过肾小球进入小管液，而且它不被重吸收，因此可以直接进入尿液。</p>
+<p>机体不需要的其他物质，包括代谢产物如酸、毒素及药物，被肾小管细胞主动分泌到尿液中（尿液因此而有其特殊的气味）。</p>
+<h6 id="h20-h29">血压调节</h6>
+<p>肾脏的另一个功能是通过排泄过量的钠来调节人体血压。如果排泄的钠过少，血压就会上升。肾脏也通过产生一种叫肾素的酶来调节血压。当血压低于正常水平时，肾脏会分泌肾素进入血流，肾素激活肾素-
+血管紧张素-醛固酮系统，从而使血压升高。肾脏还制造促使血管收缩并帮助提高血压的尾加压素。肾衰竭的患者调节血压的能力降低，容易发生高血压。</p>
+<h6 id="h20-h30">分泌激素</h6>
+<p>通过分泌激素，肾脏还调节其他重要功能，比如红细胞的产生及骨骼的生长和维持。</p>
+<p>肾脏产生的激素叫促红细胞生成素，可以刺激骨髓生成红细胞。随后，骨髓产生的红细胞被释放入血。</p>
+<p>健康骨骼的生长和维持是一个复杂的过程，有赖于包括肾脏在内的多个器官系统。肾脏有助于调节钙和磷等矿物质的水平，后者对骨骼的健康至关重要。肾脏对钙磷水平的调节是通过将由皮肤产生、也存在于多种食物中的无活性的维生素
+D转化为有活性的维生素 D（骨化三醇）来实现的。</p>
+<h4 id="h20-h31">肾脏疾病的评估</h4>
+<p>肾脏或尿路疾病的评估首先为查看病史和体格检查。有时还需要进行其他检查或操作来诊断肾脏或尿路疾病。</p>
+<h5 id="h20-h32">病史</h5>
+<p>医生通过面谈患者来了解病史。面谈包括有关下列方面的问题：患者的症状、既往病史（患者以前得过哪些疾病）、药物（处方药和非处方药）、毒品和物质使用（娱乐性药物
+[包括酒精与烟草] 和非法药物）、过敏史和家族性疾病。一般而言，可能患有影响肾脏或尿路之疾病的人士会被问及：</p>
+<ul>
+<li>
+<p>排尿的量、频率和时间</p>
+</li>
+<li>
+<p>是否有尿痛或灼烧感</p>
+</li>
+<li>
+<p>尿液中是否有血</p>
+</li>
+<li>
+<p>是否有尿液泄漏（尿失禁）</p>
+</li>
+<li>
+<p>是否有排尿困难</p>
+</li>
+<li>
+<p>是否有膀胱尿不尽感</p>
+</li>
+<li>
+<p>他们以前是否有过尿路感染，以及是否接受过涉及尿路的医疗程序或手术</p>
+</li>
+<li>
+<p>他们的腰侧、下背、腹部或生殖器官（如腹股沟或阴唇）周围是否有痛感</p>
+</li>
+<li>
+<p>饮食以及摄入食物与液体的时间和类型（有时）</p>
+</li>
+</ul>
+<p>例如由于有些食物和药物可能会改变尿液颜色，医生可能会询问患者的饮食。某些食物，例如甜菜、大黄，有时甚至是食用色素，可能会使尿液呈红色。某些药物，最常见的是非那吡啶，但有时也包括鼠李皮、苯妥英、利福平、甲基多巴、苯茚二酮、酚酞、吩噻嗪类药物和番泻叶，可能会使尿液呈深黄色至橙色或红色。</p>
+<p>同样，某些食物，例如芦笋、大蒜和洋葱，以及某些药物，例如磺胺类药物、某些糖尿病药物和 B 族维生素，都可能导致尿液异味。</p>
+<p>有几种疾病会改变尿液的颜色和气味，包括糖尿病、肝病、泌尿系统感染和性传播感染，以及某些代谢性疾病。</p>
+<p>经常起夜的患者会被询问所摄入的液体的量、类型和时间。</p>
+<p>泌尿道器官</p>
+<p>尿路包括肾脏、输尿管（将尿液从肾脏输送到膀胱的管道）、膀胱和尿道（将尿液排出体外的管道）。这些器官可能会因钝力（如在机动车交通事故或跌倒时）或穿刺力（如枪伤或刺伤所致）受损。手术期间也可能会意外发生损伤。</p>
+<h5 id="h20-h33">体格检查</h5>
+<p>随后医生会对患者进行检查。他们会尝试触及肾脏。正常成人与儿童的肾脏一般无法触及到，但很瘦的人有时可以。正常新生儿的肾脏可以触及到。医生可能会轻轻按压患者的身侧或下背部（腰部）。在此动作期间发生疼痛可能表示肾脏有问题（如肿胀或感染）。若患者有排尿困难并伴有下腹部压力感，医生可能会把手指放在下腹部进行叩诊。若叩诊发出的声音有异常钝感，则可能表示膀胱肿胀（扩大）。</p>
+<p>肾脏和尿路概述</p>
+<p>视频</p>
+<p>医生可能会检查男性的生殖器官（包括睾丸），以确保睾丸无肿胀、压痛或位置异常。然后医生可能会进行直肠检查来确定前列腺是否有肿胀。前列腺增大可能会阻挡尿流。</p>
+<p>干皮病（干燥症）</p>
+<p>皮肤非常粗糙干燥。</p>
+<p>© Springer Science+Business Media</p>
+<p>对女性患者进行盆腔检查可以明确尿路症状是否由阴道壁（阴道炎）或生殖器官发炎或刺激所引起。</p>
+<p>医生还可能检查患者的皮肤，查看是否存在与肾脏疾病相关的变化，例如严重干燥、苍白、瘙痒引起的抓痕和指甲异常。他们会用听诊器听诊心脏和肺部，以检查异常的心肺音，这些异常心肺音可能表明肾脏疾病对这些器官的影响。若医生怀疑有慢性肾病，他们会进行检查以确保患者没有感觉到困倦或意识混乱。</p>
+<p>泌尿系统</p>
+<p>3D 模型</p>
+<h5 id="h20-h34">检查</h5>
+<p>医生完成体检后，他们通常需要检查尿样。若医生怀疑感染，他们还会要求实验室从尿样中培养微生物（这称为尿培养）。</p>
+<p>若怀疑尿道内部器官阻塞（梗阻）或异常，医生一般需要做成像检查。</p>
+<p>为确定肾脏从血液中过滤废物的能力，医生通常会进行血样与尿样检查（肾功能检查）。</p>
+<p>有时医生需要检查膀胱内部（膀胱镜检查）或检查从尿液、肾脏或前列腺中取出的细胞样本（活检）。</p>
+<h4 id="h20-h35">肾功能测定</h4>
+<p>医生通过对血液或尿液样本的检测可以评估肾脏功能。</p>
+<p>基础代谢功能检测组合 (BMP)</p>
+<p>基础代谢功能检测组合 (BMP)</p>
+<p><strong>肌酐</strong> 是一种代谢产物，当肾脏的滤过功能明显降低时其血浓度可以升高。</p>
+<p>与简单地测量血液中的肌酐水平相比，<strong>肌酐清除率</strong>
+是一种更为准确的检查，可通过一个公式使用血液样本进行估算，该公式将血肌酐水平与患者年龄、体重和性别联系在一起。定时准确的尿液收集结合血肌酐测定可以更精确的测得肌酐清除率。</p>
+<p><strong>半胱氨酸蛋白酶抑制剂 C</strong> （血液中的一种蛋白）有时也作为一种肾功能指标而进行测量。</p>
+<p>血<strong>尿素 氮</strong> (BUN) 水平也可以反映肾功能情况，尽管受许多因素的影响。</p>
+<p>（另见尿路疾病的评估。）</p>
+<h4 id="h20-h36">肾脏活检</h4>
+<p>肾脏活检（取出肾脏的一小部分组织样本并在显微镜下检查）主要用于帮助医生诊断影响肾脏特殊血管（肾小球）和肾小管的疾病以及引起急性肾损伤的少见原因。活检也常用于观察移植肾有无排异征象。</p>
+<p>进行肾活检时，受检人俯卧，局部麻醉背部肾脏上方的皮肤和肌肉。超声检查或计算机断层扫描 (CT) 用于确定肾小球的位置，并避开大血管。活检针经皮插入肾脏。</p>
+<p>对于未得到控制的高血压、出血性疾病、未治疗的尿路感染或孤立肾（移植肾除外）患者，一般不宜进行肾活检。并发症包括肾周出血造成血尿以及肾脏内形成小的动静脉瘘（肾脏极小动脉和静脉间的异常连接）。</p>
+<h3 id="h20-h37">影响肾小管细胞的疾病</h3>
+<h4 id="h20-h38">急性肾小管坏死</h4>
+<p>急性肾小管坏死是因肾小管细胞（负责当尿液形成时从中再吸收液体和矿物质的肾脏细胞）受损导致的肾损伤。</p>
+<ul>
+<li>
+<p>一般原因有肾脏血流过低（如低血压引起）、药物令肾脏受损以及严重的全身感染。</p>
+</li>
+<li>
+<p>除非肾损伤严重，患者一般无症状。</p>
+</li>
+<li>
+<p>诊断主要根据实验室检查结果得出。</p>
+</li>
+<li>
+<p>治疗针对病因，例如停用损害肾脏的药物，静脉输注提高血压的液体以及用抗生素治疗感染。</p>
+</li>
+</ul>
+<p>肾小管细胞损伤会损害肾脏过滤血液的能力。因此，尿素和肌酐等人体排泄物会在血流中聚集。</p>
+<p>（也请参阅肾脏滤过疾病概述。）</p>
+<h5 id="h20-h39">急性肾小管坏死的病因</h5>
+<p>急性肾小管坏死通常仅发于重病住院的患者。最常见原因是：</p>
+<ul>
+<li>
+<p>低血压，导致通过肾脏的血流不足</p>
+</li>
+<li>
+<p>损害肾脏的药物</p>
+</li>
+<li>
+<p>严重的全身性感染（脓毒症）</p>
+</li>
+</ul>
+<p>引起急性肾小管坏死的<strong>低血压</strong>
+的最常见原因是大量失血（因伤害或大手术导致）、严重烧伤、严重全身性感染（脓毒症）以及胰腺炎。其他原因包括红细胞分解（溶血）、横纹肌溶解、多发性骨髓瘤、肿瘤溶解综合征和中毒。</p>
+<p><strong>脓毒症</strong> 也可直接损害肾脏细胞，进而加重脓毒症引起的低血压的影响。</p>
+<p>通常可损害肾脏的<strong>药物</strong> ，包括氨基糖苷类抗生素（如庆大霉素和妥布霉素），两性霉素
+B（一种用于治疗严重全身性真菌感染的药物），多黏菌素（在住院人群中用于治疗感染的抗生素），万古霉素（一种抗生素，用于治疗对其他抗生素有抗药性的感染）以及非甾体类抗炎药
+(NSAID)。氨基糖甙类更有可能导致老年人、做过大手术者或肝脏、胆囊或胆管有严重疾病者发病。在成像检查时接触造影剂可导致肾脏受损（造影剂肾病），但非常少见。</p>
+<p>急性肾小管坏死更有可能发生于老年人、重病者或患有基础肾病或糖尿病（或两种病都有）的人。</p>
+<h5 id="h20-h40">急性肾小管坏死的症状</h5>
+<p>急性肾小管坏死患者一般无症状。但是若病情严重，会有肾衰竭（失去大部分肾功能）以及排尿量低于正常。若肾衰竭严重，患者可见恶心和呕吐、虚弱、无意识的肌肉痉挛以及意识混乱症状。</p>
+<h5 id="h20-h41">急性肾小管坏死的诊断</h5>
+<ul>
+<li>血液和尿液检测</li>
+</ul>
+<p>若血检显示患者有肾受损的迹象，且其病因可能为大手术、低血压或令肾脏受损的药物，则医生一般首先会怀疑其罹患该疾病。由于类似结果可见于脱水患者，因此医生会通过其他血检和尿检来诊断急性肾小管坏死。</p>
+<h5 id="h20-h42">急性肾小管坏死的治疗</h5>
+<ul>
+<li>支持性治疗</li>
+</ul>
+<p>停用损害肾脏的药物。医生按需求通过静脉输注液体，以帮助维持肾脏的正常血流。治疗感染和其他基础疾病。对支持治疗无反应的患者可能需要进行透析治疗。</p>
+<h5 id="h20-h43">急性肾小管坏死的预后</h5>
+<p>预后取决于引起急性肾小管坏死的疾病是否得到纠正，以及肾脏是否能继续产生足量的尿液。若治疗效果较快，肾功能一般在 1 到 3
+周内就恢复正常。病情更严重者，尤其是需要重症监护室护理者，其死亡风险更大。</p>
+<h5 id="h20-h44">急性肾小管坏死的预防</h5>
+<p>如果患者病情危重，医生会施以静脉液体以及药物（有时）来维持重病者的血压，以期保持肾脏的正常血流。尽可能避免使用损害肾脏的药物。若需要使用这些药物，则要密切监控肾功能。糖尿病患者要控制血糖水平。</p>
+<h4 id="h20-h45">肾小管间质性肾炎</h4>
+<p>肾小管间质性肾炎是肾小管及其周围组织（间质组织）的炎症。</p>
+<ul>
+<li>
+<p>病因包括损害肾脏的过敏反应、疾病、药物及毒素。</p>
+</li>
+<li>
+<p>患者有尿痛、腰或侧腹疼痛、发热或皮疹。</p>
+</li>
+<li>
+<p>血和尿化验可以发现肾损害。</p>
+</li>
+<li>
+<p>停止暴露于有害药物或毒素并治疗基础疾病可以改善肾功能。</p>
+</li>
+</ul>
+<p>（也请参阅肾脏滤过疾病概述。）</p>
+<p>肾小管间质性肾炎可为：</p>
+<ul>
+<li>
+<p>急性（突然）</p>
+</li>
+<li>
+<p>慢性（渐进性）</p>
+</li>
+</ul>
+<p>肾小管间质性肾炎常导致肾衰竭（失去大部分肾功能）。可由多种疾病、药物、毒素或放射线损伤肾脏而引起。肾小管损伤导致血液中电解质（例如钠和钾）的量变化或肾脏浓缩尿液的能力问题，导致尿液过度稀释。浓缩尿液问题导致每日尿量增加（多尿），难以维持血液中水和电解质的适当平衡。</p>
+<p>小管间质性肾炎的继发病因</p>
+<ol>
+<li><strong>疾病</strong><ul>
+<li>肾脏感染（肾盂肾炎）</li>
+<li>多发性骨髓瘤</li>
+<li>多囊性肾病</li>
+<li>结节病</li>
+<li>镰状细胞贫血</li>
+<li>干燥综合征</li>
+<li>系统性红斑狼疮（狼疮）</li>
+<li>膀胱输尿管反流（尿液从膀胱返流进入输尿管，可发生于尿路感染的儿童）</li>
+</ul>
+</li>
+<li><strong>药物</strong><ul>
+<li>别嘌呤醇</li>
+<li>移植后抗排异药物（如环孢霉素和他克莫司）</li>
+<li>某些抗生素（如盘尼西林、头孢菌素类药物、利福平、环丙沙星以及磺胺甲恶唑/甲氧苄氨嘧啶等磺胺类药物）</li>
+<li>化疗药物</li>
+<li>某些利尿剂（如速尿灵和布美他尼）</li>
+<li>锂</li>
+<li>非甾体类抗炎药 (NSAID)</li>
+<li>质子泵抑制剂（如奥美拉唑或兰索拉唑）</li>
+</ul>
+</li>
+<li><strong>毒素性</strong><ul>
+<li>马兜铃酸</li>
+<li>镉</li>
+<li>电极</li>
+</ul>
+</li>
+</ol>
+<h5 id="h20-h46">肾小管间质性肾炎的病因</h5>
+<p>引起急性肾小管间质性肾炎最常见的原因是对药物的过敏反应。如青霉素、磺胺等抗生素、利尿剂和非甾体类抗炎药
+(NSAID)——包括阿司匹林——均可能触发变态反应。从暴露于引起变态反应的过敏原到发生急性肾小管间质性肾炎的时间约 3 天到 5 周不等。</p>
+<p>药物也可通过非过敏机制引起肾小管间质性肾炎。例如，NSAIDs可以缓慢损害肾脏，约18个月可引起慢性肾小管间质性肾炎。</p>
+<p>肾脏感染（肾盂肾炎）也可以引起急性或慢性肾小管间质性肾炎。不易导致肾衰竭，除非炎症引起尿道阻塞或肾盂肾炎累及双侧肾脏。</p>
+<p>肾小管间质性肾炎可由主要影响肾脏的免疫疾病引起，如抗肾小管基底膜（抗 TBM）抗体相关间质性肾炎。</p>
+<h5 id="h20-h47">肾小管间质性肾炎的症状</h5>
+<p>一些患者症状轻微或没有症状。当出现症状时，非常多变，可以突然或逐渐出现。</p>
+<h6 id="h20-h48">急性肾小管间质性肾炎</h6>
+<p>当肾小管间质性肾炎突然发生时，尿量可以正常或减少。有时尿量过度，患者会有尿频和起夜（夜尿）。发热、尿痛、脓尿和腰部或胁腹部疼痛。如果病因是过敏反应，症状还包括发热和皮疹。</p>
+<h6 id="h20-h49">慢性肾小管间质性肾炎</h6>
+<p>当肾小管间质性肾炎逐渐起病并加重时，首先出现肾衰竭的症状，如瘙痒、疲乏、食欲下降、恶心、呕吐和呼吸困难。在疾病早期，血压可以正常或仅轻度升高。尿量可以增多或正常。</p>
+<h5 id="h20-h50">肾小管间质性肾炎的诊断</h5>
+<ul>
+<li>
+<p>实验室检查</p>
+</li>
+<li>
+<p>有时需要影像学检查</p>
+</li>
+</ul>
+<p>实验室检查（肾功能检测）常可以提示肾衰竭，如血液中废物水平升高，或其他特征性异常（如代谢性酸中毒、低钾血症、低尿酸血症或低磷酸盐血症）。肾活检是确诊肾小管间质性肾炎的金标准，但通常很少进行，除非病因不明或考虑使用糖皮质激素治疗时。</p>
+<p>当肾小管间质性肾炎突然发生时，尿液可能接近正常，仅有少量蛋白或少量白细胞，但有时异常又很严重。尿中可出现大量白细胞，包括嗜酸性粒细胞。嗜酸性粒细胞几乎不在尿液中出现，一旦出现，提示患者发生了过敏反应所引起的急性肾小管间质性肾炎。这时，血液中的嗜酸性粒细胞也会增多。</p>
+<p>医生可能会要求进行超声检查、放射性核素扫描或两者皆有。当病因是过敏反应时，由于过敏反应会引发炎症，肾脏通常变大。这种增大可以通过放射性核素扫描或超声检查看到，这些是对急性肾小管间质性肾炎与其他突发性肾病进行区分的影像学研究。</p>
+<h5 id="h20-h51">肾小管间质性肾炎的治疗</h5>
+<ul>
+<li>
+<p>病因治疗</p>
+</li>
+<li>
+<p>皮质类固醇</p>
+</li>
+<li>
+<p>透析或肾移植</p>
+</li>
+</ul>
+<h6 id="h20-h52">急性肾小管间质性肾炎</h6>
+<p>治疗急性肾小管间质性肾炎的第一步是停止暴露于导致肾损伤的药物或毒素和治疗基础疾病。当某些疾病（如系统性红斑狼疮和干燥综合征）或过敏反应是肾小管间质性肾炎的病因时，糖皮质激素治疗会促进肾功能的恢复。如果肾功能恶化，并发生肾衰竭，常需要透析治疗。发生不可逆肾损伤的病例，肾功能不全可变为慢性。</p>
+<h6 id="h20-h53">慢性肾小管间质性肾炎</h6>
+<p>慢性肾小管间质性肾炎通过停止致病药物或毒素或治疗基础疾病来治疗。通常使用支持性护理，如控制血压。药物可用于减缓肾病进展。不可逆的严重肾损害，不论原因如何，均导致需要透析或肾移植治疗。</p>
+<h5 id="h20-h54">肾小管间质性肾炎的预后</h5>
+<p>当停止使用有害药物或针对基础疾病的治疗有效时，肾功能常会有所改善，尽管肾脏可能出现瘢痕。若有害药物为非甾体类抗炎药 (NSAID)，则预后会不佳。</p>
+<p>当炎症逐渐发生时，对肾脏不同部位的损伤速度不同。然而，肾损害通常会进展到大多数或全部双肾组织均受累并且不可逆。</p>
+<h4 id="h20-h55">反流性肾病</h4>
+<h5 id="h20-h56">（膀胱输尿管反流）</h5>
+<p>反流性肾病是因尿流从膀胱回流到输尿管和肾脏而引起的肾脏瘢痕。</p>
+<p>（也请参阅肾脏滤过疾病概述和尿液反流。）</p>
+<p>正常情况下，在膀胱与输尿管连接处，输尿管隧道会稍微向膀胱壁倾斜。膀胱壁肌肉会帮助保持输尿管末端关闭，因此尿液只能从输尿管到膀胱这一个方向流动。一些人出生时就有输尿管与膀胱连接处异常，尿液会在排尿时从膀胱回流到输尿管。该病症被称为膀胱输尿管反流
+(VUR)，其可发生于一侧或双侧输尿管。尿液回流令尿路感染 (UTI) 的发病率上升，并可导致肾发炎和瘢痕形成（一种称作反流性肾病的病症）。</p>
+<p>在患有导致发烧的 UTI 的人群中，约有 30% 至 45% 的儿童以及约 1% 的新生儿患有 VUR。VUR 有时有家族性发病，不常见于黑人。大约在 5
+岁后，儿童的 VUR 一般都会缓解。</p>
+<p>VUR 不会引起症状，但患有 VUR 的儿童可能会有 UTI
+反复发作。反流性肾病不会引起症状。患有反流性肾病的儿童有时会有慢性肾脏疾病（有时发生于青春期）。</p>
+<h5 id="h20-h57">反流性肾病的诊断</h5>
+<ul>
+<li>影像学检查</li>
+</ul>
+<p>医生怀疑下列儿童患有膀胱输尿管反流 (VUR)：</p>
+<ul>
+<li>
+<p>3 岁或以下患有 UTI 者</p>
+</li>
+<li>
+<p>5 岁或以下患有 UTI 并有发烧者</p>
+</li>
+<li>
+<p>反复发作 UTI 者</p>
+</li>
+<li>
+<p>患有 UTI 的任何年龄的男性</p>
+</li>
+</ul>
+<p>对于其近亲患有疾病的儿童，反复发作尿路感染 (UTI) 的儿童或成人，以及成像检查显示有肾脏瘢痕形成的人，医生有时也怀疑他们患有 VUR。</p>
+<p>若常规产前超声显示肾脏肿胀（称作肾盂积水），医生可能怀疑胎儿有 VUR。</p>
+<p>若怀疑有 VUR，医生可进行成像检查来检测可导致 VUR
+的肾脏与输尿管异常，以及可能导致的任何肾脏损伤。这些检查包括超声检查、排泄性膀胱尿道造影以及放射性核素膀胱尿道造影。若 VUR
+缓解但导致瘢痕，则瘢痕可见于成像检查。</p>
+<h5 id="h20-h58">反流性肾病的治疗</h5>
+<ul>
+<li>
+<p>有时需要接受抗生素治疗预防感染</p>
+</li>
+<li>
+<p>有时需要进行手术</p>
+</li>
+</ul>
+<p>患有膀胱输尿管反流 (VUR) 的儿童及其父母应认识到尿路感染 (UTI)
+的症状因年龄而不同。其可包括发烧、呕吐、排尿灼烧感以及无法控制膀胱。若回流症状为中度或严重，儿童需要服用抗生素来预防
+UTI。但是还不清楚服用抗生素能否预防肾损伤。</p>
+<p>患有严重 VUR 的儿童有时须接受旨在增强输尿管到膀胱开口的周围组织的手术，从而阻止尿液回流到输尿管。</p>
+<h5 id="h20-h59">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国肾脏基金会，膀胱输尿管反流 (VUR)</p>
+</li>
+<li>
+<p>美国国家肾脏基金会，婴儿和儿童膀胱输尿管反流 (VUR)</p>
+</li>
+</ol>
+<h3 id="h20-h60">肾血管疾病</h3>
+<h4 id="h20-h61">肾血管疾病概述</h4>
+<p>肾脏的血液供应对维持正常的肾功能非常重要。任何阻断或减少血流的情况都能引起肾脏损伤或肾功能不全，而且如果长期存在还可能导致血压升高（高血压）。当为肾脏供血的动脉被完全阻塞时，接受该动脉血液供应的一部分或整个肾脏就会坏死（肾梗死）。肾梗死可导致肾脏无法处理和排泄身体的废物（肾衰竭）。</p>
+<p>肾脏的血液供应</p>
+<p>肾血管疾病的病因很多，包括肾动脉阻塞或静脉阻塞、血管炎症（血管炎）、肾脏或血管的外伤及其他情况。例如系统性硬化病（硬皮病）和镰状细胞病可累及肾脏，有时导致慢性肾病。累及肾脏的系统性硬化病也可以引起高血压危象（恶性高血压）。肾脏血管疾病分为以下主题：</p>
+<ul>
+<li>
+<p>动脉粥样栓塞性肾脏疾病</p>
+</li>
+<li>
+<p>肾动脉阻塞</p>
+</li>
+<li>
+<p>肾皮质坏死</p>
+</li>
+<li>
+<p>高血压性小动脉性肾硬化症</p>
+</li>
+<li>
+<p>肾静脉血栓形成</p>
+</li>
+</ul>
+<h5 id="h20-h62">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国肾脏病患者协会 (AAKP)：美国肾脏病患者协会通过在肾病患者中教育、倡导和促进社区意识来改善患者的生活。</p>
+</li>
+<li>
+<p>美国肾脏病基金会 (AKF)：美国肾脏病基金会提供有关肾脏疾病和肾脏移植、基于需求的财务援助的信息，以帮助管理医疗费用、为医疗专业人员举办网络研讨会和宣传机会。</p>
+</li>
+<li>
+<p>美国国家肾脏基金会 (NKF)：这个信息交流中心提供一切信息，包括有关肾功能基础知识的信息，以及为肾病患者提供治疗和支持、继续医学教育课程、研究机会以及为医疗专业人员提供资助的信息。</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化系统和肾脏疾病研究所 (NIDDK)：肾脏疾病的一般信息，包括研究发现、统计和社区健康及外展计划。</p>
+</li>
+</ol>
+<h4 id="h20-h63">动脉粥样栓塞性肾脏疾病</h4>
+<p>小知识</p>
+<p>动脉粥样栓塞性疾病是指大量动脉粥样硬化的栓子从位于肾动脉以上的动脉脱落栓塞到肾动脉的最小分支，引起肾衰竭。</p>
+<ul>
+<li>
+<p>动脉粥样栓塞通常是外科手术的并发症或在已发生动脉粥样硬化的主动脉上进行操作而造成。</p>
+</li>
+<li>
+<p>可以出现肾衰竭、足趾变蓝或双足及下肢皮肤网状青斑。</p>
+</li>
+<li>
+<p>可能需要摘除并分析一片肾组织（活检）来确诊。</p>
+</li>
+</ul>
+<p>（也请参阅肾血管疾病概述。）</p>
+<h5 id="h20-h64">动脉粥样栓塞性肾脏疾病的病因</h5>
+<p>动脉粥样硬化斑块附着于硬化的主动脉管壁，其微小碎片脱落并随血液流动，形成栓子（动脉粥样栓子）。一些栓子达到肾动脉最小的分支，部分阻塞肾脏血液供应。通常，这一过程同时影响双侧肾脏，且程度相当。粥样硬化栓子也可能进入其他器官，阻塞血流。</p>
+<p>当主动脉管壁动脉粥样硬化严重时，脂质碎片可自发脱落。当进行外科手术或血管成形术或某种与主动脉有关的显像操作（如动脉造影）时，附着于主动脉管壁上的脂质也可以脱落，造成栓塞并发症。动脉粥样栓塞性肾疾病更常见于老年人。</p>
+<h5 id="h20-h65">动脉粥样栓塞性肾脏疾病的症状</h5>
+<p>动脉粥样栓塞性肾脏疾病可能引起肾脏无法过滤血液中的废物，且该病症可能是急性或缓慢进展的（急性肾损伤、慢性肾病或肾衰竭）。随着肾衰竭时间的延长及程度的加重，可出现症状，初期是疲劳、恶心、食欲下降、瘙痒和注意力不集中。症状可反映出肾衰竭引起的肌肉、大脑、神经、心脏、消化道和皮肤等异常。</p>
+<p>动脉粥样栓塞也可以引起其他器官出现症状。如果栓塞发生在上肢或下肢，可出现蓝/黑趾或皮肤网状青/黑斑，甚至坏疽。栓塞发生在眼睛则可引起突然失明。</p>
+<h5 id="h20-h66">动脉粥样栓塞性肾脏疾病的诊断</h5>
+<ul>
+<li>
+<p>血液和尿液检测</p>
+</li>
+<li>
+<p>有时进行肝活检</p>
+</li>
+</ul>
+<p>若在接受涉及主动脉的手术后经血液检查发现有肾功能衰退，医生会怀疑患者患有动脉粥样栓塞性肾脏疾病。也可进行常规尿检。</p>
+<p>肾活检是医生用于确诊动脉粥样栓塞性肾脏疾病的最佳方法，但一般不需要使用。肾组织标本显微镜检显示小动脉内的脂肪栓子是特征性的诊断依据。检查皮肤或肌肉标本也有助于明确诊断。</p>
+<p>有时需要进行主动脉超声来确定栓子的来源。</p>
+<h5 id="h20-h67">动脉粥样栓塞性肾脏疾病的治疗</h5>
+<ul>
+<li>
+<p>治疗栓子来源</p>
+</li>
+<li>
+<p>高血压和高胆固醇的治疗</p>
+</li>
+<li>
+<p>有时透析</p>
+</li>
+</ul>
+<p>虽然大多数动脉粥样硬化性栓塞性肾病患者可以存活，但仍有三分之一到一半的患者会发生肾衰竭，需要透析治疗。</p>
+<p>有时可治疗栓塞的根源从而防止新栓塞的形成，但目前尚无去除现有肾动脉粥样栓塞的直接治疗办法。治疗即是给患者尽可能好的支持。例如，治疗高血压和高胆固醇，通常使用他汀类药物。肾衰竭发生时可能需要透析，但有时，肾功能最终可以恢复。</p>
+<p>长期治疗还侧重于预防和治疗潜在的动脉粥样硬化。</p>
+<h5 id="h20-h68">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国肾脏病患者协会 (AAKP)：美国肾脏病患者协会通过在肾病患者中教育、倡导和促进社区意识来改善患者的生活。</p>
+</li>
+<li>
+<p>美国肾脏病基金会 (AKF)：美国肾脏病基金会提供有关肾脏疾病和肾脏移植、基于需求的财务援助的信息，以帮助管理医疗费用、为医疗专业人员举办网络研讨会和宣传机会。</p>
+</li>
+<li>
+<p>美国国家肾脏基金会 (NKF)：这个信息交流中心提供一切信息，包括有关肾功能基础知识的信息，以及为肾病患者提供治疗和支持、继续医学教育课程、研究机会以及为医疗专业人员提供资助的信息。</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化系统和肾脏疾病研究所 (NIDDK)：肾脏疾病的一般信息，包括研究发现、统计和社区健康及外展计划。</p>
+</li>
+</ol>
+<h4 id="h20-h69">肾动脉阻塞</h4>
+<p>小知识</p>
+<p>逐渐变窄（狭窄）或突然完全的阻塞（闭塞）可能影响为右侧或左侧肾、分支或它们整体供血的动脉。</p>
+<ul>
+<li>
+<p>肾动脉阻塞可引起肾衰竭或高血压。</p>
+</li>
+<li>
+<p>影像学检查可显示狭窄或阻塞的动脉。</p>
+</li>
+<li>
+<p>可以清除阻塞物或扩张狭窄的动脉，改善病情。</p>
+</li>
+</ul>
+<p>（也请参阅肾血管疾病概述。）</p>
+<p>肾动脉有两条，一条为右肾供血，另一条为左肾供血。这些动脉进一步分为很多小动脉。</p>
+<h5 id="h20-h70">肾动脉阻塞的病因</h5>
+<p>肾动脉及其较大或中等分支的阻塞并不常见。原因包括</p>
+<ul>
+<li>
+<p>血栓从身体其他部位进入肾动脉</p>
+</li>
+<li>
+<p>肾动脉内形成血栓</p>
+</li>
+<li>
+<p>主动脉或肾动脉内膜撕裂</p>
+</li>
+<li>
+<p>肾动脉壁变厚</p>
+</li>
+</ul>
+<p>多数情况下，阻塞由来源于身体其他部位的栓子流入肾动脉所致。在典型病例中，血栓常来源于心脏内的大块血栓或主动脉内脂肪沉积（粥样斑块）的碎块（请参阅动脉粥样栓塞性肾脏疾病）。</p>
+<p>另外，肾动脉内原位的血栓形成也可以造成肾动脉阻塞，肾动脉受损的部位常易形成血栓。突发损伤可以由医疗操作引起，如外科手术、血管造影或血管成形术。肾动脉的动脉粥样硬化、动脉炎（动脉的炎症）或动脉瘤（动脉壁缓慢形成的凸出部分）的逐渐损伤或破坏也会促发局部血栓形成。</p>
+<p>主动脉或肾动脉内膜撕裂可引起肾动脉血流的突然中断。撕裂还可以导致动脉破裂。由于脂质沉积（动脉粥样硬化）或纤维物质形成（纤维肌性发育不良）而引起动脉管壁增厚、弹性降低的疾病，使得受累动脉易于撕裂。即便没有血栓，这些疾病也可以导致肾动脉的显著狭窄和部分阻塞。这种不伴有血栓的狭窄或阻塞称为肾动脉狭窄。</p>
+<h6 id="h20-h71">纤维肌性发育不良</h6>
+<p>纤维肌性发育不良是肾动脉阻塞的原因。纤维肌性发育不良好发于 20 至 50 岁的女性。病因不明。发病后，纤维物质使肾动脉变窄（肾动脉狭窄），通常为多个部位。</p>
+<p>成人的肾动脉狭窄约10%是由于纤维肌性发育不良。因纤维肌性发育不良引起的肾动脉狭窄常导致高血压。</p>
+<h5 id="h20-h72">肾动脉阻塞的症状</h5>
+<p>肾动脉的部分阻塞通常不会引发任何症状。如果是突然的完全闭塞，患者可出现下腰部持续疼痛，偶尔也出现下腹痛。完全阻塞可引起发热、恶心、呕吐和背痛。阻塞引起的出血可以使尿色变红或呈暗褐色，但较少见。当双侧肾动脉完全阻塞，或仅有一侧肾脏的患者一侧肾动脉完全阻塞时，可出现突然无尿和肾脏停止工作（一种称作急性肾损伤的疾病）。</p>
+<p>如果阻塞由肾动脉的栓子造成，患者还可能出现身体其他部位的栓塞，如小肠、大脑以及手指和足趾的皮肤。这些栓子可以造成相应部位的疼痛、小溃疡或坏疽或小卒中。</p>
+<p>若阻塞发展缓慢，则症状也会发展得更缓慢。即便得到了最佳治疗，患者仍有可能发生难以控制的高血压。还可能出现各种慢性肾病的症状，初期是疲劳、恶心、食欲下降、瘙痒和注意力不集中。症状反映了肌肉、大脑、神经、心脏、消化道和皮肤中的异常。</p>
+<p>一侧或双侧肾动脉逐渐阻塞可引起高血压或使原先得到控制的高血压变得难以控制。尽管服用多种降压药物，血压可能仍无法得到控制。有时，当给予肾动脉狭窄患者干扰肾脏代偿降低血流量正常能力的药物（如血管紧张素转换酶
+[ACE] 抑制剂、血管紧张素 II 受体阻滞剂 [ARB] 或肾素抑制剂）治疗高血压时，肾功能可能会迅速下降。如果及时停药，肾功能可以恢复。</p>
+<h5 id="h20-h73">肾动脉阻塞的诊断</h5>
+<ul>
+<li>
+<p>常规实验室检查</p>
+</li>
+<li>
+<p>影像学检查</p>
+</li>
+</ul>
+<p>医生可以根据患者的症状而疑诊肾动脉阻塞。常规实验室检查，如全血细胞计数、肾功能血检以及尿液分析（尿液显微镜检查），可为诊断提供进一步的线索。</p>
+<p>由于这些症状或实验室检查均无法具体指示阻塞，所以医生需要进行肾脏成像检查。计算机断层扫描 (CT) 血管造影、磁共振 (MR)
+血管造影、多普勒超声以及同位素灌注扫描可显示受累肾脏的血流减少或缺失。这些手段都各有其优缺点。如 CT 血管造影和 MR 血管造影都很准确，但 CT
+血管造影需要使用静脉不透 X
+线的造影剂，这会增加肾功能减退患者肾损害的风险。MR血管造影也需要静脉注射造影剂钆，钆会增加肾功能减退患者发生肾源性系统性纤维化的风险。肾源性系统性纤维化可引起全身瘢痕组织形成，不易被逆转或治愈。</p>
+<p>动脉造影是明确诊断的一个最准确的手段。进行动脉造影时，需要将导管插入动脉，后者有时会损伤肾动脉。另外，与 CT 血管造影一样，动脉造影需要使用不透 X
+线的造影剂，而后者增加肾损伤的风险。只有当医生考虑通过外科手术或血管成形术来解除阻塞时才建议进行动脉造影。医生可以通过经常定期反复进行血检来监测肾功能的恢复情况。</p>
+<p>有时需要进行超声心动图等其他检查来确定血栓的原因。</p>
+<h5 id="h20-h74">肾动脉阻塞的治疗</h5>
+<ul>
+<li>
+<p>预防或溶解血栓</p>
+</li>
+<li>
+<p>有时手术或用导管打开堵塞物</p>
+</li>
+</ul>
+<p>治疗目的是防止血流进一步恶化并恢复被阻断的血流。在血栓致病者中，常规治疗是抗凝血药物（请参阅药物和血栓）。这些药物首先是通过静脉给药，随后长期口服（有时要几个月或更长时间）。抗凝剂能够防止原始血栓增大，以及其他血栓的形成。溶解栓子的药物（纤溶剂或溶栓剂——请参阅药物和血栓）可能比抗凝剂更有效。但是，只有当动脉没有完全阻塞或栓子能够被快速溶解时，纤溶剂才能改善肾功能。完全阻塞30～60分钟后，就会造成肾脏永久性损伤。即便如此，发病
+3 小时内使用纤溶剂可能有益。</p>
+<p>可以进行外科手术开通被栓子阻塞的动脉，但这种治疗出现并发症和致死的风险均较高，并且与单用抗凝剂或溶栓剂相比，不能更有效的改善肾功能。药物治疗通常总是优先于外科手术。然而，外伤引起的肾动脉阻塞必须外科手术修复。</p>
+<p>为了缓解由动脉粥样硬化或肾动脉纤维肌性发育不良引起的阻塞，医生可能会进行血管成形术。在血管成形术中，医生使用一根末端带有球囊的导管穿过腹股沟的股动脉进入肾动脉。然后使球囊充气，强行打开阻塞血管。这一过程称为经皮经腔血管成形术。在进行该程序时，医生可以在动脉置入一个短的空心管（支架）来预防阻塞复发。如果血管成形术未成功，则需要外科手术解除阻塞或在阻塞部位进行旁路手术。</p>
+<p>尽管治疗后肾功能可以得到改善，但通常不能完全恢复。如果动脉由于来自身体其他部位（如心脏）的栓子而堵塞，预后比较差。栓子也可能随着血流达到身体其他部位（如大脑或小肠），引起相应部位的栓塞。</p>
+<p>长期治疗还侧重于预防和治疗潜在的动脉粥样硬化。</p>
+<p>肾动脉</p>
+<p>3D 模型</p>
+<p>动脉支架</p>
+<p>3D 模型</p>
+<h5 id="h20-h75">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国肾脏病患者协会 (AAKP)：美国肾脏病患者协会通过在肾病患者中教育、倡导和促进社区意识来改善患者的生活。</p>
+</li>
+<li>
+<p>美国肾脏病基金会 (AKF)：美国肾脏病基金会提供有关肾脏疾病和肾脏移植、基于需求的财务援助的信息，以帮助管理医疗费用、为医疗专业人员举办网络研讨会和宣传机会。</p>
+</li>
+<li>
+<p>美国国家肾脏基金会 (NKF)：这个信息交流中心提供一切信息，包括有关肾功能基础知识的信息，以及为肾病患者提供治疗和支持、继续医学教育课程、研究机会以及为医疗专业人员提供资助的信息。</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化系统和肾脏疾病研究所 (NIDDK)：肾脏疾病的一般信息，包括研究发现、统计和社区健康及外展计划。</p>
+</li>
+</ol>
+<h4 id="h20-h76">肾皮质坏死</h4>
+<p>小知识</p>
+<p>肾（肾脏）皮质坏死是为肾脏外层（肾皮质）供血的小动脉阻塞引起肾皮质组织坏死，可导致急性肾损伤。</p>
+<ul>
+<li>
+<p>通常原因是显著降低肾脏血压的疾病。</p>
+</li>
+<li>
+<p>症状包括褐色尿、尿量减少、发热、侧腹疼痛。</p>
+</li>
+<li>
+<p>有时需要影像学检查或肾活检来确诊。</p>
+</li>
+</ul>
+<p>（也请参阅肾血管疾病概述。）</p>
+<p>肾皮质坏死可发生在任何年龄。约10%的病例发生在婴儿和儿童。</p>
+<h5 id="h20-h77">肾皮质坏死的病因</h5>
+<p>半数以上的<strong>新生儿</strong> 在分娩时伴发胎盘早剥。第二常见的原因是血流的细菌感染（脓毒症）。</p>
+<p><strong>在儿童中</strong> ，肾皮质坏死可继发于严重感染、严重脱水、休克或溶血性尿毒症综合征。</p>
+<p><strong>女性</strong> 患者的肾皮质坏死约半数发生在妊娠并发症之后，如胎盘早剥或异位胎盘、子宫出血、产后感染、羊水栓塞、胎死宫内和先兆子痫。</p>
+<p><strong>成人的其他病因</strong> 包括：严重感染、受伤失血、移植肾排异、烧伤、胰腺炎症（胰腺炎）、蛇咬伤、使用某些药物及某些化学物质中毒。</p>
+<h5 id="h20-h78">肾皮质坏死的症状</h5>
+<p>由于有血，尿色可变为红色或深褐色。常出现沿腰部两侧的疼痛。发热较常见。常伴随血压改变，如轻度高血压或低血压。尿流变慢或停止。</p>
+<h5 id="h20-h79">肾皮质坏死的诊断</h5>
+<ul>
+<li>
+<p>常规血液和尿液检测</p>
+</li>
+<li>
+<p>影像学检查</p>
+</li>
+<li>
+<p>有时肾脏活检</p>
+</li>
+</ul>
+<p>由于肾皮质坏死与其他类型的急性肾损伤表现相似，医生较难做出诊断。有易感疾病的患者出现肾皮质坏死的症状时，医生应根据症状和常规血液和尿液检查结果疑诊本病。影像学检查如超声或计算机断层扫描血管造影（CT
+血管造影）常可以确诊。肾活检可为医生提供最准确的诊断信息，但是活检意味着摘取肾组织，还可能导致并发症，如果诊断已经非常明确，就无需肾活检。因此，并非每位患者都需要进行肾活检。</p>
+<h5 id="h20-h80">肾皮质坏死的治疗</h5>
+<ul>
+<li>
+<p>支持性治疗</p>
+</li>
+<li>
+<p>基础疾病的治疗</p>
+</li>
+</ul>
+<p>治疗主要是支持治疗，可能包括静脉输液、输血、抗生素、透析或联合使用几种治疗方法。在条件允许的情况下，导致皮质坏死的疾病可得到治疗。</p>
+<p>约 80% 的患者可以存活 1 年或更长时间，尽管许多患者需要终身透析或肾移植。</p>
+<h5 id="h20-h81">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国肾脏病患者协会 (AAKP)：美国肾脏病患者协会通过在肾病患者中教育、倡导和促进社区意识来改善患者的生活。</p>
+</li>
+<li>
+<p>美国肾脏病基金会 (AKF)：美国肾脏病基金会提供有关肾脏疾病和肾脏移植、基于需求的财务援助的信息，以帮助管理医疗费用、为医疗专业人员举办网络研讨会和宣传机会。</p>
+</li>
+<li>
+<p>美国国家肾脏基金会 (NKF)：这个信息交流中心提供一切信息，包括有关肾功能基础知识的信息，以及为肾病患者提供治疗和支持、继续医学教育课程、研究机会以及为医疗专业人员提供资助的信息。</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化系统和肾脏疾病研究所 (NIDDK)：肾脏疾病的一般信息，包括研究发现、统计和社区健康及外展计划。</p>
+</li>
+</ol>
+<h4 id="h20-h82">高血压性小动脉性肾硬化症</h4>
+<p>小知识</p>
+<p>高血压性小动脉性肾硬化症是一种因长期控制不佳的高血压（血压高）而导致的进展性肾损害。</p>
+<ul>
+<li>
+<p>患者可出现食欲不振、恶心、呕吐、瘙痒和混乱等慢性肾病的症状。</p>
+</li>
+<li>
+<p>患者还可能出现因高血压导致其他器官受损的相关症状。</p>
+</li>
+<li>
+<p>医生根据患者的高血压病史、超声以及血检结果做出诊断。</p>
+</li>
+<li>
+<p>治疗办法为严格控制血压。</p>
+</li>
+</ul>
+<p>（也请参阅肾血管疾病概述。）</p>
+<p>高血压性小动脉性肾硬化症因长期（慢性）高血压导致肾脏组织（包括小血管、肾小球、肾小管以及肾小管间质组织）损坏而引起。结果导致进展性慢性肾病。慢性高血压还可损害心脏，导致心力衰竭。高血压还会令心脏病与卒中的发病风险上升。</p>
+<p>只有少数患者的高血压性肾硬化症会发展为肾衰竭。但是由于慢性高血压和肾硬化症比较常见，高血压性肾硬化症是肾衰竭最常见的病因之一。</p>
+<p><strong>危险因素</strong> 包括</p>
+<ul>
+<li>
+<p>老年人</p>
+</li>
+<li>
+<p>控制不佳的高血压</p>
+</li>
+<li>
+<p>存在其他肾脏疾病（例如，糖尿病性肾病）</p>
+</li>
+</ul>
+<p>黑人风险较高，但尚不明确该风险上升是因为治疗欠佳的高血压更常见于黑人，还是因为黑人在基因上更容易受到因高血压导致的肾脏损害所致。</p>
+<h5 id="h20-h83">高血压性小动脉性肾硬化症的症状</h5>
+<p>可发生慢性肾病的症状，如食欲不振、恶心、呕吐、瘙痒、嗜睡或意识混乱、体重下降以及口中有异味等。</p>
+<h5 id="h20-h84">高血压性小动脉性肾硬化症的诊断</h5>
+<ul>
+<li>
+<p>常规血液检查</p>
+</li>
+<li>
+<p>其他测试来检测对其他器官的损害和其他肾损伤的原因</p>
+</li>
+</ul>
+<p>若常规血检显示高血压患者的肾功能正在恶化，则可怀疑诊断。当体检或检查结果表明有因高血压导致器官损害的证据时，医生可做出诊断。这些损害可以是通过检眼镜观察到的视网膜变化，或通过心电图
+(ECG) 或超声心动图检测到的心脏异常的证据。</p>
+<p>应进行尿检以检测可能导致肾脏疾病的其他疾病。</p>
+<p>应进行超声来排除肾脏损害的其他原因。其可能显示肾脏尺寸有所萎缩。只有在诊断还不明确时才会进行肾活检。</p>
+<p>实验室检测</p>
+<p>肝功检查</p>
+<h5 id="h20-h85">高血压性小动脉性肾硬化症的治疗</h5>
+<ul>
+<li>控制血压</li>
+</ul>
+<p>治疗包括严格的血压控制。多数患者需要组合使用多种药物，包括血管紧张素 II 受体拮抗剂 (ARB) 或血管紧张素转换酶 (ACE)
+抑制剂，且可能需要使用钙通道阻滞剂、噻嗪类利尿剂或
+β-受体阻滞剂。减肥、锻炼以及限制盐和水的摄入也有助于控制血压。慢性肾病应通过限制液体与盐的摄入以及（有时）透析来控制。</p>
+<h5 id="h20-h86">高血压性小动脉性肾硬化症的预后</h5>
+<p>预后一般取决于血压控制的情况和肾损害的程度。肾损害在一般情况下都进展缓慢。在 5 到 10 年后，仅有 1% 到 2% 的患者出现严重的肾功能不全。</p>
+<h5 id="h20-h87">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国肾脏病患者协会 (AAKP)：美国肾脏病患者协会通过在肾病患者中教育、倡导和促进社区意识来改善患者的生活。</p>
+</li>
+<li>
+<p>美国肾脏病基金会 (AKF)：美国肾脏病基金会提供有关肾脏疾病和肾脏移植、基于需求的财务援助的信息，以帮助管理医疗费用、为医疗专业人员举办网络研讨会和宣传机会。</p>
+</li>
+<li>
+<p>美国国家肾脏基金会 (NKF)：这个信息交流中心提供一切信息，包括有关肾功能基础知识的信息，以及为肾病患者提供治疗和支持、继续医学教育课程、研究机会以及为医疗专业人员提供资助的信息。</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化系统和肾脏疾病研究所 (NIDDK)：肾脏疾病的一般信息，包括研究发现、统计和社区健康及外展计划。</p>
+</li>
+</ol>
+<h4 id="h20-h88">肾静脉血栓形成</h4>
+<p>小知识</p>
+<p>肾静脉血栓形成是指将血液运出肾脏的肾静脉被血栓阻塞。</p>
+<ul>
+<li>
+<p>血栓可损害肾脏。</p>
+</li>
+<li>
+<p>只有当血栓突然形成时症状才比较明显。</p>
+</li>
+<li>
+<p>磁共振血管造影、多普勒超声检查或计算机断层扫描血管造影可以确诊。</p>
+</li>
+<li>
+<p>治疗包括抗凝血药物、溶栓（纤维蛋白溶解）药以及去除血栓。</p>
+</li>
+</ul>
+<p>（也请参阅肾血管疾病概述。）</p>
+<h5 id="h20-h89">肾静脉血栓形成的病因</h5>
+<p>在成人中，肾静脉血栓形成<strong>最常见的病因</strong> 是</p>
+<ul>
+<li>
+<p>癌症</p>
+</li>
+<li>
+<p>肾病综合征</p>
+</li>
+</ul>
+<p>在肾病综合征中，肾脏失去正常过滤血液的能力，使大量蛋白质不适当地释放到尿液中。血液也有形成血栓的趋势。</p>
+<p>肾癌或造成肾静脉或其流入的下腔静脉受压的疾病（如肿瘤）也可导致肾静脉血栓形成。其他可能的原因有凝血功能异常（高凝状态）、血管炎、系统性红斑狼疮（狼疮）、镰状细胞疾病或影响肾脏的糖尿病、使用口服避孕药、外伤、可卡因使用障碍或（罕见的）移动性血栓静脉炎——一种全身不同部位的静脉先后形成血栓的疾病。</p>
+<h5 id="h20-h90">肾静脉血栓形成的症状</h5>
+<p>肾静脉血栓形成常见于成人。通常是缓慢起病，没有任何症状。当血栓碎片脱落并从肾静脉随血液回流至肺（肺栓塞）时，可以为医生提供偶然的线索。这会导致患者突然出现气短及胸痛，并在呼吸时加重。其他患者可见尿量减少。</p>
+<p>大多数儿童和少数成人表现为突然起病，且进展迅速。疼痛常常是首发症状，典型者出现下位肋骨后方及臀部疼痛。患者可以出现发热、恶心、呕吐、尿量减少和血尿。</p>
+<h5 id="h20-h91">肾静脉血栓形成的诊断</h5>
+<ul>
+<li>
+<p>血液和尿液检测</p>
+</li>
+<li>
+<p>影像学检查</p>
+</li>
+</ul>
+<p>血检可表明肾脏处理和排泄身体废物的能力减弱（肾衰竭）。也可进行常规尿检。</p>
+<p>医生使用磁共振 (MR) 血管造影、多普勒超声以及计算机断层扫描 (CT) 血管造影等检查来诊断肾静脉血栓形成（请参阅尿路的成像检查）。MR 血管造影和
+CT
+血管造影准确度高，无需向体内动脉或静脉插入导管。超声结果不那么准确，但非常安全。如果阻塞突然发生，超声可显示肾脏扩大。多普勒超声可发现肾静脉中无血流。下腔静脉或肾静脉的
+X 线检查，需要在向动脉或深静脉（静脉造影）中注入不透 X 线的造影剂后进行，它是准确性最高的检查，但可能导致血栓脱落并随血流移动，成为栓子，可引起并发症。</p>
+<h5 id="h20-h92">肾静脉血栓形成的治疗</h5>
+<ul>
+<li>
+<p>基础疾病的治疗</p>
+</li>
+<li>
+<p>预防或溶解血栓的药物</p>
+</li>
+<li>
+<p>很少情况下进行手术</p>
+</li>
+</ul>
+<p>要治疗基础疾病。</p>
+<p>肾静脉血栓形成的治疗包括使用抗凝血药物，它通常能通过阻止进一步的血栓形成并降低肺栓塞风险而改善肾功能。有时需要向静脉插入一根导管，以注入溶解血栓的药物（纤溶剂）或摘除血栓（称作血栓摘除术）。很少需要外科手术清除肾静脉内的血凝块。</p>
+<p>预后取决于血栓形成的原因、并发症及肾脏损害的程度。本病极少致死，死亡病例多有致命的基础疾病或并发症，如肺栓塞。对肾功能的影响取决于单侧还是双侧肾脏受累、血流是否恢复以及栓塞前的肾脏功能情况。</p>
+<h5 id="h20-h93">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国肾脏病患者协会 (AAKP)：美国肾脏病患者协会通过在肾病患者中教育、倡导和促进社区意识来改善患者的生活。</p>
+</li>
+<li>
+<p>美国肾脏病基金会 (AKF)：美国肾脏病基金会提供有关肾脏疾病和肾脏移植、基于需求的财务援助的信息，以帮助管理医疗费用、为医疗专业人员举办网络研讨会和宣传机会。</p>
+</li>
+<li>
+<p>美国国家肾脏基金会 (NKF)：这个信息交流中心提供一切信息，包括有关肾功能基础知识的信息，以及为肾病患者提供治疗和支持、继续医学教育课程、研究机会以及为医疗专业人员提供资助的信息。</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化系统和肾脏疾病研究所 (NIDDK)：肾脏疾病的一般信息，包括研究发现、统计和社区健康及外展计划。</p>
+</li>
+</ol>
+<h3 id="h20-h94">囊性肾病</h3>
+<h4 id="h20-h95">获得性肾囊肿</h4>
+<p>有时候肾脏内部会产生一个或多个液性包囊（囊肿），而不造成严重的肾脏问题。</p>
+<p>获得性囊肿一般不会引发症状或影响肾功能。一侧或双侧肾中可能会形成单个或多个囊肿。</p>
+<p>单个囊肿和多个囊肿（更常见）的原因还不明确。但是，多个囊肿更常见于慢性肾病患者，尤其是透析多年的患者。在透析超过 10 年的患者中，有 50%
+以上的患者出现了囊肿。</p>
+<p>获得性囊肿通常不会诱发症状，但患者偶有尿液带血（血尿）、侧腰部（胁腹部）疼痛或感染（一般会导致发烧和侧腰部疼痛）。患有获得性囊肿的患者（尤其是接受肾移植或透析多年的患者）有罹患肾癌的风险。因此，一些医生使用超声或计算机断层扫描
+(CT) 来定期监测患有获得性囊肿的患者。</p>
+<p>获得性囊肿通常是在因其他原因进行 CT 或超声检查时检测到的。</p>
+<p>囊肿会导致持续流血或可能需要引流的感染，或（少见）需要手术摘除部分或全部肾脏（部分或全部肾切除）。发展为肾癌的囊肿也可能需要肾切除术，但这只发生在极少数情况下。</p>
+<h5 id="h20-h96">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国肾脏基金会 (AKF)</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化系统和肾脏疾病研究所 (NIDDK)</p>
+</li>
+<li>
+<p>美国国家肾脏基金会 (NKF)</p>
+</li>
+</ol>
+<h4 id="h20-h97">肾脏的先天性囊性发育不良</h4>
+<h5 id="h20-h98">（先天性肾囊性发育不良）</h5>
+<p>肾脏的先天性囊性发育不良是一种类型广泛的出生缺陷，涉及肾脏和／或尿道并可能阻塞尿液流动。</p>
+<p>先天性囊性发育不良可影响单侧或双侧肾脏。肾脏的囊性发育不良可能是唯一的出生缺陷，或者也可能是与其他异常并发之综合征的一部分。异常可能影响尿道的其他部分，包括输尿管、膀胱或（少见）尿道、睾丸或腹壁肌肉。（请参阅图。）</p>
+<p>肾组织遭受一定量的损坏后，就会引发慢性肾病，有时候还会导致出现症状（通常伴有成长缓慢）。肾脏的先天性囊性发育不良一般在产前例行超声或在幼儿时期进行与肾脏无关的其他超声检查时发现。</p>
+<p>由于医生难以确定有多少肾组织未受影响并且功能正常，因此此病的预后具有高度不确定性。</p>
+<p>对于尿道的任何相关缺陷，其治疗方法是手术纠正（如需要）。若慢性肾病发展为终末期肾病（ESKD，或终末期肾衰竭），则可能需要进行透析或肾移植。</p>
+<h5 id="h20-h99">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国肾脏基金会 (AKF)</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化系统和肾脏疾病研究所 (NIDDK)</p>
+</li>
+<li>
+<p>美国国家肾脏基金会 (NKF)</p>
+</li>
+</ol>
+<h4 id="h20-h100">髓质海绵肾</h4>
+<p>髓质海绵肾是一种少见疾病，患者被尿液充盈的肾小管发生扩张。</p>
+<p>髓质海绵肾通常是由在胚胎发育期出现的非基因性异常引起。极少数情况下，本病由遗传引起。髓质海绵肾患者大多没有任何症状，但患者易于发生结石性肾区疼痛、血尿和肾脏感染。半数以上患者会发生肾脏钙质沉积。钙沉积可形成肾结石。结石会阻塞尿道（少见）。</p>
+<p>医生可能会根据症状以及因其他原因开展的成像检查的结果而怀疑有髓质海绵肾。如果有任何钙质沉积，肾脏的成像检查可发现。诊断一般通过计算机断层扫描 (CT)
+做出，该技术通常能够显示肾脏内部的钙沉积以及含尿肾小管的变宽（扩张）。</p>
+<p>大多数患者无需治疗。如果发生了感染或有钙质沉积并反复形成结石，则需要治疗。治疗钙结石可以大量饮水（＞2L/日）、低钠、正常钙、正常至低蛋白饮食。有时，医生建议患者服用噻嗪类利尿剂，以减少尿液中排泄的钙量。如出现尿路阻塞，则需外科手术治疗。合并感染时，需使用抗生素。</p>
+<h5 id="h20-h101">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国肾脏基金会 (AKF)</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化系统和肾脏疾病研究所 (NIDDK)</p>
+</li>
+<li>
+<p>美国国家肾脏基金会 (NKF)</p>
+</li>
+</ol>
+<h4 id="h20-h102">肾消耗病和常染色体显性肾小管间质性肾病</h4>
+<h5 id="h20-h103">（常染色体显性肾小管间质性肾病 [ADTKD]）</h5>
+<p>肾消耗病和常染色体显性肾小管间质性肾病是一组疾病，双肾内部深处出现被液体充盈的液囊（囊肿），最终导致慢性肾病伴随肾衰竭。</p>
+<ul>
+<li>
+<p>肾消耗病和常染色体显性肾小管间质性肾病是由遗传性基因缺陷引起的。</p>
+</li>
+<li>
+<p>包括过度排尿和口渴的症状始于肾消耗病的儿童期或青春期，以及常染色体显性肾小管间质性肾病的青春期或成年期。</p>
+</li>
+<li>
+<p>诊断基于家族史以及实验室检查、影像学和基因检测。</p>
+</li>
+<li>
+<p>通过控制肾功能障碍的后果来治疗这两种疾病；儿童也可能需要营养补充剂和生长激素。</p>
+</li>
+<li>
+<p>可能需要进行透析或肾移植以治疗肾衰竭。</p>
+</li>
+</ul>
+<p>肾消耗病和常染色体显性肾小管间质性肾病是一组遗传性疾病，可影响肾脏内部深处浓缩尿液并重吸收钠的微小管的发育。由于尿液中分泌出了过量的钠，导致身体和血液中的钠含量非常少。此外，血液内还可能累积过量的酸。受损的肾小管会发炎并出现瘢痕形成，最终导致出现慢性肾病
+(CKD)，严重者可导致终末期肾病 (ESKD，或终末期肾衰竭）。虽然这些疾病类似，但它们存在一些重大差异，尤其是遗传方式的差异以及 CKD
+加重时的年龄差异。</p>
+<p><strong>肾消耗病</strong> 是一种常染色体隐性遗传疾病，患者从双亲各遗传一个缺陷基因。通常从儿童时期或青年早期发病，并在青年早期出现肾衰竭。</p>
+<p><strong>常染色体显性肾小管间质性肾病</strong> 是一种常染色体显性遗传病，因此只需父母一方有缺陷基因即可遗传给下一代。终末期肾病常在 30-50
+岁之间出现。偶然，患者可以没有肾病家族史。这些患者可能由于新的基因突变（无明显诱因的基因变异）或缺陷基因存在于单亲或双亲却未被识别而发病。</p>
+<h5 id="h20-h104">肾消耗病和 ADTKD 的症状</h5>
+<p>患者的肾脏不能浓缩尿液并潴钠，因而产生过多体积的尿液，表现极度烦渴。</p>
+<p><strong>肾消耗病</strong>
+的症状在儿童一岁或以上年龄时就会显现。此病会导致成长速度缓慢以及儿童可能会骨质变弱。患者可能出现眼睛疾病和肝脏异常以及智力障礙（智力迟钝）。在孩童大龄期，CKD
+可导致贫血、高血压、恶心和虚弱。</p>
+<p><strong>常染色体显性肾小管间质性肾病</strong>
+的症状出现在青春期或成年早期。过度口渴及尿量异常方面不如肾消耗病那么严重。患者可能出现高血压。其他器官不受影响。有些患者会出现痛风。</p>
+<h5 id="h20-h105">肾消耗病和 ADTKD 的诊断</h5>
+<ul>
+<li>家族病史</li>
+</ul>
+<p>本病的家族史能够为诊断提供重要线索。实验室检测会显示肾功能较差、稀释尿及可能存在的低钠血症或低钾血症和高尿酸血症。</p>
+<p>计算机断层扫描 (CT) 和超声是通常用于检测囊肿的影像学检查。基因检测可明确诊断。</p>
+<h5 id="h20-h106">肾消耗病和 ADTKD 的治疗</h5>
+<ul>
+<li>
+<p>控制高血压</p>
+</li>
+<li>
+<p>管理贫血症</p>
+</li>
+<li>
+<p>保持血液中适量的钠和尿酸</p>
+</li>
+</ul>
+<p>治疗包括控制高血压和贫血以及血液中钠和尿酸的水平。成长缓慢的儿童可能需要服用营养补品或成长激素。痛风患者可用别嘌呤醇治疗。尤其是肾消耗病患者，其必须每日摄入大量的液体和盐（钠），以补偿大量稀释尿液的产生和过量排出的钠。当发生终末期肾衰竭时，可能需要进行透析或肾移植。</p>
+<h5 id="h20-h107">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国肾脏基金会 (AKF)</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化系统和肾脏疾病研究所 (NIDDK)</p>
+</li>
+<li>
+<p>美国国家肾脏基金会 (NKF)</p>
+</li>
+</ol>
+<h4 id="h20-h108">多囊肾病 (PKD)</h4>
+<h5 id="h20-h109">（常染色体显性多囊性肾病；ADPKD）</h5>
+<p>小知识</p>
+<p>多囊肾是一种遗传性疾病，双侧肾脏内形成了很多充满液体的囊。患病的肾脏会增大，但其中功能组织会减少。</p>
+<ul>
+<li>
+<p>多囊肾病由遗传基因缺陷引起。</p>
+</li>
+<li>
+<p>某些患者会出现一些并不会引起注意的轻度症状，而其他患者可能有腰痛、血尿、高血压以及肾结石引起的痉挛性疼痛。</p>
+</li>
+<li>
+<p>诊断基于对肾脏的超声、计算机断层扫描或磁共振成像。</p>
+</li>
+<li>
+<p>肾结石和感染需要治疗，且一多半患者最终需要透析或肾移植。</p>
+</li>
+</ul>
+<p>引起多囊肾病 (PKD)
+的基因缺陷有多个。有些为显性遗传，一种罕见类型为隐性遗传。也就是说，患者必须遗传一个亲代的显性基因或分别来自双亲的两个隐性基因。显性基因遗传的患者通常直到成年才出现症状。隐性基因遗传的患者在儿童时期就出现严重症状。</p>
+<p>多囊性肾病</p>
+<p>多囊肾病患者的双侧肾脏内会形成许多囊肿。囊肿逐渐扩大，破坏一部分或大部分正常的肾组织。</p>
+<p>基因缺陷导致肾脏内广泛形成囊肿。囊肿随着年龄而逐渐增大，并伴随血流量减少和肾内瘢痕形成。囊肿可能感染或出血。可形成肾结石。最终可能引发慢性肾病。基因缺陷也可引起身体其他部位形成囊肿，比如肝脏和胰腺。</p>
+<p>多囊性肾病：肾脏表面囊肿</p>
+<p>3D 模型</p>
+<h5 id="h20-h110">多囊性肾病的症状</h5>
+<p>隐性遗传的多囊性肾病 (PKD)
+较罕见，在儿童时期即可发病，囊肿可以极度增大，引起腹部凸出。病情严重的新生儿，由于胎儿肾衰竭导致肺部发育不良，可在出生后不久死亡。肝脏也可以受累，患儿在
+5-10 岁时，其连接肠道与肝脏（门脉系统）的血管可能会出现门静脉高压或高血压。最终，发生肝衰竭和慢性肾脏疾病。</p>
+<p>显性遗传的 PKD 较为常见，囊肿的数量和大小进展缓慢。一般而言，症状显现于成年早期或中期，多数都在 20 到 30
+岁之间。有时症状很轻，患者直到死亡都不知道自己患病。</p>
+<p>常见症状包括腹部或侧腹部（胁腹部）不适或疼痛、血尿、尿频和肾结石引起的剧烈痉挛性疼痛（腹绞痛）。另一些患者，由于有功能的肾组织减少，可出现乏力、恶心及其他慢性肾病有关的症状。有时囊肿会破裂，导致发烧而可能持续数周。反复尿路感染可使慢性肾病恶化。至少半数
+PKD 患者，在确诊时伴有高血压。</p>
+<h5 id="h20-h111">并发症</h5>
+<p>约三分之一显性 PKD 患者合并肝囊肿，但这些囊肿并不影响肝脏功能。患者还可能会出现腹疝或大肠壁憩室（憩室病），心脏瓣膜也会出现问题。约 10%
+的患者有颅内血管扩张（动脉瘤）。脑动脉瘤多会破裂出血，引发卒中。</p>
+<h5 id="h20-h112">多囊性肾病的诊断</h5>
+<ul>
+<li>
+<p>影像学检查</p>
+</li>
+<li>
+<p>基因检测</p>
+</li>
+</ul>
+<p>医生根据家庭病史或因其它原因所做的成像检查显示肾脏增大和囊肿而怀疑患有 PKD。超声、计算机断层扫描 (CT) 或磁共振成像 (MRI)
+可显示肾囊肿和肝囊肿的特征性表现。即便患者有 PKD
+的家族史，在症状出现以前医生也不会建议进行诊断测试，原因是在症状出现之前尚无有效的疗法并且诊断可能具有负面影响（例如难以获得人寿保险）。</p>
+<p>基因检测有助于多囊肾病患者了解其子女遗传本病的概率。</p>
+<h5 id="h20-h113">多囊性肾病的治疗</h5>
+<ul>
+<li>症状和并发症的治疗</li>
+</ul>
+<p>有效治疗尿路感染和高血压可延缓肾衰竭进程。一般使用血管紧张素转换酶抑制剂和血管紧张素受体阻断剂来控制血压。然而，半数以上有这种疾病的患者会发展为慢性肾病，并在生命中的某个时候发展为终末期肾病，需要进行透析或肾移植。</p>
+<p>如果囊肿导致剧烈疼痛，医生可能会尝试从中抽取积液（针刺）。针刺可能缓解疼痛但并不影响患者的长期预后。若症状很严重，则可能需要摘除肾脏。</p>
+<p>另一种新药托伐普坦可能有益于迅速进展的常染色体显性多囊性肾病成人患者。因为已报告托伐普坦会导致严重肝损伤，所以医生会在开具处方前咨询专家。</p>
+<h5 id="h20-h114">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国肾脏基金会 (AKF)</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化系统和肾脏疾病研究所 (NIDDK)</p>
+</li>
+<li>
+<p>美国国家肾脏基金会 (NKF)</p>
+</li>
+</ol>
+<h3 id="h20-h115">透析</h3>
+<h4 id="h20-h116">透析</h4>
+<p>透析是当肾脏无法正常工作时，代替肾脏从机体内清除代谢废物和过多水分的人工过程。</p>
+<p>人们需要透析的原因很多，以肾衰竭最为常见。肾功能可能会迅速衰退（称作急性肾损伤或急性肾衰竭），或者肾脏可能会缓慢丧失过滤废物的能力（称作慢性肾病或慢性肾衰竭）。</p>
+<p>对于肾衰竭患者，若血检表明肾脏无法再充分过滤废物以及积累的废物会导致问题时，许多医生都建议进行透析。对于急性肾衰竭，当血检提示患者的肾功能有充分恢复时，可以停止透析。对于慢性肾病患者，透析可作为长期治疗或肾移植术前的临时措施。短期或紧急透析可用于清除体内的药物或毒素。</p>
+<p>作出开始长期透析的决定并非易事，因为这意味着生活方式的巨大改变，包括从此依赖机器来维持生命。但是，对大多数人而言，一套成功的透析方案将会使生活质量大为改观。大多数接受透析的人能够进食可耐受的饮食，并且血压正常。</p>
+<p><strong>透析</strong> 常常需要一个团队的努力：</p>
+<ul>
+<li>
+<p>医生完成透析处方、处置并发症并提供医疗护理。</p>
+</li>
+<li>
+<p>护士监测患者的一般情况和精神情况，并教育患者透析相关知识以及保持良好的健康状态需要遵循的原则，监测透析程序，给予透析相关药物并监督透析技师。</p>
+</li>
+<li>
+<p>若患者正在出行，社会工作者通常需要评估其心理健康、负责安排转运、在其他地方接受透析以及所需的家庭协助。</p>
+</li>
+<li>
+<p>营养师则应给患者制定一套合理的饮食方案并监测他们对饮食改变的反应。</p>
+</li>
+<li>
+<p>如果临时使用透析直至移植肾脏，则移植外科医生也是透析团队的一部分。</p>
+</li>
+</ul>
+<p><strong>血液透析</strong> 中，血液从体内被引出并被引入透析器（称为人工肾），它可以滤过血液。</p>
+<ul>
+<li>
+<p>技师会帮助启动程序并在透析时监测透析机。</p>
+</li>
+<li>
+<p>对于血液透析，血管外科医生和介入放射科医生（常见）负责做好血管准备，以便血液能方便地从体内抽出，并通过透析机循环。</p>
+</li>
+</ul>
+<p>肾衰竭患者透析治疗的原因</p>
+<p>当肾衰竭引起如下情况时，医生决定建议患者进行透析:.</p>
+<ul>
+<li>脑功能异常（尿毒症脑病）</li>
+<li>某种严重症状，如食欲减退或导致体重减轻的呕吐</li>
+<li>心脏周围的包膜的炎症（心包炎）</li>
+<li>血液酸水平过高（酸中毒）仍无法通过其他治疗降低</li>
+<li>心力衰竭</li>
+<li>体内水负荷过重</li>
+<li>其他治疗无效的肺水肿</li>
+<li>血液中的钾水平非常高（高钾血症）</li>
+<li>血液中的钙水平升高（高钙血症）</li>
+<li>肾功能重度减退</li>
+</ul>
+<p>有时采用其他技术（如血液过滤或血液灌流）来暂时过滤血液和实现透析的效果。这些技术最常用于无法进行透析但又需要为急性肾损伤患者清除血液中的毒素或清除大量液体时。</p>
+<p>血液过滤和血液灌流：过滤血液的其他方法</p>
+<p>有时需要使用透析之外的其他技术来过滤血液。<strong>血液过滤</strong> 常用作重病和重症监护室患者的持续性程序。该程序能让医生过滤大量的血液。<strong>血液灌流</strong>
+最常用于治疗中毒。患者的血流流过一个装有木炭或吸收毒素之其他材料的过滤器。</p>
+<h5 id="h20-h117">透析的方式</h5>
+<p>透析有 2 种方式：</p>
+<ul>
+<li>
+<p>血液透析</p>
+</li>
+<li>
+<p>腹膜透析</p>
+</li>
+</ul>
+<h6 id="h20-h118">血液透析</h6>
+<p>在血液透析中，血液从体内排出并通过体外的机器压送到透析器（人工肾）中。透析器滤过血液中的代谢废物，将净化后的血液回输到体内。可以调整返回的液体总量，尤其是可以去除肾衰竭过程中积聚的过多液体。</p>
+<p>血液透析需要建立血液通路。虽然医生可以通过在大静脉中插入大静脉导管来获得临时性的通路，但通常是通过手术创建动脉和静脉之间的人工连接（一个动静脉瘘），以便更易于长期使用。以连接前臂桡动脉和头静脉的动静脉瘘最常用。建立瘘以后，头静脉扩张、血流增加，使其适合反复穿刺进行透析。血管外科医生负责创建瘘管。</p>
+<p>当瘘无法建立时，可通过外科手术移植人工合成的桥血管来建立动静脉瘘。患者手臂中常被置入移植物。在血液透析中，技师将针头插入患者的瘘管或移植物以使血液从体内清除以进行清洁处理。</p>
+<p>血液透析时，医生会给予肝素（一种抗凝结药物）来防止血液在透析仪器中凝结。在透析器中，多孔的人工膜将血液和透析液分隔开来。血液中的水、废物及电解质通过透析膜滤过进入透析液。血细胞和大分子蛋白无法通过孔径小的透析膜而不会被滤过清除。最后，净化后的血液回输到患者体内。</p>
+<p>透析器有不同的大小和效度。透析治疗的时间通常为每次 3 到 5 小时。大多数慢性肾病患者每周需要进行 3 次血液透析。</p>
+<p>血液透析最常见的并发症为透析时或不久后发生的低血压。血压通常在两次治疗之间上升。患者可能有（尤其是在开始血液透析时）肌肉痉挛、瘙痒、恶心和呕吐、头痛、不宁腿综合征以及胸痛与背痛。他们还会有混乱、不安、视力模糊和／或痉挛，但此类情况比较少见。</p>
+<p>并发症还可涉及移植物或瘘管，如感染、血栓、出血和突起（动脉瘤形成）。若发生下列任何情况，患者应从速告知医生：</p>
+<ul>
+<li>
+<p>疼痛</p>
+</li>
+<li>
+<p>发红或发热</p>
+</li>
+<li>
+<p>附近皮肤破裂</p>
+</li>
+<li>
+<p>瘀伤</p>
+</li>
+<li>
+<p>瘘管部位出血时间变长</p>
+</li>
+<li>
+<p>植入物或瘘管上有迅速（在几天或更短时间内）增大的突起</p>
+</li>
+<li>
+<p>失去植入物或瘘管部位正常具有的脉搏或震动感</p>
+</li>
+<li>
+<p>肿胀（水肿）</p>
+</li>
+</ul>
+<p>血液透析的一些常见并发症</p>
+<p>血液透析的一些常见并发症</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>血液透析的一些常见并发症并发症</th>
+<th>常见病因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>发热</td>
+<td>血中的细菌或致热源透析液温度过高</td>
+</tr>
+<tr>
+<td>致命性过敏反应（过敏症）</td>
+<td>对透析器或输血管路中的物质或透析期间给予的药物过敏</td>
+</tr>
+<tr>
+<td>低血压</td>
+<td>脱水过多或两次透析间的净脱水过多</td>
+</tr>
+<tr>
+<td>心律异常</td>
+<td>血钾和血中其他物质水平异常低血压</td>
+</tr>
+<tr>
+<td>空气栓塞</td>
+<td>空气进入透析器</td>
+</tr>
+<tr>
+<td>肠出血，脑、眼或腹腔出血</td>
+<td>使用肝素预防机器中的血栓形成</td>
+</tr>
+<tr>
+<td>感染</td>
+<td>细菌通过插入血液透析通道静脉的针头进入血流</td>
+</tr>
+<tr>
+<td>肌肉痉挛</td>
+<td>体液或盐分的含量或分布可能发生迅速变化</td>
+</tr>
+</tbody>
+</table></div>
+<h6 id="h20-h119">腹膜透析</h6>
+<p>腹部器官（如胃和肠）位于称为腹腔的较大中空空间内。腹膜是腹腔里覆盖腹腔器官的膜。在腹膜透析中，该膜充当过滤器。这层膜表面积巨大、血管网丰富。血液中的物质很容易通过腹膜进入腹腔。液体（透析液）通过经腹壁插入腹膜腔内的导管注入。透析液必须在腹部内停留足够长的时间以便代谢废物从血液中缓慢进入透析液。最后将透析液引出、弃去，换用新鲜透析液。</p>
+<p>透析液可以在柔软的硅胶管或多孔的聚氨基甲酸乙酯导管中平缓流动，其成分不易被破坏。导管可以暂时放置在患者床旁或永久性固定在手术室。有一种永久性导管末端可以开口于皮肤，当不使用时，此导管可被盖上。</p>
+<p>腹膜透析可使用机器（称作自动化腹膜透析）或不使用机器（使用人工技术）进行。</p>
+<p><strong>人工腹膜透析</strong> 通常使用连续不卧床腹膜透析，是最简单的技术。此技术无需机器。透析液通常每天排空并补充 4 或 5 次。通常日间更换 3
+次透析液，透析液停留时间达 4 小时或更长。而夜间透析液停留时间为8-12小时。</p>
+<p><strong>自动化腹膜透析</strong>
+技术正成为最常用的腹膜透析方法。在自动化腹膜透析中，自动化设备会在患者夜间睡觉时多次更换透析液。这些技术能把日间透析液置换的次数降到最低，避免夜间人工搬动笨重的设备。有时需要日间置换。自动化腹膜透析技术又可分为
+3 个子类别：</p>
+<ul>
+<li>
+<p>持续循环腹膜透析有较长（12 到 15 小时）的日间停留期，并通过自动化循环器完成 3 到 6 小时的夜间置换。</p>
+</li>
+<li>
+<p>夜间间歇性腹膜透析通过循环器完成夜间置换，而在白天不留透析液在患者的腹腔中。</p>
+</li>
+<li>
+<p>潮式腹膜透析是一种改良型透析，要在两次置换之间在患者腹腔中留置一些透析液。该技术能让患者感觉更舒适。潮式腹膜透析可有或者没有日间停留期。</p>
+</li>
+</ul>
+<p>一些患者需要合并进行连续不卧床腹膜透析与持续循环腹膜透析，以便从血液中充分排出废物。</p>
+<p>腹膜透析的一些常见并发症</p>
+<p>腹膜透析的一些常见并发症</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>腹膜透析的一些常见并发症并发症</th>
+<th>病因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>低血压</td>
+<td>透析时流失过多的液体和盐分</td>
+</tr>
+<tr>
+<td>出血</td>
+<td>导管置入时造成内脏器官穿孔从体内取出导管壁层腹膜或插管局部（当导管未封闭腹壁时）腹膜激惹和炎症</td>
+</tr>
+<tr>
+<td>感染</td>
+<td>透析时未采用无菌技术</td>
+</tr>
+<tr>
+<td>血液中白蛋白（一种蛋白）水平过低</td>
+<td>透析时清除蛋白过多以及饮食蛋白不足</td>
+</tr>
+<tr>
+<td>腹膜疤痕</td>
+<td>炎症和感染透析液中的电解质使用某些药物</td>
+</tr>
+<tr>
+<td>血糖（葡萄糖）水平高</td>
+<td>使用高糖透析液（透析时用以脱水和降钠）</td>
+</tr>
+<tr>
+<td>腹壁疝或腹股沟疝</td>
+<td>大量液体进入腹腔造成腹腔压力升高，使得正常情况下阻止脏器及其他结构过度移动的屏障变弱</td>
+</tr>
+<tr>
+<td>便秘</td>
+<td>膳食纤维不足或使用钙盐治疗高磷血症，可导致肠壁松弛，可能干扰透析液流入和流出腹腔</td>
+</tr>
+<tr>
+<td>* 腹膜透析时，腹膜被用作过滤器。若腹膜上有瘢痕，液体和废物则无法轻易通过腹膜被排出。</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>腹膜透析时，腹膜被用作过滤器。若腹膜上有瘢痕，液体和废物则无法轻易通过腹膜被排出。</li>
+</ul>
+<h6 id="h20-h120">透析方式的选择</h6>
+<p>在为患者选择最适宜的透析方式时，应考虑多种因素，包括生活方式。新近有腹部外伤或手术或腹壁有缺损的患者无法进行腹膜透析，推荐进行血液透析。血压时而升高或正常，时而又偏低的患者与血液透析比较对腹膜透析耐受性更好。</p>
+<p><strong>患者一般在医院外的透析中心</strong> 接受血液透析，每次 3-5 小时，每周 3 次。在透析中心进行透析的主要优点是由透析人员管理治疗。</p>
+<p><strong>中心内夜间血液透析</strong> 是遇到某些困难（如高液体量增加、低血压或难以控制的磷水平）的患者的好选择。虽然这种形式的透析每周也要进行 3
+次，但透析时间更长，每次持续 6 至 8 小时。</p>
+<p><strong>家庭血液透析</strong> 也可按常规时间表进行（每周白天 3
+次），或可在夜间进行。大多数家庭血液透析计划需要一个护理伙伴，如果需要，他们可以帮助治疗。与常规血液透析治疗患者相比，家庭透析治疗患者的寿命可能更长，生活质量更好。</p>
+<p><strong>腹膜透析</strong> 也可以在家中进行，不需要去血液透析中心治疗。</p>
+<p>腹膜透析最常见而麻烦的并发症是腹膜液感染（导致腹膜发炎，称作腹膜炎）以及导管进入皮肤处（插入部位）感染。腹膜炎可导致腹膜内持续剧烈严重的疼痛，但有时不会有痛感。插入部位感染导致皮肤发红以及插入部位疼痛。此类感染可用抗生素以及审慎的伤口护理来治疗。</p>
+<p>血液透析与腹膜透析的对比</p>
+<p>当肾功能衰竭时，代谢废物和多余的水可以通过血液透析或腹膜透析从体内清除。血液透析中，血液被引入透析器（称为人工肾），它可以滤过血液。需要在动脉和静脉之间建立一个通路（动静脉瘘）来引出并回输血液。腹膜透析时，腹膜被用作过滤器。腹膜是一层覆盖在腹壁及腹腔脏器表面的膜，两层腹膜之间的空隙称为腹膜腔。</p>
+<h5 id="h20-h121">透析的特殊注意事项</h5>
+<h6 id="h20-h122">饮食</h6>
+<p>进行透析的患者需要特殊饮食。腹膜透析者食欲通常较差，在透析中蛋白质丢失较多。饮食应有足够的热量（每磅理想体重约 16
+卡路里，儿童稍高）以及每天相对较高的蛋白质（每磅理想体重约 1/2 克蛋白质）。（美国肾脏病患者协会有一个食物指南。）
+盐，包括通常含钠的食盐和含钾的盐，均应该限制摄入。</p>
+<p>对于血液透析患者，应该更加严格限制每日摄入的钠和钾。也应限制减少高磷食物。那些每日尿量极少或有持续性低钠血症或血钠浓度降低的患者应限制每日液体的摄入量。每天测量体重对于监测体重增长至关重要。在血液透析治疗间期，体重额外增加提示液体负荷过重。通常，过多的液体摄入是摄钠过多的结果，因为后者会使患者感到口渴。</p>
+<p>血液透析或腹膜透析造成的营养物质的丢失需要补充多种维生素。应与医生或营养师讨论维生素补品。</p>
+<h6 id="h20-h123">合并用药</h6>
+<p>因为慢性肾病患者会出现贫血，所以可使用促红细胞生成素、达依泊汀或甲氧聚二醇重组人促红素注射液刺激红细胞的生成。铁剂有助于机体产生新的红细胞。</p>
+<p>磷酸结合剂，最常用的如碳酸钙或醋酸钙（例如，抗酸药中）或司维拉姆，可用于去除饮食中多余的磷酸盐。</p>
+<p>正常情况下，身体的骨组织被持续替换，以确保骨骼的强度和密度。肾脏将维他命 D
+转换为其活性形式（骨化三醇），该物质有助于调节血钙含量以及产生骨组织的钙量。肾衰竭患者的肾脏无法将足够的维他命 D
+转换为其活性形式，因此甲状旁腺激素水平可能上升。甲状旁腺激素水平过高可降低骨骼密度而弱化骨骼，这种骨骼病症称作肾性骨营养不良。为纠正此问题，需要给予维他命
+D 的活性形式或类似物质来降低过高的甲状旁腺激素水平。</p>
+<p>接受透析的患者常有冠状动脉疾病的风险因素，包括高血压、高血脂（脂肪）和糖尿病。患者需要接受特殊护理来降低冠状动脉疾病的风险。</p>
+<p>便秘可发生于接受透析的患者，会对腹膜透析形成阻碍。若肠道中大便过多，过多的量会部分阻塞引流透析液的导管。患者可能需要服用通便药，但经常被给予膨胀剂（如车前草）或山梨糖醇，而非含磷酸或镁的通便药。</p>
+<p>血液中铝水平过高（铝中毒）可见于服用含铝之磷酸结合剂的患者。铝的另一种可能的来源是用于制作透析液的水分。由于可采用许多不含铝的磷酸结合剂，且在当前用于透析液的超纯水的制备中，铝都能被有效地清除，因此铝中毒现在不常见。铝中毒可弱化骨骼，导致贫血和痴呆。可通过腹膜导管或静脉施以去铁胺，以帮助消除体内的铝。</p>
+<p>钙化防御是一种动脉硬化的罕见疾病，可导致血液向躯干、臀部和腿部皮肤的血流减少。该病部分由血液中的钙磷水平过高引起。其可导致疼痛的皮肤肿块，以及通常会发生感染的溃疡。严重感染可能影响全身并致命。如果出现并发症，则必须治疗。例如，感染通过抗生素治疗，而疼痛通过镇痛剂治疗。可使用药物来降低血液中的钙和磷水平。伤口通过审慎的伤口护理来治疗。</p>
+<h6 id="h20-h124">心理社会考虑因素</h6>
+<p>进行透析的患者可能丧失生活各方面的能力。独立性丧失可能使患者陷入窘境。生活方式的不良变化常使患者难以应对。许多透析患者变得抑郁和焦虑。心理和社会咨询及指导对于透析患者本人及其家庭均有帮助。许多透析中心提供这种心理和社会支持。鼓励患者追寻以前的兴趣点有助于其面对独立能力的丧失。需要为进行血液透析的患者安排规律的转运流程。透析对患者的工作、学习或业余活动都有影响。</p>
+<p>长期透析的患者有一半以上≥60岁。老年患者比青年患者能更好的适应长期透析和接受独立性的丧失。然而进行透析的老人将更加依赖他们已成年的子女，不能继续独自生活。老年人更容易因治疗而感到疲劳。由于常需改变家庭角色和责任以适应透析规律，因此会产生精神紧张，并感觉内疚和不适。</p>
+<h6 id="h20-h125">关于儿童</h6>
+<p>因慢性肾病而生长迟缓的儿童会感到孤独及与其他同龄儿的差异。青年人和青少年需要应对身份认同、独立性和体形等问题，他们会发现透析使这些问题更加复杂化。饮食对于进行透析的儿童非常重要，因为他们必须摄入足够的营养物质以维持生长。</p>
+<h5 id="h20-h126">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资源的内容不承担责任。</p>
+<ol>
+<li>透析患者的建议食物：美国肾脏病患者协会为透析者提供了按类别分组的可接受食物的综合清单。</li>
+</ol>
+<h4 id="h20-h127">肾移植</h4>
+<p>肾脏移植是将健康的肾脏从在世或刚去世的人中取出，然后再移植到患有终末期肾衰竭的患者中。</p>
+<p>对于各种年龄的不可逆肾衰竭患者，肾移植是透析外另一种挽救生命的措施。肾脏移植是最常见的器官移植手术。</p>
+<p>当患者有下列情况，适用肾移植</p>
+<ul>
+<li>不可逆转的晚期肾功能衰竭</li>
+</ul>
+<p>如果以下情况适用，70岁和80岁的人可能有资格接受移植手术：</p>
+<ul>
+<li>
+<p>他们在其它方面健康，可以独立行事，并有良好的社会支持。</p>
+</li>
+<li>
+<p>预计他们可生存相当长的时间。</p>
+</li>
+<li>
+<p>移植可能大大提高他们的功能和生活质量，而不仅仅是将他们从透析中解放出来。</p>
+</li>
+</ul>
+<p>也有1型糖尿病的人可能会成为胰腺-肾同步移植或肾移植后-胰腺移植的候选人。</p>
+<p>供者和受者均要接受移植前筛查。进行这种筛查是为了确保器官足够健康，可以进行移植，并且受者没有任何影响移植的疾病。</p>
+<p>如果患者有某些疾病，如重度心脏疾病或癌症，则不进行肾移植（禁忌症）。某些以前无法进行肾脏移植的疾病（绝对禁忌症）现在被视为相对禁忌症（意味着采取特殊预防措施的情况下可以进行移植），因为有药物可以控制它们。例如，当患者糖尿病控制不佳（可导致肾衰竭）或患有某些病毒感染（如晚期丙型肝炎），由于预防排斥反应所需的药物可能加重病情，因此需要采取特殊预防措施。这些药物会抑制免疫系统，从而使其无法保护身体免受感染。</p>
+<p>移植后1年，约95％肾受者存活。移植肾脏仍有功能的百分比为</p>
+<ul>
+<li>
+<p>对于来自活体供者的肾脏：约95％</p>
+</li>
+<li>
+<p>对于来自死亡供者的肾脏：约90％</p>
+</li>
+</ul>
+<p>此后每年，约3％至5％的活体供者的肾脏和约5％至8％的死亡供者功能停止。移植肾脏有时功能可以维持30年以上。</p>
+<p>成功肾移植者通常可进行正常、积极的生活。</p>
+<h5 id="h20-h128">供者</h5>
+<p>一半以上的肾脏来源于健康的死亡供者。这些肾脏约三分之一受损，但是因需求太高而仍使用。其余移植的肾来自活体供者。由于一个健康的肾脏即可满足生存需求，因此活体捐献是可行的。</p>
+<h5 id="h20-h129">肾移植手术</h5>
+<p>使用通过几个小切口插入的细薄器械和小摄像头（腹腔镜手术）将肾脏从供体中取出。偶尔需要一个较大的切口（开放手术）。取出后，将肾脏冷藏并快速运输到医学中心，以移植给血型和组织配型相容、不会产生对于供者组织抗体的患者。</p>
+<p>肾脏移植是大手术。接受肾脏的患者通常在移植手术前已接受数月或数年透析。捐献的肾脏通过切口置于盆腔，临近受者的血管和膀胱。通常，无功能的肾脏留在原位。偶尔，由于发生感染且未消退，从而将其取出。</p>
+<p>在移植当天开始抑制免疫系统的药物（免疫抑制剂），包括皮质类固醇。这些药物可以帮助降低供者排斥移植肾的风险。</p>
+<h5 id="h20-h130">肾移植并发症</h5>
+<p>移植可能导致各种并发症。</p>
+<h6 id="h20-h131">排异</h6>
+<p>即使组织配型密切相合，移植器官与输血不同，如果不采取预防排异的措施，通常会出现排异。排异源于受者免疫系统攻击移植的器官所致，移植的器官被免疫系统识别为异物。排异可以轻微、容易控制，也可以严重、即使治疗仍然恶化。</p>
+<p>尽管应用免疫抑制剂，肾移植后还是可能会发生一次或多次排异。</p>
+<p><strong>急性排异</strong>
+出现于肾移植后的3～4个月之内。它可以伴有发热、尿量减少、体重增加、肾脏疼痛和肿胀以及血压升高。血液检查提示肾功能恶化。因为这些症状也见于感染或药物毒性，排异的确诊需要肾脏针刺活检。</p>
+<p>历经数月至数年的<strong>慢性排异</strong> 相对常见并造成肾功能逐渐变差。</p>
+<p>排异通常可以用大剂量皮质类固醇类或抗淋巴细胞球蛋白有效治疗。如果这些药物无效，逐渐停用，同时必须重新开始透析。透析持续进行直至另一个肾移植物可获得。</p>
+<p>排异的肾脏可以留在原位，除非持续发热、疼痛、血尿或高血压。再次移植的成功率几乎和第一次移植一样高。</p>
+<h6 id="h20-h132">癌症</h6>
+<p>与一般人群相比，肾移植受者发生癌的可能性高约10至15倍，可能的原因是帮助身体防御癌症和感染的免疫系统受到抑制。淋巴系统恶性肿瘤（淋巴瘤）在肾移植受者中的常见率是一般人群中的30倍，但是淋巴瘤仍然是少见的。皮肤癌常见。</p>
+<h3 id="h20-h133">肾小管疾病</h3>
+<h4 id="h20-h134">肾小管疾病介绍</h4>
+<p>肾脏负责过滤并清洁血液。此外，肾脏还负责保持体内的水分、电解质（如钠、钾、碳酸氢盐和氯化物）以及血液内养分的平衡。</p>
+<p>当血液流过血管中带有小孔的微血管丛（肾小球）时，肾脏会对其进行过滤，从而开始进行这些任务。在这个过程中，大量的水分、电解质以及其他物质会转移到肾小管中。肾小管黏膜上的细胞会进行再吸收，并向血液中排回所需的水分、电解质和营养物质（如葡萄糖和氨基酸）。肾小管细胞还会将血液中的代谢废物、某些药物、非法药物和其他物质转移到流经肾小管的液体（即尿液）中。</p>
+<p>肾脏还能够分泌维持血供（促红细胞生成素）、血压和电解质平衡的激素。</p>
+<p>查看泌尿道</p>
+<p>干扰肾小管壁内细胞转运功能的疾病称作肾小管疾病或转运疾病。它们包括</p>
+<ul>
+<li>
+<p>Fanconi 综合征</p>
+</li>
+<li>
+<p>Liddle 综合征</p>
+</li>
+<li>
+<p>精氨酸加压素抵抗症（以前称为肾性尿崩症）</p>
+</li>
+<li>
+<p>I 型假性低醛固酮血症</p>
+</li>
+<li>
+<p>肾小管性酸中毒</p>
+</li>
+</ul>
+<p>这些肾小管疾病通常具有遗传性，许多在出生时即存在。有些还有其他原因，如药物或其他疾病。</p>
+<h4 id="h20-h135">Fanconi 综合征</h4>
+<p>Fanconi 综合征是一种非常罕见的肾小管功能疾病，可导致尿液中排泄过量的葡萄糖、碳酸氢盐、磷酸盐、尿酸、钾以及某些氨基酸。</p>
+<p>（也请参阅肾小管疾病介绍。）</p>
+<p>Fanconi 综合征与 Fanconi 贫血症无关，也不应与其混淆。</p>
+<p>Fanconi 综合征可能是遗传性的，也可能是由下列因素引起</p>
+<ul>
+<li>
+<p>接触某些药物（包括一些化疗药物和抗逆转录病毒药物）</p>
+</li>
+<li>
+<p>暴露于重金属或其他化学品</p>
+</li>
+<li>
+<p>维生素 D 缺乏</p>
+</li>
+<li>
+<p>肾移植</p>
+</li>
+<li>
+<p>多发性骨髓瘤</p>
+</li>
+<li>
+<p>淀粉样变性</p>
+</li>
+</ul>
+<p>Fanconi
+综合征常与其他遗传病（如胱氨酸病）一同发病。胱氨酸病是一种遗传性氨基酸代谢障碍，表现为全身氨基酸胱氨酸异常沉积和尿中胱氨酸浓度异常。异常胱氨酸沉积可引起眼部疾病、肝肿大和甲状腺功能减退。</p>
+<h5 id="h20-h136">Fanconi 综合征的症状</h5>
+<p>遗传性 Fanconi 综合征一般从婴儿时期显现多饮和多尿的症状。</p>
+<p>患有 Fanconi 综合征和胱氨酸病的儿童可能出现生长发育迟缓和慢性肾脏病。儿童期的肾衰竭可能需要肾移植。</p>
+<p>在成人中，症状可能要到疾病存在一段时间后才会出现。成人最常见的症状包括虚弱和骨痛。</p>
+<p>在做出诊断前已有骨骼或肾组织的一些损害是很常见的。</p>
+<h5 id="h20-h137">Fanconi 综合征的诊断</h5>
+<ul>
+<li>血液和尿液检测</li>
+</ul>
+<p>这些症状以及表明血液（如血酸过高）或尿液（如葡萄糖水平过高）存在异常的检查可令医生怀疑 Fanconi
+综合征。如果检测到尿液中的葡萄糖（尽管血糖正常）、磷酸盐和氨基酸水平升高，可确诊。</p>
+<h5 id="h20-h138">Fanconi 综合征的治疗</h5>
+<ul>
+<li>服用碳酸氢钠</li>
+</ul>
+<p>Fanconi
+综合征无法治愈，但可通过适当的治疗来控制。有效的治疗能够防止对骨骼和肾组织之伤害的加重，并能够在某些情况下加以控制。早期诊断和治疗可提高患儿达到正常身高的几率。血酸水平过高（酸中毒）可通过饮用碳酸氢钠来中和。血钾水平低的患者需要口服钾补充剂。</p>
+<p>骨骼疾病需要用磷酸以及口服维他命 D 补充剂来治疗。</p>
+<p>若患病儿童出现肾衰竭，可通过肾移植来挽救生命，但如果胱氨酸病为基础疾病，则其他器官可能会持续出现进展性损害，并最终导致死亡。</p>
+<h5 id="h20-h139">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>美国国家转化科学促进中心：原发性 Fanconi 综合征</li>
+</ol>
+<h4 id="h20-h140">Liddle 综合征</h4>
+<p>Liddle 综合征是一种罕见的遗传性疾病，可导致肾脏集合小管排出钾但留存过多的钠和水分，进而导致高血压。</p>
+<p>（也请参阅肾小管疾病介绍。）</p>
+<p>Liddle 综合征的发病基因是显性的，这意味着患者的孩子有 50% 的几率遗传该缺陷基因。</p>
+<p>Liddle 综合征通常不会引起症状。出现症状时，可表现为始于儿童或青年期的高血压。一些患者还有血钾水平过低和血碳酸氢盐水平过高。</p>
+<h5 id="h20-h141">Liddle 综合征的诊断</h5>
+<ul>
+<li>
+<p>血压测量</p>
+</li>
+<li>
+<p>尿液和血液检测</p>
+</li>
+</ul>
+<p>除了在年轻患者中筛查高血压之外，医生还要筛查尿液中的钠含量降低并筛查血液中有助于调节血钠水平进而调节血压的激素（肾素和醛固酮）水平降低。</p>
+<p>还可进行基因检测。</p>
+<h5 id="h20-h142">Liddle 综合征的治疗</h5>
+<ul>
+<li>促进排钠的药物</li>
+</ul>
+<p>该病症可通过使用能够有效促进排钠并减少排钾的药物（如三氨蝶呤或阿米洛利）来有效治疗。这些药物能够有效地降低血压。此病预后很好。</p>
+<h5 id="h20-h143">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>美国国家转化科学促进中心：Liddle 综合征</li>
+</ol>
+<h4 id="h20-h144">精氨酸 加压素抵抗症</h4>
+<h5 id="h20-h145">（肾性尿崩症）</h5>
+<p>小知识</p>
+<p>在精氨酸加压素抵抗症（以前称为肾性尿崩症）中，由于肾小管无法对加压素（抗利尿激素）产生反应且无法将滤过的水重新吸收回体内，肾脏会产生大量稀释尿液。</p>
+<ul>
+<li>
+<p>通常，精氨酸加压素抵抗症具有遗传性，但可由影响肾脏的药物或疾病引起。</p>
+</li>
+<li>
+<p>症状包括过度干渴以及排泄大量的尿。</p>
+</li>
+<li>
+<p>精氨酸加压素抵抗症的诊断基于血液和尿液检查。</p>
+</li>
+<li>
+<p>饮水量增加有助于防止脱水。</p>
+</li>
+<li>
+<p>为了治疗精氨酸加压素抵抗症，人们需限制饮食中的盐，有时用药以减少尿液排泄量。</p>
+</li>
+</ul>
+<p>（也请参阅肾小管疾病介绍。）</p>
+<p>患者可能患有精氨酸加压素抵抗症或精氨酸加压素缺乏症：</p>
+<ul>
+<li>
+<p>在精氨酸加压素抵抗症中，由于肾脏无法对加压素（抗利尿激素）产生反应，因此继续排出大量稀释尿液。</p>
+</li>
+<li>
+<p>在更常见的精氨酸加压素缺乏症（以前称为中枢性尿崩症）中，脑垂体不能分泌加压素。</p>
+</li>
+</ul>
+<h5 id="h20-h146">精氨酸加压素抵抗症的病因包括：</h5>
+<p>正常情况下，肾脏根据身体需求调节尿液浓度和尿量。肾脏根据对血液中后叶加压素浓度的反应而做出此调整。脑下垂体分泌的后叶加压素向肾脏发出储水并浓缩尿液的信号。在精氨酸加压素抵抗症中，肾脏无法对信号产生反应。</p>
+<p>精氨酸加压素抵抗症可以是</p>
+<ul>
+<li>
+<p>遗传性的</p>
+</li>
+<li>
+<p>获得性的</p>
+</li>
+</ul>
+<h6 id="h20-h147">遗传性精氨酸加压素抵抗症</h6>
+<p>对于遗传性精氨酸加压素抵抗症，通常导致该疾病的基因是隐性的，携带在 X 染色体上（两条性染色体中的 1
+条），因此通常仅男性有症状。但是携带致病基因的女性可将疾病传给儿子。罕见情况下，另一个异常基因导致男性和女性均可出现精氨酸加压素抵抗症。</p>
+<h6 id="h20-h148">获得性精氨酸加压素抵抗症</h6>
+<p>获得性精氨酸加压素抵抗症可能由某些阻断加压素作用的药物（如锂）引起。</p>
+<p>若肾脏受到如多囊性肾病、镰状细胞贫血、髓质海绵肾、严重感染（肾盂肾炎）、淀粉样变性、Sjögren
+综合征以及某些癌症（如肉瘤或骨髓瘤）等疾病的影响，也可发生精氨酸加压素抵抗症。</p>
+<p>此外，血钙水平过高或血钾水平过低会部分抑制后叶加压素的作用。</p>
+<p>有些病因尚不清。</p>
+<h5 id="h20-h149">精氨酸加压素抵抗症的症状</h5>
+<p>精氨酸加压素抵抗症的症状有</p>
+<ul>
+<li>
+<p>过度口渴（多饮）</p>
+</li>
+<li>
+<p>大量稀释尿液（多尿）</p>
+</li>
+</ul>
+<p>患者每天可排泄 1 到 6 加仑尿液（3 到 20 升）。</p>
+<p>如果精氨酸加压素抵抗症是遗传性的，症状通常在出生后不久开始。由于婴儿无法表达干渴，他们会严重脱水。他们可能会发烧，并伴有呕吐和痉挛。</p>
+<p>患有痴呆的老年人由于无法表达干渴，也更容易出现脱水。</p>
+<h5 id="h20-h150">精氨酸加压素抵抗症的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>尿液化验</p>
+</li>
+</ul>
+<p>实验室检查显示血液中钠水平较高以及尿液非常稀释。医生可用禁水试验来帮助诊断。</p>
+<h5 id="h20-h151">精氨酸加压素抵抗症的治疗</h5>
+<ul>
+<li>
+<p>饮用足量的水</p>
+</li>
+<li>
+<p>控制饮食和使用药物能够降低尿量</p>
+</li>
+</ul>
+<p>为防止脱水，精氨酸加压素抵抗症患者一旦感到口渴，就必须喝足量的水。必须经常喂婴儿、幼龄儿童以及病重老年患者喝水。摄入足够水的患者不太可能脱水，但几小时不喝水会导致严重脱水。</p>
+<p>低盐低蛋白饮食会有帮助。</p>
+<p>非甾体抗炎药 (NSAID) 与噻嗪类利尿剂有时可用于治疗该疾病。NSAID
+与噻嗪类利尿剂通过不同的机制来增加肾脏再吸收的钠与水的量。这些变化能够降低尿量。</p>
+<h5 id="h20-h152">精氨酸加压素抵抗症的预后</h5>
+<p>如果在患者严重脱水之前诊断出精氨酸加压素抵抗症，预后良好。</p>
+<p>患有此病的婴儿在治疗后可正常发育。但是，若遗传性精氨酸加压素抵抗症未得到快速诊断和治疗，会损伤脑部，导致婴儿永久性智力障碍。频繁脱水也可导致身体发育迟缓。</p>
+<p>对于非遗传性疾病，纠正相关异常有助于肾功能恢复正常。</p>
+<h5 id="h20-h153">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>美国国家糖尿病、消化系统和肾脏疾病研究所 (NIDDK)：尿崩症</li>
+</ol>
+<h4 id="h20-h154">I 型假性低醛固酮血症</h4>
+<p>I 型假性低醛固酮血症是一种罕见的遗传性疾病，可导致肾小管留存过多的钾并排泄过量的钠和水分，进而引起低血压。</p>
+<p>（也请参阅肾小管疾病介绍。）</p>
+<p>假性低醛固酮血症有两类：</p>
+<ul>
+<li>
+<p>I 型有 2 种亚型，其特点是低血压</p>
+</li>
+<li>
+<p>II 型（也称为 Gordon 综合征）非常罕见，其特征是在肾功能正常的情况下出现高血压和高钾血症</p>
+</li>
+</ul>
+<p>两种不同的基因变异可引发 I
+型假性低醛固酮血症。两种变异均可导致身体对激素醛固酮没有响应，引起排泄过量的钠和水分。但是两类疾病有些差异。在一种类型中，仅有肾脏排泄过量的钠。而在更严重的另一种类型中，盐也会通过汗液和其他器官流失。</p>
+<p>患有严重类型此病的儿童可有与囊性纤维化类似的症状，如频繁的呼吸道感染。他们可能有</p>
+<ul>
+<li>
+<p>脱水，可能导致恶心和呕吐</p>
+</li>
+<li>
+<p>疲劳</p>
+</li>
+<li>
+<p>肌无力</p>
+</li>
+<li>
+<p>血压低，有时会出现头晕和昏厥</p>
+</li>
+</ul>
+<p>通过汗液的钠流失可能导致微小红色肿块的皮疹。</p>
+<p>较轻类型的此病可引发除低血压外的少数症状。较轻类型的此病可在儿童时期消退。</p>
+<h5 id="h20-h155">I 型假性低醛固酮血症的诊断</h5>
+<ul>
+<li>
+<p>血压测量</p>
+</li>
+<li>
+<p>血液和尿液检测</p>
+</li>
+</ul>
+<p>除了测量血压外，医生还要测量尿液及血液中的钠与钾的水平。他们还会进行验血以检测帮助调节血钠进而调节血压的激素（肾素和醛固酮）水平。</p>
+<p>还可进行基因检测。</p>
+<h5 id="h20-h156">I 型假性低醛固酮血症的治疗</h5>
+<ul>
+<li>吃高盐饮食</li>
+</ul>
+<p>治疗方案为采取高盐（盐含钠）饮食。有些患者需要服用氟氢可的松，一种帮助肾脏保留钠和水分的药物。</p>
+<h5 id="h20-h157">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>美国国家转化科学促进中心：I 型假性低醛固酮血症</li>
+</ol>
+<h4 id="h20-h158">肾性糖尿</h4>
+<h5 id="h20-h159">（肾性糖尿）</h5>
+<p>在肾性糖尿中，尿液中会排泄葡萄糖（糖）（不论血葡萄糖水平是正常还是低）。</p>
+<p>（也请参阅肾小管疾病介绍。）</p>
+<p>正常情况下，身体只会在血葡萄糖水平非常高（如控制不佳的糖尿病）时向尿液中排泄葡萄糖。在多数健康人的体内，肾脏从血液中过滤的葡萄糖均完全被再吸收进入血液。但对于肾性糖尿患者，即便血糖水平正常或过低，身体也会向尿液中排泄葡萄糖。这是因为肾小管细胞存在缺陷，减少了葡萄糖的重吸收。</p>
+<p>有些形式的肾性糖尿是遗传性的，导致单独糖尿或 Fanconi
+综合征的部分症状。对于获得性疾病，病因包括损害肾小管的某些药物或疾病。某些药物也可能导致肾性糖尿，包括钠-葡萄糖协同转运蛋白 2 (SGLT2)
+抑制剂，这些药物因其对心脏和肾脏的保护作用，即使在非糖尿病患者中也越来越多地被使用。</p>
+<p>肾性糖尿没有症状或严重的后果。</p>
+<p>当常规尿检检测到尿液中有葡萄糖时，医生会进行诊断（即便血液中葡萄糖水平正常）。</p>
+<p>不需要治疗。</p>
+<h5 id="h20-h160">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>美国国家转化科学促进中心：家族性肾性糖尿</li>
+</ol>
+<h4 id="h20-h161">肾小管性酸中毒 (RTA)</h4>
+<p>在肾小管性酸中毒中，肾小管功能异常，导致血液中有过量的酸。</p>
+<ul>
+<li>
+<p>当服用某些药物或有影响肾脏的其他疾病时，负责清除血液中酸的肾小管被损坏。</p>
+</li>
+<li>
+<p>当患病时间较长时，通常伴有肌无力和反应力下降。</p>
+</li>
+<li>
+<p>血液测试显示高酸度和身体的酸碱平衡紊乱。</p>
+</li>
+<li>
+<p>一些每日摄入小苏打溶液的人可中和酸。</p>
+</li>
+</ul>
+<p>（也请参阅肾小管疾病介绍。）</p>
+<p>要促使功能正常，体内酸碱（如碳酸氢盐）必须达到平衡。正常情况下，食物分解产生的酸会在血液内循环。肾脏负责清除血液中的酸并将它们排入尿液。该功能主要由肾小管执行。在肾小管性酸中毒中，肾小管以两种方式中的一种出现功能异常，并导致血液中酸的水平升高（代谢性酸中毒）：</p>
+<ul>
+<li>
+<p>身体产生的酸基本没有被排泄，因此血液中的酸水平上升。</p>
+</li>
+<li>
+<p>通过肾小管的碳酸氢盐基本没有被再吸收，导致尿液中流失过多的碳酸氢盐。</p>
+</li>
+</ul>
+<p>在肾小管性酸中毒中，电解质的平衡也受到了影响。肾小管性酸中毒可导致下列问题：</p>
+<ul>
+<li>
+<p>血液中钾离子水平过低或过高</p>
+</li>
+<li>
+<p>钙质在肾脏内沉积，导致肾结石</p>
+</li>
+<li>
+<p>脱水</p>
+</li>
+<li>
+<p>骨骼有痛感的软化和弯折（骨软化症或佝偻病）</p>
+</li>
+</ul>
+<p>在儿童中，肾小管性酸中毒可以是永久性的遗传疾病。但是该病也可间断性地发生于患有其他疾病的患者，如糖尿病、镰状细胞疾病或自身免疫性疾病（如系统性红斑狼疮）。肾小管性酸中毒还可以是尿路阻塞或药物（如乙酰唑胺、两性霉素
+B、血管紧张素转换酶 [ACE] 抑制剂、血管紧张素 II 受体阻断剂 [ARB] 以及保留体内钾的利尿剂 [称作保钾利尿剂]）导致的暂时性病症。</p>
+<p>如果肾小管性酸中毒持续存在，则可能会损伤肾小管并进展为慢性肾病。</p>
+<p>肾小管性酸中毒有 1 型到 4 型四种类型。这些类型通过导致酸中毒的特定肾功能异常来区分。所有 4 种类型都不常见，但 4 型最常见，而 3
+型极其罕见，现在被认为是 1 型和 2 型的混合型。</p>
+<p>肾小管性酸中毒的一些类型</p>
+<p>肾小管性酸中毒的一些类型</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>肾小管性酸中毒的一些类型类型</th>
+<th>病因</th>
+<th>相关异常</th>
+<th>导致的症状和代谢异常</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.</td>
+<td>可以是遗传的，或因自身免疫性疾病或某些药物而引发 病因一般不明确（尤其是女性）</td>
+<td>无法向尿液中排入酸</td>
+<td></td>
+</tr>
+<tr>
+<td>血酸过高轻度脱水血钾水平低，导致肌无力和瘫痪骨质脆弱骨痛钙沉积，导致肾结石慢性肾病</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2%</td>
+<td>一般由遗传性疾病引起，如 Fanconi 综合征、遗传性果糖不耐受症、肝豆状核变性或勒韦氏综合征（眼脑肾综合征） 也可能是由多发性骨髓瘤、重金属中毒或某些药物引起</td>
+<td>无法从尿液中再吸收碳酸氢盐，导致排出过量的碳酸氢盐</td>
+<td>血酸过高骨质脆弱 骨痛轻度脱水血钾水平过低减少活性维生素 D 的产生</td>
+</tr>
+<tr>
+<td>4%</td>
+<td>非遗传关性由糖尿病、自身免疫性疾病、慢性肾病或尿路阻塞引起某些药物可令病情加重，包括：保钾利尿剂、血管紧张素转换酶抑制剂以及血管紧张素 II</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>受体阻断剂</td>
+<td>缺乏醛固酮（一种帮助调节肾脏分泌的钾和钠的激素）或无法对之产生反应</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>血酸度轻微升高与高血钾很少导致症状，除非钾水平异常过高（此情况会导致心搏不规律以及肌肉瘫痪）</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>注释：3 型为 1 型与 2 型的混合，极为少见。</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>注释：3 型为 1 型与 2 型的混合，极为少见。</p>
+<h5 id="h20-h162">肾小管酸中毒的症状</h5>
+<p>许多人都没有症状。而很多其他人仅在长时间患病后才有症状。最终发生哪些症状取决于肾小管性酸中毒的类型。</p>
+<h6 id="h20-h163">1 型和 2 型</h6>
+<p>在 1 型和 2 型中，血钾水平较低时可诱发神经问题，包括肌无力、反应力下降甚至瘫痪。在 1
+型中，可能出现肾结石，导致肾细胞损害以及（有时导致）慢性肾病。在 2 型和（有时）1 型中，骨痛和骨软化症可发生于成人，佝偻病可发生于儿童。</p>
+<h6 id="h20-h164">4 型</h6>
+<p>在 4 型中，血钾水平一般会升高，不过其很少升高到足以引起症状的水平。若水平过高，会导致心搏不规律以及肌肉瘫痪。</p>
+<h5 id="h20-h165">肾小管酸中毒的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>尿液化验</p>
+</li>
+</ul>
+<p>若患者有某些典型症状（如肌无力和反应力下降）以及检查表明血液中酸水平过高和碳酸氢盐与钾水平过低时，医生会考虑诊断 1 型或 2 型肾小管性酸中毒。</p>
+<p>当血钾水平过高且伴酸水平过高以及血液中碳酸氢盐水平过低时，医生一般会怀疑患有4 型肾小管性酸中毒。尿样检查和其他检查可帮助确定肾小管性酸中毒的类型。</p>
+<h5 id="h20-h166">肾小管性酸中毒的治疗</h5>
+<ul>
+<li>每日服用碳酸氢钠</li>
+</ul>
+<p>治疗取决于类型。</p>
+<h6 id="h20-h167">1 型和 2 型</h6>
+<p>1 型和 2
+型可通过每日摄入碳酸氢钠（小苏打）溶液中和食物中产生的酸来治疗。该治疗可缓解症状并预防肾衰竭和骨骼疾病，或防止这些问题恶化。可以使用专门制备的其他溶液，也可采用钾补充剂。</p>
+<h6 id="h20-h168">4 型</h6>
+<p>4 型中酸中毒的程度轻微，无需碳酸氢盐。血钾水平过高可通过限制钾摄入、避免脱水、使用促进排钾的利尿剂以及换用不同药物或调整药物剂量来控制。</p>
+<h5 id="h20-h169">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国国家糖尿病、消化系统和肾脏疾病研究所 (NIDDK)：肾小管性酸中毒</p>
+</li>
+<li>
+<p>美国国家转化科学促进中心：肾小管性酸中毒</p>
+</li>
+</ol>
+<h3 id="h20-h170">肾衰竭</h3>
+<h4 id="h20-h171">肾衰竭概述</h4>
+<h5 id="h20-h172">（肾功能衰竭）</h5>
+<p>肾衰竭是指肾脏功能减退不能充分滤过血液中的代谢废物。</p>
+<p>肾衰竭的病因很多。有的会导致肾脏功能的迅速恶化（急性肾损伤，也称为急性肾衰竭）。其他的则会导致肾功能逐渐减退（慢性肾病，也称作慢性肾衰竭）。除了肾脏不能充分滤过血液中的代谢废物（如肌酐和尿素氮）以外，肾脏控制体内水分的量和分布（体液平衡）以及血液中的电解质（钠、钾、钙、磷）和酸水平的能力也下降。</p>
+<p>当慢性肾衰竭发生时，血压常常升高。肾脏产生足量激素（促红细胞生成素）（这些激素可刺激新的红细胞的生成）的能力降低，导致红细胞数量的减少（即贫血）。肾脏也失去了生成足量骨化三醇（活性形式的维生素
+D）的能力，骨化三醇对骨骼健康至关重要。在儿童，肾衰竭会影响骨骼生长。不论儿童还是成人，肾衰竭都会导致骨质疏松和成骨异常。</p>
+<p>尽管各个年龄阶段的人都会出现肾功能下降，但是急性肾损伤和慢性肾病在老年人中更常见。许多肾衰竭的病因经过治疗，可以使肾功能恢复。透析和肾移植可以将致死性的肾衰竭转变为一种可治疗的疾病。</p>
+<h4 id="h20-h173">急性肾损伤</h4>
+<h5 id="h20-h174">（急性肾衰竭；急性肾功能衰竭）</h5>
+<p>小知识</p>
+<p>急性肾损伤是指肾脏清除血液中代谢废物的能力迅速（数天到数周）下降。</p>
+<ul>
+<li>
+<p>病因包括引起肾脏血流减少的疾病、损害肾脏本身的疾病或导致尿路梗阻的疾病。</p>
+</li>
+<li>
+<p>症状包括水肿、恶心、疲乏、瘙痒、呼吸困难以及引起急性肾损伤的原发疾病的症状。</p>
+</li>
+<li>
+<p>严重并发症包括心力衰竭和高血钾。</p>
+</li>
+<li>
+<p>血、尿化验结合影像学检查可以明确诊断。</p>
+</li>
+<li>
+<p>治疗包括纠正引起急性肾损伤的病因，有些患者需要透析。</p>
+</li>
+</ul>
+<p>（也请参阅肾衰竭概述。）</p>
+<p>急性肾损伤可以由导致肾脏供血减少的疾病、影响肾脏本身的任何疾病或有毒物质（也称为毒素）或任何导致尿路梗阻的疾病引起。</p>
+<p>许多患者的急性肾损伤的病因都无法确定。</p>
+<p>若双肾功能正常，一侧肾损伤（例如因肾结石阻塞导致的损伤）一般不会导致严重问题，因为另一个健康的肾脏具备代偿机制，并通常能够维持接近正常的肾功能（可通过实验室测量值确定）。因此急性肾损伤难以检测到。对于导致严重问题的急性肾伤害，一般两侧肾都会受到损害或功能异常。</p>
+<p>急性肾功能衰竭的主要成因</p>
+<p>急性肾功能衰竭的主要成因</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>急性肾功能衰竭的主要成因病因</th>
+<th>基础疾病</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>肾脏供血减少</td>
+<td>失血体液大量丢失物理损伤导致血管阻塞心脏泵血能力减退（心力衰竭）极度低血压（休克）肝衰竭（肝肾综合征）减少进入肾脏之血流的药物</td>
+</tr>
+<tr>
+<td>肾损伤</td>
+<td></td>
+</tr>
+<tr>
+<td>长时间肾脏供血减少，导致肾损伤有毒物质（如药物、影像学检查中使用的碘造影剂以及毒素）横纹肌溶解（由过度肌肉分解引起的肾脏毒性作用）过敏反应（如某些抗生素）影响滤过单位（肾单位）的肾脏疾病（如急性肾小球肾炎、肾小管间质性肾炎、破坏肾脏的肿瘤或溶血性尿毒症综合征中出现的血管损伤、系统性红斑狼疮</td>
+<td></td>
+</tr>
+<tr>
+<td>[狼疮]、动脉粥样栓塞性肾疾病、肺出血肾炎综合征、肉芽肿性多血管炎或显微镜下多血管炎） 严重的全身性感染（脓毒症）</td>
+<td></td>
+</tr>
+<tr>
+<td>受阻的尿流</td>
+<td>膀胱阻塞（梗阻）（如因前列腺增大、尿道狭窄或膀胱癌导致的阻塞）肿瘤压迫尿路输尿管或膀胱中的结石肾内梗阻（例如，草酸盐或尿酸盐结石）</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="h20-h175">急性肾损伤的症状</h5>
+<p>症状取决于</p>
+<ul>
+<li>
+<p>肾功能衰退的严重程度</p>
+</li>
+<li>
+<p>肾功能衰退率</p>
+</li>
+<li>
+<p>肾功能衰退的原因</p>
+</li>
+</ul>
+<p>早期症状包括</p>
+<ul>
+<li>
+<p>水潴留，导致体重增加和足、踝肿胀或面部和双手浮肿</p>
+</li>
+<li>
+<p>尿量减少</p>
+</li>
+</ul>
+<p>尿量（大多数健康成年人的尿量为每天 3 杯[约 750 毫升]到 2 夸脱[约 2 升]）通常会减少到每天少于 2 杯（约 500
+毫升）或完全无尿。极少的尿量称为少尿，没有尿液产生则称为无尿。但是也有一些急性肾损伤患者的尿量正常。</p>
+<p>后来，由于急性肾损伤持续存在，并且废物积聚在体内，人们可能会体验到</p>
+<ul>
+<li>
+<p>疲劳</p>
+</li>
+<li>
+<p>完成需集中精神任务的能力降低</p>
+</li>
+<li>
+<p>食欲不振（不常见）</p>
+</li>
+<li>
+<p>恶心</p>
+</li>
+<li>
+<p>全身瘙痒（瘙痒症）</p>
+</li>
+</ul>
+<p>急性肾损伤患者可能有胸痛、肌肉抽搐甚至痉挛等更严重的症状。若液体在肺部聚集，患者可能会气短。</p>
+<p>排出可乐色尿可能提示多种损伤肾小球（肾脏的滤过单位）的肾脏疾病。褐色是由血液通过滤过单位产生的，可能是已知的肾小球肾炎（滤过单位的炎症）疾病的第一个征兆。例如感染后肾小球肾炎、抗肾小球基底膜疾病和狼疮性肾炎。</p>
+<p>如果急性肾损伤的原因是阻塞（梗阻），这时，反流回肾脏的尿液会导致排尿系统扩张（一种疾病称为肾盂积水——请参阅图）。尿路梗阻时常引起下位肋骨下的持续性钝痛，也可能引起痉挛痛——从轻度到极度痛苦——常常沿躯体两侧（侧腹）分布。一些肾盂积水患者因基础疾病尿中带血，如肾结石。如果梗阻位于膀胱以下，膀胱会胀大。如果膀胱迅速扩大，患者会感到骨盆耻骨上方区域剧烈疼痛和受压迫。如果膀胱缓慢扩大，疼痛会比较轻，但是下腹部可能由于扩大的膀胱而胀满。</p>
+<p>如果急性肾损伤在住院期间发生，常与近期的损伤、外科手术、药物或感染性疾病有关。导致急性肾损伤的原发疾病引起的症状可能很突出。例如，高热、危及生命的低血压（休克）以及心力衰竭或肝衰竭的症状可能出现在肾衰竭症状之前，并可能会更加明显和急迫。</p>
+<p>某些引起急性肾损伤的原因也可能累及身体的其他部位。如肉芽肿性多血管炎，可以损伤肾脏血管，也可能破坏肺血管，导致患者咯血。皮疹是某些引起急性肾损伤的病因的典型表现，这些病因包括显微镜下多血管炎、系统性红斑狼疮（狼疮）和一些毒性药物。</p>
+<h5 id="h20-h176">急性肾损伤的诊断</h5>
+<ul>
+<li>
+<p>血液和尿液检测</p>
+</li>
+<li>
+<p>影像学检查</p>
+</li>
+</ul>
+<p>您知道吗……</p>
+<ul>
+<li>一种疾病必须影响两侧肾脏才能导致肾衰竭。</li>
+</ul>
+<p>医生评估该人是否有急性肾损伤，并且非常重要的是其原因。</p>
+<h6 id="h20-h177">体格检查</h6>
+<p>体格检查结果有助于医生识别急性肾损伤的病因。例如，膀胱扩大可提示尿路梗阻引起肾盂积水。</p>
+<h6 id="h20-h178">血液化验</h6>
+<p>检测血液中的肌酐和尿素氮水平是确诊肾衰竭所必需的。肌酐进行性升高提示急性肾损伤。</p>
+<p>肌酐水平也是提示肾衰竭的程度或严重性的最好指标。肌酐水平越高，肾衰竭越严重。</p>
+<p>当肾功能严重衰退时，还有其他血液检验项目可评估代谢失衡，如血液酸度增加（即酸中毒，引起低碳酸血症）、血钾升高（高钾血症）、血钠降低（低钠血症）、血钙降低（低钙血症），以及磷酸水平升高（高磷酸血症）。</p>
+<h6 id="h20-h179">尿液化验</h6>
+<p>尿液检查，如尿分析和测定某些电解质（钠、钾、钙、磷）可以提示引起肾损伤的原因是由于肾脏血流不足、肾损害还是尿路梗阻。</p>
+<h6 id="h20-h180">影像</h6>
+<p>有时使用超声或计算机断层扫描 (CT) 进行肾脏成像检查有助于发现肾盂积水或胀大的膀胱。影像学检查还可以提示肾脏大小。</p>
+<p>当怀疑肾血管阻塞时，可以进行肾动脉和静脉的 CT
+检查（血管造影）。但肾血管造影只在其他方法不能提供充分的诊断信息时进行，因为检查时需要使用含碘静脉造影剂，后者有可能增加肾损害。</p>
+<p>磁共振血管造影 (MRA) 可提供与血管造影相似的信息。但是，传统 MRA
+使用放射性钆，极少情况下，该物质在肾功能严重衰退的患者中会引起导致机体瘢痕组织形成的疾病（肾源性纤维化皮肤病）。新型钆制剂降低了这种病症的风险，因此在与医疗保健团队讨论后，MRA
+可能是一个很好的选择。如果其他检查不能明确肾损伤的原因，肾活检即为明确诊断及评估预后所必需。</p>
+<h5 id="h20-h181">急性肾损伤的治疗</h5>
+<ul>
+<li>
+<p>治疗任何可治疗的原因</p>
+</li>
+<li>
+<p>限制或调整液体摄入、电解质和通过肾脏排出的药物剂量</p>
+</li>
+<li>
+<p>有时开始透析</p>
+</li>
+</ul>
+<p>急性肾损伤的一些并发症很严重，甚至可能危及生命。患者可能需要在重症监护病房（也称为重症监护室 [ICU]）接受治疗。</p>
+<p>急性肾损伤的任何可治疗的病因都要尽快治疗。例如，如果梗阻是病因，可能需要使用导管（将导管置入膀胱以去除尿液）、膀胱镜检查（用摄像头查看膀胱内部以消除梗阻的程序）或手术来缓解梗阻。</p>
+<p>肾脏常常可以自愈，尤其是肾损伤发生仅仅数天，且不合并感染等并发症时。在此期间，需要采取措施来防止肾功能减退导致严重问题。这些措施可包括下列各项：</p>
+<ul>
+<li>
+<p>限制某些可能对肾脏有严重影响的药物</p>
+</li>
+<li>
+<p>限制饮食中的液体、钠和钾</p>
+</li>
+<li>
+<p>维持良好营养状态</p>
+</li>
+<li>
+<p>如果血钾或血磷酸水平过高，或如果碳酸氢盐水平过低，给予药物</p>
+</li>
+<li>
+<p>开始透析</p>
+</li>
+</ul>
+<h6 id="h20-h182">饮食措施</h6>
+<p>通常要限制盐（钠）和钾的摄入。除非肾血流过少，也应限制液体入量以保持出入量平衡。应每日测量体重，因为体重的变化是评估体内液体过多还是过少的良好指征。</p>
+<p>健康的饮食适用于可以进食的患者。适量的蛋白可以接受，一般为每天 0.8 至 1 克／千克身体体重（即 0.4 到 0.5
+克／磅）。限制摄入高磷食物，如奶制品、肝脏、豆类、坚果和大多软饮料，会降低血磷浓度。</p>
+<h6 id="h20-h183">药物</h6>
+<p>有时口服或直肠给予降钾药物治疗高血钾。降磷药物（也称为磷粘合剂）可以随餐口服以预防或治疗高磷血症。</p>
+<h6 id="h20-h184">透析</h6>
+<p>急性肾损伤如果持续较长时间，必须帮助机体清除废物和过多的水。透析，通常是血液透析，可以清除废物。如果预计肾功能丧失会延续较长时间，或预计饮食改变和药物治疗无效，则应开始透析。透析有助于控制急性肾损伤的并发症。透析可能是暂时的，直到肾脏恢复其功能，通常需要数天到数周，有时延续至出院后。如果肾脏功能未恢复，则透析（血液透析或腹膜透析）可能需要无限期持续或者需要进行肾移植。</p>
+<h6 id="h20-h185">梗阻引起的急性肾损伤的治疗</h6>
+<p>由于梗阻造成的急性肾损伤患者在恢复期不用限制液体入量。因为这时，肾脏尚不能正常重吸收钠和水，在梗阻解除后的一段时间内会生成大量尿液。在恢复期，患者需要补充液体和电解质（如钠、钾和镁）。</p>
+<h5 id="h20-h186">急性肾损伤的预后</h5>
+<p>急性肾损伤及其直接并发症，如水潴留、酸中毒、高钾血症和高尿素氮血症等往往能够治愈。若是由于失血、呕吐或腹泻等体液丢失引起肾血流减少而导致的急性肾损伤，当上述病理情况通过治疗被逆转后，通常患者的预后较好。对于某些其他器官（如心脏、肺或肝脏）同时衰竭的患者，预后较差。患者需要多长时间的透析治疗（例如，从几天到终生）取决于患者在急性肾损伤发生前的总体健康和肾脏健康状况。</p>
+<h4 id="h20-h187">慢性肾病</h4>
+<h5 id="h20-h188">（慢性肾衰竭；慢性肾功能衰竭；CKD）</h5>
+<p>小知识</p>
+<p>慢性肾病是指肾脏清除血液中代谢废物的能力逐渐下降（数月到数年）。</p>
+<ul>
+<li>
+<p>主要病因包括糖尿病和高血压。</p>
+</li>
+<li>
+<p>患者出现酸中毒、贫血、神经损害、骨质疏松及动脉粥样硬化进展等。</p>
+</li>
+<li>
+<p>症状包括夜尿、疲乏、恶心、瘙痒、肌肉抽搐和痉挛、食欲不振、意识模糊、呼吸困难以及身体浮肿（最常见于腿部）。</p>
+</li>
+<li>
+<p>化验血和尿可以确诊。</p>
+</li>
+<li>
+<p>治疗包括限制饮食中的水、钠和钾；使用药物控制其他疾病（如糖尿病、高血压、贫血和电解质失衡）；需要时进行透析或肾移植。</p>
+</li>
+</ul>
+<p>（也请参阅肾衰竭概述。）</p>
+<p>许多疾病可以造成肾脏不可逆的损害。如果肾功能在治疗后未恢复，且持续超过 3
+个月，则急性肾损伤会变成慢性肾病。因此，任何能引起急性肾损伤的原因都可以引起慢性肾病。但是，在西方国家，慢性肾病<strong>最常见的原因</strong> 是</p>
+<ul>
+<li>
+<p>糖尿病</p>
+</li>
+<li>
+<p>高血压</p>
+</li>
+</ul>
+<p>这两种疾病都直接损伤肾脏小血管。</p>
+<p>慢性肾病的其他病因包括尿路阻塞（梗阻）、某些肾脏异常（如多囊性肾病和肾小球肾炎）以及自身免疫性疾病（如系统性红斑狼疮
+[狼疮]），这时自身抗体会损伤肾脏微小的血管（肾小球）和微小的排尿管道（肾小管）导致发病。</p>
+<p>慢性肾病在整个身体中引起许多问题：</p>
+<ul>
+<li>
+<p>当肾衰竭发展到轻中度阶段时，肾脏不能重吸收尿液中的水分进而浓缩尿液。</p>
+</li>
+<li>
+<p>晚期，肾脏排出机体正常代谢产生的酸的能力下降，血液的酸性增加（一种称为酸中毒的疾病）。</p>
+</li>
+<li>
+<p>排钾能力下降，导致血液中的钾水平高，这种情况称为高钾血症。</p>
+</li>
+<li>
+<p>红细胞生成减少，导致贫血。</p>
+</li>
+<li>
+<p>血液中代谢废物堆积会破坏大脑、躯干和四肢的神经细胞。尿酸水平可能上升，有时导致痛风。</p>
+</li>
+<li>
+<p>衰竭的肾脏不能排出过多的钠和水。水钠潴留可诱发高血压和心力衰竭。</p>
+</li>
+<li>
+<p>心脏周围的囊膜（心包膜）可出现炎症（心包炎）。</p>
+</li>
+<li>
+<p>血甘油三酯水平通常升高，与高血压一起，增加动脉粥样硬化的危险。</p>
+</li>
+<li>
+<p>如果伴随慢性肾病的病症长期持续存在，可影响骨组织的形成和维持（肾性骨病）。这些伴随情况包括血液中高甲状旁腺激素、低骨化三醇（维生素 D 的活性形式）、钙吸收减少以及血磷升高。肾性骨病可导致骨痛并增加骨折的危险。</p>
+</li>
+</ul>
+<h5 id="h20-h189">慢性肾病的症状</h5>
+<p>症状通常缓慢出现。随着肾功能衰竭的进展和代谢废物积聚在血液中，症状会进展。</p>
+<p><strong>轻中度肾功能衰退</strong> 患者只有轻微症状，如夜间需要数次排尿（夜尿）。夜尿增多是由于肾脏不能重吸收水分减少尿液生成的量并使之浓缩，这一过程常在夜间进行。</p>
+<p><strong>随着肾功能的恶化</strong> ，血液中代谢废物逐渐堆积，患者可感到疲劳、全身虚弱和反应迟钝。一些人出现食欲下降和气短。贫血是疲劳和全身虚弱的原因之一。</p>
+<p>代谢废物的增多也会引起食欲下降、恶心、呕吐、口腔异味，这可以导致营养不良和体重减轻。慢性肾病患者容易出现淤斑或在割伤或其他损伤后出血时间延长。慢性肾病也降低了机体对感染的抵抗力。痛风可导致急性关节炎和关节疼痛与肿胀。</p>
+<p><strong>肾功能严重丧失</strong>
+可导致代谢废物在血液中增加至更高水平。肌肉和神经损伤可引起肌肉抽搐、肌肉无力、痉挛和疼痛。患者四肢末端会出现针刺样疼痛，某些部位还可能出现感觉丧失。他们可能会出现不宁腿综合征。脑病是一种大脑功能不良的状态，可导致意识模糊、昏睡和抽搐。</p>
+<p>心力衰竭发生时，患者出现气短。可能会出现身体肿胀，尤其是腿部。心包炎可引起胸痛和低血压。晚期慢性肾病患者常常发生胃肠道溃疡和出血。皮肤可变成黄褐色和/或干燥，偶尔由于血液中尿素浓度太高以致形成结晶随汗排出，在皮肤表面形成一层白色粉末。一些慢性肾病患者会出现全身瘙痒。他们的呼吸气味难闻。</p>
+<h5 id="h20-h190">慢性肾病的诊断</h5>
+<ul>
+<li>
+<p>血液和尿液检测</p>
+</li>
+<li>
+<p>超声检查</p>
+</li>
+<li>
+<p>有时进行活检</p>
+</li>
+</ul>
+<p>需要进行血检和尿检。它们可确诊肾功能衰退。</p>
+<p>当慢性肾病患者的肾功能衰退达到一定程度，血液中的化学物质水平通常会出现异常。</p>
+<ul>
+<li>
+<p>在正常情况下由肾脏滤过的尿素、肌酐和代谢废物的水平升高。</p>
+</li>
+<li>
+<p>血液呈适度酸性。</p>
+</li>
+<li>
+<p>血液中的钾常常是正常的，或者只是稍微增加，但可能会变得较危险地高。</p>
+</li>
+<li>
+<p>血液中的钙和骨化三醇减少。</p>
+</li>
+<li>
+<p>而血磷和甲状旁腺激素水平升高。</p>
+</li>
+<li>
+<p>血红蛋白通常较低（这意味着该人有一定程度的贫血）。</p>
+</li>
+</ul>
+<p>医生在估算肾小球滤过率 (eGFR)
+公式中使用血液肌酐水平、性别和体重来测量肾功能。在过去，其中一些公式使用人种来评估肾功能是否异常。然而，这样做会增加肾脏疾病诊断和治疗方面种族之间的医疗保健差异。因此，不再建议在这些评估中包含种族。</p>
+<p>测量血液中的钾水平非常重要，因为当肾衰竭达到终末阶段或患者摄入大量钾或服用抑制肾脏排钾的药物时，血钾会异常升高而带来巨大危害。</p>
+<p>尿液分析可发现许多异常，包括蛋白尿和异常的细胞。</p>
+<p>超声检查常用于除外梗阻，并可以评估肾脏大小。小而有瘢痕的肾脏常提示慢性肾衰竭。当慢性肾病发展到终末期时，明确病因变得更加困难。</p>
+<p>从肾脏中取组织样本进行检查（肾活检）可能是最准确的检查方法，但如果超声提示肾脏已经变小并有瘢痕，则不推荐肾活检。</p>
+<h5 id="h20-h191">慢性肾病的治疗</h5>
+<ul>
+<li>
+<p>治疗恶化肾功能的病症</p>
+</li>
+<li>
+<p>饮食措施和药物</p>
+</li>
+<li>
+<p>透析或肾移植</p>
+</li>
+</ul>
+<p>治疗的目标是减缓肾功能的下降和延缓透析需要。</p>
+<p>引起或加重慢性肾病并对总体健康状况有不良影响的疾病均应立即进行治疗，如</p>
+<ul>
+<li>
+<p>糖尿病</p>
+</li>
+<li>
+<p>高血压</p>
+</li>
+<li>
+<p>尿路梗阻</p>
+</li>
+<li>
+<p>感染</p>
+</li>
+<li>
+<p>使用某些药物</p>
+</li>
+</ul>
+<p>控制糖尿病患者的血糖及高血压可以延缓肾功能的恶化。称为血管紧张素转换酶 (ACE) 抑制剂和血管紧张素 II 受体阻断剂 (ARB)
+的药物有助于降低血压，可以降低一些慢性肾病患者肾功能恶化的速度。称为钠-葡萄糖协同转运蛋白-2 (SGLT2) 抑制剂的药物也可以减缓肾功能恶化，但对于 1
+型糖尿病患者，应避免使用这些药物。</p>
+<p>医生应避免开具经肾脏排泄的药物，或开较低的剂量。需要避免许多其他药物。如 ACE 抑制剂、ARB
+和某些利尿剂（如螺内酯、阿米洛利和氨苯喋啶），重度慢性肾病和高钾血症患者应停服这些药物，因为它们可导致血钾升高。</p>
+<p>解除或减轻尿路梗阻。细菌感染需要应用抗生素。</p>
+<p>应该采取饮食措施。</p>
+<h6 id="h20-h192">限制蛋白质摄入</h6>
+<p>严格限制每日蛋白质摄入量可以延缓肾功能的下降。患者需要给予足量的碳水化合物来弥补蛋白质摄入的减少。如果饮食中的蛋白质受到明显的限制，那么对营养师进行监督以确保摄入足量的氨基酸是明智的。</p>
+<h6 id="h20-h193">控制酸中毒</h6>
+<p>有时，增加水果和蔬菜的摄入并减少动物性蛋白质的摄入可以纠正轻度酸中毒。但是，中重度酸中毒可能需要降酸药物治疗（如碳酸氢钠和柠檬酸钠）。</p>
+<h6 id="h20-h194">降低甘油三酯水平</h6>
+<p>限制膳食脂肪可以在一定程度上控制血中甘油三酯和胆固醇水平。可能需要使用他汀类、依折麦布等药物或两者兼用来降低甘油三酯和胆固醇水平。</p>
+<h6 id="h20-h195">限制钠和钾的摄入</h6>
+<p>限盐（钠）通常有益，尤其当发生心力衰竭以后。</p>
+<p>可能需要限制液体入量以预防血钠浓度过低。也应避免大量进食其他含钾量相对较多的食物，如枣和无花果以及其他水果。（请参阅美国国家肾脏基金会的出版物《您的慢性肾病
+[CKD] 饮食中的钾 [Potassium in Your CKD Diet]》，了解更多信息。）</p>
+<p>血钾过高增加心脏节律异常及心脏停跳的风险。如果血钾过高，降钾药物（如，聚苯乙烯磺酸钠、patiromer 和环硅酸锆钠）可能有帮助，但可能需要紧急透析。</p>
+<h6 id="h20-h196">控制磷水平</h6>
+<p>血磷升高将导致钙、磷沉积在包括血管在内的组织中。限制摄入高磷食物，如奶制品、肝脏、豆类、坚果和大多软饮料，会降低血磷浓度。与磷酸盐结合的口服药物（如碳酸钙、醋酸钙、司维拉姆、镧和柠檬酸铁）也可以降低血磷水平。应避免枸橼酸钙，它存在于许多钙替代物及食品添加剂（有时称为E333）中。口服维生素
+D 及类似药物可以降低甲状旁腺激素水平。</p>
+<h6 id="h20-h197">治疗并发症</h6>
+<p>慢性肾病引起的<strong>贫血</strong> 可以使用下列药物治疗</p>
+<ul>
+<li>
+<p>药物如促红细胞生成素或达贝汀</p>
+</li>
+<li>
+<p>输血</p>
+</li>
+</ul>
+<p>医生也应积极寻找并治疗引起贫血的其他原因，尤其是饮食中铁缺乏、叶酸和维生素 B12 缺乏（请参阅维生素缺乏性贫血）；以及胃肠出血（血液通过消化道流失）。</p>
+<p>大多接受促红细胞生成素或达贝汀的患者需要常规静脉输注铁剂以防止铁缺乏，铁缺乏会影响人体对药物治疗的反应。应仅在需要时使用促红细胞生成素和达贝汀，因为它们会增加卒中风险。输注新鲜冰冻血浆或去氨加压素或雌激素类药物能暂时控制出血倾向。在创伤后或在外科手术前或拔牙前都需要这样的治疗。</p>
+<p>当严重贫血引发症状或对促红细胞生成素及达贝汀无反应时，才建议输血。</p>
+<p>应用降压药物治疗<strong>高血压</strong> ，以防止心脏和肾脏功能的进一步恶化。</p>
+<p>利尿剂也能缓解<strong>心力衰竭</strong> 的症状（即便肾功能较差时），但对于严重的慢性肾病，可能需要透析来排出体内过多的水分。</p>
+<h6 id="h20-h198">治疗晚期慢性肾病</h6>
+<p>当针对慢性肾病的治疗不再有效时，仅有的选择就是长期透析和肾移植。这两种选择都可以减少症状并延长寿命。如果患者是候选人，肾移植可能是一个很好的选择。对于选择不进行透析的人，
+临终关怀（也称为安宁疗护，一种姑息治疗）很重要。</p>
+<h5 id="h20-h199">慢性肾病的预后</h5>
+<p>如果慢性肾病是由于可以纠正的疾病（如尿路梗阻）引起，如果疾病尚未存在过久，那么当成功治疗致病性疾病时，肾功能可能改善。否则，肾功能随时间推移而恶化。肾功能下降的速度有赖于引起慢性肾病的基础疾病以及针对该疾病的治疗。例如，如果糖尿病和高血压未得到很好控制，则肾衰竭迅速进展。如果不治疗，慢性肾病是致命的。</p>
+<p>当肾功能严重衰退（有时称为终末期肾衰竭或终末期肾脏疾病）时，患者如果不治疗，通常仅能存活几个月，如果进行透析则能生存更长时间。然而，即使进行透析，终末期肾衰竭患者也会比未患终末期肾病的该年纪的人更早死亡。多死于心脏或血管疾病或感染。</p>
+<h5 id="h20-h200">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国国家糖尿病、消化系统和肾脏疾病研究所 (NIDDK)</p>
+</li>
+<li>
+<p>美国国家肾脏基金会 (NKF)</p>
+</li>
+</ol>
+<h4 id="h20-h201">横纹肌溶解</h4>
+<p>横纹肌溶解发生在由疾病、损伤或有毒物质损伤的肌肉纤维破坏并释放内容物进入血流时。严重的疾病可引起急性肾损伤。</p>
+<ul>
+<li>
+<p>常见原因包括肌肉损伤和损伤组织中的血流受损、药物、毒性物质和感染。</p>
+</li>
+<li>
+<p>不常见的原因包括电解质失衡、内分泌和遗传性疾病、极度运动和体温极端值。</p>
+</li>
+<li>
+<p>症状可能包括肌肉疼痛、无力和红棕色（或茶色）尿液，但很少有人有全部这些症状。</p>
+</li>
+<li>
+<p>严重并发症包括急性肾损伤（也称为急性肾衰竭）。</p>
+</li>
+<li>
+<p>化验血和尿可以确诊。</p>
+</li>
+<li>
+<p>治疗针对病因和任何导致的并发症（例如，急性肾损伤使用静脉输液治疗，有时进行透析）。</p>
+</li>
+</ul>
+<p>（也请参阅肾衰竭概述。）</p>
+<p>骨骼肌功能正常需要在肌肉细胞（肌细胞）中正确交换电解质（钠和钾等电荷矿物质）。这种交换可以使细胞充分代谢腺苷三磷酸
+(ATP)，它是一种在细胞内运输能量并为机体的功能提供能量所需的分子。</p>
+<p>在横纹肌溶解患者中，支持骨骼肌正常功能的过程受到破坏，使肌细胞分解并释放一些内容物进入血流，包括</p>
+<ul>
+<li>
+<p>肌酸激酶 (CK)，肌肉受损时升高的一种蛋白质</p>
+</li>
+<li>
+<p>肌红蛋白，一种含铁蛋白，可运输和储存肌细胞中的氧气</p>
+</li>
+<li>
+<p>电解质</p>
+</li>
+</ul>
+<p>当肾功能正常时，它们通过排尿从血流中过滤所有肌红蛋白和过量的肌酸激酶。血液中肌红蛋白浓度高可能会导致肾脏和其他器官功能衰竭和损伤（导致急性肾损伤）。</p>
+<p>任何形式的肌肉损伤都可导致横纹肌溶解。该损伤最常见的病因包括</p>
+<ul>
+<li>
+<p>肌肉直接损伤或肌肉组织血流受损，如挤压伤、电击、癫痫发作，或骨筋膜室综合征 （一种疼痛状况，其特征是受累肌肉内有危险的高压力）</p>
+</li>
+<li>
+<p>某些药物和毒性物质</p>
+</li>
+<li>
+<p>感染（例如，甲型流感或乙型流感病毒、柯萨奇病毒或细菌金黄色葡萄球菌）</p>
+</li>
+</ul>
+<p>某些药物和毒性物质（例如，他汀类药物）可导致直接肌肉损伤。其他药物和毒性物质可增加可能损害肌肉的药物水平（例如，涉及抗生素的药物相互作用）。还有一些药物和毒性物质会限制肌肉血供而间接损伤肌肉。例如，服用抗焦虑药、抗精神病药、可卡因、安非他明等药物或酒精后处于镇静状态且不活动的人，可能保持相同姿势数小时，这可能会导致某些肌肉和这些肌肉的血管受压和损坏。</p>
+<p>横纹肌溶解较少见的原因包括</p>
+<ul>
+<li>
+<p>电解质紊乱（例如，血钾水平低 [低钾血症] 或血磷酸盐水平低 [低磷血症]）</p>
+</li>
+<li>
+<p>内分泌疾病（例如，糖尿病酮症酸中毒）</p>
+</li>
+<li>
+<p>遗传性疾病（例如，假肥大型肌营养不良症或贝克肌营养不良）</p>
+</li>
+<li>
+<p>极度运动</p>
+</li>
+<li>
+<p>长期卧床</p>
+</li>
+<li>
+<p>体温极端值（例如，体温过低 [低体温]；和伴随体温过高 [高体温] 的疾病，例如神经阻滞剂恶性综合征、恶性高热和中暑）</p>
+</li>
+</ul>
+<h5 id="h20-h202">横纹肌溶解的症状</h5>
+<p>横纹肌溶解的 3 种典型症状为肌肉疼痛、无力和红棕色或茶色尿（由于血液中累积的红色素蛋白肌红蛋白水平升高所致）。但这三种症状只在不到 10%
+的横纹肌溶解患者中存在。</p>
+<p>横纹肌溶解的症状各不相同，很多患者根本没有肌肉症状主诉。当存在症状时，肌肉疼痛会影响肩、大腿、下背部和小腿。</p>
+<p>其他体征和症状取决于原发肌肉损伤的原因以及损伤并发症（例如，感染者发热，或者醉酒人员警觉性变化）。</p>
+<p>急性肾损伤非常常见，发生于 15% 至 50% 的横纹肌溶解并发症患者。偶尔，横纹肌溶解并发弥散性血管内凝血
+(DIC)，弥散性血管内凝血是指全身血管中存在小血栓消耗凝血因子而引起出血。</p>
+<h5 id="h20-h203">横纹肌溶解的诊断</h5>
+<ul>
+<li>
+<p>医生的评估</p>
+</li>
+<li>
+<p>血液和尿液检测</p>
+</li>
+</ul>
+<p>医生根据症状怀疑横纹肌溶解。血液检测可以确诊本病。</p>
+<p>有时需要进行额外的实验室检查以检测尿中肌红蛋白以确定诊断。</p>
+<h5 id="h20-h204">横纹肌溶解的治疗</h5>
+<ul>
+<li>
+<p>基础病因的治疗</p>
+</li>
+<li>
+<p>治疗并发症</p>
+</li>
+</ul>
+<p>一般来说，治疗是针对病因和横纹肌溶解的并发症。</p>
+<p>这种治疗通常包括静脉输液以预防和治疗急性肾损伤。</p>
+<p>如果骨筋膜室综合征是横纹肌溶解的原因，称为筋膜切开术的手术可用来缓解肌肉内的压力。缓解这种压力有助于在受累组织中重建健康的循环。使用适当的药物治疗感染。应停用任何疑似导致横纹肌溶解的药物（例如他汀类药物）。纠正电解质紊乱。</p>
+<p>急性肾损伤可能需要进行血液透析。如果患者出血，使用新鲜冷冻血浆治疗弥散性血管内凝血。</p>
+<h3 id="h20-h205">肾脏滤过疾病</h3>
+<h4 id="h20-h206">肾脏滤过疾病概述</h4>
+<p>每一侧肾脏包含约 1
+百万个滤过单位（肾小球）。肾小球由许多在显微镜下可以看到的带孔的微细血管簇（毛细血管）组成。这些毛细血管可以从血流中滤过液体进入到一套微型管系统中，后者使其中的液体成为尿液。肾小管分泌并再吸收液体中的化学物质与物质，并使其成为尿液。尿液随后从肾小管中排泄到越来越大的管道中，直至离开肾脏。正常情况下，这一滤过系统允许液体和小分子物质（但绝大多数没有蛋白或血细胞—无症状性蛋白尿和血尿综合征）漏入到小管中。</p>
+<p>基于对肾脏不同部位的影响，肾脏疾病分为 3 类：</p>
+<ul>
+<li>
+<p>肾小球肾炎（或肾炎综合征）是肾小球的炎症，造成血细胞和蛋白质从肾小球毛细血管漏出至尿液中，有时为遗传性。</p>
+</li>
+<li>
+<p>肾病综合征，肾小球毛细血管的损伤造成蛋白质漏入尿中。</p>
+</li>
+<li>
+<p>肾小管间质性肾炎是肾小管和/或肾小管周围组织（肾间质）的炎症。</p>
+</li>
+</ul>
+<p>一些疾病具备肾小球肾炎和肾病综合征的特点。</p>
+<p>一个单独的疾病，称为反流性肾病，由于尿液从膀胱回流到肾脏，增加了尿路感染的风险，并可能引起肾脏的炎症和疤痕形成。</p>
+<p>查看泌尿道</p>
+<p>肾小球肾炎、肾病综合征以及肾小管间质性肾炎并非具体的疾病，而是疾病的类型。每类疾病中都有许多具体的疾病，而许多具体的病症都会引起每一类中的疾病。例如膜性增生性肾小球性肾炎是因免疫反应而导致的肾脏过滤细胞的发炎。免疫反应可能是由几种自身免疫性疾病中的一种（如系统性红斑狼疮
+[狼疮]）导致的，或因感染或癌症导致的。</p>
+<p>在<strong>肾小球肾炎</strong> 中，发炎通常是异常的免疫反应导致的。这一反应可以有 2 种表现形式：</p>
+<ul>
+<li>
+<p>抗体（机体合成的用以攻击特异性分子，即抗原的蛋白质）直接攻击肾脏细胞或肾脏细胞捕获的分子，引发炎症。</p>
+</li>
+<li>
+<p>附着于肾脏外部抗原上的抗体，以及这些抗原-抗体（或免疫）复合物通过血流进入肾脏并滞留在肾小球内，导致发炎。</p>
+</li>
+</ul>
+<p>如果受损伤的肾小球达到一定数量，肾功能即下降。这时，尿液生成减少，血液中代谢废物堆积。当损伤加重时，炎症细胞和损伤的肾小球细胞堆积，压迫肾小球毛细血管从而影响其滤过功能。病情进一步加重，会削弱肾功能，导致尿液生成减少。有些病例，小血管中可以形成微血栓，进一步使肾功能恶化。少数情况下，肾小球肾炎由于遗传引起。另有些患者，肾小球肾炎由血管的炎症（血管炎）引起。</p>
+<p><strong>肾病综合征</strong>
+导致大量蛋白质从血液漏至尿液中。这可以由肾小球的炎症性损伤或非炎症性疾病引起。炎症引起的肾病综合征，与肾小球肾炎类似，患者尿液中可出现红细胞。非炎症性肾病综合征，尿液中没有红细胞。某些形式的肾病综合征可以非常严重。肾小球瘢痕化以后，临床上就出现了肾功能衰竭（大部分肾功能丧失）。在肾病综合征的轻症患者，肾功能下降并不明显。</p>
+<p><strong>肾小管间质性肾炎</strong>
+常由对某种药物过敏或中毒引起。肾脏组织中出现白细胞或瘢痕组织。肾脏的感染（肾盂肾炎）也可以引起肾小管间质性肾炎。当炎症损伤小管和周围组织时，肾脏可能无法执行其正常功能，如浓缩尿液以保存体内的水分，导致尿液过度稀释。肾脏也可能不能清除（排泄）体内废物，或平衡酸类、钠和其他电解质（如钾）的排泄。如果损害严重并累及双侧肾脏，将导致肾衰竭。</p>
+<h5 id="h20-h207">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国肾脏病基金会（American Kidney Fund）</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化和肾脏疾病研究所 (NIDDKD)</p>
+</li>
+<li>
+<p>美国国家肾脏基金会</p>
+</li>
+</ol>
+<h4 id="h20-h208">肾小球肾炎</h4>
+<h5 id="h20-h209">（肾炎综合征）</h5>
+<p>肾小球肾炎是一种肾小球疾病（肾脏有成簇的微血管，带有血液由此滤过的小孔）。特征性表现是组织肿胀（水肿）、高血压和尿中出现红细胞。</p>
+<ul>
+<li>
+<p>肾小球肾炎可以由多种疾病引起，如感染、遗传基因异常或自身免疫紊乱。</p>
+</li>
+<li>
+<p>诊断依靠血液和尿液检查，有时需要借助影像学手段和/或肾活检。</p>
+</li>
+<li>
+<p>患者需要限制盐和蛋白质摄入、服用利尿剂、抗生素或免疫抑制剂直到肾功能改善。</p>
+</li>
+</ul>
+<p>（也请参阅肾脏滤过疾病概述。）</p>
+<p>肾小球肾炎可为：</p>
+<ul>
+<li>
+<p>急性：短时间内发展</p>
+</li>
+<li>
+<p>慢性：发展和进展缓慢</p>
+</li>
+</ul>
+<p>在急性肾小球肾炎患者中，有 1% 的儿童和 10% 的成人会进展为急进性肾小球肾炎，这时绝大多数肾小球被破坏，导致肾衰竭。</p>
+<h5 id="h20-h210">肾小球肾炎的病因</h5>
+<p>肾小球肾炎可为：</p>
+<ul>
+<li>
+<p>原发性，起源于肾脏</p>
+</li>
+<li>
+<p>继发性，由多种疾病引起</p>
+</li>
+</ul>
+<p>引起继发性肾小球肾炎的疾病可能影响肾脏以外的身体部位。</p>
+<h6 id="h20-h211">急性肾小球肾炎</h6>
+<p>急性肾小球肾炎最常作为咽喉或皮肤链球菌（一种细菌）感染（如脓毒性咽喉炎）的并发症出现。链球菌感染后发生的急性肾小球肾炎（链球菌感染后肾小球肾炎）通常出现在
+2 至 10
+岁儿童的感染恢复后。其他细菌感染（如葡萄球菌和肺炎球菌）、病毒感染（如水痘病毒）以及寄生虫感染（如疟疾）均可以引起急性肾小球肾炎。上述任何感染引起的急性肾小球肾炎称为<strong>感染后肾小球肾炎</strong>
+。</p>
+<p>急性肾小球肾炎的非感染性病因包括膜增生性肾小球肾炎（免疫反应引起的肾脏过滤细胞炎症）、免疫球蛋白 A (IgA) 肾病（免疫复合物在肾脏中沉积）、免疫球蛋白
+A
+相关性血管炎、系统性红斑狼疮（狼疮）、冷球蛋白血症、肺出血肾炎综合征、肉芽肿性多血管炎以及显微镜下多血管炎。急性肾小球肾炎进展为急进性肾小球肾炎多是由于异常的免疫反应所导致。</p>
+<h6 id="h20-h212">慢性肾小球肾炎</h6>
+<p>慢性肾小球肾炎的病因通常与急性肾小球肾炎相似，如狼疮肾炎、IgA
+肾病或膜增生性肾小球肾炎。急性肾小球肾炎未治愈的病例便进展为慢性。少数情况下，慢性肾小球肾炎由遗传性肾炎（遗传基因异常）引起。许多慢性肾小球肾炎患者的病因不明。</p>
+<p>肾小球肾炎的继发性原因</p>
+<ol>
+<li><strong>感染</strong><ul>
+<li>细菌感染（如链球菌、葡萄球菌或肺炎球菌）</li>
+<li>真菌感染</li>
+<li>寄生虫感染（如疟疾）</li>
+<li>病毒感染（如乙型肝炎和丙型肝炎或 HIV 感染）</li>
+</ul>
+</li>
+<li><strong>血管炎</strong> （血管炎症）<ul>
+<li>冷球蛋白血症</li>
+<li>嗜酸性肉芽肿性多血管炎</li>
+<li>肉芽肿性多血管炎</li>
+<li>微血管炎</li>
+</ul>
+</li>
+<li><strong>免疫疾病</strong><ul>
+<li>肺出血肾炎综合征</li>
+<li>系统性红斑狼疮（狼疮）</li>
+</ul>
+</li>
+<li><strong>其他病因</strong><ul>
+<li>遗传性肾炎</li>
+<li>药物（例如，肼屈嗪、干扰素-α、非甾体类抗炎药、锂、帕米膦酸盐、奎宁、吉西他滨、丝裂霉素 C 或某些化疗药物）</li>
+</ul>
+</li>
+</ol>
+<p>HIV = 人类免疫缺陷病毒。</p>
+<p>HIV = 人类免疫缺陷病毒。</p>
+<h5 id="h20-h213">肾小球肾炎的症状</h5>
+<p>约一半的<strong>急性肾小球肾炎</strong>
+没有症状。有症状者，最早出现的是液体潴留引起的组织肿胀（水肿）、尿量减少以及因带血导致的尿色发深。水肿首先出现在面部和眼睑，随后在下肢明显。血压升高（请参阅身体对血压的控制），因为肾功能受损。有些人会感到困倦或意识混乱。在老年人中，恶心、全身不适（难受）等非特异性症状较常见。</p>
+<p><strong>急进性肾小球肾炎</strong> 患者早期最常出现虚弱、疲乏和发热。食欲下降、恶心、呕吐、腹痛和关节痛也很常见。约 50%
+的人在肾衰竭发生前一个月出现流感样症状。这些人有水肿且一般尿量很少。高血压不常见，且发病时也少见严重。</p>
+<p><strong>慢性肾小球肾炎</strong>
+通常仅引起轻微或极轻微的症状，在大多数患者长期不被察觉。可以出现水肿。高血压较常见。当进展为肾衰竭时，会出现瘙痒、疲乏、食欲降低、恶心、呕吐、呼吸困难等症状。</p>
+<h5 id="h20-h214">肾小球肾炎的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>尿液化验</p>
+</li>
+<li>
+<p>肾脏活检</p>
+</li>
+</ul>
+<p>医生会调查出现提示疾病症状的患者急性肾小球肾炎的可能性。他们还会调查患者的实验室检查结果（可用于评估非特异性症状或作为常规医疗评估的一部分）提示肾功能障碍或血尿的可能性。实验室检查显示，尿液中有数量不定的蛋白和血细胞。血液检查显示血液中的尿素和肌酐（代谢废物）浓度较高。</p>
+<p>急进性肾小球肾炎患者的尿液显微镜检查几乎总能发现管型。管型是红细胞或白细胞的团块，由肾小球损伤引起，由粘附在肾小管中的细胞形成。血液检查通常会发现贫血。</p>
+<p>当怀疑肾小球肾炎时，常需肾活检来确诊，还有助于明确病因、确定疤痕形成的严重程度及可逆性。肾活检在超声或CT引导下进行，穿刺针刺入一侧肾脏并取出一小块肾组织。尽管肾活检有创伤，偶然会有并发症出现，但大多时候是安全的。</p>
+<p>慢性肾小球肾炎进展缓慢，医生不好准确判断其发病时间。患者如果感觉良好、肾功能正常、又没有任何症状，只有当体检时尿液化验提示蛋白和血细胞的存在才能被发现。医生通常建议肾脏影像学检查，如超声、CT或磁共振成像（MRI）。</p>
+<p>肾活检是鉴别慢性肾小球肾炎和其他肾脏疾病最可靠的手段。但是活检很少用于晚期病例。因为晚期患者的肾脏缩小、瘢痕化，活检很难取得病因相关的特异性信息。若肾功能长期不良且在成像检查时发现肾脏异常，医生会怀疑肾脏萎缩及出现瘢痕。</p>
+<h6 id="h20-h215">确定肾小球肾炎的原因</h6>
+<p>其他检查有时对明确病因有益。例如，咽喉分泌物培养可以提供链球菌感染的证据。血液中的抗链球菌抗体水平可能高于正常或在数周内迅速升高。链球菌之外的其他病原菌感染引发的急性肾小球肾炎常常更容易诊断，因为症状常常出现在感染仍十分明显时。为了确诊，有时需要进行细胞培养与血检，以帮助确定导致这些其他类型感染的微生物。</p>
+<p>若医生怀疑肾小球肾炎的病因是自免疫性疾病，他们会就针对身体自身一些组织的抗体（称作自身抗体）进行血检，以及进行旨在评估补体系统（一种参与身体免疫系统之蛋白的系统）的血检。</p>
+<p>有时，没有症状但尿液中有血液和蛋白质且不能自行消退的患者会被诊断为患有 <strong>IgA 肾病，</strong>
+这种疾病可能非常轻微且不进展，但也可能进展为重度疾病并导致肾衰竭（丧失大部分肾功能）或 <strong>Alport 综合征
+——</strong>这种进展性遗传性肾小球疾病可能很严重，并导致肾衰竭及听力和视力下降。</p>
+<h5 id="h20-h216">肾小球肾炎的治疗</h5>
+<ul>
+<li>
+<p>治疗致病性疾病</p>
+</li>
+<li>
+<p>对于急进性肾小球肾炎，抑制免疫系统功能</p>
+</li>
+<li>
+<p>对于慢性肾小球肾炎，药物包括血管紧张素转换酶 (ACE) 抑制剂或血管紧张素 II 受体阻断剂 (ARB)，可能还有利尿剂，以及减少饮食中的钠</p>
+</li>
+</ul>
+<h6 id="h20-h217">急性肾小球肾炎</h6>
+<p>大多数急性肾小球肾炎没有特异性治疗。情况允许时，导致肾小球肾炎的疾病可得到治疗。在肾功能恢复之前，患者需要低蛋白低钠饮食。利尿剂有助于肾脏排出多余的钠和水。需要用药物治疗高血压。</p>
+<p>当怀疑急性肾小球肾炎的病因是细菌感染时，抗生素通常无效，因为肾炎发生在感染后1-6周（平均2周），这时感染往往已经痊愈了。但如果诊断急性肾小球肾炎时细菌感染仍然存在，则应开始抗生素治疗。如果肾小球肾炎是由疟疾引起的，抗疟疾药物可能有效。</p>
+<p>医生使用糖皮质激素或抑制免疫系统的其他药物来治疗一些导致肾小球肾炎的自免疫性疾病。</p>
+<h6 id="h20-h218">急进性肾小球肾炎</h6>
+<p>对于急进性肾小球肾炎，应立刻应用药物抑制免疫系统功能。大剂量糖皮质激素常常静脉使用一周，之后口服一段时间。也可给予环磷酰胺或利妥昔单抗。有时可用血浆置换疗法以清除血液中的抗体。治疗越早，肾衰竭发生率越低，就越不需要透析。对于慢性肾脏疾病伴肾衰竭患者有时可以考虑肾移植，但是移植肾可能会出现急进性肾小球肾炎复发。</p>
+<h6 id="h20-h219">慢性肾小球肾炎</h6>
+<p>服用 ACE 抑制剂或 ARB
+常能延缓慢性肾小球肾炎的进展，并可能降低血压及在尿液中排出蛋白质。药物控制血压并减少钠摄入被认为有益。限制饮食蛋白也可以降低肾功能恶化速度。肾衰竭可以进行透析或一侧肾移植治疗。</p>
+<h5 id="h20-h220">肾小球肾炎的预后</h5>
+<p>急性链球菌感染后肾小球肾炎在大多数病例均可以完全恢复，尤其是儿童。约 1% 的儿童和 10% 的成人患者会进展为慢性肾病。</p>
+<p>急进性肾小球肾炎患者的预后取决于肾小球损伤的程度以及潜在病因（如感染）能否被治愈。经早期（数天到几个月）治疗，约75%的患者肾功能代偿，无需透析。然而，由于早期症状轻微而模糊，许多急进性肾小球肾炎患者并没有关注潜在疾病或寻求治疗，直到肾衰竭出现。</p>
+<p>如果治疗开始较晚，患者更容易发生慢性肾脏疾病及肾衰竭。由于肾衰竭可能会在患者发现之前发生，有多达 90%
+的急进性肾小球肾炎患者须依赖透析。预后还取决于病因、患者年龄及患者伴随的其他疾病。当病因不明或患者年龄较大时，预后更差。</p>
+<p>那些没有完全从急性肾小球肾炎恢复的儿童和成人可以发生其他类型的肾脏疾病，如无症状性蛋白尿和血尿综合征或肾病综合征。其他急性肾小球肾炎患者，尤其是老年患者，常进展为慢性肾小球肾炎。</p>
+<p>可导致肾小球肾炎的原发性肾小球疾病</p>
+<p>可导致肾小球肾炎的原发性肾小球疾病</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>可导致肾小球肾炎的原发性肾小球疾病疾病</th>
+<th>描述</th>
+<th>预后</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>纤维性肾小球肾炎</td>
+<td>异常蛋白质沉积在肾小球周围。可引起肾病综合征。</td>
+<td>预后差。一半患者 4</td>
+</tr>
+<tr>
+<td>年内出现肾功能严重下降（肾衰竭）。糖皮质激素及其他免疫抑制剂疗效不确切。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>免疫球蛋白 A (IgA) 肾病</td>
+<td>免疫复合物沉积在肾脏引起的最常见的肾小球肾炎。抗体是由身体产生的蛋白质，攻击称为抗原的特定分子。</td>
+<td></td>
+</tr>
+<tr>
+<td>通常进展缓慢。一些人在 10 年后可出现肾衰竭。在儿童进展尤为缓慢。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>膜性增生性肾小球性肾炎</td>
+<td>这种不常见的肾小球肾炎可发生在没有明显病因的儿童身上，或发生在通常有可识别病因的成人身上。病因有时不明，或由免疫复合物引起。</td>
+<td></td>
+</tr>
+<tr>
+<td>如果病因明确且可治疗（例如，疟疾、多发性骨髓瘤），可出现部分缓解。结果不如病因不明者好。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>原发急进性肾小球肾炎</td>
+<td>这组疾病引起肾小球的显微结构破坏，并且进展迅速。有时由感染或其他可被治疗的疾病引起。肾活检是诊断所必需的。</td>
+<td>预后差。多达 90%</td>
+</tr>
+<tr>
+<td>未经治疗者在 6 个月内会进展为肾衰竭。当引起肾小球肾炎的基础疾病对治疗有反应时，预后较好。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="h20-h221">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国肾脏基金会，肾小球肾炎</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化和肾脏疾病研究所 (NIDDK)，肾小球疾病</p>
+</li>
+<li>
+<p>美国国家肾脏基金会，肾小球肾炎</p>
+</li>
+</ol>
+<h4 id="h20-h222">肾病综合征</h4>
+<p>肾病综合征是一种以大量蛋白尿为特征的肾小球（肾脏内带有小孔的微血管丛，负责过滤血液）疾病。大量蛋白排泄导致体内液体聚集（水肿）以及血液中白蛋白水平低，脂肪水平高。</p>
+<ul>
+<li>
+<p>损害肾脏的药物和疾病都可以引起肾病综合征。</p>
+</li>
+<li>
+<p>患者感觉疲劳，出现组织肿胀（水肿）。</p>
+</li>
+<li>
+<p>诊断基于血、尿化验，有时需借助肾脏影像学和/或肾活检。</p>
+</li>
+<li>
+<p>患有可能导致肾病综合征的人，可以使用血管紧张素转换酶 (ACE) 抑制剂或血管紧张素 II 受体阻断剂 (ARB) 来减轻肾损害。</p>
+</li>
+<li>
+<p>ACE抑制剂和ARBs可用于治疗这种疾病。</p>
+</li>
+</ul>
+<p>（也请参阅肾脏滤过疾病概述。）</p>
+<p>肾病综合征可以缓慢或突然起病。可发生于各个年龄。好发于 18 个月到 4 岁的儿童，男孩多于女孩。在老年人中，男女受到的影响相同。</p>
+<p>尿液中蛋白质丢失过度（蛋白尿）导致血液中重要蛋白质水平减低，如白蛋白。血液脂肪（血脂）水平升高的人，其更容易发生凝血增加，也更容易遭受感染。血液中白蛋白水平下降会导致液体离开血液并进入组织。组织内渗入液体导致水肿。液体脱离血液会导致肾脏留存更多的钠来做补偿。</p>
+<h5 id="h20-h223">肾病综合征的病因</h5>
+<p>肾病综合征可为：</p>
+<ul>
+<li>
+<p>原发性，起源于肾脏</p>
+</li>
+<li>
+<p>继发性，由多种其他疾病引起</p>
+</li>
+</ul>
+<p>多种原发性肾脏疾病可损害肾小球并引起肾病综合征。微小病变疾病是儿童肾病综合征最常见的原因。</p>
+<p>继发性原因可能涉及身体其他部位。引起肾病综合征最常见的疾病是糖尿病、系统性红斑狼疮（狼疮）以及某些病毒感染。肾脏炎症也可导致肾病综合征（肾小球肾炎）。一些有肾毒性的药物也可引起肾病综合征，尤其是非甾体类抗炎药
+(NSAID)。某些物质过敏也可能致病，包括对昆虫叮咬和毒橡树或槲叶毒葛的过敏反应。另有一些类型的肾病综合征具有遗传倾向。</p>
+<p>肾病综合征的继发病因</p>
+<ol>
+<li><strong>疾病</strong><ul>
+<li>淀粉样变性</li>
+<li>癌症（淋巴瘤、白血病或各种实体瘤）</li>
+<li>糖尿病*</li>
+<li>某些肾小球肾炎（包括由链球菌或葡萄球菌感染引起的急进性肾小球肾炎）</li>
+<li>肥胖*</li>
+<li>先兆子痫</li>
+<li>原虫感染（一般是血吸虫病或疟疾）</li>
+<li>系统性红斑狼疮（狼疮）*</li>
+<li>血管炎性疾病（免疫球蛋白 A 血管炎、肉芽肿性多血管炎或显微镜下多血管炎）</li>
+<li>病毒感染（特别是乙型肝炎病毒、* 丙型肝炎病毒<em>或人类免疫缺陷病毒 [HIV]</em>）</li>
+</ul>
+</li>
+<li><strong>药物或非法药物</strong><ul>
+<li>金</li>
+<li>海洛因</li>
+<li>非甾体类抗炎药 (NSAID)*</li>
+<li>青霉胺</li>
+</ul>
+</li>
+<li><strong>过敏</strong><ul>
+<li>昆虫叮咬</li>
+<li>花粉</li>
+<li>毒橡树以及槲叶毒葛</li>
+</ul>
+</li>
+</ol>
+<ul>
+<li>
+<p>星号表示最常见病因。</p>
+</li>
+<li>
+<p>星号表示最常见病因。</p>
+</li>
+</ul>
+<h5 id="h20-h224">肾病综合征的症状</h5>
+<p>早期症状包括</p>
+<ul>
+<li>
+<p>食欲不振（不常见）</p>
+</li>
+<li>
+<p>患病般的感觉（不舒服）</p>
+</li>
+<li>
+<p>眼睑浮肿和水钠潴留引起的组织肿胀（水肿）</p>
+</li>
+<li>
+<p>腹痛</p>
+</li>
+<li>
+<p>泡沫尿</p>
+</li>
+</ul>
+<p>由于腹腔液体大量聚集，腹部可发生肿大（腹水）。肺周围的腔隙液体积聚（胸腔积液）可致气短。其他症状包括阴唇或阴囊肿胀。引起组织肿胀的液体受到重力作用，向下垂部位移动。在夜间，液体积聚在身体的上半部分，如眼睑。在白天，当患者坐位或站立时，液体积聚在身体的下半部分，如踝部。水肿可能掩盖同时发生的进行性肌肉萎缩。</p>
+<p>在儿童中，血压通常较低；当患儿站立时，血压会进一步降低（直立性低血压或体位性低血压）。少数病例可出现休克。成年患者的血压可以偏低、正常或升高。</p>
+<p>尿液生成减少，如果从血管漏出至组织间隙的水抵消了补充至血液中的水并伴有肾血流减少时，就会发生肾衰竭（失去大部分肾功能）。少数情况下，会突然发生少尿型肾衰竭。</p>
+<p>尿液中营养物质丢失会造成营养不良。影响儿童的生长发育。钙可能从骨骼中丢失，患者可能会出现维生素 D
+缺乏，导致骨质疏松症。头发和指甲变脆，部分头发脱落。甲床会出现不明原因的水平白线。</p>
+<p>腹腔壁膜以及腹部器官（腹膜）可能会发炎及受到感染。容易发生机会性感染（由正常无害的细菌所引起的感染）。感染高发是由于正常防御感染的抗体从尿液中丢失或者机体产生的抗体不足。患者出现易凝血（血栓形成）倾向，尤其好发于主肾静脉。少数情况下，会出现凝血功能下降，从而导致大出血。患有糖尿病或系统性红斑狼疮的患者常有高血压，并引起心、脑并发症。</p>
+<h5 id="h20-h225">肾病综合征的诊断</h5>
+<ul>
+<li>尿液和血液检测</li>
+</ul>
+<p>医生根据症状、体格检查和实验室检查结果来诊断肾病综合征。老年患者，肾病综合征最常被误诊为心力衰竭，因为二者都出现水肿，而心力衰竭在老年患者多发。</p>
+<p>24小时尿蛋白测定有助于评估蛋白丢失的程度，但是许多患者无法完成这种长时间的尿液收集。作为代替，可以测定随机尿液标本中蛋白质和肌酐的比值。</p>
+<p>血液检查和其他尿液检查可以发现肾病综合征的其他特征。血液中的白蛋白水平较低，是因为尿液中丢失过度，并且生成减少。尿液中常发现颗粒管型，可能由蛋白和脂肪组成。尿钠减少而尿钾增多。</p>
+<p>血脂浓度升高，有时会超过正常浓度的 10 倍。尿中脂质含量也升高。可能出现贫血。血液凝固蛋白水平可以升高或降低。</p>
+<h6 id="h20-h226">确定肾病综合征的病因</h6>
+<p>医生应探寻包括药物或非法药物在内的可能引起肾病综合征的原因。</p>
+<p>尿液和血液分析可揭示基础疾病。例如血检可查出可能导致肾病综合征的此前感染的证据，以及查出表明存在自身免疫性疾病的针对身体自身组织的抗体（称作自身抗体）。</p>
+<p>可能需要进行肾脏影像学检查，如超声或计算机断层扫描 (CT)。如果患者有体重减轻或是老年人，应进行癌症筛查。肾脏活检特别有助于明确病因并评估肾损害的程度。</p>
+<p>引起肾病综合征的原发肾小球疾病</p>
+<p>引起肾病综合征的原发肾小球疾病</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>引起肾病综合征的原发肾小球疾病肾小球疾病</th>
+<th>描述</th>
+<th>预后</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>先天性和婴儿型肾病综合征</td>
+<td>罕见，但遗传。先天性肾病综合征（Finish 型）以及弥漫性系膜硬化是 2</td>
+<td></td>
+</tr>
+<tr>
+<td>种主要病因。它们与局灶性节段性肾小球硬化症很相似。Finnish 型出生时就有症状，并在儿童时期发展为弥漫性系膜硬化。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>这些疾病对糖皮质激素无响应。由于血浆白蛋白水平极低，通常考虑双侧肾切除。支持治疗包括透析，需要维持到患儿发育到适合进行肾移植的年龄。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>局灶性节段性肾小球硬化症</td>
+<td>该疾病损害肾小球。好发于青少年，也可见于年轻或中年人。在黑人中更常见。</td>
+<td>因治疗效果欠佳而预后较差。三分之二的患者在 15</td>
+</tr>
+<tr>
+<td>年内进展为肾衰竭。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>膜性增生性肾小球性肾炎</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>这种不常见的肾小球肾炎（尽管名为肾小球肾炎，但可导致肾病综合征）可发生在没有明显病因的儿童身上，或发生在通常有可识别病因的成人身上。病因有时不明，或主要由于免疫复合物沉积在肾脏而致病。抗体是由身体产生的蛋白质，攻击称为抗原的特定分子。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>若该病因可以治疗的疾病（如系统性红斑狼疮或乙肝或丙肝感染）导致，则可能会局部缓解。结果不如病因不明者好。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>膜性肾病</td>
+<td>肾小球疾病的严重类型，好发于成人。</td>
+<td></td>
+</tr>
+<tr>
+<td>在约有三分之一的患者中该病会自行消失；约有三分之一的患者会出现肾衰竭。其余患者继续有蛋白尿（见于肾病综合征或无症状性蛋白尿以及血尿综合征）。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>系膜增生性肾小球肾炎</td>
+<td>不明原因的肾病综合征患者约有3-5%由此引起。它影响所有年龄段的人。</td>
+<td>大约 50%</td>
+</tr>
+<tr>
+<td>的人一开始使用皮质类固醇治疗有效。10%～30%的患者进展为肾衰竭。环孢霉素可能对复发病例有效。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>微小病变疾病</td>
+<td>这种轻微的肾小球疾病在儿童更常见，可累及成人。</td>
+<td>预后良好，超过 80% 的患者在治疗后获得缓解。</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="h20-h227">肾病综合征的治疗</h5>
+<ul>
+<li>
+<p>病因治疗</p>
+</li>
+<li>
+<p>药物，包括血管紧张素转换酶 (ACE) 抑制剂或血管紧张素 II 受体阻滞剂 (ARB)，可能还有利尿剂、抗凝剂和他汀类药物</p>
+</li>
+<li>
+<p>有时，使用皮质类固醇或其他药物来抑制免疫系统。</p>
+</li>
+<li>
+<p>饮食管理和其他措施</p>
+</li>
+</ul>
+<h6 id="h20-h228">针对肾病综合征病因的治疗</h6>
+<p>如条件允许，可采用针对病因的具体治疗方案。如果肾病综合征由感染引起，针对性抗感染治疗可以治愈该病。如果某种可医治的疾病（例如某些癌症）引起肾病综合征，治疗该疾病可以消除该综合征。</p>
+<p>如果海洛因吸食者在疾病早期戒断，所患肾病综合征有可能痊愈。如果是其他药物或非法药物致病，停用这些药物可能使病情缓解。</p>
+<p>对毒葛或昆虫叮咬敏感或过敏的人应避免这些刺激。</p>
+<h6 id="h20-h229">药物</h6>
+<p>已患肾病综合征的患者使用血管紧张素转换酶 (ACEI) 抑制剂或血管紧张素 II 受体阻断剂 (ARB)
+治疗后，症状可能会减轻，尿液中排出的蛋白质量通常会减少，血液中的脂肪浓度也可能下降。但是这两种药物可以使中、重度肾衰竭患者的血钾升高，而高钾血症有引起致命性心律失常的危险。</p>
+<p>高血压一般使用利尿剂治疗。利尿剂可以降压，也可以减轻液体潴留和组织肿胀，但有可能增加血栓形成的危险。</p>
+<p>抗凝剂可以预防血栓形成。感染可能危及生命，必须及早治疗。</p>
+<p>若患者血液中脂肪（血脂）水平升高，也可使用他汀类药物（一种降低血液胆固醇含量的药物）。</p>
+<p>如果找不到可逆性病因，可使用糖皮质激素及其他免疫抑制剂，如环磷酰胺。</p>
+<p>患有肾病综合征、肾功能正常且没有共存肾小球肾炎证据的儿童，假定为患有微小病变，并使用皮质类固醇治疗。</p>
+<p>但是，糖皮质激素存在副作用，尤其在儿童中，可引起生长发育迟滞并抑制性成熟（请参阅工具栏）。</p>
+<h6 id="h20-h230">饮食管理和其他措施</h6>
+<p>肾病综合征的一般治疗包括蛋白质和钾含量正常而饱和脂肪酸、胆固醇和钠含量较低的膳食。</p>
+<p>如果有腹腔积液，由于胃的容积减少，患者常需要少量多餐。</p>
+<p>除了标准疫苗外，人们还应接种肺炎球菌疫苗。</p>
+<p>尿液中流失的蛋白过多，导致必须摘除肾脏（很少见）。</p>
+<h5 id="h20-h231">肾病综合征的预后</h5>
+<p>疾病的预后各异，取决于</p>
+<ul>
+<li>
+<p>肾病综合征的病因</p>
+</li>
+<li>
+<p>患者年龄</p>
+</li>
+<li>
+<p>肾损伤的类型</p>
+</li>
+<li>
+<p>肾损伤的程度</p>
+</li>
+</ul>
+<p>如果肾病综合征由可医治的情况（如感染、癌症或药物）引起，且如果疾病得到早期有效治疗，则症状可能完全消失。约有一半的儿童病例属于这种情况，成人则少见。如果糖皮质激素治疗有效，疾病进展有可能终止，少数情况下，疾病可能部分甚至完全恢复。由人类免疫缺陷病毒
+(HIV) 感染引起的肾病综合征，常呈进行性加重，常在 3 或 4
+个月内导致肾衰竭。出生时患有肾病综合征的儿童极少能活过一年，尽管少数病例可以借助透析或肾移植而幸存。</p>
+<p>系统性红斑狼疮或糖尿病引起的肾病综合征，药物治疗常可以稳定或减少尿中的蛋白量。但是对药物治疗无反应且出现慢性肾脏疾病的一些病例，会在数年内进展为肾衰竭。</p>
+<h5 id="h20-h232">肾病综合征的预防</h5>
+<p>使用血管紧张素转换酶 (ACE) 抑制剂，如依那普利、贝那普利或赖诺普利，或血管紧张素 II 受体阻断剂
+(ARB)，如坎地沙坦、氯沙坦或缬沙坦，是预防和治疗肾病综合征的主要手段。当系统性红斑狼疮或糖尿病患者出现轻或中度蛋白尿时，应尽早使用 ACE 抑制剂或
+ARB，因为它们可以阻止蛋白尿的增加以及肾功能的恶化。</p>
+<h5 id="h20-h233">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国肾脏基金会，肾病综合征</p>
+</li>
+<li>
+<p>美国国家肾脏基金会，肾病综合征</p>
+</li>
+</ol>
+<h4 id="h20-h234">无症状性蛋白尿和血尿</h4>
+<h5 id="h20-h235">（尿液中含蛋白或血液）</h5>
+<p>无症状性蛋白尿和血尿综合征由肾小球（肾脏内带有小孔的微血管丛，负责过滤血液）疾病引起。特征为尿液中持续或间断丢失少量蛋白质和血。</p>
+<p>（也请参阅肾脏滤过疾病概述。）</p>
+<p>当进行尿常规检查时，无症状者的尿液中有时可以出现少量蛋白质（蛋白尿）或血（血尿）。尿液中出现成簇的红细胞（红细胞管型）或异常变形红细胞提示血尿来自肾小球。如果患者最近发生过未确诊的肾脏炎症（肾炎），则尿中可出现管型和蛋白。如果很可能是这个原因，医生需要在随后的数周或数月随访患者以确保尿检恢复正常。</p>
+<p>如果红细胞（特别是管型）和蛋白尿持续存在，常见病因为如下 3 种疾病之一：</p>
+<ul>
+<li>
+<p><strong>免疫球蛋白 A (IgA) 肾病</strong> 是一种由于免疫复合物（抗体与抗原的组合）沉积在肾脏引起的肾小球肾炎，病情可以极轻、不进展，也可恶化进展至肾衰竭（失去大部分肾功能）。</p>
+</li>
+<li>
+<p><strong>家族性出血性肾炎 ，</strong>一种进行性遗传性肾小球疾病，严重者可以导致肾衰竭以及听力和视力下降。</p>
+</li>
+<li>
+<p><strong>薄基底膜疾病</strong> （家族性良性血尿），是肾小球基底膜变薄引起的遗传性疾病。</p>
+</li>
+</ul>
+<p>薄基底膜疾病会引起血尿，但其蛋白排泄量比 IgA
+肾病或家族性出血性肾炎要少，且不会导致排泄红细胞管型。该疾病病情较轻且不进展。肾活检常常可以确诊。由于肾活检发现一种可治性疾病的概率较低，因此很少进行。</p>
+<p>医生通常建议无症状性蛋白尿和血尿患者每年进行1-2次体格检查和尿液检测。如果蛋白尿或血尿明显增加、或出现提示某一疾病的症状时，应进行其他检查。绝大多数无症状蛋白尿和血尿综合征患者的病情稳定，并且无限期持续。</p>
+<h5 id="h20-h236">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国肾脏基金会，蛋白尿</p>
+</li>
+<li>
+<p>美国肾脏基金会，IgA 肾病</p>
+</li>
+<li>
+<p>美国肾脏基金会，尿液含血（血尿）</p>
+</li>
+<li>
+<p>美国国家肾脏基金会，白蛋白尿</p>
+</li>
+<li>
+<p>美国国家肾脏基金会，IgA 肾病</p>
+</li>
+<li>
+<p>美国国家肾脏基金会，成人血尿</p>
+</li>
+<li>
+<p>美国国家肾脏基金会，薄基底膜肾病</p>
+</li>
+</ol>
+<h4 id="h20-h237">家族性出血性肾炎</h4>
+<h5 id="h20-h238">（遗传性肾炎）</h5>
+<p>家族性出血性肾炎是一种可导致肾小球肾炎的遗传（基因）性异常，患者可出现肾功能不全、血尿，有时还会合并耳聋和眼睛异常。</p>
+<p>（也请参阅肾脏滤过疾病概述和肾小球肾炎。）</p>
+<p>家族性出血性肾炎通常由于 X
+染色体（女性性染色体）基因突变引起，但有时也因非性（常）染色体的基因异常引起。这种突变导致肾小球和肾小管异常，这可能导致血细胞和蛋白质漏出至尿液中。Alport
+综合征的肾脏疾病往往会进展，并可能导致慢性肾病，最终导致大部分肾功能丧失（肾衰竭）。</p>
+<h5 id="h20-h239">家族性出血性肾炎的症状</h5>
+<p>两条 X
+染色体中有一条携带该基因突变的女性通常没有症状，即便她们的肾脏工作效力并不如常人。大多数这样的女性有血尿。偶尔，女性会出现更严重的肾脏疾病或肾衰竭。</p>
+<p>一个 X 染色体上有基因突变的男性可能出现更严重的问题，原因是男性没有第二个 X 染色体来弥补该缺陷。男性通常在 20 至 30
+岁出现肾衰竭，但在一些男性中，在 30 岁前该基因突变不会导致肾衰竭。</p>
+<p>家族性出血性肾炎可影响其他器官。听力问题，常听不到高频声音，很常见。也可以出现白内障，但不如耳聋常见。角膜、晶体或视网膜疾病有时可以致盲。</p>
+<h5 id="h20-h240">家族性出血性肾炎的诊断</h5>
+<ul>
+<li>
+<p>血清肌酐水平</p>
+</li>
+<li>
+<p>尿液分析</p>
+</li>
+<li>
+<p>肾脏活检</p>
+</li>
+<li>
+<p>分子遗传学分析</p>
+</li>
+</ul>
+<p>当不知道携带 Alport 综合征基因突变的人被发现有无症状蛋白尿或血尿时，可能会发现 Alport 综合征。</p>
+<p>检查血清肌酐水平以评估肾功能。进行尿液测试。在尿中有血液的人群中建议诊断，特别是如果出现听力或视力异常或有慢性肾脏疾病家族史。</p>
+<p>进行肾活检。</p>
+<p>有时，对家庭成员有家族性出血性肾炎的人也进行皮肤活检，以查看他们的肾脏是否发生相同类型的基底膜异常。</p>
+<p>有肾病家族史的人通常需要进行基因检测。</p>
+<h5 id="h20-h241">家族性出血性肾炎的治疗</h5>
+<ul>
+<li>透析</li>
+</ul>
+<p>本病无特异性治疗。血管紧张素转换酶 (ACE) 抑制剂或血管紧张素 II 受体阻断剂 (ARB)
+可能会延缓疾病进展和肾衰竭的发生。出现肾衰竭的患者需要接受透析或一侧肾移植治疗。</p>
+<p>应评估和治疗听力损失、白内障和其他视力问题。</p>
+<h5 id="h20-h242">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国肾脏基金会，Alport 综合征</p>
+</li>
+<li>
+<p>美国国家肾脏基金会，Alport 综合征</p>
+</li>
+</ol>
+<h3 id="h20-h243">酸碱平衡</h3>
+<h4 id="h20-h244">酸碱平衡概述</h4>
+<p>保持健康的一个重要部分是血液维持正常的 pH 值（酸度或碱度）。任何溶液（包括血液）的酸度或碱度均在 pH 标度上显示，范围为 0（强酸）到
+14（强碱）。pH值 7.0 是在这个量表的中间位置，是中性。血液在正常情况下呈微碱性，pH 值的正常范围约为
+7.35-7.45。为了维持身体的正常功能，血中的 pH 值要保持在 7.40。</p>
+<p>医生通过测量血液中的 pH 值以及二氧化碳（酸）和碳酸氢盐（碱）的水平来评估患者的酸碱平衡情况。</p>
+<p>如果出现以下情况，则<strong>血液酸度</strong> 增加</p>
+<ul>
+<li>
+<p>体内酸性化合物水平升高（通过增加摄入或生成，或者减少排泄）</p>
+</li>
+<li>
+<p>体内碱性化合物水平降低（通过减少摄入或生成，或者增加排泄）</p>
+</li>
+</ul>
+<p>当体内酸水平下降或碱水平升高时，<strong>血液碱度</strong> 会升高。</p>
+<h5 id="h20-h245">控制酸碱平衡</h5>
+<p>体内这种酸度和碱度的平衡就称之为酸-碱平衡。</p>
+<p>血液的酸碱平衡的调控是很精细的，即使是很小的异常就能给很多许多器官带来严重的影响。机体应用不同的机制来调控血液的酸碱平衡。这些机制涉及</p>
+<ul>
+<li>
+<p>肺</p>
+</li>
+<li>
+<p>肾脏</p>
+</li>
+<li>
+<p>缓冲系统</p>
+</li>
+</ul>
+<h6 id="h20-h246">肺的作用</h6>
+<p>机体用来控制血液 pH
+值的一种机制是从肺中释放二氧化碳。微酸性二氧化碳是氧和营养素（所有细胞都需要）的加工处理（代谢）废物，而且由细胞不断产生。然后，从细胞流入血液。血液运载二氧化碳至肺，然后二氧化碳被呼出。当二氧化碳在血内聚集时，血液的
+pH 值就会下降（酸度增加）。</p>
+<p>脑通过控制呼吸（通气）的速率和深度来调节二氧化碳呼出量。当呼吸变快变深时，呼出的二氧化碳量增加，接着血液的pH值也会升高。通过调节呼吸的频率和深度，大脑和肺能够每时每刻地调节血液的pH值。</p>
+<h6 id="h20-h247">肾的作用</h6>
+<p>肾同样能够通过排泄多余的酸或碱来影响血液的 pH 值。肾具有某些能力来改变排泄的酸或碱的量，但是由于肾的调节作用比肺慢很多，这种代偿通常需要几天的时间。</p>
+<h6 id="h20-h248">缓冲系统</h6>
+<p>其他控制血液 pH 值的机制包括使用可避免酸度和碱度突然改变的化学缓冲液系统。pH 缓冲系统是机体本身自动产生的弱碱和弱酸的结合。这些弱酸和弱碱在正常 pH
+值时保持一种平衡。pH 缓冲系统通过调节酸和碱的比例的化学作用，使 pH 值的变化降到最小。</p>
+<p>血液中最重要的 pH 缓冲系统包括碳酸（由二氧化碳溶解在水中形成）和碳酸氢盐离子（相当于弱碱）。</p>
+<h5 id="h20-h249">酸碱失衡的类型</h5>
+<p>酸碱平衡异常有两种形式：</p>
+<ul>
+<li>
+<p>酸中毒：血液中的酸过多（或碱过少），导致血液 pH 值 <em>下降</em> 。</p>
+</li>
+<li>
+<p>碱中毒：血液中的碱过多（或酸过少），导致血液 pH 值 <em>升高</em> 。</p>
+</li>
+</ul>
+<p>酸中毒和碱中毒并不是一种疾病，但可以有许多不同的疾病引起。酸中毒或碱中毒是机体存在严重问题的重要提示。</p>
+<h6 id="h20-h250">酸中毒和碱中毒的类型</h6>
+<p>根据主要病因，可将酸中毒和碱中毒分为</p>
+<ul>
+<li>
+<p>代谢性</p>
+</li>
+<li>
+<p>呼吸性</p>
+</li>
+</ul>
+<p><strong>代谢性酸中毒</strong> 和<strong>代谢性碱中毒</strong> 是由酸或碱生成与经肾排泄失衡引起的。</p>
+<p><strong>呼吸性酸中毒</strong> 和<strong>呼吸性碱中毒</strong> 是由肺部疾病或呼吸疾病引起二氧化碳呼出变化导致的。</p>
+<p>人们可能患有不止一种酸碱失衡。</p>
+<h6 id="h20-h251">酸碱失衡的代偿</h6>
+<p>每种酸碱失衡都会引发自动代偿机制，促使血液 pH 值恢复正常。一般来说，呼吸系统对代谢性紊乱进行代偿，而代谢机制则对呼吸性紊乱进行代偿。</p>
+<p>通常情况下，代偿机制可使 pH 值恢复至接近正常水平。但是，如果血液 pH
+值显著改变，则意味着机体的代偿能力下降。在这些情况下，医生需紧急寻找并纠正酸碱失衡的基础病因。</p>
+<p>酸碱失调和机体的应答</p>
+<p>酸碱失调和机体的应答</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>酸碱失调和机体的应答原发性紊乱</th>
+<th>例子</th>
+<th>初始血液 pH 值</th>
+<th>代偿机制</th>
+<th>血液 pH 值的代偿性变化</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>代谢性酸中毒</td>
+<td>糖尿病患者因糖尿病酮症酸中毒导致酸生成增加</td>
+<td>太低</td>
+<td>呼吸速率增加，以排出二氧化碳</td>
+<td>升高，以恢复正常水平</td>
+</tr>
+<tr>
+<td>呼吸性酸中毒</td>
+<td>重度慢性肺病导致呼吸能力下降</td>
+<td>太低</td>
+<td>尿液排酸增多</td>
+<td>升高，以恢复正常水平</td>
+</tr>
+<tr>
+<td>代谢性碱中毒</td>
+<td>呕吐导致胃酸流失</td>
+<td>太高</td>
+<td>呼吸速率降低，以保留二氧化碳</td>
+<td>降低，以恢复正常水平</td>
+</tr>
+<tr>
+<td>呼吸性碱中毒</td>
+<td>焦虑导致换气过度</td>
+<td>太高</td>
+<td>尿液排碱增多</td>
+<td>降低，以恢复正常水平</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="h20-h252">酸中毒</h4>
+<p>酸中毒是过量生成的酸积存在血液，或过量碳酸氢盐从血液中流失引起的（代谢性酸中毒）；或者是肺功能障碍或呼吸受到抑制导致二氧化碳积存血液中引起的（呼吸性酸中毒）。</p>
+<ul>
+<li>
+<p>当人们食入含有或者产酸的物质时，或者肺部排出足够的二氧化碳时，血液的酸度就会增加。</p>
+</li>
+<li>
+<p>代谢性酸中毒患者常会感觉恶心、呕吐和疲劳，呼吸比正常情况更深更快。</p>
+</li>
+<li>
+<p>呼吸性酸中毒患者常会出现头痛和意识模糊，而呼吸会显得浅或慢，或者既浅又慢。</p>
+</li>
+<li>
+<p>血样检查结果通常显示 pH 低于正常范围。</p>
+</li>
+<li>
+<p>医生需要治疗酸中毒的病因。</p>
+</li>
+</ul>
+<p>（另见酸碱平衡概述。）</p>
+<p>如果酸的增加超过了机体酸碱控制系统的调节能力，血液就会变为酸性。随着血液 pH
+值下降（酸度增加），脑部负责调控呼吸的部分会受到刺激而使呼吸更深更快（呼吸性代偿）。呼吸深快会增加二氧化碳呼出量，这可使血液 pH 升高以逐渐恢复正常。</p>
+<p>同时，肾脏也在通过从尿中排出多余的酸来代偿。然而，如果人体持续过量产酸，则会超出这两种机制的调控能力，从而引起重度酸中毒并最终导致心脏问题和昏迷。</p>
+<p>任何液体，包括血液的酸度和碱度都能够用 pH 值来表示。</p>
+<h5 id="h20-h253">血液 pH 值</h5>
+<p>酸度和碱度用 pH 标度表示，pH 标度是从 0（强酸）到 14（强碱）。pH值 7.0 是在这个量表的中间位置，是中性。</p>
+<p>血液在正常情况下呈微碱性，pH 值的范围从 7.35 至 7.45。为了维持身体的正常功能，血中的 pH 值要保持在 7.40。酸中毒患者的血 pH 值低于
+7.35，而碱中毒患者的血 pH 值高于 7.45。</p>
+<h5 id="h20-h254">酸中毒的病因</h5>
+<p>根据主要病因，将酸中毒分类为</p>
+<ul>
+<li>
+<p>代谢性</p>
+</li>
+<li>
+<p>呼吸性</p>
+</li>
+</ul>
+<h6 id="h20-h255">代谢性酸中毒</h6>
+<p>通过摄入酸性物质或者摄入后能分解（代谢成）为酸的物质——如甲醇、防冻剂（乙烯乙二醇），大剂量阿司匹林（乙酰水杨酸），人体内酸的含量就会增加，此时就会发展成为代谢性酸中毒。许多其他药物和毒物会引起酸中毒。</p>
+<p>代谢性酸中毒可由异常代谢引起。体内过量产酸的情况可发生在休克晚期（乳酸性酸中毒）以及 1 型糖尿病控制不佳时。</p>
+<p>肾功能不正常（肾衰竭）时，肾脏无法通过尿液足量排酸，此时即使体内产酸量是正常的，也可能发生酸中毒。</p>
+<p>身体失碱过多时，也会发生代谢性酸中毒。例如，腹泻可导致碳酸氢盐通过消化道流失。</p>
+<h6 id="h20-h256">呼吸性酸中毒</h6>
+<p>呼吸性酸中毒发生在肺不能充分排出二氧化碳时（换气不足），而出现某些严重累及肺部的疾病（例如慢性阻塞性肺病
+[COPD]、重度肺炎、心力衰竭和哮喘）时会发生换气不足。</p>
+<p>在脑部、神经或胸肌疾病（如格林-
+巴利综合征或肌萎缩性脊髓侧索硬化症）损害呼吸时，也会发生呼吸性酸中毒。此外，当阿片类药物（麻醉药）、酒精或强效催眠药（镇静剂）引起过度镇静而减慢呼吸时，也会发生呼吸性酸中毒。由于呼吸减慢，血氧水平可能较低。</p>
+<p>睡眠呼吸障碍（如睡眠呼吸暂停）会反复引起较长时间的呼吸暂停，足以引起短暂性呼吸性酸中毒。</p>
+<h5 id="h20-h257">酸中毒的症状</h5>
+<p>出现轻度<strong>代谢性酸中毒</strong> 时，患者有可能无症状，但通常会出现</p>
+<ul>
+<li>
+<p>疲劳</p>
+</li>
+<li>
+<p>恶心</p>
+</li>
+<li>
+<p>呕吐</p>
+</li>
+</ul>
+<p>呼吸会变深并且略微加快（随着机体试图通过释放更多的二氧化碳来纠正酸中毒）。当酸中毒加剧时，患者开始感觉到极度的虚弱、嗜睡、恶心加重、意识障碍。最终，重症病例可能出现心脏问题和血压下降，导致休克、昏迷和死亡。</p>
+<p>出现<strong>呼吸性酸中毒</strong> 时，最早出现的症状是</p>
+<ul>
+<li>
+<p>瞌睡</p>
+</li>
+<li>
+<p>头痛</p>
+</li>
+</ul>
+<p>当血氧不足时，嗜睡可能进展为麻木和昏迷。昏迷可以在呼吸停止或者严重损伤的瞬间发生，当呼吸损伤不是特别严重时，也可以经历数小时才发生。</p>
+<h5 id="h20-h258">酸中毒的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>酸中毒的诊断通常需要检测动脉血样的血液 pH 值和二氧化碳，做这些血液检查一般从腕部桡动脉采血。采用动脉血，是因为用静脉血检测机体 pH 值通常是不可靠的。</p>
+<p>为了了解更多有关酸中毒病因的信息，医生还需要检测血液中的碳酸氢盐水平。然后，为了帮助明确具体的病因，还会做其他血液检查。</p>
+<h5 id="h20-h259">酸中毒的治疗</h5>
+<ul>
+<li>
+<p>病因治疗</p>
+</li>
+<li>
+<p>极少数情况下，静脉输注含碳酸氢盐的液体</p>
+</li>
+</ul>
+<p>酸中毒的治疗目标几乎总是纠正病因。医生很少只是给予碳酸氢盐等碱性药物来逆转酸中毒。</p>
+<p><strong>代谢性酸中毒</strong> 的治疗主要取决于病因。例如，可能需要使用胰岛素控制糖尿病，或者在发生中毒时从血液中清除毒性物质。</p>
+<p><strong>呼吸性酸中毒</strong> 的治疗则旨在改善肺功能。疏通气道的药物（沙丁胺醇等支气管扩张药）可能对有哮喘、慢性阻塞性肺病 (COPD)
+等肺病的患者有帮助。药物和其他物质引起的镇静有时可通过解毒剂逆转。由于任何原因引起呼吸或肺功能严重损伤的患者，可能需要机械通气来辅助呼吸。</p>
+<p>重度酸中毒也可以在没找到致病原因时直接治疗。在这些情况下，可以静脉输注碳酸氢盐。然而，碳酸氢盐只能暂时缓解酸中毒（应继续针对病因进行治疗），还可能产生一些不良反应，如使体内水和钠负荷过量。</p>
+<h4 id="h20-h260">碱中毒</h4>
+<p>碱中毒是血液中的碱度（血液 PH
+值测量结果）过高，可由血中的碳酸氢盐过多或酸过少引起（代谢性碱中毒）；或由呼吸加快、加深导致血液中二氧化碳水平降低引起（呼吸性酸中毒）。</p>
+<ul>
+<li>
+<p>患者可能会易怒、肌肉抽搐、肌肉抽筋，甚至是肌肉痉挛。</p>
+</li>
+<li>
+<p>血液检测可以诊断碱中毒。</p>
+</li>
+<li>
+<p>代谢性碱中毒的治疗方法是纠正病因，补充水以及钠、钾等矿物质（电解质）。</p>
+</li>
+<li>
+<p>呼吸性碱中毒的治疗方法是纠正病因，确保患者获得足够的氧气，并减缓呼吸急促。</p>
+</li>
+</ul>
+<p>（另见酸碱平衡概述。）</p>
+<h5 id="h20-h261">血液 pH 值</h5>
+<p>任何溶液（包括血液）的酸度和碱度均在 pH 标度上显示，范围为 0（强酸）到 14（强碱）。pH值 7.0 是在这个量表的中间位置，是中性。</p>
+<p>血液在正常情况下呈微碱性，pH 值的范围从 7.35 至 7.45。为了维持身体的正常功能，血中的 pH 值要保持在 7.40。碱中毒患者的血 pH 值高于
+7.45，而酸中毒患者的血 pH 值低于 7.35。</p>
+<h5 id="h20-h262">碱中毒的病因</h5>
+<p>如果血液中碳酸氢盐过多、酸性物质从血液中流失或血液中二氧化碳水平低超过了机体酸碱控制系统的调节能力，血液就会变为碱性。根据主要病因，将碱中毒分类为</p>
+<ul>
+<li>
+<p>代谢性</p>
+</li>
+<li>
+<p>呼吸性</p>
+</li>
+</ul>
+<h6 id="h20-h263">代谢性碱中毒</h6>
+<p>如果机体出现以下情况，会发生代谢性碱中毒</p>
+<ul>
+<li>
+<p>流失的酸过多</p>
+</li>
+<li>
+<p>获得的碱过多</p>
+</li>
+</ul>
+<p>如长期呕吐或用胃管抽吸胃液（有时会在医院中应用）时导致胃酸减少。</p>
+<p>偶尔也可因摄入过多的碱性物质，如烘焙用的苏打（碳酸氢钠）引起代谢性碱中毒。</p>
+<p>另外，当液体和电解质（如钠或钾）的过量流失影响肾脏维持血液酸碱平衡的能力时，也会发生代谢性碱中毒。例如，足以引起代谢性碱中毒的钾流失可能归因于肾上腺过度活跃或使用利尿剂（如氢氯噻嗪、呋塞米或利尿酸）。</p>
+<h6 id="h20-h264">呼吸性碱中毒</h6>
+<p>如果出现以下情况，会发生呼吸性碱中毒</p>
+<ul>
+<li>呼吸深快（换气过度）导致血流排出过多的二氧化碳</li>
+</ul>
+<p>换气过度并由此导致呼吸性碱中毒的最常见原因是焦虑。其他引起换气过度并导致呼吸性碱中毒的原因包括疼痛、血氧水平低、发热和阿司匹林过量（还会引起代谢性酸中毒）。</p>
+<h5 id="h20-h265">碱中毒的症状</h5>
+<p>碱中毒可能导致</p>
+<ul>
+<li>
+<p>应激</p>
+</li>
+<li>
+<p>肌肉抽搐和抽筋</p>
+</li>
+<li>
+<p>手指、脚趾和嘴唇周围有麻刺感</p>
+</li>
+</ul>
+<p>麻刺感（感觉异常）是焦虑引起换气过度时的一种常见主诉。有时碱中毒根本没有症状。如果发生重度碱中毒，则会出现痛性肌肉痉挛（抽搐）。</p>
+<h5 id="h20-h266">碱中毒的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>尿液化验</p>
+</li>
+</ul>
+<p>医生通过测量血液中的 pH
+值以及二氧化碳（酸）和碳酸氢盐（碱）的水平来评估患者的酸碱平衡情况。为了了解更多有关碱中毒病因的信息，医生还需检测血液和尿液样本中的电解质水平。</p>
+<h5 id="h20-h267">碱中毒的治疗</h5>
+<ul>
+<li>
+<p>病因的治疗</p>
+</li>
+<li>
+<p>发生代谢性碱中毒时，补充水和电解质</p>
+</li>
+<li>
+<p>发生呼吸性碱中毒时，必要时给予氧气，或安慰因焦虑而换气过度的人，以使其保持情绪稳定</p>
+</li>
+</ul>
+<p>碱中毒的治疗目标几乎总是纠正病因。极少数情况下，医生给予盐酸等酸性物质来逆转碱中毒。</p>
+<p>治疗<strong>代谢性碱中毒</strong> 时，通常会补充水和电解质（钠和钾），同时纠正病因。罕见情况下，如果代谢性碱中毒非常严重，则会静脉输注稀酸。</p>
+<p>治疗<strong>呼吸性碱中毒</strong>
+的第一步是确保患者能够获得充足氧气。然后，医生会寻找感染等严重病因。如果是由于疼痛而使患者的呼吸变快，那么缓解疼痛往往就已经足够了。</p>
+<p>当呼吸性碱中毒是焦虑或惊恐发作引起时，有意识地努力放松和减慢呼吸可能会使这种病症消退。安慰患者和情感支持会有所帮助。有时，人们会尝试借助纸袋来减缓呼吸，这有助于提高血液中二氧化碳水平，因为患者会重新吸入前面呼出的二氧化碳。但是，通常不建议这种做法，因为它可能导致其他问题（例如，由于吸入的氧气减少而使心脏或肺部问题加重）。</p>
+<h3 id="h20-h268">水平衡</h3>
+<p>疾病</p>
+<h4 id="h20-h269">关于体内的水分</h4>
+<p>小知识</p>
+<p>水分约占人平均体重的一半到三分之二。脂肪组织的含水比例低于非脂肪组织，而女性往往有更多的脂肪，所以女性体内平均水分含量（52% 至 55%）要比男性
+(60%) 低。老年人和肥胖者体内水分含量也较低。而新生儿和童年早期水分含量较高（70%）。</p>
+<p>一个体重 154 磅（70 千克）的人的体内含水量稍高于 10.5 加仑（42 升）：细胞内有 7 加仑（28 升），细胞周围的间隙有 2.5 加仑（约
+10.5 升），血液中略低于 1 加仑（3.5 升，或约水分总量的 8%）。</p>
+<p>摄入的水分必须与丢失的水分相平衡。为了保持水平衡并预防出现脱水、肾结石和其他医学问题，一个健康的成年人每天要喝 约 2
+升的液体。喝水过多要比喝水太少好一些，因为机体排出过多的水分比保存水分要容易得多。然而，只有在肾功能正常时，机体才能适应摄入量的大幅度变化。</p>
+<p>您知道吗……</p>
+<ul>
+<li>肾功能正常时，机体能够应对液体摄入出现的大幅变化。</li>
+</ul>
+<p>机体主要通过从消化道（从食物或饮料）吸水的方式<strong>获得水</strong> 。另外机体在代谢营养素时也会产生少量的水分。</p>
+<p>机体主要通过肾脏排尿的方式<strong>失水</strong> （血液被肾脏过滤，部分水分被排出体外）。根据机体的需求，肾脏每天排出的尿量为少于 1 品脱到多达几加仑不等（约
+0.5 升至 10 升以上）。每天从皮肤蒸发和从肺呼出的水分约 1.5 品脱（略低于 1
+升）。剧烈运动、天气炎热或发烧可引起大量出汗，能大大增加通过蒸发丢失的水量。正常情况下，只有少量的水从消化道丢失。然而反复呕吐或重症腹泻时每天丢失的水分可达1加仑甚至更多。</p>
+<p>通常人们通过饮入足够的液体来弥补丢失的水量。但出现重度呕吐或腹泻的患者可能感觉非常不舒服，不能通过足量饮用液体来弥补流失的水分，因而可能导致脱水。同样，精神错乱、行动不便或意识丧失都可能妨碍人们的渴感或饮用足量的水。</p>
+<p>体内的矿物质（电解质）如钠和钾，可以溶解于水。水平衡和电解质平衡密切相关。机体要保持血液中水分总量和电解质水平的恒定不变。例如，当钠离子水平增高时，渴感增加，使摄入的水分增加。此外，加压素（也称为抗利尿激素）是垂体（位于脑基底的一个豌豆大小的腺体）在脱水后分泌的一种激素，能使肾脏减少排水。这两种共同作用使血液中水分增加。结果钠离子被稀释，恢复了钠离子和水的平衡。当钠离子水平降低时，肾脏排出过多的尿液，减少血液里的水分，再次恢复平衡。</p>
+<h5 id="h20-h270">维持水平衡</h5>
+<p>在人体内，多种机制共同作用以维持水平衡。其中包括</p>
+<ul>
+<li>
+<p>口渴</p>
+</li>
+<li>
+<p>垂体与肾脏的相互作用</p>
+</li>
+<li>
+<p>渗透</p>
+</li>
+</ul>
+<p><strong>口渴</strong>
+是维持水平衡的最重要机制之一。当身体内缺水时可刺激大脑深部的神经中枢，引起口渴的感觉。这种感觉随着人体内所需水量的增加而增加，促使这个人去饮入所需要的水量。当体内的水量过多时，渴感就被抑制。</p>
+<p><strong>垂体与肾脏的相互作用</strong>
+提供了另一种机制。当体内缺水时，垂体腺会分泌加压素（又称抗利尿激素）至血液中。加压素可刺激肾脏保水，并减少排尿。当体内水量较多时，垂体腺分泌的抗利尿激素减少，让肾脏通过尿液排出过多的水分。</p>
+<p>在<strong>渗透</strong>
+过程中，水从身体的一个部位或隔间以被动方式流入另一个部位或隔间。这种被动流动使细胞内和细胞周围部位的大量液体起到蓄水池的作用，从而保护血管中存有量少但重要的液体，避免发生脱水。</p>
+<p>疾病</p>
+<h4 id="h20-h271">脱水</h4>
+<p>小知识</p>
+<p>脱水是指体内水分不足。</p>
+<ul>
+<li>
+<p>呕吐、腹泻、出汗过多、烧伤、肾衰竭或使用利尿剂可引起脱水。</p>
+</li>
+<li>
+<p>当脱水量增加时，人们会感觉口渴、汗液减少、尿量减少。</p>
+</li>
+<li>
+<p>如果严重缺水时，人们可能出现头晕或精神错乱。</p>
+</li>
+<li>
+<p>治疗通常是通过饮用或有时通过静脉补液，来补充丢失的水分和溶解在血液中的矿物盐（电解质，例如钠和钾）。</p>
+</li>
+</ul>
+<p>（另见关于体内的水分。）</p>
+<p>当人体损失的水分超过摄入水分时，就会发生脱水。呕吐、腹泻、使用增加排尿的药物（利尿剂）、大量出汗（如在热浪中，特别是长时间劳作时）以及水分摄入少都会导致脱水。</p>
+<p>脱水在老年人尤为常见，因为他们的渴感中枢不如年轻人敏感。因此，有些老人可能并不意识到他们已处于脱水状态。糖尿病、精氨酸加压素缺乏症和艾迪生病等某些疾病会增加排尿，从而导致脱水。</p>
+<p>婴幼儿脱水也比较常见，因为与年龄较大的儿童和成年人相比，婴幼儿在腹泻或呕吐时流失的液量占体液的比例可能更大。</p>
+<h5 id="h20-h272">脱水的症状</h5>
+<p>首先，脱水刺激大脑的渴感中枢，导致口渴，促使人们去饮入更多的水。如果水的摄入量跟不上水的丢失量，脱水会变得更加严重。出汗减少，排尿减少。水分从细胞内转移到血流，以维持所需的血量（血容量）和血压（见关于体内的水分）。如果继续脱水，体内组织脱水变干、细胞皱缩、功能失调。</p>
+<p><strong>轻度至中度脱水</strong> 的症状有</p>
+<ul>
+<li>
+<p>口渴</p>
+</li>
+<li>
+<p>出汗减少</p>
+</li>
+<li>
+<p>皮肤弹性降低</p>
+</li>
+<li>
+<p>尿量减少</p>
+</li>
+<li>
+<p>口干</p>
+</li>
+</ul>
+<p>发生<strong>重度</strong>
+脱水时，渴感反而会减弱，血压会下降，引起头重脚轻感或晕厥，尤其是站立时（这种状况被称为直立性低血压）。如果继续脱水，会发生休克并严重损伤肾、肝、脑等内部器官。脑细胞对较严重的脱水特别敏感。因此，意识模糊是严重脱水的最佳指标之一。非常严重的脱水可导致昏迷和死亡。</p>
+<p>老年化专题：水平衡</p>
+<p><strong>脱水</strong> 老年人特别容易出现脱水。脱水的常见原因包括</p>
+<ul>
+<li>痴呆或其他精神疾病会使患者的自理能力下降</li>
+<li>导致摄水困难的疾病（通常因为行动不便，如卒中后）</li>
+</ul>
+<p>此外，与年轻人相比，老年人的口渴感觉迟钝、不强烈，因此即使在其他方面健康的老年人也可能会饮水不足。一些老年人也可能因为不想在夜间醒来使用卫生间或因为尿失禁或害怕尿失禁而减少饮水。老年人的体内脂肪比例较高。因为脂肪组织含水量低于非脂肪组织，所以年纪越大，体内的总含水量越低。<strong>水过多</strong>
+水过多是指体内含有太多的水。在老年人中，肾脏排泄多余水分的效率较低，因此比年轻人更容易出现水过多。可能会，也可能不会发生肿胀（水肿）。</p>
+<h5 id="h20-h273">脱水的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>有时做血液检查</p>
+</li>
+</ul>
+<p>通过症状和医生的体格检查，通常可诊断脱水。但是有时医生会对病情较重、用过某些药物或有某些疾病的患者进行血液检查。对于需要在急诊科或重症监护病房接受更多监护或检查的患者，医生有时会使用超声或特殊导管来评估脱水的严重程度。</p>
+<p>脱水通常会引起血钠水平升高。原因在于虽然脱水的常见原因（如大量出汗、呕吐和腹泻）会引起电解质（尤其是钠和钾）流失，但水分流失更多，因此血钠浓度会升高。</p>
+<h5 id="h20-h274">脱水的治疗</h5>
+<ul>
+<li>补充液体和电解质</li>
+</ul>
+<p>轻度脱水时，只需饮入足量的水即可。中度至重度脱水和电解质（尤其是钠离子和钾离子）丢失时必须及时补充。</p>
+<p>口服补液溶液含有适量的多种电解质，无需处方即可买到。这类溶液对治疗脱水十分奏效，尤其是儿童呕吐或腹泻引起的脱水。运动饮料并未含有足够的电解质，所以不能够替代口服补液溶液。</p>
+<p>呕吐的患者可能无法保持足够的液体来纠正脱水。较为严重的脱水应静脉使用含氯化钠（盐）的溶液治疗。医生一开始为给予静脉补液设定的速度较快，随后根据患者机体情况的改善逐渐减慢。</p>
+<p>同时也要治疗脱水的病因。例如，当患者恶心和呕吐或腹泻时，可以使用药物控制或止住呕吐或腹泻。</p>
+<h5 id="h20-h275">脱水的预防</h5>
+<p>预防脱水比治疗脱水更好。成年人每天至少要喝 6
+杯水（包括来自富含水分的食物，如水果和蔬菜），天气炎热、持续劳作时或劳作后饮水量需相应增加。天气炎热时、热天工作或锻炼时、长时间锻炼期间或之后应增加液体摄入，如果可能，患者发生呕吐和/或腹泻时，也应增加液体摄入。</p>
+<p>运动、发烧、气候炎热会增加机体的需水量。一些运动饮料配方可以补充剧烈运动过程中流失的电解质。这些饮料可用于防止脱水。人们应该在剧烈运动之前、期间和之后饮用含电解质的液体。心脏或肾脏疾病的患者在运动前应向医生咨询如何安全地补充液体。</p>
+<p>应确保家里的老人在单独留在温度较高的房间、车辆或其他地方时能够获得充足的水。</p>
+<p>疾病</p>
+<h4 id="h20-h276">水过多</h4>
+<p>小知识</p>
+<p>水过多是指体内的水分过量。</p>
+<ul>
+<li>
+<p>如果人们患有降低身体排水能力或增加体内水潴留的疾病，就会出现水过多。</p>
+</li>
+<li>
+<p>喝太多水很少引起水过多，因为正常的肾脏容易排泄多余的水分。</p>
+</li>
+<li>
+<p>通常情况下，不会出现任何症状，但在严重的水分过多时，人会变得意识模糊或有癫痫发作。</p>
+</li>
+<li>
+<p>需要限制水的摄入和使用利尿剂。</p>
+</li>
+</ul>
+<p>（另见关于体内的水分。）</p>
+<p>体内摄入的水分多于丢失的水分就会出现水过多。</p>
+<p>当人们摄入的水量明显多于身体需要量时，会发生水过多。当人们（特别是运动员）喝过多的水来防止脱水时，会发生水过多。一种被称为精神性烦渴的精神病也会使人过多饮水。这会导致水过多，而钠（一种电解质）不足。因此，水过多通常导致血钠水平低（低钠血症），这是非常危险的。然而当垂体腺、肾脏、肝脏和心脏功能正常时，引入大量的水不会引起水过多。一个肾功能正常的年轻成人持续每天饮用超过
+6 加仑（约 23 升）的水才会超出机体的排水限度。</p>
+<p>水过多更常见于肾脏不能正常排尿者，如有心脏、肾脏、肝脏疾病的患者，或肾脏尚未成熟的早产儿（参见）。某些药物（如某些利尿剂和抗抑郁药）也会导致易感人群体内水过多。</p>
+<p>抗利尿激素分泌不当综合征也会引起水过多。患有该综合征的患者的垂体分泌过多的加压素（也称为抗利尿激素），刺激肾脏潴留过多的不必要的水分。</p>
+<p>您知道吗……</p>
+<ul>
+<li>饮水过多且不补充盐是有危害的，有时甚至对健康人也有害。</li>
+</ul>
+<h5 id="h20-h277">水过多的症状</h5>
+<p>脑细胞对体内水分过多和血液中钠水平较低敏感。当缓慢出现轻度或中度水过多时，脑细胞有时间去适应，所以只有轻微症状（如果有的话），如注意力涣散和嗜睡。当水过多快速发生时，会出现呕吐和平衡障碍。如果水过多恶化，会出现意识模糊、癫痫发作或昏迷。</p>
+<p>当水过多而血容量正常时，通常多余的水分会移到细胞内，组织不出现肿胀（水肿）。当血容量过多时，体液可在肺和小腿积聚。</p>
+<h5 id="h20-h278">水过多的诊断</h5>
+<ul>
+<li>
+<p>医生的检查</p>
+</li>
+<li>
+<p>血液和尿液检测</p>
+</li>
+</ul>
+<p>医生会尝试检查患者有无体重增加和水肿征象，并做血液和尿液检查来检测电解质浓度，从而将水过多与血容量增加鉴别开来。</p>
+<h5 id="h20-h279">水过多的治疗</h5>
+<ul>
+<li>
+<p>限制液体摄入量</p>
+</li>
+<li>
+<p>针对水过多的病因治疗</p>
+</li>
+</ul>
+<p>不管是什么原因引起的水过多，都应限制入水量（遵医嘱）。如果将每日饮水量限制在少于 1 夸脱（约 0.9
+升）的水平，通常几天后病情就会改善。如果水过多是由心脏、肝脏或肾脏疾病引起，也应限制钠离子的摄入，因为钠离子可引起机体的水潴留。</p>
+<p>停用容易导致水过多的药物。有时，医生会开处利尿剂（增加水和钠在尿液中排泄的药物）。其他类型的药物也可以增加水的排泄，有时也用于治疗血容量正常情况下的水过多。这些药物一般在患者住院时使用，并应仔细监测。</p>
+<h3 id="h20-h280">电解质平衡</h3>
+<h4 id="h20-h281">电解质概述</h4>
+<p>小知识</p>
+<p>身体一半以上的体重是水。医生认为身体的水分被限制在各腔隙中，称为液体隔室。主要包含三部分：</p>
+<ul>
+<li>
+<p>细胞内液</p>
+</li>
+<li>
+<p>细胞周围间隙的液体</p>
+</li>
+<li>
+<p>血</p>
+</li>
+</ul>
+<p>为了维持正常功能，机体必须避免这些部位的体液水平变化过大。</p>
+<p>某些矿物质——尤其是巨量矿物质（机体需要量相对较大的矿物质）——与电解质一样重要。电解质是在溶于血液等液体时带电荷的矿物质。血液电解质——钠、钾、氯化物和碳酸氢盐——有助于调节神经和肌肉功能，并维持酸碱平衡和水平衡，只有维持这些平衡身体才能发挥正常的功能。</p>
+<p>电解质（尤其是钠）可帮助机体维持液体隔室内的正常液体水平，因为隔室内的液体量取决于其中的电解质含量（浓度）。如果电解质的浓度较高，液体会流入隔室（这个过程称为渗透）。同样，如果电解质的浓度较低，液体就会流出该隔室。机体能够通过主动运输电解质进出细胞来调节体液平衡。此外正确的电解质浓度（称作电解质平衡）在维持体液在不同部分的平衡也起着重要作用。</p>
+<p>肾脏会滤过血液中的电解质和水，将其中一部分送回血液，并将过多的排到尿液中，以此帮助维持电解质的浓度。因此，肾脏帮助在人们每天通过摄入食物和饮料补充的电解质和通过尿液排出体外（排泄）的电解质和水之间维持平衡。</p>
+<p>如果电解质的平衡被打乱，人就可能出现健康问题。例如，电解质失衡的原因如下：</p>
+<ul>
+<li>
+<p>脱水或水合过度</p>
+</li>
+<li>
+<p>使用某些药物</p>
+</li>
+<li>
+<p>某些心脏、肾脏、肝脏疾病</p>
+</li>
+<li>
+<p>静脉补液或食入的量不当</p>
+</li>
+</ul>
+<h4 id="h20-h282">钠在人体内的作用概述</h4>
+<p>钠是人体内的一种电解质，电解质是身体需要量相对较大的矿物质。电解质在溶于血液等体液时会携带电荷。（另见电解质概述。）</p>
+<p>身体内大多数的钠都存在于血液和细胞周围间隙液内。钠有助于身体保持体液的正常平衡（见关于体内的水分）。钠离子对正常的神经和肌肉功能起到关键作用。</p>
+<p>钠通过食物和饮料摄入，主要通过汗液和尿排出。健康的肾脏可以调节尿钠的排出量，将体内钠维持在适当水平。如果摄入和丢失的钠失衡，就会影响到体内钠的总量。血液中的钠含量（浓度）可能：</p>
+<ul>
+<li>
+<p>太低（低钠血症）</p>
+</li>
+<li>
+<p>太高（高钠血症）</p>
+</li>
+</ul>
+<h5 id="h20-h283">控制血容量</h5>
+<p>体内钠的总量会影响血液（血容量）和细胞周围的液体量。机体不断监测着血容量和钠浓度。</p>
+<p>当其中任意一个增高时，在心脏、血管、肾脏的感受器就可以发现这一改变并刺激肾脏增加钠的排泄，使血容量恢复正常。</p>
+<p>当血容量或钠离子浓度降低时，这些感受器能触发某些机制增加血容量。这些机制包括：</p>
+<ul>
+<li>
+<p>肾脏会刺激肾上腺分泌醛固酮激素。醛固酮促使肾脏保留钠和排泄钾。当保钠时，尿液产生减少，结果使血容量增加。</p>
+</li>
+<li>
+<p>垂体分泌加压素（有时称为抗利尿激素）。加压素促使肾脏保留水分。</p>
+</li>
+</ul>
+<h5 id="h20-h284">维持老年人体内的液钠平衡</h5>
+<p>随着年龄的增长，下列原因会导致人体维持体液平衡和钠平衡的能力下降：</p>
+<ul>
+<li>
+<p><strong>渴感下降：</strong> 随着年龄的增长，人的渴感会变得迟钝或变差，因此在需要时可能未必会去喝水。</p>
+</li>
+<li>
+<p><strong>肾脏的变化：</strong> 衰老的肾脏从尿液中回收水和电解质（浓缩尿）的能力下降，导致更多的水通过尿液排出。</p>
+</li>
+<li>
+<p><strong>人体内体液减少：</strong> 在老年人中，机体的体液含量变少。体液只占老年人体重的 45%，而占年轻人体重的 60%。这种变化意味着，发热或进食饮水不足（有时仅一两天）引起的轻微水钠丢失可能会给老年人带来更为严重的后果。</p>
+</li>
+<li>
+<p><strong>摄水能力下降：</strong> 一些老年人存在躯体问题或移动上的困难，这妨碍他们获得所需要的水量。其他人可能有痴呆，这会让他们意识不到或无法表达自己口渴。他们可能依赖其他人给予他们水。</p>
+</li>
+<li>
+<p><strong>药物：</strong> 许多老年人会服用治疗高血压、糖尿病或心脏疾病的药物，这些药物可使机体过量排液或加重体液流失的不良后果。</p>
+</li>
+</ul>
+<p>上述情况会导致体液流失或液体摄入不足，从而引起血钠水平高（高钠血症）和/或脱水。由于这些情况在老年人中比较常见，因此，老年人中高钠血症也较为常见。高钠血症可能对老年人有重大影响，并可能导致意识模糊（谵妄）、昏迷和严重时死亡。</p>
+<p>老年人也更容易发生水钠 <em>过多</em> ，因为老年人更常患有会导致体液过多（体液过剩）的疾病——心力衰竭、肝病和肾病。</p>
+<p>血钠水平低（低钠血症）在老年人中更为常见。当人体内液体潴留过多时，如发生心脏衰竭或肝脏疾病时，常会发生低钠血症。低钠血症也发生于服用某类利尿剂（噻嗪类利尿剂，如双氢克尿塞）的老年人中，肾脏功能异常的老年人尤为明显。利尿剂有时被称为水丸，是帮助身体排出多余液体的药物。老年人在住院时使用低钠的液态营养补充剂或静脉输注低钠液体，也可能发生低钠血症。</p>
+<h4 id="h20-h285">高钠血症（高血钠水平）</h4>
+<p>高钠血症指血钠水平过高。</p>
+<ul>
+<li>
+<p>许多原因可引起高钠血症，以失水最常见，其余包括摄入水过少、腹泻、肾功能异常、使用利尿剂。</p>
+</li>
+<li>
+<p>患者主要表现为口渴，如果高钠血症恶化，患者可能出现意识模糊，或发生肌肉抽搐和癫痫发作。</p>
+</li>
+<li>
+<p>血液检查来检测钠离子水平。</p>
+</li>
+<li>
+<p>治疗通常为静脉补液和缓慢降低血钠水平。</p>
+</li>
+</ul>
+<p>（另见电解质概述和钠在人体内的作用概述。）</p>
+<p>钠是人体内的一种电解质，电解质是在溶于血液等体液时带电荷的矿物质。出现高钠血症时，体内含水量相对于钠含量来说太少。当失水量超过失钠量时，血钠水平就会异常升高。</p>
+<p>通常，高钠血症是脱水引起的。例如，以下原因可能导致体液流失和脱水：</p>
+<ul>
+<li>
+<p>喝水太少</p>
+</li>
+<li>
+<p>呕吐</p>
+</li>
+<li>
+<p>有腹泻</p>
+</li>
+<li>
+<p>使用利尿剂（增加排尿的药物）</p>
+</li>
+<li>
+<p>出汗过多</p>
+</li>
+</ul>
+<p>饮水不足通常起到重要作用。为保持水平衡，健康成人应每天摄入至少 6 杯（约 1½ 夸脱或 2
+升）液体。总液体摄入量包括饮用水或其他饮料，以及食用高含水量的食物，如水果、蔬菜和汤。喝水过多要比喝水太少好一些，因为机体排出过多的水分比保存水分要容易得多。喝水过量是可能发生的，但对于健康成人来说，液体摄入量必须达到极度（例如超过
+20 升/天）才算是喝水过量。肾功能正常时，机体能够应对液体摄入出现的大幅变化。</p>
+<p>您知道吗……</p>
+<ul>
+<li>健康成年人每天至少要喝 6 杯水（约 1½ 夸脱或 2 升），包括来自富含水分的食物，如水果和蔬菜。</li>
+</ul>
+<p>糖尿病和高血糖患者可能会排尿过量，从而导致脱水。脱水还可能是肾病和精氨酸加压素抵抗症导致的；精氨酸加压素抵抗症也会使人排尿过量，但不会引起高血糖，它是加压素分泌不足或不起作用引发的。加压素是一种帮助肾脏保存水分的激素。</p>
+<p>在罕见情况下，肾上腺疾病会引起轻度高钠血症，但不会导致脱水。盐摄入过多（通常为住院患者）是高钠血症的另一种罕见病因。高钠血症最常见于老年人。</p>
+<h5 id="h20-h286">高钠血症的症状</h5>
+<p>高钠血症可引起口渴。高钠血症最严重的症状为脑功能异常。严重的高钠血症能导致意识模糊（谵妄）、肌肉抽搐（肌阵挛）、惊厥、昏迷和死亡。</p>
+<h5 id="h20-h287">高钠血症的诊断</h5>
+<ul>
+<li>测定血钠水平</li>
+</ul>
+<p>诊断依赖于血液检查提示血钠水平增高。</p>
+<p>医生可能会做进一步的检查，以查明高钠血症的病因，包括测定尿量和尿浓度。一种称为禁水试验的特殊检查有助于查明某些病因，如精氨酸加压素抵抗症。医生会在进行这项检查的
+12 小时期间仔细监测患者，因为该检查可能有危险。</p>
+<h5 id="h20-h288">高钠血症的治疗</h5>
+<ul>
+<li>补液</li>
+</ul>
+<p>高钠血症的治疗为补液。除轻症外都要从静脉输入经稀释的液体（含有水和仔细调整过浓度的少量钠）。血钠水平缓慢降低，因为含量下降太快会引起永久性脑损伤。</p>
+<h4 id="h20-h289">低钠血症（血钠水平低）</h4>
+<p>低钠血症指血钠水平过低。</p>
+<ul>
+<li>
+<p>许多原因可引起低钠血症，包括摄入水过多，肾衰竭，心力衰竭，肝硬化，使用利尿剂。</p>
+</li>
+<li>
+<p>症状是脑功能障碍引起的。</p>
+</li>
+<li>
+<p>起初，患者出现行动迟缓和意识障碍，如果低钠血症加重，可出现肌肉抽搐和惊厥并且渐进性反应下降。</p>
+</li>
+<li>
+<p>诊断通过检测血液中钠离子水平。</p>
+</li>
+<li>
+<p>限制饮水和停止使用利尿剂能有所帮助，但严重低钠血症属于紧急情况，需要使用药物或静脉补液或两者联合。</p>
+</li>
+</ul>
+<p>（另见电解质概述和钠在人体内的作用概述。）</p>
+<h5 id="h20-h290">低钠血症的病因</h5>
+<p>体内钠含量相对于液量来说太少时，会发生低钠血症。体内液量可能太多、太少或正常。但无论何种情况，钠离子均被稀释。例如，严重呕吐或腹泻的患者可丢失钠。如果只是通过补水来弥补体液流失，钠会被稀释。</p>
+<p>肾病（如肾小球肾炎）等疾病和其他疾病（如肝硬化和心力衰竭）会使机体保钠保水。但是往往机体储水多于储钠，故钠离子被稀释。</p>
+<p>某些病情可能使人饮水过多（多饮），这会诱发低钠血症。</p>
+<p>低钠血症可由某些药物引起。例如，噻嗪类利尿剂是一种常用且通常安全的利尿剂（或利尿药）。这些药物增加的钠排泄量大于水排泄量，导致低钠人群（尤其是老年人）的血钠水平降低。使用噻嗪类利尿剂时出现中度或重度低钠血症的患者可能需要咨询医生，考虑更换其他药物。</p>
+<h6 id="h20-h291">加压素的作用</h6>
+<p>加压素（也称抗利尿激素）是人体内天然生成的一种物质，可通过控制肾脏排水量来帮助调节体内水量。加压素可减少肾脏排水量，将更多水分截留在体内，并稀释钠。当血容量（血管内的液体量）或血压下降或电解质（例如钠）含量太高时，垂体会生成和释放加压素。</p>
+<p>疼痛、应激、锻炼、血糖水平低以及某些心脏、甲状腺、肾脏或肾上腺疾病会刺激垂体释放加压素。以下是其中一些会刺激加压素释放或增强其在肾脏的作用的药物：</p>
+<ul>
+<li>
+<p>抗精神病药物和抗抑郁药</p>
+</li>
+<li>
+<p>阿司匹林、布洛芬和其他非处方止痛药</p>
+</li>
+<li>
+<p>卡马西平（抗癫痫药）</p>
+</li>
+<li>
+<p>氯磺丙脲（可降低血糖水平）</p>
+</li>
+<li>
+<p>催产素（用于诱导分娩）</p>
+</li>
+<li>
+<p>加压素（合成型抗利尿激素）</p>
+</li>
+<li>
+<p>长春新碱（化疗药物）</p>
+</li>
+</ul>
+<p>亚甲二氧基甲基苯丙胺（MDMA；也称为摇头丸）是一种引起兴奋和去抑制（放松对行为的控制）的药物，会导致人们喝过多的水或其他饮料，并增加加压素分泌，导致低钠血症。</p>
+<p>低钠血症的一个常见病因是抗利尿激素分泌不当综合征 (SIADH)，其中加压素会在各种其他情况（如某些癌症、感染和脑部疾病）下分泌不当。</p>
+<p>低钠血症的其他病因包括：</p>
+<ul>
+<li>
+<p>艾迪生病（肾上腺不够活跃）</p>
+</li>
+<li>
+<p>小肠梗阻</p>
+</li>
+<li>
+<p>脑部疾病，例如头部损伤、出血、中风、感染或肿瘤</p>
+</li>
+<li>
+<p>烧伤，如为重度</p>
+</li>
+<li>
+<p>肝硬化（肝内形成瘢痕组织）</p>
+</li>
+<li>
+<p>饮水过量，可见于某些精神健康疾病</p>
+</li>
+<li>
+<p>腹泻</p>
+</li>
+<li>
+<p>心力衰竭</p>
+</li>
+<li>
+<p>甲状腺功能减退（甲状腺不够活跃）</p>
+</li>
+<li>
+<p>肾脏疾病</p>
+</li>
+<li>
+<p>药物如巴比妥类药物、卡马西平、氯磺丙脲、利尿剂（最常见）、阿片类药物、甲苯磺丁脲和长春新碱</p>
+</li>
+<li>
+<p>胰腺炎</p>
+</li>
+<li>
+<p>腹膜炎（腹腔发炎）</p>
+</li>
+<li>
+<p>呕吐</p>
+</li>
+</ul>
+<h5 id="h20-h292">低钠血症的症状</h5>
+<p>脑对于血钠水平的变化特别敏感。因此，首先出现的症状往往是脑功能异常，如思维迟缓和意识障碍。患者也可能有恶心和失去平衡的感觉。有些人可能有跌倒史。</p>
+<p>如果血钠水平迅速下降，症状将加速发展并更加严重。老年人容易出现严重症状。</p>
+<p>当低钠血症加重时，可出现肌肉抽搐和惊厥。患者可出现反应降低，强烈刺激才能唤醒（昏睡），最终不能唤醒（昏迷）。随后死亡。</p>
+<h5 id="h20-h293">低钠血症的诊断</h5>
+<ul>
+<li>测定血钠水平</li>
+</ul>
+<p>低钠血症的诊断是通过测定血液中钠离子的浓度。确定病因通常很难。医生需考虑病人的情况，包括目前的其他疾病和使用的药物或非法药物。血尿检查可以评估体内液体量、血浓度、尿量。</p>
+<h5 id="h20-h294">低钠血症的治疗</h5>
+<ul>
+<li>限制液体摄入</li>
+</ul>
+<p>轻度低钠血症只需控制液体摄入即可，每天少于 1 夸脱（約 1 L）。如果原因是利尿剂或其他药物，需减量或停用药物。如果是因疾病引起，应治疗原发病。</p>
+<p>有时需静脉补钠，使用利尿剂增加水的排泄，或同时使用持续多日。这些治疗能纠正血钠水平。</p>
+<p>有些人，尤其是抗利尿激素分泌不当综合征患者，需要长期治疗低钠血症。仅限制液体通常不足以预防低钠血症的复发。轻度至中度慢性低钠血症患者可使用盐片。根据低钠血症的病因和患者体内的液量，可使用多种药物治疗。</p>
+<p>严重的低钠血症是急诊情况。为了治疗，医生会静脉输液，有时给予利尿剂，以此使血钠水平缓慢升高。有时需要称为 vaptan
+的药物，其可阻断血管加压素受体并阻止肾脏对血管加压素产生反应。然而，钠水平上升过快会导致严重且通常是永久性的脑损伤。</p>
+<h4 id="h20-h295">抗利尿激素分泌不当综合征 (SIADH)</h4>
+<p>在某些情况下，垂体不当地释放过多抗利尿激素（加压素）时，导致机体保水并通过稀释降低了血钠水平，此时会发生抗利尿激素分泌不当综合征。</p>
+<p>（另见电解质概述和钠在人体内的作用概述。）</p>
+<p>血管加压素（也称抗利尿激素
+[ADH]）可通过控制肾脏排水量来帮助调节体内水量。加压素可减少肾脏排水量。因此，将更多水分保留在体内，这会稀释体内的钠。血钠水平低被称为低钠血症。</p>
+<p>当血容量（血管内的液体量）或血压下降或电解质（例如钠）含量太高时，垂体会不当地生成和释放加压素。</p>
+<p>如在以下情况发生，则视为血管加压素分泌不当：</p>
+<ul>
+<li>
+<p>血容量正常或偏高</p>
+</li>
+<li>
+<p>血压正常或偏高</p>
+</li>
+<li>
+<p>电解质浓度低</p>
+</li>
+<li>
+<p>不存在加压素释放的其他适当理由</p>
+</li>
+</ul>
+<p>如果加压素在这些情况下释放，则机体会保水过多，血钠水平会下降。</p>
+<h5 id="h20-h296">SIADH 的病因</h5>
+<p>许多情况增加了抗利尿激素异常分泌综合征发生的危险性。在垂体以外地方分泌加压素时，可能会发生 SIADH，正如某些肺癌和其他癌症中发生的一样。SIADH
+常见于老年人和住院病人。</p>
+<p>SIADH 的可能病因很多，通常需要额外检查才能发现。</p>
+<p>是什么原因导致SIADH？</p>
+<p>是什么原因导致SIADH？</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>是什么原因导致SIADH？疾病的类型</th>
+<th>举例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>大脑或神经系统</td>
+<td>脑脓肿覆盖大脑的组织出血脑炎（脑部发炎）格林巴利综合征头颅外伤下丘脑疾病，包括肿瘤（罕见）脑膜炎中风肿瘤</td>
+</tr>
+<tr>
+<td>肺</td>
+<td>急性呼衰肺炎结核病</td>
+</tr>
+<tr>
+<td>癌症</td>
+<td>脑癌肺癌淋巴瘤胰腺癌小肠癌症</td>
+</tr>
+<tr>
+<td>其他</td>
+<td>手术营养不良</td>
+</tr>
+<tr>
+<td>SIADH=抗利尿激素异常分泌综合征。</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>SIADH=抗利尿激素异常分泌综合征。</p>
+<h5 id="h20-h297">SIADH 的症状</h5>
+<p>SIADH 的症状常与伴随出现的低钠血症（血钠水平低）相关。症状包括反应迟缓、恶心、肌肉无力、感觉失衡和意识模糊。有些人有跌倒史。</p>
+<h5 id="h20-h298">SIADH 的诊断</h5>
+<ul>
+<li>血液和尿液检测</li>
+</ul>
+<p>如果某人发生的低钠血症无法通过其他因素得到解释，例如疼痛、应激、剧烈运动以及心脏、甲状腺、肾脏或肾上腺存在某些可降低血容量并相应刺激垂体释放血管加压素的疾病，那么医生会疑诊
+SIADH。</p>
+<p>血液和尿液检查来检测钠离子和钾离子水平以及判断血液、尿液浓缩的程度。</p>
+<p>一旦诊断出 SIADH，医生会尝试确定血管加压素过量的可能原因（如疼痛、压力、药物或癌症），并可能进行其他血液检查和影像学检查以查明原因。</p>
+<h5 id="h20-h299">SIADH 的治疗</h5>
+<ul>
+<li>限制液体摄入量</li>
+</ul>
+<p>治疗包括限制液体摄入量和纠正病因。SIADH 患者需要长期治疗低钠血症。</p>
+<p>有时静脉输液，包括输注钠浓度很高的液体（高渗盐水）。这种治疗必须谨慎进行，避免钠离子水平快速增加。</p>
+<p>如果限制液体摄入后，血钠水平仍然继续下降或没有升高，则医生可能会开具能减弱血管加压素对肾脏的作用的药物（如地美环素或尿素），或可阻断血管加压素受体并防止肾脏对血管加压素产生反应的药物（如考尼伐坦和托伐普坦）。</p>
+<p>氯化钠盐片可用于治疗持续性轻度至中度低钠血症，通常与液体限制和利尿剂一起使用。</p>
+<h4 id="h20-h300">钾在人体内的作用概述</h4>
+<p>钾是人体内的一种电解质，电解质是在溶于血液等体液时带电荷的矿物质。（另见电解质概述。）</p>
+<p>人体内的大多数钾都存在于细胞内。钾是维持细胞、神经和肌肉的正常功能所必不可少的。</p>
+<p>血钾的水平必须保持在一个波动很小的范围内。血钾水平太高（高钾血症）或太低（低钾血症）都会造成严重后果，例如出现异常心律，甚至是心脏停搏（心搏骤停）。机体可以利用储存在细胞内的大量钾来帮助维持血钾水平恒定。</p>
+<p>您知道吗……</p>
+<ul>
+<li>钾最初的英文为 kalium，因此，涉及钾的英语疾病名称往往带有“kal”。</li>
+</ul>
+<p>饮食中建议的每日钾含量约为 3500
+mg。尽管如此，人体可通过平衡钾摄入和钾丢失的量，保持钾的适当水平。钾从食物和含电解质的饮料中摄取，从尿中排出。部分钾通过消化道和汗液排出。功能正常的肾脏可调节钾的排泄量以平衡钾的摄入。</p>
+<p>一些药物和某些情况会影响钾离子进出细胞，对血钾水平造成较大影响。</p>
+<h5 id="h20-h301">了解更多信息</h5>
+<p>以下是可为您提供有用信息的英文资料。本手册对该资源中的内容不承担任何责任。</p>
+<ol>
+<li>美国国家卫生研究院膳食补充剂办公室：面向钾消费者的情况说明书</li>
+</ol>
+<h4 id="h20-h302">高钾血症（血钾水平升高）</h4>
+<p>高钾血症是指血中钾的含量过多。</p>
+<ul>
+<li>
+<p>有许多原因可造成高钾，包括肾功能异常，药物影响肾功能，食入过多钾补充剂。</p>
+</li>
+<li>
+<p>通常高钾在其出现症状前就很严重，主要是心律失常。</p>
+</li>
+<li>
+<p>医生通过血液检查或心电图发现高钾血症。</p>
+</li>
+<li>
+<p>治疗包括减少钾的摄入，停止使用造成高钾的药物，使用增加钾排出的药物。</p>
+</li>
+</ul>
+<p>（另见电解质概述和钾在人体内的作用概述。）</p>
+<p>钾是人体内的一种电解质，电解质是在溶于血液等体液时带电荷的矿物质。人体需要钾来维持神经和肌肉细胞的功能，但钾过多也会干扰这些功能。</p>
+<h5 id="h20-h303">高钾血症的病因</h5>
+<p>通常高钾血症是由于几个同时存在的问题所致，包括：</p>
+<ul>
+<li>
+<p>阻碍肾脏足量排钾的肾病</p>
+</li>
+<li>
+<p>药物阻止了肾脏正常排钾（引起轻度高钾血症的常见原因）</p>
+</li>
+<li>
+<p>高钾饮食</p>
+</li>
+<li>
+<p>含钾的治疗</p>
+</li>
+</ul>
+<p>轻度高钾血症的最常见病因是：</p>
+<ul>
+<li>使用减少肾脏血流或阻碍肾脏正常排钾的药物</li>
+</ul>
+<p>肾衰竭本身就会引起重度高钾血症。艾迪生病也会引起高钾血症。</p>
+<p>大量的钾突然从细胞内释放出来也可引起高钾血症。钾从细胞内迅速移出进入血液，大大超过了肾脏排钾的能力，可以导致致命性高钾血症。</p>
+<p>增加饮食中的钾摄入通常本身不会导致高钾血症，因为正常肾脏可以将任何多余的钾排出体外。</p>
+<p>钾水平升高的原因是什么？</p>
+<p>钾水平升高的原因是什么？</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>钾水平升高的原因是什么？病因</th>
+<th>疾病</th>
+<th>药物或其他因素</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>尿中排出减少</td>
+<td>肾衰竭艾迪生病醛固酮减少症</td>
+<td>阿利克仑血管紧张素转化酶 (ACE) 抑制剂血管紧张素 II 受体阻滞剂</td>
+</tr>
+<tr>
+<td>环孢霉素保钾利尿剂如依普利酮、螺内酯、氨苯蝶啶非甾体类抗炎药他克莫司（用于器官移植的抗排斥药物）甲氧苄啶（一种抗生素）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>细胞内释放</td>
+<td>烧伤，如为重度挤压伤 糖尿病（尤其是糖尿病酮症酸中毒）代谢性酸中毒肌肉分解（横纹肌溶解症）</td>
+<td>β-受体阻滞剂癌症化疗长时间剧烈运动</td>
+</tr>
+<tr>
+<td>食入增加</td>
+<td>—</td>
+<td>饮食中含富钾食物（如豆类、深色绿叶蔬菜、土豆、鱼和香蕉）静脉治疗时含钾，如全胃肠外营养，输血钾补充剂</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="h20-h304">高钾血症的症状</h5>
+<p>轻度高钾血症很少有症状。有时，患者可能会出现肌肉无力。在一种被称为家族性高血钾性周期性麻痹的罕见疾病中，患者会多次出现肌无力并进展为麻痹。</p>
+<p>当高钾血症变得更严重时，会引起异常心律。如果血钾水平很高可出现心脏骤停。</p>
+<h5 id="h20-h305">高钾血症的诊断</h5>
+<ul>
+<li>测定血钾水平</li>
+</ul>
+<p>通常，在进行血常规检查或医生在心电图 (ECG) 上注意到某些变化时，才会首次发现高钾血症。</p>
+<p>为了查明病因，医生会评估患者的病史和常规实验室检查结果，确定患者一直在服用的药物，并做其他血液检查来看看有未控制的糖尿病、酸中毒、肌肉虚弱或肾病的迹象。</p>
+<h5 id="h20-h306">高钾血症的治疗</h5>
+<ul>
+<li>增加排钾的药物</li>
+</ul>
+<p>治疗引起高钾血症的疾病。</p>
+<h6 id="h20-h307">轻度高钾血症</h6>
+<p>轻度血钾过高只需减少钾的摄入或停用影响肾脏排钾的药物就可以恢复。如果肾功能正常，可以给予利尿剂增加钾的排除。</p>
+<p>如有必要，可口服或用灌肠的方法给予一种能从消化道内吸收钾的树脂，是钾随粪便排出体外。聚苯乙烯磺酸钠是一种吸钾树脂，有效果但仅限短期使用，因为它可能导致保钠过量。Patiromer
+是一种使用时间更长的树脂药物。它适用于需要通常会使血钾水平升高的药物（如血管紧张素转化酶 [ACE]
+抑制剂）来治疗心脏或肾病的患者。环硅酸锆钠也与胃肠道中的钾结合。它可在数小时内降低血清钾水平。</p>
+<h6 id="h20-h308">中度到重度高钾血症</h6>
+<p>中度至重度低钾血症时，必须立即降低血钾水平。医生会在治疗期间不断监测心脏。静脉给予钙可保护心脏，但钙不能降低血钾水平。然后给予胰岛素和葡萄糖，这可使钾从血液进入细胞，从而降低血钾水平。吸入沙丁胺醇（治疗哮喘）有助于降低钾水平。它通过吸入给药。</p>
+<p>如果这些措施无效或患者出现肾衰竭，则有必要通过透析排出多余的钾。</p>
+<h4 id="h20-h309">低钾血症（血中钾水平低）</h4>
+<p>低钾血症是指血中钾离子含量过少。</p>
+<ul>
+<li>
+<p>通常呕吐、腹泻、肾上腺功能或使用利尿剂可引起低钾。</p>
+</li>
+<li>
+<p>低钾造成肌肉无力、痉挛、抽搐甚至瘫痪、心律失常。</p>
+</li>
+<li>
+<p>诊断依靠血液检查确定钾离子水平。</p>
+</li>
+<li>
+<p>通常，食入含钾丰富的食物或钾补充剂即可治疗。</p>
+</li>
+</ul>
+<p>（另见电解质概述和钾在人体内的作用概述。）</p>
+<p>钾是人体内的一种电解质，电解质是在溶于血液等体液时带电荷的矿物质。钾是维持细胞、肌肉和神经的正常功能必不可少的。</p>
+<h5 id="h20-h310">低钾血症的病因</h5>
+<p>通常，血钾水平降低是因为呕吐、腹泻或过量使用泻药导致过多的钾从消化道流失。</p>
+<p>有时因为患者使用的药物导致肾脏分泌过多钠、水和钾（利尿剂），从而过多的钾从尿中排出。</p>
+<p>在库欣综合征等许多肾上腺疾病中，肾上腺会生成过量醛固酮，这种激素会使肾脏大量排钾。</p>
+<p>某些药物（如胰岛素、沙丁胺醇和特布他林）可使更多的钾从血液进入细胞，导致低钾血症。然而，这些药物仅造成暂时性血钾降低，除非有其他情况造成钾的丢失。</p>
+<p>低钾血症有时会伴随低镁血症（血镁水平低）出现或是低镁血症引起的。</p>
+<p>许多食物（如豆类、深色绿叶蔬菜、土豆、鱼和香蕉）都含钾，因此钾摄入量过少引起低钾血症的情况比较罕见。</p>
+<p>什么原因造成钾离子水平降低？</p>
+<p>什么原因造成钾离子水平降低？</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>什么原因造成钾离子水平降低？病因</th>
+<th>疾病</th>
+<th>药物或其他因素</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>消化道丢失增加（最常见）</td>
+<td>腹泻呕吐</td>
+<td>长期使用泻药</td>
+</tr>
+<tr>
+<td>尿中排出增多</td>
+<td>Bartter综合征库欣综合征Fanconi 综合征Gitelman综合征肾上腺肿瘤导致醛固酮分泌增加Liddle</td>
+<td></td>
+</tr>
+<tr>
+<td>综合征镁含量低（低镁血症）</td>
+<td>利尿剂（常见）大量食用甘草汁咀嚼烟草</td>
+<td></td>
+</tr>
+<tr>
+<td>向细胞内转移增加</td>
+<td>甲状腺过度活跃（甲状腺功能亢进）</td>
+<td>胰岛素有些用于治疗哮喘的药物：沙丁胺醇、特布他林和茶碱</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="h20-h311">低钾血症的症状</h5>
+<p>血钾水平定都降低通常不会引起症状。</p>
+<p>大量降低时刻出现肌无力、痉挛、抽搐甚至瘫痪。</p>
+<p>可能出现异常心律。当人们原本就有心脏病或使用心脏药物地高辛时，轻度低钾时亦可出现心律失常。</p>
+<p>如果低钾血症持续较长时间，可能会出现肾脏问题，导致患者排尿频繁并大量饮水。</p>
+<h5 id="h20-h312">低钾血症的诊断</h5>
+<ul>
+<li>
+<p>测定血钾水平</p>
+</li>
+<li>
+<p>心电图</p>
+</li>
+<li>
+<p>有时测定尿液中的钾含量</p>
+</li>
+</ul>
+<p>如果测定结果表明血钾水平低，则可作出诊断。然后，医生会尝试查明血钾水平下降的原因。</p>
+<p>根据病人的症状可能很容易找到原因（如呕吐），或是由使用药物和其他物质引起。如果原因不明，医生需检验尿中排出的钾离子有多少，是否由于排出过多引起。</p>
+<p>血钾水平低会引起异常心律，因此医生通常会做心电图 (ECG) 检查，查看有无异常心律。</p>
+<h5 id="h20-h313">低钾血症的治疗</h5>
+<ul>
+<li>钾补充剂</li>
+</ul>
+<p>如有功能紊乱所致低钾，需治疗原发病。</p>
+<p>通常可通过口服钾补充剂得以恢复。由于钾对消化道有刺激作用，钾不从及应每天分次小剂量随餐使用，不要一次大剂量使用。蜡封或微粒胶囊这些特殊氯化钾剂型，对消化道的刺激较小。</p>
+<p>为了更迅速地治疗低钾血症，在以下情况下静脉补钾：</p>
+<ul>
+<li>
+<p>钾离子水平致命性降低。</p>
+</li>
+<li>
+<p>低钾造成心律失常。</p>
+</li>
+<li>
+<p>口服钾补充剂无效。</p>
+</li>
+<li>
+<p>患者失钾量继续超过口服补钾量。</p>
+</li>
+</ul>
+<p>大多数用利尿剂的人不需要用钾补充剂。但医生会定期检查血钾水平，以便在必要时给予补充剂。或者，使用有助于肾脏保钾的利尿剂（保钾利尿剂），如阿米洛利、依普利酮、螺内酯或氨苯蝶啶，但这些药物仅在肾功能正常的情况下才使用。</p>
+<p>如果低镁血症伴随低钾血症，则也会予以治疗。</p>
+<h4 id="h20-h314">钙在人体内的作用概述</h4>
+<p>钙是人体内的一种电解质，电解质是在溶于血液等体液时带电荷的矿物质，但体内大部分钙不带电。</p>
+<p>人体大约 99% 的钙储存在骨内，但细胞（尤其是肌细胞）和血液也含有钙。钙在以下情况下是必不可少的：</p>
+<ul>
+<li>
+<p>骨骼和牙齿的形成</p>
+</li>
+<li>
+<p>肌肉收缩</p>
+</li>
+<li>
+<p>酶的正常功能</p>
+</li>
+<li>
+<p>凝血</p>
+</li>
+<li>
+<p>正常的心律</p>
+</li>
+</ul>
+<p>人体会精确控制细胞和血液中的钙含量。机体会根据需要将骨钙释放到血液，以维持血钙水平稳定。如果钙摄入不足，则更多的钙会从骨骼流出，使骨骼变得脆弱。骨质疏松症是骨密度下降，可导致骨折。为了在不使骨骼变脆弱的情况下维持血钙水平正常，成人每天需要摄入至少
+1,000 至 1,300 毫克的钙。维生素 D 也有助于吸收钙。成人应每天摄入 600 单位维生素 D（或老年人摄入 800 单位）。</p>
+<p>血钙水平主要由两种激素调节：</p>
+<ul>
+<li>
+<p>甲状旁腺激素</p>
+</li>
+<li>
+<p>降钙素</p>
+</li>
+</ul>
+<p><strong>甲状旁腺激素</strong>
+由位于颈部甲状腺周围的四个甲状旁腺产生。当血钙水平下降时，甲状旁腺会产生更多的甲状旁腺激素。当血钙水平升高时，甲状旁腺产生的激素更少。甲状旁腺激素有以下作用：</p>
+<ul>
+<li>
+<p>刺激骨骼释放钙入血</p>
+</li>
+<li>
+<p>促使肾脏减少钙从尿液排泄</p>
+</li>
+<li>
+<p>刺激消化道吸收更多的钙</p>
+</li>
+<li>
+<p>使肾脏激活维生素 D，后者能让消化道吸收更多的钙</p>
+</li>
+</ul>
+<p><strong>降钙素</strong> 由甲状腺内细胞所分泌。它可减缓骨骼破坏，以降低血钙水平，但作用微弱。</p>
+<p>血钙太少被称为低钙血症。血钙太多被称为高钙血症。</p>
+<h5 id="h20-h315">了解更多信息</h5>
+<p>以下是可为您提供有用信息的英文资料。本手册对这些资源中的内容不承担任何责任。</p>
+<ol>
+<li>
+<p>美国国家卫生研究院膳食补充剂办公室：面向钙消费者的情况说明书</p>
+</li>
+<li>
+<p>美国国家卫生研究院膳食补充剂办公室：面向维生素 D 消费者的情况说明书</p>
+</li>
+</ol>
+<h4 id="h20-h316">高钙血症（血钙水平过高）</h4>
+<p>高钙血症是指血中钙水平过高。</p>
+<ul>
+<li>
+<p>甲状旁腺问题、饮食、维生素 D 摄入过量、癌症或累及骨骼的疾病均可能导致钙水平高。</p>
+</li>
+<li>
+<p>起初，人们出现消化功能问题，口渴，尿排泄增多；但是严重时，可有致命危险。如果这种疾病未被发现及治疗，可危及生命。</p>
+</li>
+<li>
+<p>通常，通过血常规即可发现高钙血症。</p>
+</li>
+<li>
+<p>大量饮水就足够了，但利尿剂可使钙排泄增加，必要时可使用减缓骨钙释放的药物。</p>
+</li>
+</ul>
+<p>（另见电解质概述和钙在人体内的作用概述。）</p>
+<p>钙是人体内的一种电解质，电解质是在溶于血液等体液时带电荷的矿物质（但体内大部分钙不带电）。机体会严密控制在血液中循环的钙含量。</p>
+<h5 id="h20-h317">高钙血症的病因</h5>
+<p>高钙血症的病因如下：</p>
+<ul>
+<li>
+<p><strong>甲状旁腺功能亢进：</strong> 四个甲状旁腺中的一个或多个会分泌过多的甲状旁腺激素，这种激素有助于控制血钙含量。</p>
+</li>
+<li>
+<p><strong>钙摄入过多：</strong> 偶尔，如果消化性溃疡患者喝下大量牛奶并服用含钙抗酸剂来缓解溃疡疼痛，则会发生高钙血症。其结果成为奶碱综合征。</p>
+</li>
+<li>
+<p><strong>维生素 D 摄入过多：</strong> 如果连续数月每天服用超大剂量的维生素 D，那么从消化道吸收的钙量会大幅增加。</p>
+</li>
+<li>
+<p><strong>癌症：</strong> 肾癌、肺癌或卵巢癌细胞会分泌大量会使血钙水平升高的蛋白，类似甲状旁腺激素。这些效应（称为恶性肿瘤体液性高钙血症）被视为是一种副肿瘤综合征。如果癌症扩散（转移）到骨骼并破坏骨细胞，钙还会被释放到血液中。这种骨的损害最常见于前列腺癌、乳腺癌或肺癌。多发性骨髓瘤（一种累及骨髓的癌症）也能导致骨骼破坏，引发高钙血症。其他癌症可通过目前尚不十分清楚的途径使血钙水平升高。</p>
+</li>
+<li>
+<p><strong>骨病：</strong> 如果骨骼被分解（重吸收）或破坏，钙会被释放到血液中，有时引起高钙血症。出现佩吉特病时，骨骼被分解，但血钙水平一般是正常的。但如果佩吉特病患者脱水或太长时间坐着或躺着——骨骼不承重时，钙水平就会过高。重度甲状腺功能亢进还可能增加骨组织的重吸收，从而引起高钙血症。</p>
+</li>
+<li>
+<p><strong>活动障碍：</strong> 极少数不能活动的人，如瘫痪或需长期卧床的人，可造成高钙血症，因为骨骼长时间不承重，骨中的钙释放入血引起血钙过高。</p>
+</li>
+</ul>
+<p>肉芽肿病，如结节病、结核病和麻风病、某些药物、内分泌疾病和某些其他疾病也可能导致高钙血症。</p>
+<p>您知道吗……</p>
+<ul>
+<li>缺乏活动会导致血钙水平较高，因为骨骼会脆弱，并将钙释放到血液中。</li>
+</ul>
+<h6 id="h20-h318">甲状旁腺功能亢进</h6>
+<p>（另见甲状旁腺功能亢进症。）</p>
+<p>甲状旁腺释放甲状旁腺激素，这会：</p>
+<ul>
+<li>
+<p>增加从消化道吸收的钙</p>
+</li>
+<li>
+<p>促使肾脏减少钙的排泄</p>
+</li>
+<li>
+<p>促使骨释放储存的钙</p>
+</li>
+</ul>
+<p>甲状旁腺激素可使肾脏排出更多的磷酸盐，并促使骨骼释放磷酸盐进入血液。这两种机制间的平衡，决定血中磷酸盐水平是正常或降低。与钙一样，磷酸盐是一种矿物质，体内的磷酸盐大部分储存在骨中，与钙结合以维持骨骼的结构和功能。（另见磷酸盐在人体内的作用概述）</p>
+<p>如果甲状旁腺释放过多的甲状旁腺激素，就会出现甲状旁腺功能亢进。甲状旁腺功能亢进患者的血钙太多，而血磷酸盐水平正常或偏低。</p>
+<h6 id="h20-h319">原发性甲状旁腺功能亢进</h6>
+<p>出现原发性甲状旁腺功能亢进时，异常引起甲状旁腺激素释放过多。大约 85% 患者的原发性甲状旁腺功能亢进是由一个甲状旁腺内的非癌性肿瘤（腺瘤）引起。其余
+15% 是腺体的单纯增生，产生过多的激素。极少数的甲状旁腺功能亢进是由甲状旁腺癌引起。</p>
+<p>原发性甲状旁腺功能亢进女性更常见。老年人和颈部接受过放射治疗的人发病的可能性更大。有时，它是多发性内分泌腺瘤综合征（一种罕见的遗传病）的一部分。</p>
+<p>原发性甲状旁腺功能亢进的治疗通常是手术摘除一个活几个甲状旁腺。手术的目的是摘除所有产生过多激素的甲状旁腺组织。大多数情况下手术都是成功的。</p>
+<h6 id="h20-h320">继发性甲状旁腺功能亢进症</h6>
+<p>出现继发性甲状旁腺功能亢进时，血钙水平大幅下降，甲状旁腺激素释放过多，就像慢性肾病和维生素 D 缺乏症中发生的那样。</p>
+<p>治疗取决于病因。</p>
+<h6 id="h20-h321">三发性甲状旁腺功能亢进</h6>
+<p>出现三发性甲状旁腺功能亢进时，无论血钙含量如何，都会释放过多甲状旁腺激素。三发性甲状旁腺功能亢进通常见于长期患有继发性甲状旁腺功能亢进的人。</p>
+<p>治疗取决于病因。</p>
+<h6 id="h20-h322">家族性低尿钙性高钙血症</h6>
+<p>家族性低尿钙性高钙血症综合征是一种遗传性疾病，病因是甲状旁腺低估了血钙含量，从而作出错误应答，分泌了过多的甲状旁腺激素。甲状旁腺手术对这种病无效，通常无需其他治疗。</p>
+<h5 id="h20-h323">高钙血症的症状</h5>
+<p>高钙血症一般很少引起症状。高钙血症的最初症状通常是便秘、恶心、呕吐、腹痛和食欲不振。人们可能排出大量尿液而造成失水和增加渴感。</p>
+<p>长期或重度高钙血症经常会导致形成含钙肾结石。罕见情况下，发展为肾衰竭，但治疗后可缓解。但如果过多钙积存在肾脏，则会引起不可逆的损伤。</p>
+<p>极严重的高钙血症可引起脑功能障碍，出现精神错乱、情感障碍、谵妄、幻觉和昏迷。可能出现肌无力、异常心律，最后导致死亡。</p>
+<h5 id="h20-h324">高钙血症的诊断</h5>
+<ul>
+<li>测定血钙水平</li>
+</ul>
+<p>高钙血症的诊断依赖于血液的常规检查。</p>
+<p>一旦发现高钙血症，则可能需要额外做检查明确病因。可能会做额外的血液检查和尿液检查。也可能需做胸部 X
+线检查，以寻找癌症或可引起高钙血症的肺部疾病。当医生寻找遗传病因时，可能会进行基因检测。</p>
+<h5 id="h20-h325">高钙血症的治疗</h5>
+<ul>
+<li>补液并给予增加钙排泄的药物</li>
+</ul>
+<p>如果高钙血症不严重，则通常纠正病因即可。如果患者有轻度高钙血症或患有导致高血钙的疾病，并且其肾功能正常，通常建议他们多喝水。补液可刺激肾脏排钙，并有助于预防脱水。</p>
+<p>医生可能建议患者摄入含磷酸盐的矿物质补充剂，磷酸盐通过在肠道中结合钙来帮助防止钙的吸收。</p>
+<p>如果血钙水平非常高或出现脑功能障碍和肌无力的症状，那么只要肾功能正常，就可静脉给予液体和利尿剂。透析是一种高效、安全、可靠的治疗手段，但通常仅用于发生重度高钙血症而又不能采用其他方法治疗的患者。</p>
+<p>一些药物（包括双磷酸盐、降钙素、类固醇 [有时称为糖皮质激素或皮质类固醇]）可用于治疗高钙血症。这些药物主要作用是减缓钙从骨中释放。</p>
+<p>由癌症引起的高钙血症尤其难以治疗。一种名为地舒单抗的药物有时会有帮助。癌症引起的高钙血症治疗最为困难，如果癌症不能得到控制，血钙过高治疗再好也可能复发。</p>
+<h4 id="h20-h326">低钙血症（血钙过低）</h4>
+<p>血钙过低是指血液中钙离子水平太少。</p>
+<ul>
+<li>
+<p>甲状旁腺问题、饮食、肾病或某些药物均可引起血钙水平低。</p>
+</li>
+<li>
+<p>血钙过低加重是，人们可出现意识障碍、抑郁、健忘、手指和足趾刺麻感以及僵硬，肌肉酸痛。</p>
+</li>
+<li>
+<p>通过由血常规检查所发现。</p>
+</li>
+<li>
+<p>可使用钙和维生素 D 补充剂来治疗低钙血症。</p>
+</li>
+</ul>
+<p>（另见电解质概述和钙在人体内的作用概述。）</p>
+<p>钙是人体内的一种电解质，电解质是在溶于血液等体液时带电荷的矿物质（但体内大部分钙不带电）。虽然人体大部分的钙储存在骨内，但仍有一些在血液中循环。</p>
+<p>约 40%
+的血钙附着（结合）在血液中的蛋白上，主要是白蛋白。与蛋白结合的钙是细胞的钙储备源，但在体内无活性功能。只有未结合的钙才会影响机体功能。因此，仅在未结合的钙水平低时，低钙血症才会引起问题。</p>
+<p>未结合的钙带电荷（离子），因此也称为离子钙。</p>
+<h5 id="h20-h327">低钙血症的病因</h5>
+<p>当太多的钙通过尿液流失，或者没有很多钙从骨骼释放到血液中时，通常会导致低钙血症。低钙血症的病因如下：</p>
+<ul>
+<li>
+<p>甲状旁腺激素水平低（甲状旁腺功能减退症），会在甲状腺手术期间损伤了甲状旁腺时出现</p>
+</li>
+<li>
+<p>对正常水平的甲状旁腺激素缺少反应（假性甲状旁腺功能低下）</p>
+</li>
+<li>
+<p>出生时无甲状旁腺（如迪乔治综合征）</p>
+</li>
+<li>
+<p>血镁水平低（低镁血症），导致甲状旁腺激素的活性下降</p>
+</li>
+<li>
+<p>维生素D缺乏（由于摄入不足或日光照射不足）</p>
+</li>
+<li>
+<p>肾功能障碍，导致更多的钙从尿中排出，并使肾脏激活维生素 D 的能力下降</p>
+</li>
+<li>
+<p>钙摄入不足</p>
+</li>
+<li>
+<p>减少钙吸收的疾病</p>
+</li>
+<li>
+<p>胰腺炎</p>
+</li>
+<li>
+<p>某些药物，包括利福平（一种抗生素）、抗癫痫药（如苯妥英和苯巴比妥）、双膦酸盐（如阿伦磷酸钠、伊班膦酸盐、利塞膦酸盐和唑来膦酸）、降钙素、氯喹、类固醇（有时称为糖皮质激素或皮质类固醇）</p>
+</li>
+</ul>
+<h5 id="h20-h328">低钙血症的症状</h5>
+<p>血钙水平适度低不会引起任何症状。</p>
+<p>如果血钙水平长时间偏低，患者可能出现皮肤干燥有鳞屑、指甲变脆和毛发粗糙。背部和腿肌肉痉挛很常见。随着时间的推移，低钙血症可影响大脑并引起神经或精神症状，如意识模糊、记忆丧失、谵妄、抑郁症和幻觉。如果血钙水平恢复正常，这些症状就会消失。</p>
+<p>血钙水平极低可引起麻刺感（经常出现在唇、舌、手指和足部）、肌肉酸痛、咽喉肌肉痉挛（导致呼吸困难）、肌肉僵硬和痉挛（手足抽搐）、癫痫发作和异常心律。</p>
+<h5 id="h20-h329">低钙血症的诊断</h5>
+<ul>
+<li>测定血钙水平</li>
+</ul>
+<p>在症状出现前，通过血常规可发现血钙过低。医生会测定血钙总水平（包括与白蛋白结合的钙）和白蛋白水平，以判定未结合的钙水平是否较低。</p>
+<p>血液检查也用来评估肾功能、测定镁离子、磷、甲状旁腺激素和维生素 D 水平。血中其他物质水平有助于鉴别原因。</p>
+<h5 id="h20-h330">低钙血症的治疗</h5>
+<ul>
+<li>
+<p>钙补充剂</p>
+</li>
+<li>
+<p>有时服用维生素 D</p>
+</li>
+</ul>
+<p>通常口服补钙治疗低钙血症。如果已查明病因，则治疗导致低钙血症的疾病或改变用药可能会使血钙水平恢复正常。</p>
+<p>一旦出现症状，采用静脉补钙。服用维生素 D 补充剂有助于增加消化道对钙的吸收。</p>
+<p>有时，给予甲状旁腺功能减退的患者一种合成的甲状旁腺激素。</p>
+<h4 id="h20-h331">镁在人体内的作用概述</h4>
+<p>镁是人体内的一种电解质，电解质是在溶于血液等体液时带电荷的矿物质，但体内大部分镁不带电，并与蛋白结合或储存在骨内。</p>
+<p>人体约一半的镁存在于骨骼内。血液中的镁含量非常少。镁是形成骨骼和牙齿、神经和肌肉正常功能所必需的。体内许多酶都要依靠镁来维持正常功能。镁还与钙代谢和钾代谢相关。为维持血镁的正常水平，成人每天需要摄入
+310 至 420 毫克的镁。</p>
+<p>血镁水平在很大程度上取决于身体如何从食物中获得镁，以及如何通过尿液和粪便排泄镁，另外，还在更小的程度上取决于体内镁的总储量。血镁水平可能变得：</p>
+<ul>
+<li>
+<p>太高（高镁血症）</p>
+</li>
+<li>
+<p>太低（低镁血症）</p>
+</li>
+</ul>
+<h5 id="h20-h332">了解更多信息</h5>
+<p>以下是可为您提供有用信息的英文资料。本手册对该资源中的内容不承担任何责任。</p>
+<ol>
+<li>美国国家卫生研究院膳食补充剂办公室：面向镁消费者的情况说明书</li>
+</ol>
+<h4 id="h20-h333">高镁血症（血镁水平升高）</h4>
+<p>在高镁血症时，血液中的镁水平过高。</p>
+<p>（另见电解质概述和镁在人体内的作用概述。）</p>
+<p>镁是人体内的一种电解质，电解质是在溶于血液等体液时带电荷的矿物质，但体内大部分镁不带电，并与蛋白结合或储存在骨内。体内大部分的镁在骨内。在血液中循环的镁非常少。</p>
+<p>高镁血症是罕见的。通常只在给予肾衰竭患者镁 (Epsom) 盐或含镁药物（如某些抗酸剂或泻药）时才会发生。</p>
+<h5 id="h20-h334">低镁血症的症状</h5>
+<p>高镁血症可能引起：</p>
+<ul>
+<li>
+<p>肌无力</p>
+</li>
+<li>
+<p>低血压</p>
+</li>
+<li>
+<p>呼吸功能损害</p>
+</li>
+</ul>
+<p>当高镁血症很严重时，可发生心跳骤停。</p>
+<h5 id="h20-h335">低镁血症的诊断</h5>
+<ul>
+<li>测定血镁水平</li>
+</ul>
+<p>诊断依赖于血液检查提示血镁水平增高。</p>
+<h5 id="h20-h336">高镁血症的治疗</h5>
+<ul>
+<li>
+<p>葡萄糖酸钙</p>
+</li>
+<li>
+<p>利尿剂</p>
+</li>
+</ul>
+<p>重度高镁血症患者需接受葡萄糖酸钙静脉内给药，以阻断镁水平升高的毒性作用。</p>
+<p>给予利尿剂（促使肾脏排出多余体液的药物），尤其是静脉给药时，会增加肾脏对镁的排泄。但如果肾功能不正常或高镁血症是严重的，则通常需要透析。</p>
+<h4 id="h20-h337">低镁血症（血镁水平低）</h4>
+<p>在血镁过低中，血液中镁水平过低。</p>
+<p>（另见电解质概述和镁在人体内的作用概述。）</p>
+<p>镁是人体内的一种电解质，电解质是在溶于血液等体液时带电荷的矿物质，但体内大部分镁不带电，并与蛋白结合或储存在骨内。虽然血液中的镁含量非常少，但这部分镁对神经和肌肉维持正常功能以及骨骼和牙齿的发育仍然是必要的。对于健康成人，每日推荐的镁摄入量为
+310 至 420 毫克。</p>
+<h5 id="h20-h338">低镁血症的病因</h5>
+<p>通常，血镁水平低是因为摄入不足（最常见的原因是饥饿）或肠道不能正常吸收营养素（称为吸收不良）。但有时会出现低镁血症，因为肾脏或肠道排泄过多的镁。</p>
+<p>低镁血症还可能是下列原因引起的：</p>
+<ul>
+<li>
+<p>摄入过量酒精（常見），它导致减少食物食用量并增加镁的排出</p>
+</li>
+<li>
+<p>迁延性腹泻（常见），导致镁排泄增加</p>
+</li>
+<li>
+<p>醛固酮、加压素（抗利尿激素）或甲状腺激素水平高，导致镁排泄增加</p>
+</li>
+<li>
+<p>增加镁排泄的药物，包括利尿剂、抗真菌药物两性毒素 B 或化疗药顺铂</p>
+</li>
+<li>
+<p>长期使用质子泵抑制剂（某些减少胃酸的药物）</p>
+</li>
+<li>
+<p>母乳喂养增加了对镁的需求</p>
+</li>
+</ul>
+<h5 id="h20-h339">低镁血症的症状</h5>
+<p>低镁血症可能会引起恶心、呕吐、瞌睡、无力、性格改变、肌肉痉挛、震颤和食欲不振。重度低镁血症会导致癫痫发作，尤其是对儿童而言。</p>
+<h5 id="h20-h340">低镁血症的诊断</h5>
+<ul>
+<li>测定血镁水平</li>
+</ul>
+<p>通常通过血液检查来诊断镁含量过低。还可能存在低钙血症和低钾血症。</p>
+<p>为确定低镁血症的病因，可能需做其他检查。</p>
+<h5 id="h20-h341">低镁血症的治疗</h5>
+<ul>
+<li>镁</li>
+</ul>
+<p>当镁缺乏引起症状或持续发生时，应口服镁治疗。通常给予酒精使用障碍者镁。</p>
+<p>如果血镁过低引起症状，可以通过口服镁补充剂来治疗，如果十分严重，患者又不能口服时可以通过肌肉或静脉注射。</p>
+<p>治疗低镁血症时，医生还必须纠正其他电解质异常，如低钙血症和低钾血症。</p>
+<p>治疗可能导致低镁血症的基础疾病。</p>
+<h4 id="h20-h342">磷酸盐在人体内的作用概述</h4>
+<p>磷是在人体内起重要作用的一种元素。在人体内，磷几乎都与氧结合，从而形成磷酸盐的形式存在。磷酸盐是人体内的一种电解质，电解质是在溶于血液等体液时带电荷的矿物质，但体内大部分磷酸盐不带电。</p>
+<p>体内有85%的磷酸盐存在于骨骼里。其他的主要存在于细胞里，参与能量代谢。</p>
+<p>磷酸盐对于形成骨骼和牙齿很重要。同时，磷酸盐也用于组成一些重要物质，如细胞能量物质、细胞膜和DNA。</p>
+<p>机体从食物中获取磷酸盐。高磷酸盐食物包括牛奶、蛋黄、巧克力和软饮。为维持血液中的磷酸盐水平正常，成人每天需要摄入 700 毫克。</p>
+<p>磷酸盐通过尿液和（有时）粪便排出体外。粪便内的磷酸盐含量取决于食物中有多少磷酸盐未被吸收。</p>
+<p>血液中的磷酸盐水平可能：</p>
+<ul>
+<li>
+<p>太高（高磷酸盐血症）</p>
+</li>
+<li>
+<p>太低（低磷酸盐血症）</p>
+</li>
+</ul>
+<h5 id="h20-h343">了解更多信息</h5>
+<p>以下是可为您提供有用信息的英文资料。本手册对该资源中的内容不承担任何责任。</p>
+<ol>
+<li>美国国家卫生研究院膳食补充剂办公室：面向磷消费者的情况说明书</li>
+</ol>
+<h4 id="h20-h344">高磷血症（血磷酸盐过高）</h4>
+<p>血磷酸盐过高是指血中磷酸盐含量过多。</p>
+<p>（另见电解质概述和磷酸盐在人体内的作用概述。）</p>
+<p>磷酸盐是人体内的一种电解质，电解质是在溶于血液等体液时带电荷的矿物质，但体内大部分磷酸盐不带电。</p>
+<p>高磷酸盐血症比较罕见，仅发生在有重度肾功能障碍的人中。在这些人中，肾脏无法排泄足量的磷酸盐。肾病患者可用透析治疗，但对于去除磷酸盐和降低血磷酸盐过高效果不佳。</p>
+<p>其他少见的可引起血磷酸盐过高的原因有：</p>
+<ul>
+<li>
+<p>甲状旁腺激素水平低（甲状旁腺功能减退症）</p>
+</li>
+<li>
+<p>对正常水平的甲状旁腺激素缺少反应（假性甲状旁腺功能低下）</p>
+</li>
+<li>
+<p>糖尿病酮症酸中毒</p>
+</li>
+<li>
+<p>挤压伤</p>
+</li>
+<li>
+<p>肌肉组织破坏（横纹肌溶解）</p>
+</li>
+<li>
+<p>重度全身感染（脓毒症）</p>
+</li>
+<li>
+<p>口服大量磷酸盐或使用含大量磷酸盐的灌肠剂</p>
+</li>
+</ul>
+<h5 id="h20-h345">高磷酸盐血症的症状</h5>
+<p>大多数血磷酸盐过高患者没有症状。但对于重度肾功能障碍患者，钙与磷酸盐一起会导致血钙水平降低（一种称为低钙血症的疾病）。低钙不但会引起肌肉抽筋和痉挛，还会使甲状旁腺激素水平升高，导致骨骼脆弱和其他问题。</p>
+<p>钙和磷酸盐还会在身体组织（包括血管壁内）内形成晶体（钙化）。这会引起重度动脉硬化（动脉变硬），从而导致卒中、心脏病发作和血液循环不良。</p>
+<p>晶体也可能在皮肤内形成，导致严重瘙痒。</p>
+<h5 id="h20-h346">高磷酸盐血症的诊断</h5>
+<ul>
+<li>测定血液中的磷酸盐水平</li>
+</ul>
+<p>高磷酸盐血症的诊断基于提示磷酸盐水平高的血液检查结果。</p>
+<h5 id="h20-h347">高磷酸盐血症的治疗</h5>
+<ul>
+<li>
+<p>低磷酸盐饮食</p>
+</li>
+<li>
+<p>增加磷酸盐排泄的药物</p>
+</li>
+</ul>
+<p>在有肾功能障碍的患者中，高磷酸盐血症的治疗方法是减少磷酸盐的摄入以及消化道对磷酸盐的吸收。还应当避免食用含磷酸盐过高的食物。</p>
+<p>应按照医生的处方随餐服用与磷酸盐结合的药物，如司维拉姆、碳酸镧和钙化合物。这些药物使磷酸盐难以吸收，增加磷酸盐的排泄。司维拉姆和碳酸镧常用于透析患者，因为钙化合物可使钙磷结晶更容易在组织内形成。</p>
+<h4 id="h20-h348">低磷血症（血液中的磷酸盐过低）</h4>
+<p>血磷酸盐过低指血里的磷酸盐含量过低。</p>
+<p>（另见电解质概述和磷酸盐在人体内的作用概述。）</p>
+<p>磷酸盐是人体内的一种电解质，电解质是在溶于血液等体液时带电荷的矿物质，但体内大部分磷酸盐不带电。</p>
+<p>低磷酸盐血症可能是：</p>
+<ul>
+<li>
+<p>急性</p>
+</li>
+<li>
+<p>慢性</p>
+</li>
+</ul>
+<h5 id="h20-h349">急性低磷酸盐血症</h5>
+<p>出现急性低磷酸盐血症时，血液中的磷酸盐水平会突然降到危险程度。身体在从某些疾病中恢复过来的期间会消耗大量磷酸盐，因此急性低磷酸盐血症可能会发生在从以下病症中恢复的人中：</p>
+<ul>
+<li>
+<p>重度营养不良（包括饥饿）</p>
+</li>
+<li>
+<p>糖尿病酮症酸中毒</p>
+</li>
+<li>
+<p>严重酒精使用障碍</p>
+</li>
+<li>
+<p>严重烧伤</p>
+</li>
+</ul>
+<p>磷酸盐水平突然下降可能会引起异常心律，甚至死亡。</p>
+<h5 id="h20-h350">慢性低磷酸盐血症</h5>
+<p>出现慢性低磷酸盐血症时，血液中的磷酸盐水平会随着时间的推移而下降。发生慢性低磷酸盐血症通常是因为过多的磷酸盐被排出体外。原因包括：</p>
+<ul>
+<li>
+<p>甲状旁腺功能亢进</p>
+</li>
+<li>
+<p>久泻不止</p>
+</li>
+<li>
+<p>长期使用利尿剂</p>
+</li>
+<li>
+<p>长期服用大量含铝的抗酸剂</p>
+</li>
+<li>
+<p>使用大量茶碱（治疗哮喘）</p>
+</li>
+</ul>
+<h5 id="h20-h351">低磷酸盐血症的症状</h5>
+<p>只有血液中的磷酸盐水平非常低时，才会出现低磷酸盐血症的症状。可能出现肌力减弱，甚至木僵、昏迷和死亡。</p>
+<p>长期的低水平血磷酸盐会使骨骼变脆弱，引起骨痛和骨折。患者会感到虚弱和食欲降低。</p>
+<h5 id="h20-h352">低磷酸盐血症的诊断</h5>
+<ul>
+<li>测定血液中的磷酸盐水平</li>
+</ul>
+<p>如果血液检查结果显示血液中的磷酸盐水平低，则可诊断为低磷酸盐血症。如果原因不明，医生可以做其他的检验来查找原因。</p>
+<h5 id="h20-h353">低磷酸盐血症的治疗</h5>
+<ul>
+<li>增加磷酸盐的摄入</li>
+</ul>
+<p>停用可降低磷酸盐水平的药物。</p>
+<p>轻度且无症状的血磷酸盐过低可应用含有大量磷酸盐的低脂或脱脂牛奶缓解此病。患者也可以口服磷酸盐，但通常会引起腹泻。</p>
+<p>如果低磷酸盐血症非常严重或患者无法口服磷酸盐，则可静脉给予磷酸盐。</p></div>
+<div class="pager"><a href="section_19.html"><span class="dir">上一节</span>肺及气道疾病</a><a href="section_21.html" style="text-align:right"><span class="dir">下一节</span>脑、脊髓及神经障碍</a></div>
+</div>
+<button class="totop" id="totop" onclick="scrollTo(0,0)" title="回到顶部">↑</button>
+<script>
+(function(){
+  // 跨页锚点：直接定位，不要从顶部缓慢滑下来
+  if(location.hash){
+    var hit=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(hit){
+      var sb=document.documentElement.style.scrollBehavior;
+      document.documentElement.style.scrollBehavior='auto';
+      hit.scrollIntoView();
+      setTimeout(function(){document.documentElement.style.scrollBehavior=sb||'';},0);
+    }
+  }
+  var bar=document.getElementById('bar'),totop=document.getElementById('totop');
+  function onScroll(){
+    var h=document.documentElement;
+    var top=h.scrollTop||document.body.scrollTop;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(top/max*100):0)+'%';
+    totop.classList.toggle('show',top>600);
+    spy();
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // 字号
+  function setFs(d){
+    var cur=parseFloat(getComputedStyle(document.body).fontSize);
+    var n=Math.min(22,Math.max(14,cur+d*0.5));
+    document.body.style.fontSize=n+'px';
+    localStorage.setItem('docfs',n);
+  }
+  window.setFs=setFs;
+  var saved=localStorage.getItem('docfs');
+  if(saved) document.body.style.fontSize=saved+'px';
+
+  // 页码
+  var pgOn=localStorage.getItem('showpg')==='1';
+  function applyPg(){
+    document.body.classList.toggle('hide-pg',!pgOn);
+    document.getElementById('pgBtn').classList.toggle('on',pgOn);
+  }
+  window.togglePg=function(){pgOn=!pgOn;localStorage.setItem('showpg',pgOn?'1':'0');applyPg();};
+  applyPg();
+
+  // 目录筛选
+  var f=document.getElementById('olFilter');
+  f.addEventListener('input',function(){
+    var v=f.value.trim();
+    document.querySelectorAll('#outline details').forEach(function(d){
+      d.classList.toggle('hidden', v && d.textContent.indexOf(v)<0);
+      if(v) d.open=true;
+    });
+    document.querySelectorAll('#outline .leaf').forEach(function(a){
+      a.classList.toggle('hidden', v && a.textContent.indexOf(v)<0);
+    });
+  });
+
+  // 滚动高亮
+  var links={},ids=[];
+  document.querySelectorAll('#outline a[href^="#"]').forEach(function(a){
+    var id=a.getAttribute('href').slice(1); links[id]=a; ids.push(id);
+  });
+  var current=null;
+  function spy(){
+    var best=null;
+    for(var i=0;i<ids.length;i++){
+      var el=document.getElementById(ids[i]);
+      if(!el) continue;
+      if(el.getBoundingClientRect().top<120) best=ids[i]; else break;
+    }
+    if(best===current) return; current=best;
+    document.querySelectorAll('#outline a.active').forEach(function(a){a.classList.remove('active');});
+    if(best&&links[best]){
+      links[best].classList.add('active');
+      var d=links[best].closest('details'); if(d&&!d.open) d.open=true;
+    }
+  }
+
+  // 移动端点目录后关闭
+  document.querySelectorAll('#outline a').forEach(function(a){
+    a.addEventListener('click',function(){document.body.classList.remove('nav-open');});
+  });
+})();
+</script>
+</body></html>

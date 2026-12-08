@@ -1,0 +1,3427 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>默沙东诊疗手册 · 家庭版 · 老年人健康</title><style>
+:root{
+  --bg:#f5f6f8; --paper:#ffffff; --ink:#1b1f24; --ink2:#454c54; --muted:#8b929b;
+  --line:#e9ebef; --accent:#0b6b62; --accent-soft:#e9f4f1; --warn:#b42318; --warn-soft:#fff5f4;
+  --shadow:0 1px 2px rgba(16,24,40,.04), 0 10px 30px rgba(16,24,40,.05);
+  --fs:17px; --lh:1.9; --sw:304px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:var(--fs);line-height:var(--lh);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* 顶栏 */
+.topbar{position:fixed;inset:0 0 auto 0;height:56px;z-index:60;display:flex;align-items:center;gap:12px;
+  padding:0 18px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tb-back{font-size:13.5px;color:var(--ink2);white-space:nowrap;padding:6px 10px;border-radius:8px}
+.tb-back:hover{background:#f0f2f5;text-decoration:none}
+.tb-title{font-size:14.5px;font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+.tb-tools{display:flex;align-items:center;gap:4px}
+.tb-btn{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;height:30px;min-width:30px;
+  padding:0 8px;font-size:13px;cursor:pointer;line-height:1}
+.tb-btn:hover{background:#f4f6f8;border-color:#dfe3e8}
+.tb-btn.on{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:transparent}
+.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .1s linear}
+
+/* 侧栏 */
+.sidebar{position:fixed;top:56px;left:0;bottom:0;width:var(--sw);padding:16px 12px 48px;overflow-y:auto;
+  border-right:1px solid var(--line);background:var(--bg);z-index:40}
+.sidebar::-webkit-scrollbar{width:8px}
+.sidebar::-webkit-scrollbar-thumb{background:#d8dce1;border-radius:8px}
+.ol-head{font-size:12px;letter-spacing:.12em;color:var(--muted);margin:4px 0 8px 10px}
+.ol-filter{width:100%;padding:8px 11px;border:1px solid var(--line);border-radius:9px;margin-bottom:12px;
+  font-size:13px;background:#fff;color:var(--ink);outline:none}
+.ol-filter:focus{border-color:#bfe0d8;box-shadow:0 0 0 3px var(--accent-soft)}
+.outline{font-size:13.5px;line-height:1.55}
+.outline details{margin:0}
+.outline summary{list-style:none;cursor:pointer;padding:7px 10px;border-radius:8px;font-weight:600;color:#2b3238;
+  display:flex;gap:7px;align-items:flex-start}
+.outline summary::-webkit-details-marker{display:none}
+.outline summary:before{content:"▸";font-size:10px;color:#aab1b9;line-height:1.9;flex:none;display:inline-block;transition:transform .15s}
+.outline details[open]>summary:before{transform:rotate(90deg)}
+.outline summary:hover{background:#eceff2}
+.outline .leaf{display:block;padding:7px 10px;border-radius:8px;color:var(--ink2);font-weight:600}
+.outline .leaf:hover{background:#eceff2;text-decoration:none}
+.outline .sub{padding:2px 0 8px 0}
+.outline .sub a{display:block;padding:5px 10px 5px 22px;border-radius:8px;color:#3d444c;font-size:13px;
+  line-height:1.5;font-weight:600}
+.outline .sub a.lv4{padding-left:34px;font-size:12.5px;color:#6f777f;font-weight:400}
+.outline .sub a.lv4:hover{color:#2b3238}
+.outline .sub a.lv5,.outline .sub a.lv6{display:none}
+.outline .sub a:hover{background:#eceff2;text-decoration:none}
+.outline a.active{background:var(--accent-soft)!important;color:var(--accent)!important;font-weight:600}
+.outline .hidden{display:none}
+
+/* 正文 */
+.main{margin-left:var(--sw);padding:78px 32px 120px}
+.doc{width:100%;max-width:860px;margin:0 auto;word-wrap:break-word;overflow-wrap:break-word;background:var(--paper);border-radius:16px;padding:56px 64px 88px;box-shadow:var(--shadow)}
+.doc>:first-child{margin-top:0}
+.doc h1{font-size:31px;line-height:1.32;font-weight:700;letter-spacing:-.01em;margin:0 0 10px}
+.doc h2{font-size:23px;line-height:1.45;font-weight:700;margin:2.4em 0 .7em;padding-bottom:.45em;border-bottom:1px solid var(--line)}
+.doc h3{font-size:19.5px;line-height:1.5;font-weight:700;margin:2.1em 0 .5em;scroll-margin-top:72px}
+.doc h4{font-size:17.5px;line-height:1.55;font-weight:600;margin:1.8em 0 .4em;color:#20272e;scroll-margin-top:72px}
+.doc h5{font-size:16px;line-height:1.6;font-weight:600;margin:1.6em 0 .3em;color:#586470}
+.doc p.cap{font-size:15px;line-height:1.85;color:#59636d;margin:1.2em 0 .2em;font-weight:600}
+.doc p.cap+ p{margin-top:.2em}
+.doc h6{font-size:14px;line-height:1.6;font-weight:600;margin:1.4em 0 .2em;color:#7d8791}
+.doc h2:first-of-type{margin-top:1.4em}
+.doc [id]{scroll-margin-top:74px}
+.doc p:has(> a[id]:only-child){margin:0}
+.doc p{margin:0 0 1.05em}
+.doc ul,.doc ol{margin:0 0 1.15em;padding-left:1.45em}
+.doc li{margin:.28em 0}
+.doc li>p{margin:0 0 .3em}
+.doc strong{font-weight:600;color:#101418}
+.doc em{font-style:normal;color:#2a3138;background:#fbf7ea;padding:0 .1em;border-radius:2px}
+.doc blockquote{margin:1.4em 0;padding:14px 18px;background:#f7faf9;border-left:3px solid #9dd0c5;
+  border-radius:0 10px 10px 0;color:var(--ink2);font-size:15.5px;line-height:1.8}
+.doc blockquote p:last-child{margin-bottom:0}
+.doc h1+blockquote{margin:14px 0 30px;padding:14px 18px;background:#fafbfc;border:1px solid var(--line);
+  border-left:3px solid #e2e6ea;border-radius:10px;font-size:13px;line-height:2.05;color:var(--muted)}
+.doc code{background:#f1f3f5;padding:.12em .38em;border-radius:4px;font-size:.9em;font-family:ui-monospace,Consolas,monospace}
+.doc hr{border:none;border-top:1px solid var(--line);margin:2.2em 0}
+.doc img{max-width:100%;height:auto;border-radius:10px}
+.table-wrap{overflow-x:auto;margin:1.4em 0;border:1px solid var(--line);border-radius:10px;-webkit-overflow-scrolling:touch}
+.doc table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.7}
+.doc th,.doc td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.doc th{background:#f7f9fa;font-weight:600;white-space:nowrap}
+.doc tr:last-child td{border-bottom:none}
+
+/* 页码标记 */
+.pgmark{display:flex;align-items:center;gap:14px;margin:26px 0 18px;color:#c2c8cf;
+  font-size:11px;letter-spacing:.14em;user-select:none;font-variant-numeric:tabular-nums}
+.pgmark:before,.pgmark:after{content:"";flex:1;height:1px;background:var(--line)}
+body.hide-pg .pgmark{display:none}
+
+/* 前置页折叠 */
+.front{background:#fafbfc;border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin:18px 0 26px}
+.front summary{cursor:pointer;font-size:13.5px;color:var(--muted);list-style:none}
+.front summary::-webkit-details-marker{display:none}
+.front summary:before{content:"▸ "}
+.front[open] summary:before{content:"▾ "}
+.front .inner{margin-top:14px;font-size:14px;color:var(--muted);line-height:1.8}
+.front .inner h1,.front .inner h2,.front .inner h3{font-size:15px;margin:.8em 0 .3em;border:none;padding:0}
+.front .inner .pgmark{margin:12px 0 10px}
+
+/* 翻页 */
+.pager{max-width:860px;margin:22px auto 0;display:flex;gap:12px;justify-content:space-between}
+.pager a{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 18px;
+  font-size:14px;box-shadow:var(--shadow)}
+.pager a:hover{border-color:#bfe0d8;text-decoration:none}
+.pager .dir{display:block;font-size:12px;color:var(--muted);margin-bottom:2px}
+
+.totop{position:fixed;right:26px;bottom:26px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--ink2);font-size:17px;cursor:pointer;box-shadow:var(--shadow);z-index:50;display:none}
+.totop.show{display:block}
+
+/* 导航首页 */
+.nav{max-width:1080px;margin:0 auto;padding:52px 24px 96px}
+.hero{padding:8px 4px 26px}
+.hero .kicker{font-size:12.5px;letter-spacing:.16em;color:var(--accent);margin-bottom:10px}
+.hero h1{margin:0 0 10px;font-size:34px;line-height:1.3;letter-spacing:-.015em}
+.hero p{margin:0;color:var(--ink2);font-size:15.5px;max-width:640px}
+.searchbox{margin-top:22px;display:flex;gap:10px;max-width:720px}
+.searchbox input{flex:1;padding:15px 18px;border:1px solid var(--line);border-radius:12px;font-size:16px;
+  background:#fff;box-shadow:var(--shadow);outline:none;color:var(--ink)}
+.searchbox input:focus{border-color:#bfe0d8;box-shadow:0 0 0 4px var(--accent-soft)}
+.searchbox button{padding:15px 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer}
+.results{margin-top:14px;max-width:720px}
+.result{display:block;background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 15px;margin:7px 0;font-size:14.5px}
+.result:hover{border-color:#bfe0d8;text-decoration:none}
+.result .meta{color:var(--muted);font-size:12.5px;margin-left:8px}
+
+.danger{background:var(--warn-soft);border:1px solid #f6d5d2;border-radius:14px;padding:18px 22px;margin:8px 0 4px}
+.danger h3{color:var(--warn);margin:0 0 8px;font-size:15.5px}
+.danger ul{margin:0;padding-left:20px;font-size:14.5px;color:#5d3430;line-height:1.85}
+
+.sec{margin-top:44px}
+.sec h2{font-size:19px;margin:0 0 4px;font-weight:700}
+.sec .hint{font-size:13.5px;color:var(--muted);margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;color:var(--ink2);border:1px solid var(--line);border-radius:20px;padding:7px 15px;
+  font-size:13.5px;cursor:pointer}
+.chip:hover{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+.tile h3{margin:0 0 4px;font-size:15.5px;display:flex;align-items:center;gap:8px;font-weight:600}
+.tile h3 .ico{font-size:15px;opacity:.9}
+.tile p{margin:0;font-size:13px;color:var(--muted);line-height:1.65}
+.tile-link{display:block;position:relative;transition:border-color .15s,transform .15s}
+.tile-link:after{content:"→";position:absolute;right:16px;top:14px;color:#c8d0d4;font-size:15px}
+.tile-link:hover:after{color:var(--accent)}
+.tile-link:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px)}
+.tile-link h3{margin-bottom:6px}
+.crow{display:flex;gap:14px;padding:9px 2px;border-bottom:1px solid var(--line);font-size:14px;align-items:baseline}
+.crow:last-child{border-bottom:none}
+.cname{width:112px;flex:none;color:var(--ink);font-weight:600;font-size:13.5px}
+.clinks{display:flex;flex-wrap:wrap;gap:5px 7px}
+.clinks a{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;line-height:1.7;
+  background:#eff2f4;color:#5c656d;transition:background .12s,color .12s}
+.clinks a.l{background:#f6f1ea;color:#7b6a54}
+.clinks a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.catlist{background:#fff;border:1px solid var(--line);border-radius:13px;padding:6px 20px;box-shadow:var(--shadow)}
+.tile .links{display:flex;flex-wrap:wrap;gap:6px 12px}
+.tile .links a{font-size:13px;color:var(--ink2)}
+.tile .links a:hover{color:var(--accent)}
+
+/* 首页核心关注九宫格 */
+.coregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.core{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 16px 14px;
+  position:relative;transition:border-color .15s,transform .15s,box-shadow .15s}
+.core:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px);
+  box-shadow:0 6px 18px rgba(16,24,40,.06)}
+.core .n{display:block;font-size:11px;letter-spacing:.12em;color:#b0b7bf;margin-bottom:7px;
+  font-variant-numeric:tabular-nums}
+.core b{display:block;font-size:15.5px;font-weight:600;color:var(--ink)}
+.core em{display:block;font-style:normal;font-size:13px;color:var(--muted);line-height:1.6;margin-top:4px}
+.core:after{content:"→";position:absolute;right:14px;top:14px;color:#d2d8dd;font-size:13px}
+.core:hover:after{color:var(--accent)}
+.tailnote{margin:14px 0 0;font-size:13px;color:var(--muted);line-height:1.7}
+.tailnote a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+@media (max-width:760px){
+  .coregrid{grid-template-columns:repeat(2,1fr)}
+  .core{padding:13px 14px}
+}
+@media (max-width:470px){
+  .coregrid{grid-template-columns:1fr}
+}
+.bookrow{display:flex;align-items:flex-start;gap:16px;background:#fff;border:1px solid var(--line);
+  border-radius:13px;padding:18px 20px;margin-bottom:10px;box-shadow:var(--shadow)}
+.bookrow .num{font-size:12px;color:var(--muted);letter-spacing:.1em;padding-top:3px;width:26px;flex:none}
+.bookrow h3{margin:0 0 4px;font-size:16px}
+.bookrow p{margin:0 0 8px;font-size:13.5px;color:var(--muted);line-height:1.65}
+.bookrow .tag{color:#9aa2ab!important;font-size:12.5px!important;margin-top:6px!important}
+.bookrow .open{font-size:13.5px;white-space:nowrap;padding-top:2px}
+.steps{counter-reset:s}
+.steps li{margin:.5em 0;font-size:14.5px;color:var(--ink2)}
+.foot{margin-top:52px;font-size:12.5px;color:var(--muted);line-height:1.9;border-top:1px solid var(--line);padding-top:20px}
+.notice{font-size:13px;color:var(--muted);margin-top:8px}
+
+.menu-btn{display:none}
+@media (max-width:1000px){
+  :root{--sw:0px}
+  .sidebar{transform:translateX(-100%);transition:transform .22s ease;width:290px;background:#fff}
+  body.nav-open .sidebar{transform:none;box-shadow:0 10px 40px rgba(0,0,0,.14)}
+  .main{margin-left:0;padding:74px 14px 100px}
+  .doc{padding:30px 22px 56px;border-radius:12px}
+  .doc h1{font-size:25px}.doc h2{font-size:20px}.doc h3{font-size:18px}.doc h4{font-size:16.5px}
+  .tb-title{display:none}
+  .menu-btn{display:inline-block}
+  .nav{padding:34px 16px 80px}
+  .hero h1{font-size:26px}
+  .searchbox{flex-direction:column}
+  .bookrow{flex-direction:column;gap:10px}
+}
+@media print{
+  .topbar,.sidebar,.pager,.totop,.front{display:none}
+  .main{margin:0;padding:0}
+  .doc{box-shadow:none;padding:0;max-width:none}
+  .pgmark{color:#999}
+}
+</style></head><body class="hide-pg">
+<div class="topbar">
+  <button class="tb-btn menu-btn" onclick="document.body.classList.toggle('nav-open')" title="目录">☰</button>
+  <a class="tb-back" href="../index.html">← 首页</a>
+  <div class="tb-title">默沙东诊疗手册 · 家庭版 · 老年人健康</div>
+  <div class="tb-tools">
+    <button class="tb-btn" onclick="setFs(-1)" title="缩小字号">A－</button>
+    <button class="tb-btn" onclick="setFs(1)" title="放大字号">A＋</button>
+    <button class="tb-btn" id="pgBtn" onclick="togglePg()" title="显示/隐藏原书页码">页码</button>
+  </div>
+  <div class="progress"><i id="bar"></i></div>
+</div>
+<aside class="sidebar" id="sidebar">
+  <div class="ol-head">本页目录</div>
+  <input id="olFilter" class="ol-filter" placeholder="筛选标题…">
+  <nav class="outline" id="outline"><details open><summary>老年人健康</summary><div class="sub"><a class="lv3" href="#h16-h2">老龄化</a><a class="lv4" href="#h16-h3">老龄化概述</a><a class="lv4" href="#h16-h8">伴随衰老出现的身体变化</a><a class="lv4" href="#h16-h28">老年人的疾病</a><a class="lv4" href="#h16-h29">对老年人健康的间接影响</a><a class="lv4" href="#h16-h34">加速老化的疾病</a><a class="lv3" href="#h16-h40">衰老和药物</a><a class="lv4" href="#h16-h41">衰老和药物</a><a class="lv3" href="#h16-h49">衰老与生活质量</a><a class="lv4" href="#h16-h50">老年人的生活质量</a><a class="lv4" href="#h16-h53">老年人的治疗目标</a><a class="lv3" href="#h16-h54">虐待老人</a><a class="lv4" href="#h16-h55">虐待老人概述</a><a class="lv4" href="#h16-h60">预防和应对虐待老人</a><a class="lv3" href="#h16-h63">老年人跌倒</a><a class="lv4" href="#h16-h64">老年人跌倒</a><a class="lv3" href="#h16-h71">老年人的步态障碍</a><a class="lv4" href="#h16-h72">老年人的步态障碍</a><a class="lv3" href="#h16-h82">老年司机</a><a class="lv4" href="#h16-h83">老年司机</a><a class="lv3" href="#h16-h98">为老年人提供护理</a><a class="lv4" href="#h16-h99">老年人的连续医疗</a><a class="lv4" href="#h16-h128">提供老年人看护的场所</a><a class="lv4" href="#h16-h138">居家老年人看护</a><a class="lv4" href="#h16-h143">社区成人日间服务</a><a class="lv4" href="#h16-h145">临时护理</a><a class="lv4" href="#h16-h147">老年社区</a><a class="lv4" href="#h16-h149">生活辅助社区</a><a class="lv4" href="#h16-h151">托老机构</a><a class="lv4" href="#h16-h153">关怀社区</a><a class="lv4" href="#h16-h156">护理院</a><a class="lv3" href="#h16-h163">影响老年人的社会问题</a><a class="lv4" href="#h16-h164">影响老年人的社会问题介绍</a><a class="lv4" href="#h16-h165">老年人的家庭看护</a><a class="lv4" href="#h16-h168">独自生活的老年人</a><a class="lv4" href="#h16-h171">老年人自我忽略</a><a class="lv4" href="#h16-h172">老年人的候选生活安排</a><a class="lv4" href="#h16-h175">生活变化对老年人的影响</a><a class="lv4" href="#h16-h180">亲密关系和老年人</a><a class="lv4" href="#h16-h181">老年人的宗教修习和精神修习</a></div></details></nav>
+</aside>
+<div class="main">
+
+<div class="doc" id="doc"><h2 id="h16-h1">老年人健康</h2>
+<h3 id="h16-h2">老龄化</h3>
+<p>疾病</p>
+<h4 id="h16-h3">老龄化概述</h4>
+<p>老龄化是一个持续、渐进的自然改变过程，从成年后不久即开始。从中年开始，许多身体功能开始下降。</p>
+<p>人并不是在某个具体年龄突然“变老”。传统认为，从 65 岁开始，人们开始步入老年。这是有一定的历史原因，并非基于生物学。很多年前，65
+岁被选为德国的退休年龄，德国是第一个建立退休计划的国家。1965 年，美国将 65
+岁指定为享受医疗保险的合格年龄。在经济发达的社会中，这个年龄接近大多数人的实际退休年龄。</p>
+<p>有几种方法可以判断开始变为老年人的时间：</p>
+<ul>
+<li>
+<p><strong>时间年龄</strong> 只根据时间的流逝来计算年龄。它是一个人的岁数。时间年龄对于评价健康意义有限。尽管如此，随着年龄的增长，发生健康问题的可能性也在增加；健康问题才是老年人各种功能丧失的主要原因，正常衰老并不是。由于时间年龄有助于预测许多健康问题，它多被用于法律和经济方面的某些界定。</p>
+</li>
+<li>
+<p><strong>生理年龄</strong> 指随着人们年龄的增长身体所发生的变化。由于这些变化对一些人的影响比另一些人更快，有些人 65 岁时在生理上就衰老了，但另一些人则延迟十多年或更晚一些。但是，在相似时间年龄的人群中，大多数可观察到的年龄差异在更大程度上是由生活方式、习惯和疾病的微妙影响导致的，而不是实际年龄的差异。</p>
+</li>
+<li>
+<p><strong>心理年龄</strong> 基于人们的行为和感受来评估。举例来说，如果一个 80 岁的人仍在工作，对未来充满预期并制定计划，同时积极参加许多活动，那我们可以说这个人的心理年龄非常年轻。</p>
+</li>
+</ul>
+<p>Medical Myths: Aging</p>
+<p>视频</p>
+<p>大多数健康和生活活跃的人直到 70、75 岁，甚至 80
+岁才需要寻求老年病学专家（一种专门治疗老年人的医生）的专业服务。然而，有些人由于自身疾病，需要在较早的时间年龄去看老年病学专家。</p>
+<h5 id="h16-h4">正常衰老</h5>
+<p>人们经常疑惑，自己的衰老是正常还是不正常。有些变化来自内部过程，即衰老本身引起的。因此，这些变化虽然不受欢迎，但却视为正常，有时称“单纯衰老”。每个中老年人都会发生这些变化，因此单纯衰老的定义存在普遍性。这些变化是可以预见的，通常无法避免。例如，随着年龄增加，人眼中的晶状体会变厚、变硬，从而对近距离的物体（如阅读材料）失去对焦能力（一种称为老花眼的疾病）。这种变化几乎发生在每个老年人身上。因此，老花眼被认为是正常衰老现象。其他用来描述这些改变的术语是“寻常衰老”和“衰老”。</p>
+<p>正常衰老的准确原因尚不清楚。伴随正常衰老发生的变化使人们患某些疾病的概率增加。但是，人们可以采取措施抵制这些变化。比如老年人常发生牙齿脱落。但是规律而科学的牙齿保健可以改善这一过程，如长期看牙医、少吃甜食、规律用牙线或牙刷清理口腔。所以，牙齿脱落虽然在衰老过程中很常见，但仍然是有可能避免的。</p>
+<p>另外，衰老引发的功能衰退有时候和疾病引发的功能衰退很相似。比如，随着年龄的增长，脑功能的小衰退是人人都会发生的，通常被认为是正常衰老。这种衰退包括学习新事物（例如语言）的困难增加、注意力时间跨度缩短和加速遗忘。相比之下，痴呆所出现的衰退则严重的多。比如前者会忘了把东西放在哪，或想不起细节，而后者则可能将全部事件都遗忘了。痴呆症患者生活自理也有困难（例如驾驶、烹饪、算账），而且不能理解周围的环境，包括不知道日期和自己在哪。所以，痴呆症被认为是一种疾病，尽管在普通人的生命后期常常会出现。某种特殊类型的痴呆症，比如阿尔茨海默病和正常衰老在其他方面也有区别。例如，某些类型的痴呆症患者的脑组织（通过尸解获得）看上去和普通老年人是不同的。所以正常衰老和痴呆症的区别往往是显而易见的。</p>
+<p>有时候衰老造成的功能衰退和疾病造成的功能衰退并不容易区别。比如，随着年龄增长，进食碳水化合物后血糖增长的幅度比年轻时大，这种变化被认为是衰老所致。这种增长被视为正常衰老。但是，如果升高超过一定范围就能诊断为糖尿病。这里，区别仅仅是程度上的。</p>
+<p>您知道吗……</p>
+<ul>
+<li>在过去一个世纪中，平均预期寿命大幅增加，但也可能逆转，如 COVID-19 大流行期间大幅度下降所示。</li>
+</ul>
+<h5 id="h16-h5">健康（成功）变老</h5>
+<p>健康变老指延缓或降低衰老过程中某些不良的影响。健康变老的目标是维持生理和心理的健康，避免疾病，保持积极和独立。对于大多数人来说，随着年龄的增长要保持健康是有难度的，需要作出很多努力。养成一定的健康习惯可以有所帮助，例如</p>
+<ul>
+<li>
+<p>遵循营养饮食</p>
+</li>
+<li>
+<p>避免吸烟和过量饮酒</p>
+</li>
+<li>
+<p>规律运动</p>
+</li>
+<li>
+<p>保持头脑活跃</p>
+</li>
+</ul>
+<p>越快养成这些习惯越好。但是，只要开始就不会太晚。这样，人们就能在某种程度上控制衰老带来的变化。</p>
+<p>有证据表明，在美国，健康衰老的比例正在增加：</p>
+<ul>
+<li>
+<p>75 到 84 岁之间报告损伤的老年人比例在减少</p>
+</li>
+<li>
+<p>某些虚弱性疾病在 65 岁以上老年人中的比例在减少。</p>
+</li>
+<li>
+<p>老年人的人数增加——年龄在 85 岁及以上的人，包括已经达到 100 的老年人（百岁老人）</p>
+</li>
+</ul>
+<p>衰老研究</p>
+<p><strong>老年学</strong>
+是研究衰老过程的科学，包括生理、心理及社会等多方面的改变。根据这些信息制定的相关措施和计划有助于提高老年人群的生活质量。有些老年医学专家同时拥有医学学位，所以他们同时也是<strong>老年病学专家</strong>
+。<strong>老年医学</strong>
+是一个医学分支，是专门针对于老年人的学科，通常涉及多病同治。老年病学家对于衰老的研究，主要为了区分某些变化是衰老本身引起还是疾病引起的。虽然美国的老年人口正在快速增长，但自
+2000 年以来，每 10,000 名老年人中的老年科医生人数一直在稳步下降，预计在可预见的未来，预计需求将大大超过供应。</p>
+<h5 id="h16-h6">预期寿命</h5>
+<p>美国人的平均预期寿命在过去的一个世纪里显著提高。一个 1900 年出生的男孩，预期存活46年，女孩48年。在 2022 年，男性出生时的预期寿命约为 77
+岁，女性约为 80 岁。虽然这种增长很大程度归功于儿童死亡率的下降，但事实上，超过40岁的每个年龄阶段其预期寿命都显著增加。例如，65 岁的男性有望活到
+82 岁，而 65 岁的女性有望活到 85 岁。</p>
+<p>尽管人们的平均预期寿命增加了，但是寿命极值（人可以存活的最大年龄）自有记录以来变化却不大。即使拥有最好的基因组成和最健康的生活方式，活到 120
+岁的人仍然非常少。尽管 Jeanne Calment 女士目前仍是官方认可的有记录以来最长寿的人，享年 122 岁（1875 年至 1997
+年），尽管她的记录一直受到学术界的质疑。</p>
+<p>某些因素会影响预期寿命：</p>
+<ul>
+<li>
+<p><strong>遗传：</strong> 遗传因素会影响一个人是否会得某种疾病。比如，一个人携带某种基因致使出现高胆固醇水平的风险增加，他的寿命就有可能因此而缩短。反而，一个人携带了对抗心血管疾病和癌症的基因，就有可能获得较长的寿命。有很好的证据表明，非常长寿者（活到 100 岁或以上）存在家庭遗传。</p>
+</li>
+<li>
+<p><strong>生活方式：</strong> 不吸烟、避免非法药物滥用及酗酒、保持合理体重及饮食、锻炼以及接受推荐的疫苗接种和筛查检查，可以帮助人们维持良好身体功能并避免疾病。</p>
+</li>
+<li>
+<p><strong>环境毒素暴露：</strong> 即使对于基因组成最好的人而言，这种暴露也会缩短预期寿命。</p>
+</li>
+<li>
+<p><strong>医疗保健：</strong> 疾病预防以及患病后的积极治疗，尤其是当疾病可以被治愈时（比如感染性疾病和某些肿瘤），有助于提高预期寿命。</p>
+</li>
+</ul>
+<h5 id="h16-h7">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国退休人员协会 (AARP)</p>
+</li>
+<li>
+<p>美国老龄化研究联合会 (AFAR)</p>
+</li>
+<li>
+<p>福利检查</p>
+</li>
+<li>
+<p>老年人健康</p>
+</li>
+<li>
+<p>美国国家老龄化理事会和美国国家老龄化研究所</p>
+</li>
+<li>
+<p>社区生活管理和美国老龄协会</p>
+</li>
+</ol>
+<p>疾病</p>
+<h4 id="h16-h8">伴随衰老出现的身体变化</h4>
+<p>在衰老过程中，身体的每一个细胞和器官都在发生变化。这些变化导致了功能和外观的变化。</p>
+<p>（也请参阅衰老概述。)</p>
+<h5 id="h16-h9">细胞老化</h5>
+<p>随着细胞老化，身体功能下降。最终，组成身体功能正常部分的老化细胞死亡。</p>
+<p>老化细胞的死亡是由机制决定的。这个程序是由细胞的遗传基因决定的，并由某种触发机制来引发。这种程序性的死亡，被称之为<strong>细胞凋亡</strong>
+，类似于细胞的“自杀”。细胞老化就是触发凋亡的诱因。衰老细胞必须死亡为新细胞空出位置。其他触发凋亡的诱因包括细胞数量异常或细胞受损。</p>
+<p>有些衰老细胞死亡是由于它只能分裂有限的几次。这种限制是由基因决定的。当一个细胞不能再分裂，它们就越变越大，存在一定时间，最后凋亡。这种限制细胞分裂的机制在于一种叫做“端粒”的微小结构。在细胞分裂前期，端粒用来移动遗传物质，细胞每分裂一次，端粒就缩短一些。细胞每分裂一次，端粒就缩短一些。最后，端粒变得非常微小，细胞不能再继续分裂。当细胞停止分裂时，称为<strong>衰老</strong>
+。</p>
+<p>有时，细胞在受到损伤后直接死亡。有害物质可以损害细胞，例如辐射、阳光和化疗药物。某些正常活动的副产物也可能损害细胞。细胞产生能量时，会生成这些称为<strong>自由基</strong>
+的副产物。</p>
+<p>您知道吗……</p>
+<ul>
+<li>疾病比衰老更多带来功能缺失。</li>
+</ul>
+<h5 id="h16-h10">器官老化</h5>
+<p>器官功能状态取决于细胞的功能状态。老化细胞的功能衰退。而且，对某些器官而言，细胞死亡后不会有新细胞替代，因此细胞的数量会减小。睾丸、卵巢、肝脏及肾脏细胞数量随着衰老明显下降。当细胞数少到一定程度，器官功能就会受到影响。所以，绝大多数器官的功能都很随着身体老化而衰退。然而，不是所有器官都丢失大量细胞。大脑就是典型的例子。健康的老年人不会损失很多脑细胞。严重损失主要见于中风或患有某种可导致神经细胞进行性损失疾病（神经退行性疾病）（例如阿尔茨海默病或帕金森症）的患者中。</p>
+<p>衰老的最初征兆，常常出现在肌肉骨骼系统。眼和耳的功能也早在中年就开始出现变化。大多数内部功能也随着年龄增加出现下滑。人体大多数功能在30岁之前达到峰值，很快就出现逐渐而持续的下降。当然，大多数器官功能都还是非常“胜任”的，因为，器官功能的总容量从一开始就大于身体的需要，这叫做功能储备。举个例子，假如肝脏的一半受损，剩下的肝组织也完全可以维持正常的肝功能。所以，疾病会带来比正常衰老更多的功能丧失。</p>
+<p>即便如此，功能下降意味着老年人不能更从容地应对各种应激，包括重体力劳动、环境温度剧烈变化和疾病等。同时也使老年人更容易发生药物副作用反应。在应对压力时，一些器官比另一些更容易出现问题。这些器官包括心血管、泌尿器官（例如肾脏）和大脑。</p>
+<h5 id="h16-h11">骨骼和关节</h5>
+<p>（另请参阅衰老对骨骼肌肉系统的影响。）</p>
+<p>骨骼密度会下降。骨密度中度损失被称为骨质减少，而骨密度重度损失（包括骨密度丧失而发生骨折）称为骨质疏松症。在骨质疏松症患者中，骨骼变得脆弱，更容易骨折。对于女性，更年期后雌激素水平下降会加速骨密度的下降。在骨质形成、降解、重塑这一正常过程中，雌激素有助于防止过多的骨质降解。</p>
+<p>骨质变得疏松，一部分原因是由于其中钙（使骨质坚硬）含量减少。钙总量减少说明身体从饮食中吸收的钙减少。同时，维生素
+D（帮助身体提高钙的利用率）的水平也会轻度下降。某些骨骼比另一些地方更加脆弱。这些变化多出现在髋部的大腿骨（股骨），腕部的前臂骨（桡骨、尺骨）和脊柱骨（椎骨）。</p>
+<p>如果这些变化发生在脊椎骨上部，就会导致头部前倾，咽部受压。因此，吞咽会变得困难，窒息也更容易发生。随着年龄增长，椎骨密度下降，椎骨间的软组织（椎间盘）失去水分并变薄，导致脊柱缩短。因此，老年人会变矮。</p>
+<p>关节之间的软骨由于常年磨损和牵拉而变薄，关节面不如以前光滑，整个关节也更容易受伤。关节表面无法像过去那样滑动，关节更易受伤。终身使用关节或反复受伤导致的软骨损伤常常会导致骨关节炎，这是老年期极其常见的疾病。</p>
+<p>韧带（把关节连在一起）和肌腱（把肌肉附着在骨上）失去弹性，关节变得紧或僵硬。这些组织也变得脆弱。因此，大多数老人的灵活性下降。韧带和肌腱更容易撕裂，而且一旦发生，其愈合会很慢。所有这些变化都是由于构成这些韧带和肌腱的细胞的活性降低了。</p>
+<h5 id="h16-h12">肌肉和脂肪</h5>
+<p>肌肉组织（肌肉质量）和肌肉力量下降从30岁左右就开始了，并会持续一生。肌总量减少的部分原因是缺乏运动，同时生长激素及睾酮水平的下降也是原因（此二者可以促进肌肉发育）。肌肉失去快速收缩能力，因为快速收缩（快速抽搐）的肌纤维较慢速收缩（慢速抽搐）的肌纤维减少的更多。然而，衰老的影响会降低肌肉量和力量，而规律的运动可以预防这种情况。更加严重的肌肉损失（也称肌肉减少症，字面上的意思是肌肉减少）是由疾病或极端缺乏活动所导致的，而不只是衰老。</p>
+<p>绝大多数老年人都会保持足够的肌肉数量和力量来完成所有必要的生理功能。许多老年人仍然是运动健将。他们参加体育比赛，进行高强度的身体活动。但是，即使是最健康的人随着年龄增长也会发现衰退。</p>
+<p>您知道吗……</p>
+<ul>
+<li>为了弥补严格卧床一天损失的肌量，老年人需要进行两周的锻炼。</li>
+</ul>
+<p>强化肌肉的常规运动（抗阻训练）可部分克服或明显延缓肌群质量及力量损失。在针对肌肉力量的锻炼中，肌肉会对抗重力（如仰卧起坐或俯卧撑）、重量或弹力带的阻力而收缩。如果经常进行这种运动就会增加肌量和肌肉力量。相反，缺乏运动，尤其是疾病期间卧床休息可以大大加快肌量的减少。在缺乏运动状态下，老年人比年轻人更容易损失肌量和肌肉力量。例如，为了弥补卧床休息期间每天流失的肌肉量，人们可能需要进行长达两周的物理治疗来帮助恢复力量。</p>
+<p>到 75
+岁时，体脂百分比与年轻时相比会显著增加。脂肪过多增加出现健康问题的风险，比如容易患糖尿病。脂肪分布也有所变化，从而改变了躯体的形态。老年人科学饮食和规律锻炼可以防止身体脂肪过快增加。</p>
+<h5 id="h16-h13">眼睛</h5>
+<p>（另请参阅年龄对眼睛的影响。）</p>
+<p>在衰老过程中会发生一下变化：</p>
+<ul>
+<li>
+<p>晶状体变硬，对近距离物体对焦能力下降。</p>
+</li>
+<li>
+<p>晶状体变浑浊，光线较暗时视物困难。</p>
+</li>
+<li>
+<p>光线变化时，瞳孔的反应变慢。</p>
+</li>
+<li>
+<p>晶状体变黄，从而改变颜色的感知方式，导致对比度感知丧失。</p>
+</li>
+<li>
+<p>视神经细胞数量减少，影响视觉的深度感。</p>
+</li>
+<li>
+<p>泪腺分泌减少，眼睛干涩。</p>
+</li>
+</ul>
+<p>视觉变化常被认为是衰老的最初征兆。</p>
+<p>晶状体的变化会导致一些情况：</p>
+<ul>
+<li>
+<p><strong>近距离视觉受损：</strong> 从40岁开始，许多人发现，看清60厘米以内的物体变得越来越困难了。这种视力改变叫做老花眼，是由于晶状体变硬导致的。通常情况下，晶状体通过改变其形状来对焦。变硬的晶状体对近距离物体对焦变得困难。最终，几乎所有人都需要专业眼镜来帮助阅读。这种眼镜可能是双光眼镜（近视远视两用眼镜）或者是变焦镜（拥有可变焦的镜头）。</p>
+</li>
+<li>
+<p><strong>对光线亮度的要求更高：</strong> 随着年龄继续的增长，晶状体的透光度下降，弱光下看清物体变得困难。晶状体浑浊意味着透过它投射到眼睛后方视网膜上的光线减少。而且，视网膜中包含能感受到光的细胞，其敏感度也会下降。因此阅读时需要更亮的光线。一般来说，阅读时需要的光线亮度在 60 岁是 20 岁的 3 倍。</p>
+</li>
+<li>
+<p><strong>颜色感知的变化：</strong> 这种变化部分是由于晶状体黄染引起的。颜色不再明亮，而且不同颜色之间的区别也不太明显了。蓝色变得灰暗，就像被水洗掉色了一样。这种情况对大多数人不会造成大的影响。但老年人阅读蓝色纸上的黑色字体或阅读蓝字将会变得很困难。</p>
+</li>
+</ul>
+<p>瞳孔的光反应也变得迟钝。瞳孔通过扩大或缩小来调节射入光线的多少。瞳孔反应迟钝会使老年人在最初进入暗室时看不清事物。或者在突然进入明亮环境时暂时失明。老人还可能对炫光更加敏感。老年人对强光更加敏感，但是这种敏感多数是由于晶状体浑浊和白内障造成的。</p>
+<p>您知道吗……</p>
+<ul>
+<li>阅读时需要的光线亮度在 60 岁是 20 岁的 3 倍。</li>
+</ul>
+<p>细节方面，包括阴影和色调变得更加难以分辨，这可能是由于视觉神经细胞的减少所致。这可能是由于负责将视觉信号从眼部传入大脑的神经细胞数量减少造成的。这种变化影响了对视觉深度的估计，从而影响了对距离的判断。</p>
+<p>老年人经常会在视野中看到小黑点飘来飘去。这些小黑点称为漂浮物，是眼中正常液体凝固而成的小碎屑。这种现象叫做“飞蚊症”。飞蚊症并不会严重影响视觉，除非碎屑的数量在短期内大量增加。</p>
+<p>眼睛变得越来越干涩。这是因为那些能产生润滑液体的细胞数量在减少。泪液分泌也减少了。</p>
+<p>眼睛的外观也出现了以下变化：</p>
+<ul>
+<li>
+<p>眼球的白色部分（巩膜）微微变黄，或者略显褐色。这是由于长年暴露在紫外线、风和灰尘中导致的。</p>
+</li>
+<li>
+<p>巩膜上会出现散在的色素点，尤其好发于深色皮肤的人种。</p>
+</li>
+<li>
+<p>眼球表面会出现一个灰白色的圆环，叫做“老年环”，这个圆环是钙质和脂质沉积导致的，一般不影响视力。这个圆环是钙质和胆固醇盐沉积导致的。不会影响视力。</p>
+</li>
+<li>
+<p>由于眼周肌肉松弛和肌腱延伸，导致下眼睑下垂并与眼球分离。这种情况（被称作睑外翻）影响了眼球的润滑，导致干眼症。</p>
+</li>
+<li>
+<p>眼周脂肪减少导致眼球内陷。</p>
+</li>
+<li>
+<p>眉毛向下。</p>
+</li>
+</ul>
+<h5 id="h16-h14">耳</h5>
+<p>（另请参阅衰老对耳鼻喉的影响。）</p>
+<p>听力的大多数变化不仅仅是衰老所致，噪音的影响很可能一样大（另请参见听力损失）。长时间暴露在噪音较大的环境中会损害耳朵的听力。不过，不管有没有噪音暴露，随着年龄增长总会发生一些听力改变。</p>
+<p>可能随年龄增长而更常见的听力丧失原因包括耳垢（耵聍）、非癌性（良性）肿瘤（前庭神经鞘瘤）和使用某些药物（如阿司匹林或氨基糖苷类）。</p>
+<p>最好去看医生，以确定听力损失是否由耵聍（耳垢）嵌塞引起，因为耳垢可以快速、安全地清除。</p>
+<p>随着年龄增长，很难听到高调音。这项变化被视为与年龄相关的听力损失（老年性耳聋）。比如，小提琴的声音就不再清晰了。</p>
+<p>您知道吗……</p>
+<ul>
+<li>对存在听力困难的老年人，吐字清晰的发音要比大声说话更有效。</li>
+<li>对老年人来说，高调音听起来更困难。</li>
+</ul>
+<p>老年性耳聋最让人沮丧人的后果是，听清字词也更加困难。因此，老人可能认为其他人在喃喃自语。即使是其他人大声说话，老人仍然很难听清别人所说的话。之所以会出现上述情况，是因为许多辅音（比如k，t，s，p
+和
+ch）都属于高调音，而辅音是人们辨别字词的重要环节。元音音节属于低调音，更容易被听到。所以，要想让老年人听得更清楚，清晰的发音比仅仅提高音量更有效。要想让老年人听得更清楚，清晰的发音比仅仅提高音量更有效。听清女性和儿童的话比听清男性的话更加困难，因为大多数女性和儿童的声音是高调音。慢慢的，即使是低调的声音，听起来也变得困难了。</p>
+<p>由于背景噪音，许多老年人在嘈杂的环境或人群中会出现听力障碍。</p>
+<p>耳朵中会长出厚厚的毛发。</p>
+<h5 id="h16-h15">口鼻</h5>
+<p>（另见衰老对口腔和牙齿的影响以及衰老对耳朵、鼻子和咽喉的影响。）</p>
+<p>通常情况下，人们到50岁左右开始出现味觉和嗅觉的下降。人们需要这两种感觉才能享受食物中的全部风味。舌头可以分辨 5
+种基本味道：甜、酸、苦、咸、以及一种称为“鲜”的味道（一般被描述成“香的”或“可口的”）。嗅觉可以分辨更细微的味道或混合的味道（比如樱桃的味道）。</p>
+<p>舌根部的味蕾数量和敏感度随着年龄的增加而降低。但相对于酸和苦，更影响对甜和咸的感受。嗅觉降低是因为鼻粘膜变薄变干，同时鼻腔中的末梢神经出现退化。当然，这种变化是轻微的，通常只会影响精细嗅觉。由于上述变化，许多食物似乎变苦了。</p>
+<p>口腔越来越经常地感到干燥，部分原因是因为唾液减少，口干进一步降低味觉。口腔干燥进一步降低味觉。</p>
+<p>随着年龄增长，牙龈逐渐退化。牙龈逐渐萎缩，牙齿深部暴露在食物残渣和细菌中。牙釉质磨损明显。这些变化结合口腔干燥使牙齿更容易出现蛀牙和腐蚀（龋齿），从而使牙齿更容易脱落。</p>
+<p>随着年龄增长，鼻子往往会变长，鼻尖下垂。</p>
+<p>鼻腔及上唇和下巴处可能会长出厚厚的毛发。</p>
+<h5 id="h16-h16">皮肤</h5>
+<p>（另请参阅年龄对皮肤的影响。）</p>
+<p>皮肤逐渐变薄，变干，失去弹性而出现细小皱纹。长年暴露在阳光下大大增加了出现皱纹的可能，同时也使皮肤变得粗糙且出现斑点。较少接触阳光的人看上去更年轻。</p>
+<p>皮肤出现上述变化部分因为老化的身体细胞产生的胶原（一种使皮肤坚韧的纤维组织）和弹性蛋白（使皮肤有弹性）发生化学变化而柔韧性降低；而且，衰老的身体产生的胶原和弹性蛋白较少。皮肤因此变得更容易出现皲裂。</p>
+<p>皮肤下的脂肪层变薄。皮下脂肪就像皮肤的垫子，提供保护和支撑。皮下脂肪同时有助于维持体温。所以，当脂肪层变薄，皱纹就更容易出现，对寒冷的耐受程度也会降低。</p>
+<p>皮肤感觉神经末梢数量减少。皮肤上的神经末梢减少，对疼痛、温度和压力的敏感度降低，因此也更容易受伤。</p>
+<p>汗腺和皮肤血管数量减少，皮肤深层的血流减少。从而使身体从内部经由血管向体表的散热功能出现下降。散热功能变差，身体就不能很好地降温。因此，就更有可能患上与热有关的疾病，如中暑。由于血流减少，皮肤的愈合能力下降。</p>
+<p>形成色素的细胞（黑色素细胞）数量下降。因此，皮肤抵御阳光等紫外线 (UV)
+的能力下降。较大的褐色斑点（老年斑）多出现在暴露部位，也许是因为皮肤对身体垃圾的移除能力下降导致的。</p>
+<p>皮肤在阳光照射下产生维生素 D 的能力下降，从而使维生素 D 缺乏的风险增加。</p>
+<h5 id="h16-h17">大脑和神经系统</h5>
+<p>（另请参阅衰老对神经系统的影响。）</p>
+<p>脑细胞的数量明显减少。但大脑可以通过以下方式代偿这种损失：</p>
+<ul>
+<li>
+<p>神经细胞数减少了，但神经细胞之间的连接增加了。</p>
+</li>
+<li>
+<p>在大脑的一些区域，可能产生新的脑细胞，甚至在老年阶段。</p>
+</li>
+<li>
+<p>大多脑力活动都由远远大于需要数量的脑细胞参与完成—一种被称为“冗余”的特点。也就是说，多个区域可以执行相同的功能。因此。功能有些重叠的区域有时可以补偿功能丧失。</p>
+</li>
+</ul>
+<p>大脑中涉及信息发送的化学物质含量趋于降低，但有些会增加。神经细胞上，这些化学信息的某些受体可能会丢失。脑部血流减少。上述这些年龄相关的变化导致脑功能降低，从而使老年人行动缓慢。老年人的反应和执行任务可能稍慢一些，但是如果给以充分的时间，他们就能准确地完成这些任务。词汇量，短时记忆，学习新事物的能力以及复述能力在70岁以后都明显减弱了。</p>
+<p>60 岁以后，脊索内细胞数量开始下降，通常这种改变不影响力量和感觉。通常这种改变不影响力量和感觉。</p>
+<p>您知道吗……</p>
+<ul>
+<li>大脑可以通过多种方式代偿因脑细胞减少带来的功能损失。</li>
+</ul>
+<p>随着身体的衰老，神经传递信号的速度明显降低。通常这种变化很小且不易被感知。而且，神经可以进行缓慢的不完全的自我修复。所以，老年人如果发生神经损伤，感觉和力量都会受到影响。</p>
+<h5 id="h16-h18">心脏和血管</h5>
+<p>（另请参阅衰老对心血管的影响。）</p>
+<p>心脏和血管越来越僵硬。心脏充盈变得缓慢。当大量血液灌注时，僵硬的动脉血管不能有效扩张，这样就会导致高血压。从而导致血压升高。</p>
+<p>而且，心脏对控制它的生化信息反应减慢、变差。</p>
+<p>虽然存在这些变化，但正常的老化心脏也能维持正常机能。年轻和老化心脏的区别仅仅在其需要强烈活动以泵出更多血液时才显现出来，比如在运动或生病时。老化的心脏不能像年轻心脏那样在短时间内加快心率，泵出更多的血液。所以老年运动员的表现要比年轻运动员差得多。但是，定期进行有氧运动可以提高老年人的运动表现（参阅老年人锻炼）。与年龄相关的心脏和血管变化是最容易受到生活方式（如运动、睡眠和饮食）以及药物（如需要）影响的变化之一。</p>
+<h5 id="h16-h19">肺和呼吸肌</h5>
+<p>（另请参阅衰老对呼吸系统的影响。）</p>
+<p>呼吸肌（比如膈肌和肋骨之间的肌肉）的力量随着年龄的增长减弱。肺泡和肺毛细血管减少，氧的交换随着减少。因此，从空气中呼吸的氧气随之减少。肺弹性减低。上述变化对于一个不吸烟且没有肺部疾病的人来说并不影响其日常活动，但如果发生肺炎，这些变化可能会使呼吸和锻炼变得更加困难。在高海拔地区（那里氧气稀薄），呼吸会更加困难。</p>
+<p>肺部对感染的抵抗力下降，部分是因为清理呼吸道微生物的细胞功能下降。咳嗽有助于清理肺部，但在老年人，咳嗽反射也减弱了。</p>
+<h5 id="h16-h20">消化系统</h5>
+<p>（另请参阅衰老对消化系统的影响。）</p>
+<p>总体上说，消化系统相比身体其他部位更少受到衰老的影响。食道的肌肉收缩力减弱，但不影响食物通过。胃排空时间轻度延长，而且由于胃的弹性下降，不能像以前一样容纳更多的食物。但对大多数人来说，这些变化极轻微，很难被注意到。</p>
+<p>某些变化也会给人带来麻烦。消化道产生乳糖酶（一种机体消化牛奶和乳制品所需的酶）减少。因此，老年人更可能变得不耐受奶制品（乳糖不耐受）。乳糖不耐受的人可能在摄入乳制品后感觉胃胀或胀气或腹泻。</p>
+<p>在大肠内，物质的移动减慢。这种减慢会导致有些人出现便秘。</p>
+<p>肝细胞数量减少使肝脏逐渐变小。流经肝脏的血流减少，帮助身体处理药物及其他物质的酶的效力降低。从而导致肝脏从体内代谢药物及其他物质的功能下降。药物的影响（包括有意和无意）时间更长。</p>
+<h5 id="h16-h21">肾和尿道</h5>
+<p>（另请参阅衰老对泌尿道的影响。）</p>
+<p>肾细胞数量减少，肾脏体积变小。肾脏中的血流减少，大约在 30
+岁时，过滤血液的功能就开始下降。随着时间推移，肾脏从血液中清除废物的功能开始下降。随着时间推移，肾脏滤出水分过多，滤出盐分过少，使身体更容易发生脱水。即便如此，肾脏功能仍能从分满足人体正常需要。</p>
+<p>尿路的某些改变使排尿控制变得更困难：</p>
+<ul>
+<li>
+<p>膀胱能够储存尿液的最大量会降低。因此，老人排尿的次数可能会增加。</p>
+</li>
+<li>
+<p>膀胱肌肉可能会毫无预兆的收缩（变的过度活跃），无论病人是否需要排尿。</p>
+</li>
+<li>
+<p>膀胱肌肉衰弱。膀胱肌肉衰弱，会导致膀胱无法完全排空，更多的尿液在排尿后留在体内。</p>
+</li>
+<li>
+<p>控制尿液排出体外的肌肉（尿道括约肌）也不能很好闭合与防止泄漏。因此老人推迟排尿可能更加困难。</p>
+</li>
+</ul>
+<p>引起这些变化的一个原因是，尿失禁（不受控制的排尿）可能随衰老而越来越常见。</p>
+<p>女性尿道（尿液沿尿道离开身体）变短，尿道壁变薄。雌激素水平下降也会导致女性泌尿系统的其他变化。</p>
+<p>随着男性的年龄增长，前列腺往往会增大，这种情况称为良性前列腺增生。在许多男性中，增大的前列腺导致排尿困难和膀胱排空受阻。所以许多老年男性出现排尿力量下降、排尿费时、尿滴沥（不能形成完整尿流）和尿频（包括从睡眠中醒来排尿的次数增加）。老年男性还可能在膀胱充盈时无法小便（称为尿潴留）。该疾病需要立即进行治疗。</p>
+<h5 id="h16-h22">生殖器官</h5>
+<h6 id="h16-h23">女性</h6>
+<p>（另请参阅衰老对女性生殖系统的影响。）</p>
+<p>衰老导致的性激素水平改变在女性更加明显。在女性中，这些影响大多数与绝经期相关，即随着女性性激素（尤其是雌激素）水平显著下降，月经永久性停止，也无法再怀孕。女性性激素水平的下降导致卵巢和子宫收缩。阴道组织变得薄弱，干涩，弹性下降（一种称作外阴阴道萎缩的疾病）。严重的情况下，这些变化会导致性交时发痒、出血、发生性行为时出现疼痛、需要立即排尿（尿急）。</p>
+<p>乳房松弛、下垂及更多的纤维组织。这些变化导致乳房肿块变得不易被发现。</p>
+<p>有些变化（比如激素水平下降和阴道干涩）开始于更年期，可能会影响性活动（参阅女性性功能和性功能障碍的概述）。但对于大多数女性来说，衰老不会显著影响性快感。不用担心怀孕可能会改善性活动和快感。</p>
+<p>您知道吗……</p>
+<ul>
+<li>乳房随着年龄增长发生变化，这些变化可能导致乳房肿块不易被发现。</li>
+</ul>
+<h6 id="h16-h24">男性</h6>
+<p>（另请参阅衰老对男性生殖系统的影响。）</p>
+<p>男性激素水平的变化较为缓慢。男性性激素睾酮水平下降导致精子数量减少和性欲减低，但这种变化是相对平缓的。尽管阴茎血供减少，但大多数男性终生都能保持勃起功能并能达到性高潮。但是勃起不再持久，硬度也会降低，而且需要更多的性刺激。二次勃起需要更长的时间。伴随男性衰老，勃起功能障碍（阳痿）越来越常见，一般是由某些疾病导致，通常是影响血管的疾病（如血管疾病）或糖尿病。</p>
+<h5 id="h16-h25">内分泌系统</h5>
+<p>（另请参阅衰老对内分泌系统的影响。）</p>
+<p>内分泌系统产生的一些激素，其水平和活性都有所下降。</p>
+<ul>
+<li>
+<p>生长激素水平下降，导致肌肉体积下降。</p>
+</li>
+<li>
+<p>醛固酮水平下降使脱水更容易发生。这一激素有助于身体保持水钠。</p>
+</li>
+<li>
+<p>有助于控制血液中糖（葡萄糖）水平的胰岛素效果较差，并且可能产生的胰岛素较少。胰岛素可以使血糖向细胞内转移，并进一步转化为能量。胰岛素的变化是指大量进餐后血糖水平明显上升，恢复到正常的时间延长。</p>
+</li>
+</ul>
+<p>对大多数人来说，内分泌系统的变化对整体健康没有显著的影响。但有些时候，也会导致某些健康问题等风险增加。比如，胰岛素变化会增加 2
+型糖尿病的风险。因此锻炼和均衡饮食可以提高胰岛素的作用，随着年龄增长，这种作用越来越重要。</p>
+<h5 id="h16-h26">造血</h5>
+<p>活性骨髓（血细胞的来源）的总量减少，血细胞生成减少。因此，血细胞生成减少。不过，在人的一生中，骨髓通常可以生成足够的血细胞。当血细胞的需求逐渐增加时，问题就出现了，如贫血、感染或出血时。在这些情况下，骨髓就很难增加血细胞的生成来满足身体需求。</p>
+<h5 id="h16-h27">免疫系统</h5>
+<p>免疫系统细胞发挥作用时变得缓慢。它们识别并攻击外来物质，比如细菌和其他微生物，甚至包括肿瘤细胞。免疫功能下降可以部分解释衰老带来的一些现象：</p>
+<ul>
+<li>
+<p>癌症在老年人中更常见。</p>
+</li>
+<li>
+<p>疫苗对老年人的保护作用往往较弱，但流感疫苗、肺炎疫苗、带状疱疹疫苗和 COVID-19 新冠疫苗仍然至关重要，能够提供一定的保护，尽管老年人对疫苗的免疫反应可能减弱。随着年龄增长，免疫系统功能下降，其他疾病在老年人中更为常见且病情更为严重。因此，老年人更容易感染可通过疫苗预防的疾病，甚至死亡，接种疫苗对他们而言变得越来越重要。</p>
+</li>
+<li>
+<p>一些感染（如肺炎和流行性感冒）常发生在老年人身上，且容易导致死亡。</p>
+</li>
+<li>
+<p>过敏症状变得不太严重。</p>
+</li>
+</ul>
+<p>尽管免疫功能下降，但自身免疫性疾病变得常见。</p>
+<p>您知道吗……</p>
+<ul>
+<li>老年人更易因疫苗可预防的感染而患上重症甚至死亡，包括流感、肺炎、带状疱疹和 COVID-19，因此随着年龄增长，免疫接种变得越来越重要。由于衰老的免疫系统对疫苗的反应可能较弱，因此及时接种所有推荐的疫苗和更新配方的疫苗对这一人群尤为重要。</li>
+</ul>
+<p>身体的老化：正常变化</p>
+<p>身体的老化：正常变化</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>身体的老化：正常变化发生了什么？</th>
+<th>原因是什么？</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>心理功能</td>
+<td></td>
+</tr>
+<tr>
+<td>记忆困难，用词不准确难以集中精力学习新事物困难</td>
+<td></td>
+</tr>
+<tr>
+<td>大脑中涉及信息发送的化学物质含量趋于降低。神经细胞上，这些化学信息的某些受体可能会丢失。因此，大脑发送和处理神经信息的能力变差，速度减慢。</td>
+<td></td>
+</tr>
+<tr>
+<td>体育锻炼</td>
+<td></td>
+</tr>
+<tr>
+<td>平衡能力下降</td>
+<td>内耳控制平衡的结构变得僵硬，并逐渐退化。控制平衡的小脑可能退化。</td>
+</tr>
+<tr>
+<td>站立时感到头晕或眩晕</td>
+<td>心脏不能适应体位变化，从而不能为大脑提供足够的血液。神经系统对心脏增加血流的调节作用减弱。血管不能充分收缩以维持站立时的正常血压。</td>
+</tr>
+<tr>
+<td>肌肉力量减弱</td>
+<td>肌肉纤维的数量和体积变小。身体分泌的生长激素和睾酮（对男性来说）减少，此二者有助于维持肌肉的力量。</td>
+</tr>
+<tr>
+<td>运动困难灵活性降低</td>
+<td>关节润滑液产生减少。关节软骨僵硬，磨损。肌腱和韧带变得僵硬，强度减低。肌肉组织减少，被脂肪和纤维组织代替，强度减弱且肌肉变得僵硬。</td>
+</tr>
+<tr>
+<td>高强度的运动困难</td>
+<td></td>
+</tr>
+<tr>
+<td>运动时，心脏不能提供足量的血供。它不能像以前那样快速跳动及泵出血液，部分是由于心脏和血管的弹性下降，变得僵硬。而且，心脏对控制它的生化信息反应减慢、变差。运动时，肺部不能提供足够的氧供。每次呼吸摄入的空气减少，肺无法吸收足够的氧气。</td>
+<td></td>
+</tr>
+<tr>
+<td>感觉功能</td>
+<td></td>
+</tr>
+<tr>
+<td>需要老花镜镜</td>
+<td>晶状体变硬，对近距离物体对焦困难。</td>
+</tr>
+<tr>
+<td>弱光下视物困难</td>
+<td>视网膜对光线的敏感性下降。晶状体透光度下降。</td>
+</tr>
+<tr>
+<td>对光线变化的适应性减弱</td>
+<td>瞳孔对光线变化的反应变慢。晶状体的浑浊部分使得凝视增加。</td>
+</tr>
+<tr>
+<td>干眼症</td>
+<td>产生润滑液体的细胞数量减少。泪液分泌减少。</td>
+</tr>
+<tr>
+<td>理解语言困难</td>
+<td>老年性听力损失逐渐恶化，尤其是对高频声音（包括对理解语言有重要作用的辅音音节）的影响更大。</td>
+</tr>
+<tr>
+<td>听力下降</td>
+<td>老年性听力损失恶化。耳屎沉积。</td>
+</tr>
+<tr>
+<td>味觉下降</td>
+<td>味蕾数量减少，敏感度下降。老人发现味觉下降，因为鼻粘膜变薄，鼻腔末梢神经退化。</td>
+</tr>
+<tr>
+<td>口干</td>
+<td>唾液分泌减少。</td>
+</tr>
+<tr>
+<td>进食问题</td>
+<td></td>
+</tr>
+<tr>
+<td>吞咽困难</td>
+<td></td>
+</tr>
+<tr>
+<td>口干。吞咽肌肉群力量和协调性下降。牙齿缺失或义齿使食物不能充分被咀嚼，导致食物团块过大，不易被吞咽。然后，无法吞咽大块食物。脊柱上段变形，导致头部前移，压迫咽喉部。</td>
+<td></td>
+</tr>
+<tr>
+<td>进食兴趣下降</td>
+<td>味觉下降，导致食物缺乏味道。嗅觉下降，导致食物缺乏味道。口干，导致味觉下降。牙齿缺失，义齿或咬肌力量减弱导致咀嚼困难。吞咽困难。</td>
+</tr>
+<tr>
+<td>皮肤和头发</td>
+<td></td>
+</tr>
+<tr>
+<td>皱纹皮肤皲裂</td>
+<td>起缓冲作用的皮下脂肪层变薄。使皮肤富有弹性和韧性的胶原和弹性蛋白产生减少。</td>
+</tr>
+<tr>
+<td>皮肤干燥</td>
+<td>皮脂腺分泌减少。</td>
+</tr>
+<tr>
+<td>皮肤瘀斑</td>
+<td>皮肤血管脆性增加。</td>
+</tr>
+<tr>
+<td>伤口愈合缓慢</td>
+<td>皮肤毛细血管减少。促进伤口愈合的细胞作用更慢，且数量减少。</td>
+</tr>
+<tr>
+<td>体温调节受损</td>
+<td></td>
+</tr>
+<tr>
+<td>有助于维持体温皮下脂肪层变薄。汗腺数量减少，分泌汗液减少。出汗有助于降低体温。皮肤血管数量减少，经由深部流向体表的血液减少。从而使身体散热功能下降。</td>
+<td></td>
+</tr>
+<tr>
+<td>感觉和对疼痛的敏感度下降</td>
+<td>皮肤感觉神经末梢数量减少。</td>
+</tr>
+<tr>
+<td>头发变得灰白</td>
+<td>头发的毛囊产生黑色素减少。</td>
+</tr>
+<tr>
+<td>头发变细，脱落</td>
+<td>头发是周期性再生的，头发生长缓慢，有些毛囊不再有新发生长，导致头发变得稀疏。</td>
+</tr>
+<tr>
+<td>性功能</td>
+<td></td>
+</tr>
+<tr>
+<td>阴道干涩</td>
+<td>产生的雌激素下降。</td>
+</tr>
+<tr>
+<td>勃起不持久，硬度不够，或者需要更多时间</td>
+<td>阴茎血供减少。睾酮水平降低。</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="h16-h28">老年人的疾病</h4>
+<p>一些疾病几乎只发生在老年人身上。（也请参阅衰老概述。) 其有时候被称作老年综合征（需要进行医学干预的老年疾病）。</p>
+<p>一些疾病在任何年龄都会出现，但在老年人身上会出现不同的症状和并发症。下面是一些例子：</p>
+<ul>
+<li>
+<p><strong>甲状腺功能低下（ 甲状腺功能减退）：</strong> 对于年轻人来说，会造成体重增加和感觉慵懒。而老年人最初或最主要的症状可能是谵妄。</p>
+</li>
+<li>
+<p><strong>甲状腺过度活跃（ 甲状腺功能亢进）：</strong> 年轻人通常容易焦虑并且体重降低。相比之下，老年人则表现为嗜睡、沉默寡言、消沉和糊涂。</p>
+</li>
+<li>
+<p><strong>抑郁 ：</strong> 年轻人通常表现为伤心、沉默寡言和明显的情绪低落。而老年人有时候看上去并没有不愉快。老年人有时候看上去并没有不愉快，多表现为神志混乱，健忘，倦怠，兴趣缺失或者看上去很孤独。</p>
+</li>
+<li>
+<p><strong>心脏病 ：</strong> 年轻人通常表现为胸痛。老年人可能没有胸痛的感觉，但可能出现呼吸困难或腹痛。有时候伴有大汗，突发的疲惫感，意识丧失或谵妄。</p>
+</li>
+<li>
+<p><strong>消化道穿孔 ：</strong> 消化系统器官，比如胃或肠道，偶尔会发生撕裂（穿孔），导致广泛而严重的腹腔感染。年轻人会出现腹部剧痛和发烧，腹肌紧张。相反，老年人可能没有这些症状。有时候表现为谵妄或极度虚弱。</p>
+</li>
+</ul>
+<p>老年人由这些疾病导致的谵妄可能会被误诊为痴呆。</p>
+<p>老年人常常同时患有多种疾病。各种疾病会相互影响。比如，抑郁会加重痴呆，感染会导致糖尿病加重。</p>
+<p>不过，疾病已经不再像以前那样对老年人造成毁灭性的打击或使其失能。以前可能导致老年人死亡的疾病，如心脏病、髋骨骨折以及肺炎等，目前通常可以被有效控制或治疗。经过治疗，许多患有慢性疾病（比如糖尿病、肾病和冠状动脉疾病）的老年人可以维持身体功能、行动自由、保持独立。</p>
+<p>一些主要影响老年人的疾病</p>
+<p>一些主要影响老年人的疾病</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>一些主要影响老年人的疾病疾病</th>
+<th>描述</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>阿尔采默病和其他类型的痴呆</td>
+<td>记忆和其他脑功能进行性缺失。</td>
+</tr>
+<tr>
+<td>主动脉瘤</td>
+<td>主动脉壁膨出。如果不治疗主动脉会撕裂导致死亡。</td>
+</tr>
+<tr>
+<td>萎缩性尿道炎和阴道炎（现在称为绝经期泌尿生殖系统综合征）</td>
+<td>尿道组织变薄，有时会导致排尿时烧灼感。阴道组织变薄，导致性交疼痛。</td>
+</tr>
+<tr>
+<td>良性前列腺增生</td>
+<td>前列腺增大，导致膀胱排尿受阻。</td>
+</tr>
+<tr>
+<td>白内障</td>
+<td>晶状体浑浊，导致视物困难。</td>
+</tr>
+<tr>
+<td>糖尿病</td>
+<td>身体对产生的胰岛素反应下降。常常在中年以后发生。可不用胰岛素治疗。</td>
+</tr>
+<tr>
+<td>青光眼</td>
+<td>由于眼内压增加，导致视神经受损。视力下降，并可导致失明。青光眼通常始于中年。</td>
+</tr>
+<tr>
+<td>骨关节炎</td>
+<td>关节间软骨退化，导致疼痛。多在中年以后发生。</td>
+</tr>
+<tr>
+<td>骨质疏松症</td>
+<td>骨质不再致密，脆性增加。骨折容易发生。</td>
+</tr>
+<tr>
+<td>帕金森病</td>
+<td>脑神经细胞进行性缓慢退化，导致震颤，肌肉僵直，运动和维持平衡变得困难。</td>
+</tr>
+<tr>
+<td>褥疮</td>
+<td>皮肤表面长期受压迫，血流减少，导致皮肤破溃。</td>
+</tr>
+<tr>
+<td>前列腺癌</td>
+<td>发生在前列腺的癌症，最终会影响排尿。</td>
+</tr>
+<tr>
+<td>带状疱疹（缠腰龙）</td>
+<td>早期感染的水痘病毒再次复发，引起水疱，有时会导致长期的剧烈的疼痛。</td>
+</tr>
+<tr>
+<td>中风</td>
+<td>脑部血管阻塞或破裂。导致瘫痪、身体一侧感觉丧失、一侧视觉异常、言语困难或理解困难、平衡性和协调性降低或突发严重的头疼。</td>
+</tr>
+<tr>
+<td>小便失禁</td>
+<td>无法控制排尿，尿液溢出。</td>
+</tr>
+</tbody>
+</table></div>
+<p>寻找长生不老的秘密</p>
+<p>所有人都希望知道青春永驻的秘密。科学家们从基因、细胞、激素、饮食结构以及其他因素中寻找蛛丝马迹，试图延缓衰老的过程。现已证明有助于延长寿命的策略有以下三种：</p>
+<ul>
+<li>锻炼</li>
+<li>坚持合理饮食</li>
+<li>减少卡路里的摄入</li>
+</ul>
+<p>锻炼的老年人比不锻炼的更健康。运动有许多已确定的健康益处：改善和维持日常活动的能力、保持健康体重以及帮助预防或推迟疾病，例如冠状动脉疾病、癌症、糖尿病、认知能力下降和提早死亡。耐力运动（例如步行、骑自行车、跳舞、游泳、低冲击有氧运动）对老年人的健康有很多已证实的益处。很多证据表明，肌肉强化运动也有益处。比步行更费力的运动计划可包括以下
+4 种运动的任意组合。</p>
+<ul>
+<li>耐力（有氧运动）</li>
+<li>肌力训练</li>
+<li>平衡训练（例如太极）</li>
+<li>柔韧性</li>
+</ul>
+<p>根据个人的健康状况和健身水平，人们应能够选择自己喜欢的活动，但应鼓励他们进行所有 4
+种运动。习惯低脂饮食且进食较多水果和蔬菜的人较食高脂和高淀粉的人更健康。而且，生活在地中海国家并食用所谓地中海饮食的人们似乎寿命更长。这种饮食结构中包含更多的全谷物、水果、蔬菜、豆类、坚果和鱼，红肉较少，所以被认为比北欧和美洲的饮食习惯更健康。此外，其主要的脂肪来源是橄榄油。橄榄油含有许多维生素，且单不饱和脂肪酸的含量更高。单不饱和脂肪不会像饱和脂肪那样增加胆固醇。有证据表明，地中海饮食可以减少心脏病发作、中风、心血管死亡和糖尿病的发生。因此，大多数专家建议坚持这种饮食。然而，摄入过少的卡路里、蛋白质或营养物质，存在诸多健康风险，可能会影响生活质量，甚至导致更严重的后果（例如肌肉组织损失——一种称为肌肉减少症的疾病）。人们应该摄入足够的营养素，但不要过量。长期低热卡饮食可延长寿命，可能是由于减缓了新陈代谢，降低了有害代谢产物的数量。这些有害的代谢产物（自由基），是细胞正常活动的副产物。自由基对细胞的破坏作用被认为是促进了身体老化，并导致心血管疾病和癌症等疾病。但低热卡饮食延长寿命尚未得到研究的充分验证。对大多数人来说，以上三种策略要求个人生活方式的重大改变。所以许多人希望找到其他并不苛刻的要求来延缓衰老。例如，他们寻求其他方式来管理自由基，抗氧化剂可以抵消自由基的作用从而保护细胞。称为抗氧化剂的物质可以中和自由基，理论上有助于防止细胞受损。维生素
+C 和 E 都属于抗氧化剂。所以许多人补充大量的维生素 C 和 E 以期延缓衰老的过程。有时会补充其他抗氧化剂比如 β-胡萝卜素（维生素 A
+的一种形式）。从理论上说，使用抗氧化剂预防衰老是有意义的。但是，医生现在认识到身体有时会以有益的方式利用自由基，例如，免疫防御系统会利用自由基。因此，也有理由认为服用大量抗氧化剂可能无济于事，并且有证据表明，高剂量维生素
+E、（有些情况下）β-胡萝卜素可能有害。无论如何，没有研究表明将抗氧化剂作为补充剂服用可以预防或减缓衰老。同样，有直接证据表明，补充抗氧化剂不能预防心脏病、中风或癌症等疾病，也不会延长寿命。而且，尚无研究证明这些补充剂无害。随着衰老的发生，某些激素的水平开始下降。人们开始补充激素替代品以期延缓或减慢衰老。比如睾酮、雌激素、DHEA（脱氢表雄酮）、人类生长激素以及褪黑素。但是否有助于延缓衰老尚未可知，反而有些确定会存在某些风险。科学家甚至认为，某些激素水平的下降可以通过降低新陈代谢而延长寿命。有人认为，具有东方特点的一些运动，比如瑜伽，太极和气功可以延长寿命。这些运动基于一个原理，即健康是整体概念，包括生理，情绪，精神和心灵的和谐和平衡。强调在运动同时身心放松，呼吸调节，节食和冥想。这些运动对老年人是安全的，而且感觉良好。当然，上述运动是否真正有助于延长寿命也是难以证明的。</p>
+<h4 id="h16-h29">对老年人健康的间接影响</h4>
+<p>某些看上去对健康没有影响的环境或情况，都可能会影响老年人的健康。</p>
+<p>（另请参阅衰老概述和健康相关生活质量。）</p>
+<h5 id="h16-h30">人际关系</h5>
+<p>保持社会联系的老年人的健康问题较少。比如，已婚或与室友共处的老人其健康状况要好于单独生活的老人。与其他人住在一起的老年人中，住院和护理院的住院率也比独居者低。社会隔离和孤独已被确认为严重的健康风险。有证据表明，孤独与死亡率风险相关，与其他已确定的危险因素（如吸烟）相当。</p>
+<p>当老年人独自生活，缺乏社交互动，或两者兼具的情况下，可能没有人报告新问题和症状，因为没有人留意这些。在这些老年人中，没有人指导用药。由于躯体疾病，孤僻或无法开车或步行到商店购物，所以他们无法得到平衡的膳食。独处的老年人更容易患抑郁症。</p>
+<p>和亲戚或其他人共处有时也会出现一些问题。老年人有时候会隐瞒健康问题以便不给别人增加负担。一旦某个家庭成员对现状不满，老年人就会被忽视，甚至被虐待（心理或/甚至是身体上的虐待）。</p>
+<h5 id="h16-h31">受教育程度</h5>
+<p>对于受教育程度较高的人，疾病会被及早发现，即使没有及早发现，预后也会较好。</p>
+<h5 id="h16-h32">财产</h5>
+<p>在美国，尽管会得到医疗保险、社会保障和医疗补助计划的帮助，但老年人的贫困比普通人群更为普遍。医疗保险 D
+部分（处方药项目）使药物成本更易于管理，能解决许多低收入老年人的部分用药成本问题。然而，尽管有这些计划，一些老年人仍然有大量的自付费用，使得他们难以支付医疗保健费用。当支付医疗保健费用都困难的时候，原本可治疗的疾病往往得不到充分治疗或未进行治疗，或者最终在晚期才被诊断出来。造成这种情况的一个原因是，传统的联邦医疗保险（Medicare）不涵盖许多预防性服务，包括牙科、视力和听力保健，这使得老年人无法获得可能预防更严重疾病的干预措施。</p>
+<p>您知道吗……</p>
+<ul>
+<li>受教育程度高的人健康状况也较好且寿命更长。</li>
+</ul>
+<h5 id="h16-h33">对年龄相关变化的反应</h5>
+<p>老年人对年龄增长带来的许多问题难以应对，比如退休、丧偶以及疾病。他们会觉得孤独，有无用及无力感，而且常常觉得悲伤。有时甚至会丧失自尊。他们开始害怕成为家庭的负担。他们变得越来越沮丧，尤其当他们患有某种疾病变得不能独立生活或者看到朋友或爱人的死亡。所有这些感受使老年人不愿去看医生，导致某些严重疾病被耽误。但是研究表明，老年人比年轻人更能应付这些挑战。</p>
+<p>与年龄相关的变化以及老年人对这些变化的反应可能会使老年人疾病的治疗变得复杂。因此，老年人可从跨学科治疗中受益，这是由相互合作的医护人员团队提供的医疗。这个团队由医生、护士、社工、理疗师、药剂师和心理学家组成。护理团队评估患者的需求并计划、协调和实施护理，包括社会服务。所有团队成员都积极发现可能存在的问题，并采取措施加以预防和避免。</p>
+<h4 id="h16-h34">加速老化的疾病</h4>
+<p>某些疾病对身体的影响和衰老相似。科学家研究这些疾病试图找到衰老的原因。例如，他们确定了这些疾病中存在缺陷的基因，并将其与老年人的相同基因进行比较。</p>
+<p>（也请参阅衰老概述。)</p>
+<h5 id="h16-h35">早衰综合征</h5>
+<p>早衰综合征是极罕见的疾病，导致未成年人衰老并缩短寿命。</p>
+<p>早衰综合征，老化过程大大加速了。患儿会出现老年人所有的外部表征，包括脱发、驼背，皮肤干燥、失去弹性和皱纹。然而，和正常衰老不同的是，卵巢和睾丸的功能加速失活，导致不孕不育。女性患儿没有月经现象。患儿明显矮小。所以，早衰综合征并不是严格意义上的老化加速。</p>
+<p>早衰综合征有不同种类。在 Hutchinson-Gilford 综合征和维尔纳综合征中，中枢神经系统几乎不受影响，所以许多日常活动不太会受限，除非发生中风。</p>
+<h6 id="h16-h36">Hutchinson-Gilford 综合征（早老症）</h6>
+<p>Hutchinson-Gilford
+综合征始于儿童早期。它是由于基因异常引起的，但很少遗传。也就是说，基因异常（突变）在受影响的人身上自行发生。它导致皮肤失去弹性，出现皱纹，脱发以及其他衰老可能导致的情况（比如心脏、肾脏和肺脏的疾病以及骨质疏松）。身体成长不正常，看起来头部过小。大多数患有
+Hutchinson-Gilford
+综合征的儿童在青少年时期死亡。通常是由心脏病突发或中风导致。已经确定了导致这种疾病的突变，现在可以使用药物治疗来治疗这种罕见疾病。</p>
+<h6 id="h16-h37">Werner 综合征</h6>
+<p>维尔纳综合征是一种在青春期或成年早期发病的遗传性疾病。它导致皮肤失去弹性，出现皱纹、脱发以及其他衰老可能导致的情况，包括</p>
+<ul>
+<li>
+<p>动脉粥样硬化</p>
+</li>
+<li>
+<p>白内障</p>
+</li>
+<li>
+<p>糖尿病</p>
+</li>
+<li>
+<p>骨质疏松症</p>
+</li>
+<li>
+<p>肌肉萎缩</p>
+</li>
+<li>
+<p>癌症（包括在其他人中罕见的某些类型）</p>
+</li>
+</ul>
+<h5 id="h16-h38">唐氏综合征</h5>
+<p>唐氏综合征较早衰样综合征更为常见。它也会导致年轻患者身上出现典型的老年问题：</p>
+<ul>
+<li>
+<p>胰岛素抵抗</p>
+</li>
+<li>
+<p>血管疾病</p>
+</li>
+<li>
+<p>癌症</p>
+</li>
+<li>
+<p>脱发</p>
+</li>
+<li>
+<p>退行性关节疾病，如骨关节炎</p>
+</li>
+<li>
+<p>过早死亡</p>
+</li>
+</ul>
+<p>和早老症不同，唐氏综合征主要损害中枢神经系统。它常常导致智力残疾，在生命后期导致阿尔茨海默病症状。此外，尸检中获取的脑组织在显微镜下检查发现，其退化类型与阿尔茨海默病患者的脑组织退化类型相同。</p>
+<h5 id="h16-h39">人工智能与数字健康在老年患者中的应用</h5>
+<p>人工智能和数字健康技术正越来越多地应用于老年人的医疗保健领域。人工智能驱动的系统可以辅助药物管理，帮助识别潜在有害或不必要的药物，并帮助医生决定是否停用不必要的药物。通过可穿戴设备进行远程患者监测，可以追踪生命体征、活动水平，并及早发现健康问题。远程医疗平台扩大了居家患者和居住在医疗资源匮乏地区的老年人获得老年医学专业知识的途径。智能家居技术——包括运动传感器、自动照明和语音激活助手——通过提升安全性和独立性，帮助老年人居家养老，而非入住养老机构。用于评估个人精神状态的数字化工具可以实现更频繁的监测。机器学习算法可以分析步态模式并预测跌倒风险。</p>
+<h3 id="h16-h40">衰老和药物</h3>
+<p>疾病</p>
+<h4 id="h16-h41">衰老和药物</h4>
+<p>药物是最常见的医学干预措施，也是老年人重要的治疗手段。如果没有药物，许多老年人会生活质量受损或过早死亡。</p>
+<p>您知道吗……</p>
+<ul>
+<li>超过半数的老年人没有听从医生的建议而服药。</li>
+<li>老年人对许多药物的作用（包括副作用）也更敏感。</li>
+</ul>
+<p>老年人常患有多种慢性疾病，比如高血压、糖尿病或关节炎，所以也会比年轻人服用更多的药物。患有慢性病的老年人使用的大多数药物都要连续服用数年。有些治疗感染、疼痛和便秘的药物也会短期服用。约
+90% 的老年人定期服用至少 1 种处方药，43% 的老年人定期服用至少 5
+种不同的处方药。如果把非处方药和膳食补充剂也计算进来，这些比率甚至更高。身体虚弱、住院或入住护理院的老年人服用的药物最多。</p>
+<p>许多处方药和非处方药 (OTC) 和补充剂对老年人有潜在危险（请参阅非处方药注意事项：老年人）。</p>
+<h5 id="h16-h42">处方药的好处和风险</h5>
+<p>在最近数十年中，老年人的健康和功能改善，多数都要归功于药物。</p>
+<ul>
+<li>
+<p>疫苗有助于预防许多可能导致老年人死亡的感染性疾病（比如流感、呼吸道合胞病毒 [RSV]、COVID-19 感染及肺炎）。</p>
+</li>
+<li>
+<p>抗生素可有效地治疗多种严重细菌感染，包括尿路感染和肺炎。</p>
+</li>
+<li>
+<p>控制高血压的药物（降压药）能够预防卒中和心脏病发作。</p>
+</li>
+<li>
+<p>降糖药（胰岛素和其他抗高血糖药）使数以百万计的糖尿病患者正常生活。这些药物还同时降低了糖尿病导致的眼部及肾脏并发症的风险。</p>
+</li>
+<li>
+<p>止疼药和其他对症药物使千百万关节炎患者继续维持正常水平的生活质量。</p>
+</li>
+</ul>
+<p>但是，药物也会有我们不想要的作用（副作用）。从中年后期开始，发生药物副作用的风险增加了。老年人对药物副作用的敏感性是年轻人的两倍以上。副作用有可能很严重，影响生活质量，甚至需要就医或住院。</p>
+<p>老年人对药物副作用的敏感性增加可能有以下一些原因：</p>
+<ul>
+<li>
+<p>随着年龄增加，身体水分和肌肉量减少，脂肪组织的数量增加。因此，对于老年人来说，水溶性药物的浓度增加，因为可用来稀释药物的水分减少了，而脂溶性药物积聚的更多，因为可存储药物的脂肪组织增加了 (见体内药物分布)。</p>
+</li>
+<li>
+<p>随着年龄增加，肾脏将药物排泄到尿液中的功能减弱，肝脏分解（代谢）多种药物的功能下降（见药物代谢）。因此，药物从身体排出变得困难 (见药物消除)。</p>
+</li>
+<li>
+<p>老年人通常服用更多的药物，并患有更多的疾病。</p>
+</li>
+<li>
+<p>老年人服用多种药物会增加药物相互作用的风险。</p>
+</li>
+<li>
+<p>专门针对老年人的药物安全量的研究很少。</p>
+</li>
+<li>
+<p>老年人所患的慢性疾病往往因药物而加重或者影响药物作用方式。</p>
+</li>
+</ul>
+<p>由于这些衰老带来的变化，药物在老年人体内发生作用的时间延长，发生副作用的风险也升高。因此，老年人通常需要服用较小剂量的某些药物，或者可能减少每日剂量。比如，地高辛是治疗心脏病的常用药，水溶性高，从肾脏排泄。随着年龄增加，由于身体水分减少，肾排功能下降，体内地高辛浓度增加，就会增加（如恶心和异常心律等）副作用的风险。为了预防这种问题，医生就可能减小剂量。或者有时使用其他药物代替。</p>
+<p>而且，老年人对某些药物的作用更敏感。例如，与年轻人相比，老年人使用某些抗焦虑药物或睡眠辅助药物来治疗失眠时，往往会变得更加困倦、头晕和意识模糊。某些降低血压的药物在老年人中比在年轻人中的降血压作用更显著。血压下降过多可导致头晕、目眩、跌倒等副作用。如果老年人出现此类副作用，应该与医生探讨。</p>
+<p>许多常用药物具有抗胆碱能作用。这些药物包括一些抗抑郁药（阿米替林和丙咪嗪）、多种抗组胺药（如非处方助眠药物中含有的苯海拉明、感冒药和过敏药）、膀胱药物（如奥昔布宁和托特罗定）和许多抗精神病药物（如氯丙嗪和氯氮平）。老年人（尤其是存在记忆障碍的老年人）尤其容易受到抗胆碱能的影响，包括思维混乱、视力模糊、便秘、口干和排尿困难。一些抗胆碱作用，比如减少震颤（治疗帕金森病）和缓解晕车效果满意，但大多数则不然。</p>
+<p>抗胆碱作用:. 什么意思？</p>
+<p>药物引起的抗胆碱作用阻止了乙酰胆碱的功能。乙酰胆碱是一种由神经细胞产生的化学信使（神经递质），可以向邻近神经细胞或肌肉和腺体内的细胞传递神经信号。乙酰胆碱帮助细胞之间实现“对话”。乙酰胆碱有助于记忆，学习和集中注意力。同时有助于控制心脏，血管，呼吸道，泌尿及消化器官的功能。药物阻断乙酰胆碱的作用会破坏这些器官的正常功能。许多常用药物具有抗胆碱能作用。此类药物大多没有这些副作用。抗胆碱作用包括以下方面：</p>
+<ul>
+<li>意识模糊</li>
+<li>视力模糊</li>
+<li>便秘</li>
+<li>口干</li>
+<li>头晕和失去平衡</li>
+<li>排尿困难</li>
+</ul>
+<p>但是，抗胆碱能药物也可能产生有益作用，例如帮助控制震颤、恶心或膀胱过度活动症。老年人更容易遭受抗胆碱药的副作用，因为体内乙酰胆碱的量会随着年龄增长而减少。老年人常常遭受抗胆碱药的副作用，是因为乙酰胆碱的总量随年龄老化而减少，抗胆碱药对乙酰胆碱的阻滞比例增高。而且，身体多处的细胞（消化道）的乙酰胆碱受体减少。所以，医生往往尽量避免将具有抗胆碱作用的药物应用于老年人。</p>
+<p>药物出现副作用可能是由于其与以下产生相互作用：</p>
+<ul>
+<li>
+<p>其他某种疾病、症状或状况，除了其所针对的疾病、症状或状况外（药物与疾病间的相互作用）</p>
+</li>
+<li>
+<p>另一种药物（药物间相互作用）</p>
+</li>
+<li>
+<p>食物（药物和食物相互作用）</p>
+</li>
+<li>
+<p>药用草药（药物与药用草药间的相互作用）</p>
+</li>
+</ul>
+<p>由于老年人往往身患多种疾病，比年轻人服用更多的药物，所以也更容易出现药物-疾病相互作用和药物-药物相互作用。在许多药物-
+疾病相互作用中，服用药物可加重疾病、症状或疾病。</p>
+<p>患者、医生和药师可以采取措施降低药物风险（药物-疾病相互作用和药物-
+药物相互作用）。由于非处方药和草药可能与其他药物发生反应，患者在将这些药物与处方药同时服用时也应该咨询医生或药师。</p>
+<p>不按医生指导用药（称为不依从）是有风险的（请参阅药物治疗依从性）。单纯的年龄因素不会降低按医嘱服药的依从性。但是，可能多至半数的老年人没有按照医嘱服药。不服药、药量过少或者过多都可能出现问题。为了减少副作用减少药量看似合理，但做任何改变之前咨询医生才是正确的作法。</p>
+<h5 id="h16-h43">实现用药最大获益和降低风险</h5>
+<p>老年人及其看护者可以做很多事来提高服药的获益，同时降低风险。开始用药后出现的任何新症状都应报告给医务人员，以帮助确定症状是否为药物副作用。与药物有关的问题都要咨询医生或药师。按照医嘱服药并与医生沟通是预防风险和保持健康的关键。</p>
+<p><strong>了解疾病及其治疗药物：</strong></p>
+<ul>
+<li>
+<p>留存所有医学问题和药物过敏列表。</p>
+</li>
+<li>
+<p>保存一份所有正在服用药品的清单，包括非处方药和补充剂，如维生素、矿物质和草药，如果药物或剂量发生变化，应更新清单。</p>
+</li>
+<li>
+<p>了解服用每种药物的原因以及它们应有的益处。</p>
+</li>
+<li>
+<p>了解每种药物的副作用，以及发生副作用后如何处理。</p>
+</li>
+<li>
+<p>了解如何服用每种药物，包括一天服药的时间、是否可以随餐服用或者是否可以与其他药物同时服用，以及何时停用。如果服药安排影响生活质量，应与医生或药师讨论进行调整。</p>
+</li>
+<li>
+<p>了解漏服后如何处理。</p>
+</li>
+<li>
+<p>通过询问医生、护士、药师把服药方法记录下来（因为这些信息容易被遗忘）。</p>
+</li>
+</ul>
+<p><strong>正确使用药物：</strong></p>
+<ul>
+<li>
+<p>按照指示服药。</p>
+</li>
+<li>
+<p>使用记忆辅助工具（如药物记录表）帮助按照医嘱服药。</p>
+</li>
+<li>
+<p>停药前有任何问题请咨询医生，例如，出现副作用、药物似乎不起作用或药物的高价格难以承担。</p>
+</li>
+<li>
+<p>对于以前的药方中不用的药要坚决丢弃，除非医生、护士或药师另有指示。</p>
+</li>
+<li>
+<p>丢弃药物时，按照标签上的处理指示，查阅美国食品药品监督管理局网站上的信息，带药物到授权处置中心（可能在药房或地方执法网站）。或者，如果没有其他选择，用猫砂或咖啡渣混合药物，用塑料或类似材料紧紧包裹，置于一个可密封或防水容器或袋中，并扔进垃圾桶。</p>
+</li>
+<li>
+<p>不要服用他人的药物，即使患有相似的疾病。</p>
+</li>
+<li>
+<p>检查药物的有效期，不用过期药。</p>
+</li>
+</ul>
+<p><strong>与医生或药师常联系：</strong></p>
+<ul>
+<li>
+<p>所有的药物都从一家药房获得，最好是一家提供综合服务（包括检验可能存在的药物相互作用）且对每一个患者都有完整用药记录的药房。</p>
+</li>
+<li>
+<p>如有要求，约见医生时带上所有药物和补充剂。</p>
+</li>
+<li>
+<p>定期和医生、护士或药师讨论药物清单和疾病清单，确定用药是否正确以及是否持续用药。例如，患者可用如下方法进行自我测试：告诉医务人员如何服用全部药物，并询问他们自己的陈述是否正确。</p>
+</li>
+<li>
+<p>当药物有所变化时，尤其是在住院后，要和医生、护士或药师重新讨论药物清单（医生和药师可以检查药物之间是否有相互作用）。</p>
+</li>
+<li>
+<p>所有非处方药和补充剂都要让医生或药师知道，包括维生素、微量元素和中药。</p>
+</li>
+<li>
+<p>服用新药（包括非处方药和补充剂）前应咨询医生。</p>
+</li>
+<li>
+<p>出现可能与服药有关的症状（例如新症状或意外症状）时要告知医生或药师。</p>
+</li>
+<li>
+<p>如果服药方案过于复杂，向医生或药师询问如何简化方案。</p>
+</li>
+<li>
+<p>如果在不止一个医生处就医，要确保每一个提供诊疗的医生都知道你正在服用的所有药物。</p>
+</li>
+<li>
+<p>要求药师用大号字体打印药物标签，确保可以认读。</p>
+</li>
+<li>
+<p>要求药师把药物放在方便打开和关闭的容器内。</p>
+</li>
+</ul>
+<h5 id="h16-h44">记住按医嘱服药</h5>
+<p>为了利用药物的益处，必须记住不光是要吃药，还要在正确的时间以正确的方法吃药。如果同时服用多种药物，服药时间表就会相对复杂。比如，为了避免药物的相互作用，不同药物服用时间不同。一些药物需要随餐服用。有些药物却要空腹服用。服药安排时间越复杂，人们就越有可能出错。比如，二膦酸盐（例如阿仑膦酸、利塞膦酸和伊班膦酸）有助于增加骨密度，要求空腹服用，同时仅用水送服（至少一整杯）。如果同时进食其他液体或食物，药物吸收会受到影响，效果也会下降。</p>
+<p>如果老年人有记忆问题，执行复杂的时间表会更加困难。此类老年人常常需要家属的帮助。可以要求医生简化时间表。医生可以调整时间使服药变得更方便，也可以减少每日服药的总量。而且，随着时间的推移，可能无需再服用某些药物，因而可以停药。</p>
+<p>以下工具可以帮助老年人记住按医嘱服药：</p>
+<ul>
+<li>
+<p>记忆辅助工具</p>
+</li>
+<li>
+<p>药物容器</p>
+</li>
+<li>
+<p>智能手机应用程序</p>
+</li>
+</ul>
+<h6 id="h16-h45">记忆辅助工具</h6>
+<p>记忆辅助工具可帮助老年人记住服用药物。例如，把服药和某种日常活动（比如进餐）联系起来。</p>
+<h6 id="h16-h46">药物容器</h6>
+<p>药师可以提供有助于患者按医嘱服药的药盒。一周或两周之内的每日药量被分别放置在有日期或时间标记的塑料格子内，这样患者可通过注意到空格子而按顺序取服。一些药店可以将药物放在泡罩包装中，并将一个月量的药物放在剂量卡中，这样可以很容易地取出和组织每日剂量。其他药店可将药物包装在小袋中，将一整天的药物放在一个袋中。但是，此类包装可能会增加一点费用。此外，许多药店可以调整续药时间表，以便患者在每月的某天之内获取所有常规药物。这样可以减少思维混乱，有助于减少患者前往药房的次数，并最大限度地减少续药时的失误。</p>
+<p>药物整理器</p>
+<p>周药物整理器为每天不同时间留有不同的格子。</p>
+<p>Robert S. Porter医学博士提供的照片</p>
+<p>更加精致的容器还有计算机提醒系统。这些容器在服药时间会发生哔哔声、闪烁或讲话。</p>
+<h6 id="h16-h47">智能手机（移动电话）应用程序</h6>
+<p>可在多个智能手机和平板电脑上下载帮助患者服药的应用。这些应用可以帮助老年人或其家属记得按时服药。很多应用包括可发送到设备的提示功能。</p>
+<h5 id="h16-h48">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国国家老龄化研究所 - 跟踪您的药物</p>
+</li>
+<li>
+<p>美国老年医学会，老年健康基金会：老年人与用药</p>
+</li>
+<li>
+<p>美国食品药品监督管理局 (FDA)：在哪里处置和如何处置未使用的药物</p>
+</li>
+<li>
+<p>美国国家药房理事会协会 (NABP)：安全处置：帮助预防中毒、误用和过量</p>
+</li>
+</ol>
+<h3 id="h16-h49">衰老与生活质量</h3>
+<p>疾病</p>
+<h4 id="h16-h50">老年人的生活质量</h4>
+<p>生活质量通常被定义为一个人健康、舒适、能够参加或享受特殊场合和活动的程度。因此，它具有很强的个人性。一个人对生活质量的看法可能与另一个人的看法大不相同。对于许多人来说，生活质量往往围绕着健康和医疗保健的选择，因此在就医疗问题做出决定时，患者及其医生应考虑对生活质量的影响。</p>
+<p>在讨论生活质量时，老年人、他们的看护者和医生应记住以下几点：</p>
+<ul>
+<li>
+<p>最好的医疗决定因人而异。</p>
+</li>
+<li>
+<p>这些决定并不仅仅取决于年龄。</p>
+</li>
+<li>
+<p>避免使用表现出对老年人有偏见的语言和态度（年龄歧视）很重要。例如，人们不应认为某个特定年龄的人不应接受某些医疗护理，或仅仅因为年龄而不能参加某些活动。</p>
+</li>
+</ul>
+<p>年龄歧视会导致护理过多或过少，并对生活质量产生负面影响。</p>
+<h5 id="h16-h51">健康相关的生活质量</h5>
+<p>健康如何影响生活质量取决于个人。改善健康相关生活质量的因素包括：</p>
+<ul>
+<li>
+<p>预防不适的症状（例如疼痛、呼吸急促、恶心或便秘）</p>
+</li>
+<li>
+<p>感觉情绪健康（即快乐、坚强和平静）</p>
+</li>
+<li>
+<p>能够进行一般日常生活活动（例如吃饭、洗澡、穿衣和上厕所）</p>
+</li>
+<li>
+<p>与朋友和家人保持密切的关系</p>
+</li>
+<li>
+<p>享受社交活动</p>
+</li>
+<li>
+<p>对医疗保健的医学和财务安排感到满意</p>
+</li>
+<li>
+<p>拥有健康的身体形象和性意识（包括亲密关系）</p>
+</li>
+</ul>
+<p>对健康相关生活质量产生负面影响的一些因素包括：</p>
+<ul>
+<li>
+<p>精神障碍</p>
+</li>
+<li>
+<p>残疾</p>
+</li>
+<li>
+<p>慢性疼痛</p>
+</li>
+<li>
+<p>对看护者的依赖</p>
+</li>
+<li>
+<p>社会隔离</p>
+</li>
+</ul>
+<p>这些因素可能对患者及其医生显而易见。例如，大多数人认为避免或控制慢性疼痛是维持高质量生活的明确目标。</p>
+<p>其他与生活质量相关的因素可能不是很明显，或不容易被医生评估，例如亲密关系的质量、文化影响、宗教、精神信仰、个人价值观以及一个人既往的医疗保健经历。其中许多因素被称为健康社会决定因素（SDOH），是人们生活、学习、工作和娱乐场所的状况，会影响广泛的健康和生活质量风险和结果。SDOH
+包括经济因素，如退休金的可获得性、退休收入、福利以及可能影响获得食物、住房和医疗保健的公共财政援助。</p>
+<p>某些因素如何影响生活质量不一定可以预测。此外，最终会影响到生活质量的一些因素甚至无法预料。</p>
+<p>此外，对生活质量的看法可能会随情况而变化。例如，配偶去世后，一个人的生活质量可能会发生变化，并影响医疗保健目标。</p>
+<h5 id="h16-h52">与医疗保健专业人员沟通</h5>
+<p>人们应该与他们的医生和其他医疗保健专业人员谈谈他们的生活质量以及他们的健康问题对其生活的影响。患者及其医疗保健专业人员应共同努力确定医疗保健目标。当医疗保健专业人员使用简单的解释和问题时，即使是轻度痴呆或认知障碍的人也可以表达他们的目标和偏好。在与认知障碍患者讨论其目标时，让家人在场可能会有所帮助。</p>
+<h4 id="h16-h53">老年人的治疗目标</h4>
+<p>医疗干预（例如医学检查和治疗）几乎总是带有一些风险。这些风险可能会影响生活质量。患者和医疗保健专业人员应权衡检查和治疗的获益与对生活质量的潜在负面影响（另请参阅医疗决策），并且医疗保健专业人员应向每位患者解释说明。</p>
+<p><strong>医学干预的潜在获益</strong> 包括：</p>
+<ul>
+<li>
+<p>缓解症状（例如，疼痛或不适减轻或感觉疲劳减轻)</p>
+</li>
+<li>
+<p>生活质量改善（例如能够进行日常活动）</p>
+</li>
+<li>
+<p>并发症的预防</p>
+</li>
+<li>
+<p>疾病进展减慢</p>
+</li>
+<li>
+<p>预期寿命增加</p>
+</li>
+<li>
+<p>治愈</p>
+</li>
+</ul>
+<p><strong>医学干预的潜在负面影响</strong> 包括：</p>
+<ul>
+<li>
+<p>不便</p>
+</li>
+<li>
+<p>成本</p>
+</li>
+<li>
+<p>症状或并发症，例如不适、长时间疲劳、肌肉力量下降、活动能力降低和失禁</p>
+</li>
+<li>
+<p>需要额外的检查或治疗</p>
+</li>
+<li>
+<p>死亡</p>
+</li>
+</ul>
+<p>当选择是否进行诊断性检查时，患者应与医生讨论检查涉及哪些内容（如成本、不便之处）、风险以及如何将结果用于指导治疗决策。如果患者不根据结果采取措施，可以选择不进行检查。</p>
+<p>当治疗极有可能取得获益并且不太可能产生负面影响时，做出决定就相对容易。但是，在有潜在的重大负面影响时，患者需要与医生一起考虑生活质量后做出决定。例如，积极癌症治疗可能会延长寿命，但会产生重度负面影响（包括慢性恶心和呕吐或疲劳），从而大大降低生活质量。在这种情况下，一个人在治疗期间可能牺牲部分生活质量以延长寿命，以及对风险和不确定性的容忍度，均有助于改变或制定新的医疗保健目标并确定要采取的医学干预措施。</p>
+<p>当不同治疗方法（例如手术与吃药）可能带来不同的获益、负面影响，或获益和负面影响都有时，一个人对生活质量的看法也可能会影响治疗决策。医疗保健专业人员可以帮助患者了解各种治疗方案可能发生的情况，以便患者可以就医学检查和治疗做出更明智的决定。</p>
+<p>在做出医疗决策时，预期寿命通常比年龄重要。例如，针对缓慢进展的疾病的积极治疗（例如针对局部、生长缓慢的前列腺癌进行的根治性前列腺切除术），对于预期寿命有限的人来说，可能无益。但是，即使预期寿命有限的人也可以考虑采用侵入性治疗，如果这能改善生活质量（例如关节置换术）。</p>
+<p>随着数字技术的进步，提供监测的设备（如远程监视器、智能手表）或辅助设备（包括自驾汽车）可能有助于老年人提高独立生活能力。然而，与任何其他干预措施一样，人们应在考虑风险、收益、成本、使用方便性和隐私问题的基础上，考虑是否希望使用数字技术。</p>
+<p>无论总体治疗目标如何，医疗保健专业人员都应同时考虑缓解或减轻疼痛、恶心和呼吸短促等症状。如患者不得不忍受此类症状，会极大地影响生活质量。</p>
+<h3 id="h16-h54">虐待老人</h3>
+<h4 id="h16-h55">虐待老人概述</h4>
+<h5 id="h16-h56">（虐待老年人）</h5>
+<p>虐待老人指其他人对老人的伤害或威胁伤害老人。</p>
+<p>虐待老人的行为包括实施伤害行为或语言伤害，或扣留必需的生活品。随着时间的推移，虐待通常更为频繁和严重。相比于未被虐待的老年人，被虐待的老年人受伤、身体健康状况差、心理损害、反复住院、经济损失和过早死亡更常见。</p>
+<p>在美国，每年有成千上万的老人遭受虐待或被忽视。施虐方常常是家庭成员，以提供照顾的成年子女最为常见。有时候专业护理人员，例如家庭护理工作者或护理院和其他机构的雇员也会成为施虐者。</p>
+<p>在世界范围内，社区中每 6 名 60 岁及以上的人中就有 1 名会遭受虐待。这些人中大约 12% 经历过多种虐待。</p>
+<p>在 COVID-19
+大流行期间，虐待老人的报告增加，可能是由于受害者脆弱性增加，或由于社会孤立、经济困难和心理健康不佳导致影响施虐者的压力或触发因素增加。此外，身体和情感虐待的发生率明显更高，受害者更容易经历多种形式的虐待。</p>
+<p>看护者常常不堪重负，没有充分的准备或资源不足，看不到希望。这些人的社会孤独感增加，有时，逐渐增长的怨恨常常促使虐待的发生。其实多数看护者无意虐待老人，甚至并没有意识到他们正在那样做。</p>
+<p>虐待老人的常见类型包括身体虐待、性虐待、心理虐待、忽视和经济虐待。很多种形式的虐待常一起发生。</p>
+<p><strong>身体虐待</strong>
+是指武力伤害和威胁。比如打、推、摇动、敲击、约束和强迫进食。遭受身体虐待的可能迹象包括不能解释的伤害以及没有被充分治疗的伤害，绳索的勒痕，破碎的眼镜，皮肤抓痕，割伤和皮肤淤青。看护者不允许老人单独会见来访者或其他医务人员时，应警惕身体虐待的发生。</p>
+<p><strong>性虐待</strong>
+指未经同意的性接触或受强迫和威胁的性接触。比如近身抚摸或强奸。乳房或外阴部位的擦伤和淤青，不明原因的阴道或肛门出血常常提示发生过性虐待。然而，性虐待不是总造成身体的伤害。</p>
+<p><strong>心理虐待</strong> 指通过语言或行动造成心理压力或痛苦。包括以下情况：</p>
+<ul>
+<li>
+<p>发出威胁、侮辱和严厉的命令</p>
+</li>
+<li>
+<p>不理会（比如长时间不与之聊天，或对老人的话听而不闻）</p>
+</li>
+<li>
+<p>像对待孩子一样对待老人（幼稚化），有时候目的是鼓励老人增强对施虐者的依赖</p>
+</li>
+</ul>
+<p>受到心理虐待的老人变得消极而孤僻，有时候变得焦虑或抑郁。</p>
+<p><strong>忽视</strong>
+指不能提供食物、药物、个人清洁和其他必需品。有些老人可能会忽视自我（称为自我忽视）。而另一些老人则被看护者忽视。不负责任或疏忽的看护者可能有意扣留生活必需品，或者只是忘了或者忽视了。被遗弃是另一种形式的忽视，即看护者在不确保替代看护者或看护服务到位的情况下停止看护工作。忽视的迹象包括：</p>
+<ul>
+<li>
+<p>因营养不足导致体重下降</p>
+</li>
+<li>
+<p>因脱水而干燥的皮肤和口腔</p>
+</li>
+<li>
+<p>不经常洗澡引起的难闻气味</p>
+</li>
+<li>
+<p>长期卧床或长时间处于一种姿势可能导致臀部或脚跟的压疮。</p>
+</li>
+<li>
+<p>眼镜、助听器或义齿等必需装备丢失</p>
+</li>
+<li>
+<p>老人的疾病明显恶化时，可能错过医生约诊，或者没有得到护理</p>
+</li>
+</ul>
+<p>有些看护者没有意识到，他们对待老人的方式已经超出了某种界限，达到了忽视的程度。这些看护者缺乏对良好看护的认知，或者干脆对某些行为合适与否存在极为不同观念。虽然看护者的动机很好，但有一些怠慢可能出于令人绝望的环境，比如经济困境。有时，心甘情愿照顾老人的看护者却因自身的身体状况或心理损伤而无法提供充分的护理。例如，看护者不能给老人洗澡或不能记得给老人吃药。</p>
+<p><strong>经济虐待</strong> 是指利用一个人的财产或资金为另一个人谋利或损害老人的利益。包括以下方面：</p>
+<ul>
+<li>
+<p>诈骗或欺骗老年人交出金钱或资产</p>
+</li>
+<li>
+<p>在老人不知情的情况下偷窃</p>
+</li>
+<li>
+<p>逼迫老人分配财产</p>
+</li>
+<li>
+<p>不负责任地管理老人的资产</p>
+</li>
+</ul>
+<p>看护者可能利用大部分老人资产为自身牟利，只花费一小部分在老人身上。</p>
+<p>限制老人对自身重要事务的决策有时候也被认为是一种变相的虐待，比如老人不能决定和谁交往，如何安排自己的财产等。</p>
+<h5 id="h16-h57">老人遭受虐待的风险因素</h5>
+<p>任何老年人，不论健康状况如何，都有可能遭受虐待。但是，存在以下状况的老人更容易被虐待：</p>
+<ul>
+<li>
+<p>患有某种慢性疾病，身体状况差</p>
+</li>
+<li>
+<p>难以完成日常任务</p>
+</li>
+<li>
+<p>沟通困难</p>
+</li>
+<li>
+<p>存在社会隔离</p>
+</li>
+<li>
+<p>存在痴呆、意识模糊或其他形式的精神障碍</p>
+</li>
+</ul>
+<p>施虐者在以下情况下发生虐待的可能性更大：</p>
+<ul>
+<li>
+<p>经济上依赖老人或和老人生活在一起</p>
+</li>
+<li>
+<p>酗酒或药物滥用</p>
+</li>
+<li>
+<p>患有精神疾病，比如精神分裂症</p>
+</li>
+<li>
+<p>之前存在暴力</p>
+</li>
+<li>
+<p>与老人有不愉快的历史，例如过去的家庭暴力</p>
+</li>
+<li>
+<p>家庭出现变故，面对压力，比如经济困难或其他亲人的死亡</p>
+</li>
+<li>
+<p>缺乏资源和技巧，出现看护者耗竭</p>
+</li>
+<li>
+<p>患有某种疾病（比如痴呆），导致精神焦虑和暴力倾向</p>
+</li>
+</ul>
+<h5 id="h16-h58">什么时候怀疑存在老人虐待</h5>
+<p>医生、护士、社会工作者、朋友和家庭成员通常不会发现虐待的迹象。老人遭受虐待的迹象有时候并不易与其他问题相鉴别。比如，一个老人出现髋部骨折，医生很难区别是受虐造成的还是因为骨质疏松、跌倒或二者兼有造成的（往往是各种原因综合造成的）。有时候老年人自身比较糊涂，不能让自己对受虐的抱怨受到重视，这也让许多虐待事件不能及时被发现。</p>
+<p>当老年人有某些问题或发生某些改变时，家人和朋友以及医务人员应该意识到虐待可能是原因。可能存在以下一些问题：</p>
+<ul>
+<li>
+<p>卫生条件差或者难闻的气味</p>
+</li>
+<li>
+<p>褥疮</p>
+</li>
+<li>
+<p>体重下降和口腔干燥</p>
+</li>
+<li>
+<p>眼镜，助听器和义齿丢失</p>
+</li>
+<li>
+<p>多处淤青，不常见部位的淤青（比如臀部），某种特定形状的淤青（比如器具状、条状或皮带状）</p>
+</li>
+<li>
+<p>绳索勒痕</p>
+</li>
+<li>
+<p>骨折</p>
+</li>
+<li>
+<p>刮伤或割伤</p>
+</li>
+<li>
+<p>焦虑，抑郁或消极和孤僻</p>
+</li>
+<li>
+<p>短期内的经济状况改变（比如遗嘱变化、资产减少、或银行卡上增加了其他人的权限）</p>
+</li>
+</ul>
+<p>看护者的行为也会暴露虐待的存在，如下：</p>
+<ul>
+<li>
+<p>不让老人说话</p>
+</li>
+<li>
+<p>对待老人像孩子</p>
+</li>
+<li>
+<p>对伤害给出难以置信的解释</p>
+</li>
+</ul>
+<p>如果医务人员怀疑虐待，他们会单独询问老人以及可能的施虐者。他们可能会询问认识老人的其他人，有时是单独询问。</p>
+<p>医务人员可以使用专用调查问卷识别老人虐待。他们可能会询问关于安全感的一般问题，以及关于可能虐待行为的直接问题。临床医生也会彻底检查老人是否存在受虐待迹象。可能需要进行影像学检查和血液检查，以辨别受虐待的体征和/或并发症，如果存在体征，则记录虐待。</p>
+<p>医务人员也会评估老年人的情况，包括：</p>
+<ul>
+<li>
+<p>社会和经济资源，用于确定是否发生经济虐待，并帮助计划管理，以便老年人得到保护（例如，通过作出不同的生活安排或雇用专业护理人员）。</p>
+</li>
+<li>
+<p>精神状态</p>
+</li>
+<li>
+<p>情绪检查，识别抑郁、焦虑、愤怒和恐惧</p>
+</li>
+<li>
+<p>进行日常活动的能力</p>
+</li>
+<li>
+<p>任何影响自我保护的身体限制</p>
+</li>
+</ul>
+<p>如果老人需要日常活动方面的帮助，医务人员应确定当前看护者是否有足够的情感、经济和智力能力。否则，需要找到新的看护者。</p>
+<h5 id="h16-h59">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国国家老龄化研究所：虐待老人: 供老年人和看护者使用的有关虐待老人的征象、预防和长期影响的信息和额外资源链接</p>
+</li>
+<li>
+<p>美国国家老人虐待中心(NCEA): NCEA 是美国一个致力于预防虐待老人的国家资源中心，其指南包括对专业人士、研究人员、倡导者和家庭的建议和资源 (855-500-3537)</p>
+</li>
+</ol>
+<h4 id="h16-h60">预防和应对虐待老人</h4>
+<p>许多受虐待的老人会因为各种原因而并不愿意寻求帮助。他们可能会感到羞耻，不愿将虐待情况告知其他人。老人可能由于施虐者限制其打电话或限制访客和医务人员上门看望而无法告诉他人。如果施虐者是看护者，有时候受虐老人甚至会因为太依赖他们或想保护他们（看护者是老人的成年子女）而包庇他们。他们害怕受到更多伤害，或者被遗弃，或者被迫住进护理院。</p>
+<p>老人不要以为随着年龄或依赖性增加而受到虐待是必然的。虐待损害了他们的尊严和良好的生活状况，甚至会付出生命的代价。家人和朋友也要和老人保持密切的联系并及时提供帮助。</p>
+<p>担心受到虐待的老人可以采取以下步骤来减少虐待发生的可能性：</p>
+<ul>
+<li>
+<p>不要和有暴力倾向或有滥用史的人生活在一起</p>
+</li>
+<li>
+<p>和朋友和以前的邻居保持联系，尤其是当老人搬到看护者家里的时候</p>
+</li>
+<li>
+<p>和社会组织或社区组织保持联系（虐待一旦发生也可以及时求助）</p>
+</li>
+<li>
+<p>在签署某些文件（比如将要居住在何地，谁来处理自己财产等）之前坚持寻求法律意见（专业的老年代理机构可以提供法律援助）</p>
+</li>
+</ul>
+<p>如果老人觉得自己有危险，拨打老人受虐热线就立刻可以得到帮助。国家老人虐待中心 (855-500-3537)
+提供了所有有关虐待老人的州法律列表以及致电报告虐待事件的电话号码。US Aging (202-872-0888)
+是另一个很好的信息和转诊资源。如果老人并没有身处危险之中，但仍想要得到帮助时，他们可以和自己的医生、社会工作者或其他医务人员沟通。</p>
+<p>亲属、朋友和熟人应该在发现或严重怀疑虐待存在的时候提供必要的帮助，医务人员也是如此。不建议直接面对施虐者，因为这样会使虐待加重。而应将这种情况上报有关部门。美国所有州都强制要求报告可疑的或被确认的发生在公共机构的老人虐待或忽视，大多数州甚至要求报告发生在家中的老人虐待或忽视事件。每个州都制定了相关的法律保护那些弱势，丧失劳动能力的和残疾的群体。每种情况下，法律对可疑虐待事件的报告人也提供保护，使其免受起诉。要上报虐待事件，可以联系以下部门：</p>
+<ul>
+<li>
+<p>大部分州：州社会服务部门（成人保护中心）</p>
+</li>
+<li>
+<p>小部分州：州老人工会</p>
+</li>
+<li>
+<p>虐待机构：当地长期护理调查员办公室或州健康部门</p>
+</li>
+</ul>
+<p>这些机构和办公室在美国的任何地区的电话都可以通过拨打 Eldercare Locator 的电话 (800-677-1116) 或国家老人虐待中心的电话
+(855-500-3537) 来查询，查询时需告知所在的郡县和城市以及邮政编码。</p>
+<h5 id="h16-h61">如果确认存在虐待老人</h5>
+<p>跨学科团队（包括医生、护士、社会工作者、律师、执法人员、精神病医生和其他医务人员）是提供成功护理的最佳选择。</p>
+<p>如果老人面临直接危险，医务人员可能会建议住院、执法干预或搬到安全的环境居住。</p>
+<p>如果老人没有面临直接危险，则采取措施降低风险，但紧急程度较低。干预的选择取决于施暴者造成伤害的可能性。</p>
+<p>一般来说，需要针对每种情况采取相应干预措施。干预措施可能包括：</p>
+<ul>
+<li>
+<p>医疗援助</p>
+</li>
+<li>
+<p>教育（例如教导受害者有关虐待和可获得帮助的知识，以及协助他们制定安全计划）</p>
+</li>
+<li>
+<p>心理支持（如对受害者和可能的家庭成员进行短期或长期心理治疗，以讨论抑郁症和创伤的影响）</p>
+</li>
+<li>
+<p>执法和法律介入（比如拘留施虐者，限制令，法律建议 [包括保护资产]）</p>
+</li>
+<li>
+<p>寻求另外居所（如庇护性老年人住房和在养老院安置）</p>
+</li>
+<li>
+<p>转介提供基本支持（如交通和食物援助）并减少社交孤立的服务</p>
+</li>
+</ul>
+<p>如果受害者有能力做出决定，他们应该帮助确定自己的干预措施。如果受害者没有能力做出决定，则跨学科团队应做出大多数决定。决定基于暴力的严重程度、受害者以前的生活方式选择和法律后果。通常，没有一个唯一正确的决定。医务人员应仔细监测每个病例。</p>
+<h5 id="h16-h62">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>美国国家老龄化研究所：虐待老人: 供老年人和看护者使用的有关虐待老人的征象、预防和长期影响的信息和额外资源链接</li>
+</ol>
+<h3 id="h16-h63">老年人跌倒</h3>
+<h4 id="h16-h64">老年人跌倒</h4>
+<p>小知识</p>
+<p>跌倒是指在不注意的情况下或意外坠落到地面或其他较低平面。</p>
+<ul>
+<li>
+<p>大多数跌倒都发生在有一种或多种疾病影响了身体的活动性或平衡性并且有某种环境危害因素的老年人中。</p>
+</li>
+<li>
+<p>大多数人在跌倒前并无明显的症状，但有些人会有头晕或其他不适。</p>
+</li>
+<li>
+<p>跌倒后，可能会导致骨折或组织挫伤。</p>
+</li>
+<li>
+<p>医生常需做检查以评估是否有潜在病因导致了此次跌倒。</p>
+</li>
+<li>
+<p>采用预防措施常可预防在家发生跌倒。</p>
+</li>
+<li>
+<p>治疗伤痛后，患者配合身体治疗师来帮助减小以后跌倒的风险。</p>
+</li>
+</ul>
+<p>跌倒在老年人中很常见。在美国，65 岁或以上的人中约有 1/4 的人每年报告跌倒。据美国疾病控制与预防中心 (CDC) 称，每年共发生约 1,400
+万例跌倒。</p>
+<p>跌倒过一次的人，再次跌倒的可能性更大。</p>
+<p>并非所有跌倒都会导致损伤。但是，超过三分之一的跌倒患者报告称受伤需要治疗或限制其活动至少一天。每年估计有 800
+万例跌倒损伤。由于许多老年人的骨骼多孔且脆弱（一种称为骨质疏松症的疾病），跌倒更容易发生骨折。一些因跌倒导致的伤害是致命的。</p>
+<p>许多老年人害怕跌倒。对跌倒的恐惧也会带来问题。老人可能对日常活动显得过分谨慎从而逐渐丧失了自信和独立。老年人可以通过多种方式克服对跌倒的恐惧，并降低跌倒的风险。对导致跌倒的原因有所了解可能会有所帮助。</p>
+<p>许多老年人不愿报告跌倒，因为他们错误地认为跌倒是衰老过程中的的正常部分。或者他们担心自己的活动会受到限制或会被送到收容机构。然而，患者应向医务人员报告跌倒情况，即使对方未主动询问，因为医务人员可以提供预防未来跌倒的建议。</p>
+<p>您知道吗……</p>
+<ul>
+<li>虽然许多老年人会发生跌倒，但跌倒不是衰老过程中的正常部分，而且往往能够预防。</li>
+</ul>
+<h5 id="h16-h65">跌倒的病因</h5>
+<p>多数跌倒是多种因素共同作用的结果。这些因素包括：</p>
+<ul>
+<li>
+<p>身体条件损害活动能力或平衡</p>
+</li>
+<li>
+<p>使用某些药物</p>
+</li>
+<li>
+<p>环境危险</p>
+</li>
+<li>
+<p>潜在危险情况</p>
+</li>
+</ul>
+<p>比如，帕金森患者和视觉受损的患者（身体条件损害活动能力或平衡）可能在着急接听电话（潜在危险状况）时，被电话延长线（环境危险）绊倒。</p>
+<p>老年人的身体条件受衰老本身、身体素质、疾病状况以及药物等多种因素影响。而且它在老人跌倒过程中扮演的角色比特定环境和潜在危险状况更为重要。较差的身体条件不仅增加了跌倒的风险，也影响了老人对特定环境和潜在危险状况的有效应对。</p>
+<p>导致跌倒和损伤风险升高的<strong>身体条件</strong> 包括：</p>
+<ul>
+<li>
+<p>活动及平衡能力下降</p>
+</li>
+<li>
+<p>视觉受损</p>
+</li>
+<li>
+<p>感觉，特别是足部的感觉</p>
+</li>
+<li>
+<p>肌肉力量下降</p>
+</li>
+<li>
+<p>认知能力下降</p>
+</li>
+<li>
+<p>血压和心跳</p>
+</li>
+</ul>
+<p>例如，肌肉力量的丧失可能会妨碍老年人在走到不平的路面或被绊到时维持或恢复平衡。随着年龄的增长，人们判断物体彼此之间位置的能力下降，可能需要更明亮的光线才能看清。认知受损可能妨碍老年人在行走时记住采取安全措施，例如上下楼梯时抓住扶手。低血压或心跳缓慢可导致头晕、晕倒或意识丧失。原因是心脏问题可以减少到达脑部的血液量。</p>
+<p><strong>使用某些药物</strong>
+也会增加跌倒的风险。这些药物包括影响注意力的药物（如阿片类镇痛药、抗焦虑药和某些抗抑郁药）或降低血压的药物（如降压药、利尿剂和某些心脏药物）。</p>
+<p><strong>环境危险</strong> 是许多跌倒的原因。当人们没有注意到环境的危险，或在发现危险后没能及时反应时，就会发生跌倒。</p>
+<p>导致跌倒风险增高的危险环境包括</p>
+<ul>
+<li>
+<p>光线较暗</p>
+</li>
+<li>
+<p>不固定的地毯</p>
+</li>
+<li>
+<p>湿滑的地板</p>
+</li>
+<li>
+<p>通道上会阻碍你行走的电线或延长线、或物品</p>
+</li>
+<li>
+<p>不平坦的小路和断裂的路边防护防护栏</p>
+</li>
+<li>
+<p>不熟悉的环境</p>
+</li>
+</ul>
+<p>大多数跌倒发生在家中。有时发生在安静站立时。但大多数发生在移动时 -
+上床或起床、站起或落座、如厕或起来、行走或上下楼梯时。老人在运动时可能会被磕绊而失去平衡。任何运动都有潜在的风险。如果运动突然变得剧烈或注意力被分散时，就更容易发生危险。例如，匆匆上卫生间时（特别是在晚上没有完全清醒时，或者灯光昏暗的情况下）或者接听电话或者使用无绳电话边走边聊时可能存在更多危险。</p>
+<h5 id="h16-h66">跌倒的症状</h5>
+<p>大多数人在跌倒前没有任何先兆。在特定环境和潜在危险状况下发生的跌倒常常没有明显的预警信号。但是，身体条件变化导致的跌倒常常在跌倒前可能已有先兆症状，症状可能包括：</p>
+<ul>
+<li>
+<p>头晕或眩晕</p>
+</li>
+<li>
+<p>头晕目眩</p>
+</li>
+<li>
+<p>不规则或快速、砰砰的心跳（心悸）</p>
+</li>
+</ul>
+<p>跌倒后常常发生损伤，而且随着年龄增加，损伤也趋于严重。超过一半的跌倒事件至少会导致轻微损伤，比如淤青，扭伤或肌肉拉伤。严重损伤包括骨折，韧带断裂，深度割裂伤和器官损伤（比如肾脏和肝脏损伤）。几乎所有髋部骨折都是由跌倒引起的。有些跌倒事件会导致意识丧失或头部损伤。</p>
+<p>如果老年人在跌倒后不能快速站起或寻求帮助，则会带来更多问题。这种情况令人恐惧并且感到无助。躺在地板上，即使是只有几个小时，也会导致诸如以下问题：</p>
+<ul>
+<li>
+<p>脱水</p>
+</li>
+<li>
+<p>体温过低（低体温）</p>
+</li>
+<li>
+<p>肺炎</p>
+</li>
+<li>
+<p>横纹肌溶解（可导致肾脏损伤或衰竭的肌肉分解）</p>
+</li>
+<li>
+<p>褥疮</p>
+</li>
+</ul>
+<p>跌倒带来的影响可能会持续很长时间。大约一半的髋部骨折患者不能像以前一样行走，即使得到治疗和康复训练也于事无补。曾经跌倒的老人也会对跌倒产生过分恐惧，并因此失去自信。他们选择待在家里，放弃购物，访友甚至清洁等日常活动。一旦老人活动减少，关节会变得僵硬，肌肉力量也逐渐减弱。而僵硬的关节和孱弱的肌肉会进一步增加跌倒的风险，也使得老人保持活动性和独立性变得更困难。跌倒也是很多老年人决定到护理院或生活辅助机构的一个重要考虑因素。综上所述，跌倒能在很大程度上降低生活质量。</p>
+<p>一些跌倒可能会很严重，并导致死亡。但死亡可能会在跌倒时立刻发生。比如头部碰到尖锐的物体，并导致无法控制的脑部或其周围出血。跌倒后发生死亡多是由于严重损伤等并发症导致的。</p>
+<h5 id="h16-h67">跌倒的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>有时，进行检查</p>
+</li>
+</ul>
+<p>患者应该告诉医生是否曾跌倒，即使医生并未询问，这一点也非常重要，以便医生发现跌倒背后可以治疗的病因。跌倒的人可能不愿告诉医生，因为他们认为跌倒只是自己变老的一部分，特别是如果他们没有受伤的情况下。但是，即使是在跌倒时严重受伤并经过急救室治疗的老人也可能不愿承认他们曾经跌倒。他们不愿意让他人认为自己无助，现在必须离开家到护理院等监护环境中生活。</p>
+<p>为了明确跌倒的原因，医生要询问跌倒时的情况，包括跌倒前有什么症状（例如头晕、眩晕和心悸），以及什么活动导致跌倒。他们会要求目击者介绍看到的情况。医生也要询问用药情况，有些处方药和非处方药或者酒精会成为跌倒的诱因。医生询问患者是否丧失了意识，在没有帮助的情况下是否能够站起来。</p>
+<p>医生应该首先进行全面的体格检查，了解受伤情况，从而判断跌倒的原因。相关检查包括：</p>
+<ul>
+<li>
+<p>血压测量：如果患者站立时血压降低，跌倒可能是由于体位性低血压造成的。</p>
+</li>
+<li>
+<p>心音：利用听诊器，医生可以了解患者是否存在心跳缓慢、心律异常、心脏瓣膜问题或心脏衰竭。</p>
+</li>
+<li>
+<p>肌肉力量和活动度的评估：医生应该评价背部及腿部肌肉以及足部的情况。</p>
+</li>
+<li>
+<p>视力评估和神经系统评估：医生检查神经系统功能，如肌肉力量、协调、位置感和平衡。</p>
+</li>
+</ul>
+<p>有时候医生会让患者做一些简单的动作，比如坐下再站起，或者原地踏步。通过对这些运动的观察，医生可以发现导致跌倒的线索。</p>
+<p>如果跌倒主要是由于环境因素导致的，且没有造成大的损伤，就没有必要进行进一步检查。但是，如果跌倒主要是由于患者自身原因引起的，就应该进行详细的检查。比如，如果初步体检发现了心脏问题，就应该进一步通过心电图
+(ECG) 进行心率及心律的监测。此测试在医生诊所完成，可能需要几分钟，或者要求患者连续一两天佩戴便携式 ECG
+设备（霍尔特尔心脏监测仪）。对于在跌倒前有头昏或眩晕的患者，血液检查（如全血细胞计数）和电解质水平检查可能有助于明确导致跌倒的原因。如果怀疑存在神经系统疾病，行头颅CT和磁共振（MRI）检查可能会有帮助。</p>
+<h5 id="h16-h68">跌倒的治疗</h5>
+<ul>
+<li>
+<p>治疗跌倒造成的损伤</p>
+</li>
+<li>
+<p>治疗可能导致跌倒的任何疾病</p>
+</li>
+<li>
+<p>物理疗法</p>
+</li>
+</ul>
+<p>首先应该治疗损伤，比如头部伤、骨折、韧带扭伤和肌肉拉伤。</p>
+<p>接下来应治疗可能导致跌倒的疾病，防止以后再次跌倒。比如心率缓慢合并眩晕的患者应该按照起搏器。在允许的情况下，停用某种具有潜在风险的药物，或减少剂量，或用其他药物替代。</p>
+<p>理疗师以及职业治疗师可以帮助老年人提高行走及平衡能力，恢复跌倒发生后丧失的自信。他们也可以提供避免跌倒的小方法。治疗专家也会鼓励老人保持积极的心态。理疗以及指导下的平衡训练都会降低跌倒的风险。</p>
+<h5 id="h16-h69">跌倒的预防</h5>
+<p>老年人可以做许多简单、实用的事情来帮助降低跌倒的风险。</p>
+<ul>
+<li>
+<p>规律锻炼：力量训练可以改善腿部肌肉的强度，进而提高行走时的稳定性。太极拳以及其他平衡性训练，比如单腿站立则有助于提高平衡能力。应根据患者的需求制定锻炼计划。许多老年人中心、健身中心或其他健康俱乐部会针对老年人的需要提供免费或便宜的团队锻炼课。</p>
+</li>
+<li>
+<p>选择合适的鞋子：最好选择坚固防滑并且为踝部提供支撑的低跟鞋。</p>
+</li>
+<li>
+<p>坐着或躺着后应慢慢起身，并在活动前停顿片刻：这样做有助于减少头昏的发生，同时给身体充分的时间进行调整。</p>
+</li>
+<li>
+<p>学习简单头部动作：称为 Epley 手法的简单头部手法可以帮助一些患有良性阵发性位置性眩晕 (BPPV) 的老年人。Epley 手法用特殊的方式转动头部。这种动作多数情况下第一次是由医生来指导的，但老人也应该有所了解，一旦在需要时可以自己进行重复。</p>
+</li>
+<li>
+<p>审查正在服用的药物：患者应该询问医生或其他医务人员，自己正在使用的处方药和非处方药是否会增加跌倒的风险。如果证实使用了此类药物，医生应该根据情况让其减量或停用。</p>
+</li>
+<li>
+<p>定期进行视力检查：佩戴合适的眼镜可以有效防止跌倒。积极治疗青光眼和白内障（这些疾病会限制视力）。</p>
+</li>
+<li>
+<p>向理疗师征求减少跌倒风险的方法：有些老年人需要理疗师指导进行行走训练，尤其是那些需要步行器和手杖等辅助设施的患者(见图)。理疗专家可以安装或调整其他辅助设施（例如轮椅上的可拆卸踏板），并教他们如何使用。</p>
+</li>
+</ul>
+<p>手杖的合适高度</p>
+<p>正在从腿部受伤或手术中恢复的人，使用的扶杖高度正确与否很重要。太长或太短的扶杖可能造成腰背疼痛、姿势不正和走路不稳。扶杖应拿在患腿对侧。</p>
+<p>有时可以避免或纠正环境中的危险因素（见表）。</p>
+<p>减少环境中的危险因素仅仅是一方面，学习如何安全应对这些潜在的危险更为重要。有时，人们需要更多地注意潜在的危险并思考如何能安全的完成日常活动。比如，在每个房间内安装无绳电话或将手机装在衣服口袋里就可以避免因着急接听电话带来的风险。</p>
+<p>当然，跌倒也不能完全预防。所以，很有可能摔伤髋部的患者（比如骨质疏松症患者）应该积极补充钙质和维生素
+D，尽可能增加他们的骨骼强度，同时服用其他处方药以减缓骨质的流失。护理机构或居住护理机构中的一些人可能会考虑佩戴髋关节保护器，即在髋关节上包裹含塑料和泡沫垫的内衣。如果护理机构的人士常佩戴髋关节保护器，可以预防髋部骨折，但它们对于在家独立生活的人士则没那么有效。</p>
+<p>老年人应学会正确应对跌倒，以减少对跌倒的恐惧。一旦跌倒不能站起，应该采取俯卧的姿势，爬到家具（或其他可以支持身体的设施）旁，利用家具让自己站起来。</p>
+<p>老年人也应该有良好的求救渠道。比如在离近地板的地方安装电话。也可以安装紧急呼救系统（医学警报装置），可以及时通知别人前来帮助。大多数该类装置都有一个安装在项链上的报警按钮，按下按钮就可以报警求助。按下按钮就可以报警求助。</p>
+<p>最后，尽管预防跌倒至关重要，但专家们也认识到，完全杜绝跌倒对所有人而言可能并不现实。跌倒预防与伤害防护相结合的平衡策略，往往能取得最佳效果。可以采取措施来减轻跌倒时受伤的严重程度。例如，髋部骨折高风险人群佩戴髋部护具（带衬垫的特殊内衣）可能有所受益。通过充足的钙和维生素
+D
+摄入来保持强健的骨骼，并在医生建议时配合使用治疗骨质疏松症的药物，有助于在跌倒时预防骨折。这种兼顾跌倒预防与伤害防护的综合方法，在降低跌倒严重后果的同时，有助于维持人的独立生活能力与生活质量。</p>
+<p>在家里预防跌倒的清单</p>
+<p>在家里预防跌倒的清单</p>
+<p>在家里预防跌倒的清单所有房间|
+方便触及的电源开关增加灯具数量或更改照明类型（例如：运动感应灯、触控感应灯）不要让电线或延长线妨碍通行（可增设插座或将电线整理至不碍事的位置）不要使用破损或边缘卷曲的地毯或地板材料（松动的地毯可用胶带粘贴或钉牢，或选用带有防滑背衬的地毯）无绳电话坚固的家具（没有松动的腿、轮子或转环）
+清理走廊和楼梯间的杂乱物品清理过道
+---|---
+厨房| 方便拿取物品的橱柜（位置介于腰部与眼部高度之间，不必俯身或拉伸）防滑地砖
+卧室| 方便触及的床头灯放置小夜灯固定或防滑地毯或墙到墙地毯
+浴室|
+可以升高的马桶座圈把手防滑地砖放置小夜灯淋浴或浴缸旁放置防滑带或橡胶垫使用沐浴鞋或沐浴椅（让平衡能力受损的老年人坐着沐浴）卸掉锁，或使用可从门两面打开的锁
+起居室（客厅）| 固定或防滑地毯或墙到墙地毯椅子上安装扶手
+楼梯（内部和外部）| 充足光照加固扶手防滑脚踏楼梯的高度小于 15 厘米（大约 6 英寸）用色彩鲜艳的贴纸清晰标示台阶位置</p>
+<h5 id="h16-h70">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国疾病控制与预防中心</p>
+</li>
+<li>
+<p>美国国家老龄化理事会（NCOA）</p>
+</li>
+<li>
+<p>美国国家安全理事会</p>
+</li>
+</ol>
+<h3 id="h16-h71">老年人的步态障碍</h3>
+<h4 id="h16-h72">老年人的步态障碍</h4>
+<p>步态障碍是指人们行走方式的异常，如步行速度、平稳性、对称性或平衡性丧失。</p>
+<p>走路、从椅子上站起身、转身和俯身对于独立活动的能力很重要。步态速度、从椅子上站起所需的时间以及一只脚在另一只脚前站立的能力（前后脚站立姿势）有助于预测老年人的日常活动能力，例如购物、旅行和烹饪。</p>
+<p>无辅助行走需要大脑各区域协调，这些区域控制注意力、力量、感觉以及感官知觉和肌肉收缩的协调（见图），以便安全、稳定地行走。痴呆症和其他神经系统疾病可损伤这些脑部区域，从而显著影响行走。</p>
+<h5 id="h16-h73">正常的年龄相关步态变化</h5>
+<p>随着人们衰老，某些步态要素发生正常变化；其他要素则不会变化。</p>
+<p><strong>行走速度（步态速度）</strong> 在大约 70 岁之前保持不变，然后会减慢。步行速度是预测一个人寿命的重要指标——其重要程度堪比慢性病数量和住院次数。在 75
+岁时，步速较快者相比步速较慢者，更有可能再活 5 至 10 年。</p>
+<p>由于老年人步距较短，因此步行速度变慢。步长缩短（从一次脚跟着地到下一次脚跟着地的距离）的最可能原因是小腿肌肉无力。小腿肌肉推动身体向前，小腿肌肉的力量随着年龄增长而下降。但是，与年轻人相比，老年人似乎更多地使用髋部屈肌和伸肌来弥补小腿力量下降。</p>
+<p><strong>步频</strong>
+，即在一分钟内的步数，不会随着年龄增长而减慢。每个人有自己的习惯步频，与腿长相关。高个子的人以较慢的步频走路，步距更长；矮个子的人以更快的步频走路，步距更短。</p>
+<p><strong>双足站立</strong><strong>时间</strong>
+是在跨步过程中双脚都着地的时间。与仅一只脚着地时相比，一步当中的这个阶段是向前移动的更稳定体位。双足站立所花费的时间百分比会随着年龄增长而增加。当老年人走在不平坦或光滑的表面上、不平衡或害怕跌倒时，他们可能会花更多时间采取双足站立。他们可能看起来好像在冰上行走。</p>
+<p><strong>步行姿势</strong>
+随着年龄增长仅会发生轻微变化。老年人直立行走，不前倾。但是，老年人走路时骨盆向下旋转更多，腰背部弯曲增加（称为腰椎前凸）。通常，腹肌无力、髋屈肌紧绷和腹部脂肪增加是这种姿势改变的原因。老年人步行时，其腿部横向旋转（脚趾向外）约
+5 度，这可能是因为髋关节向内旋转能力丧失或为增加稳定性。迈步相时，脚离地的距离不随年龄而变化。</p>
+<h5 id="h16-h74">步态异常变化</h5>
+<p>许多疾病可能导致步态功能失调或不安全。常见原因有：</p>
+<ul>
+<li>
+<p>神经系统疾病，包括痴呆和帕金森病</p>
+</li>
+<li>
+<p>肌肉或骨骼疾病，包括椎管狭窄</p>
+</li>
+</ul>
+<p>步态异常可能以各种方式出现，某些类型的异常有助于医生了解导致步态问题的原因。</p>
+<p><strong>不对称：</strong>
+健康人的身体在行走时会匀称运动（即左右两侧的运动幅度相等）。如果一个人在行走时始终无对称性，则通常是单侧神经或骨骼和关节问题，例如，髋部或脚踝疼痛引起的跛行。如果丧失对称性的原因不明显，则原因可能是脑部功能障碍或使用某些药物。</p>
+<p><strong>丧失同步性：</strong>
+步态的正常同步性包括以规律、有节奏的方式移动上肢和下肢，并平稳地协调肢体。同步性使人能够前进。影响步态特定方面的神经或肌肉骨骼疾病会导致同步性丧失。</p>
+<p><strong>开始或继续行走困难：</strong>
+老年人可能难以开始或继续行走。当他们开始行走时，他们的脚似乎卡在地板上，这通常是因为他们没有将自己的体重转移到一只脚上，以使另一只脚向前移动。医生可能会检查有无运动障碍，例如帕金森病或正常颅压性脑积水，以找出造成这种步态问题的原因。一旦步态开始，一个人的步伐应该是连续的，每迈一步所需时间的变化很小。僵住、停止或几乎停止通常表示步态谨慎、害怕跌倒或大脑额叶出现问题。拖脚行走是不正常的（并且是绊倒的危险因素）。拖脚行走的原因包括帕金森病以及神经损伤引起的足部无力和/或麻木。</p>
+<p><strong>后退步态：</strong>
+后退步态是指一个人在尝试开始行走时无意中后退或在行走过程中向后倒。医生可能会检查是否有大脑额叶的问题、帕金森病、梅毒、小中风或进行性核上性麻痹等可能的病因。</p>
+<p><strong>足下垂：</strong>
+由于受累肌肉无力或麻痹，足下垂者很难抬起脚的前部。迈出脚步时，人的脚趾会拖拉向下。为避免脚趾拖行，足下垂患者可能会在走路过程中将腿抬的比平时高。足下垂可能由神经损伤或肌肉无力引起。</p>
+<p><strong>步长短：</strong> 步长短可能是由于担心跌倒或神经或肌肉问题引起。步长短的腿通常是健康腿，当一个人行走时在问题腿上花费的时间少于正常腿时，就会发生步长短。</p>
+<p><strong>步宽增加：</strong>
+随着步态速度的降低，步宽通常会略微增加。膝盖、髋或小脑问题可能导致宽步态。步宽变化不定（向一侧或两侧倾斜）可能是由于脑部问题导致肌肉控制不佳所致。</p>
+<p><strong>环行：</strong> 环行是指前移时足部呈弧形而不是直线移动。骨盆肌无力或弯曲膝关节困难可导致环行。</p>
+<p><strong>前倾：</strong> 脊柱后凸、帕金森病或某些类型的痴呆（尤其是血管性痴呆和路易体痴呆）患者可能在走路时会向前倾。</p>
+<p><strong>慌张步态：</strong>
+慌张步态是指步子逐渐加快（通常向前倾），可导致人们中断步行而开始跑步，以防止向前跌倒。慌张步态可发生在帕金森病患者中，罕见情况下，为多巴胺阻断药（如某些抗精神病药）的副作用。</p>
+<p><strong>躯干倾斜：</strong> 躯干侧身倾斜的人可能是在代偿关节炎或足下垂引起的关节痛。</p>
+<p><strong>手臂摆动的变化：</strong> 患有帕金森病或血管性痴呆的人可能在走路时很少摆动手臂或根本不摆动手臂。阻断多巴胺的药物的副作用也会引起手臂摆动的改变。</p>
+<h5 id="h16-h75">步态评估</h5>
+<p>医生试图通过以下方法确定尽可能多的导致步态障碍的潜在因素：</p>
+<ul>
+<li>
+<p>讨论患者的主诉、担忧和与活动能力相关的目标</p>
+</li>
+<li>
+<p>观察患者在有和无辅助装置（如扶杖或助行器）时的步态（如果安全的话）</p>
+</li>
+<li>
+<p>评估步态的所有组成部分（步态的起始、右步长和步高、左步长和步高，步频以及对称性）</p>
+</li>
+</ul>
+<p>医生会进行体检，并询问有关行走困难、平衡或以上两者的开放式问题，包括患者是否跌倒（或害怕跌倒）。医生还会询问某些方面的能力，例如患者是否可以上下楼梯；坐上或离开椅子、进出淋浴间或浴缸；需要时能否步行购买和准备食物以及做家务。医生将评估患者的肌肉力量，特别是小腿和大腿。</p>
+<p>有时，医生会进行检查，包括计算机断层扫描（CT 扫描）或磁共振成像 (MRI)，以确定异常步态是否由脑部、脊柱或身体其他部位的疾病导致。</p>
+<h5 id="h16-h76">步态障碍的治疗</h5>
+<p>步态障碍并不总是需要治疗或纠正。缓慢、异常的步态可以帮助老年人在没有他人协助的情况下安全地走路。但是，医生可能会提议治疗患者的步态问题，以帮助改善生活质量。治疗方法包括锻炼、平衡训练和辅助设备。</p>
+<h6 id="h16-h77">力量训练</h6>
+<p>活动能力有问题、身体虚弱的老年人可以通过锻炼计划改善。步行或力量（阻力）训练可以减轻关节炎患者的膝疼痛并改善步态。阻力锻炼可以改善力量，尤其是当体弱且步态缓慢时。患者通常每周需要进行
+2 至 3 个培训课程，直到达到他们的力量目标。在每次锻炼中使用良好的姿势对于减少酸痛或受伤很重要。</p>
+<p>可建议使用压腿机（或升降椅，带配重背心或腰部配重）、踏步机、爬楼梯和伸膝机的组合，以加强与步行有关的所有大肌肉群。</p>
+<h6 id="h16-h78">北欧式健步走</h6>
+<p>北欧式健步走是指能进行全身锻炼的行走锻炼。这项锻炼涉及使用可调节长度的步行杖。与传统步行相比，北欧式健步走运动利用了肩膀和手臂肌肉，需要更大幅度的骨盆旋转，增加步长和步行速度。在启动北欧式健步走计划时，身体虚弱的步行者需要监督和培训，以安全地使用步行杖。</p>
+<h6 id="h16-h79">平衡训练</h6>
+<p>许多患平衡问题的人通过平衡训练可改善病情。首先，医疗保健专业人员帮助人们在站立时保持良好的站姿和平衡。然后，教会人们注意脚上压力的位置，以及压力位置如何随缓慢倾斜或向左或向右转身而移动。人们可以练习向前倾（使用墙壁或柜台作为支撑）、向后倾（墙壁直接位于身后）以及向两侧倾斜。目标是用一条腿站立
+10 秒。</p>
+<p>平衡训练也可以更加动态化。动态平衡训练可以包括单姿势慢动作、简单太极拳动作、前后脚（脚跟紧贴脚趾）行走、边走边转身、向后走、绕行虚拟物体（例如地板上的条纹）、缓慢向前弓步和缓慢舞蹈动作。</p>
+<h6 id="h16-h80">辅助设备</h6>
+<p>辅助设备，例如扶杖和助行器，可以帮助人们保持活动能力和生活质量。物理治疗师帮助选择合适的设备，并教人们如何使用它。</p>
+<p><strong>扶杖</strong>
+对因膝或髋关节炎引起的疼痛或足部周围神经病变的人特别有用，因为扶杖会将有关表面或地板类型的信息传递给握扶杖的手。四脚扶杖（底部有四个小脚）可以稳定患者身体，但通常会减缓步速。扶杖通常用在疼痛或无力腿的另侧。许多商店中购买的扶杖过长，但可以将其调整到正确高度（请参见图）。</p>
+<p>如果手臂和肩部有足够的力量使用助行器，<strong>助行器</strong>
+可以比扶杖更好地减轻关节承受的力和疼痛。助行器具有良好的稳定性，并能适度地保护人们免受向前跌倒的伤害，但是对于平衡失常的人来说，助行器几乎无法或完全无法防止防止向后跌倒。在开助行器处方时，物理治疗师有时会考虑提供稳定性和最大化步行效率的竞争性需求。具有大车轮和制动器的四轮助行器效率最高，但稳定性较差。</p>
+<p>手杖的合适高度</p>
+<p>使用高度合适的扶杖很重要。太长或太短的扶杖可能造成腰背疼痛、姿势不正和走路不稳。扶杖应拿在弱侧腿另侧。</p>
+<h5 id="h16-h81">步态障碍的预防</h5>
+<p>按推荐水平进行体力活动可帮助老年人维持活动能力，即使是患有疾病的老年人。</p>
+<p>规律行走或维持体力活动的生活方式对保持健康步态至关重要。不活跃的不良影响是很大的。每天进行 30
+分钟的常规步行锻炼是保持活动能力的最佳单项运动。但是，在平坦的地形上行走并不会帮助身体虚弱者增加力量。步行路程中包含倾斜表面（如斜坡）有助于保持腿部力量。使用可调节扶杖或拐杖可以为老年人提供信心和安全感。</p>
+<p>预防措施还包括力量和平衡训练。</p>
+<h3 id="h16-h82">老年司机</h3>
+<p>疾病</p>
+<h4 id="h16-h83">老年司机</h4>
+<p>驾驶为老年人提供了自由、独立和与社区的重要社交互动，这是许多人在年轻时视为理所当然的事情。但驾驶的权利取决于安全驾驶的能力。老年人的某些疾病会影响驾驶能力，并可能导致严重的后果，例如在交通事故中造成驾驶员、乘客或行人受伤甚至死亡。所以，衰老造成的功能损害就像黄色交通指示灯一样，要求人们对驾驶权进行重新评估。</p>
+<p>很多因素损害了老年人的驾驶能力。在这些因素中，随着年龄增长，年龄相关的反应时间变化以及视力、认知和/或肌肉疾病较为常见。老年人经常使用药物治疗疾病，而某些药物可以产生镇静作用，并且损害驾驶能力。当然，有些影响因素是可控的。</p>
+<p>您知道吗……</p>
+<ul>
+<li>老年人在十字路口比其他年龄组更容易发生机动车撞车事故。</li>
+</ul>
+<h5 id="h16-h84">碰撞率及交通违规</h5>
+<p>平均来说，老年司机的年碰撞率较年轻司机低。然而，与年轻司机相比，涉及老年司机的交通事故更可能涉及多辆车，并导致严重的伤亡。值得注意的是，如今老年人的驾驶距离比前几代人更长，驾照的持有时间也更长，而且这种趋势预计还会持续下去。</p>
+<p>未能让右方的车先行（通常是因为他们“视而不见”）是老年司机中比较常见的交通违规行为。而且老年人完全融入交通存在很多困难，在交通路口，尤其是左转弯时会遇到很多问题。这些困难是由以下几点造成的：</p>
+<ul>
+<li>
+<p>同时评估多个路况信息（多任务）存在困难</p>
+</li>
+<li>
+<p>判断来车或物体的速度存在困难</p>
+</li>
+<li>
+<p>视野减小</p>
+</li>
+</ul>
+<p>当然，老年司机比年轻司机更认真仔细。许多没有影响思维和判断的医学疾病（例如痴呆）的老年驾驶者开始限制他们的驾驶，以改善安全性。他们会避免在黄昏和夜间、车流高峰或恶劣天气中驾驶。此外，老年司机较少在受伤情况下驾驶。</p>
+<p>对于老年司机，碰撞很少涉及一个车辆。通常会涉及多个车辆。</p>
+<p>涉及老年驾驶者的碰撞往往会导致严重伤亡。老年驾驶者易于受伤的原因尚不清楚，但可能是由于身体脆弱和存在一种或多种医学疾病，如骨质疏松症或心脏病。此外，老年驾驶者驾驶的车辆可能不耐碰撞。虽然死于机动车辆车祸的老年人人数也有所减少，但与其他年龄组相比，老年人越来越多地涉及致命的车祸，因为老龄人口正在增加。</p>
+<h5 id="h16-h85">驾驶能力受损的原因</h5>
+<p>驾驶是一个复杂的且需要同时精确完成的多任务。这一多任务的完成需要以下几方面的条件：</p>
+<ul>
+<li>
+<p>头脑清醒</p>
+</li>
+<li>
+<p>良好的判断、规划和决策能力</p>
+</li>
+<li>
+<p>精神和注意力集中</p>
+</li>
+<li>
+<p>反应敏锐</p>
+</li>
+<li>
+<p>协调力</p>
+</li>
+<li>
+<p>足够的力量</p>
+</li>
+<li>
+<p>上半身（躯干上部、肩膀和脖子）良好柔韧性</p>
+</li>
+<li>
+<p>腿部和足部感觉功能正常</p>
+</li>
+<li>
+<p>良好的视力及听力</p>
+</li>
+</ul>
+<p>上述能力的缺失会不同程度的影响驾驶效果。多种因素可能造成上述能力的缺失。事实上，随着年龄的增加，上述所有能力都逐渐下降，合并疾病的时候还会变得更糟。</p>
+<h6 id="h16-h86">衰老</h6>
+<p>衰老本身导致了力量、协调性、反应时间、注意力、视力及听力的逐渐下降。老年人精力有限，容易疲乏，尤其在需要注意力集中的情况下。他们在某一时间只能专注在一个任务。但是，衰老导致的变化是逐渐且缓慢的，多数安全事故并不是由于上述因素导致的。</p>
+<h6 id="h16-h87">医学状况</h6>
+<p>疾病常常困扰着老年人，尤其会给老年司机带来许多麻烦。例如，糖尿病控制不佳的驾驶者的血糖水平可能过高或过低。这种变化会干扰清晰的思维、注意力、精神集中力、视力和脚部感觉。</p>
+<p>患有老年痴呆（包括阿尔茨海默病）的老年驾驶者判断力差、记忆力下降和反应变慢，这些对驾驶都是非常危险的。即使在痴呆早期，拥堵的交通或道路上发生非预期事件时也会轻易让司机陷入混乱和不知所措。</p>
+<p>中风或所谓的小中风（短暂的脑缺血发作，即 TIA）会降低反应力、导致肌肉力量下降、使视野缺损、协调力下降等。</p>
+<p>癫痫发作会导致驾驶者在突然之间失去对环境的感知，甚至是失去意识。</p>
+<p>近期的心脏病发作有可能会增加眩晕或头晕的风险。</p>
+<p>关节炎使关节疼痛和僵硬，使活动受限，从而干扰了对汽车的控制。比如膝关节疼痛和僵硬影响对油门及刹车的控制。颈部关节的疼痛导致车辆转向及倒车困难。</p>
+<p>青光眼和黄斑变性是眼部疾病，会让弱光下或夜间驾驶变得困难。青光眼还能使视野变窄，导致司机对周边的车辆和建筑物“视而不见”。白内障多发生在老年人，来车的头灯或街灯都会对白内障患者造成炫光。</p>
+<p><strong>睡眠障碍</strong> ，最明显的是阻塞性睡眠呼吸暂停，可导致嗜睡，引发碰撞。</p>
+<h6 id="h16-h88">治疗性药物</h6>
+<p>许多老年人使用的药物可能会产生不良的副作用。药物副作用可能包括困倦，头晕，精神混乱以及其他干扰驾驶的症状。处方药和非处方药都可能会有副作用。当开始使用一种可能会影响视力、身体或心理功能的新药时，患者在前几天内不应开车，以确保没有副作用发生。</p>
+<p>影响驾驶的药物包括以下几类：</p>
+<ul>
+<li>
+<p>用于治疗惊厥发作的药物</p>
+</li>
+<li>
+<p>用于治疗恶心的药物</p>
+</li>
+<li>
+<p>抗组织胺药</p>
+</li>
+<li>
+<p>抗精神病药物</p>
+</li>
+<li>
+<p>苯二氮卓类或其他抗焦虑药</p>
+</li>
+<li>
+<p>用于治疗青光眼的药物</p>
+</li>
+<li>
+<p>用于治疗帕金森病的药物</p>
+</li>
+<li>
+<p>肌松药</p>
+</li>
+<li>
+<p>阿片类药物</p>
+</li>
+<li>
+<p>睡眠辅助药物</p>
+</li>
+<li>
+<p>一些镇静抗抑郁药</p>
+</li>
+</ul>
+<p>（另见美国食品和药物管理局的不适合驾驶车辆者使用的一些药物。）</p>
+<p>许多娱乐性物质，包括酒精和大麻，也可能影响驾驶。</p>
+<h6 id="h16-h89">情况</h6>
+<p>在不熟悉的路段或高峰时段驾驶，使司机心理压力陡增，从而导致驾驶困难。疲劳和精神不集中也会影响驾驶能力。驾驶时使用手机或发短信会增加车祸风险。尽管所有驾驶者都应避免这些分心来源，但由于年龄相关变化，老年人尤其容易受到影响，或出现注意力和/或多任务能力下降。许多汽车现在都有先进的预防碰撞技术，如车道偏离警告和盲点指示器。(请参见当今的汽车安全功能。)</p>
+<p>老年人跌倒与机动车辆碰撞风险增加有关，因为避免跌倒和避免碰撞都需要与视觉和运动系统协调认知，所有这些能力在老年驾驶者中都可能会降低。因此，减少跌倒风险的干预措施，如体育锻炼、平衡训练和减少镇静药物的使用，可能对改善步行和驾驶安全都有作用。</p>
+<p>对有些老年司机来说，唯一的不足就是近期缺乏驾驶经验。在一对伴侣中，一人比另一人驾驶时间更多是常见现象。当一对伴侣中的主驾驾驶者死亡时，另一人可能没有准备好恢复安全驾驶。有伴侣关系的老年人应该共同承担驾驶活动，因为不经常开车的人很有可能最终完全停止驾驶（也称为退驾）。</p>
+<h5 id="h16-h90">相应对策</h5>
+<p>随着年龄的增长，许多驾驶者开始自我调节驾驶习惯。例如，较年长的驾驶者可以不上长途高速公路、减少夜间驾驶、避开容易混淆的交叉路口和避免进行高风险驾驶行为（例如超速、尾随和酒后驾车）。对老年驾驶者来说，许多办法可以应对年龄相关因素带来的驾驶安全问题。</p>
+<h6 id="h16-h91">避免冒险</h6>
+<p>老年司机可以凭借多年的驾驶经验判别并规避驾驶中的危险状况。例如，随着年龄增加而更易感到疲惫，所以老年司机应尽量选择短程驾驶并在途中多休息。要避免高速公路以及出现拥堵或已知危险的路段。他们应避免在黄昏及夜间驾驶，否则很有可能出现眩光问题。他们应避免车流尖峰时段和恶劣天气驾车，并尽量避免不安全的左转弯。他们可能更喜欢只开熟悉的路线和位置。</p>
+<h6 id="h16-h92">驾驶时避免干扰</h6>
+<p>避免干扰对所有的司机来说都非常重要，尤其是对于老年司机。</p>
+<p>手机在司机遇到困难时可以用来和外界联络。但在驾驶中使用手机（即使是免提通话）是非常危险的。各州对于开车时使用手机有不同的法律，在一些州这样做是非法的。</p>
+<p>同样地，在驾驶过程中调节调频收音机或其他车载系统（比如导航、空调和可调座椅）、饮食、吸烟、阅读数字或纸质地图，甚至与其他乘客交谈，都会分散注意力并影响驾驶能力。</p>
+<p>司机应该将各种干扰降至最低。</p>
+<h6 id="h16-h93">应用技术</h6>
+<p>某些新技术可能对老年人有帮助。对于转头观察有困难的人，停车辅助系统可以通过摄像头或红外系统帮助倒车、停车或完成其他动作。其他对老年人有帮助的系统包括巡航控制系统，防抱死装置以及电子稳定系统都会提高汽车的牵引力和可控性。高级视觉系统包括夜间驾驶曲线照明（曲线形光线）和自动调节亮度的车前灯（根据来车情况自动调节远光灯和近光灯）。有些汽车提供盲点监视器、车道偏离和碰撞警告系统、备用摄像机，以及在其他车发出眩目的大灯光时可自动调暗的后视镜，从而减少眩光。有些汽车厂商尝试应用红外技术来提高夜间驾驶的安全性。</p>
+<p>有些厂家重新设计了某些手柄或把手的使用方式，使患有关节炎的驾驶者更容易操作。许多其它车辆设计，包括更低的车门、腰部支撑结构、加长的遮阳板、可调座椅和方向盘等，都对驾驶者尤其是老年驾驶者有很大帮助。自动驾驶汽车正在全国范围内进行试验，并且有可能在未来几年内投入使用。</p>
+<p>一旦发生事故，自动呼救系统可以帮助救援队伍快速到达出事地点。全球定位系统 (GPS)
+可能帮助老年驾驶者找到目的地。许多老年驾驶者都有智能手机，可以免费安装应用程序，以便在走失时家人可以使用 GPS 技术跟踪其位置。此外，GPS
+技术可以通过互联网监控多种驾驶行为（驾驶路线和行驶速度）。更多的新技术正在逐步应用在汽车上。</p>
+<p>随着越来越多的技术出现，老年人可能需要将更多的时间花在新技术使用的培训上。技术可能需要个性化，以便对每个人最有帮助。(请参见当今的汽车安全功能。)</p>
+<h6 id="h16-h94">参加驾驶者进修课程</h6>
+<p>协会提供改善驾驶安全的在线计划，其中一些专为老年人而设计。老年驾驶者可以通过驾驶者进修计划来帮助保持甚至提高他们的驾驶技能。有些组织（比如美国退休人员协会
+(AARP) 和美国汽车协会 (AAA)）都提供此类培训项目，以帮助老年司机适应老年期驾驶的挑战。而且，在某些州，参加此类培训项目可以减少保险费。AAA
+提供 RoadWise Driver，这是一项老年人防御性驾驶计划，专注于帮助老年人适应可影响驾驶能力的各种与年龄相关的变化，AAA
+还提供驾驶能力进修课程。</p>
+<p>老年司机还可学习旨在确保其车辆适合自己的课程，并从中受益。例如，可以对他们进行评估，以确保他们与方向盘的距离合适，座位高度合适，从而方便观察交通情况。正确调节反光镜可以帮助司机减少盲点。CarFit
+计划在全国范围内通过在线和各种面对面活动开展，提供有关如何“适配”人们的车辆以提高安全性的有用信息。</p>
+<h6 id="h16-h95">寻求医疗护理</h6>
+<p>采取健康生活方式并获得良好的医疗保健可以帮助老年司机避免驾驶困难。对老年人而言，保持健康的原因很多，包括保持安全驾驶能力。老年人应该定期就医，以评估可能损害他们驾驶能力的视力、记忆和思维能力以及肌肉力量问题。</p>
+<p>对某些疾病进行治疗也有助于提高驾驶能力。例如，白内障摘除术。对关节炎进行药物治疗及物理治疗可以提高灵活性及活动能力。对糖尿病的良好控制有助于避免血糖波动。治疗睡眠呼吸暂停可减少白天嗜睡。老年司机应该与医生或药剂师一起检查他们的药物，以确保副作用不会影响驾驶表现。</p>
+<p>许多州都有法律规定，某些疾病患者在确诊后的一个具体时间内被禁止驾驶。暂停的时间段多数用来对疾病进行治疗以使之稳定。比如，有些州要求癫痫发作、中风或短暂性脑缺血发作患者在发病后
+3 至 6 个月内暂停驾车。有任何可能影响驾驶能力的医疗状况的老年驾驶者，应遵循医生关于暂停期或其他驾驶行为调整的建议。</p>
+<h5 id="h16-h96">驾驶的决定</h5>
+<p>在某些时候，大多数老年司机（特别是那些患有严重医学损伤的司机）都面临着继续驾驶是否安全的决策。能力的下降使驾驶越来越危险。不能开车可能意味着失去自由和独立性。帮助需要停止驾驶的老年人找到参与每日或每周重要活动的可接受方法，这一点非常重要。许多引起人们对驾驶安全的担忧的相同因素，也会影响老年人使用公共交通工具的能力。</p>
+<p>某些时候家庭医生或家庭成员会意识到，该到了老人停止驾车的时候了。处理这些问题总是很难，但忽视问题会带来更大的麻烦。以下是一些实用的步骤，有助于使老年驾驶者在停止驾驶时感觉更舒服：</p>
+<ul>
+<li>
+<p>和他们共同讨论减少或停止驾驶的问题。</p>
+</li>
+<li>
+<p>帮助他们找到其他方式到周边活动。</p>
+</li>
+<li>
+<p>研究代驾或运送服务。</p>
+</li>
+<li>
+<p>保持老年人的活跃生活，并努力确保老年人能够有交通工具以参加日常活动。</p>
+</li>
+<li>
+<p>邀请家庭医生或朋友参与讨论。</p>
+</li>
+</ul>
+<p>许多出版物或在线资源可以帮助老人决定他们是否应该继续驾驶。（请参阅 AAA 的评估您的驾驶能力）。为可能担心老年驾驶者的家人和朋友提供的资源包括：</p>
+<ul>
+<li>
+<p>AARP：我们需要谈谈</p>
+</li>
+<li>
+<p>美国国家高速公路交通安全管理局 (NHTSA)：如何理解和影响老年驾驶者</p>
+</li>
+<li>
+<p>阿尔茨海默病协会 (Alzheimer's Association)：驾驶与痴呆症</p>
+</li>
+</ul>
+<p>绝大多数老人在医生和家人的劝告下能够决定何时停止驾驶活动。但对于有些老年驾驶者，比如老年痴呆患者，缺乏对自身驾驶能力的认知，他们坚持驾驶，即使收到医生明确的建议后仍不放弃。这种情况下，可以建议老人接受驾驶康复家或州驾照监督代理机构的评估。</p>
+<p>如果医生担心老年驾驶者，他们通常会将驾驶者转诊给驾驶康复专家。这些专家通常是职业治疗师，为有医疗问题的驾驶者提供全面的驾驶评估和康复服务。他们常常受雇于某家医院或大学，有些拥有私人门诊。他们可以评估驾驶者的安全性，提供车辆维修或配件，提供交通资讯服务或其他可替代的交通方式建议。</p>
+<p>在驾驶康复专家评估驾驶者并实施建议的更改后，医生可能会要求州驾驶许可机构对驾驶者进行重新测试。驾驶者本人或直系亲属也可以要求重新测试。它可能包括视力测试以及书面和道路测试。</p>
+<p>不同州的关于执照颁发的法规不同。例如，在某些州，驾驶者必须在州许可机构重新参加路考，才能维持驾照。关于要求医生报告有某些医疗状况和/或安全问题的司机的州法规也不尽相同。在一些州，医生必须报告任何被认为不安全的驾驶者。其他州有办法让家庭成员秘密报告家中年长驾驶者的驾驶问题。</p>
+<p>重要的是，人们应与自己的州许可部门（如机动车部门）联系，以了解其所在州的特定法规。在美国，州机动车辆管理局是有权暂停或吊销驾照并进行评估和审查的机构。医生和其他医务人员没有这种权力。不同国家和地区对老年驾驶者拥有和更新驾照都有不同的法律条款。</p>
+<p>危险驾驶的警示征象</p>
+<p>老年司机和家属需要考虑多种因素来确定继续驾驶是否安全：</p>
+<ul>
+<li>他们在开车时会迷路、忘记目的地或比平时晚回家吗？</li>
+<li>朋友或家人是否对老人驾驶担心或已不再搭乘他们的车？</li>
+<li>他们最近差一点出事故的情况是否增多？</li>
+<li>他们是否难以发现其他车辆、读懂道路和交通标志并对其作出反应？</li>
+<li>交通拥堵、繁忙路口或左转弯是否会让他们紧张？</li>
+<li>驾驶速度太慢或太快？</li>
+<li>当其他司机限速行驶时，他们是否仍觉得那些司机开得太快？</li>
+<li>驾驶是否会让他们感到压力或疲惫，或者他们在开车时会变得生气或思维混乱吗？</li>
+<li>来车的前灯或者路灯的眩光是否经常困扰他们？</li>
+<li>他们转动方向盘、踩脚踏板、倒车时从肩膀上方看向后方、躲避路缘石、不跨线开车、停车等是否有困难？</li>
+<li>他们有时会混淆油门和刹车踏板吗？</li>
+<li>过去一年他们是否有过他们是过错方的事故，或是因为他们的驾驶行为被警察拦下了？</li>
+<li>他们在过去的 1 到 2 年内跌倒过吗？</li>
+<li>他们在开车时会做出缓慢或糟糕的决定吗？</li>
+<li>是否有时忘了使用反光镜或信号，或忘记检查是否有来车？</li>
+</ul>
+<p>担心这些问题的老年司机及其家人可能需要与他们的医生交流，或咨询驾驶康复专家，了解如何提高驾驶安全性。</p>
+<h5 id="h16-h97">了解更多信息</h5>
+<p>以下是一些可能有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国汽车协会 (AAA)：老年驾驶者的安全和行动能力</p>
+</li>
+<li>
+<p>AAA：RoadWise Driver 计划</p>
+</li>
+<li>
+<p>AAA：评估您的驾驶能力</p>
+</li>
+<li>
+<p>AARP（美国退休人员协会）：驾驶者安全计划</p>
+</li>
+<li>
+<p>AARP：我们需要谈谈</p>
+</li>
+<li>
+<p>AAA、AARP 和美国职业治疗协会：CarFit</p>
+</li>
+<li>
+<p>阿尔茨海默病协会 (Alzheimer's Association)：驾驶与痴呆症</p>
+</li>
+<li>
+<p>USAging：交通</p>
+</li>
+<li>
+<p>美国高速公路交通安全管理局：了解老年驾驶者</p>
+</li>
+<li>
+<p>老年健康指南</p>
+</li>
+<li>
+<p>美国食品和药物管理局 (FDA)：不适合驾驶车辆者使用的一些药物</p>
+</li>
+</ol>
+<h3 id="h16-h98">为老年人提供护理</h3>
+<h4 id="h16-h99">老年人的连续医疗</h4>
+<p>老年人的医疗护理可能很复杂。在不同地区的人们常常有许多不同的医务人员。随着年龄增加，旅行和乘坐交通工具变得越来越困难。养老医保处方药计划覆盖的药物在不同保险公司也有所不同，而且经常改变。由全科医生或专门照顾老年人的医生（老年病学专家）领导其他从业者组成的医务人员团队，是解决这些复杂问题的最好方法。</p>
+<p><strong>连续医疗</strong>
+是一种理想的医疗保健方式，尽管医疗保健系统具有复杂性，并且在不同医疗条件下有不同的医务人员参与，但连续护理仍可在协作方式下为患者提供不中断的医护。处于这一链条上的每一个人，包括患者自身，都要相互交流，协调工作，制定看护目标并尽力完成之。</p>
+<p>但是，连续医疗不易实现，尤其在美国，医疗体系复杂且相互分割。当失去了医疗的连续性，患者无法充分了解自己的医疗问题，一旦遇到问题也不知道向何处咨询。</p>
+<h5 id="h16-h100">连续医疗遇到的难题</h5>
+<p>医疗的连续性是老年人面临的特定问题。老年人常常拥有多个医生和其他医务人员（每一个针对不同的器官或疾病），所以经常从一个医疗机构转向另一个（被称作医疗转换）。他们可能从多个私人诊室、医院、康复机构和/或长期机构获得医疗护理。</p>
+<h6 id="h16-h101">多名医生和其他医务人员</h6>
+<p>接受多名医生和其他医务人员提供的护理可能会破坏患者的医疗连续性。例如，一位医务人员可能未获得其他医务人员为患者提供或建议的医疗的最新和精确信息。该医务人员可能不知道其他相关临床医生的姓名，可能不会想与他们联系，或可能发现很难与他们维持联系。医疗信息被错误传达或误解，尤其当老年患者存在某种疾病，影响了他们的语言、视力或智力（认知）能力时，就更难以进行有效的交流。患者可能会向一位医务人员提及一个重要的细节，但不会向其他医务人员提及。</p>
+<p>为了确保医疗的连续性（和最优化），所有相关的临床医生都必须拥有其他医务人员所做工作的完整、最新和准确的信息，特别是关于已完成的测试和开具的药物。否则当信息丢失或交流不畅时就会出现下列情况：</p>
+<ul>
+<li>
+<p>重复进行某种没有必要的诊断性检查。</p>
+</li>
+<li>
+<p>采取某种不合适的药物或治疗。</p>
+</li>
+<li>
+<p>每个参与治疗的医务人员都想当然的认为其他医务人员已经提供了该项治疗，而没有采取相应的预防措施。</p>
+</li>
+</ul>
+<p>不同临床医生可能对患者的医疗护理有不同的观点。例如，医院的医生可能不同意全科医生关于是否需要进行手术的建议，或对患者出院后是否需要进入护理院有不同意见。患者和家属在不同医生的不同意见面前变得不知所措。</p>
+<p>使用多种处方药的老年人（很多老年人都有这种情况）会到不同的药房取药（比如每位专科医生的诊所附近的药房）。如果涉及多家药房，每家药房可能无法了解患者服用的所有药物，因此当新开的处方药与现有药物发生不良反应时，也无法知晓。</p>
+<h6 id="h16-h102">多种机构</h6>
+<p>从一家医疗机构转向另一家，比如从医院转到专业的护理机构，增加了出现错误的机会。医院可能开新药，这些药物可能与患者的其他药物重复或者发生不良反应。有时，可能会无意间遗漏患者仍然需要的、之前开处方的药物。即便有些用药变化是合理的，但这种变化并没有和所有参与的医务人员进行沟通，比如全科医生。</p>
+<p>为了避免上述问题，美国最近通过了相关条例，要求相关医疗保健组织不论改换医疗场所、开具新药、或改写现有处方都要重新进行药物核对。药物核对要比较患者的医嘱，了解以前服用的所有药物，以确定没有重复或遗漏。更换医疗机构时，老年人或看护者应询问医务人员是否进行了药物核对。</p>
+<p>如果患者不在医疗机构，他们和/或看护者应进行药物核对。患者应保留一份当前用药清单和一份过去用药（以及停用的原因）清单。然后，患者看过新的临床医生或进入或离开医院或其他医疗机构后，他们应检查新开的处方药是否与这些清单中的药物重复。如果患者发现以下药物，应立即与医务人员沟通：</p>
+<ul>
+<li>
+<p>与正在服用的药物重复的处方药</p>
+</li>
+<li>
+<p>与之前需要停用的药物重复的处方药</p>
+</li>
+<li>
+<p>缺少的药 - 之前在服用但没有在医疗机构当前用药清单中的药物</p>
+</li>
+</ul>
+<p>始终建议患者在出院或离开其他医疗机构（如康复中心或专业护理机构）后立即预约全科医生。人们应始终携带他们当前接受的药物列表以及所用的实际药瓶。然后，临床医生就能够审查出院时建议使用的所有药物和使用说明。</p>
+<h6 id="h16-h103">许多制度</h6>
+<p>健康保障体系中有许多制度影响了诊疗的连续性。这些制度是由政府、保险公司或专业医护机构制定的。例如，有些保险公司会限制患者就诊的医院。如果患者的全科医生不在该医院就职，可能无法在此提供医疗。而且，许多全科医生不会继续在医院或康复中心提供医疗。因此，在此类机构中的患者会接受新临床医生提供的医疗，而新临床医生又不熟悉患者的病史。患者或患者的看护者应确保向新临床医生提供所有相关信息，这一点非常重要。</p>
+<h6 id="h16-h104">缺乏医疗</h6>
+<p>如果患者不能获得医疗，连续医疗可能会中断。例如，老年人可能因为没有合适的交通工具，而错过后续约诊。他们可能会因为没有保险或自己无法承担医疗费用而无法到医务人员处就诊。</p>
+<h6 id="h16-h105">其他问题</h6>
+<p>患者可能会忘记或不知道与医务人员的预约。</p>
+<p>并非所有医务人员都参与所有养老医保托管护理计划。在看新的临床医生之前，参与养老医保托管护理计划的患者应该确认该医务人员是否参与他们的计划，以免他们面对意外的费用。</p>
+<h5 id="h16-h106">改善诊疗连续性的策略</h5>
+<p>改善诊疗连续性有赖于整个保健体系的努力，有赖于患者自身及家属的努力。</p>
+<h6 id="h16-h107">保健体系</h6>
+<p>医疗保健组织和一些政府规划相互协调有利于诊疗的连续性。保健体系本身也发展出一些对策。比如</p>
+<ul>
+<li>
+<p>跨学科医疗</p>
+</li>
+<li>
+<p>老年看护经理</p>
+</li>
+<li>
+<p>电子病历</p>
+</li>
+</ul>
+<h6 id="h16-h108">跨学科医疗</h6>
+<p>跨学科医疗是许多类型的医务人员提供的协作化医疗，包括医生、护士、药师、营养师、理疗师、职业理疗师、社工。这些医务人员针对患者治疗开展有组织的针对性工作，互相交流、合作并协商一致。跨学科医疗旨在确保患者可以安全轻松地从一家医疗机构转诊到另一家，并从一位医务人员处转到另一位。同时也确保针对每一个问题都由最专业的医务人员提供医疗护理且不重复护理。但目前，跨学科医护并不是任何地方都有。</p>
+<p>当治疗复杂或需要更换医疗机构时，跨学科医护就显得非常重要。尤其那些非常虚弱、患有多种疾病而需要由多个不同类型医务人员诊疗或者出现药物副作用的患者可从中获益。</p>
+<p>照顾特定患者的各种医务人员组成了患者的跨学科医疗团队。一位临床医生负责协调，他/她可以是患者的全科医生、社工或医疗经理。</p>
+<p>有时，跨学科团队中的医务人员不会经常在一起工作（临时团队）。他们在一起合作是为了满足某位患者的需要。在其他情况下，建立的团队中的这些成员会经常合作，为众多患者提供医疗服务。在一些护理院，医院或收容机构会有长期固定的医疗团队。</p>
+<p>团队成员讨论治疗方案，通知其他医疗人员注意患者健康状况的变化，治疗的变化以及检查结果。他们确保患者资料及时更新，并能在整个健康治疗体系中的不同时间和地点随时取用。这些做法使得医疗机构及医务人员更加方便、无伤害地进行变化。同时也避免了各种检查的重复，误诊和漏诊的风险也减少了。</p>
+<p>跨学科团队也包括患者自己以及家人或其他看护者。他们必须积极主动地参与医疗护理并与团队医务人员沟通交流，才能使跨学科医疗有效进行。</p>
+<h6 id="h16-h109">老年看护经理</h6>
+<p>老年看护经理都是专家，可确保老年人获得需要的所有帮助和医疗。多数老年看护经理是社会工作者或护士。也可能是团队成员之一。他们对需求及服务进行整体安排并监督执行情况。例如，他们可以安排家庭护士上门，或安排助手帮助家庭清洁或准备进餐。他们可以指定药房送药上门，甚至安排交通工具接送患者。老年看护经理可能隶属于医疗机构（如诊所）内部的某个团队。也可能由患者和家属按小时费率雇佣（这种情况下养老医保不予报销）。</p>
+<h6 id="h16-h110">电子（健康）病历 (EMR)</h6>
+<p>EMR包含数字格式的个人健康信息。EMR 旨在让所有医治某患者的医务人员在任何时候都能看到该患者准确、及时更新、清晰完整的信息。</p>
+<p>EMR 通常包含人口学信息和个人信息（如年龄和体重）、病史（包括生命特征、用药清单、过敏史和免疫状况）、检查结果（实验室检查和影像检查）以及计费信息。</p>
+<p>EMR 可以通过以下方式改善治疗</p>
+<ul>
+<li>
+<p>方便为患者提供治疗的临床医生更加轻松快捷地互相沟通</p>
+</li>
+<li>
+<p>减少由于临床医生缺少所需信息导致的错误和遗漏现象</p>
+</li>
+<li>
+<p>减少重复检查的次数</p>
+</li>
+<li>
+<p>减少治疗延误</p>
+</li>
+<li>
+<p>便于患者自己查看病历并在治疗过程中充分参与</p>
+</li>
+</ul>
+<p>但是，有很多不同的 EMR 系统。临床医生和医院常常无法读取由使用不同系统的临床医生和医院建立的病历。而且，EMR
+中信息的准确性依赖于前任临床医生输入的数据，并且数据输入通常非常耗时。患者应尽可能核查 EMR 中包含的信息。</p>
+<h6 id="h16-h111">患者自身</h6>
+<p>老年人及其看护者（可能是家庭成员，也可能是非家庭成员，或二者皆有）积极投入到对自己和家人的医疗过程中对提高医疗连续性大有裨益。比如，他们会更加了解哪些因素可影响连续性，医疗体系的原理以及可借助哪些人员（如看护经理或社工）来提高治疗连续性。对自身疾病的了解，对健康保险的细节的熟悉都有益于提高医疗连续性。</p>
+<p>积极参与始于沟通——提供和获取信息（另见充分利用医疗保健访视）。从疾病、治疗等各方面提出问题很重要。当老年人有一些特殊的医疗护理需求或问题时，自己或家属应该告知医务人员。例如，老年人经常需要有人帮助他确定哪些药物是养老医保处方药计划涵盖的。他们可能还在学习疾病预防方面需要帮助。</p>
+<p>患者或参与患者医疗护理较多的家属可以积极主动一些。例如，老年人或其看护者需要至少与一位医务人员（通常是全科医生）建立持续的关系，最大程度地减少由牵扯多位医务人员引起的问题。老年人可以与全科医生沟通近期病情和药物的变化，尤其是当专家作出新的诊断或改变治疗方案时。同时还可以要求医务人员之间互相沟通，以确保清楚传达信息并给予适当治疗。</p>
+<p>对患者而言，积极参与还包括以下健康的生活方式。例如，高血压患者可以坚持有益心脏健康的饮食，并经常锻炼。患者还可以在家里监测身体状况。例如，高血压患者可以检查血压，而糖尿病患者可以测量血糖水平。</p>
+<p>保存一份诊疗病历备份资料有助于患者参与到自身的医疗计划中来（另见处理医疗记录）。患者可以从全科医生那里得到资料复印件。这些资料包含了患者当前所患疾病，服用的药物，治疗和检查结果以及支付状况等所有信息。这些信息还可帮助患者向其他医务人员解释问题。为此设计了文件夹、活页夹、计算机软件和互联网程序。此外，许多医生办公室提供安全的在线门户网站，人们可以查看他们的实验室检查结果、处方信息和办公室就诊总结。</p>
+<p>当多个医务人员参与诊疗时，患者可自己保存一份治疗记录，包括检查和手术类型和日期以及诊断清单（参见侧栏）。至少，患者应当存留一份所有用药（包括处方药和非处方药）清单，并标注服用剂量和用药原因。每次就诊时，都应携带此记录。</p>
+<p>当患者去新的医院或新的医务人员处就诊时，要与新地点的人员确认已经收到他们的病历。</p>
+<p>在同一家药房或通过同一笔邮购订单购买所有药物（处方药及非处方药）、对药师有所了解也都相当重要。老年人可以询问药师关于所用药物的问题。还可以要求提供易于打开的容器以及易于阅读的标签。</p>
+<h4 id="h16-h112">老年人护理提供者：医务人员</h4>
+<p>老年人通常需要到多种具有符合其需要的技能的医务人员那里就诊。这种医护类型称作跨学科医护。了解每位医务人员的专业领域可以帮助患者更好地利用可用资源。</p>
+<h5 id="h16-h113">医生</h5>
+<p>老年患者可能会到多种不同学科的医生那里就诊：家庭医生、普通内科医生、各个领域的专科医生，如心脏病（心脏病科医生）或癌症（肿瘤学家）和外科医生。有时，普通内科医生和不同专科医生会以联合医疗的方式进行合作。联合医疗让医生之间的转诊和沟通变得更加方便，患者通常无需往返各地。</p>
+<p><strong>老年病学家</strong>
+常常是普通内科医生或家庭医生，他们经过培训专门从事老年人护理。老年病学家可以是患者的全科医生，也可以短期提供咨询服务。老年病学家经过培训，可同时应对多种老年疾病和问题。他们专注于在最大程度上提高身体机能和生活品质，并控制慢性疾病，而不是治疗。他们知道衰老会给身体带来怎样的变化，所以也更容易区分疾病和衰老的不同。他们对老年人的社会和情感需求以及生理需求进行评估。他们可以帮助老年人尽可能独立生活。以下患者看老年病学家最有可能获得益处：</p>
+<ul>
+<li>
+<p>非常虚弱</p>
+</li>
+<li>
+<p>患有多种疾病</p>
+</li>
+<li>
+<p>需要到多种不同学科的医生那里就诊</p>
+</li>
+<li>
+<p>使用多种药物，因此容易出现药物的副作用</p>
+</li>
+</ul>
+<h5 id="h16-h114">护士</h5>
+<p>护士可能就职于医生的诊所、医院、康复机构和长期看护机构、老年中心或患者家里。护士可以帮助有效地协调不同医务人员、患者及家属之间的信息沟通，而且可以更方便地解答老年患者对疾病或诊疗的疑问。护士可以指导老年患者如何进行日常保健，例如饮食、安全、压力控制、睡眠以及锻炼。其职责也包括监测生命体征（血压，心率，体温），取血化验，简单治疗以及训练患者自理。护士可以询问患者相关病史和家庭情况。</p>
+<p>注册护士可以完成绝大多数的老年看护任务。注册护士监督持牌实习护士 (LPN)
+和护士助手提供的护理。注册护士经过学习，可以开展体验，也可检查需要由医生进行评估的变化。他们还可以按照医生的处方进行给药。执业护士可以完成很多职责，但必须在注册护士的监督下完成。护士可能接受过专业领域的高级培训。接受过老年人护理领域高级培训的护士称为老年人专科护士。</p>
+<h5 id="h16-h115">执业护士 (NP)</h5>
+<p>执业护士 (NP) 指经过额外的诊断和治疗方面培训的注册护士。因此，执业护士 (NP) 比注册护士的职责更多。他们可以开处方，并预约检查。有一些执业护士
+(NP) 经过专门培训以服务于老年人，称作成人老年病科执业护士 (NP)。家庭执业护士 (NP)
+也接受了有关老年人护理的培训，但老年人护理方面的培训着重程度不如成人老年病科执业护士 (NP)。</p>
+<h5 id="h16-h116">医生助理 (PA)</h5>
+<p>医生助理的某些工作职责和医生或执业护士 (NP) 相似，但要接受医生的指导和监督。他们的职责包括：</p>
+<ul>
+<li>
+<p>询问患者的健康状况（病史）</p>
+</li>
+<li>
+<p>体格检查</p>
+</li>
+<li>
+<p>预约诊断性检查</p>
+</li>
+<li>
+<p>配合医生进行治疗</p>
+</li>
+<li>
+<p>协助手术</p>
+</li>
+<li>
+<p>常规操作，比如注射，缝合</p>
+</li>
+<li>
+<p>给患者提供治疗计划信息，帮助患者改变生活方式（比如提供科学饮食及锻炼的信息）</p>
+</li>
+</ul>
+<p>医生助理可以任职于许多机构，包括长期看护机构。也可以在患者家里提供服务。有些医生助理专门从事老年患者治疗。</p>
+<h5 id="h16-h117">药师</h5>
+<p>除了配药，药师还要对医生处方进行评估，确保患者用药的正确性。药师可以检查以确保老年人没有使用对他们有特殊风险的药物（参见表“尤易在老年人中导致问题的部分药物”）。药师还应确保说明清楚，并包含剂量和服药次数的信息。他们会了解患者的处方和替换用药。这样，可以核实药物之间的相互作用。他们还向其他医务人员提供关于如何为老年人合适用药的信息。</p>
+<p>在医院和其他住院机构中，药剂师在药物核对中发挥重要作用。药物核对是就患者的用药情况创建最为完整准确的清单，并将该清单与患者病历或医务人员开具的用药医嘱进行比对的过程。该过程是为了避免药物重复或遗漏，确保一切无误。应在每一次转换治疗时进行药物核对。</p>
+<p>一些药师专门从事老年人护理。有时被称作药物顾问（高级护理）。他们通常在护理院工作。</p>
+<h5 id="h16-h118">营养师</h5>
+<p>营养师对身体摄取所需营养进行评价。如果身体的需求得不到满足，营养师会针对选择哪些食物以及如何烹制食物提供具体建议。大量老年人，尤其是护理院的老年人，都营养不良。许多老年人可以从营养师那里得到帮助。</p>
+<h5 id="h16-h119">理疗师</h5>
+<p>可能需要不同种类的理疗师，具体取决于患者的疾病和问题。</p>
+<p>理疗师可以对身体机能有障碍的患者进行评估和治疗，例如行走困难、体位变化障碍（站立、坐下、躺下）、从床到椅子移位困难、抬举或弯腰困难等。这些患者多数存在中风、截肢或髋部手术等情况。治疗可能包括锻炼、热疗、超声和体位治疗（例如，坐在适合体型和身体结构的椅子上，确保患者尽可能舒适）。</p>
+<p>职业理疗师对无法从事特定活动，尤其是生活不能自理（例如穿衣服或洗澡）以及在工作和其他日常活动中存在障碍的患者给予评估和治疗。</p>
+<p>语言理疗师对理解和使用语言有困难的人提供帮助。他们也可以帮助吞咽困难的人，特别是中过风的病人。</p>
+<h5 id="h16-h120">社工</h5>
+<p>社工协助患者出院并转移到其他机构。帮助填写保险和其他表格。帮助患者确定在家接受服务还是在社区接受服务并协助安排。他们对患者的反馈进行评价。</p>
+<p>社工组织家庭成员共同讨论健康管理重大事务。很多社工指导患者应对疾病带来的焦虑，抑郁及各种困难。</p>
+<p>绝大多数社工对老年人的需求非常熟悉。但仍有一些经过培训专门服务于老年人，以确定他们是否需要指导或额外的帮助。</p>
+<h5 id="h16-h121">护士助手</h5>
+<p>护士助手就职于医院、康复机构、护理院、救助社区或其他医疗机构，并接受护士的指导。他们经过一般培训，可以对健康状况进行简单评估，如测量体温、脉搏和血压。</p>
+<p>他们还经过培训，可以帮助应对日常活动，如洗澡、穿衣和进食。</p>
+<p>护士助手可以是对信号灯或铃声等求助信号做出响应的人。</p>
+<h5 id="h16-h122">家庭健康助理</h5>
+<p>家庭健康助理可提供家庭相关服务，如备餐、洗衣和做轻松的家务。</p>
+<h5 id="h16-h123">医学伦理专家</h5>
+<p>医学伦理专家帮助解决医护过程中出现的道德方面的冲突。比如医务人员和家庭成员对某种似乎无效的治疗是否应停止存在不同意见。医学伦理专家可以是医生，或其他医务人员、律师或其他经过医学伦理培训的人员。有些医院有医学伦理专家或者一个专业团队。</p>
+<h4 id="h16-h124">老年人护理提供者：家属和朋友</h4>
+<p>有些老年人的家属、朋友、邻居等可以或愿意提供帮助和照顾。这些人被称作看护者。有时宗教人士或其他组织可以提供帮助，甚至可以以低廉的成本完全替代传统看护者。看护者可以帮助老年人进行最基本的活动（比如进食、穿衣和沐浴）、简单家务（比如做饭、清洁、购物、付账和除草）及其他任务（如按处方用药）。看护者可能提供每周几小时到全天候的护理。</p>
+<p>许多看护者是 家庭照顾者，即患者的配偶或子女，大多数是女性。很多看护者除看护外还要做全职或兼职的工作。</p>
+<p>确定老年人是否需要看护有时是有困难的。对下述方面进行观察有助于家庭成员决定老年人是否需要看护：</p>
+<ul>
+<li>
+<p><strong>进食：</strong> 衣服经常被食物弄脏吗？ 无法解释的体重减轻？</p>
+</li>
+<li>
+<p><strong>站起入座或就寝起床：</strong> 患者在起床或站起来前是否会来回晃动几次？ 是否需要借助附近的家具或物体做支撑物？ 入座时是否存在跌坐情况？ 患者起床或站起时是否经常跌倒？</p>
+</li>
+<li>
+<p><strong>如厕：</strong> 衣服是否会弄脏或弄湿？</p>
+</li>
+<li>
+<p><strong>沐浴：</strong> 皮肤和头发是否很脏？</p>
+</li>
+<li>
+<p><strong>仪容：</strong> 看上去是否不整洁？</p>
+</li>
+<li>
+<p><strong>行走：</strong> 患者看起来站不稳还是跌倒？</p>
+</li>
+<li>
+<p><strong>服用处方药：</strong> 服用处方药的时间是否比规定的时间长？ 处方药是否在规定的时间前服用完？ 所有的药物是否被混放在同一个容器内？ 是否有多个容器装有相同的药物？</p>
+</li>
+<li>
+<p><strong>使用电话：</strong> 能够有效的电话交流吗？ 在家的时候可以随时接听电话吗？</p>
+</li>
+<li>
+<p><strong>管理财务：</strong> 是否未及时偿还账单？ 是否经常被告知账户透支？</p>
+</li>
+<li>
+<p><strong>购买杂货和备餐：</strong> 是否有足够的食物？ 食物是否过期？ 锅和壶是否经常干烧？ 火炉经常忘了关上？</p>
+</li>
+<li>
+<p><strong>洗衣：</strong> 衣服洗了吗？</p>
+</li>
+</ul>
+<h5 id="h16-h125">收益和挑战</h5>
+<p>尽管家庭成员看护是一项困难的工作并造成压力，却有明显的收益。许多人选择看护配偶、父母、伴侣是出自爱和尊敬以外的原因。也许有时候并不完全被人理解，他们还是以给其他人的生活带来了变化，而觉得找到自己生活的新的意义。然而，即便如此，也还是没有人充分准备好接受可能面临的挑战。</p>
+<p>在面临以下情况时，看护者将面临身体上，精神上，经济上和情感上的巨大挑战：</p>
+<ul>
+<li>
+<p>看护者可能要处理所有的家务，给患者洗澡穿衣，确保患者按要求服药，甚至处理患者的经济事务，或者是上述工作的总和。</p>
+</li>
+<li>
+<p>他们可能需要拿出所有的积蓄来照顾依赖于他们的父母或配偶，他们或者还不得不丢掉自己的工作来照顾他们的亲人。</p>
+</li>
+<li>
+<p>他们需要不断地满足患者的精神需求。</p>
+</li>
+<li>
+<p>他们有时需要放弃自己的爱好和各种活动。</p>
+</li>
+<li>
+<p>家庭成员之间因经济或体力的付出而发生矛盾。</p>
+</li>
+</ul>
+<p>如果看护者本身身体比较虚弱，或者看护工作并不是出于自愿，尤其是面对不配合或具有攻击性的患者时，情况就更令人难堪。</p>
+<p>复杂的工作职责以及照顾老年人要面对的冲突常常使看护者感觉孤立无援，影响他们的社交，甚至威胁到他们的工作。长此以往积累的恼火、挫败感、自责、焦虑、压力、抑郁等情绪使看护者感觉极其无助甚至精疲力竭（另见看护压力）。这些感受有时称为看护倦怠。看护倦怠可能随时在任何人身上发生，但更容易发生在一整夜照顾毫无自理能力的不能被单独搁置的患者之后的几近崩溃的看护者员身上。在最糟糕的情况下，如果看护者没有及时意识到或寻求到帮助，这种倦怠现象很可能导致错待老人，包括弃护、甚至虐待老年人。</p>
+<p>为了确定如何提供老年人需要的看护，并避免看护倦怠，看护者应常与不同的医务人员进行沟通，包括社工、看护经理（确保老年人可以获得所有所需帮助和护理方面的专家）、全科医生、护士和/或理疗师和职业治疗专家。看护者也应当有相应的对策来使自己更好的提供服务，同时避免看护倦怠。</p>
+<p>避免看护倦怠</p>
+<p>以下方法有助于避免看护倦怠</p>
+<ul>
+<li>了解患者疾病的病因、症状，以及对患者的长期影响</li>
+<li>预期患者和所需医疗护理水平的变化</li>
+<li>尽可能地让患者自己处理问题或做决定</li>
+<li>了解自身的弱点</li>
+<li>不要埋怨患者发火、挫折感或难以控制的行为等表现，也许那是疾病（比如痴呆）的症状</li>
+<li>避免争论并学习如何重新引导困难的对话</li>
+<li>与其他家庭成员或朋友讨论工作职责，并在需要的时候寻求帮助</li>
+<li>与其他有相似经历的朋友或支持团队成员交流感受</li>
+<li>注意科学规律的生活起居，规律的运动并保证充足的睡眠</li>
+<li>定期进行放松，休闲活动</li>
+<li>了解患者的经济状况</li>
+<li>避免自身经济出现困难</li>
+<li>与看护者相关组织保持联系</li>
+<li>在需要时使用日间护理或临时看护，获得临时休息</li>
+<li>雇佣家庭看护助手，或其他医务人员，比如持牌执业护士或护士助手</li>
+<li>必要时与心理辅导员、治疗师或神职人员交谈</li>
+<li>记住生活辅助机构或护理院可能是最好的选择</li>
+</ul>
+<h5 id="h16-h126">远程看护</h5>
+<p>在现代交通高度发达的社会，有些家庭成员可能相隔数百或数千英里。距离因此也使得老年家庭成员获得照顾变得更为复杂。远程看护提供者（常常是成年子女）将面临许多挑战。</p>
+<p>良好的交流常常很难维持。家庭成员常常感到他们不能全面的或准确的了解老年人的需要怎样的生活，从而不知如何下手。即使知道老人的需求，家庭成员也觉得能做的并不多，除非他们在老人的身边。</p>
+<p>家庭成员可以根据以下步骤远程提供照顾，同时减少麻烦：</p>
+<ul>
+<li>
+<p>定期打电话或视频通话，这使得电话双方的每个人都踏实、安心</p>
+</li>
+<li>
+<p>通过电子邮件或电视会议进行交流</p>
+</li>
+<li>
+<p>附近找一个能定期拜访，并且一旦出现情况可以立刻通知看护者的人</p>
+</li>
+<li>
+<p>如果购物、备餐和进食有困难，可以预约某种形式的餐饮配送服务</p>
+</li>
+<li>
+<p>安装家庭安全系统</p>
+</li>
+<li>
+<p>安装个人紧急呼救系统（比如医疗报警装置）</p>
+</li>
+</ul>
+<p>而且，家属应保存预立指示的副本，如生前遗嘱或医疗律师永久授权书，以便家人需要急救时提供帮助。家属还应该知道，他们的家人是否被下达便携式医嘱，也称为生命维持治疗医嘱
+(POLST) 或维持生命治疗的医疗指示
+(MOLST)。便携式医嘱传达晚期疾病患者的临终关怀决定。便携式医嘱与预立指示的不同之处在于，它仅应用于晚期疾病患者，它以医嘱形式为紧急决定提供治疗计划，着眼于病人的现状而不是未来假设的状况。</p>
+<p>在老年人居住的社区，有些人对各种医疗资源非常熟悉，家庭成员可以从他们那里得到帮助。老年患者的全科医生也可以帮助整合医疗资源。也可以安排老年看护经理从整体上协调看护工作。在美国，一些选择提供面对面护理的远程家庭成员可能会受益于根据家庭和医疗休假法
+(FMLA) 提供的就业保护。</p>
+<h5 id="h16-h127">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>上门送餐服务：因行动不便而难以购买食物、准备膳食或与他人交往的个人获得的营养膳食和安全性检查的信息</p>
+</li>
+<li>
+<p>家庭病假法(FMLA): 美国劳工部对 FMLA 规定和法规的描述</p>
+</li>
+<li>
+<p>AARP：家庭照顾：美国退休人员协会（AARP）家庭护理资源</p>
+</li>
+<li>
+<p>老年健康指南：美国政府为老年人及其看护者建立的老年服务数据库</p>
+</li>
+<li>
+<p>2020 年美国看护：美国看护者比率、看护者和接受看护者的人口统计资料、对看护者的财务影响等数据由美国国家看护联盟 (NAC) 和美国退休人员协会 (AARP) 提供</p>
+</li>
+</ol>
+<h4 id="h16-h128">提供老年人看护的场所</h4>
+<p>各种机构可为老年人提供医疗保健。</p>
+<h5 id="h16-h129">医务人员办公室</h5>
+<p>大多数老年人在全科医生诊室获得医疗服务。诊所可以在医政大楼，医务室，医院或其他可能得地方。诊断性的检查，包括验血、X
+光等常常在诊所进行，或者在就近的医务室进行。有些医生的诊所可以提供某些治疗，比如理疗。</p>
+<h5 id="h16-h130">医院</h5>
+<p>医院提供最全面的医疗服务。特别对老年人而言，住院会增加某些问题风险，如感染、褥疮、意识错乱和失禁。由于存在这些风险，老年人只有在病重的情况下才应该住院。老年人可通过急诊室或者是经过某个医生预约后住院。</p>
+<p>在医院中，某个医生（可能是患者的全科医生，专家或医院的医生）主管某位患者的诊疗。有时也包括其他一些医生。护士可以提供一天 24
+小时的照顾，随叫随到，但医生的去留并无定时。护士随时可以提供照顾，但医生的上下班时间并不固定。</p>
+<p>医院中许多的其他人员也可以提供照顾。它们包括</p>
+<ul>
+<li>
+<p>药师</p>
+</li>
+<li>
+<p>营养师</p>
+</li>
+<li>
+<p>物理治疗师</p>
+</li>
+<li>
+<p>职业治疗师</p>
+</li>
+<li>
+<p>社工</p>
+</li>
+<li>
+<p>医疗技师</p>
+</li>
+<li>
+<p>护士助手</p>
+</li>
+<li>
+<p>志愿者</p>
+</li>
+</ul>
+<p>患者住院多久部分是由患者疾病的诊断，严重程度以及出院后是否需要继续看护等决定的。相关医务人员应确定患者是否需要或者需要何种类型的继续看护。这种继续看护可能由康复机构或长期看护机构或由探访护士在患者家中进行。</p>
+<p><strong>观察护理</strong>
+是在医院内对患者的护理，这类患者的病情不允许其回家，但也并没有严重到需要住院的程度。通过观察护理，医务人员可以进行检查，并进行一两天的治疗，然后再决定是否需要让患者住院。虽然并没有真正住院，但此类患者将在急诊室、专门的观察室或普通病房接受短暂观察。住院和观察的区别很重要，因为养老医保会将观察护理视为门诊服务。因此，养老医保不给付观察护理之后的康复服务。</p>
+<h5 id="h16-h131">外科中心</h5>
+<p>外科中心是进行当日手术或其他手术的地方。这类手术都需要相对复杂的麻醉过程，在医生诊所难以完成，但不需要在医院过夜。一般例如内镜检查，结肠镜检查，白内障摘除等。外科中心可以隶属于医院，也可以是独立的。</p>
+<p>许多没有医院的社区都有外科中心。患者可以就近解决问题，不用到远处的医院。</p>
+<h5 id="h16-h132">康复机构</h5>
+<p>出院以后，遗留严重功能障碍的患者需要在康复机构进行持续的功能恢复。康复机构可能位于医院或护理院，也可能自成一个独立的机构。提供熟练的护理和身体、职业和语言治疗。通常，住院
+3 天的患者有资格享受养老医保对康复机构费用的赔付。在某些情况下，包括某些 Medicare Advantage 计划，可以豁免 3 天住院要求。</p>
+<p>患者入住康复机构后，跨学科团队会预估入住的时间。对于老年人，一般从数天到数月不等。预先制定康复目标，每天评估进展。以便随时按照需要调整总体治疗类型和量。</p>
+<p>有些老年人能够在家通过家庭保健获得康复治疗，或在康复中心门诊获得康复治疗。</p>
+<h5 id="h16-h133">家庭健康看护</h5>
+<p>身体虚弱或者近期刚出院或离开康复中心的患者常常需要家庭看护。这种看护通常由家属和/或朋友提供。但如果无法提供此类帮助或者家属与朋友可以提供的帮助无法满足老年人的需要，老年人可以获得家庭健康看护机构提供的家庭健康看护服务。这些机构会派遣注册护士、理疗师、家庭健康助理和/或社工，具体取决于患者的需要和保险范围。</p>
+<p>在患者家中提供上门诊疗的医务人员人数正在增加。这类护理团队包括医生、执业护士
+(NP)、药师和社工。上门诊疗带来了很大帮助，因为对老年人而言更加方便，并且医务人员可以了解患者的平常生活环境。</p>
+<p>在家里还可提供终末期护理 (临终关怀)。</p>
+<h5 id="h16-h134">社区服务</h5>
+<p>在美国，社区中的老年中心可以提供生活支持或保健护理。在社交、娱乐、继续教育以外，老年中心还可以提供餐饮服务，这对许多不能自己做饭的老年人来说是相当重要的。</p>
+<p>日间护理中心是另一种社区服务。日间护理中心收取服务费。但是，他们可以让看护者在白天免于提供照护，例如让看护者继续工作。一些日间护理中心还提供一些保健护理。例如，这些中心有一位值班护士和/或护士助理。护士可以测量血压，确保患者按要求服药，并且提供保健信息。护士助理可以在白天照顾老年人的如厕需求，并根据需要帮助喂食。出现医疗问题时，护士可以联系患者的全科医生或家属。一些日间护理中心为轻微至中度痴呆患者提供日间照顾，有些也可以提供理疗。</p>
+<p>社区提供的其他服务包括餐饮配送服务（如上门送餐服务）、交通服务、日常活动协助、支持小组、临时看护等。一些宗教团体也提供许多类似的服务。此类服务多数都很便宜，甚至是免费的。</p>
+<p>患者可以从医院出院处、病例管理部门、家庭医学看护机构、当地保健部门或宗教团体获得社区服务的相关信息（包括老年中心）。也可以在互联网上查找老年人护理中心。</p>
+<p>您知道吗……</p>
+<ul>
+<li>一些老年人日间护理中心有职班护士来提供保健护理，如查血压等。</li>
+</ul>
+<h5 id="h16-h135">急性期后护理和长期护理</h5>
+<p>急性期后护理是出院后立即对需要更多护理，但显然不需要长期护理的人士提供的护理。急性期后护理机构提供各种健康服务，包括熟练的护理以及身体和职业康复，以帮助人们恢复体力和身体机能。大多数人最终都回到自己的家中。但是，有些人不能恢复其全部功能，可能需要长期护理。</p>
+<p>许多老年人都关注长期需要看护这一问题。随着患者年龄变大，需要长期护理的可能性显著增加。因为老年人患慢性病和出现机能问题的概率更大。护理的时间长度从数周到数年不等，甚至需要终生护理。</p>
+<p>长期护理的重点在于帮助患者正常生活。可以尽可能帮助患者实现生活自理，提高自主生活的能力。这些活动包括基本日常活动（例如进食、穿衣、沐浴、整理仪容和行走）以及其他活动（如购物、管理账单和财务、洗衣、清洁等）。长期护理包括医疗保健方面的帮助，例如测定生命体征、监测体重和帮助服药。大多数长期看护机构也可以提供社交和娱乐活动。</p>
+<p>许多人第一次体验急性期后看护和长期看护是从出院开始的。在患某种疾病或受伤后，许多老年人部分或完全丧失了自理能力。因此，虽然他们的情况足以达到出院条件，但仍需进入急性期后护理和长期看护机构进行康复与恢复。这种转变从生理上及心理上都对患者有很高的要求。他们不得不进行调整，以适应睡眠、洗澡、穿衣服、吃东西和其它日常生活方面的许多新面孔及新常规。但往往是变化太快，根本来不及调整。</p>
+<p>大多数人将长期看护与改换住所相联系起来，常去的地方有：</p>
+<ul>
+<li>
+<p>某个家庭成员的家</p>
+</li>
+<li>
+<p>老年社区</p>
+</li>
+<li>
+<p>生活辅助社区</p>
+</li>
+<li>
+<p>托老机构</p>
+</li>
+<li>
+<p>关怀社区</p>
+</li>
+<li>
+<p>护理院</p>
+</li>
+</ul>
+<p>老年人可能特别担心搬到某个机构。有些人出于社会原因和经济原因入住护理机构。最常见的原因是身体问题和/或心智（认知）问题以及缺少充分的社会支持。</p>
+<p>可以选择哪种看护类型部分取决于个人原因（医疗、机能、社会和情感）、偏好和经济情况和社会资源（如长期医疗保险、州豁免计划和家属意愿以及提供帮助的能力）。一个人可以在家在其配偶的照顾下生活。而另一个情况类似的没有家庭支持的人可能就需要在护理院接受照顾了。了解多种长期护理机构可帮助患者选择合适的时间和地方接受长期护理。每种长期护理机构都提供不同的服务和保健护理水平。</p>
+<p>选好看护类型后，还必须仔细挑选具体的看护机构。同种类型的不同机构在环境、服务（包含保健护理）、活动、生活安排以及制度上都有非常大的差别。有时候区别仅仅在价格上，当然，即使价格在相同范畴内，不同机构的服务质量也是不同的。</p>
+<p>长期看护的类型</p>
+<p>长期看护的类型</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>长期看护的类型类型</th>
+<th>服务</th>
+<th>一般居住场所</th>
+<th>资金提供</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>生活辅助社区</td>
+<td>餐饮（在公用的用餐室或患者居室）社交和娱乐日常生活辅助需要时有些机构可提供紧急监控系统（比如对讲机和呼叫器）、护士和理疗师服务及 24</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>小时监控</td>
+<td>公寓或有时仅是一间带卫生间的居室</td>
+<td>绝大多数是自费或由长期看护保险支付一些地区由医疗救济计划提供少量帮助</td>
+<td></td>
+</tr>
+<tr>
+<td>托老机构</td>
+<td>餐饮（一般是在公用的用餐室，或在特定情况下，在患者的居室）就诊或到商店的交通社会活动帮助个人护理，有时可帮助服药（例如提醒患者吃药）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>有公用走廊的居室</td>
+<td>绝大多数是私人基金</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>关怀社区</td>
+<td>餐饮（通常在公用的用餐室，但需要更多护理和在自己房间用餐的人除外）交通社交和娱乐尽可能的提供日常生活辅助和必要时的医学看护</td>
+<td>根据需要而不同</td>
+<td></td>
+</tr>
+<tr>
+<td>绝大多数是私人基金如果需要专业护理则由养老医保和医疗补助计划提供</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>护理院</td>
+<td>餐饮日常生活辅助有经验的护士提供 24 小时护理康复治疗（理疗、职业治疗、呼吸治疗和语言治疗）临终关怀现场医生督导</td>
+<td>有公用走廊的居室</td>
+<td></td>
+</tr>
+<tr>
+<td>私人基金医疗救济计划如果在住院 3 天或更长时间后每天需要护理，在认证护理院接受短期专业护理的 Medicare（在某些情况下可豁免 3</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>天住院的要求，包括某些 Medicare Advantage 计划）</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>推迟进入长期看护机构的需要</p>
+<p>并不是所有人都愿意进入长期看护机构，尤其是护理院。以下问题是进入长期护理机构的常见原因。以下这些情况常常是进入长期看护机构的原因，但是有时这些问题是可以解决的，从而可以推迟或避免进入长期看护机构。<strong>尿失禁
+：</strong>
+尿失禁的患者很难居家护理，但尿失禁很可能由于某种可治愈的疾病引起。但是，尿失禁很可能由于某种可治愈的疾病引起。治疗疾病可能会治疗失禁。所以家属或看护者应及时与医生沟通，明确疾病是否可治。<strong>日常活动障碍：</strong>
+一些装置可以很好的辅助患者活动。物理或职业治疗师或家庭护士可以提供上门服务，同时推荐合适的辅助装置并指导患者使用，使患者在家能继续安全进行活动。<strong>痴呆
+：</strong>
+照顾痴呆患者可能非常困难且令人沮丧。但是家庭成员可以学习如何应对老年患者令人沮丧或使人崩溃的行为。例如，为尽可能减少患者走失带来的麻烦，家属可以为其佩戴确认身份的腕带，或者购买或租用监控装置。积极学习照顾痴呆患者的方法可以有效推迟其进入长期看护机构的时间。<strong>看护者倦怠
+：</strong>
+动机强烈的家属通常可以提供细致的护理。但是，提供此类护理会对看护者的身体和情绪造成不利影响。与医务人员交谈会有所帮助。他们可以提供关于看护支持团队以及临时（缓解）看护团队的信息。<strong>经济问题：</strong>
+患者可以购买涵盖家庭护理的长期护理保险。这种护理通常包括为患者提供个人护理，例如洗澡、整理仪容和进食。这种保险可以推迟患者去长期护理机构的时间。</p>
+<h5 id="h16-h136">临终关怀</h5>
+<p>对于患有进行性加重不可治愈的疾病，已无多少时日的患者，临终关怀可以改善症状、缓解疼痛、帮助患者及家属理性面对死亡。临终关怀可能会在以下地方提供</p>
+<ul>
+<li>
+<p>患者的家</p>
+</li>
+<li>
+<p>护理院</p>
+</li>
+<li>
+<p>临终关怀机构</p>
+</li>
+</ul>
+<p>临终关怀通常由全科医生、护士、社工以及经过临终关怀培训的其他人员进行。药剂师、心理辅导员、理疗专家、伦理学家和训练有素的志愿者也常常涉入其中。</p>
+<p>临终关怀人员都需要确保满足患者的所有生理和心理需求以及家属和看护者的需求。接受临终关怀的大多数患者在去世之前不需要去医院。因此，他们可以在更加舒适温馨的环境中、在亲人的陪伴中离世。</p>
+<p>临终关怀护理还包括帮助家属认识患者去世前的生理指标，了解患者去世时要做什么，帮助他们应对失去亲人的痛苦。</p>
+<h5 id="h16-h137">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>上门送餐服务：因行动不便而难以购买食物、准备膳食或与他人交往的个人获得的营养膳食和安全性检查的信息</p>
+</li>
+<li>
+<p>老年健康指南：美国政府为老年人及其看护者建立的老年服务数据库</p>
+</li>
+<li>
+<p>美国临终关怀基金会公司：提供给公众和医疗保健专业人士的有关死亡、濒死和悲伤的信息</p>
+</li>
+</ol>
+<h4 id="h16-h138">居家老年人看护</h4>
+<p>老年人身体虚弱，特别是在出院或离开康复机构后需要居家看护。通常由家庭成员、朋友或亲友共同提供简单的看护。更复杂的护理可能需要医务人员（如注册护士和理疗师）和其他人员（如家庭健康助理和社工）到家提供服务。此类护理通常由保健护理机构进行协调，在医生的监督下进行。护理可以是短期的，也可以是长期的。如果患者无法出门（这通常意味着他们只有在预约就诊或需要急救时才能离开家），养老医保会提供服务。</p>
+<p>可能需要护士更换敷料或注射药物。</p>
+<p>理疗师有助于卒中患者恢复体力，恢复肢体的平衡及活动能力。</p>
+<p>可能需要家庭健康助理协助患者购物、备餐、利用轮椅外出、散步或沐浴。</p>
+<p>社工可以总体评价对患者服务的质量，并在需要时推荐进一步的照顾。社工也可以帮助安排约诊时的往返交通。</p>
+<p>采用家庭保健护理时，所有人员之间的沟通非常重要。应将患者的身体状况变化立即报告给患者的护士或医生。</p>
+<p>可以提供哪些居家服务？</p>
+<p>可以提供哪些居家服务？</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>可以提供哪些居家服务？类型</th>
+<th>服务</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>药物</td>
+<td>护理理疗、职业治疗和晤谈临时护理和临终关怀马桶、轮椅及助步器等耐用医疗设备 静脉给药（静脉内）透析管饲或静脉补液呼吸机帮助呼吸针对特定部位的 X</td>
+</tr>
+<tr>
+<td>光、心电图和验血等诊断性检查</td>
+<td></td>
+</tr>
+<tr>
+<td>非医疗</td>
+<td>个人护理，如帮助进食、洗澡、洗头、如厕和穿衣帮助打扫房间呼救设备（个人应急响应系统）提供监督的安全系统餐饮配送服务</td>
+</tr>
+</tbody>
+</table></div>
+<p>有时候，全科医生会牵头组建医务人员团队为慢性病或残疾患者提供更好的居家看护服务。这种形式被称作患者家庭中心。在一些情况下，团队其他成员的护理经理可能负责协调护理。</p>
+<p>居家护理可以很大程度减少安置于护理院的需求，并且在适当安排家庭健康助理和护士出诊时更便宜。</p>
+<h5 id="h16-h139">经济问题</h5>
+<p>养老医保涵盖专业护理类别的家庭健康护理服务，包括伤口护理、监测心力衰竭或糖尿病等疾病。但是，此类保险的金额和时间有所限制。当患者不再需要专业看护以后，所有花费都要自付。长期看护保险和医疗救济计划（对于有资格参保的人）覆盖居家看护服务。退伍老兵也能根据自己的需要及残疾程度享受不同的居家养老。</p>
+<p>对于保险涵盖的家庭健康护理，医生必须证明家庭健康护理是必需的，对于养老医保，患者必须符合养老医保对居家护理的要求。</p>
+<h5 id="h16-h140">养老医保全覆盖计划 (PACE)</h5>
+<p>养老医保全覆盖计划（PACE）是养老医保和医疗救济计划提供的福利政策。PACE 仅在美国某些区域实施，年满 55
+岁并且符合所在州标准要求的患者都可以申请居家看护。虽然如有需要，可提供护理院护理，但 PACE 计划提供的服务使得几乎所有参与者都可居家养老。</p>
+<p>PACE提供跨学科团队，包括医生、护士、理疗和职业治疗专家、社工、营养师和司机。团队提供服务多在成人日间健康中心，而且每天都有，这一项目来提供到健康中心的交通，有些服务可在家中完成。该计划提供到健康中心的交通。有些服务可在家中完成。</p>
+<p>请参见 PACE 计划搜索，获取参与州和所提供计划的清单。</p>
+<h5 id="h16-h141">家庭保健护理的其他模式</h5>
+<p>为了让患者在家就能享受到保健护理服务，已开发出几种新式保健护理模式。其目的在于提供更高质量的护理和管理，让老年人不再奔波于医院和护理院，在家和社区即可接受保健护理。总体而言，这些模式不仅涉及传统的家庭健康服务，还扩展了其他服务。其中一些模式正在美国各地区进行测试，称为示范项目。</p>
+<p>独立居家示范 (IAH) 模式由养老医保和医疗救助服务中心 (CMS)
+申办。在这种模式下，身体虚弱、无法轻易离家的老年人可在家中接受来自医生或其他医务人员（如执业护士或医生助理）的护理。该模式旨在让老年患者免于奔波，不用去医院，在家中即可接受护理。要接受这一护理模式，需满足以下条件：老年患者必须无能力离家，并且必须患有
+2 到 3 种慢性疾病。</p>
+<p>在家庭医院 (HAH)
+模式下，医疗机构可在患者家中提供医院级别的护理。大多数参与者是病情非常严重的老年患者。该模式的目标在于减少患者住院天数、降低住院成本、提高患者满意度和改善疾病预后。大多数情况下，这些患者通常病情稳定，但需要长期接受医院级别的专业护理，例如医生、执业护士
+(NP) 或医生助理每日问诊，以及每日监测患者病情。2020 年，CMS 启动了家庭急性医院护理 (AHCAH)
+计划，为医院提供更大的灵活性，以照顾居家患者。</p>
+<p>由 CMS 开发的紧急分类、治疗和运送 (ET3)
+模式为救护车医疗团队决定患者的收治点提供了更多灵活性。救护车医疗团队可以不将患者运送到医院急诊科，而是咨询执业护士 (NP) 或医生助理，按照执业护士
+(NP) 或医生助理的指导，将患者运送到紧急护理中心或医生诊所，或直接在患者家中开始治疗。执业护士
+(NP)或医生助理可能就在救护车内，也可能需通过远程医疗取得联系。</p>
+<h5 id="h16-h142">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>养老医保全覆盖计划(PACE)：来自 Medicare &amp; Medicaid 服务中心 （CMS） 的有关获得 PACE 福利的信息</p>
+</li>
+<li>
+<p>老年健康指南：美国政府为老年人及其看护者建立的老年服务数据库</p>
+</li>
+<li>
+<p>独立居家示范：提供该居家护理模式（仍在测试中）相关信息的资源</p>
+</li>
+<li>
+<p>紧急分类、治疗和运送 (ET3)：提供该护理模式详细信息的资源</p>
+</li>
+</ol>
+<h4 id="h16-h143">社区成人日间服务</h4>
+<p>老年人的日间护理可能包括</p>
+<ul>
+<li>
+<p>治疗病症</p>
+</li>
+<li>
+<p>维持患者的健康状况</p>
+</li>
+<li>
+<p>提供社会活动或精神卫生保健（如集体治疗）</p>
+</li>
+</ul>
+<p>患者可以每周有几天前往日间护理机构活动几小时。许多全职照顾老年人的家庭成员可以带老年人去这些机构，从而得到暂时的休息（称为临时护理的服务）。这样做，可以帮助延迟或避免入住护理院。</p>
+<p>在美国，只有大约 4,100 个成人日间护理项目，而护理院则超过 15,300 家。大多数日间护理项目都很小，只能为大约 20
+位老年人提供服务。然而，总的来说，这些日间护理项目在任何一天都会为超过 20 万名老年人提供服务。</p>
+<p>有几种类型的日托项目。</p>
+<p><strong>日间医院</strong>
+可提供复杂的检查和治疗、康复服务和细致的专业护理。这种医院专门针对正在恢复的患者提供，如近期患过中风、接受截肢手术或发生骨折，但在夜间可以返回家中的患者。全科医生或医院有时会将患者送到日间护理医院。这些机构通常提供一段时间（6
+周至 6 个月）的护理，由于相对于患者人数而言，工作人员人数很多，因而价格昂贵。</p>
+<p><strong>维持日间护理计划</strong>
+提供有限的专业护理（例如筛查和监测慢性病）和身体锻炼。目标是防止患者精神和身体状况发生退化，以尽可能长期维持或改进患者机能，并防止慢性病加重。而且，这些计划还包括提升患者自我形象的活动，提供鼓励，并防止孤独、隔离和孤僻。维持计划可提供长期护理，与日间医院相比，价格低廉。</p>
+<p><strong>社会日间护理计划</strong>
+提供咨询、集体治疗、维持或改善心理机能的活动、补偿损失战略以及社会和消遣活动。这种机构与老年人中心或精神卫生保健中心很像，可为患有痴呆或精神疾病的老年人提供护理。</p>
+<h5 id="h16-h144">经济问题</h5>
+<p>养老医保不涵盖日间护理服务。资金通常来自《美国老年法案》（提供资金以帮助维持老年人机能和独立生活）、养老医保豁免计划、长期护理保险和/或者自费。</p>
+<h4 id="h16-h145">临时护理</h4>
+<p>临时护理可为老年人提供临时护理，以便长期看护者可以暂时休息。在美国，一半以上的州都有临时护理计划。计划可提供几种照顾方式：</p>
+<ul>
+<li>
+<p>由临时护理机构或家庭健康护理机构提供居家护理</p>
+</li>
+<li>
+<p>由成年人日间护理中心、临时护理合作社或独立临时机构提供社区护理</p>
+</li>
+<li>
+<p>长期护理机构（如托老机构或护理院）</p>
+</li>
+<li>
+<p>医院</p>
+</li>
+</ul>
+<p>临时护理持续的时间各异。资金来自医疗救济计划、拨款和自费。</p>
+<h5 id="h16-h146">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国退休人员协会 (AARP)：为家庭照护者提供资源和信息</p>
+</li>
+<li>
+<p>美国国家老龄化研究所(NIA)：提供给照护者的关于临时看护服务和费用的信息</p>
+</li>
+</ol>
+<h4 id="h16-h147">老年社区</h4>
+<p>老年社区是为那些生活可以自理，但需要某些帮助（比如整理房间）的老人设计的。有些老年人在需要更多的帮助前，会选择入住老年社区。他们不愿承担料理一个大家庭和庭院的责任，或者他们感觉孤单寂寞，因些选择入住老年社区。</p>
+<p>老年社区由一组公寓，复合房屋或独立屋构成。这些社区可以提供室内外维护、交通、娱乐设施和现场护理服务，还有机会提供社区餐饮、洗衣和房屋清洁等服务。这些服务使身体条件较好的老年人能够独立生活。老年社区常组织一些群体活动，比如旅游，游戏之夜或讲座（外请演讲者）等。有些社区有娱乐设施，比如游泳池和高尔夫课程。房屋也是专为老年人设计的。例如，这些房屋可能只有一层楼，设有无障碍轮椅门道，以及安装在浴室中的扶手和其他设备。老年社区有效的推迟了一些老年人进入其他长期看护机构的时间。</p>
+<p>有些老年社区是某个关怀社区的一部分。关怀社区（也称为持续护理老年社区）提供老年人在晚年需要的所有护理。</p>
+<p>由于老年社区差异很大，所以入住者应询问一些问题，确保所考虑的社区适合自己：</p>
+<ul>
+<li>
+<p>除了月费之外，还有没有入住费？ 月费包含哪些服务？</p>
+</li>
+<li>
+<p>生活方便与否？ 有没有银行、沙龙、邮局和杂货店？ 到当地购物区、医生诊所和其他医疗保健机构的交通是否便利？ 提供哪些社会活动和体育活动？</p>
+</li>
+<li>
+<p>有没有最低年龄限制？</p>
+</li>
+<li>
+<p>设施维护如何？ 居室和周围环境怎样？ 车位够用吗？</p>
+</li>
+<li>
+<p>有可以提供帮助的服务员吗？</p>
+</li>
+<li>
+<p>是否提供餐饮？</p>
+</li>
+</ul>
+<h5 id="h16-h148">经济问题</h5>
+<p>老年人可以通过共同出资的方式租用或购买社区内的住所，并可以像处理其他私人房产一样出售或转让权利而获得资金。一旦需要私人看护，他们常常自行付费或通过长期看护保险付费。</p>
+<h4 id="h16-h149">生活辅助社区</h4>
+<p>生活辅助社区旨在为老年人提供日常活动所需的帮助（例如洗澡、穿衣或按处方服药）。这些社区可为存在记忆问题、思维混乱或存在一定身体缺陷的老人提供帮助。有些社区拥有严密监护的专门照顾痴呆患者的单元。生活辅助社区也可以为老年夫妇（希望能继续生活在一起，但没有能力照顾对方）提供帮助。</p>
+<p>生活辅助社区可以有大有小，也可非常精致。住所可以有自己的公寓或带有卫生间的卧室，或与其他入住者共享卧室和卫生间。社区提供餐饮，日常生活辅助以及社交和娱乐服务，居民可以根据情况选择。为每位入住者制定服务计划，帮助确定他们需要或想要的服务与活动。各个社区提供的监护和保健护理监护程度以及具体服务和活动的内容有所不同，有时差异还很大。社区之间的服务存在差别，不同地区的相关制度条例也不同。</p>
+<p>一旦需要进一步治疗，居民可能不得不转移到其他机构，比如医院或康复中心，情况允许时再转回生活辅助社区。但是在离开期间，居民必须继续付费以保留社区内的住所。</p>
+<p>您知道吗……</p>
+<ul>
+<li>各个州的老年社区和生活辅助社区在管理上有所差异，在服务和实施上也差别巨大。</li>
+</ul>
+<p>进入生活辅助社区的老年人常常因为某种健康问题丧失了一定的自理能力，从而需要日常生活辅助。能在多大程度上提供帮助在不同社区间是不同的。生活辅助社区逐渐将目标放在为入住老年人的晚年生活提供帮助上。</p>
+<h5 id="h16-h150">经济问题</h5>
+<p>生活辅助社区通常较护理院便宜，因为他们提供的服务较少。但也可能仍然很贵。虽然养老医保不涵盖生活辅助社区的费用，但某些州的医疗救济计划可能会提供一些经济援助。许多长期看护保险可以支付生活辅助社区的大部分花费。</p>
+<h4 id="h16-h151">托老机构</h4>
+<p>通常，托老机构和生活辅助社区类似。适用人群是需要一定帮助的老年人，特别是个人照顾。托老机构也被称作“修养之家”、“成人看护之家”或“私人护理之家”。在托老机构，老年人通常居住的房间就像大学生宿舍一样，而不是公寓。一些机构的环境很像家里。</p>
+<p>托老机构的管理不像护理院那么严格，也不像生活辅助社区。有些提供较好的服务，但有些较差。有些机构甚至将不同需求的人放在一起。例如，较年轻的（其中大多数人患有未经治疗或治疗不佳的精神疾病）和年龄较大（没有精神疾病）的人可能被安排住在一起。所以，许多老年人可能会觉得不舒服或感到尴尬。</p>
+<p>老年人及其家属必须仔细评估托老机构的水平，询问他们所能和不能提供的服务以及确保工作人员能够最大程度的满足患者的需要。</p>
+<h5 id="h16-h152">经济问题</h5>
+<p>通常，与生活辅助社区或护理院相比，托老机构的价格比较便宜。但是差别可能很大，从几百美元一个月到几千美元不等，通常为自费。但是，如果这种护理能够更好地满足个人需求，而且优于护理院护理，很多州制定的计划可以为此类护理提供财务援助。</p>
+<h4 id="h16-h153">关怀社区</h4>
+<h5 id="h16-h154">（持续护理老年社区）</h5>
+<p>关怀社区是专为那些希望一次性解决养老问题的人设立的，可终生提供老年人所需的照顾。社区承诺不论老人的健康状况如何，都将得到最完善的看护。社区也可以对老年夫妇（希望能继续生活在一起，但没有能力照顾对方）提供帮助。</p>
+<p>最开始老人可独立生活在房屋或公寓里，与在退休社区生活类似。后来，如果健康状况不佳，可以入住生活辅助社区，最后入住护理院，本质是一样的。关怀社区确保连续的、在同一处的看护，而不必去很远的地方。</p>
+<p>很多社区设有组织社交活动的社区活动室、餐厅、俱乐部、运动设施，安排有计划的旅游和度假。他们可提供医务人员上门服务，如伤口治疗、血压监测、实验室检查、X
+线检查等，还可帮助按照处方用药。</p>
+<h5 id="h16-h155">经济问题</h5>
+<p>许多关怀社区都非常昂贵。有些在月费和额外服务收费之前还要缴纳保证金。有时月费和额外收费是有上限的。但在多数社区，费用随着服务的升级而持续增加。</p>
+<p>养老医保和医疗救济计划通常不覆盖关怀社区的费用，除非必要时的专业护理服务。长期看护保险可以补偿部分月费和私人护理费用（不管是独立生活，还是在同一关怀社区系统内的生活辅助社区或护理院中）。</p>
+<h4 id="h16-h156">护理院</h4>
+<h5 id="h16-h157">（专业护理机构）</h5>
+<p>护理院适合那些存在慢性疾病需要医学看护但不需要住院的老年人。情况的变化可能让老年人做出入住护理院的决定。疾病突然加重，或受伤。身体机能突然或者逐渐变差。家庭情况发生改变，居家护理遇到困难。</p>
+<p>护理院有时被用作长期看护机构的代名词。但是这里的护理院特指经过州政府认证的可以同时提供基础护理和专业护理的专业机构。“专业”是指由经过专门培训的医务人员提供某些护理。“护理”指护士可以在该机构内提供几乎所有的看护服务。护士协助患者服药、监测疾病情况、督导治疗、和医生商讨看护计划以及安排护理院的大部分生活起居。护理人员包括注册护士（经过最高级别的培训）、持牌实习护士、护士助理以及一个护理主管。</p>
+<h5 id="h16-h158">监管护理</h5>
+<p>每个护理院都有一个医学总监，从全局上督导医学诊疗。有些护理院医学总监是唯一的医生，但大多数护理院拥有医生团队，他们和执业护士 (NP)
+以及医生助理合作提供服务。有时，在患者进入护理院前提供相关服务的医生（可能是患者的家庭医生），会继续提供医疗护理。否则需要患者挑选或指派一个医生。根据联邦规定，医生、执业护士
+(NP)
+和医生助理应该至少每隔一个月对护理院的所有患者进行一次诊疗活动。许多患者因为慢性病治疗的需要或出现新发情况（比如感染或精神混乱）而更频繁地接受医学诊疗。一些州的规定可能要求更高频率的诊疗。护士也可以随时呼叫医生对诊疗中出现的变化进行讨论。但是，这些讨论不算作诊疗。</p>
+<h5 id="h16-h159">护理和服务类型</h5>
+<p>很多护理院都提供以前被认为只有医院提供的服务，如连续吸氧和静脉输注液体或药物（静脉内治疗）。</p>
+<p>几乎所有的护理院都提供康复服务，包括理疗、职业疗法，有时还会提供呼吸训练和语言康复。许多患者专门到护理院进行康复，然后数周后回家。</p>
+<p>牙科和其他医学专家，包括足病医生，眼科医生，精神病专家或心理医生会定期进行现场诊疗活动。但更多情况下，患者需要到不同机构解决相应的特殊问题。在美国，养老医保应支付必要医疗就诊的所有交通费用。</p>
+<p>有些护理院设置专门护理痴呆患者的单元。这些单元安排了经过特殊培训的护士。许多护理院对病危的患者提供临终关怀。</p>
+<p>所有护理院都可享受机构跨学科团队成员提供的服务，包括医生、护士、社工和药师。社工可以帮助入住者适应护理院，合适时可帮助入住者回归家庭或接受低一级护理。他们确定哪些患者相对孤独且沉默寡言，并协助患者，职工以及家庭成员进行沟通和交流。他们也可以帮助患者和家属合理安排经济事务。例如，他们可以帮助患者和家属申请养老医保和医疗救济计划。社工也可以协助整合护理院中不同医务人员之间的工作。这些医务人员协作在最大程度上恢复患者的各种功能，并尽可能改善生活质量。</p>
+<p>所以许多护理院开始逐渐从制度上进行适当转变，使其环境更人性化。有些护理院允许饲养宠物，鼓励来院居住的人继续原有的兴趣爱好或发展新的兴趣爱好，并提供很多机会让在院里居住的人以及护理院周围社区各年龄层的人互相交流。提供这种环境非常复杂，因为护理院入住者通常患有疾病，身体虚弱。许多护理院提供食堂，娱乐室，美容沙龙，公共庭院和花园。所有护理院都提供社交和娱乐服务。</p>
+<p>护理院由政府监管。为了监督和评估护理院的服务质量，各州卫生部门会开展检查，并访问入住者和家属。患者和家属可以随时了解监督和评价的结果。除了政府部门以外，其他项目也可以对护理院进行监督，促使其提高服务质量。</p>
+<p>新冠疫情暴露出了护理院护理质量的一些问题，促使政府调查人员更加仔细地监查护理院的护理工作。对此，调查员为护理院工作人员提供了有关感染防控的培训，有些州要求护理院必须聘用具有感染预防专业知识的全职工作人员。</p>
+<p>您知道吗……</p>
+<ul>
+<li>各州卫生部门会定期评估护理院，护理院必须向入住者及其家属公布评估结果。</li>
+</ul>
+<h5 id="h16-h160">选择</h5>
+<p>尽管有上述政府监管机制，护理院的服务质量，收费等仍千差万别。所以，患者和家属应该尽可能多的获取相关信息。他们可以向护理院管理者索要政府评估报告。</p>
+<p>养老医保的护理院对比工具还提供有关每个养老医保和医疗救济计划认证的护理院的详细信息。养老医保和医疗救济服务中心创建五星级质量评估体系，以帮助需要护理的人员、他们的家人和护理人员更轻松地对比护理院。该评估体系包括有关护理院如何照顾其入住者身体和临床需求的信息，包括查看护理院入住者中普遍发生或恶化的问题，包括：</p>
+<ul>
+<li>
+<p>进行日常活动的能力下降</p>
+</li>
+<li>
+<p>营养不良</p>
+</li>
+<li>
+<p>体重减轻</p>
+</li>
+<li>
+<p>褥疮</p>
+</li>
+<li>
+<p>失禁</p>
+</li>
+<li>
+<p>疼痛管理</p>
+</li>
+<li>
+<p>便秘</p>
+</li>
+<li>
+<p>感染</p>
+</li>
+<li>
+<p>抑郁症</p>
+</li>
+<li>
+<p>使用过多的药物</p>
+</li>
+</ul>
+<p>这些评估体系是否有效存在争议。但是，提供的信息可以帮助老年人更好地了解护理院。</p>
+<p>要询问管理者的其他重要问题包括</p>
+<ul>
+<li>
+<p>护理院是否有资格享受养老医保和医疗救济保险</p>
+</li>
+<li>
+<p>多长时间对入住者护理情况进行一次评估</p>
+</li>
+<li>
+<p>可以提供何种医疗护理</p>
+</li>
+<li>
+<p>患者及家属是否都包括在评估范围之内</p>
+</li>
+<li>
+<p>是否有家庭和/或居民委员会</p>
+</li>
+</ul>
+<p>有些管理者会示意患者和家属和医学总监或护理主管讨论相关事宜。</p>
+<p>和熟悉护理院的其他人员沟通可能是有帮助的。这些人包括长期看护监察员（他们经常拜访护理院并接受患者投诉），医生，牧师，患者家属，患者本人以及护理院的雇员。有些护理院成立了患者理事会组织，由患者的家属和朋友组成，对护理院中出现的一些问题进行讨论。这些组织可以为家属提供更多的信息。未经提前安排对护理院进行拜访，并进行数小时的实地观察可能是确定其好坏并最终决定是否把自己的亲人送来的最佳方法。</p>
+<p>选择护理院</p>
+<p><strong>护理哲学</strong></p>
+<ul>
+<li>护理院只提供看护（如洗澡、进食和穿衣），还是尽力提高入住者的自理能力？</li>
+</ul>
+<p><strong>环境</strong></p>
+<ul>
+<li>是否友好，有家的感觉，让人放松并具有吸引力？</li>
+<li>是否存在不良气味？ 护理院是否干净整洁？</li>
+<li>食堂和其他公共场所是否明亮，令人愉快？</li>
+<li>公共区域的噪音水平是如何监控以保证不会打扰附近房间的人？</li>
+<li>有没有安全方便的行走通道？</li>
+<li>有没有花园和公共庭院？</li>
+<li>有没有适当的安全设备，比如火警？ 有没有突发事件预案，比如火灾？</li>
+</ul>
+<p><strong>患者：</strong></p>
+<ul>
+<li>护理院接收新患者吗？</li>
+<li>患者看上去是快乐和积极的还是漫无目的地闲逛或静静的呆着？</li>
+<li>入住者的服装是否干净得体？</li>
+<li>某些入住者是否被限制自由？</li>
+</ul>
+<p><strong>员工</strong></p>
+<ul>
+<li>员工对患者是否尊敬，耐心和友善？</li>
+<li>员工是否有资质和经验？</li>
+<li>入住者每天看到的工作人员是否相同？</li>
+<li>工作人员的流动率高吗？</li>
+<li>员工对求助应答反应快吗？</li>
+<li>员工和患者的比例如何？</li>
+</ul>
+<p><strong>居室</strong></p>
+<ul>
+<li>是否有足够的储物空间和储衣空间？</li>
+<li>患者居室是否干净，令人愉快？</li>
+<li>是否提供私人居室？</li>
+<li>室友是如何选择的？</li>
+<li>私人物品如何储存并保障安全？</li>
+<li>入住者有自己的电话、电视和互联网接入吗？</li>
+<li>入住者需要饮水时，是否方便取用？</li>
+<li>患者可以自行装饰他们的房间吗？</li>
+<li>有没有安全实施，比如把手和线控装置（用于求助）？</li>
+</ul>
+<p><strong>餐饮</strong></p>
+<ul>
+<li>就餐时间如何？</li>
+<li>饮食是热的吗？</li>
+<li>餐间有零食吗？</li>
+<li>从居室到食堂方便吗？</li>
+<li>如果需要，患者可以在居室叫餐吗？</li>
+<li>餐食是否可口并且有营养？</li>
+<li>特殊餐食或菜单如何？ 进餐时是否可以选择？</li>
+<li>可以提供特殊饮食吗？ 是否另外收费？</li>
+<li>工作人员是否可帮助进食？</li>
+<li>是否设有注册营养师？</li>
+</ul>
+<p><strong>卫生保健</strong></p>
+<ul>
+<li>患者可以继续保留自己的医生吗，还是需要护理院指派？</li>
+<li>医生多长时间诊疗一次，在哪出诊？</li>
+<li>护理院和就近的医院有联系吗？</li>
+<li>如果患者必须住院，之前护理院的床位会保留吗？</li>
+<li>提供其他医务人员（比如牙医、足病医生、理疗师、验光师、心理辅导师和社工）的服务吗？</li>
+<li>是否提供理疗和语言治疗？</li>
+<li>护理院对患有诸如老年痴呆和艾滋病等疾病的老年人有无特殊计划？</li>
+<li>护理院为患有末期疾病的入住者提供哪些服务？</li>
+<li>如何为入住者开处方药并给药？ 如何监测用药情况？</li>
+<li>入住者服用非处方药的政策是什么？</li>
+<li>是否鼓励患者和家属参与看护计划的制定？</li>
+</ul>
+<p><strong>服务</strong></p>
+<ul>
+<li>是否提供日常牙齿保健？</li>
+<li>个人衣物如何清洗？</li>
+<li>有无阅读资料？</li>
+</ul>
+<p><strong>探访</strong></p>
+<ul>
+<li>护理院的地理位置是否方便家属和朋友时常前来探访？</li>
+<li>可以随时探访吗？</li>
+</ul>
+<p><strong>活动</strong></p>
+<ul>
+<li>可提供什么活动？</li>
+<li>是否鼓励患者参与，如何通知患者参与这些活动？ 入住者如何了解活动信息？</li>
+<li>有没有活动总监？</li>
+<li>需要另外收费吗？</li>
+<li>有没有相关场所，比如电视间或游戏间？</li>
+<li>护理院开展宗教活动吗？</li>
+</ul>
+<p><strong>费用</strong></p>
+<ul>
+<li>所有患者需要的服务到包括在基础费用之内吗？</li>
+<li>什么服务需要另外收费，收费多少（比如美发沙龙或衣物清洗）？</li>
+</ul>
+<p><strong>患者权利和隐私</strong></p>
+<ul>
+<li>护理院是否设有积极的入住者或家属委员会，或者两者都有？</li>
+<li>是否允许入住者随意进出？</li>
+<li>是否限制其自由？ 在何种情况下以及原因是什么？</li>
+<li>私人房间有门锁吗？ 工作人员进入前会敲门吗？</li>
+<li>已婚夫妇可以住在一起吗？ 如何保护隐私？</li>
+<li>是否重视患者的性或亲密行为需求？</li>
+<li>入住者多久洗一次澡？ 可以随时洗澡或淋浴吗？ 洗澡空间足够温暖吗？ 洗浴空间的私密性如何？</li>
+<li>是否允许饲养宠物？ 访客是否可以携带宠物？</li>
+<li>患者是否可以在居室内存留食物或酒精饮品？</li>
+<li>对贵重物品遗失有何措施？</li>
+<li>出现紧急情况谁来通知家属？</li>
+<li>如果患者想要离开，发出通知并返还相关费用的制度是什么？</li>
+</ul>
+<h5 id="h16-h161">经济问题</h5>
+<p>在美国，由医疗救济计划、养老医保和美国退伍军人事务部 (VA) 承担护理院护理费用的绝大部分。住院超过 3
+天以上之后而短期内需要在有资质的护理院每天进行专业护理的，由养老医保付费。在病情好转的情况下，患者可享受最多 100 天的养老医保。养老医保报销其中 20
+天的费用，其余80天需要费用共担。超过 100 天后，需要自费或由医疗救济计划付费（符合条件者）。</p>
+<h5 id="h16-h162">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>疗养院比较：提供每个 Medicare 和 Medicaid 认证疗养院的详细信息</p>
+</li>
+<li>
+<p>LongTermCare.gov: 基于社区生活管理局的信息，提供有关获得长期护理及其费用的信息</p>
+</li>
+</ol>
+<h3 id="h16-h163">影响老年人的社会问题</h3>
+<h4 id="h16-h164">影响老年人的社会问题介绍</h4>
+<p>随着年龄增长，每位老年人的日常活动能力（功能性能力）会逐渐下降。而且老年人平均而言也会比年轻人更容易患上疾病和残疾。但随衰老而来的变化不仅仅只是健康上的变化。社会问题（例如生活安排和日常活动类型）会影响老年人的患病风险和体验。</p>
+<p>医生经常了解所谓的社会史，以帮助自己和其他保健护理团队成员评估老年人的护理需求和社会支持。医生借助社会史来帮助老年人和看护者制定护理计划。医生可能询问以下问题：</p>
+<ul>
+<li>
+<p>家庭成员和老年人与家庭成员之间的关系</p>
+</li>
+<li>
+<p>婚姻状况或伴侣状况</p>
+</li>
+<li>
+<p>与他们经常见面的人的关系</p>
+</li>
+<li>
+<p>生活安排</p>
+</li>
+<li>
+<p>财务状况</p>
+</li>
+<li>
+<p>工作历史</p>
+</li>
+<li>
+<p>受教育程度</p>
+</li>
+<li>
+<p>典型日常活动（例如如何备餐、丰富生活的活动以及可能出现问题的地方）</p>
+</li>
+<li>
+<p>看护者需求和是否到位</p>
+</li>
+<li>
+<p>损失、创伤史（例如，家庭暴力形式、性侵犯的发生或终生种族压迫）以及因逆境而产生的应对能力</p>
+</li>
+<li>
+<p>药物滥用史和法律问题</p>
+</li>
+<li>
+<p>老年人自己的看护职责（因为看护家人的老年人可能不愿意讲出自己的症状，担心医疗程序或住院会影响看护）</p>
+</li>
+<li>
+<p>对家庭、邻居、交通或获取商品和服务的担忧</p>
+</li>
+<li>
+<p>日常生活中的其他特定担忧或压力</p>
+</li>
+</ul>
+<h4 id="h16-h165">老年人的家庭看护</h4>
+<p>家庭看护者对于护理患慢性病的老年人发挥着重要作用。虽然邻居和朋友可能会提供帮助，但家庭看护者提供的帮助占到近
+90%（身体、情感、社会和经济方面）。六分之一的美国人为 50 岁或以上的家庭成员提供看护。大约 38% 的 80 岁或以上的成年人和 76% 的 90
+岁或以上的成年人在个人护理和家务方面需要日常帮助。协助满足这些日常需求的家庭看护者通常可以推迟或避免老年人入住居家护理机构的需求。</p>
+<p>家属提供的护理工作量和类型取决于经济情况、家庭结构、关系是否融洽以及家属的时间和精力方面的其他需求。一些家庭看护者提供的帮助极少（例如定期看望）。有些看护者则提供全职精心护理。平均来说，老年人的家庭看护者每周花费大约
+22 小时进行护理。有时，当患者做过手术处于恢复期时，在短期内需要护理。通常护理需要维持数月或数年。</p>
+<p>虽然从社会责任的角度来看，家属有责任相互照顾，但这种义务因文化、家庭和各个家属而异。以下服务可能增强家庭成员提供护理的意愿：</p>
+<ul>
+<li>
+<p>支持性服务，例如学习新技能的技术帮助、咨询服务和家庭心理健康服务</p>
+</li>
+<li>
+<p>补充服务，例如个人护理（包括帮助整理仪容、进食和穿衣）、家庭保健、成人日间护理和餐饮计划</p>
+</li>
+</ul>
+<p>补充服务可定期提供，也可作为临时护理（使长期看护者得到暂时休息）每次持续数小时或数天。</p>
+<p>人口和社会价值的变化使得可以照顾伤病老年人的家属人数减少了。这些变化包括：</p>
+<ul>
+<li>
+<p>寿命延长：因此，高龄老年人口不断增长。所以，作为潜在的看护者，他们的子女或许也是老年人。</p>
+</li>
+<li>
+<p>生育推迟：寿命延长与生育推迟的因素共同作用，从而产生了需要同时照顾孩子和父母的三明治一代。</p>
+</li>
+<li>
+<p>家庭规模缩小：帮助照顾老年家庭成员的子女较少（且可能年龄较大）。</p>
+</li>
+<li>
+<p>美国社会人口流动和离婚率同时增加：家人很可能生活在不同地区，家庭纽带不再紧密。然而，80% 的 65 周岁以上老人都生活在某个子女附近（20 分钟之内便可到达）。</p>
+</li>
+<li>
+<p>越来越多的女性加入职场：以前，女性可以照顾年迈的父母，但工作的需要让她们很难或根本无法这样做。</p>
+</li>
+<li>
+<p>由于慢性疾病管理的改善，需要照顾的老年人和病重老年人的人数增加</p>
+</li>
+</ul>
+<p>这些因素预示着，其他人代替家属、朋友或邻居提供家庭护理服务的需求不断增长。</p>
+<h5 id="h16-h166">看护压力</h5>
+<p>虽然看护可能提供较高的报酬，但也有不良后果。家庭看护者可能承受很大的压力并面临压力导致的健康问题、孤独、疲倦和沮丧，有时会产生无助和精疲力竭的感觉（看护者倦怠）或虐待老人。当老年人患严重疾病和/或严重残疾，且需要更多护理时，对看护者的影响可能更大。</p>
+<p>看护也可能成为经济负担。如果一位配偶照顾另一位，他们的经济状况往往非常遭。有时，有工作的看护者需要辞去全职工作，或者减少工作时间来照顾家人。</p>
+<p>COVID-19
+大流行给家庭看护者带来更多问题，因为它需要隔离并扰乱了正规护理。据家庭看护者报告，压力、焦虑、抑郁、睡眠障碍、疲劳、食物不安全和财务担忧明显增加。他们与其他人互动和参加他们通常的社交活动的能力下降。</p>
+<p>看护者和/或老年人可以与医疗保健专业人员讨论如何获得帮助，并且医疗保健专业人员应该提供此类帮助，包括</p>
+<ul>
+<li>
+<p>帮助看护者与社会工作者建议联系</p>
+</li>
+<li>
+<p>协调跨学科护理</p>
+</li>
+<li>
+<p>将他们转介给他们需要的服务，例如咨询（个人、家庭和/或团体咨询）和有关老年人状况和可用治疗的教育</p>
+</li>
+<li>
+<p>确保老年人获得他们有资格享受的所有福利，包括经济支持、培训和临时护理（使长期看护者得到暂时休息）</p>
+</li>
+<li>
+<p>提供即时和持续的情感支持</p>
+</li>
+<li>
+<p>推荐为日常任务提供实际帮助的组织</p>
+</li>
+</ul>
+<p>这些措施通常可以给看护者提供他们所需的安慰。看护者可以从医生、护士、社会工作者和其他医疗保健专业人员那里获得有用的信息和/或学习护理策略。</p>
+<p>看护者还可以采取以下措施来改善自己的看护状态，避免看护倦怠：</p>
+<ul>
+<li>
+<p>照顾自己的身体、情感、休闲、精神和经济需求</p>
+</li>
+<li>
+<p>适当的时候，请求其他家属和朋友帮助看护，或寻求心理支持</p>
+</li>
+<li>
+<p>了解可以提供心理支持的外部团队（如支持团队），或提供看护帮助（如咨询、家庭健康护理、成年人日间护理、餐饮计划和临时护理）的外部团队</p>
+</li>
+<li>
+<p>如果他们的家庭成员有敌意或难以相处，学习一些不过分在意的策略及应对情绪紧张的策略。</p>
+</li>
+</ul>
+<h5 id="h16-h167">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>2020 年美国看护：在本网站，美国国家护理联盟 (NAC) 和美国退休人员协会 (AARP) 提供有关美国护理的信息，例如护理人员提供的护理类型，例如帮助进行日常活动（包括个人护理）、协调不同医疗保健专业人员提供的医疗保健以及帮助完成医疗和护理任务（例如注射和管饲）。访问日期：2024 年 11 月 26 日。</p>
+</li>
+<li>
+<p>Medicaid 家庭护理福利：本网站提供有关所承保的家庭护理类型、资格、豁免和承保申请的信息。访问日期：2024 年 11 月 26 日。</p>
+</li>
+<li>
+<p>家庭病假法(FMLA): 本网站提供有关美国劳工部 FMLA 资格和福利的信息。访问日期：2024 年 11 月 26 日。</p>
+</li>
+</ol>
+<h4 id="h16-h168">独自生活的老年人</h4>
+<p>美国在 2023 年有近 6,000 万老年人口，其中大约 30% 在社区（不同于在护理院等机构生活）独自生活，而且这一比例随着年龄的增长而增加。在 75
+岁或以上的女性中，约 40% 在社区独自生活。男性比妻子先去世的可能性更大，而与女性相比，丧偶或离异后的男性再婚的可能性更大。因此，寡妇的数量（900
+万）是鳏夫的数量（290 万）的 3 倍。即便如此，在 2023 年，超过一半的 65 岁或以上的社区居住成人与配偶或伴侣生活在一起。</p>
+<p>独自生活面临多种难题：</p>
+<ul>
+<li>
+<p>独自生活的老年人经济状态往往较差，越是贫穷，他们独自生活的时间可能越长。</p>
+</li>
+<li>
+<p>许多独居老年人反映自己很孤独或很孤立。</p>
+</li>
+<li>
+<p>对大多数人来说，进食是一种社交活动，因此一些独居的老年人不会准备完整、营养均衡的食品。一些老年人有影响食欲、进食或消化的医学或牙科问题。因此，营养不良就是一个问题。</p>
+</li>
+<li>
+<p>有健康问题或语言和听力有障碍的老人，其健康状况出现恶化的时候容易被忽视。</p>
+</li>
+<li>
+<p>许多独居的老年人对疾病诊疗的依从性较差。</p>
+</li>
+</ul>
+<p>尽管存在许多的问题和挑战，大多数独居的老年人都表达了强烈的自立愿望。许多人害怕自己完全依赖别人，即使困难重重也坚持继续一个人生活。规律地进行体力和脑力活动，并维持与他人的联系有助于独居的老年人保持独立。</p>
+<p>从医院出院回家的老年人（尤其是手术后）会获益于与社工或医疗保健专业人员讨论是否需要进一步的服务。此类服务可能包括家庭健康助理或出诊护士，可以确保老年人重新实现生活自理。</p>
+<p>自 COVID-19 大流行（使面对面沟通变得困难）以来，许多基于社区的心理健康和社会护理提供者增强了其利用技术远程提供服务的能力。</p>
+<h5 id="h16-h169">保持联系</h5>
+<p>研究表明，缺乏社会联系（社交孤立）的老年人与经常参加社会活动的人相比，越容易出现健康问题。独自生活的老年人可能需要努力避免社交孤立。</p>
+<p>很多老年人发现，通过志愿活动，可以很好地利用技术和生活经验为社会造福。成百上千的美国组织对老年人的技术都非常欢迎。例如，老年志愿服务计划是一项国家和社区服务公司计划。老年志愿服务计划包括助养祖父母计划、老年陪伴计划和退休和高级志愿者项目
+(RSVP)。</p>
+<p>有些老年人还发现上课可以很好地保持头脑活跃，而且能够与社区的其他人经常交流。很多社区、学区和大学能够为所有人提供继续教育课程，有些还专门针对老年人提供课程。</p>
+<p>兴趣爱好和社会群体也可以帮助老年人保持社交联系和身体健康。有些老年人重新发现了当工作和家庭问题占用他们的业余时间时无奈被搁置的兴趣爱好。其他老年人也想发现新的兴趣。</p>
+<h5 id="h16-h170">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>国家和社区服务公司（CNCS）—AmeriCorps Seniors: 本网站提供有关 55 岁及以上人群志愿者机会的信息。访问日期：2024 年 11 月 26 日。</p>
+</li>
+<li>
+<p>2020 年美国看护：在本网站，美国国家护理联盟 (NAC) 和美国退休人员协会 (AARP) 提供有关美国护理的信息，例如护理人员提供的护理类型，例如帮助进行日常活动（包括个人护理）、协调不同医疗保健专业人员提供的医疗保健以及帮助完成医疗和护理任务（例如注射和管饲）。访问日期：2024 年 11 月 26 日。</p>
+</li>
+</ol>
+<h4 id="h16-h171">老年人自我忽略</h4>
+<p>自我忽视是指老年人不能或不愿满足基本需求。它可能包括忽视个人卫生、不支付账单、不保持家庭清洁、不获取或准备食物（导致营养不良）、不寻求针对潜在严重症状的医疗护理、不配处方药、不正确使用药物（处方药或非处方药）以及跳过后续医疗保健就诊。</p>
+<p>有时，老年人不关心自己。他们可能不会为自己提供食物、药品或其他必需品，还可能会忽略个人卫生。这个问题称为“自我忽略”。</p>
+<p>自我忽略多发于以下老年人：</p>
+<ul>
+<li>
+<p>独自生活和自我隔绝</p>
+</li>
+<li>
+<p>患有损害记忆或者判断力的疾病（如阿尔茨海默症）</p>
+</li>
+<li>
+<p>患有几种慢性疾病</p>
+</li>
+<li>
+<p>滥用药物和其他物质</p>
+</li>
+<li>
+<p>患有严重的抑郁症</p>
+</li>
+</ul>
+<p>但是，一些老年人并没有具体的医疗问题。这些人忽略自我的原因不得而知。</p>
+<p>老年人忽略自我的表现为：无法让自己和衣着保持干净，不支付账单，或者吃饭过少，存在脱水和营养不良。当可能存在威胁生命的健康问题时，老年人可能不会就诊。或者如果他们就诊，可能会拒绝治疗，不会按处方配药，或者不愿复诊。他们家里可能非常脏乱，危险破损，或者有动物或害虫出没。有时，自我忽略还会危及公共安全，比如老年人的行为增加了火灾风险。</p>
+<p>家属、朋友和医疗保健专业人员很难区分自我忽略与自主权和隐私权。老年人可能会做出明智的选择。他们可能只是选择了一种其他人认为不可取的生活方式。往往社工能有效确定这种情况，如果家属或朋友有所警觉，便可以进行干预。如果认为需要干预，打个电话就可以提供帮助。最好先联系老人的初级保健医生。而且，在美国，成年人保护服务或各州老龄化部门（拨打老年保健指南电话
+800-677-1116 可得到相关组织的号码）可以帮助开展居家安全评估，帮助老年人获得咨询服务、应急响应系统、转到其他支持服务，如果需要还可帮助安排住院。</p>
+<h4 id="h16-h172">老年人的候选生活安排</h4>
+<p>不与配偶、成年子女生活或者独自生活的生活安排和关系在老年人中非常普遍。比如，相当一部分一生未婚、离异或者丧偶的老年人与兄弟姐妹、朋友和伴侣长期保持着紧密的关系。一些老年人出于经济或其他原因选择以未婚伴侣关系的形式生活。</p>
+<p>存在未婚伴侣关系的老年人可能面临特殊的难题。健康护理系统可能不会将伴侣视为看护决策者，也不会视为患者的家庭成员，也不能提供适合其情况的服务。例如，伴侣对于存在认知障碍的患者的护理决策可能没有法律地位，并且可能无法在居家护理机构或其他护理院与患者共享房间。各州的法律对于可以看望住院老年人并在其无法自己做决定时为其做出治疗决定（见替代决策）的人有不同的规定，因此在这些情况下，患者可能需要咨询律师。</p>
+<p>在一些情况下，有人可能愿意与生活无法自理的老年人同住。很多时候是成年子女，但可能是另一位家庭成员，甚至是朋友。他们可能只是陪伴在老人身边，或承担一部分看护责任。这种居住安排可能使老年人更多时间居住在自己家里，让所有人都满意。但是，应该明确说出每个人对于这种安排的期望，并达成一致。</p>
+<h5 id="h16-h173">同性恋或变性老年人</h5>
+<p>据估计，在美国约有 7.6% 的人是女同性恋、男同性恋、双性恋或变性者 (LGBT)，包括多达 2.3% 为 65 岁以上的人。1/3 的 LGBT
+老年人的经济资源有限，包括 40% 为 80 岁以上的 LGBT 成人和 48% 为变性者。</p>
+<p>除了极高的贫困率以及常常是相伴终生的歧视和压迫外，处于同性恋关系中的老年人还面临着特殊的照顾挑战。健康护理系统可能不知道他们的性取向或性别认同，可能不会将伴侣视为看护决策者，也不会视为患者的家庭成员，也不能提供适合其情况的服务。医疗保健专业人员应询问有关伴侣、婚姻状况和生活安排的问题，并帮助
+LGBT 患者应对生活方式选择的特定挑战。</p>
+<h5 id="h16-h174">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>了解 LGBT 老年人面临的问题：Movement Advancement Project (MAP) 和 LGBTQ 老年人倡导服务 (SAGE) 解释 LGBT 老年人的独特需求和经历。访问日期：2024 年 11 月 26 日。</li>
+</ol>
+<h4 id="h16-h175">生活变化对老年人的影响</h4>
+<p>老年生活常常需要面临各种变化（例如退休或搬家），并且需要对失去的进行调整。</p>
+<h5 id="h16-h176">退休</h5>
+<p>退休通常是老年人面临的主要变化。它对身体和心理的影响因人而异，取决于个人的态度和退休的原因。大约三分之一的退休人员对退休的某些方面很难适应，例如收入减少和社会角色和权利的改变。一些人自愿退休，愿意放弃工作。而另一些则被迫退休（例如，由于健康问题或失去工作）。对退休做出适当准备，遇到困难的退休人员及其家庭进行咨询等方法可能有所帮助。许多雇主和社区代理提供退休计划服务。</p>
+<p>您知道吗……</p>
+<ul>
+<li>许多雇主和社区代理提供退休计划服务。</li>
+</ul>
+<h5 id="h16-h177">搬迁</h5>
+<p>在晚年时可能面临几次搬家。例如，老人可能搬到设施理想的护理院、较小的住宅以减小房屋维护负担，或者搬到气候更好的另一社区或者离家人更近的社区，或者居家护理机构。对搬家适应较差的老年人更可能会独居、社交孤立、贫穷和/或沮丧。与女性相比，男性的适应性往往较差。</p>
+<p>由于经济、社会和其他复杂情况，虽然一些老年人很想搬家，但不得不留在有问题的家里或社区。通常，社工可以帮助老年人评估搬家或家居改善的方案。</p>
+<p>大多数压力似乎来自老年人感觉自己无法主宰搬家，并且不知道新环境中将面临什么。对那些记忆力受损的老年人来说，从熟悉的环境离开可能加重其精神混乱和对别人的依赖，最终加重其挫折感。很多搬家都是突然进行的，但即使是少量的准备也有助于减轻搬家带来的压力。在新环境中积极参加社会活动可以很好地减轻压力。在将来的新环境中多走动并结识邻居非常有益。</p>
+<h5 id="h16-h178">丧亲、沮丧和自杀风险</h5>
+<p>失去亲人会影响老年人生活的多个方面。例如，社会互动和陪伴减少，社交状态和经济状况可能改变。当近亲或好友死亡后，老年人可能会感觉到自己的健康状况也开始下降。配偶的去世对男性和女性的影响有所不同。妻子去世
+2 年后，男性的死亡率往往会增加，特别是妻子意外去世后。而对于丧偶的女性，数据不详，但一般来说，并未表现出死亡率增加的趋势。</p>
+<p>处于悲痛中的人通常存在睡眠障碍和焦虑。这些影响通常在几周内或几个月内消退，无需使用药物。如果悲痛情绪长期持续，或者过于悲痛，如果老年人无法或不愿从事日常活动，或者会谈到自杀，就必须由医生进行评估与治疗。如果医生诊断为抑郁症，可能将患者转诊心理保健医生。有时，抗抑郁药物可以提供帮助。</p>
+<p>筛查抑郁是医生探访中的重要组成部分。护理人员和医疗保健专业人员应寻找抑郁症的症状，并意识到失去亲人的人士自杀和健康状况减退的风险高。</p>
+<p>通常，自杀风险随着年龄增长而增加。</p>
+<p>2022 年，美国老年男性自杀率是老年女性的约 4
+倍。老年人自杀死亡率被认为被低估，因为例如，许多阿片类药物过量导致的死亡没有得到调查，并且没有记录自愿不进食和饮水导致的故意死亡。老年人通常不会发出自杀预警，且通常不寻求心理健康治疗。另外，与年轻人相比，医生为老年人提供抑郁症治疗的可能性较小。虽然老年人自杀企图比其他年龄组少，但他们在自杀企图中的死亡率要高得多，因为以下情况更有可能发生：</p>
+<ul>
+<li>
+<p>他们在自杀尝试中使用枪支。</p>
+</li>
+<li>
+<p>他们可能有更多的健康问题且身体虚弱。</p>
+</li>
+<li>
+<p>他们会避免他人干预。</p>
+</li>
+<li>
+<p>他们不太可能与可能发现并应对其自杀企图的人生活在一起。</p>
+</li>
+</ul>
+<p>因此，在有自杀念头的老年人中自杀死亡的风险很高。</p>
+<p>及时筛查抑郁症和自杀念头至关重要。为确定自杀风险，医疗保健专业人员会向最近失去亲人或看起来抑郁的老年人询问有关自杀想法的特定问题。</p>
+<p>为了帮助渡过困难，老年人可能需要咨询、支持服务（如全国鳏夫组织）和/或治疗焦虑或抑郁的药物。医疗保健专业人员还应将 988
+生命热线输入他们的电话，并向他们展示如何找到和使用这些信息来打电话、发短信或与咨询师聊天。</p>
+<h5 id="h16-h179">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>Suicide Is Different (SID)。本网站提供指导、工具包和培训，帮助家庭成员和看护者为有自杀念头的人提供照顾，并使他们自己保持健康。访问日期：2024 年 11 月 26 日。</li>
+</ol>
+<h4 id="h16-h180">亲密关系和老年人</h4>
+<p>亲密感是指两个人之间的亲密感觉。它基于对他人的了解和熟悉。它包括情感、社交（基于共同体验）和身体亲密（包括触摸、拥抱和性交）。</p>
+<p>对亲密关系的需要不会因年龄增长而减退，任何年龄都适合存在亲密关系，包括身体亲密。然而，衰老带来的健康和情感问题使人们发展并保持亲密关系的能力复杂化。另外，衰老也会改变亲密关系的表达方式。</p>
+<p>可能因以下原因丧失亲密关系，特别是身体亲密：</p>
+<ul>
+<li>
+<p><strong>失去伴侣：</strong> 失去或没有伴侣可能是最常见的阻碍亲密关系的年龄相关障碍。</p>
+</li>
+<li>
+<p><strong>疾病：</strong> 随着年龄增长，各种疾病的发病率增高。它们会干扰身体亲密。血管疾病和糖尿病可导致勃起功能障碍。关节炎会造成活动受限，并且产生疼痛感。疼痛、不适、药物和与疾病相关的焦虑会抑制对亲密关系的欲望。认知受损和痴呆可能使得亲密关系的赞成和舒适问题更加复杂化。对于伴侣而言，看护的压力和需要也会影响亲密。</p>
+</li>
+<li>
+<p><strong>药物使用：</strong> 老年人更可能服用药物（如治疗高血压或影响脑功能的药物）。其中一些可能会导致影响亲密关系的问题（例如，勃起功能障碍或性欲减退）。</p>
+</li>
+<li>
+<p><strong>年龄相关的变化：</strong> 性激素水平降低，这种变化会导致性交不适或者性交困难。例如，阴道壁变薄（萎缩），阴道润滑作用减退。由于睾酮水平下降，男性的性欲可能会下降。</p>
+</li>
+<li>
+<p><strong>不愿讨论衰老带来的影响：</strong> 如果老年人存在影响身体亲密的问题，或者对身体的变化感到尴尬（例如皱纹或肌肉松弛），可能不愿与伴侣或医生谈论这些变化。</p>
+</li>
+<li>
+<p><strong>与伴侣期望的差异：</strong> 一位伴侣可能希望表现身体的亲密，但是另一位却不愿意。</p>
+</li>
+<li>
+<p><strong>缺少隐私：</strong> 与家属生活在一起或在居家护理机构生活的老年人可能没有多少隐私，无法进行身体亲密。</p>
+</li>
+<li>
+<p><strong>变为其他形式的亲密：</strong> 在多年生活在一起后，感情可能会变得平淡。性交次数可能会减少，甚至停止性交。很多夫妻可能不再关注这一点，他们更喜欢用其他的亲密方式（例如抚摸、按摩、亲吻或口头表达感情）来表达亲密、关爱或与伴侣的互动。</p>
+</li>
+</ul>
+<p>然而，很多老年人还保持着健康的性关系。亲密，特别是身体的亲密，有助于预防抑郁症，并提升自尊，改善身体健康。</p>
+<p>有新的性伴侣的老年人应保证性安全。很多老年人患上了性传播感染，包括 HIV。无论年龄大小，这种感染都存在风险。</p>
+<h4 id="h16-h181">老年人的宗教修习和精神修习</h4>
+<p>精神修习和宗教修习类似，但并不完全相同。宗教通常被认为是更有体制、更具组织性、涉及更多传统仪式和实践方式。精神修习是无形的，因此是一个广义的词，与特定团体或组织无关。可以指与精神相关的感觉、思想、体验和行为或寻求神圣的事物。</p>
+<p>传统宗教包括责任与义务。精神修习的要求不多。老年人可能会拒绝传统宗教，但会考虑精神修习。在美国，18% 的 65
+岁及以上成人没有宗教信仰，而所有成人中这一比例为 27%。大约有 6% 到 10% 的老年人是无神论者，他们不依靠宗教修习或精神修习或传统来创造人生意义。</p>
+<p>老年人参与宗教活动的比例高于其他年龄的人群。约一半老年人每周（或者更频繁）参加宗教服务。对于老年人而言，宗教社区是家庭之外最常见的社会支持来源，参加宗教组织是最常见的社会志愿活动，比其他所有形式的社会志愿活动的总和还多。</p>
+<h5 id="h16-h182">宗教和精神信仰的好处</h5>
+<p>有宗教信仰的人比没有宗教信仰的人往往具有更好的身心健康，有宗教信仰的人可能会认为，上帝的干预才是这些获益的原因所在。但是，专家无法确定有组织的宗教活动是否对健康有益，或者心理或身体更健康的人是否会被宗教团体吸引。如果宗教信仰有益，原因（是宗教信仰还是其他因素使其获益）尚不清楚。提出了许多此类因素（例如心理健康益处、健康行为的鼓励和社会支持）。</p>
+<h6 id="h16-h183">心理健康益处</h6>
+<p>宗教信仰可能给心理健康带来以下益处：</p>
+<ul>
+<li>
+<p>对待生活和疾病抱着积极乐观的态度，这样有助于改善健康状况</p>
+</li>
+<li>
+<p>生活的意义和目的感会对健康行为和社会家庭关系产生有利影响</p>
+</li>
+<li>
+<p>应对疾病和残疾的能力更强</p>
+</li>
+</ul>
+<p>很多老年人表示，宗教信仰是帮助他们应对身体健康问题和生活压力（例如经济收入减少或者配偶或伴侣去世）的最重要因素。例如，对将来积极乐观的态度可以帮助老年人应对身体问题，增强恢复的信心。</p>
+<p>一些研究发现，有强烈宗教信仰并使用宗教应对机制的老年人患抑郁症和焦虑的机率低于没有宗教信仰的老年人，并在心理上有更强烈的幸福感。甚至对残疾的认识也因宗教信仰的程度而异。针对胯部骨折的老年女性进行的一项研究发现，与没有宗教信仰的人相比，拥有强烈宗教信仰的人患抑郁症的机率最低，并且能够在出院后走得更远。</p>
+<h6 id="h16-h184">促进健康的做法</h6>
+<p>积极参与宗教团体的人往往能更好地维持身体功能和健康。一些宗教团体（如摩门教徒和基督复临安息日会）提倡的行为可以促进健康，例如禁烟和健康饮酒。与普通人相比，这些团体的成员患物质相关障碍的可能性较低，寿命更长。</p>
+<h6 id="h16-h185">社会利益</h6>
+<p>宗教信仰和做法常常会促进社区的发展，并形成庞大的社会支持网络。老年人增加社会联系有助于提高早期发现疾病的机率，帮助老年人遵守治疗方案，因为社区成员会与他们沟通，询问关于健康和医疗的问题。建立了这种社区网络的老年人忽视自我的可能性较低。</p>
+<h6 id="h16-h186">看护者</h6>
+<p>宗教信仰也有益于看护者。许多研究发现，宗教应对机制使老年痴呆症、癌症或其他严重和/或终末期疾病患者的看护者拥有更好的心理健康。</p>
+<h5 id="h16-h187">宗教和精神信仰的害处</h5>
+<p>宗教并不总是有益的。宗教信仰会加重内疚感、造成目光短浅、思维不灵活和焦虑。患有强迫型人格障碍、双相情感障碍、精神分裂症或精神病的患者可能产生宗教痴迷和妄想。当某些人由于性别或性认同等原因而未被信仰团体接纳时，他们会感到强烈的被拒绝和生存危机感。</p>
+<p>某些宗教组织抵制精神和身体医疗，包括救命的治疗（例如输血、针对构成生命威胁的感染进行的治疗和胰岛素治疗），可能会以宗教仪式代替治疗（例如祈祷、念咒或点燃蜡烛）。某些狂热的宗教团体可能会离间老年人与家属及广泛社会群体的关系。</p>
+<h5 id="h16-h188">医疗保健专业人员在宗教和精神信仰中的角色</h5>
+<p>医疗保健专业人员可以与老年人探讨宗教信仰的问题，因为这些信仰会影响患者的身心健康。在有些情况下，了解患者的宗教信仰可以帮助医生提供更好的治疗：</p>
+<ul>
+<li>
+<p>如果患者病情严重，压力过大，或濒临死亡，并且请求或建议医生谈论宗教问题</p>
+</li>
+<li>
+<p>如果患者告诉医生自己有宗教信仰，并且这有助于自己应对疾病</p>
+</li>
+<li>
+<p>如果宗教需求明显，并且可能会影响患者的健康或健康行为</p>
+</li>
+</ul>
+<p>如果医生或其他医疗保健专业人员了解患者的精神需求，他们就可以为患者提供必需的帮助（例如，心灵辅导、联系支持团队、参与宗教活动或与宗教组织成员的社会联系）。医生可以询问精神信仰是否是患者生活中的重要部分，以及这些信仰对他们对待自己的方式产生了何种影响。或者医生可以要求患者描述最重要的应对方案。如果患者对宗教或精神资源感兴趣，医生可以询问获取这些资源是否存在障碍，并且可能提供建议的其他方案。例如，医生可以为不能自己前往参加宗教服务的老年人建议交通服务。</p>
+<p>有时，与心理健康医生相比，老年人更愿意接受牧师提供的咨询。牧师在咨询和识别患者何时需要专业的心理健康治疗方面接受培训，会非常有益。牧师还可以帮助患者获得需要的社区支持，例如，患者出院后上门看望或者提供餐饮或交通帮助。</p>
+<h5 id="h16-h189">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>华盛顿特区 Pew 研究中心，世界宗教的年龄差距：本网站按年龄组讨论宗教承诺的措施。访问日期：2024 年 11 月 26 日。</li>
+</ol></div>
+<div class="pager"><a href="section_15.html"><span class="dir">上一节</span>眼疾</a><a href="section_17.html" style="text-align:right"><span class="dir">下一节</span>耳鼻喉疾病</a></div>
+</div>
+<button class="totop" id="totop" onclick="scrollTo(0,0)" title="回到顶部">↑</button>
+<script>
+(function(){
+  // 跨页锚点：直接定位，不要从顶部缓慢滑下来
+  if(location.hash){
+    var hit=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(hit){
+      var sb=document.documentElement.style.scrollBehavior;
+      document.documentElement.style.scrollBehavior='auto';
+      hit.scrollIntoView();
+      setTimeout(function(){document.documentElement.style.scrollBehavior=sb||'';},0);
+    }
+  }
+  var bar=document.getElementById('bar'),totop=document.getElementById('totop');
+  function onScroll(){
+    var h=document.documentElement;
+    var top=h.scrollTop||document.body.scrollTop;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(top/max*100):0)+'%';
+    totop.classList.toggle('show',top>600);
+    spy();
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // 字号
+  function setFs(d){
+    var cur=parseFloat(getComputedStyle(document.body).fontSize);
+    var n=Math.min(22,Math.max(14,cur+d*0.5));
+    document.body.style.fontSize=n+'px';
+    localStorage.setItem('docfs',n);
+  }
+  window.setFs=setFs;
+  var saved=localStorage.getItem('docfs');
+  if(saved) document.body.style.fontSize=saved+'px';
+
+  // 页码
+  var pgOn=localStorage.getItem('showpg')==='1';
+  function applyPg(){
+    document.body.classList.toggle('hide-pg',!pgOn);
+    document.getElementById('pgBtn').classList.toggle('on',pgOn);
+  }
+  window.togglePg=function(){pgOn=!pgOn;localStorage.setItem('showpg',pgOn?'1':'0');applyPg();};
+  applyPg();
+
+  // 目录筛选
+  var f=document.getElementById('olFilter');
+  f.addEventListener('input',function(){
+    var v=f.value.trim();
+    document.querySelectorAll('#outline details').forEach(function(d){
+      d.classList.toggle('hidden', v && d.textContent.indexOf(v)<0);
+      if(v) d.open=true;
+    });
+    document.querySelectorAll('#outline .leaf').forEach(function(a){
+      a.classList.toggle('hidden', v && a.textContent.indexOf(v)<0);
+    });
+  });
+
+  // 滚动高亮
+  var links={},ids=[];
+  document.querySelectorAll('#outline a[href^="#"]').forEach(function(a){
+    var id=a.getAttribute('href').slice(1); links[id]=a; ids.push(id);
+  });
+  var current=null;
+  function spy(){
+    var best=null;
+    for(var i=0;i<ids.length;i++){
+      var el=document.getElementById(ids[i]);
+      if(!el) continue;
+      if(el.getBoundingClientRect().top<120) best=ids[i]; else break;
+    }
+    if(best===current) return; current=best;
+    document.querySelectorAll('#outline a.active').forEach(function(a){a.classList.remove('active');});
+    if(best&&links[best]){
+      links[best].classList.add('active');
+      var d=links[best].closest('details'); if(d&&!d.open) d.open=true;
+    }
+  }
+
+  // 移动端点目录后关闭
+  document.querySelectorAll('#outline a').forEach(function(a){
+    a.addEventListener('click',function(){document.body.classList.remove('nav-open');});
+  });
+})();
+</script>
+</body></html>

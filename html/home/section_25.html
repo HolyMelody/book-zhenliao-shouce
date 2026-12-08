@@ -1,0 +1,4210 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>默沙东诊疗手册 · 家庭版 · 过敏和免疫障碍</title><style>
+:root{
+  --bg:#f5f6f8; --paper:#ffffff; --ink:#1b1f24; --ink2:#454c54; --muted:#8b929b;
+  --line:#e9ebef; --accent:#0b6b62; --accent-soft:#e9f4f1; --warn:#b42318; --warn-soft:#fff5f4;
+  --shadow:0 1px 2px rgba(16,24,40,.04), 0 10px 30px rgba(16,24,40,.05);
+  --fs:17px; --lh:1.9; --sw:304px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:var(--fs);line-height:var(--lh);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* 顶栏 */
+.topbar{position:fixed;inset:0 0 auto 0;height:56px;z-index:60;display:flex;align-items:center;gap:12px;
+  padding:0 18px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tb-back{font-size:13.5px;color:var(--ink2);white-space:nowrap;padding:6px 10px;border-radius:8px}
+.tb-back:hover{background:#f0f2f5;text-decoration:none}
+.tb-title{font-size:14.5px;font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+.tb-tools{display:flex;align-items:center;gap:4px}
+.tb-btn{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;height:30px;min-width:30px;
+  padding:0 8px;font-size:13px;cursor:pointer;line-height:1}
+.tb-btn:hover{background:#f4f6f8;border-color:#dfe3e8}
+.tb-btn.on{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:transparent}
+.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .1s linear}
+
+/* 侧栏 */
+.sidebar{position:fixed;top:56px;left:0;bottom:0;width:var(--sw);padding:16px 12px 48px;overflow-y:auto;
+  border-right:1px solid var(--line);background:var(--bg);z-index:40}
+.sidebar::-webkit-scrollbar{width:8px}
+.sidebar::-webkit-scrollbar-thumb{background:#d8dce1;border-radius:8px}
+.ol-head{font-size:12px;letter-spacing:.12em;color:var(--muted);margin:4px 0 8px 10px}
+.ol-filter{width:100%;padding:8px 11px;border:1px solid var(--line);border-radius:9px;margin-bottom:12px;
+  font-size:13px;background:#fff;color:var(--ink);outline:none}
+.ol-filter:focus{border-color:#bfe0d8;box-shadow:0 0 0 3px var(--accent-soft)}
+.outline{font-size:13.5px;line-height:1.55}
+.outline details{margin:0}
+.outline summary{list-style:none;cursor:pointer;padding:7px 10px;border-radius:8px;font-weight:600;color:#2b3238;
+  display:flex;gap:7px;align-items:flex-start}
+.outline summary::-webkit-details-marker{display:none}
+.outline summary:before{content:"▸";font-size:10px;color:#aab1b9;line-height:1.9;flex:none;display:inline-block;transition:transform .15s}
+.outline details[open]>summary:before{transform:rotate(90deg)}
+.outline summary:hover{background:#eceff2}
+.outline .leaf{display:block;padding:7px 10px;border-radius:8px;color:var(--ink2);font-weight:600}
+.outline .leaf:hover{background:#eceff2;text-decoration:none}
+.outline .sub{padding:2px 0 8px 0}
+.outline .sub a{display:block;padding:5px 10px 5px 22px;border-radius:8px;color:#3d444c;font-size:13px;
+  line-height:1.5;font-weight:600}
+.outline .sub a.lv4{padding-left:34px;font-size:12.5px;color:#6f777f;font-weight:400}
+.outline .sub a.lv4:hover{color:#2b3238}
+.outline .sub a.lv5,.outline .sub a.lv6{display:none}
+.outline .sub a:hover{background:#eceff2;text-decoration:none}
+.outline a.active{background:var(--accent-soft)!important;color:var(--accent)!important;font-weight:600}
+.outline .hidden{display:none}
+
+/* 正文 */
+.main{margin-left:var(--sw);padding:78px 32px 120px}
+.doc{width:100%;max-width:860px;margin:0 auto;word-wrap:break-word;overflow-wrap:break-word;background:var(--paper);border-radius:16px;padding:56px 64px 88px;box-shadow:var(--shadow)}
+.doc>:first-child{margin-top:0}
+.doc h1{font-size:31px;line-height:1.32;font-weight:700;letter-spacing:-.01em;margin:0 0 10px}
+.doc h2{font-size:23px;line-height:1.45;font-weight:700;margin:2.4em 0 .7em;padding-bottom:.45em;border-bottom:1px solid var(--line)}
+.doc h3{font-size:19.5px;line-height:1.5;font-weight:700;margin:2.1em 0 .5em;scroll-margin-top:72px}
+.doc h4{font-size:17.5px;line-height:1.55;font-weight:600;margin:1.8em 0 .4em;color:#20272e;scroll-margin-top:72px}
+.doc h5{font-size:16px;line-height:1.6;font-weight:600;margin:1.6em 0 .3em;color:#586470}
+.doc p.cap{font-size:15px;line-height:1.85;color:#59636d;margin:1.2em 0 .2em;font-weight:600}
+.doc p.cap+ p{margin-top:.2em}
+.doc h6{font-size:14px;line-height:1.6;font-weight:600;margin:1.4em 0 .2em;color:#7d8791}
+.doc h2:first-of-type{margin-top:1.4em}
+.doc [id]{scroll-margin-top:74px}
+.doc p:has(> a[id]:only-child){margin:0}
+.doc p{margin:0 0 1.05em}
+.doc ul,.doc ol{margin:0 0 1.15em;padding-left:1.45em}
+.doc li{margin:.28em 0}
+.doc li>p{margin:0 0 .3em}
+.doc strong{font-weight:600;color:#101418}
+.doc em{font-style:normal;color:#2a3138;background:#fbf7ea;padding:0 .1em;border-radius:2px}
+.doc blockquote{margin:1.4em 0;padding:14px 18px;background:#f7faf9;border-left:3px solid #9dd0c5;
+  border-radius:0 10px 10px 0;color:var(--ink2);font-size:15.5px;line-height:1.8}
+.doc blockquote p:last-child{margin-bottom:0}
+.doc h1+blockquote{margin:14px 0 30px;padding:14px 18px;background:#fafbfc;border:1px solid var(--line);
+  border-left:3px solid #e2e6ea;border-radius:10px;font-size:13px;line-height:2.05;color:var(--muted)}
+.doc code{background:#f1f3f5;padding:.12em .38em;border-radius:4px;font-size:.9em;font-family:ui-monospace,Consolas,monospace}
+.doc hr{border:none;border-top:1px solid var(--line);margin:2.2em 0}
+.doc img{max-width:100%;height:auto;border-radius:10px}
+.table-wrap{overflow-x:auto;margin:1.4em 0;border:1px solid var(--line);border-radius:10px;-webkit-overflow-scrolling:touch}
+.doc table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.7}
+.doc th,.doc td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.doc th{background:#f7f9fa;font-weight:600;white-space:nowrap}
+.doc tr:last-child td{border-bottom:none}
+
+/* 页码标记 */
+.pgmark{display:flex;align-items:center;gap:14px;margin:26px 0 18px;color:#c2c8cf;
+  font-size:11px;letter-spacing:.14em;user-select:none;font-variant-numeric:tabular-nums}
+.pgmark:before,.pgmark:after{content:"";flex:1;height:1px;background:var(--line)}
+body.hide-pg .pgmark{display:none}
+
+/* 前置页折叠 */
+.front{background:#fafbfc;border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin:18px 0 26px}
+.front summary{cursor:pointer;font-size:13.5px;color:var(--muted);list-style:none}
+.front summary::-webkit-details-marker{display:none}
+.front summary:before{content:"▸ "}
+.front[open] summary:before{content:"▾ "}
+.front .inner{margin-top:14px;font-size:14px;color:var(--muted);line-height:1.8}
+.front .inner h1,.front .inner h2,.front .inner h3{font-size:15px;margin:.8em 0 .3em;border:none;padding:0}
+.front .inner .pgmark{margin:12px 0 10px}
+
+/* 翻页 */
+.pager{max-width:860px;margin:22px auto 0;display:flex;gap:12px;justify-content:space-between}
+.pager a{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 18px;
+  font-size:14px;box-shadow:var(--shadow)}
+.pager a:hover{border-color:#bfe0d8;text-decoration:none}
+.pager .dir{display:block;font-size:12px;color:var(--muted);margin-bottom:2px}
+
+.totop{position:fixed;right:26px;bottom:26px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--ink2);font-size:17px;cursor:pointer;box-shadow:var(--shadow);z-index:50;display:none}
+.totop.show{display:block}
+
+/* 导航首页 */
+.nav{max-width:1080px;margin:0 auto;padding:52px 24px 96px}
+.hero{padding:8px 4px 26px}
+.hero .kicker{font-size:12.5px;letter-spacing:.16em;color:var(--accent);margin-bottom:10px}
+.hero h1{margin:0 0 10px;font-size:34px;line-height:1.3;letter-spacing:-.015em}
+.hero p{margin:0;color:var(--ink2);font-size:15.5px;max-width:640px}
+.searchbox{margin-top:22px;display:flex;gap:10px;max-width:720px}
+.searchbox input{flex:1;padding:15px 18px;border:1px solid var(--line);border-radius:12px;font-size:16px;
+  background:#fff;box-shadow:var(--shadow);outline:none;color:var(--ink)}
+.searchbox input:focus{border-color:#bfe0d8;box-shadow:0 0 0 4px var(--accent-soft)}
+.searchbox button{padding:15px 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer}
+.results{margin-top:14px;max-width:720px}
+.result{display:block;background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 15px;margin:7px 0;font-size:14.5px}
+.result:hover{border-color:#bfe0d8;text-decoration:none}
+.result .meta{color:var(--muted);font-size:12.5px;margin-left:8px}
+
+.danger{background:var(--warn-soft);border:1px solid #f6d5d2;border-radius:14px;padding:18px 22px;margin:8px 0 4px}
+.danger h3{color:var(--warn);margin:0 0 8px;font-size:15.5px}
+.danger ul{margin:0;padding-left:20px;font-size:14.5px;color:#5d3430;line-height:1.85}
+
+.sec{margin-top:44px}
+.sec h2{font-size:19px;margin:0 0 4px;font-weight:700}
+.sec .hint{font-size:13.5px;color:var(--muted);margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;color:var(--ink2);border:1px solid var(--line);border-radius:20px;padding:7px 15px;
+  font-size:13.5px;cursor:pointer}
+.chip:hover{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+.tile h3{margin:0 0 4px;font-size:15.5px;display:flex;align-items:center;gap:8px;font-weight:600}
+.tile h3 .ico{font-size:15px;opacity:.9}
+.tile p{margin:0;font-size:13px;color:var(--muted);line-height:1.65}
+.tile-link{display:block;position:relative;transition:border-color .15s,transform .15s}
+.tile-link:after{content:"→";position:absolute;right:16px;top:14px;color:#c8d0d4;font-size:15px}
+.tile-link:hover:after{color:var(--accent)}
+.tile-link:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px)}
+.tile-link h3{margin-bottom:6px}
+.crow{display:flex;gap:14px;padding:9px 2px;border-bottom:1px solid var(--line);font-size:14px;align-items:baseline}
+.crow:last-child{border-bottom:none}
+.cname{width:112px;flex:none;color:var(--ink);font-weight:600;font-size:13.5px}
+.clinks{display:flex;flex-wrap:wrap;gap:5px 7px}
+.clinks a{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;line-height:1.7;
+  background:#eff2f4;color:#5c656d;transition:background .12s,color .12s}
+.clinks a.l{background:#f6f1ea;color:#7b6a54}
+.clinks a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.catlist{background:#fff;border:1px solid var(--line);border-radius:13px;padding:6px 20px;box-shadow:var(--shadow)}
+.tile .links{display:flex;flex-wrap:wrap;gap:6px 12px}
+.tile .links a{font-size:13px;color:var(--ink2)}
+.tile .links a:hover{color:var(--accent)}
+
+/* 首页核心关注九宫格 */
+.coregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.core{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 16px 14px;
+  position:relative;transition:border-color .15s,transform .15s,box-shadow .15s}
+.core:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px);
+  box-shadow:0 6px 18px rgba(16,24,40,.06)}
+.core .n{display:block;font-size:11px;letter-spacing:.12em;color:#b0b7bf;margin-bottom:7px;
+  font-variant-numeric:tabular-nums}
+.core b{display:block;font-size:15.5px;font-weight:600;color:var(--ink)}
+.core em{display:block;font-style:normal;font-size:13px;color:var(--muted);line-height:1.6;margin-top:4px}
+.core:after{content:"→";position:absolute;right:14px;top:14px;color:#d2d8dd;font-size:13px}
+.core:hover:after{color:var(--accent)}
+.tailnote{margin:14px 0 0;font-size:13px;color:var(--muted);line-height:1.7}
+.tailnote a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+@media (max-width:760px){
+  .coregrid{grid-template-columns:repeat(2,1fr)}
+  .core{padding:13px 14px}
+}
+@media (max-width:470px){
+  .coregrid{grid-template-columns:1fr}
+}
+.bookrow{display:flex;align-items:flex-start;gap:16px;background:#fff;border:1px solid var(--line);
+  border-radius:13px;padding:18px 20px;margin-bottom:10px;box-shadow:var(--shadow)}
+.bookrow .num{font-size:12px;color:var(--muted);letter-spacing:.1em;padding-top:3px;width:26px;flex:none}
+.bookrow h3{margin:0 0 4px;font-size:16px}
+.bookrow p{margin:0 0 8px;font-size:13.5px;color:var(--muted);line-height:1.65}
+.bookrow .tag{color:#9aa2ab!important;font-size:12.5px!important;margin-top:6px!important}
+.bookrow .open{font-size:13.5px;white-space:nowrap;padding-top:2px}
+.steps{counter-reset:s}
+.steps li{margin:.5em 0;font-size:14.5px;color:var(--ink2)}
+.foot{margin-top:52px;font-size:12.5px;color:var(--muted);line-height:1.9;border-top:1px solid var(--line);padding-top:20px}
+.notice{font-size:13px;color:var(--muted);margin-top:8px}
+
+.menu-btn{display:none}
+@media (max-width:1000px){
+  :root{--sw:0px}
+  .sidebar{transform:translateX(-100%);transition:transform .22s ease;width:290px;background:#fff}
+  body.nav-open .sidebar{transform:none;box-shadow:0 10px 40px rgba(0,0,0,.14)}
+  .main{margin-left:0;padding:74px 14px 100px}
+  .doc{padding:30px 22px 56px;border-radius:12px}
+  .doc h1{font-size:25px}.doc h2{font-size:20px}.doc h3{font-size:18px}.doc h4{font-size:16.5px}
+  .tb-title{display:none}
+  .menu-btn{display:inline-block}
+  .nav{padding:34px 16px 80px}
+  .hero h1{font-size:26px}
+  .searchbox{flex-direction:column}
+  .bookrow{flex-direction:column;gap:10px}
+}
+@media print{
+  .topbar,.sidebar,.pager,.totop,.front{display:none}
+  .main{margin:0;padding:0}
+  .doc{box-shadow:none;padding:0;max-width:none}
+  .pgmark{color:#999}
+}
+</style></head><body class="hide-pg">
+<div class="topbar">
+  <button class="tb-btn menu-btn" onclick="document.body.classList.toggle('nav-open')" title="目录">☰</button>
+  <a class="tb-back" href="../index.html">← 首页</a>
+  <div class="tb-title">默沙东诊疗手册 · 家庭版 · 过敏和免疫障碍</div>
+  <div class="tb-tools">
+    <button class="tb-btn" onclick="setFs(-1)" title="缩小字号">A－</button>
+    <button class="tb-btn" onclick="setFs(1)" title="放大字号">A＋</button>
+    <button class="tb-btn" id="pgBtn" onclick="togglePg()" title="显示/隐藏原书页码">页码</button>
+  </div>
+  <div class="progress"><i id="bar"></i></div>
+</div>
+<aside class="sidebar" id="sidebar">
+  <div class="ol-head">本页目录</div>
+  <input id="olFilter" class="ol-filter" placeholder="筛选标题…">
+  <nav class="outline" id="outline"><details open><summary>过敏和免疫障碍</summary><div class="sub"><a class="lv3" href="#h25-h2">免疫系统生物学</a><a class="lv4" href="#h25-h3">免疫系统概述</a><a class="lv4" href="#h25-h15">先天免疫</a><a class="lv4" href="#h25-h24">获得性免疫</a><a class="lv4" href="#h25-h36">衰老对免疫系统的影响</a><a class="lv4" href="#h25-h39">免疫治疗</a><a class="lv3" href="#h25-h44">过敏反应和其他超敏疾病</a><a class="lv4" href="#h25-h45">过敏反应概述</a><a class="lv4" href="#h25-h62">速发严重过敏反应</a><a class="lv4" href="#h25-h70">血管性水肿</a><a class="lv4" href="#h25-h77">遗传性和获得性 C1 抑制剂缺乏和功能障碍</a><a class="lv4" href="#h25-h84">自身免疫性疾病</a><a class="lv4" href="#h25-h92">运动诱发的过敏反应</a><a class="lv4" href="#h25-h95">食物过敏</a><a class="lv4" href="#h25-h107">肥大细胞增多症</a><a class="lv4" href="#h25-h113">物理过敏</a><a class="lv4" href="#h25-h118">药物过敏</a><a class="lv4" href="#h25-h120">季节性过敏反应</a><a class="lv4" href="#h25-h129">常年过敏</a><a class="lv3" href="#h25-h139">免疫缺陷病</a><a class="lv4" href="#h25-h140">免疫缺陷病概述</a><a class="lv4" href="#h25-h157">共济失调-毛细血管扩张</a><a class="lv4" href="#h25-h162">Chédiak-Higashi综合征</a><a class="lv4" href="#h25-h173">慢性黏膜皮肤念珠菌病</a><a class="lv4" href="#h25-h183">DiGeorge综合征</a><a class="lv4" href="#h25-h187">高IgE综合征</a><a class="lv4" href="#h25-h193">高IgM综合征</a><a class="lv4" href="#h25-h199">白细胞粘附缺陷</a><a class="lv4" href="#h25-h204">选择性免疫球蛋白 A (IgA) 缺乏症</a><a class="lv4" href="#h25-h209">选择性抗体缺乏症伴正常免疫球蛋白</a><a class="lv4" href="#h25-h218">各种脾病和免疫缺陷病</a><a class="lv4" href="#h25-h219">婴儿暂时性低免疫球蛋白血症</a><a class="lv4" href="#h25-h221">Wiskott-Aldrich综合征</a><a class="lv4" href="#h25-h226">X连锁无丙种球蛋白血症</a><a class="lv4" href="#h25-h232">X连锁淋巴组织增生综合征</a><a class="lv4" href="#h25-h238">ZAP-70缺乏</a></div></details></nav>
+</aside>
+<div class="main">
+
+<div class="doc" id="doc"><h2 id="h25-h1">过敏和免疫障碍</h2>
+<h3 id="h25-h2">免疫系统生物学</h3>
+<h4 id="h25-h3">免疫系统概述</h4>
+<p>小知识</p>
+<p>免疫系统概述</p>
+<p>视频</p>
+<p>免疫系统旨在让身体防御外来或危险入侵者。这类入侵者包括：</p>
+<ul>
+<li>
+<p>微生物（统称菌，例如细菌、病毒和真菌）</p>
+</li>
+<li>
+<p>寄生体（例如蠕虫）</p>
+</li>
+<li>
+<p>癌细胞（人体自身细胞开始不受控制地生长）</p>
+</li>
+<li>
+<p>移植的器官和组织</p>
+</li>
+</ul>
+<p>为了让身体防御这些入侵者，免疫系统必须能够区分：</p>
+<ul>
+<li>
+<p>什么属于体内（自我）</p>
+</li>
+<li>
+<p>什么属于体外（非自我或外来）</p>
+</li>
+</ul>
+<p><strong>抗原</strong>
+：任何免疫系统可以识别并刺激免疫反应的物质。如果抗原被认为是危险的（例如，如果可以致病），则它们会刺激机体的免疫反应。抗原可以含于细菌、病毒、其它微生物、寄生生物或癌细胞内部或其表面上。抗原亦可独立存在———例如，食物分子或花粉。</p>
+<p>正常免疫反应包括以下内容：</p>
+<ul>
+<li>
+<p>识别潜在有害的外来抗原</p>
+</li>
+<li>
+<p>激活和动员部队抵御它</p>
+</li>
+<li>
+<p>攻击它</p>
+</li>
+<li>
+<p>控制并结束攻击</p>
+</li>
+</ul>
+<p>如果免疫系统功能失常或者把自身误认为是非自身，它可能攻击机体自身组织，导致自身免疫性疾病，诸如类风湿性关节炎、桥本甲状腺炎或系统性红斑狼疮（狼疮）。</p>
+<p><strong>免疫系统疾病</strong> 发生在：</p>
+<ul>
+<li>
+<p>机体产生对自身的免疫反应（自身免疫性疾病）。</p>
+</li>
+<li>
+<p>机体不能对正在入侵的微生物产生适当的免疫反应（免疫缺陷病）。</p>
+</li>
+<li>
+<p>机体对往往无害的外来抗原产生过度免疫反应并损伤正常组织（过敏反应）。</p>
+</li>
+</ul>
+<h5 id="h25-h4">免疫系统组成部分</h5>
+<p>免疫系统有许多组成部分：</p>
+<p><strong>抗体 （免疫球蛋白）</strong>是由称为 B
+细胞的白细胞产生的蛋白，可以与入侵者抗原紧密结合，标记入侵者进行攻击或直接将其中和。机体产生数以千计不同种类的抗体。每种抗体对特定抗原具有特异性。</p>
+<p><strong>抗原</strong> 是任何免疫系统可以识别并刺激免疫反应的物质。</p>
+<p><strong>B细胞 （B淋巴细胞）</strong>是一种白细胞，可以产生抗体，对刺激其生成的抗原具有特异性。</p>
+<p><strong>嗜碱性粒细胞</strong> 是一种白细胞，它可以释放组胺（一种参与过敏反应的物质），并可以产生一些物质吸引其它白细胞（中性粒细胞和嗜酸性粒细胞）到达需要的部位。</p>
+<p><strong>细胞</strong> 是生物体的最小单位，由细胞核、细胞质和外覆的细胞膜组成。</p>
+<p><strong>趋化</strong> 是化学物质吸引细胞到达特异位点的过程。</p>
+<p><strong>补体系统</strong>
+由一组蛋白质组成，它们参与防御机体的一系列反应（称为补体级联），例如杀伤细菌和其它外来细胞，使外来细胞更容易被巨噬细胞识别和吞噬，吸引巨噬细胞和中性粒细胞到达需要的部位。</p>
+<p><strong>细胞因子</strong> 是由免疫细胞和其它细胞分泌的多种不同的蛋白，作为免疫系统的信使，帮助调节免疫反应。</p>
+<p><strong>树突状细胞</strong> 来源于白细胞。它们位于组织中，帮助T细胞识别外来抗原。</p>
+<p><strong>嗜酸性粒细胞</strong> 是一种白细胞，可杀伤细菌，杀伤过大不能被吞噬的其它外来细胞，帮助固定和杀伤寄生生物，帮助破坏癌细胞。嗜酸性粒细胞也参与过敏反应。</p>
+<p><strong>辅助性 T 细胞</strong> 是一种白细胞，帮助 B 细胞产生针对外来抗原（例如细菌或真菌感染）的抗体，帮助激活杀伤性 T
+细胞，并刺激巨噬细胞，使其能够更有效地吞噬受感染或异常的细胞。</p>
+<p><strong>组织相容性</strong> （字面上，组织的相容性）由人类白细胞抗原（自我识别分子）决定。组织相容性用于判断移植的组织或器官是否会被受者接受。</p>
+<p><strong>人类白细胞抗原(HLA)</strong> 是一组位于细胞表面的识别分子，每个生物体都是独特的，使机体可以识别是否为自身。这组识别分子也称为主要组织相容性复合物。</p>
+<p><strong>免疫复合物</strong> 为与抗原结合的抗体。</p>
+<p><strong>免疫反应</strong> 为免疫系统对于抗原做出的反应。</p>
+<p><strong>免疫球蛋白</strong> 是抗体的另一个名称。</p>
+<p><strong>白细胞介素</strong> 是某些白细胞分泌的可影响其它白细胞的一种信使（细胞因子）。</p>
+<p><strong>杀伤（细胞毒性）T细胞</strong> 是可附着受感染细胞和癌细胞并将之杀死的T细胞。</p>
+<p><strong>白细胞</strong> 类别有单核细胞、中性粒细胞、嗜酸性粒细胞、嗜碱性粒细胞或淋巴细胞（B细胞或T细胞）。</p>
+<p><strong>淋巴系统</strong> 是由淋巴管连接的淋巴结网络，有助于机体运输微生物和死亡或受损的细胞，从而将其过滤并破坏。获得性免疫反应在淋巴结中启动。</p>
+<p><strong>淋巴细胞</strong>
+是一种白细胞，负责特异性免疫，包括产生抗体（通过B细胞）、鉴别自身与非自身（通过T细胞）以及杀伤被感染的细胞和癌细胞（恶性肿瘤细胞杀伤T细胞）。</p>
+<p><strong>巨噬细胞</strong>
+是从称为单核细胞的白细胞发育而来的大细胞。它们吞噬细菌和其它外来细胞，并帮助T细胞识别微生物和其它异物。巨噬细胞通常存在于肺、皮肤、肝脏和其它组织中。</p>
+<p><strong>主要组织相容性复合物（major histocompatibility complex, MHC）</strong> 是人类白细胞抗原的同义词。</p>
+<p><strong>肥大细胞</strong> 是组织内细胞，释放组胺和其它参与炎症和过敏反应的物质。</p>
+<p><strong>分子</strong> 是一组化学结合的原子，形成独特的物质。</p>
+<p><strong>自然杀伤细胞</strong> 是一种白细胞类型，能够杀伤异常细胞，例如某些被感染的细胞和癌细胞，而不需要先得知细胞是异常的。</p>
+<p><strong>中性粒细胞</strong> 是一种白细胞，可以吞噬和杀伤细菌和其它外来细胞。</p>
+<p><strong>吞噬细胞</strong> 是一种吞噬、杀伤或破坏侵入的微生物、其它细胞和细胞碎片的细胞。吞噬细胞包括中性粒细胞和巨噬细胞。</p>
+<p><strong>吞噬</strong> 是细胞吞噬侵入的微生物、其它细胞或细胞碎片的过程。</p>
+<p><strong>受体</strong> 是细胞表面或者细胞内部的一种分子，只允许与之准确相合（像钥匙和锁的相合一样）的分子和它结合。</p>
+<p><strong>调节（抑制）T细胞</strong> 是帮助终止免疫反应的一种白细胞。</p>
+<p><strong>T细胞 （T淋巴细胞）</strong>是参与获得性免疫的白细胞。有三种类型：辅助性、杀伤性（细胞毒性）和调节性。</p>
+<p><strong>白细胞</strong>
+（白细胞）存在于多种不同类型中，如单核细胞、中性粒细胞、嗜酸性粒细胞、嗜碱性粒细胞和淋巴细胞（B细胞和T细胞），其中每一种都在免疫系统中具有不同的作用。</p>
+<h5 id="h25-h5">防线</h5>
+<p>机体有一系列防线。防御机制包括：</p>
+<ul>
+<li>
+<p>物理屏障</p>
+</li>
+<li>
+<p>白细胞</p>
+</li>
+<li>
+<p>抗体和补体蛋白等分子</p>
+</li>
+<li>
+<p>淋巴器官</p>
+</li>
+</ul>
+<h6 id="h25-h6">物理屏障</h6>
+<p>抵抗入侵者的第一道防线是机械或物理屏障：</p>
+<ul>
+<li>
+<p>皮肤</p>
+</li>
+<li>
+<p>眼睛的角膜</p>
+</li>
+<li>
+<p>呼吸道、消化道、泌尿道和生殖道黏膜</p>
+</li>
+</ul>
+<p>只要这些屏障保持完整，许多入侵者无法进入机体。如果屏障被破坏——例如，大面积烧伤（或即使是轻微割伤）损害了皮肤——感染风险增加。</p>
+<p>另外，这些屏障还受到含有酶的蛋白质的分泌物保护，这种酶可以消灭细菌。例如汗液、眼睛的泪液、呼吸道和消化道的黏液以及阴道分泌物。</p>
+<p>Types of Blood Cells</p>
+<ul>
+<li>
+<p>Monocyte</p>
+</li>
+<li>
+<p>Eosinophil</p>
+</li>
+<li>
+<p>Neutrophil</p>
+</li>
+<li>
+<p>Basophil</p>
+</li>
+<li>
+<p>Red blood cell (erythrocyte)</p>
+</li>
+<li>
+<p>Lymphocyte</p>
+</li>
+</ul>
+<p>KATERYNA KON/SCIENCE PHOTO LIBRARY</p>
+<h6 id="h25-h7">白细胞</h6>
+<p>下一道防线涉及穿过血流并进入组织、寻找并攻击微生物及其它入侵者的白细胞。</p>
+<p>这层防御具有 2 个组成部分：</p>
+<ul>
+<li>
+<p>先天免疫</p>
+</li>
+<li>
+<p>获得性免疫</p>
+</li>
+</ul>
+<p><strong>先天（自然）免疫力 ：</strong>
+先天是指一个人生来就有的东西。先天免疫不需要先前接触微生物或其它入侵者即可有效发挥。它对入侵者立刻产生反应，不需要学习识别过程。几种类型的白细胞参与这个过程：</p>
+<ul>
+<li>
+<p>吞噬细胞吞噬入侵者。吞噬细胞包括巨噬细胞、中性粒细胞、单核细胞和树突状细胞。</p>
+</li>
+<li>
+<p>形成自然杀伤细胞，它们随时待命识别并杀伤癌细胞和遭某些病毒感染的细胞。</p>
+</li>
+<li>
+<p>有些白细胞（例如嗜碱性粒细胞和嗜酸性粒细胞）释放参与炎症（例如细胞因子）和过敏反应（例如组胺）的物质。其中一些细胞可以直接破坏入侵者。</p>
+</li>
+</ul>
+<p><strong>获得性（适应性或特异性）免疫 ：</strong>
+在获得性免疫中，称为淋巴细胞（B细胞和T细胞）的白细胞接触入侵者，学习如何攻击它们，并记忆特异的入侵者，从而在下次接触入侵者时可以更有效地攻击。因为在首次遇到新的入侵者时淋巴细胞必须学习，特异性免疫需要一定时间才能形成。之后，反应非常迅速。B细胞和T细胞一起破坏入侵者。为了能够识别入侵者，T细胞需要抗原呈递细胞（例如树突状细胞—见图)的帮助。这些细胞吞噬入侵者，并将其破坏为碎片。</p>
+<h6 id="h25-h8">免疫物质</h6>
+<p>先天免疫和获得性免疫相互作用，直接或者通过趋化或活化其它免疫系统细胞（作为防御中动员过程中的一部分）的物质而互相影响。这些分子包括：</p>
+<ul>
+<li>
+<p>细胞因子（作为免疫系统的信使）</p>
+</li>
+<li>
+<p>抗体</p>
+</li>
+<li>
+<p>补体蛋白（形成补体系统）</p>
+</li>
+</ul>
+<p>这些物质不在细胞中，而是溶解于体液（诸如血浆）中。</p>
+<p>某些这种分子，包括一些细胞因子，促进炎症。</p>
+<p>因为这些分子吸引免疫系统细胞至患病组织，所以<strong>炎症</strong>
+发生。为了辅助这些细胞到达组织，身体向组织运送更多血液。为了运输更多血液至组织，血管扩张并且变得更通透，从而允许更多液体和细胞离开血管并进入组织。炎症因此总是造成发红、发热和肿胀。深肤色患者可出现轻微发红。炎症的目的是局限感染，避免播散。然后免疫系统产生的其它物质帮助炎症缓解以及受损组织愈合。尽管炎症很麻烦，但是它说明免疫系统在发挥作用。然而，过度或长期（慢性）的炎症可能有害。</p>
+<h6 id="h25-h9">淋巴器官</h6>
+<p>除了全身散布的细胞外，免疫系统还包括几种器官。这些器官被分为初级和次级淋巴器官。</p>
+<p><strong>初级淋巴器官</strong> 是白细胞产生和/或增殖的场所：</p>
+<ul>
+<li>
+<p><strong>骨髓</strong> 产生全部不同类型的白细胞，包括中性粒细胞、嗜酸性粒细胞、嗜碱性粒细胞、单核细胞、B细胞和发育成T细胞的细胞（T细胞前体)。</p>
+</li>
+<li>
+<p>在<strong>胸腺</strong> 中，T细胞增殖并接受训练以识别外来抗原并忽略身体自身抗原。T细胞对获得性免疫至关重要。</p>
+</li>
+</ul>
+<p>当需要防卫机体时，白细胞动员，主要从骨髓动员。然后进入血流并行进到所需部位。</p>
+<p><strong>次级淋巴器官</strong> 包括：</p>
+<ul>
+<li>
+<p>脾</p>
+</li>
+<li>
+<p>淋巴结</p>
+</li>
+<li>
+<p>扁桃体</p>
+</li>
+<li>
+<p>阑尾</p>
+</li>
+<li>
+<p>小肠的Peyer结</p>
+</li>
+</ul>
+<p>这些器官捕获微生物和其它异物，并提供免疫系统成熟细胞聚集的场所，互相之间及与异物之间交互作用，产生特异的免疫反应。</p>
+<p>淋巴结分布于机体各部，由广泛的淋巴管网络（淋巴系统）连接在一起。淋巴系统将微生物、其它异物、恶性肿瘤细胞和死亡或受损的细胞从组织运送到淋巴结（过滤并破坏这些物质和细胞），然后回流到血流。然后，滤过的淋巴液返回血流。</p>
+<p>淋巴结是癌细胞可能向其扩散的首批位置之一。因此，医生往往检查淋巴结以判断恶性肿瘤有无扩散。淋巴结的恶性肿瘤细胞可以导致淋巴结肿大。感染后淋巴结也会肿大，因为在淋巴结中会产生对感染的获得性免疫反应。有时，被携带到淋巴结的细菌并没有被杀灭，而导致了淋巴结的感染（淋巴结炎）。</p>
+<p>淋巴系统：帮助机体抵御感染</p>
+<p>淋巴系统是免疫系统的重要组成部分，包括胸腺、骨髓、脾脏、扁桃体、阑尾和小肠的Peyer小结。淋巴系统是通过淋巴管连接的淋巴结网络。这个系统将淋巴液运输至全身。淋巴液从经毛细血管薄壁渗入身体组织的液体形成。这种液体含有氧、蛋白质和滋养组织的其他营养物质。这些液体部分返回毛细血管，部分进入淋巴管（成为淋巴液）。小的淋巴管连接到大的淋巴管，并最终形成胸导管。胸导管是最大的淋巴管。它汇入锁骨下静脉，将淋巴液回流入血流。淋巴液还将组织中的异物（诸如细菌）、癌细胞、以及坏死或受损的细胞运输到淋巴管和淋巴结以进行处理。淋巴液还含有很多白细胞。淋巴液输送的所有物质至少经过一个淋巴结，在进入血流前，这些异物可以在淋巴结里先被过滤和破坏。在淋巴结里，白细胞可以聚集，和抗原相互作用，并产生对异物的免疫反应。淋巴结中包含由紧密堆积的
+B 细胞、T 细胞、树突状细胞和巨噬细胞构成的网状组织。有害的微生物从中滤过，被 B 细胞和 T
+细胞识别并攻击。淋巴结常常在淋巴管分叉处簇集，诸如颈部、腋窝和腹股沟。|
+---|---</p>
+<p>您知道吗……</p>
+<ul>
+<li>淋巴结含有其中滤除并销毁有害微生物和死细胞或受损细胞的组织网络。</li>
+</ul>
+<h5 id="h25-h10">作用机制</h5>
+<p>针对入侵者的成功免疫反应需要：</p>
+<ul>
+<li>
+<p>判断事件类型</p>
+</li>
+<li>
+<p>活化和运动</p>
+</li>
+<li>
+<p>调控</p>
+</li>
+<li>
+<p>消散</p>
+</li>
+</ul>
+<h6 id="h25-h11">判断事件类型</h6>
+<p>为了能够破坏入侵者，首先免疫系统必须识别它们。也就是说，免疫系统必须能够鉴别其为外来，而非自身。免疫系统可以进行这种识别的缘由是所有细胞表面都有识别分子（抗原）。因为微生物表面上的识别分子为外来而被识别。</p>
+<p>在人体中，最重要的自身识别分子被称为：</p>
+<ul>
+<li>人白细胞抗原 (HLA)，也称为主要组织相容性复合体 (MHC)</li>
+</ul>
+<p>HLA分子之所以被称为抗原是因为它们可以激发其他人的免疫反应（正常情况下，它们不会激发自体的免疫反应）。几乎每个人都会有其独特的人类白细胞抗原组合。每个人的免疫系统都会正常识别自身的独特的抗原组合。所有表面分子与自体不同的细胞被识别为外来的。免疫系统会攻击此类细胞。这种细胞可能是移植组织的细胞或者被侵入微生物感染或者恶性肿瘤改变的人体细胞。（HLA分子就是某人需要器官移植时医生尽力匹配的那些分子）</p>
+<p>T淋巴细胞怎样识别抗原</p>
+<p>视频</p>
+<p>某些白细胞—B细胞（B淋巴细胞）—可以直接识别入侵者。但是其它—T细胞（T淋巴细胞）—需要来自称作抗原呈递细胞的细胞帮助：</p>
+<ul>
+<li>
+<p>抗原呈递细胞吞噬入侵者，并将其分解成片段。</p>
+</li>
+<li>
+<p>抗原呈递细胞随后将入侵者的抗原片段与细胞自身的HLA分子组合。</p>
+</li>
+<li>
+<p>抗原片段和HLA分子组合物移至细胞的表面。</p>
+</li>
+<li>
+<p>在其表面具有匹配性受体的T细胞可以结合至呈递抗原片段的HLA分子的一部分，如钥匙配锁那样。</p>
+</li>
+<li>
+<p>T细胞随后被激活并且开始与具有这种抗原的入侵者战斗。</p>
+</li>
+</ul>
+<p>T细胞怎样识别抗原</p>
+<p>T细胞是免疫监视系统的一部分。它们穿行于血液和淋巴系统中。当到达淋巴结或其它次级淋巴器官时，它们寻找机体的外来物质（抗原）。然而，如果抗原没有被其它白细胞（抗原呈递细胞）处理和呈递，T细胞就不能识别抗原。抗原呈递细胞包括树突状细胞（最有效的抗原呈递细胞）、巨噬细胞和B细胞。</p>
+<h6 id="h25-h12">活化和运动</h6>
+<p>当白细胞识别入侵者后会被激活。例如，当抗原呈递细胞将结合于HLA的抗原片段呈递给T细胞，T细胞接触这个片段而被激活。B细胞可以直接被入侵者激活。一旦激活，白细胞吞噬或杀伤入侵者。通常需要不止一种白细胞来杀伤入侵者。</p>
+<p>免疫细胞，诸如巨噬细胞和活化的T细胞，可以释放某些物质趋化其它免疫细胞到达作用部位，动员防御反应。入侵者本身也可以释放物质趋化免疫细胞。</p>
+<h6 id="h25-h13">调控</h6>
+<p>免疫系统必须受到调控以避免如自身免疫性疾病中所发生的过度损害机体。调控（抑制）T细胞通过分泌抑制免疫反应的细胞因子（免疫系统的化学信使）来控制免疫反应。这些细胞防止免疫反应无限持续。</p>
+<h6 id="h25-h14">消散</h6>
+<p>消散包括限制入侵者并从身体消除它。入侵者被清除后，多数白细胞自我破坏并被吞噬。那些备用的细胞称作记忆细胞。机体会保留记忆细胞，后者是获得性免疫的一部分，会记忆特异入侵者，如果再次入侵会产生更强烈的反应。</p>
+<h4 id="h25-h15">先天免疫</h4>
+<p>机体的其中一道防线（免疫系统）涉及穿过血流并进入组织、寻找并攻击微生物及其它入侵者的白细胞。（另见免疫系统概述。）</p>
+<p>这层防御具有 2 个组成部分：</p>
+<ul>
+<li>
+<p>先天免疫</p>
+</li>
+<li>
+<p>获得性免疫</p>
+</li>
+</ul>
+<p>先天（自然）免疫的命名来源于其天生存在，不需要通过入侵者暴露而获得。因此它可以对外来细胞产生即刻反应。然而，它对所有外来细胞都产生一样的反应。它们仅能识别有限的外来细胞物质（抗原），尽管这些抗原可见于很多不同细胞。然而，这些抗原存在于许多不同的入侵者上。先天免疫与获得性免疫不同，不会对入侵者产生记忆，不会记住特异性外来抗原，因此不会对将来的感染产生长期的保护作用。</p>
+<p>参与先天免疫的白细胞包括：</p>
+<ul>
+<li>
+<p>单核细胞（可分化为巨噬细胞）</p>
+</li>
+<li>
+<p>中性粒细胞</p>
+</li>
+<li>
+<p>嗜酸性粒细胞</p>
+</li>
+<li>
+<p>嗜碱性粒细胞</p>
+</li>
+<li>
+<p>自然杀伤细胞</p>
+</li>
+</ul>
+<p>每种类型都有其独特的功能。</p>
+<p>先天免疫的其它参与者包括：</p>
+<ul>
+<li>
+<p>肥大细胞（有时也被认为是一种白细胞）</p>
+</li>
+<li>
+<p>补体系统</p>
+</li>
+<li>
+<p>细胞因子</p>
+</li>
+</ul>
+<p>Types of Blood Cells</p>
+<ul>
+<li>
+<p>Monocyte</p>
+</li>
+<li>
+<p>Eosinophil</p>
+</li>
+<li>
+<p>Neutrophil</p>
+</li>
+<li>
+<p>Basophil</p>
+</li>
+<li>
+<p>Red blood cell (erythrocyte)</p>
+</li>
+<li>
+<p>Lymphocyte</p>
+</li>
+</ul>
+<p>KATERYNA KON/SCIENCE PHOTO LIBRARY</p>
+<h5 id="h25-h16">单核细胞和巨噬细胞</h5>
+<p>巨噬细胞从一个称作单核细胞的白细胞类型发育而来。当单核细胞从血流移至组织时，它们变成巨噬细胞。</p>
+<p>单核细胞在出现感染时进入组织。在感染部位，经过大约8个小时，单核细胞明显增大，并在细胞内产生颗粒，而成为巨噬细胞。（所有有这种颗粒的白细胞也被称为粒细胞。）
+其颗粒中充满了杀伤和消化细菌和其它外来细胞的酶和其它物质。</p>
+<p>巨噬细胞驻留组织中。它们吞噬细菌、外来细胞和受损及死亡细胞。（细胞吞摄微生物、其它细胞或细胞碎片的过程称作吞噬作用，具有吞噬作用的细胞称作吞噬细胞。）</p>
+<p>巨噬细胞分泌一些物质趋化其它白细胞到感染部位。它们还帮助 T 细胞识别入侵者并且因此还参与获得性免疫。</p>
+<h5 id="h25-h17">中性粒细胞</h5>
+<p>中性粒细胞是血流中最常见的白细胞类型，是构成机体抵御感染的第一道免疫防线的细胞之一。它们是吞噬细胞，吞噬细菌和其它外来细胞。中性粒细胞包含一些颗粒，可以释放酶来辅助杀伤和吞噬这些细胞。</p>
+<p>中性粒细胞在血液中循环，必须在接受信号时才能离开血流进入组织。这种信号常来自于细菌本身、补体蛋白或者受损组织，所有这些都会产生吸引中性粒细胞到达感染部位的物质。（利用各种物质吸引细胞到达特异部位的过程称作趋化）。</p>
+<p>中性粒细胞还释放物质，导致周围组织产生纤维。这些纤维可以捕获细菌，以防止它们播散，并使它们易于被破坏。</p>
+<h5 id="h25-h18">嗜酸性粒细胞</h5>
+<p>嗜酸性粒细胞可以吞噬细菌，同时也对过大而不能被吞噬的外来细胞起作用。嗜酸性粒细胞含有颗粒，当遇到外来细胞时可以释放酶和其它毒性物质。这些物质还可以在靶细胞膜上打孔。</p>
+<p>嗜酸性粒细胞在血流中循环。然而，它们抵御细菌的作用弱于中性粒细胞和巨噬细胞。它们的主要功能可能是与寄生虫结合，将其固定并杀伤。</p>
+<p>嗜酸性粒细胞还有助于杀伤恶性肿瘤细胞。它们还产生参与炎症和过敏反应的物质。过敏、寄生虫感染或哮喘的病人通常血流中嗜酸性粒细胞升高。</p>
+<h5 id="h25-h19">嗜碱性粒细胞</h5>
+<p>嗜碱性粒细胞不吞噬外来细胞。它们含有充满组胺（参与免疫反应的物质）的颗粒。当嗜碱性粒细胞遇到过敏原（导致过敏反应的抗原）会释放组胺。组胺增加受损组织的血流，导致肿胀和炎症。</p>
+<p>嗜碱性粒细胞可以释放物质趋化中性粒细胞和嗜酸性粒细胞到受损部位。</p>
+<h5 id="h25-h20">自然杀伤细胞</h5>
+<p>自然杀伤细胞被称为“自然”杀手是因为一旦它们形成就有杀伤能力。自然杀伤细胞与异物细胞结合，释放酶和其它物质，损伤外来细胞的外膜。因此，自然杀伤细胞是抵御病毒感染第一道防线的主要组成部分。</p>
+<p>自然杀伤细胞还可以产生细胞因子，调节T细胞、B细胞和巨噬细胞的某些功能。</p>
+<p>一些自然杀伤细胞的某些行为方式与获得性免疫反应的 T 细胞类似，因此被称为自然杀伤性 T (NKT) 细胞。</p>
+<h5 id="h25-h21">肥大细胞</h5>
+<p>肥大细胞存在于组织中。它们的功能类似于血液中嗜碱性粒细胞的功能。当遇到过敏原，它们会释放组胺和其它参与炎症和过敏反应的物质。</p>
+<h5 id="h25-h22">补体系统</h5>
+<p>补体系统由超过30种序列作用（一种蛋白质激活另一种）的蛋白质组成：一种蛋白质激活另一种蛋白质，后者激活另一种蛋白质，以此类推以防御感染。这种序列作用被称为补体瀑布。</p>
+<p>补体蛋白质在固有免疫和获得性免疫中有很多功能：</p>
+<ul>
+<li>
+<p>直接杀伤细菌</p>
+</li>
+<li>
+<p>通过与细菌结合而帮助破坏细菌，并使细菌容易被中性粒细胞和巨噬细胞识别和吞噬</p>
+</li>
+<li>
+<p>趋化巨噬细胞和中性粒细胞到受累部位</p>
+</li>
+<li>
+<p>中和病毒</p>
+</li>
+<li>
+<p>帮助免疫细胞记忆特异入侵者</p>
+</li>
+<li>
+<p>促进抗体形成</p>
+</li>
+<li>
+<p>增强抗体效用</p>
+</li>
+<li>
+<p>帮助机体清除免疫复合物，后者由结合与异物（抗原）和死亡细胞的抗体组成</p>
+</li>
+</ul>
+<h5 id="h25-h23">细胞因子</h5>
+<p>细胞因子是免疫系统的信使。白细胞和免疫系统的其它细胞在识别抗原后会产生细胞因子。</p>
+<p>存在许多不同的细胞因子，它们影响不同的免疫系统组成部分：</p>
+<ul>
+<li>
+<p>一些细胞因子刺激活性。它们刺激某些白细胞成为更有效的杀伤细胞，并趋化其它白细胞到达作用位点。</p>
+</li>
+<li>
+<p>其它细胞因子有抑制活性，帮助终止免疫反应。</p>
+</li>
+<li>
+<p>有些细胞因子被称为干扰素，可以干扰病毒的复制。</p>
+</li>
+</ul>
+<p>细胞因子还参与获得性免疫。</p>
+<p>有时，免疫系统会产生过多的细胞因子，例如在严重感染期间。这种细胞因子的过度产生被称为细胞因子风暴，会导致免疫系统过度反应。这种过度反应会引发广泛的炎症，可能导致严重的器官损伤甚至衰竭。</p>
+<h4 id="h25-h24">获得性免疫</h4>
+<p>机体的其中一道防线（免疫系统）涉及穿过血流并进入组织、寻找并攻击微生物及其它入侵者的白细胞。</p>
+<p>这层防御具有 2 个组成部分：</p>
+<ul>
+<li>
+<p>先天免疫</p>
+</li>
+<li>
+<p>获得性免疫</p>
+</li>
+</ul>
+<p>获得性（适应性或特异性）不是与生俱来的，而是后天获得的。它是学得的。当一个人的免疫系统遇到外来入侵者并识别出非自身物质（抗原）时，学习过程便开始了。然后，获得性免疫的成分将学习攻击每种抗原的最佳方法，并开始对该抗原产生记忆。获得性免疫也被称为特异性免疫，这是因为它仅限于攻击先前遇到过的特异抗原。它的标志是它学习、适应和记忆的能力。</p>
+<p>获得性免疫在首次暴露于新抗原后需要时间形成。然而之后，这种抗原被记住，并且针对这种抗原的后续反应比首次暴露后出现的那些反应更迅速且更有效。</p>
+<p>负责获得性免疫的白细胞是：</p>
+<ul>
+<li>淋巴细胞（T细胞和B细胞）</li>
+</ul>
+<p>获得性免疫的其它参与者包括：</p>
+<ul>
+<li>
+<p>树突状细胞</p>
+</li>
+<li>
+<p>细胞因子</p>
+</li>
+<li>
+<p>补体系统（增强抗体的有效性）</p>
+</li>
+</ul>
+<p>Types of Blood Cells</p>
+<ul>
+<li>
+<p>Monocyte</p>
+</li>
+<li>
+<p>Eosinophil</p>
+</li>
+<li>
+<p>Neutrophil</p>
+</li>
+<li>
+<p>Basophil</p>
+</li>
+<li>
+<p>Red blood cell (erythrocyte)</p>
+</li>
+<li>
+<p>Lymphocyte</p>
+</li>
+</ul>
+<p>KATERYNA KON/SCIENCE PHOTO LIBRARY</p>
+<h5 id="h25-h25">淋巴细胞</h5>
+<p>淋巴细胞能够使机体记忆抗原，并鉴别自身与非自身（外来）。淋巴细胞在血液和淋巴系统中循环，并在需要时转移到组织内。</p>
+<p>免疫系统可以记忆每种遇到的抗原，这是因为遇到后，某些淋巴细胞会发展为记忆细胞。这些细胞存活时间很长——多年甚至几十年。当记忆细胞第二次遇到某种抗原，它们可以对特异抗原产生特异反应，对之立刻识别并快速反应。这种特异免疫反应是一个人不会两次患天花或麻疹，以及疫苗接种可以预防一些疾病的原因。</p>
+<p>淋巴细胞可能是：</p>
+<ul>
+<li>
+<p>T细胞</p>
+</li>
+<li>
+<p>B细胞</p>
+</li>
+</ul>
+<p>T细胞和B细胞一起破坏入侵者。</p>
+<h6 id="h25-h26">T细胞</h6>
+<p>T细胞从骨髓中的干细胞发育而来，然后到达称为胸腺的胸部器官。在这里，它们学习如何将自身与非自身抗原区分开来，从而不会攻击人体自身的组织。正常情况下，只允许学会忽略身体自身抗原（自我抗原）的T细胞成熟并离开胸腺。</p>
+<p>T细胞可以潜在地识别数量几乎无限的不同抗原。</p>
+<p>成熟T细胞储存在次级淋巴样器官（淋巴结、脾、扁桃体、阑尾和小肠Peyer结）中。这些细胞在血液和淋巴系统中循环。在它们首次遇到外来或异常细胞后，被激活。</p>
+<p>通常，要被激活，T细胞需要另一个免疫细胞的帮助，这可以将抗原分解成片段（称为抗原加工），然后将感染或异常细胞的抗原呈递给T细胞。T细胞然后增殖并专门化为不同类型的T细胞。这些类型包括：</p>
+<ul>
+<li>
+<p><strong>杀伤（细胞毒）T 细胞</strong> 结合至感染细胞或异常细胞（例如，癌细胞）上的抗原。杀伤T细胞随后通过在这些细胞的细胞膜中产生多个孔并将酶注入细胞，杀死这些细胞。</p>
+</li>
+<li>
+<p><strong>辅助T细胞</strong> 辅助其它免疫细胞。有些辅助T细胞辅助B细胞产生抗外来抗原的抗体。其它辅助T细胞激活杀伤T细胞来杀伤外来或异常细胞或辅助激活巨噬细胞，使它们能够更有效地吞噬外来或异常细胞。</p>
+</li>
+<li>
+<p><strong>阻抑性（调节性）T细胞</strong> 产生辅助免疫反应或有时防止某些有害反应发生的物质。</p>
+</li>
+</ul>
+<p>当T细胞最初遇到一种抗原时，它们中的大部分执行其指定功能，但是一些发育成记忆细胞，这些细胞记住这种抗原并且当再次遇到它时更强有力地对这种抗原作出反应。</p>
+<p>有时T细胞——原因尚不完全清楚——不能区分是否为自身。这种功能异常可能导致自身免疫性疾病，身体攻击自身组织。</p>
+<h6 id="h25-h27">B细胞</h6>
+<p>B细胞形成于骨髓。B细胞表面有抗原可以结合的特异位点（受体）。B细胞可以学习识别数量几乎无限的不同抗原。</p>
+<p>B细胞的主要目的是产生抗体，标记抗原以进行攻击或直接中和抗原。B细胞也可以将抗原呈递给T细胞，然后T细胞被激活。</p>
+<p>B 细胞对抗原的反应可以分成两个阶段：</p>
+<ul>
+<li>
+<p><strong>初级免疫反应：</strong> B细胞首次接触抗原，抗原与受体结合，刺激B细胞。部分B细胞转变为记忆细胞，可以记忆抗原，其它转变为浆细胞。辅助T细胞在这个过程中对B细胞起辅助作用。抗原刺激浆细胞形成相应的特异抗体。在首次接触抗原后，产生足够的特异抗体需要几天时间。因此，初级免疫反应很缓慢。</p>
+</li>
+<li>
+<p><strong>次级免疫反应：</strong> 在初级免疫反应后，当 B 细胞再次接触相同抗原，记忆 B 细胞会迅速识别这种抗原、增殖并转化为浆细胞产生抗体。这种反应迅速而有效。</p>
+</li>
+</ul>
+<h5 id="h25-h28">树突状细胞</h5>
+<p>树突状细胞遍布于皮肤、淋巴结和机体组织。大多数树突状细胞是抗原呈递细胞。也就是说，它们吞噬、加工和呈递抗原，并且能够使辅助性T细胞识别抗原。树突状细胞将抗原呈递给淋巴结的T细胞。</p>
+<p>另一类型的树突状细胞，即滤泡树突状细胞，存在于淋巴结中，将与抗体结合在一起的未处理的（完整的）抗原（抗体-
+抗原复合物）呈递给B细胞。滤泡树突状细胞帮助B细胞对抗原作出反应。</p>
+<p>浆细胞样树突状细胞是另一种树突状细胞。它们能够将抗原呈递给 B 细胞，尤其擅长产生大量干扰素，从而干扰病毒的复制。</p>
+<p>当抗原被呈递给 T 细胞和 B 细胞后，T 细胞和 B 细胞被活化。</p>
+<h5 id="h25-h29">抗体</h5>
+<p>当B细胞接触抗原后被刺激成熟为浆细胞或记忆B细胞。然后浆细胞释放抗体（也称为免疫球蛋白或Ig）。抗体有5类，即IgM、IgG、IgA、IgE和IgD。</p>
+<p>抗体通过下列几种途径保护机体：</p>
+<ul>
+<li>
+<p>帮助细胞吞噬抗原</p>
+</li>
+<li>
+<p>使细菌产生的毒性物质失活</p>
+</li>
+<li>
+<p>直接攻击细菌和病毒</p>
+</li>
+<li>
+<p>防止细菌和病毒附着和侵入细胞</p>
+</li>
+<li>
+<p>激活具有多种免疫功能的补体系统</p>
+</li>
+<li>
+<p>辅助某些细胞，例如自然杀伤细胞，杀伤感染细胞或癌细胞</p>
+</li>
+</ul>
+<p>抗体是机体抵御某些类型的细菌和真菌感染所必需的。它们还可以帮助抵御病毒。</p>
+<p>抗体结合至其能识别的抗原并且形成免疫复合物（抗体-
+抗原复合物）。抗体和抗原紧密配合在一起，如同拼图玩具小片。有时，一种抗体可以结合至其他抗原，如果这些抗原与形成这种抗体以识别并结合的抗原十分接近的话。</p>
+<p>抗体的基本Y结构</p>
+<p>抗体分子的基本形态像个 Y。分子有 2 个部分：</p>
+<ul>
+<li>可变区：这部分随抗体而不同，取决于抗体以何种抗原为目标。抗原与可变区结合。</li>
+<li>恒定区：这个组成部分可以是 5 种结构之一，它决定抗体类别——IgM、IgG、IgA、IgE 或 IgD。这部分每一种类是相同的。</li>
+</ul>
+<p>每个抗体分子具有 2 个组成部分：</p>
+<ul>
+<li>
+<p>可变区：这个组成部分变动不定。它特异结合于特定抗原。</p>
+</li>
+<li>
+<p>恒定区：这个组成部分是 5 种结构之一，它决定抗体类别——IgM、IgG、IgA、IgE 或 IgD。这部分每一种类是一致的，它们决定了抗体的功能。</p>
+</li>
+</ul>
+<p>抗体可以转换其恒定组成部分并且变成一个不同类别，但是其可变组成部分不改变。因此，它总是可以识别形成该抗体以与之结合的特异性抗原。</p>
+<h6 id="h25-h30">IgM</h6>
+<p>当首次遇到特定抗原（例如感染性微生物的抗原）时，就会产生这类抗体（初次免疫反应的一部分）。这种首次遇到抗原产生的抗体反应是初级免疫反应。然后IgM结合抗原，激活补体系统，并使抗原易于被吞噬。</p>
+<p>正常情况下，IgM存在于血液中，而非组织。</p>
+<h6 id="h25-h31">IgG</h6>
+<p>当再次遇到特定抗原时，产生IgG，最主流抗体类别。这种反应比初级免疫反应产生更多的抗体，被称为次级免疫反应。次级免疫反应更快，并且其抗体（主要是IgG）生成更有效率。</p>
+<p>IgG可以防御细菌、病毒、真菌和毒性物质。</p>
+<p>IgG存在于血流和组织中。它是唯一可经胎盘从母亲进入胎儿的抗体。母体的IgG可以保护胎儿和婴儿，直至婴儿的免疫系统自身可以产生抗体。</p>
+<p>同时，IgG也是治疗时最常应用的抗体种类。例如，免疫球蛋白（从具有正常免疫系统的人的血液中获得的抗体）主要由IgG组成。免疫球蛋白用于治疗某些免疫缺陷病
+和自身免疫性疾病。</p>
+<h6 id="h25-h32">IgA</h6>
+<p>这些抗体帮助防御机体覆盖黏膜的表面（包括鼻、眼、肺和消化道）受微生物侵袭。</p>
+<p>IgA存在于以下内容中：</p>
+<ul>
+<li>
+<p>血流途径</p>
+</li>
+<li>
+<p>粘膜产生的分泌物（如泪液和唾液）</p>
+</li>
+<li>
+<p>初乳（在分娩后头几天里，真正的乳汁产生之前由乳房产生的液体）</p>
+</li>
+</ul>
+<h6 id="h25-h33">IgE</h6>
+<p>这些抗体触发速发型过敏反应。IgE与血流中的嗜碱性粒细胞（一个白细胞类型）及组织中的肥大细胞结合。当与IgE结合的嗜碱性粒细胞和肥大细胞遇到抗原时（导致过敏反应的抗原），释放物质（诸如组胺）导致炎症，损伤周围组织。因此，IgE是唯一常常看起来弊大于利的抗体类型。然而，IgE
+有助于抵御在一些国家/地区常见的某些寄生虫感染。</p>
+<p>血流和消化系统黏膜中有少量IgE。这些量在出现哮喘、枯草热、其他过敏性疾病或寄生虫感染的人中更高。</p>
+<h6 id="h25-h34">IgD</h6>
+<p>IgD主要存在于不成熟B细胞表面。它帮助这些细胞成熟。</p>
+<p>这种抗体在血液中少量存在。不充分理解它们在血流中的功能，若有的话。</p>
+<h5 id="h25-h35">攻击策略</h5>
+<p>不同类型的侵入微生物以不同方式被攻击和破坏。</p>
+<p>有些微生物被吞噬细胞（诸如中性粒细胞和巨噬细胞）直接识别、吞噬和破坏。</p>
+<p>然而，有些细菌有荚膜包裹从而不能直接被吞噬细胞识别。这种情况下，B细胞可以帮助吞噬细胞识别。B细胞产生针对细菌荚膜的抗体。抗体与荚膜结合。吞噬细胞随后可以识别细菌。</p>
+<p>一些微生物不能彻底消除。为了防御这种微生物，免疫系统在其周围建立一个壁垒。这道壁垒由吞噬细胞（特别是巨噬细胞）之间互相连接而成。这种包裹微生物的壁垒被称为肉芽肿。有些囚居其内的细菌可以在人体内长期生存。如果免疫系统功能减弱（有可能是50年或60年之后），肉芽肿壁垒可以崩溃，细菌重新开始复制，导致症状出现。</p>
+<p>疾病</p>
+<h4 id="h25-h36">衰老对免疫系统的影响</h4>
+<p>免疫系统是机体防御外来或危险入侵者的防线。这类入侵者包括：</p>
+<ul>
+<li>
+<p>微生物（统称菌，例如细菌、病毒和真菌）</p>
+</li>
+<li>
+<p>寄生体（例如蠕虫）</p>
+</li>
+<li>
+<p>癌细胞</p>
+</li>
+<li>
+<p>移植的器官和组织</p>
+</li>
+</ul>
+<p>免疫系统在一生中不断变化。（另见免疫系统概述。）</p>
+<p>Overview of the Immune System</p>
+<p>视频</p>
+<h5 id="h25-h37">新生儿</h5>
+<p>出生时，获得性（特异性）免疫尚未完全建立。然而，新生儿具有在妊娠期间从母体穿过胎盘的某些抗体。这些抗体保护新生儿避免感染，直至其自身免疫系统完全建立。母乳喂养的新生儿还可以通过乳汁从母体获得抗体。</p>
+<h5 id="h25-h38">老年人</h5>
+<p>随着年龄增长，免疫系统在下列方面出现功能下降：</p>
+<ul>
+<li>
+<p>免疫系统鉴别是否为自身的能力下降。因此，导致自身免疫性疾病更为常见。</p>
+</li>
+<li>
+<p>巨噬细胞（吞噬细菌和其它外来细胞）更缓慢地摧毁细菌、癌细胞和其它抗原。这种减慢可能是老年人更容易发生恶性肿瘤的原因之一。</p>
+</li>
+<li>
+<p>T细胞（可以记忆先前遇到的抗原）对抗原反应速度下降。</p>
+</li>
+<li>
+<p>能够对新抗原做出反应的白细胞减少。因此，当老年人接触新的抗原时，机体记忆及防御的能力下降。</p>
+</li>
+<li>
+<p>老年人补体蛋白量少，在应对细菌感染时不能产生像年轻人一样多的蛋白。</p>
+</li>
+<li>
+<p>尽管应对抗原而产生的抗体量总体上保持大致相同，但是抗体变得不易附着于抗原。这些改变可以部分解释为什么老年人更容易患肺炎、流感、感染性心内膜炎和破伤风，并且死亡率更高。这些改变还可以部分解释为何疫苗在老年人中效果较差并且因此为何获得加强接种（适用于某些疫苗）对老年人较重要。</p>
+</li>
+</ul>
+<p>免疫系统的这些改变可以导致老年人更容易患某些感染和肿瘤。</p>
+<h4 id="h25-h39">免疫治疗</h4>
+<p>免疫治疗是使用模仿或改变免疫系统成分的药物（如肿瘤抗原和免疫检查点——另见免疫系统概述）以对抗疾病。免疫疗法正在迅速发展，尤其是在癌症治疗领域。</p>
+<p>几种类型（类别）的免疫治疗药物已经开发出来。一些最常见的类别是：</p>
+<ul>
+<li>
+<p>细胞因子和细胞因子受体</p>
+</li>
+<li>
+<p>融合蛋白</p>
+</li>
+<li>
+<p>单克隆抗体</p>
+</li>
+</ul>
+<p>Overview of the Immune System</p>
+<p>视频</p>
+<h5 id="h25-h40">细胞因子和细胞因子受体</h5>
+<p>细胞因子是免疫系统的化学信使。白细胞和免疫系统的某些其它细胞在检测到异物（抗原）时会产生细胞因子。细胞因子的例子包括干扰素和白介素。细胞因子通过附着于另一个细胞表面上称为受体的特定分子来传递其信息。细胞因子及其受体有点像钥匙和锁。不同的细胞因子有不同的受体。</p>
+<p>细胞因子或其受体可以在实验室中生产。当给予人时，人工细胞因子或细胞因子受体可用于改变人体自然免疫应答并治疗许多疾病。</p>
+<p>细胞因子或细胞因子受体可用于：</p>
+<ul>
+<li>
+<p>治疗癌症，例如卡波西肉瘤</p>
+</li>
+<li>
+<p>治疗炎症性疾病，如类风湿性关节炎、银屑病关节炎和强直性脊柱炎</p>
+</li>
+<li>
+<p>治疗病毒感染，如乙型肝炎和丙型肝炎</p>
+</li>
+</ul>
+<h5 id="h25-h41">融合蛋白</h5>
+<p>融合蛋白是在实验室中产生的化合物，将具有理想的免疫修饰和抗病特性的两种不同蛋白结合或“融合”在一起，形成一种药物。当给予人时，新产生的融合蛋白可用于修饰自然免疫反应并治疗多种疾病。融合蛋白的一个例子是药物依那西普，它使细胞因子受体与抗体融合。</p>
+<p>融合蛋白可用于：</p>
+<ul>
+<li>
+<p>治疗癌症，例如某些类型的淋巴瘤</p>
+</li>
+<li>
+<p>治疗炎症性疾病，如类风湿性关节炎、幼年特发性关节炎、银屑病关节炎、强直性脊柱炎、斑块状银屑病</p>
+</li>
+</ul>
+<h5 id="h25-h42">细胞疗法</h5>
+<p>细胞疗法是指采集患者自身的免疫细胞，用于治疗各种疾病的疗法。嵌合抗原受体 (CAR) T 细胞就是一个典型的例子，它采集 T
+细胞，并在实验室中进行增强，使其能够更好地识别和对抗各种抗原，特别是癌症抗原。增强后，CAR T 细胞被输回体内，以产生更有效、更个体化的免疫反应。CAR
+T 细胞对治疗某些白血病和淋巴瘤有效。</p>
+<p>CAR T Cell Therapy</p>
+<p>This illustration shows the addition of a chimeric antigen receptor (CAR)
+(center image) to a T cell (left image), facilitating the formation of a CAR T
+cell (right image). CAR T cells are used to treat various cancers
+(particularly B-cell cancers).</p>
+<p>Kooto/stock.adobe.com</p>
+<h5 id="h25-h43">单克隆抗体</h5>
+<p>单克隆抗体（mAb）是在实验室中由活细胞产生的抗体，这些活细胞已被改变以产生所需的抗体。当注入人体血流时，它们像人体产生的抗体那样起作用。单克隆抗体通常旨在攻击癌细胞或引起炎症的物质。例如利妥昔单抗，用于治疗许多疾病，包括类风湿性关节炎。</p>
+<p>单克隆抗体用于：</p>
+<ul>
+<li>
+<p>治疗许多癌症（如乳腺癌和结肠直肠癌）和炎症性疾病（例如类风湿关节炎、克罗恩病和银屑病）</p>
+</li>
+<li>
+<p>防止排斥器官移植物</p>
+</li>
+</ul>
+<p>由于单克隆抗体通常用于抑制免疫系统，因此它们可能具有显著的副作用，例如增加感染或癌症的风险，还可能导致自身免疫性疾病。</p>
+<h3 id="h25-h44">过敏反应和其他超敏疾病</h3>
+<h4 id="h25-h45">过敏反应概述</h4>
+<p>小知识</p>
+<p>过敏反应（超敏反应）是免疫系统对正常无害物质的不适当反应。</p>
+<ul>
+<li>
+<p>通常，过敏会导致打喷嚏、眼睛流泪和发痒、流鼻涕、皮肤发痒，并出现皮疹。</p>
+</li>
+<li>
+<p>一些过敏反应，称作速发严重过敏反应，可威胁生命。</p>
+</li>
+<li>
+<p>症状为诊断提供提示，另外，皮肤试验有助于确定触发过敏的物质，但不能预测将来反应的严重程度。</p>
+</li>
+<li>
+<p>最重要的是避免接触过敏源，如果不可避免，则在距离暴露发生前较长时间给予脱敏针，有时会使人脱敏。</p>
+</li>
+<li>
+<p>曾发生过严重过敏反应或患病风险较高者应随身携带可自行注射的肾上腺素和抗组胺药。</p>
+</li>
+<li>
+<p>如果为重度过敏反应，则患者需被送往急诊机构接受紧急治疗。</p>
+</li>
+</ul>
+<p>正常情况下，免疫系统——包括抗体、白细胞、肥大细胞、补体蛋白和其他物质——保护机体免受外来物质（被称为抗原）侵袭。然而，有些易感人群在暴露于对多数人无害的环境物质（过敏原）、食物或药物时免疫系统反应过度。结果是过敏反应。（过敏原是免疫系统可识别的分子，可刺激免疫系统产生反应。）
+有些人仅对一种物质过敏，有些人对多种物质过敏。其他人对许多物质过敏。</p>
+<p>过敏原接触皮肤或眼睛、吸入、食入或注射后可能会导致过敏反应。过敏反应可以多种方式出现：</p>
+<ul>
+<li>
+<p>由某些季节性物质触发，如树、草、豚草花粉等（季节性过敏，包括枯草热）</p>
+</li>
+<li>
+<p>药物使用激发（药物过敏）</p>
+</li>
+<li>
+<p>食入某种食物激发（食物过敏）</p>
+</li>
+<li>
+<p>吸入粉尘或动物皮屑或霉菌激发（常年过敏）</p>
+</li>
+<li>
+<p>由接触特定物质（如乳胶）触发</p>
+</li>
+<li>
+<p>被昆虫叮咬或叮咬触发（如发生于速发严重过敏反应和血管性水肿）</p>
+</li>
+</ul>
+<p>许多过敏反应，免疫系统首次接触抗原，产生一种被称为免疫球蛋白E（IgE）的抗体。IgE与血流中称作嗜碱性粒细胞的白细胞类型及组织中称作肥大细胞的相似类型细胞结合。首次暴露导致病人对过敏原敏感（称为致敏），但不引起症状。当致敏的病人再次接触过敏源时，表面有IgE的嗜碱性粒细胞和肥大细胞释放一些物质（诸如组胺、前列腺环素和白三烯等）导致周围组织肿胀或发炎。这些物质启动了一个反应瀑布持续刺激和损伤组织。这些反应程度轻重不一。</p>
+<p>一些人有产生大量IgE的遗传倾向（称为特应症），并且可能对某些导致枯草热、哮喘、皮肤问题或食物过敏的抗原产生过度反应。</p>
+<p>乳胶过敏</p>
+<p>乳胶是一种来自橡胶树的液体。它被用来制造橡胶制品，包括橡胶手套、避孕套，以及医疗设备如导管、呼吸管、灌肠器接头和牙科用橡皮布。乳胶可导致免疫系统产生IgE抗体，而这可能导致过敏反应，包括荨麻疹、皮疹，甚至是严重并且可能危及生命的过敏反应，称为速发严重过敏反应。但是，许多人戴上乳胶手套后，皮肤变得干燥、受刺激，通常是因为受到刺激的结果，并非对乳胶产生过敏反应。如果人们有以下情况，他们可能会有对乳胶变得敏感的风险</p>
+<ul>
+<li>其身份是使用乳胶手套预防感染传播的医务人员</li>
+<li>有过几次手术</li>
+<li>必须使用导管帮助排尿</li>
+<li>在制造或分销乳胶产品的工厂工作</li>
+</ul>
+<p>原因不明，但对乳胶过敏的人经常对香蕉过敏，有时也对其他食物如猕猴桃、木瓜、鳄梨、栗子、土豆、番茄和杏过敏。当出现症状时，医生可能基于症状和患者的描述怀疑是乳胶过敏，特别是如果过敏者是医务人员。有时进行血液或皮肤测试以确认诊断。对乳胶过敏的人应该避免接触乳胶。例如，医务人员可以使用无乳胶手套和其他制品。大部分卫生保健机构都有提供。</p>
+<h5 id="h25-h46">过敏反应的原因</h5>
+<p>遗传和环境因素共同促成过敏症的发生。</p>
+<p>认为与<strong>基因</strong> 有关，因为特定的突变在过敏人群中很常见，并且因为过敏倾向于在家族中遗传。</p>
+<p><strong>环境因素</strong> 也增加发生过敏的风险。这些因素包括：</p>
+<ul>
+<li>
+<p>反复暴露于外来物质（过敏原）</p>
+</li>
+<li>
+<p>饮食</p>
+</li>
+<li>
+<p>污染物（如烟草烟雾和废气）</p>
+</li>
+</ul>
+<p>另一方面，儿童时期接触各种抗原，如细菌、病毒以及食物（包括花生）可能会加强免疫系统。这样的接触可以帮助免疫系统学习如何以无害的方式对过敏原做出反应，从而帮助预防过敏症的发生。限制孩子接触细菌和病毒的环境
+- 通常被认为是好事 - 可能会使过敏反应更容易发生。在儿童较少、室内环境较清洁的家庭以及早期使用抗生素的情况下，接触微生物的机会有限。</p>
+<p>微生物存在于消化道、呼吸道和皮肤上，但是存在何种微生物因人而异。存在哪种似乎影响是否产生过敏以及发生哪些过敏。</p>
+<p>最常引发过敏反应的过敏原包括</p>
+<ul>
+<li>
+<p>房子尘螨粪便</p>
+</li>
+<li>
+<p>动物毛屑</p>
+</li>
+<li>
+<p>花粉（树木、草和杂草）</p>
+</li>
+<li>
+<p>霉菌</p>
+</li>
+<li>
+<p>食物</p>
+</li>
+<li>
+<p>昆虫毒液</p>
+</li>
+<li>
+<p>药物</p>
+</li>
+<li>
+<p>家用化学品，如清洁产品和香水</p>
+</li>
+</ul>
+<p>房尘螨生活在地毯、床上用品、软家具和毛绒玩具中积聚的尘埃中。</p>
+<h5 id="h25-h47">过敏反应的症状</h5>
+<p>多数过敏反应轻微，包括眼睛流泪和眼痒、流涕、皮肤瘙痒和打喷嚏。皮疹（包括荨麻疹）常见，并常有瘙痒。</p>
+<p>荨麻疹，也称作风团，是小的、红色、略微升高的肿胀区域（风疹块），该区域经常具有苍白色中心。肿胀可以出现于大片皮下区域（称为血管性水肿）。肿胀是由于液体从血管内渗漏造成。血管性水肿的严重程度因身体受累部位而异，特别是当发生在咽喉或呼吸道时，血管性水肿可能会很严重。</p>
+<p>过敏可能会激发哮喘发作。</p>
+<p>某些过敏反应，称作速发严重过敏反应，可以威胁生命。可以出现气道狭窄（收缩），导致喘鸣，以及喉和气道黏膜肿胀，影响呼吸。可以出现血管扩张导致危险的低血压。</p>
+<p>荨麻疹</p>
+<p>荨麻疹是皮肤上凸起，瘙痒，且发红的斑点。</p>
+<p>照片由 Thomas Habif 医学博士提供。</p>
+<h5 id="h25-h48">过敏反应的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>有时做血液检查</p>
+</li>
+<li>
+<p>经常进行皮肤测试和过敏原特异性血清IgE测试</p>
+</li>
+</ul>
+<p>医生首先要判断反应是否为过敏性的。他们可能会问</p>
+<ul>
+<li>
+<p>患者是否有过敏的近亲，因为这提示反应更可能是过敏性的</p>
+</li>
+<li>
+<p>反应发生的频率以及持续时间</p>
+</li>
+<li>
+<p>反应开始的年龄</p>
+</li>
+<li>
+<p>无论是什么（如运动或暴露于花粉、动物或尘埃）都会引发反应</p>
+</li>
+<li>
+<p>是否已经尝试任何治疗方法，如果有的话，患者应答如何</p>
+</li>
+</ul>
+<p>医生有时会进行血液检查，以检测一种称为嗜酸性粒细胞的白细胞，帮助确定反应是否为过敏反应。过敏反应发生时通常嗜酸性粒细胞水平升高。然而，由于其他嗜酸性粒细胞疾病也可引起嗜酸性粒细胞数量增加，并且就算数量正常，也不能排除过敏，因此该检查的有用性有限。</p>
+<p>如果患者的症状似乎是由过敏引起的，那么主要目标在于识别特定的过敏原。通常，患者和医生根据过敏开始的时间以及反应发生的时间和频率（例如，某个季节或者进食某种特定食物后）来判断过敏原，或至少判断过敏原的类型。</p>
+<p>皮肤试验和一种称为过敏原特异性血清IgE检测的血液检查也可帮助医生检测特异性过敏原。但是，这些检测可能无法检测到所有过敏，有时，当人对一种过敏原不过敏时，试验显示其过敏（被称为假阳性结果）。</p>
+<h6 id="h25-h49">皮肤试验</h6>
+<p>皮肤试验是明确特异过敏原最有效的方法。在皮肤上涂抹或注射过敏原，如患者对此过敏，皮肤应出现反应。有两类皮肤试验：</p>
+<ul>
+<li>
+<p>皮肤点刺试验</p>
+</li>
+<li>
+<p>皮内试验</p>
+</li>
+</ul>
+<p>为了确保皮试结果的可靠性，医生除了给予试验溶液（含有可疑过敏原）外，还会给予两种对照溶液。对照物质是</p>
+<ul>
+<li>
+<p>给予一滴应让任何人都出现过敏反应的组胺溶液。如果没有出现皮肤反应，表明可能是患者的免疫系统无法正常工作，或系统中有抗过敏药物。对组胺没有反应的患者很可能对含有过敏原的测试溶液也没有反应。因此，当患者对过敏原过敏时，他们可能看起来并不过敏（假阴性结果）。</p>
+</li>
+<li>
+<p>给予一滴不含过敏原、不应触发过敏反应的稀释溶液。如果患者对稀释溶液有反应，表明他们可能皮肤敏感，并且很可能也会对含有过敏原的试验溶液有反应，即使他们对过敏原并不过敏（假阳性结果）。</p>
+</li>
+</ul>
+<p>通常，医生会给予几种试验溶液。这些是稀释溶液，每种溶液中都有一个特定的抗原。常用的抗原包括花粉（来自树、草或杂草）、霉菌、尘螨、动物皮屑、昆虫毒液、食物和一些抗生素。医生根据疑似过敏物选择试验的抗原。</p>
+<p>通常，首先进行<strong>皮肤针刺试验</strong> 。从每种对照溶液和试验溶液中各取一滴置于病人皮肤上，然后用针刺入。皮肤针刺试验可以明确大多数过敏原。</p>
+<p>如果没有确定过敏原，则可进行<strong>皮内试验</strong>
+。在皮内试验中，可从每种对照溶液和试验溶液中取极少量经针头注射到病人皮肤内。皮内试验更为灵敏，也容易发现对过敏原的反应。</p>
+<p>如果患者对试验溶液中的一种或多种过敏原过敏，病人会出现风疹块和红晕反应：</p>
+<ul>
+<li>
+<p>15～20 分钟内在针刺部位出现轻度隆起的肿胀，颜色灰白或与患者的肤色一样，即风团。</p>
+</li>
+<li>
+<p>由此产生的风疹块比由稀释溶液引起的风团直径大约1/8至2/10英寸（大约0.3至0.5厘米）。</p>
+</li>
+<li>
+<p>风团周围有清晰明了的红色区域（在深色皮肤上可能很难辨别），即红斑。</p>
+</li>
+</ul>
+<p>在进行皮肤试验之前，要求患者停用可能抑制对试验溶液中的过敏原产生过敏反应的药物。这些药物包括</p>
+<ul>
+<li>
+<p>抗组织胺药</p>
+</li>
+<li>
+<p>某些三环类抗抑郁药（如阿米替林）</p>
+</li>
+<li>
+<p>奥马珠单抗（一种用于阻断IgE的单克隆抗体）</p>
+</li>
+<li>
+<p>单胺氧化酶抑制剂（例如司来吉兰）</p>
+</li>
+</ul>
+<p>一些医生也不对服用β-
+受体阻滞剂的患者进行皮试，因为如果这类患者对该试验有过敏反应，结果可能会很严重。此外，β-受体阻滞剂可能干扰用来治疗严重过敏反应的药物。</p>
+<h6 id="h25-h50">过敏原特异性血清IgE测试</h6>
+<p>当不能使用皮肤试验时，例如当皮疹泛发时，利用过敏原特异性血清IgE试验（一种血液检查）。这个试验确定患者血液中的IgE是否与用于该试验的特异性过敏原结合。如果结合发生，则患者对过敏原具有过敏反应。</p>
+<h6 id="h25-h51">激发试验</h6>
+<p>在激发试验中，人们直接暴露于小量可疑过敏原。这种试验通常在患者必须记录过敏反应时进行，例如，用于伤残索赔。它有时用于诊断食物过敏。如果医生怀疑有运动诱发的过敏，他们可能会要求患者运动。如果医生怀疑寒冷引起过敏，他们可能会在患者的皮肤上放置冰块，观察是否出现皮疹。</p>
+<h5 id="h25-h52">过敏反应的预防</h5>
+<h6 id="h25-h53">环境措施</h6>
+<p>如果可能，避免或去除过敏原是最佳的方法。避免过敏原可能措施有：</p>
+<ul>
+<li>
+<p>避免使用某些药物（停药前请与医生讨论）</p>
+</li>
+<li>
+<p>保持宠物出门或限制它们到某些房间</p>
+</li>
+<li>
+<p>安装高效空气过滤器</p>
+</li>
+<li>
+<p>不吃某些食物</p>
+</li>
+<li>
+<p>对于严重季节性过敏患者，可能迁居到没有相应过敏原的地区</p>
+</li>
+<li>
+<p>去除容易积灰的器具，如有套子的家具和地毯</p>
+</li>
+<li>
+<p>用细密织物覆盖床垫和枕头，使尘螨和过敏原颗粒不能穿透</p>
+</li>
+<li>
+<p>使用合成纤维枕头和防渗湿床套</p>
+</li>
+<li>
+<p>经常用热水清洗床单、枕套和毯子</p>
+</li>
+<li>
+<p>经常清扫房屋，包括除尘、吸尘和湿拖</p>
+</li>
+<li>
+<p>在地下室和其他潮湿房间应用除湿装置</p>
+</li>
+<li>
+<p>消灭蟑螂</p>
+</li>
+</ul>
+<p>过敏者应避免或尽量减少暴露于会使过敏症状加重或引起呼吸困难的某些其他刺激物。这些刺激物包括以下几种：</p>
+<ul>
+<li>
+<p>吸烟</p>
+</li>
+<li>
+<p>强烈气味</p>
+</li>
+<li>
+<p>刺激性烟雾</p>
+</li>
+<li>
+<p>空气污染</p>
+</li>
+<li>
+<p>低温</p>
+</li>
+<li>
+<p>高湿度</p>
+</li>
+</ul>
+<h6 id="h25-h54">过敏原免疫治疗（脱敏）</h6>
+<p>当无法避免某些过敏原，尤其是空气中的过敏原，并且用于治疗过敏反应的药物无效时，可以使用过敏原免疫治疗（通常是注射过敏针）使人对过敏原脱敏。</p>
+<p>通过过敏原免疫治疗，过敏反应可以预防或者减轻其频度或程度。然而，过敏原免疫治疗并不总是有效。不同病人、不同过敏原效果不一。</p>
+<p>免疫治疗最常用于治疗对于以下物质的过敏反应</p>
+<ul>
+<li>
+<p>花粉</p>
+</li>
+<li>
+<p>屋尘螨</p>
+</li>
+<li>
+<p>霉菌</p>
+</li>
+<li>
+<p>针昆虫毒液</p>
+</li>
+</ul>
+<p>当人们对不可避免的过敏原（例如昆虫毒液）过敏时，免疫治疗帮助防止速发严重过敏反应。有时这种治疗用于治疗动物皮屑过敏，但多不奏效。有针对花生过敏的免疫治疗，其他食物过敏的免疫治疗正在研究中。</p>
+<p>当过敏原（如青霉素和其他药物）可以避免时，不应用免疫治疗。然而，当患者需要使用其过敏的药物时，可以在医生的严密监视下使用免疫治疗脱敏。</p>
+<p>就免疫治疗来说，会根据特定的过敏原，在皮下注射或口服少量过敏原。首剂剂量很小，甚至过敏者也不会因此产生反应。不过，小剂量是为了让人的免疫系统习惯过敏原。随后会逐渐增加剂量。每次增加的剂量都很小，小到免疫系统仍然不会有反应。持续增加剂量，直到患者对曾经引起症状的过敏原数量不再出现反应。这一剂量就是患者的维持剂量。必须逐渐加量，因为暴露于过多的过敏原可导致过敏反应。通常一周一次或两次给予注射直至达到维持剂量。然后，注射频度通常每2～4周一次。这种方法如果维持注射长期持续应用最有效，即使对于季节性过敏也是如此。</p>
+<p>因为免疫治疗注射有时会引起严重的过敏反应，每次治疗后病人需要在诊室留观至少30分钟。如果免疫治疗反应轻微（如打喷嚏、咳嗽、充血、刺痛感、瘙痒、胸闷、哮喘和荨麻疹），抗组胺药（如苯海拉明或氯雷他定）可能有效。对于更严重的反应，可以注射肾上腺素。</p>
+<p>另一种免疫治疗方案是将多种剂量的过敏原置于舌下数分钟，然后吞下。像注射一样，剂量可逐渐增加。舌下剂量可以每天给药或每周给药最多 3
+次。放置在舌头下方的草花粉、豚草或屋尘螨提取物可用于帮助预防花粉热（过敏性鼻炎）。</p>
+<p>用于花生过敏的免疫治疗也可口服（参见食物过敏与防治）。患者在医生诊室或诊所时，在一天内接受前几次过敏原给药。然后，患者在家中服用过敏原。每次增加剂量时，在医生的监督下给予第一剂较高剂量。</p>
+<p>过敏原免疫治疗可能需要3年完成。再次出现过敏的患者可能需要更长时间的免疫治疗过程（有时5年或更长时间）。</p>
+<h5 id="h25-h55">过敏反应的治疗</h5>
+<ul>
+<li>
+<p>避免过敏原</p>
+</li>
+<li>
+<p>抗组织胺药</p>
+</li>
+<li>
+<p>肥大细胞稳定剂</p>
+</li>
+<li>
+<p>皮质类固醇</p>
+</li>
+<li>
+<p>过敏原免疫治疗</p>
+</li>
+<li>
+<p>严重过敏反应需进行紧急治疗，包括注射肾上腺素</p>
+</li>
+</ul>
+<p>避免过敏原是防治过敏的最佳方法。</p>
+<p>如果症状轻微，可以应用抗组胺药。如果抗组胺药无效，其他药物（如肥大细胞稳定剂和皮质类固醇）可能有效。除用于治疗过敏性结膜炎的滴眼剂外，非甾体类抗炎药（NSAID）无效。</p>
+<p>严重症状，如累及气道者（包括速发严重过敏反应），需要紧急治疗，包括注射肾上腺素。</p>
+<h6 id="h25-h56">抗组织胺药</h6>
+<p>抗组胺药是缓解过敏症状最常用的药物。抗组胺药可阻断组胺（触发症状）的作用。它们不会阻止人体产生组胺。</p>
+<p>服用抗组胺药可部分缓解流涕、眼泪增加、瘙痒以及减轻荨麻疹或轻度血管性水肿导致的肿胀。但是抗组胺药在气道狭窄时不能改善呼吸。一些抗组胺药（例如氮卓斯汀）也是肥大细胞稳定剂。</p>
+<p>抗组胺药的供应剂型有</p>
+<ul>
+<li>
+<p>口服的药片、胶囊、溶液</p>
+</li>
+<li>
+<p>鼻喷雾剂</p>
+</li>
+<li>
+<p>眼药水</p>
+</li>
+<li>
+<p>乳液或乳霜</p>
+</li>
+</ul>
+<p>应用何种抗组胺药取决于过敏反应的类型。一些抗组胺药在无处方下可获得（非处方药，或OTC），但有的一些需要处方。</p>
+<p>含有抗组胺药和减充血药（例如伪麻黄碱）的产品是可获得的OTC，在同时需要抗组胺药和减充血药的情况下很有用。它们可以由成人和年龄12和以上的儿童服用。抗组胺-
+减充血药不可用于12岁以下儿童。此外，一些人，例如正在使用单胺氧化酶抑制剂（一种类型的抗忧郁药）的那些人，不能使用这些产品。高血压患者不能使用减充血药，除非医生推荐且在医生监测下应用。</p>
+<p>抗组胺药苯海拉明和多塞平有乳液、霜剂、胶体或喷雾剂型，可用于皮肤以缓解瘙痒。患者，尤其是儿童，在皮肤上涂抹抗组胺药时，不应口服抗组胺药，因为这些药物会导致极度困倦。</p>
+<p>抗组胺药的<strong>副作用</strong> 包括抗胆碱能作用，例如嗜睡、口干、视物模糊、便秘、排尿困难、意识模糊和头昏眼花（特别是站起时）以及嗜睡。</p>
+<p>有些抗组胺药更容易引起困倦（镇静）。如果病人准备驾车、操作重型设备或者做其他需要警觉的事情，不应该服用有镇静作用的抗组胺药。引起嗜睡的抗组胺药不宜用于2岁以下的儿童，因为它们可能具有严重的或危及生命的副作用。这些抗组胺药也会对老年人及对青光眼、良性前列腺增生、便秘或痴呆患者造成特殊问题，原因在于这些药物的抗胆碱能作用。心血管疾病患者在使用抗组胺药之前，甚至是
+OTC 药物之前，应咨询医生。</p>
+<p>并非所有人对抗组胺药反应一样。例如，亚裔后代相对于西方欧裔来说使用苯海拉明后镇静作用较轻。而且，抗组胺药有些人可导致相反（反常）效应，出现紧张、不安、激动。</p>
+<p>部分抗组胺药</p>
+<p>部分抗组胺药</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>部分抗组胺药药物</th>
+<th>抗胆碱效应的程度*</th>
+<th>嗜睡程度†</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>非处方药</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>溴苯那敏</td>
+<td>良</td>
+<td>部分</td>
+</tr>
+<tr>
+<td>西替利嗪</td>
+<td>少数至不存在</td>
+<td>在大部分人中轻微至不存在及在一些人中呈中度</td>
+</tr>
+<tr>
+<td>马来酸氯苯那敏</td>
+<td>良</td>
+<td>部分</td>
+</tr>
+<tr>
+<td>氯马斯汀</td>
+<td>强</td>
+<td>良</td>
+</tr>
+<tr>
+<td>地洛他定</td>
+<td>少数至不存在</td>
+<td>轻微至不存在</td>
+</tr>
+<tr>
+<td>苯海拉明</td>
+<td>强</td>
+<td>严重</td>
+</tr>
+<tr>
+<td>非索非那定</td>
+<td>少数至不存在</td>
+<td>轻微至不存在</td>
+</tr>
+<tr>
+<td>氯雷他定</td>
+<td>少数至不存在</td>
+<td>轻微至不存在</td>
+</tr>
+<tr>
+<td>处方药</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Acrivastine‡</td>
+<td>少数至不存在</td>
+<td>轻微至不存在</td>
+</tr>
+<tr>
+<td>氮卓斯汀§</td>
+<td>少数至不存在</td>
+<td>部分</td>
+</tr>
+<tr>
+<td>赛庚啶</td>
+<td>良</td>
+<td>部分</td>
+</tr>
+<tr>
+<td>Dexchlorpheniramine</td>
+<td>良</td>
+<td>部分</td>
+</tr>
+<tr>
+<td>羟嗪</td>
+<td>良</td>
+<td>严重</td>
+</tr>
+<tr>
+<td>Levocetirizine</td>
+<td>少数至不存在</td>
+<td>轻微至不存在</td>
+</tr>
+<tr>
+<td>咪唑斯汀</td>
+<td>少数至不存在</td>
+<td>轻微至不存在</td>
+</tr>
+<tr>
+<td>异丙嗪</td>
+<td>强</td>
+<td>严重</td>
+</tr>
+<tr>
+<td>* 抗胆碱能作用包括口干、视物模糊、便秘、排尿困难、意识模糊和头昏眼花（特别是站起时）。老年人特别容易出现这些副作用。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>† 嗜睡程度差别很大，取决于剂量、制剂（如含有解充血药物和抗组胺药的制剂）中的其他活性成分以及个体差异。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>‡ Acrivastine仅与伪麻黄碱（解充血药物）联合用药。联合用药为口服。这种联合用药不适用于 12 岁以下的儿童。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>§ 氮卓斯汀也是肥大细胞稳定剂。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>抗胆碱能作用包括口干、视物模糊、便秘、排尿困难、意识模糊和头昏眼花（特别是站起时）。老年人特别容易出现这些副作用。
+† 嗜睡程度差别很大，取决于剂量、制剂（如含有解充血药物和抗组胺药的制剂）中的其他活性成分以及个体差异。
+‡ Acrivastine仅与伪麻黄碱（解充血药物）联合用药。联合用药为口服。这种联合用药不适用于 12 岁以下的儿童。
+§ 氮卓斯汀也是肥大细胞稳定剂。</li>
+</ul>
+<h6 id="h25-h57">肥大细胞稳定剂</h6>
+<p>肥大细胞稳定剂抑制肥大细胞释放组胺和其他导致水肿和炎症的物质。</p>
+<p>当抗组胺药和其他药物无效或具有令人烦恼的副作用时，使用肥大细胞稳定剂。这些药物可能有助于控制过敏症状。</p>
+<p>这些药物包括氮䓬斯汀、色甘酸钠、洛度沙胺、酮替芬、奈多罗米、奥洛他定和吡嘧司特。氮卓斯汀、酮替芬、奥洛他定和吡嘧司特也是抗组胺药。</p>
+<p><strong>色甘酸钠</strong> 可通过处方获得，具体如下：</p>
+<ul>
+<li>
+<p>随吸入器或雾化器（其递送气溶胶形式的药物至肺部）一起使用</p>
+</li>
+<li>
+<p>作为滴眼剂使用</p>
+</li>
+<li>
+<p>作为液体口服</p>
+</li>
+</ul>
+<p>色甘酸钠无需处方可作为鼻喷雾剂治疗过敏性鼻炎。色甘酸钠通常作用于用药局部，诸如咽后部、肺部、眼或鼻。当口服时，色甘酸钠可以缓解肥大细胞增多症的消化道症状，但它不易被吸收入血流并且因此对其他全身过敏反应症状几乎没有影响。</p>
+<h6 id="h25-h58">皮质类固醇</h6>
+<p>当抗组胺药和肥大细胞稳定剂不能控制过敏症状时，皮质类固醇可能有效。</p>
+<p>皮质类固醇可以用作鼻喷剂以控制鼻部症状，也可以用作吸入剂以控制哮喘。</p>
+<p>仅在症状严重或广泛且其他治疗无效时医生才会应用口服皮质类固醇（泼尼松）。如果以大剂量和长时间（例如，持续超过3至4周）口服，皮质类固醇类可以具有许多副作用，有时具有严重副作用。因此，口服皮质类固醇应尽量缩短用药时间。</p>
+<p>含激素的霜剂和软膏有助于改善过敏性皮疹引起的瘙痒。氢化可的松是一种非处方外用药。</p>
+<h6 id="h25-h59">其他药物</h6>
+<p><strong>白三烯抑制剂</strong> ，例如孟鲁司特，是用来治疗以下疾病的抗炎药：</p>
+<ul>
+<li>
+<p>轻度持续性哮喘</p>
+</li>
+<li>
+<p>季节性过敏性鼻炎</p>
+</li>
+<li>
+<p>荨麻疹</p>
+</li>
+</ul>
+<p>它们抑制白三烯，白三烯由一些白细胞和肥大细胞在暴露于过敏原时释放。白三烯促成炎症并且引起气道缩窄。孟鲁司特仅在其他治疗无效时使用。</p>
+<p><strong>奥马佐单抗</strong> 是单克隆抗体（其是设计成与特异性物质相互作用的制造[合成性]抗体)。免疫球蛋白 (IgE) 是在过敏反应时大量产生的抗体，奥马珠单抗与
+IgE 结合，从而阻止 IgE
+与肥大细胞和嗜碱性粒细胞结合而触发过敏反应。持续性或严重哮喘在其他治疗下无改善时可以使用奥马珠单抗治疗。如果荨麻疹频繁复现并且其他治疗无效，则它可能有益。其应用后，皮质类固醇可以减少用量。其给药方式为皮下注射。</p>
+<h6 id="h25-h60">紧急治疗</h6>
+<p>严重过敏反应，如速发严重过敏反应，需要紧急治疗。</p>
+<p>曾发生过严重过敏反应或患病风险较高者应随身携带自注射式肾上腺素，如果发生严重反应，应尽快使用。抗组胺药也可能有帮助，但是在服用抗组胺药之前应注射肾上腺素。通常，肾上腺素可至少暂时停止反应。但是，如果为重度过敏反应，则患者需被送往急诊机构。在急诊机构，医务人员可以密切监测患者，并根据需要沿用或调整治疗。</p>
+<p>如果发生速发严重过敏反应，气道会肿胀变窄，导致呼吸困难。医生必须将导管经患者的鼻腔或口腔插入气管，以帮助患者呼吸。有时，气管会肿胀变窄，致使导管无法插入。在这种情况下，医生可能需要在颈前部制作切口（气管造口术），然后将导管直接插入气管，让患者得以呼吸。</p>
+<h6 id="h25-h61">妊娠和哺乳期间过敏治疗</h6>
+<p>妊娠女性应尽可能避免接触过敏原，以控制其症状。如果症状严重，妊娠女性应尽量吸入抗组胺药而非口服抗组胺药，除非吸入效果不佳。仅抗组胺鼻喷雾剂不提供足够缓解时时，他们才应当口服抗组胺药(口服抗组胺药）。</p>
+<p>哺乳期妇女也应尽量避免使用抗组胺药。但是，如果需要抗组胺药，医生更倾向于使用不会引起嗜睡的抗组胺药，并且与口服抗组胺药相比，他们更倾向于抗组胺药鼻喷雾剂。如果必须口服抗组胺药来控制症状，应该在哺乳后马上服用。</p>
+<h4 id="h25-h62">速发严重过敏反应</h4>
+<h5 id="h25-h63">（全身过敏反应）</h5>
+<p>小知识</p>
+<p>速发严重过敏反应是突然、泛发性、潜在重度和威胁生命的过敏反应。</p>
+<ul>
+<li>
+<p>速发严重过敏反应经常始于不安感觉，继之麻刺感和眩晕。</p>
+</li>
+<li>
+<p>人们随后迅速出现严重症状，包括泛发性瘙痒和荨麻疹、肿胀、哮鸣和呼吸困难、昏厥和/或其他过敏症状。</p>
+</li>
+<li>
+<p>这些反应快速进展直至危及生命。</p>
+</li>
+<li>
+<p>避免触发因素是最佳的方法。</p>
+</li>
+<li>
+<p>速发严重过敏反应需要紧急治疗。</p>
+</li>
+<li>
+<p>该病患者需要随身携带自注射式肾上腺素。</p>
+</li>
+</ul>
+<p>（另见过敏反应概述。）</p>
+<p>像其他过敏反应一样，速发严重过敏反应通常不会在第一次接触过敏原（触发过敏反应的物质）后发生，而可能在人再次接触过敏原后发生。然而，许多病人不能回忆第一次暴露。除非采取措施预防过敏原，否则任何会引起速发严重过敏反应的过敏原都可能在再次暴露时导致该超敏反应。</p>
+<h5 id="h25-h64">速发严重过敏反应的原因</h5>
+<p>速发严重过敏反应最常见的原因包括：</p>
+<ul>
+<li>
+<p>药物（如青霉素）</p>
+</li>
+<li>
+<p>昆虫叮咬和动物毒液</p>
+</li>
+<li>
+<p>某些食物（特别是蛋、海产品和坚果）</p>
+</li>
+<li>
+<p>胶乳</p>
+</li>
+</ul>
+<p>但是任何过敏原都可以导致超敏反应。</p>
+<h6 id="h25-h65">类超敏反应</h6>
+<p>类超敏反应与速发严重过敏反应类似。然而，类超敏反应，不同于速发严重过敏反应，可以在首次暴露于某物质后发生。</p>
+<p>同时，类超敏反应不同于过敏反应，因为免疫球蛋白E（IgE；过敏反应涉及的一类抗体）不会引起类超敏反应。相当，这种反应直接由该物质引起。</p>
+<p>类超敏反应的最常见触发因素包括</p>
+<ul>
+<li>
+<p>可以在X射线上看到的含碘物质（不透射线造影剂)</p>
+</li>
+<li>
+<p>阿司匹林和其他非甾体类抗炎药（NSAID）</p>
+</li>
+<li>
+<p>阿片类药物</p>
+</li>
+<li>
+<p>单克隆抗体（靶向并抑制免疫系统特定组成部分的抗体）</p>
+</li>
+<li>
+<p>锻炼</p>
+</li>
+</ul>
+<p>如果可能的话，医生应避免在对此类药物有类超敏反应的人中使用不透射线造影剂。然而，不用造影剂无法诊断某些疾病。这种情况下，医生可以选用较少导致反应的造影剂。此外，有时会在注射某些造影剂之前使用如泼尼松和苯海拉明等阻滞类超敏反应的药物。</p>
+<h5 id="h25-h66">速发严重过敏反应的症状</h5>
+<p>速发严重过敏反应和类超敏反应一般在暴露于触发物后 15 分钟内开始。罕见情况下，可以出现于1小时后。症状严重程度从轻度到重度，但同一病人通常每次症状一致。</p>
+<p>心脏迅速搏动。人们可能感到不安并变得易怒。血压可能下降，导致昏厥，并且血压可能低至危险程度（这种情况称为休克）。其他症状包括眩晕、皮肤瘙痒和潮红、咳嗽、流涕、喷嚏、荨麻疹和皮肤下组织肿胀（血管性水肿）。呼吸可能变得困难并且可能发生哮鸣，原因在于咽和/或气道狭窄或变得肿胀。人们可能出现恶心、呕吐、腹部痉挛和腹泻。</p>
+<p>速发严重过敏反应可以如此迅速地进展，从而人们跌倒、停止呼吸、出现癫痫发作并且并且在1至2分钟内丧失意识。如果不立即急诊处理，重度反应可以致死。</p>
+<p>症状可能在暴露于过敏原后4至8小时或稍后复现。这种症状通常比起初时更温和，但可能更严重或致命。医生会在患者第一次出现反应后观察患者数小时。</p>
+<h5 id="h25-h67">速发严重过敏反应的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>有时做血液检查</p>
+</li>
+</ul>
+<p>速发严重过敏反应的诊断通常基于以下症状而显而易见：</p>
+<ul>
+<li>
+<p>休克症状（如低血压、意识模糊、皮肤冰冷和多汗、脉搏微弱和快速）</p>
+</li>
+<li>
+<p>呼吸系统症状（如呼吸困难，呼吸时喘气声和喘鸣）</p>
+</li>
+<li>
+<p>两种或更多其他可能的超敏反应症状（如血管性水肿、荨麻疹、恶心或其他消化症状）</p>
+</li>
+</ul>
+<p>因为症状可能迅速变得威胁生命，所以治疗应立即开始，而不是等到完成检测。</p>
+<p>为了确诊，医生可能会进行血液检查，以测量速发严重过敏反应后某些很快增加的物质。然而，这些检验通常不必要。</p>
+<h5 id="h25-h68">速发严重过敏反应的治疗</h5>
+<ul>
+<li>
+<p>立即给予肾上腺素</p>
+</li>
+<li>
+<p>有时候是呼吸管</p>
+</li>
+<li>
+<p>有时候静脉补液</p>
+</li>
+<li>
+<p>抗组胺药和其他药物</p>
+</li>
+</ul>
+<p>紧急情况下，医生通过皮下注射、肌肉注射或有时静脉注射立即给予肾上腺素。这可能有助于缓解所有症状。可能需要第二次注射肾上腺素。</p>
+<p>如果呼吸严重受损，则可以将呼吸管经患者口腔或鼻插入气管（插管）或通过气管上方皮肤中的小切口插入气管，并经呼吸管给氧（如果需要）。</p>
+<p>在给予肾上腺素后，血压往往恢复正常。如果它不恢复正常，静脉内给予流体以增加血管容量。有时，患者也会使用有助于升高血压的药物。</p>
+<p>静脉应用抗组胺药（诸如苯海拉明）和组胺-2（H2）阻断剂（诸如西咪替丁）直至症状缓解。</p>
+<p>如果需要，给予吸入型（例如沙丁胺醇）β-激动剂以拓宽气道、减少喘息并有助于呼吸。</p>
+<p>尽管尚不清楚是否需要这种治疗，但有时给予皮质类固醇有助于预防几小时后复现的症状。</p>
+<h5 id="h25-h69">速发严重过敏反应的预防</h5>
+<p>避免过敏原是最佳预防措施。对某些无法避免的过敏原（诸如昆虫叮咬）过敏的患者可能从长期过敏原免疫治疗中获益。就过敏原免疫治疗来说，需对患者逐渐增加过敏原剂量，尝试引导患者的免疫系统不对过敏原产生反应。</p>
+<p>食物过敏患者可使用奥马珠单抗以预防意外暴露引起的速发型过敏反应。</p>
+<p>有速发严重过敏反应的人应随身携带自注射式肾上腺素。如果他们遇到触发因素（例如，被昆虫叮咬）或者如果他们开始出现症状，他们应该立刻自己注射肾上腺素。通常，这种治疗可以终止超敏反应。无论如何，在严重过敏反应和立刻自我注射后，这种病人应该到医院急诊室就诊，在急诊室接受密切监测，如果需要，接受额外的治疗。这种患者还应该佩戴医疗警示物，在其中列举其过敏原。</p>
+<h4 id="h25-h70">血管性水肿</h4>
+<p>小知识</p>
+<p>血管性水肿是大片皮下组织肿胀，有时影响面部和咽喉。</p>
+<ul>
+<li>
+<p>血管性水肿可能是对一种药物或其他物质（触发物）、遗传性疾病、罕见的癌症并发症或免疫疾病的反应，但有时病因不明。</p>
+</li>
+<li>
+<p>血管性水肿可以包括面部、咽喉、消化道和气道肿胀。</p>
+</li>
+<li>
+<p>抗组胺药可以缓解轻度症状，但是如果血管性水肿导致水肿或呼吸困难，需要紧急治疗。</p>
+</li>
+</ul>
+<p>（另见过敏反应概述。）</p>
+<p>血管性水肿发生时常伴有荨麻疹，荨麻疹是小的、发痒的、略微升高的肿胀区域，可能发红或与患者的肤色相似，通常中心呈苍白色。荨麻疹和血管性水肿涉及肿胀，但是在血管性水肿中，肿胀比在荨麻疹更深（在皮下），并且可能不搔痒。</p>
+<p>罕见遗传性或获得性血管性水肿类型。这些类型由 C1
+抑制剂（该物质是免疫系统的一部分）缺乏或功能异常引起。遗传性血管性水肿和获得性血管性水肿类似于过敏反应引起的血管性水肿。但是，不会发生荨麻疹且病因不同。</p>
+<p>血管性水肿可能为急性或慢性。</p>
+<h5 id="h25-h71">急性血管性水肿</h5>
+<p>暴露于触发因素后突然发生急性血管性水肿。</p>
+<p><strong>常见的诱发因素</strong> 包括</p>
+<ul>
+<li>
+<p>多种药物，例如阿司匹林，其他非甾体类抗炎药 (NSAID)、血管紧张素转换酶 (ACE) 抑制剂和某些阿片类药物（称作阿片剂），例如吗啡和可待因</p>
+</li>
+<li>
+<p>昆虫叮咬</p>
+</li>
+<li>
+<p>脱敏针（过敏原免疫治疗）</p>
+</li>
+<li>
+<p>特定食物—尤其鸡蛋、鱼、贝类、坚果和水果</p>
+</li>
+</ul>
+<p>无荨麻疹情况下的血管性水肿有时由用来治疗高血压和心力衰竭的血管紧张素转化酶(ACE)抑制剂引起。当ACE抑制剂是病因时，最常见的是面部和上呼吸道受到影响，但肠道可能会受到影响。</p>
+<p>一些食物即使食用微量也能突然导致血管性水肿。但是其他食物（如草莓），只有大量进食才会发生这些反应。</p>
+<p>另外，在成像检查期间使用X射线上可见的物质（射线不透性染料）后，有时会发生血管性水肿。</p>
+<h5 id="h25-h72">慢性血管性水肿</h5>
+<p>荨麻疹和血管性水肿可以是慢性的，在几周或几个月内反复发作。病因通常是未知的，但可能是反复无意识摄入某种物质，如牛奶中的青霉素或食物中的防腐剂或色素。使用某些药物，如阿司匹林、其他
+NSAID 或阿片类药物，也会导致慢性血管性水肿。</p>
+<p>没有荨麻疹的慢性血管性水肿可能是遗传性或获得性血管性水肿。</p>
+<p>然而，通常当不伴荨麻疹的血管性水肿复发时，通常无法确定具体的原因。无明确病因的血管性水肿称为特发性血管性水肿。</p>
+<h5 id="h25-h73">血管性水肿的症状</h5>
+<p>在血管性水肿中，身体两侧肿胀可能不相等，并且可能轻度疼痛。它可累及手或脚背、眼睑、舌、面、唇或生殖器。有时影响口腔黏膜、咽喉以及气道肿胀，导致吞咽或呼吸困难。</p>
+<p>偶尔涉及消化道，导致恶心、呕吐、腹部绞痛或腹泻。</p>
+<p>很多人还有荨麻疹。荨麻疹通常始于瘙痒。一般，大量荨麻疹随后出现和消失。一处荨麻疹可以持续数小时，然后消失，然后出现在其他部位。在荨麻疹消失后，皮肤外观常完全正常。</p>
+<p>患者可能有速发严重过敏反应（突然、广泛的、有时危及生命的过敏反应）。血压可能下降至危险水平（休克）。</p>
+<p>血管性水肿的图片</p>
+<p>血管性水肿</p>
+<p>这张图显示遗传性血管性水肿患者的唇肿胀。</p>
+<p>这张图显示遗传性血管性水肿患者的唇肿胀。</p>
+<p>经出版商允许。摘自Joe E, Soter N.当代皮肤病诊断和治疗，由I Freedberg、IM Freedberg和MR
+Sanchez编辑。费城，《当代医学》，2001年。</p>
+<p>舌血管性水肿</p>
+<p>此人由于血管性水肿导致舌肿胀。</p>
+<p>此人由于血管性水肿导致舌肿胀。</p>
+<p>科学图片库</p>
+<p>唇血管性水肿</p>
+<p>此人由于血管性水肿导致唇肿胀。</p>
+<p>此人由于血管性水肿导致唇肿胀。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>血管性水肿</p>
+<p>这张图显示遗传性血管性水肿患者的唇肿胀。</p>
+<p>这张图显示遗传性血管性水肿患者的唇肿胀。</p>
+<p>经出版商允许。摘自Joe E, Soter N.当代皮肤病诊断和治疗，由I Freedberg、IM Freedberg和MR
+Sanchez编辑。费城，《当代医学》，2001年。</p>
+<p>舌血管性水肿</p>
+<p>此人由于血管性水肿导致舌肿胀。</p>
+<p>此人由于血管性水肿导致舌肿胀。</p>
+<p>科学图片库</p>
+<p>唇血管性水肿</p>
+<p>此人由于血管性水肿导致唇肿胀。</p>
+<p>此人由于血管性水肿导致唇肿胀。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<h5 id="h25-h74">血管性水肿的诊断</h5>
+<ul>
+<li>医师的评估</li>
+</ul>
+<p>如果患者出现血管性水肿，应立即就医。</p>
+<p>血管性水肿的病因通常是显而易见的，并且很少需要进行检查，因为这些反应通常可以缓解并且不会复发。</p>
+<p>如果血管性水肿复发且病因不明，医生询问患者他们正在使用的全部药物、正在吃的全部食物和饮品。如果原因仍不清楚，特别是如果患者没有荨麻疹或家庭成员患有血管性水肿，医生可以检查血管性水肿是遗传性或获得性的。</p>
+<h5 id="h25-h75">血管性水肿的治疗</h5>
+<ul>
+<li>
+<p>抗组织胺药</p>
+</li>
+<li>
+<p>皮质类固醇</p>
+</li>
+<li>
+<p>有时使用新鲜冰冻血浆、ecallantide或纯化的C1抑制剂</p>
+</li>
+<li>
+<p>有时使用肾上腺素</p>
+</li>
+</ul>
+<p>如果病因明确，病人应尽量避免。如果病因是昆虫叮咬，医生可能会为患者开具肾上腺素自行注射器，如果昆虫再次叮咬，患者可以使用。</p>
+<p>如果血管性水肿的病因不明显，患者应停用所有非必需的药物，直至症状消退。</p>
+<p><strong>对于轻度血管性水肿伴荨麻疹</strong>
+，服用抗组胺药部分地缓解瘙痒并且减少肿胀。症状严重且其他治疗无效时，可以口服皮质类固醇，然而应用疗程应尽量短。如果口服超过3～4周，它们具有许多副作用，有时具有严重副作用。皮质类固醇皮肤制剂（如霜、药膏和乳液）没有帮助。</p>
+<p><strong>对于无荨麻疹的血管性水肿</strong> （如ACE抑制剂引起时或遗传性形式的血管性水肿），抗组胺药、皮质类固醇和肾上腺素可能无帮助。如果原因是 ACE
+抑制剂，则通常在停药后约 24 至 48 小时症状即可消退。如果症状未消退、严重或恶化，医生有时会给予新鲜冷冻血浆或某些药物，如
+ecallantide。也可以使用衍生自人血的纯化C1抑制蛋白。</p>
+<p>对于<strong>特发性血管性水肿,</strong> 口服高剂量的抗组胺剂可能有帮助。</p>
+<h6 id="h25-h76">紧急治疗</h6>
+<p>如果严重的血管性水肿导致吞咽困难、呼吸困难或昏倒，需要立刻急诊处理。医生必须通过以下一种或两种方式打开人的呼吸道：</p>
+<ul>
+<li>
+<p>在皮下或肌肉注射肾上腺素（以减少肿胀）</p>
+</li>
+<li>
+<p>通过人的嘴或鼻子插入呼吸管并进入气管（插管）</p>
+</li>
+</ul>
+<p>如果气道关闭得太快，医生可能不得不在气管上方的皮肤上做一个小切口并插入呼吸管。</p>
+<p>有严重过敏反应者应随身携带可自行注射的肾上腺素，在反应发生后立即使用。抗组胺药也可能有帮助，但是在服用抗组胺药之前应注射肾上腺素。</p>
+<p>在严重的过敏反应后，病人需要到医院急诊室，在急诊检查和治疗。</p>
+<h4 id="h25-h77">遗传性和获得性 C1 抑制剂缺乏和功能障碍</h4>
+<h5 id="h25-h78">（获得性血管性水肿）</h5>
+<p>小知识</p>
+<p>遗传性血管性水肿（一种遗传病）和获得性血管性水肿（也称为获得性 C1 抑制剂缺乏）由作为免疫系统组成部分的 C1
+抑制剂的缺乏或功能异常引起。两种病症均导致皮肤下肿胀反复发作。</p>
+<ul>
+<li>
+<p>血管性水肿是大片皮下组织肿胀，有时影响面部、咽喉和气道。</p>
+</li>
+<li>
+<p>大多数血管性水肿是由过敏反应引起的，但有些情况下是由遗传性疾病或癌症等疾病引起的。</p>
+</li>
+<li>
+<p>与过敏反应引起的血管性水肿不同，遗传性血管性水肿和获得性血管性水肿不会引起荨麻疹或瘙痒。</p>
+</li>
+<li>
+<p>血液检查可以帮助医生做出诊断。</p>
+</li>
+<li>
+<p>一些药物有助于缓解症状，但是如果血管性水肿导致水肿或呼吸困难，则需要紧急治疗。</p>
+</li>
+</ul>
+<p>（另见过敏反应概述。）</p>
+<p><strong>遗传性血管性水肿</strong> 是引起 C1 抑制剂缺乏或功能异常的遗传病。C1
+抑制剂是补体系统中的蛋白质之一，该蛋白质是免疫系统组成部分。症状通常在儿童或青春期期间开始。</p>
+<p><strong>获得性血管性水肿</strong> 是一种罕见疾病，不同于遗传性血管性水肿。当某些癌症（例如淋巴瘤）或自身免疫病（例如系统性红斑狼疮 [狼疮] 或皮肌炎）引起 C1
+抑制剂缺乏时，则可发生。症状通常在人们已经患有可以引起这种缺乏的疾病后，在生命后期开始，</p>
+<p>在遗传性和获得性血管性水肿中，肿胀（血管性水肿）可以由</p>
+<ul>
+<li>
+<p>轻微损伤引起，也可以在牙科手术期间发生</p>
+</li>
+<li>
+<p>一种病毒感染</p>
+</li>
+<li>
+<p>某些食物</p>
+</li>
+<li>
+<p>妊娠</p>
+</li>
+<li>
+<p>含有雌激素的药物或与雌激素相关的药物（例如，他莫昔芬）</p>
+</li>
+<li>
+<p>某些降压药物，例如血管紧张素转换酶 (ACE) 抑制剂和血管紧张素 II 受体阻滞剂 (ARB)</p>
+</li>
+<li>
+<p>暴露于寒冷</p>
+</li>
+</ul>
+<p>虽然某些食物和药物可能会触发血管性水肿，但该病不是对这些物质的过敏反应。</p>
+<p>压力，如牙科或外科手术前受到的压力，可能会使血管性水肿恶化。</p>
+<h5 id="h25-h79">遗传性和获得性 C1 抑制剂缺乏和功能障碍的症状</h5>
+<p>面部、嘴唇、舌头、手或足背、生殖器和/或身体其他部位可能肿胀。通常，肿胀的部位轻微疼痛，并且不痒。不出现荨麻疹。肿胀通常在1～3天内消退。</p>
+<p>口腔、咽喉和气道内壁也可能肿胀。人们呼吸时会发出喘息的声音。如果肿胀干扰呼吸，会对生命造成威胁。如果出现这些症状，患者应立即就医。</p>
+<p>消化道内膜也可肿胀。恶心、呕吐和痉挛很常见。</p>
+<p>血管性水肿的图片</p>
+<p>血管性水肿</p>
+<p>这张图显示遗传性血管性水肿患者的唇肿胀。</p>
+<p>这张图显示遗传性血管性水肿患者的唇肿胀。</p>
+<p>经出版商允许。摘自Joe E, Soter N.当代皮肤病诊断和治疗，由I Freedberg、IM Freedberg和MR
+Sanchez编辑。费城，《当代医学》，2001年。</p>
+<p>舌血管性水肿</p>
+<p>此人由于血管性水肿导致舌肿胀。</p>
+<p>此人由于血管性水肿导致舌肿胀。</p>
+<p>科学图片库</p>
+<p>唇血管性水肿</p>
+<p>此人由于血管性水肿导致唇肿胀。</p>
+<p>此人由于血管性水肿导致唇肿胀。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>血管性水肿</p>
+<p>这张图显示遗传性血管性水肿患者的唇肿胀。</p>
+<p>这张图显示遗传性血管性水肿患者的唇肿胀。</p>
+<p>经出版商允许。摘自Joe E, Soter N.当代皮肤病诊断和治疗，由I Freedberg、IM Freedberg和MR
+Sanchez编辑。费城，《当代医学》，2001年。</p>
+<p>舌血管性水肿</p>
+<p>此人由于血管性水肿导致舌肿胀。</p>
+<p>此人由于血管性水肿导致舌肿胀。</p>
+<p>科学图片库</p>
+<p>唇血管性水肿</p>
+<p>此人由于血管性水肿导致唇肿胀。</p>
+<p>此人由于血管性水肿导致唇肿胀。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<h5 id="h25-h80">遗传性和获得性 C1 抑制剂缺乏和功能障碍的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>如果存在以下两种情况，医生怀疑遗传性或获得性血管性水肿：</p>
+<ul>
+<li>
+<p>患者脸、嘴唇、舌头、手、脚、生殖器和/或身体其他部位都肿胀，但没有荨麻疹。</p>
+</li>
+<li>
+<p>肿胀复发，没有明显的原因。</p>
+</li>
+</ul>
+<p>如果血管性水肿由轻微损伤引起，医生也会怀疑这两类疾病中的一种。</p>
+<p>如果家属也有这些症状，医生怀疑遗传性血管性水肿。</p>
+<p>医生通过测量血液样本中的补体和 C1 抑制剂水平或活性来诊断遗传性或获得性 C1 抑制剂缺乏。</p>
+<h5 id="h25-h81">遗传性和获得性 C1 抑制剂缺乏或功能障碍的治疗</h5>
+<ul>
+<li>
+<p>使用药物如 ecallantide、sebetralstat、艾替班特或 C1 抑制剂</p>
+</li>
+<li>
+<p>新鲜冰冻血浆</p>
+</li>
+<li>
+<p>防止未来发作的药物</p>
+</li>
+</ul>
+<p>一些情况下能缓解肿胀的药物包括 ecallantide、sebetralstat、艾替班特、纯化的 C1 抑制剂（来源于人血）和重组 C1
+抑制剂（来源于转基因兔的乳汁）。直接给予 C1 抑制剂也可补充缺失或失常的 C1 抑制剂。这些药物通过静脉或皮下注射给药。</p>
+<p>如果无法获得这些药物，可使用新鲜冷冻血浆，或者如果在欧盟，可使用氨甲环酸。抗组胺药和皮质类固醇无效。</p>
+<p>镇痛药、缓解恶心的药物（止吐药物）和补液可以帮助缓解症状。</p>
+<p>如果患者曾发生过严重反应，医生可能会为患者开 ecallantide、sebetralstat、艾替班特或 C1
+抑制剂，放在家中以备发作时使用。患者或其家属应学会如何自行注射药物。治疗越早，预后越好。</p>
+<h6 id="h25-h82">紧急治疗</h6>
+<p>有时，如果呼吸道突然肿胀并且患者呼吸困难，医生必须通畅呼吸道。为此，他们可以在皮肤下或肌肉中注射肾上腺素以减少肿胀。但是，肾上腺素可能无法快速或长时间减轻肿胀。然后，医生将呼吸管通过患者的嘴或鼻子插入气管（插管）。</p>
+<p>有时，医生必须在气管（气管）上方的皮肤上做一个小切口，以插入呼吸管。</p>
+<h6 id="h25-h83">预防血管性水肿发作的药物</h6>
+<p>有数种治疗可长期使用来预防遗传性 C1 抑制剂缺乏或功能障碍患者发生血管性水肿。它们包括：</p>
+<ul>
+<li>
+<p>C1抑制剂来源于人血</p>
+</li>
+<li>
+<p>拉那利尤单抗</p>
+</li>
+<li>
+<p>Berotralstat</p>
+</li>
+<li>
+<p>Garadacimab</p>
+</li>
+<li>
+<p>合成雄性激素</p>
+</li>
+<li>
+<p>抗纤溶药（例如氨甲环酸）</p>
+</li>
+</ul>
+<p>C1抑制剂来源于人血，可用于预防血管性水肿发作。但是，重组 C1 抑制剂不能。</p>
+<p>拉那利尤单抗是一种单克隆抗体（人工抗体），靶向抑制参与引起血管性水肿的其中一种物质。拉那利尤单抗以皮下注射方式给药，每 2
+周一次。可用于预防12岁及以上人群的发作。</p>
+<p>Berotralstat 抑制的物质与拉那利尤单抗相同，口服，每日 3 次。</p>
+<p>Garadacimab 是一种单克隆抗体，可抑制一种参与凝血的因子，并可降低发生急性血管性水肿的可能性。</p>
+<p>司坦唑醇和达那唑（它们是合成雄性激素）可以有助于预防后续发作。口服的这些药物可能刺激身体产生更多 C1
+抑制剂，但是它们可能对获得性血管性水肿不太有效。由于这些药物有男性化的副作用，当女性长期使用时，应尽可能快、尽可能多地减少用量。</p>
+<p>司坦唑醇或达那唑可以在牙科或外科手术前 5 天给予，直至术后 2 天。或 C1 抑制剂（如果有的话）可以在牙科或外科手术前 1
+小时给予，而不是给予司坦唑醇或达那唑。</p>
+<p>抗纤溶药物（如氨甲环酸）也可用于儿童和孕妇的长期治疗。</p>
+<h4 id="h25-h84">自身免疫性疾病</h4>
+<p>小知识</p>
+<p>自身免疫病是机体免疫系统功能异常导致机体攻击自身组织的疾病。</p>
+<ul>
+<li>
+<p>尚不清楚自身免疫性疾病的触发因素。</p>
+</li>
+<li>
+<p>症状根据疾病不同以及受累器官而各异。</p>
+</li>
+<li>
+<p>自身免疫病的存在常需要一些血液检查来确定。</p>
+</li>
+<li>
+<p>治疗取决于自身免疫病的类型，通常涉及使用抑制免疫系统活动的药物。</p>
+</li>
+</ul>
+<p>（另见过敏反应概述。）</p>
+<p>免疫系统必须首先识别外来物质或危险物质，才能保护身体免受外来物质或危险物质的侵害。这些物质包括细菌、病毒、寄生虫（例如蠕虫）、某些癌细胞，甚至是移植的器官和组织。这些物质具有免疫系统可识别的分子，可刺激免疫系统的反应。这些分子被称为抗原。抗原是可以含于细胞内部或细胞（例如细菌或癌细胞）表面上或是病毒的组成部分。有些抗原，诸如花粉和食物分子，存在于自身。</p>
+<p>当某些白细胞（B细胞和T细胞）遇到抗原时，它们会学习如何攻击抗原，从而保护身体免受潜在危险抗原的侵害。B细胞产生抗体，抗体是人体对抗原的主要免疫防御机制之一。抗体与特定抗原紧密结合，对其标记以进行攻击或直接中和。机体产生数以千计不同种类的抗体。每种抗体对特定抗原具有特异性。免疫系统的细胞会记住特定的抗原，以便在下次遇到时能更有效地攻击。</p>
+<p>人们自身组织的细胞也具有抗原。正常情况下，免疫系统仅对外来或者危险的物质有反应，而不会对自身组织的抗原出现反应。然而，有时候会出现免疫功能异常，把自身的组织当作外来的，而产生抗体（被称为自身抗体）或免疫细胞攻击自身的细胞或组织。这种反应被称为自身免疫反应。它导致炎症和组织损伤。这种反应可能会导致自身免疫病，但许多人产生的自身抗体量非常少而不发生自身免疫病。血液中有自身抗体并不意味着此人患有自身免疫性疾病。</p>
+<p>存在许多自身免疫病。常见的自身免疫性疾病包括Graves病、类风湿性关节炎、桥本甲状腺炎、1型糖尿病、系统性红斑狼疮（狼疮）和血管炎。认为属于自身免疫性疾病的其他疾病包括艾迪生病、多发性肌炎、Sjögren综合征、进行性全身性硬化症、许多肾小球肾炎（肾脏炎症）病例和一些不育病例。</p>
+<p>部分自身免疫病</p>
+<p>部分自身免疫病</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>部分自身免疫病疾病</th>
+<th>主要受累组织</th>
+<th>表现</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>自身免疫性溶血性贫血</td>
+<td>红细胞</td>
+<td>出现贫血（红细胞数目减少），导致疲劳、无力和头晕。脾脏可以增大。贫血有时非常严重，甚至危及生命。</td>
+</tr>
+<tr>
+<td>大疱性类天疱疮</td>
+<td>皮肤</td>
+<td>皮肤形成大的水疱，周围红肿。常常瘙痒。这种疾病主要影响老年人，并可能危及生命，特别是在患有其他疾病的老年人中。</td>
+</tr>
+<tr>
+<td>1型糖尿病</td>
+<td>胰腺beta细胞（产生胰岛素）</td>
+<td></td>
+</tr>
+<tr>
+<td>症状有烦渴、多尿和食欲增加，以及各种长期并发症的症状。由于残存的胰岛细胞不能产生足够的胰岛素，即使胰岛细胞破坏停止，也需要终生应用胰岛素治疗。预后差异很大，如果疾病严重并病程很长时预后往往差。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>肺出血肾炎综合征</td>
+<td>肺脏和肾脏</td>
+<td>可能出现气短、咳血、疲劳、肿胀、瘙痒。如果治疗在严重肺或肾损害发生前开始，预后会很好。</td>
+</tr>
+<tr>
+<td>Graves 病</td>
+<td>甲状腺</td>
+<td></td>
+</tr>
+<tr>
+<td>甲状腺功能亢进和增大，导致甲状腺激素水平升高（甲状腺功能亢进症）。症状包括心率加快、怕热、震颤、体重下降和紧张。治疗后预后良好。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>桥本甲状腺炎</td>
+<td>甲状腺</td>
+<td></td>
+</tr>
+<tr>
+<td>甲状腺发炎受损，导致甲状腺激素水平减低（甲状腺功能减退症）。症状包括体重增加、皮肤粗糙、怕冷和倦怠。必须应用甲状腺激素终生治疗，通常症状可完全缓解。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>多发性硬化症</td>
+<td>脑和脊髓</td>
+<td></td>
+</tr>
+<tr>
+<td>覆盖受影响神经细胞的组织受损。导致这些细胞不能正常传导神经信号。症状可能包括虚弱、感觉异常、眩晕、实力问题、肌肉痉挛和失禁。症状随时间变化，可能来了又去。预后各异。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>重症肌无力</td>
+<td>神经肌肉接头</td>
+<td>肌肉，特别是眼肌，容易无力和疲劳，但是无力的程度各异。进展的特点也差异很大。药物通常可控制症状。</td>
+</tr>
+<tr>
+<td>寻常型天疱疮</td>
+<td>皮肤</td>
+<td>皮肤和粘膜（如口腔内膜）上形成大水泡。如果不治疗，本病可危及生命。</td>
+</tr>
+<tr>
+<td>恶性贫血</td>
+<td>胃粘膜的某种细胞</td>
+<td>胃粘膜的细胞受损导致维生素B12吸收困难。（维生素B12 是对于生成成熟血细胞以及维护神经细胞所必需的）。导致贫血，常出现疲劳、乏力和头晕。可以导致神经受损，出现无力和感觉丧失。不经治疗，会损伤脊髓，最终导致感觉丧失、无力和尿便失禁。胃癌的风险增加。如经过治疗预后良好。</td>
+</tr>
+<tr>
+<td>类风湿性关节炎</td>
+<td>关节和其他组织，如肺脏、神经、皮肤和心脏组织</td>
+<td></td>
+</tr>
+<tr>
+<td>许多症状是可能的。它们包括发热、疲乏、关节疼痛、关节僵硬、关节变形、呼吸急促、感觉丧失、虚弱、皮疹、胸痛和关节及腱肿胀。预后各异。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>系统性红斑狼疮（狼疮）</td>
+<td>关节、肾脏、皮肤、肺脏、心脏、脑和血细胞</td>
+<td></td>
+</tr>
+<tr>
+<td>关节炎，但不发展为关节畸形。可出现贫血症状，诸如疲劳、无力和头晕，也可以出现肾脏、肺和心脏病的症状，如疲劳、气短、瘙痒和胸痛。可能出现皮疹。头发脱落常见。预后差异很大，但是多数病人可以正常生活，尽管偶尔有狼疮爆发。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>血管炎</td>
+<td>血管</td>
+<td></td>
+</tr>
+<tr>
+<td>血管炎可以影响身体一部分或多部分（诸如神经、头颅、皮肤、肾脏、肺脏或肠道）的血管。有很多类型。症状（诸如皮疹、腹痛、体重下降、呼吸困难、咳嗽、胸痛、头痛、视野缺损和神经损伤或肾衰竭的症状）取决于机体受累的部位。预后取决于病因和组织受损程度。通常，治疗后预后可以明显改善。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="h25-h85">自身免疫性疾病的病因</h5>
+<p>自身免疫反应可以通过多种途径发生：</p>
+<ul>
+<li>
+<p>正常机体物质被病毒、药物、日照或放射改变。这种被改变的物质进而可能会被免疫系统识别为异物。例如，病毒可以感染并改变机体的细胞。病毒感染的细胞会刺激免疫系统对其进行攻击。</p>
+</li>
+<li>
+<p>与身体天然物质相似的外来物质可以进入身体。免疫系统可以偶尔靶向相似的身体物质以及外来物质。例如，导致咽喉链球菌感染的细菌有某些类似人类心脏细胞的抗原。罕见的情况下，免疫系统可以在攻击咽喉的链球菌之后，攻击病人的心脏（这种反应是风湿热的一部分）。</p>
+</li>
+<li>
+<p>控制抗体生成的细胞——例如B淋巴细胞（一种白细胞）——可能出现功能异常及产生异常抗体攻击机体的某些细胞。</p>
+</li>
+<li>
+<p>T 细胞是另一种参与免疫反应的白细胞，也可能出现功能异常并损害身体细胞。</p>
+</li>
+<li>
+<p>机体内正常情况下局限于特定部位（而与免疫系统隔离）的物质释放入血液。例如，眼外伤可以导致眼球液体释放入血流。液体刺激免疫系统确定眼为外来并攻击它。</p>
+</li>
+</ul>
+<p>为什么一些物质触发一个人（而非另一个人）的自身免疫反应或疾病通常未知。但是，有时涉及遗传性。一些人具有使其略微更可能出现自身免疫性疾病的基因。这种略微增加的自身免疫性疾病易感性，而非疾病本身，是遗传的。对于有遗传易感性的病人，病毒感染或组织损伤等诱发因素可以导致疾病发生。</p>
+<p>许多自身免疫病在女性间更常见。</p>
+<h5 id="h25-h86">自身免疫性疾病的症状</h5>
+<p>然而，症状取决于疾病和受累的机体器官。某些自身免疫病影响全身某种类型的组织——例如，血管、软骨或皮肤。其他自身免疫病影响特定器官。实际上任何器官，包括肾脏、肺、心脏和脑，都可以受累。其所致的炎症和组织损伤可导致疼痛、关节畸形、无力、黄疸、瘙痒、呼吸困难、液体聚集（水肿）、谵妄，甚至死亡。</p>
+<h5 id="h25-h87">自身免疫性疾病诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>医生根据患者的症状怀疑自身免疫性疾病。为了帮助确诊，医生会做一些实验室检查。</p>
+<p>提示炎症的血液检查预示自身免疫病可能。这些检查包括下列各项：</p>
+<ul>
+<li>
+<p>红细胞沉降率 (ESR)：该测试测量红细胞沉降到装有血液的试管底部的速度。当存在炎症时，ESR通常会增加，因为由于炎症而产生的蛋白质会干扰红细胞在血液中悬浮的能力。</p>
+</li>
+<li>
+<p>C-反应蛋白 (CRP)：这项检查还评估全身炎症。CRP 是在发生炎症（如活动性自身免疫病）时由肝脏释放的蛋白质。</p>
+</li>
+<li>
+<p>全血细胞计数 (CBC)：这项检查包括确定血液中红细胞的数量。该数目经常减少（贫血），因为有炎症时产生的红细胞较少。</p>
+</li>
+</ul>
+<p>由于炎症有多种原因（其中许多不是自身免疫性的），因此医生通常还会进行血液检查以检测在患有特定自身免疫性疾病的人中可能发生的不同抗体。这些抗体的例子是</p>
+<ul>
+<li>
+<p>抗核抗体，通常存在于系统性红斑狼疮中</p>
+</li>
+<li>
+<p>类风湿因子或抗环瓜氨酸肽（抗-CCP）抗体，通常存在于类风湿性关节炎中</p>
+</li>
+</ul>
+<p>但是这些抗体有时也可以见于没有自身免疫病的患者，因此医生常结合检查结果和患者的症状来判断是否存在自身免疫病。</p>
+<p>您知道吗……</p>
+<ul>
+<li>一些人具有使其略微更可能出现自身免疫性疾病的基因。</li>
+<li>实际上自身免疫病可以累积所有器官。</li>
+</ul>
+<h5 id="h25-h88">自身免疫性疾病的治疗</h5>
+<ul>
+<li>
+<p>使用抑制免疫系统的药物，包括皮质类固醇</p>
+</li>
+<li>
+<p>对于一些自身免疫性疾病，血浆交换和静脉内免疫球蛋白</p>
+</li>
+</ul>
+<h6 id="h25-h89">药物治疗</h6>
+<p>抑制免疫系统的药物（免疫抑制剂），如硫唑嘌呤、苯丁酸氮芥、环磷酰胺、环孢素、霉酚酸酯和甲氨蝶呤，通常口服，用药很长时间。然而，这些药物不仅抑制自身免疫反应，同时抑制机体抵御异物（包括导致感染的微生物和恶性肿瘤细胞）侵袭的能力。因此，某些感染和恶性肿瘤风险增加。</p>
+<p>通常口服皮质类固醇，如泼尼松。这种药物缓解炎症的同时抑制免疫系统。长时间应用皮质类固醇有很多副作用。可能的话皮质类固醇应该尽量短时间应用——在疾病初期或者症状恶化时。然而有时候皮质类固醇必须无限期使用。</p>
+<p>某些自身免疫病（例如多发性硬化和甲状腺疾病）也需要使用免疫抑制剂和皮质类固醇之外的药物治疗。有时需要对症治疗。</p>
+<p>依那西普（etanercept）、英夫利昔（infliximab）和阿达木（adalimumab）阻滞肿瘤坏死因子（tumor necrosis
+factor,
+TNF）的作用，后者是导致机体炎症的物质。这些药物在治疗类风湿性关节炎和一些其他自身免疫病时非常有效，但是如果用来治疗某些其他自身免疫病，例如多发性硬化，则它们可能有害。这些药物也可以增加感染和某些皮肤癌风险。</p>
+<p>某些药物特异作用于白细胞。白细胞帮助机体抵御感染，但同时也参与免疫反应。这些药物包括：</p>
+<ul>
+<li>
+<p><strong>阿贝西普</strong> 阻滞一类白细胞（T细胞）活化，可用于治疗类风湿性关节炎。</p>
+</li>
+<li>
+<p><strong>利妥昔单抗</strong> 开始用于治疗某些白细胞恶性肿瘤，它的作用是清除机体某种类型的白细胞（B细胞）。它在一些自体免疫性疾病例如类风湿性关节炎和某些引起血管炎症（血管炎）的疾病（包括肉芽肿病伴多血管炎）中有效。正在多种其他的自身免疫病中研究利妥昔单抗。</p>
+</li>
+</ul>
+<p>其他作用于白细胞的药物正在研发。</p>
+<h6 id="h25-h90">血浆置换和静脉注射免疫球蛋白</h6>
+<p>血浆分离用于治疗某些自身免疫病。将血液抽出并过滤以移除异常蛋白，例如自身抗体。然后过滤后的血液回输给病人。</p>
+<p>静脉用免疫球蛋白（从志愿者供体获得的纯化的抗体溶液，静脉给药）用来治疗一些自身免疫性疾病。工作原理未知。</p>
+<h5 id="h25-h91">自身免疫性疾病的预后</h5>
+<p>有些自身免疫病的缓解像其发生一样莫名其妙。然而多数自身免疫是慢性的。常需要终生用药控制症状。</p>
+<p>不同疾病预后各异。</p>
+<h4 id="h25-h92">运动诱发的过敏反应</h4>
+<p>小知识</p>
+<p>运动诱发的过敏反应出现于运动时或运动后。</p>
+<ul>
+<li>
+<p>运动可能引发或恶化哮喘，或者罕见的严重过敏（超敏）反应。</p>
+</li>
+<li>
+<p>医生通常基于症状及其与运动的关系进行诊断。</p>
+</li>
+<li>
+<p>用于治疗哮喘的药物通常可以预防运动过程中出现的症状，但变得更加健康，逐渐提高锻炼的强度、增加锻炼的持续时间也有帮助。</p>
+</li>
+</ul>
+<p>（另见过敏反应概述。）</p>
+<p>运动可以触发以下情况：</p>
+<ul>
+<li>
+<p><strong>哮喘 ：</strong> 运动常可以诱发哮喘患者的哮喘发作，而有些人仅在运动时发生哮喘。运动诱发或加重哮喘的原因是快速的呼吸使气道温度和湿度下降，当气道温度恢复后变窄。当空气寒冷干燥时，更容易出现运动诱发的哮喘。胸部感觉发闷。人们可能喘鸣、咳嗽和出现呼吸困难。</p>
+</li>
+<li>
+<p><strong>速发严重过敏反应 ：</strong> 罕见情况下，剧烈运动可以诱发广泛的严重的过敏（超敏）反应。部分病人仅在运动前进食过特定食物（尤其是小麦或虾）后出现。呼吸困难或血压下降导致头晕和昏倒。速发严重过敏反应可以危及生命。</p>
+</li>
+</ul>
+<p>典型情况下，运动诱发的症状——哮喘或速发严重过敏反应——通常出现于剧烈运动5~10分钟后。有时症状出现于停止运动后。</p>
+<h5 id="h25-h93">运动诱发的过敏反应的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>有些情况下，运动激发试验</p>
+</li>
+</ul>
+<p>运动诱发的过敏反应的诊断基于症状及其与运动的关系。</p>
+<p>运动激发试验可以帮助医生确诊。这项试验是在平板运动或踏车运动前后测定肺功能。</p>
+<h5 id="h25-h94">运动诱发的过敏反应的治疗</h5>
+<ul>
+<li>
+<p>用于治疗哮喘或速发严重过敏反应的药物</p>
+</li>
+<li>
+<p>避免可能的触发因素</p>
+</li>
+</ul>
+<p>对于运动诱发哮喘的病人，治疗目的是消除运动相关的症状。改善健康状况可以减少运动发生症状的可能性。在开始锻炼前约 15 分钟吸入
+β-肾上腺素能药物（例如，用来治疗哮喘的药物）常有助于预防反应。色甘酸钠吸入有益。</p>
+<p>对于哮喘患者，使用控制哮喘的药物常可以防止运动过程中出现症状。对部分哮喘患者来说，使用治疗哮喘的药物并逐渐提高运动的强度、增加运动的持续时间有助于耐受运动。</p>
+<p>由运动诱发的速发严重过敏反应病人应避免可诱发症状的运动形式。如果运动前食用某种特殊食品可以诱发症状，则在运动前要避免服用这种食物。</p>
+<p>病人应随身携带自注射肾上腺素，以备急性情况之需。推荐和其他人一起运动。</p>
+<h4 id="h25-h95">食物过敏</h4>
+<p>小知识</p>
+<p>食物过敏是指对特定食物的过敏反应。</p>
+<ul>
+<li>
+<p>导致过敏的食物主要有某些坚果、花生、贝类、鱼、牛奶、蛋、小麦和大豆。</p>
+</li>
+<li>
+<p>不同年龄症状不同，有皮疹、哮喘、流涕，成年人有时出现更严重的症状。</p>
+</li>
+<li>
+<p>皮肤针刺试验、血液检查以及食物排查有助于医生明确导致过敏的食物。</p>
+</li>
+<li>
+<p>唯一有效的治疗是避免导致过敏的食物。</p>
+</li>
+</ul>
+<p>（另见过敏反应概述。）</p>
+<p>很多不同食物可以导致过敏反应。食物过敏可能非常严重，有时会导致可能威胁生命的速发严重过敏反应。</p>
+<p>食物过敏可以出现于婴儿期。儿童长大后食物过敏可能缓解。因此，成人食物过敏发生率较低。然而，如果成人有食物过敏，往往会持续终生。</p>
+<p>食物过敏有时被认为于儿童多动、慢性疲劳、关节炎、运动能力差和抑郁有关。然而这种关联尚未得到证实。</p>
+<h5 id="h25-h96">对食物产生其他反应</h5>
+<p>有些食物反应并非过敏反应。</p>
+<p><strong>食物不耐受</strong> 并非食物过敏，因为它不累及免疫系统。它是导致消化道的反应而导致消化道不适。例如，一些人缺少消化乳中糖必需（称为乳糖不耐受）的酶。</p>
+<p>有些食物反应可能是由于食物污染和变质造成。</p>
+<p>在一些人中，<strong>食物添加剂</strong>
+可以导致类似过敏的反应。例如，一些防腐剂（例如焦亚硫酸盐）和染料（例如柠檬黄，在糖果、软饮料和其他食品中使用的黄色染料）可以引起症状，例如哮喘和荨麻疹。相似地，有些人食用奶酪、酒和巧克力等食物可诱发偏头痛。</p>
+<h5 id="h25-h97">食物过敏的原因</h5>
+<p>食物过敏的原因通常是免疫系统功能异常，将食物蛋白误判为危险物质。当免疫系统暴露于过敏原时，它会产生一种称为免疫球蛋白E（IgE）的抗体。（过敏原是免疫系统可识别的分子，可刺激免疫系统产生反应）。IgE抗体可触发免疫系统细胞释放物质（例如组胺、前列腺素和白三烯），从而引起周围组织肿胀或炎症。这些物质启动了一个反应瀑布持续刺激和损伤组织。这些反应程度轻重不一。</p>
+<p>几乎任何食物或食物添加剂都可引起过敏反应。最常见的触发因素随年龄不同而不同。</p>
+<p>食物过敏的<strong>婴儿和幼童</strong> 往往对最常见的触发因素（过敏原）过敏，诸如：</p>
+<ul>
+<li>
+<p>蛋类</p>
+</li>
+<li>
+<p>牛奶</p>
+</li>
+<li>
+<p>小麦</p>
+</li>
+<li>
+<p>花生</p>
+</li>
+<li>
+<p>大豆</p>
+</li>
+</ul>
+<p>对于<strong>年长的孩子和成年人,</strong> 最常见的触发因素是以下食物中的过敏原</p>
+<ul>
+<li>
+<p>坚果</p>
+</li>
+<li>
+<p>海鲜，包括贝类</p>
+</li>
+</ul>
+<p>暴露于与食物中类似的其他过敏原（例如花粉）可能会触发产生针对食物中物质的抗体，从而导致食物过敏。这种过程称为致敏。例如，当使用含有花生油的局部乳膏治疗皮疹时，对花生过敏的儿童可能对花生敏感。同样，许多的人也对香蕉、猕猴桃、鳄梨或所有这些食物过敏。乳胶和这些水果含有相似的过敏原。</p>
+<p>食物过敏多见于父母有食物过敏、过敏性鼻炎或过敏性哮喘的儿童。</p>
+<h6 id="h25-h98">α-半乳糖综合征</h6>
+<p>α-半乳糖综合征是一种罕见的对红肉的过敏反应。α-半乳糖是一种存在于大多数哺乳动物中，但不存在于鱼、鸟、爬行动物或人中的糖。孤星蜱主要分布在美国东南部，唾液中含有α-
+半乳糖。当人们受到孤星蜱叮咬，α-半乳糖便会传入人体。有时，免疫系统会产生对α-半乳糖的抗体，导致对α-半乳糖产生过敏反应。由于α-
+半乳糖存在于许多红肉（如猪肉、牛肉、羊肉和鹿肉）以及哺乳动物制品（如乳制品和明胶）中，因此体内存在这些抗体的人可能会对这些食物产生过敏反应。</p>
+<p>α-半乳糖综合征的症状包括瘙痒性皮疹、消化不良、便秘、恶心和速发严重过敏反应。与其他食物过敏不同，α-半乳糖综合征的症状通常在进食后3至8小时才会出现。</p>
+<h6 id="h25-h99">口腔过敏综合征</h6>
+<p>对花粉过敏的人会出现口腔过敏综合征（花粉食物过敏综合征）。花粉中的某些蛋白质与食物中的某些蛋白质类似。因此，口腔过敏综合征患者对含有类似蛋白质的食物也会产生过敏反应（称为交叉反应）。这样的食物通常有坚果、生水果和蔬菜。一般来说，人们可以在烹饪后食用这些食物，因为热量会改变蛋白质结构，使食物的蛋白质不再类似于花粉的蛋白质。</p>
+<p>对某些花粉过敏的人通常也会对特定食物过敏，具体如下：</p>
+<ul>
+<li>
+<p>桦木花粉：苹果、杏仁、胡萝卜、芹菜、樱桃、榛子、猕猴桃、桃子、梨和李子</p>
+</li>
+<li>
+<p>草花粉：芹菜、甜瓜、橘子、桃子和西红柿</p>
+</li>
+<li>
+<p>豚草花粉：香蕉、黄瓜、甜瓜、葵花籽和西葫芦</p>
+</li>
+</ul>
+<p>进食时，口腔和咽喉会感到发痒。虽然不太可能发生严重过敏反应（速发严重过敏反应），但仍会发生过敏反应。</p>
+<p>如果对花粉过敏的人在进食某些食物后出现过敏症状，医生通常可以诊断口腔过敏综合征。有时进行皮肤点刺试验以确认诊断。</p>
+<p>通常，口腔过敏综合征是可以控制的，对于引起过敏的食物，患者需避免生吃，且/或需彻底烹熟。医生建议这类过敏症患者随身携带一个预充式、自行注射的肾上腺素注射器。</p>
+<h6 id="h25-h100">嗜酸性粒细胞性胃肠病</h6>
+<p>嗜酸性粒细胞性胃肠病是一种不常见的疾病，会引起疼痛、痉挛和腹泻。嗜酸性粒细胞（一种白细胞）的数量在血液和消化道中增加。患者可能有蛋白丢失性肠病（过多的蛋白质漏入肠道，通常是由于克罗恩病等单独的长期疾病引起）和过敏史（免疫系统对触发因素反应过度）。</p>
+<p><strong>嗜酸性粒细胞性食管炎</strong>
+可发生于嗜酸性粒细胞性胃肠病患者或单独发生。嗜酸性粒细胞性食管炎的特点是食管慢性炎症和食管内嗜酸性粒细胞沉积。它可能导致吞咽困难、食物卡在喉咙中，或在儿童中导致喂养不耐受和腹痛。可通过内镜检查和活检结果诊断。</p>
+<h5 id="h25-h101">食物过敏的症状</h5>
+<p>食物过敏的症状取决于哪种食物引起过敏以及患者的年龄。</p>
+<p>婴儿食物过敏的首发症状可能是湿疹（变应性皮炎）或类似荨麻疹的皮疹。可伴有恶心、呕吐和腹泻。到 1
+岁左右时，皮疹的发病率往往降低，但是儿童可能开始对吸入的过敏原（例如花粉）起反应，并出现哮喘症状。当他们食用会引起过敏的食物时，他们可能会喘息、呼吸困难或流鼻涕。到10岁左右，儿童在食用食物后很少出现哮喘症状。</p>
+<p>当大龄儿童和成人存在食物过敏时，反应往往更严重。成人食物过敏导致口腔痒、荨麻疹、湿疹、肿胀（血管性水肿），偶尔有流涕和哮喘。食物过敏有时会导致头晕或晕厥等症状。</p>
+<p>对于患有食物过敏的一些成人，摄取微小量的食物可能触发突发、重度反应。可以出现全身皮疹，咽喉肿胀，以及气道狭窄导致呼吸困难（一种速发严重过敏反应），可危及生命。</p>
+<p>有些人，食物过敏（特别是小麦和芹菜）仅出现于在进食后立刻运动时（称为运动所致过敏反应。</p>
+<p>一些食物引起的过敏反应几小时才发作，造成的症状如腹痛、恶心、痉挛和腹泻。</p>
+<h5 id="h25-h102">食物过敏的诊断</h5>
+<ul>
+<li>
+<p>有些情况下，仅凭医生的评估</p>
+</li>
+<li>
+<p>有些情况下，进行皮肤点刺试验或过敏原特异性免疫球蛋白检测</p>
+</li>
+<li>
+<p>剔除过敏食物的饮食法</p>
+</li>
+</ul>
+<p>医生主要根据病史怀疑食物过敏。通常在成人中，过敏反应明显。但是，诊断儿童中的食物过敏可能困难。一些食物过敏可能很难与许多其他消化系统问题区分开，例如肠易激综合征。</p>
+<p>如果怀疑食物过敏，则会进行以下其中一项检查：</p>
+<ul>
+<li>
+<p>皮肤点刺试验</p>
+</li>
+<li>
+<p>过敏原特异性免疫球蛋白（IgE）检测</p>
+</li>
+</ul>
+<p>如果怀疑食物过敏，可以用各种食物的提取物行<strong>皮肤点刺试验</strong>
+。每种提取物各取一滴置于病人皮肤上，然后用针刺入。测试食物的皮肤反应并不意味着病人对该种食物过敏，但是没有皮肤反应说明病人不可能对这种食物过敏。</p>
+<p>或者，可以进行过敏原特异性免疫球蛋白 (IgE)
+检验。免疫系统产生响应于每种过敏原的不同类型IgE。例如，吸入花粉后产生的IgE不同于摄入坚果时产生的IgE。对于这项试验，医生抽出血液样本并且测定确定患者血液中的IgE是否与用于该试验的特异性过敏原结合，例如花生过敏原。如果结合发生，则患者对过敏原具有过敏反应。</p>
+<p>如果检测发现某种食物，则从饮食中排除该食物。如果剔除食物可缓解症状，再次给予患者该食物以观察症状是否在食用后出现。如果可能，此步骤将作为口服激发试验的一部分进行。进行口服激发试验以确认诊断。</p>
+<p>在<strong>口服激发试验中，</strong> 患者分两批进食其他食物（如奶或苹果酱），一份加入可疑食物，另一份无可疑食物。然后医生观察病人进食后的反应：</p>
+<ul>
+<li>
+<p>如果进食可疑食物后无症状出现，说明病人不对该食物过敏。</p>
+</li>
+<li>
+<p>如果进食可疑食物后出现症状，而进食其他食物后无症状，说明病人可能对可疑食物过敏。</p>
+</li>
+</ul>
+<p>鉴定食物过敏的另一种方式是剔除过敏食物的饮食法：</p>
+<ul>
+<li>
+<p>只剔除引起过敏的食物或怀疑引起过敏食物的饮食</p>
+</li>
+<li>
+<p>只包含不可能引起过敏反应的食物的饮食</p>
+</li>
+</ul>
+<p><strong>剔除过敏食物的饮食法</strong> 可能是仅用于诊断食物过敏的测试，或者可以在皮肤点刺试验或过敏原特异性IgE检测后使用。</p>
+<p>对于第一种剔除过敏食物的饮食法，病人停止进食所有可能导致症状的食物1周左右。</p>
+<p>第二种剔除过敏食物的饮食法，仅包括不可能引起过敏反应的食物，可以尝试代替第一种剔除过敏食物的饮食法。第二种剔除过敏食物的饮食法通常包含：</p>
+<ul>
+<li>
+<p>遵照医生规定的饮食法</p>
+</li>
+<li>
+<p>只食用饮食法中规定的食物和液体，并且仅使用纯产品（不包括许多商业制备的食物）</p>
+</li>
+</ul>
+<p>有几种可能的剔除过敏食物的饮食法，这些饮食法因剔除和允许的食物而异。例如，一种饮食法可以剔除牛肉和羊肉，但允许食用鸡肉。另一种可能会剔除羊肉和家禽，但允许食用牛肉。</p>
+<p>遵循剔除过敏食物的饮食法并不容易，因为许多食物具有不明显或非预期的成分。例如，许多黑麦面包含有小麦粉。不建议到餐馆就餐，因为病人和医生需要知道每餐进食的成分。</p>
+<p>如果症状在1周后没有缓解，医生可能会推荐不同的剔除过敏食物的饮食法。</p>
+<p>如果没有症状出现，每次增加一种食物。给予每种添加的食物超过24小时或直至症状出现，这样能确定过敏原。如果患者对食物有非常严重的过敏反应，医生可能会让患者在诊室进食少量食物。医生随后观察患者对食物的反应。</p>
+<p>您知道吗……</p>
+<ul>
+<li>严重食物过敏的病人应随身携带抗组胺药和肾上腺素注射器，以防严重反应发生。</li>
+</ul>
+<h5 id="h25-h103">食物过敏的治疗</h5>
+<ul>
+<li>
+<p>使用抗组胺药，有时使用肾上腺素治疗过敏反应</p>
+</li>
+<li>
+<p>剔除过敏食物的饮食法</p>
+</li>
+<li>
+<p>有时使用药物阻断过敏反应</p>
+</li>
+<li>
+<p>有时使用过敏原免疫治疗（脱敏）</p>
+</li>
+</ul>
+<p>严重食物过敏者常要随身携带抗组胺药，一旦出现过敏立即服用。抗组胺药可用于减轻荨麻疹和肿胀。同时患者应随身携带自行注射的肾上腺素，在严重反应时应用。口服色甘酸钠（处方药）也有助于缓解症状。</p>
+<p>食物过敏的病人必须避免进食可导致过敏的食物。</p>
+<h6 id="h25-h104">其他食物过敏药物</h6>
+<p>奥马珠单抗是一种单克隆抗体，旨在阻断IgE（由免疫系统产生的、引起过敏症状的抗体）的活性。奥马珠单抗不用于治疗急性过敏反应，但被用于限制过敏反应，特别是在脱敏治疗期间。该药物通过注射给药。</p>
+<p>其他单克隆抗体，如度普利尤单抗，正在被研究用于治疗花生过敏。</p>
+<p>长期皮质类固醇治疗对嗜酸性粒细胞性肠病患者有帮助。口服布地奈德可以代替泼尼松来帮助集中作用于消化道，并尽量减少全身类固醇暴露。</p>
+<h6 id="h25-h105">过敏原免疫治疗（脱敏）</h6>
+<p>如果无法避免过敏原，脱敏免疫治疗是一种试图教导患者的免疫系统不要对过敏原产生反应的过程。给予患者逐渐加量的过敏原。首剂剂量很小，甚至过敏者也不会因此产生反应。不过，小剂量是为了让人的免疫系统习惯过敏原。随后会逐渐增加剂量。每次增加的剂量都很小，小到免疫系统仍然不会有反应。持续增加剂量，直到患者对曾经引起症状的过敏原数量不再出现反应。</p>
+<p>食物过敏的免疫治疗通常为口服药物。它最广泛用于治疗 4 至 17 岁人群的花生过敏，但也可能扩展到其他常见过敏原。</p>
+<p>花生过敏患者可口服花生过敏原粉末。第一天，在医疗机构服用 5
+剂逐渐增加的剂量。医生必须观察第一天的治疗情况，因为过早接触高剂量过敏原可能会引发危险的过敏反应。之后，患者每天服用一剂。每2周增加一次剂量，直到达到维持剂量。这个过程通常需要大约5个月。每次增加剂量时，必须在医疗机构中服用第一剂。最终，患者需要无限期服用维持剂量。</p>
+<p>患者必须继续每天服用花生过敏原粉末，保持脱敏状态。此外，他们仍需严格保持无花生饮食，不过，脱敏可降低意外摄入花生而发生严重过敏反应（包括速发严重过敏反应）的风险。</p>
+<h5 id="h25-h106">食物过敏的预防</h5>
+<p>多年来，医生建议不要喂养婴幼儿通常引发过敏反应的食物（如花生），以防止食物过敏（参见婴儿中开始引入固体食物）。然而，有证据表明，定期喂养婴儿含有花生的食物可能有助于防止他们发生花生过敏。需要更多采用这种方法的研究。</p>
+<p>家长应该与他们的儿科医生谈谈防止孩子过敏的最佳方法。</p>
+<h4 id="h25-h107">肥大细胞增多症</h4>
+<h5 id="h25-h108">（肥大细胞病）</h5>
+<p>小知识</p>
+<p>肥大细胞增多症是肥大细胞在皮肤和机体其他器官异常堆积的一种罕见病。</p>
+<ul>
+<li>
+<p>病人可能有皮肤瘙痒、肿块、潮红、消化系统不适，有时还会出现骨痛或超敏和类超敏反应。</p>
+</li>
+<li>
+<p>症状提示诊断，皮肤和/或骨髓活检可以确诊。</p>
+</li>
+<li>
+<p>如果肥大细胞增多症仅影响皮肤，不经治疗即可缓解，但是如果影响机体其他器官，不能治愈。</p>
+</li>
+<li>
+<p>抗组胺药可以缓解瘙痒，H2受体阻滞剂可以缓解消化系统不适。</p>
+</li>
+<li>
+<p>肥大细胞增多症患者应始终携带自注射肾上腺素，以迅速紧急治疗超敏或类超敏反应。</p>
+</li>
+</ul>
+<p>（另见过敏反应概述。）</p>
+<p>经过几年时间肥大细胞数目增加并在组织中堆积发生肥大细胞增多症。肥大细胞是免疫系统的组成部分并且正常情况下存在于许多身体组织中，尤其是皮肤、肺和肠壁。肥大细胞产生组胺（一种参与炎症和过敏反应并参与胃酸产生的物质）。因为肥大细胞数目增加，组胺水平增加。组胺可引起许多症状，包括消化道问题。</p>
+<p>肥大细胞增多症罕见。它与典型过敏反应的区别在于它是慢性的，而非发作性的。</p>
+<p>一些人具有引起肥大细胞增多症的遗传突变。有时不清楚其他人中什么引起该疾病。</p>
+<h5 id="h25-h109">肥大细胞增多症的类型</h5>
+<p>肥大细胞增多症主要有两种类型：</p>
+<ul>
+<li>
+<p>皮肤肥大细胞增多症（主要累及皮肤）</p>
+</li>
+<li>
+<p>系统性肥大细胞增多症（累及皮肤以外的器官）</p>
+</li>
+</ul>
+<p><strong>皮肤肥大细胞增多症</strong>
+通常发生在儿童中。偶尔，在6个月龄前，肥大细胞聚集仅在皮肤形成孤立的团块（肥大细胞瘤）。更常见的表现是，肥大细胞在皮肤多个区域聚集，形成小的红棕色斑点或肿块（被称为色素性荨麻疹）。儿童色素性荨麻疹很少发展成系统性肥大细胞增多症，但成人多见。</p>
+<p><strong>系统性肥大细胞增多症</strong>
+通常发生在成人中。通常，肥大细胞在骨髓（血细胞在骨髓中生成）中积聚。通常情况下，它们也在皮肤、胃、肠、肝、脾和淋巴结中积聚。器官功能可能会保持正常。但是如果很多肥大细胞在骨髓聚集，生成血细胞太少，则可能发生严重的血液病，如白血病。如果过多肥大细胞在器官内堆积，器官功能异常。其导致的问题可能是致命的。</p>
+<p>色素性荨麻疹的图片</p>
+<p>色素性荨麻疹（婴儿）</p>
+<p>这张照片显示一名肥大细胞增多症婴儿的身体上布满了红褐色小肿块。</p>
+<p>这张照片显示一名肥大细胞增多症婴儿的身体上布满了红褐色小肿块。</p>
+<p>© Springer Science+Business Media</p>
+<p>色素性荨麻疹（儿童）</p>
+<p>这张照片显示一名患肥大细胞增多症的学龄儿童背部的红褐色斑点。</p>
+<p>这张照片显示一名患肥大细胞增多症的学龄儿童背部的红褐色斑点。</p>
+<p>© Springer Science+Business Media</p>
+<p>色素性荨麻疹（腿部）</p>
+<p>这些黄褐色至红褐色的斑点和肿块在患者抓挠时产生荨麻疹，表明系统性肥大细胞增多症。</p>
+<p>这些黄褐色至红褐色的斑点和肿块在患者抓挠时产生荨麻疹，表明系统性肥大细胞增多症。</p>
+<p>© Springer Science+Business Media</p>
+<p>色素性荨麻疹（胸部）</p>
+<p>色素性荨麻疹可能表现为皮肤上的红色肿块。</p>
+<p>色素性荨麻疹可能表现为皮肤上的红色肿块。</p>
+<p>© Springer Science+Business Media</p>
+<p>色素性荨麻疹</p>
+<p>在肥大细胞增多症中，皮肤上可能会形成小的红褐色斑点或肿块（称为色素性荨麻疹）。</p>
+<p>在肥大细胞增多症中，皮肤上可能会形成小的红褐色斑点或肿块（称为色素性荨麻疹）。</p>
+<p>经出版商允许。摘自Joe E, Soter N.当代皮肤病诊断和治疗，由I Freedberg、IM Freedberg和MR
+Sanchez编辑。费城，《当代医学》，2001年。</p>
+<p>色素性荨麻疹（婴儿）</p>
+<p>这张照片显示一名肥大细胞增多症婴儿的身体上布满了红褐色小肿块。</p>
+<p>这张照片显示一名肥大细胞增多症婴儿的身体上布满了红褐色小肿块。</p>
+<p>© Springer Science+Business Media</p>
+<p>色素性荨麻疹（儿童）</p>
+<p>这张照片显示一名患肥大细胞增多症的学龄儿童背部的红褐色斑点。</p>
+<p>这张照片显示一名患肥大细胞增多症的学龄儿童背部的红褐色斑点。</p>
+<p>© Springer Science+Business Media</p>
+<p>色素性荨麻疹（腿部）</p>
+<p>这些黄褐色至红褐色的斑点和肿块在患者抓挠时产生荨麻疹，表明系统性肥大细胞增多症。</p>
+<p>这些黄褐色至红褐色的斑点和肿块在患者抓挠时产生荨麻疹，表明系统性肥大细胞增多症。</p>
+<p>© Springer Science+Business Media</p>
+<p>色素性荨麻疹（胸部）</p>
+<p>色素性荨麻疹可能表现为皮肤上的红色肿块。</p>
+<p>色素性荨麻疹可能表现为皮肤上的红色肿块。</p>
+<p>© Springer Science+Business Media</p>
+<p>色素性荨麻疹</p>
+<p>在肥大细胞增多症中，皮肤上可能会形成小的红褐色斑点或肿块（称为色素性荨麻疹）。</p>
+<p>在肥大细胞增多症中，皮肤上可能会形成小的红褐色斑点或肿块（称为色素性荨麻疹）。</p>
+<p>经出版商允许。摘自Joe E, Soter N.当代皮肤病诊断和治疗，由I Freedberg、IM Freedberg和MR
+Sanchez编辑。费城，《当代医学》，2001年。</p>
+<p>当肥大细胞过度活跃并释放其内容物（包括组胺和其他引起炎症和过敏症状的物质）时，即发生<strong>肥大细胞活化综合征</strong>
+（MCAS）。因此，与肥大细胞增多症不同，MCAS不是由皮肤和其他组织中肥大细胞积聚过多引起的。然而，症状可能与系统性肥大细胞增多症类似。可能包括心率加快、晕厥、荨麻疹、潮红、恶心、呕吐和脑雾。症状可能频繁出现，也可能突然出现。MCAS的诊断应基于特征性症状、实验室检查结果以及MCAS治疗是否减轻症状。患者通常使用抗组胺药、白三烯抑制剂和肥大细胞稳定剂进行治疗。尚不清楚肥大细胞活化综合征是否会进展为肥大细胞增多症。</p>
+<h5 id="h25-h110">肥大细胞增多症的症状</h5>
+<p>孤立的肥大细胞瘤不会引起症状。</p>
+<p>皮疹和肿块可能会痒，特别是摩擦或搔抓时。瘙痒加重的原因有以下：</p>
+<ul>
+<li>
+<p>温度变化</p>
+</li>
+<li>
+<p>与衣服或其他材料接触</p>
+</li>
+<li>
+<p>使用某些药物，包括非甾体抗炎药 (NSAID)</p>
+</li>
+<li>
+<p>食用热饮、辛辣食物、饮酒</p>
+</li>
+<li>
+<p>锻炼</p>
+</li>
+</ul>
+<p>皮疹受摩擦或搔抓可能会形成荨麻疹及皮肤变红。</p>
+<p>潮红常见。</p>
+<p>过多组胺生成刺激胃酸过度分泌，可能会导致消化性溃疡。溃疡可以引起胃痛。可能有恶心、呕吐及慢性腹泻。肥大细胞可在肝脏和脾脏内积聚，引起肝脾功能障碍。由此，液体可能积聚在腹部，导致腹部增大。</p>
+<p>如果骨髓受累，可引起骨痛和贫血。</p>
+<p>肥大细胞增多症患者可能会变得易怒、抑郁或者情绪激动。</p>
+<p>可以出现全身性反应，包括类超敏反应。系统性肥大细胞增多症，全身性反应往往很严重。它们包括超敏反应和类超敏反应，这些反应引起昏厥和威胁生命的血压降低（休克）。类超敏反应类似速发严重过敏反应，但是没有激发的过敏原。</p>
+<p>系统性肥大细胞增多症可以影响骨髓，且系统性肥大细胞增多症成人可能发生恶性肿瘤，特别是髓系白血病。这些病人生存期缩短。</p>
+<h5 id="h25-h111">肥大细胞增多症的诊断</h5>
+<ul>
+<li>
+<p>骨髓活检</p>
+</li>
+<li>
+<p>有时做血液检查</p>
+</li>
+</ul>
+<p>医生根据症状怀疑肥大细胞增多症，特别是皮疹在被搔抓后形成荨麻疹并变红。</p>
+<p>骨髓活检可以确诊肥大细胞增多症。通常，医生会取一份骨髓样本，在显微镜下检查是否存在肥大细胞，如果存在，确定肥大细胞的数量及外观。有时，会通过皮肤活检来检查是否存在肥大细胞，不过，仍需进行骨髓活检来诊断系统性肥大细胞增多症。</p>
+<p>医生根据骨髓活检的结果，使用特定的标准来诊断肥大细胞增多症，包括对许多肥大细胞增多症患者存在的特定突变进行基因检测和血液检测。</p>
+<p>如果诊断仍不明确，医生可做以下检查：</p>
+<ul>
+<li>
+<p>血液和尿液检测以测定与肥大细胞有关的物质的水平：水平偏高支持系统性肥大细胞增多症的诊断，但不能确诊。</p>
+</li>
+<li>
+<p>骨扫描</p>
+</li>
+<li>
+<p>活检（使用内镜）来确定消化道肥大细胞数量是否异常高</p>
+</li>
+</ul>
+<h5 id="h25-h112">肥大细胞增多症的治疗</h5>
+<ul>
+<li>
+<p>缓解症状的药物</p>
+</li>
+<li>
+<p>对于侵袭性系统性肥大细胞增多症，使用其他药物（如干扰素和泼尼松），或手术（例如脾切除术）</p>
+</li>
+</ul>
+<p>孤立的<strong>肥大细胞瘤</strong> 可自行消失。</p>
+<p><strong>皮肤肥大细胞增多症</strong>
+引起的瘙痒可以用抗组胺药治疗。儿童不需要其他治疗。如果成年人有瘙痒和皮疹，可以采用补骨脂素（一种使皮肤对紫外光更敏感的药物）加紫外光照射，或在皮肤上涂抹皮质类固醇霜。</p>
+<p><strong>系统性肥大细胞增多症</strong> 不能治愈，但可以使用H1和H2组胺受体阻滞剂控制症状。（这两种阻滞剂均为抗组胺药，但“抗组胺药”这一术语通常仅指H1阻滞剂。）
+H1阻滞剂可缓解瘙痒。H2阻滞剂可减少胃酸分泌，从而缓解消化性溃疡引起的症状，帮助溃疡愈合。色甘酸钠是一种口服肥大细胞稳定剂，可缓解消化问题和骨痛。酮替芬是一种口服H1阻滞剂和肥大细胞稳定剂，可能有效。阿司匹林可以缓解潮红，但可能使其他症状加重。因为有导致
+Reye 综合征风险，所以不给予儿童阿司匹林。</p>
+<p>如果系统性肥大细胞增多症具有侵袭性，可使用化疗药物 midostaurin 或 avapritinib。干扰素-
+α每周皮下注射一次，可能会减少本病对骨髓的影响。可以应用皮质类固醇（诸如泼尼松）口服，但仅能短期应用。如果口服超过3～4周，可以导致很多副作用，有时很严重。</p>
+<p>如果很多肥大细胞在脾脏聚集，可以将脾脏切除。</p>
+<p>如果出现白血病，使用化疗药（如 daunomycin、依托泊苷和巯嘌呤）会有帮助。</p>
+<p>为了超敏反应或类超敏反应的紧急处理，有系统性肥大细胞增多症的病人应随身携带自注射肾上腺素。</p>
+<h4 id="h25-h113">物理过敏</h4>
+<p>物理性过敏是物理刺激引起的过敏反应。</p>
+<p>（另见过敏反应概述。）</p>
+<p>物理性过敏与其他过敏的区别在于触发因素是物理刺激。物理刺激包括以下：</p>
+<ul>
+<li>
+<p>感冒</p>
+</li>
+<li>
+<p>日射</p>
+</li>
+<li>
+<p>热或其他导致出汗的刺激（如情绪刺激或运动）</p>
+</li>
+<li>
+<p>震动</p>
+</li>
+<li>
+<p>轻微损伤（诸如搔抓所引起）</p>
+</li>
+<li>
+<p>物理压力</p>
+</li>
+</ul>
+<p>对某些病人来说，仅在物理刺激时出现症状。对于某些有其他过敏的病人来说，物理刺激可以导致症状加重。</p>
+<h5 id="h25-h114">身体过敏的原因</h5>
+<p>导致身体过敏反应的原因尚不清楚。一种理论认为物理刺激改变了皮肤的蛋白质。继而免疫系统误认为这种蛋白质是外来物质而对其进行攻击。其中一例是对日光敏感（光过敏）。阳光中的紫外线使皮肤蛋白质改变，机体将其识别为异物而攻击。有时使用药物（如抗生素）、化妆品（如霜剂、洗剂和油）或其他物质而导致光过敏。</p>
+<h5 id="h25-h115">身体过敏的症状</h5>
+<p>最常见的症状有瘙痒、皮疹、荨麻疹和皮下组织肿胀（血管性水肿）。症状往往在暴露于物理刺激后几分钟出现。</p>
+<p>当热过敏者暴露于热或其他导致出汗的活动时，可能会出现小而密的荨麻疹，有瘙痒感，周围为红色的环状围绕——这种情况被称为胆碱能荨麻疹。</p>
+<p>当冷过敏者暴露于寒冷环境，会出现荨麻疹、哮喘、流鼻涕、鼻塞或血管性水肿。罕见情况下，会出现重度、广泛的速发严重过敏反应。</p>
+<h5 id="h25-h116">身体过敏的诊断</h5>
+<ul>
+<li>医师的评估</li>
+</ul>
+<p>身体过敏的诊断是基于症状和发生症状的情况。</p>
+<p>为了诊断冷过敏，医生将一个冰管置于皮肤上4分钟，移除冰管，然后观察荨麻疹的出现。</p>
+<p>医生常常建议病人一段时间内不要应用化妆品、皮肤霜剂、洗剂和油剂来判断这些物质是否会加重过敏。</p>
+<h5 id="h25-h117">物理过敏的治疗</h5>
+<ul>
+<li>
+<p>避免触发因素</p>
+</li>
+<li>
+<p>抗组织胺药</p>
+</li>
+</ul>
+<p>身体过敏的最佳治疗是避免导致物理性过敏的刺激。例如，光过敏病人应使用防晒霜和尽量避免日照。</p>
+<p>抗组胺药常可缓解瘙痒。对于寒冷引起的荨麻疹，最有效的治疗是赛庚啶，并且对于热或情绪性应激引起的荨麻疹，最有效的治疗是安泰乐。</p>
+<h4 id="h25-h118">药物过敏</h4>
+<p>人们有时会把多种药物不良反应误认为是过敏。例如有人在服用阿司匹林后出现胃部不适（一种常见不良反应），通常会说自己对阿司匹林“过敏”。然而，这并不是真正的过敏反应。</p>
+<p>真正的过敏反应涉及药物激活人体的免疫系统（请参见过敏反应概述）。服用阿司匹林导致胃部不适是由于阿司匹林干扰了胃部对胃酸的天然防御屏障。</p>
+<p>药物（包括治疗性药物）过敏（常为超敏）反应相对少见。与其他药物不良反应相比，过敏反应的发生率和严重程度通常与用药剂量无关。若某人对某种药物过敏，即使用很小剂量也可引发过敏反应（参见过敏反应概述）。过敏反应严重程度可从轻微的略感不适到极为严重的损害、甚至会威胁生命。比如</p>
+<ul>
+<li>
+<p>皮疹和瘙痒</p>
+</li>
+<li>
+<p>发热</p>
+</li>
+<li>
+<p>气道收缩和喘息</p>
+</li>
+<li>
+<p>损害呼吸的组织肿胀（例如喉头[喉]和声带之间的可闭合阻止空气流入肺的开口[声门]），</p>
+</li>
+<li>
+<p>血压下降，有时降至危险的低水平。</p>
+</li>
+</ul>
+<p>其他类型的药物过敏反应比超敏反应更为少见。它们通常需要数天或数周才会出现，并且往往持续时间更长。这些反应涉及不同类型的抗体，这些抗体与药物反应并攻击身体的不同部位。例如，它们可能影响红细胞并导致贫血，或引起可能影响皮肤、关节或肾脏的炎症。</p>
+<p>由于药物过敏反应会在人们对某种药物有过一次或多次安全接触史（无论是外用、口服或注射给药）后发生，因此无法预测。轻微过敏反应可使用抗组胺药物治疗。严重或威胁生命的过敏反应则需要注射肾上腺素
+(Epinephrine) 或皮质激素（Corticosteroid），如氢化可的松(Hydrocortisone)。</p>
+<p>医生开具处方前，通常会询问患者是否有药物过敏史。那些已发生过严重过敏反应的人应该佩戴记有药物过敏史的医学警示项链或腕带。这些信息（例如青霉素过敏）可在紧急情况下提醒医生及相关医务人员注意。</p>
+<h5 id="h25-h119">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国国家毒物中心：获取各种毒物的相关信息、紧急求助热线 (1-800-222-1222) 和避免中毒的提示。</p>
+</li>
+<li>
+<p>FDA 不良事件报告系统 (FAERS)：访问 FDA 不良事件报告系统 (FAERS) 的相关问答。</p>
+</li>
+</ol>
+<h4 id="h25-h120">季节性过敏反应</h4>
+<h5 id="h25-h121">（花粉热；过敏性鼻炎）</h5>
+<p>小知识</p>
+<p>季节性过敏史接触气体传播的物质（诸如花粉）导致，仅在每年的特定季节出现。</p>
+<ul>
+<li>
+<p>季节性过敏导致皮肤瘙痒、流涕、打喷嚏，有时眼痒或流泪或有血丝。</p>
+</li>
+<li>
+<p>当常见症状（例如流体、鼻痒和眼痒）在特定季节期间出现时,医生可以通常诊断这些过敏反应。</p>
+</li>
+<li>
+<p>抗组胺药、解充血药和皮质类固醇鼻喷剂有助于缓解症状。</p>
+</li>
+</ul>
+<p>（另见过敏反应概述。）</p>
+<p>季节性过敏（常被称为花粉症）常见。通常在每年的特定时间出现，特别是春季、夏季和秋季，时间取决于病人对何种物质过敏。症状主要累及鼻粘膜（导致过敏性鼻炎）或者眼睑内衬和覆盖眼白的膜（结膜），导致过敏性结膜炎。</p>
+<p>花粉症这个名字有一定程度误导，因为症状并不仅限于传统上收集枯草的夏季，并且从无发热。花粉症通常是对花粉或草的过敏反应。不同季节导致枯草热的花粉不同：</p>
+<ul>
+<li>
+<p><strong>春季：</strong> 通常是树（诸如橡树、榆树、桤木、桦树、山毛榉、杨树、灰和橄榄）</p>
+</li>
+<li>
+<p><strong>夏季：</strong> 草（如百慕大草、梯牧草、黄花茅、野茅和约翰逊草）和杂草（如俄罗斯蓟和英国车前草）</p>
+</li>
+<li>
+<p><strong>秋季：</strong> 豚草</p>
+</li>
+</ul>
+<p>而且，不同地区花粉季节差异很大。美国西部，山雪松（一种杜松）是十二月到三月主要花粉来源。在美国干旱的东南部，草授粉时间长，秋季杂草（诸如蒿和俄罗斯蓟）的花粉可以导致花粉症。病人可能对一种或多种花粉过敏，因此他们的花粉过敏季节可以从早春到晚秋。季节性过敏还可以是真菌孢子导致，它可以在气体中传播很长时间，跨越春季、夏季和秋季。</p>
+<p>当气源物质（例如花粉）直接接触眼时，过敏性结膜炎可以产生。</p>
+<h5 id="h25-h122">季节性过敏的症状</h5>
+<p>季节性过敏可以造成鼻、上颚、咽喉后部和眼搔痒。痒可以突然逐渐出现，也可以突然出现。鼻流涕，产生透明水样排泄物，并且鼻可以变得堵塞。儿童鼻塞可以导致耳部感染。鼻粘膜可以水肿，呈紫红色。</p>
+<p>鼻窦也可发生堵塞，可以导致头痛，以及偶发鼻窦感染（鼻窦炎）。打喷嚏常见。</p>
+<p>眼睛可以流泪和痒。眼白可能会变红，眼睑可以红肿。戴角膜接触镜可以进一步刺激眼睛。</p>
+<p>其他症状包括咳嗽和喘息（特别是在患有哮喘的人中），有时易激惹及睡眠困难。</p>
+<p>症状严重性和季节相关。</p>
+<p>许多患有过敏性鼻炎的人还患有哮喘（其导致哮鸣），可能由促成过敏性鼻炎和结膜炎的相同过敏触发物（过敏原）引起。</p>
+<h5 id="h25-h123">季节性过敏的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>有时进行皮肤试验或过敏原特异性免疫球蛋白试验</p>
+</li>
+</ul>
+<p>季节性过敏的诊断是基于症状及其发生的环境，即是否仅发生于特定季节。这些信息有助于医生明确过敏原。</p>
+<p>可以检查鼻分泌物是否含有嗜酸性粒细胞（过敏反应时大量生产的一类白细胞）。</p>
+<h5 id="h25-h124">过敏原测试</h5>
+<p>皮肤点刺试验可帮助确认诊断并识别过敏原。在这些试验中，将每种提取物各取一滴置于病人皮肤上，然后用针刺入皮肤。然后医生观察是否存在风疹块和红晕反应（由红色区域包围的苍白，轻度隆起的肿胀）</p>
+<p>如果皮肤试验结果不清楚，则进行过敏原特异性免疫球蛋白（IgE）检测。在该检测中，抽取并检测血液样本。</p>
+<h5 id="h25-h125">季节性过敏的治疗</h5>
+<ul>
+<li>
+<p>皮质类固醇鼻腔喷雾剂</p>
+</li>
+<li>
+<p>抗组织胺药</p>
+</li>
+<li>
+<p>减轻充血剂</p>
+</li>
+<li>
+<p>眼药水</p>
+</li>
+<li>
+<p>过敏原免疫治疗</p>
+</li>
+</ul>
+<p>在尝试标准治疗后仍受疾病困扰的重度季节性过敏患者，可考虑搬去没有过敏原的地区。</p>
+<h6 id="h25-h126">鼻部症状</h6>
+<p><strong>皮质类固醇喷鼻剂</strong> 通常非常有效，常首先应用。大部分喷鼻剂的副作用较小，尽管会引起鼻出血和鼻疼痛。</p>
+<p>口服或作为喷鼻剂的<strong>抗组胺药物，</strong> 可用来代替皮质类固醇喷鼻剂，或作为其辅助药物。抗组胺药经常随解充血药（例如伪麻黄碱）一起口服使用。</p>
+<p>许多<strong>抗组胺药-解充血药组合</strong>
+是作为单个片剂可获得的非处方药。然而，高血压病人不能使用解充血药，除非医生推荐且监测下应用。另外，使用单胺氧化酶抑制剂（一种抗忧郁药）的人不能使用联合抗组胺药和减充血药的产品。这些复方药物不得用于幼儿。</p>
+<p>抗组胺药可能有副作用，特别是抗胆碱能作用。抗组胺药可能有其他副作用，如抗胆碱效应，包括嗜睡、口干、视物模糊、便秘、排尿困难、意识模糊和头重脚轻感。</p>
+<p><strong>解充血药</strong> 也是作为滴鼻剂或喷雾剂可获得的非处方药。非处方的抗充血滴鼻剂或喷剂应用不应超过数天，因为如果应用一周以上可能会导致鼻充血加重或病程延长。</p>
+<p>喷鼻剂比口服药物的副作用更少、严重程度更低。</p>
+<p><strong>其他药物</strong>
+有时是有用的。色甘酸钠鼻喷剂是处方药，它可以缓解流涕症状。为了有效，它必须定期使用。氮卓斯汀（一种抗组胺药和一种肥大细胞稳定剂）和异丙托铵均可通过处方作为鼻喷雾剂使用，可能有效。但是这些药物都有与口服抗组胺药类似的抗胆碱作用，特别是嗜睡。</p>
+<p>处方药孟鲁司特是一种白三烯抑制剂，可减少炎症并且帮助缓解流涕。最好仅在其他药物无效时才使用。可能的副作用包括意识模糊、焦虑、抑郁和肌肉运动异常。</p>
+<p><strong>定期用温水和盐（生理盐水）溶液冲洗鼻窦</strong> 有助于排除黏液和湿化鼻粘膜。这种技术被称为鼻窦灌洗。</p>
+<p>如果这些治疗无效，可以短期口服或注射皮质类固醇（通常不超过10天）。如果长时间口服或注射皮质类固醇，会导致严重副作用。</p>
+<h6 id="h25-h127">眼症狀</h6>
+<p>应用人工泪液清洗眼睛有助于减轻刺激症状。尽量避免可能导致过敏反应的物质。在过敏性结膜炎发作时应避免佩戴隐形眼镜。</p>
+<p>含有抗组胺药和导致血管收缩药物（血管收缩剂）的眼药水通常有效。这些眼水为非处方药。然而，这些药物与处方眼药水相比效果较差，副作用多。</p>
+<p>含色甘酸钠的眼水是处方药，它可以预防而非治疗过敏性结膜炎。预期可能要接触抗原之前可以应用色甘酸钠眼水。</p>
+<p>如果症状很严重，可以应用含皮质类固醇的眼水，它也是处方药。在皮质类固醇滴眼剂治疗期间，眼科医生应定期检查眼睛是否有眼压升高和感染的情况。</p>
+<p>口服抗组胺药（例如非索非那定）也可能有效，尤其是当身体的其他部位（如耳、鼻或喉）也受到过敏影响时。</p>
+<h6 id="h25-h128">过敏原免疫治疗（脱敏）</h6>
+<p>如果其他治疗无效，过敏原免疫治疗部分病人有效。</p>
+<p>脱敏是一种试图教导患者的免疫系统不要对过敏原产生反应的过程。给予患者逐渐加量的过敏原。首剂剂量很小，甚至过敏者也不会因此产生反应。不过，小剂量是为了让人的免疫系统习惯过敏原。随后会逐渐增加剂量。每次增加的剂量都很小，小到免疫系统仍然不会有反应。持续增加剂量，直到患者对曾经引起症状的过敏原数量不再出现反应。</p>
+<p>在以下情况下需要对季节性过敏进行免疫治疗：</p>
+<ul>
+<li>
+<p>症状严重</p>
+</li>
+<li>
+<p>无法避免接触过敏源</p>
+</li>
+<li>
+<p>通常用于治疗过敏性鼻炎或结膜炎的药物不能控制症状</p>
+</li>
+</ul>
+<p>季节性过敏的免疫治疗涉及逐渐增加舌头下（舌下）或皮肤注射（过敏针剂）的过敏原剂量。因为即使是小剂量，有时也会引起严重的过敏反应，每次治疗后病人需要在诊室留观至少30分钟。如果接受舌下免疫疗法的人在第一次给药后没有产生反应，患者可在家中自行使用后续剂量。</p>
+<p>枯草热的过敏原免疫治疗需要在花粉季节后开始，为下一个季节做准备。在过敏季节因为花粉过敏原已经激活了免疫系统，如果此时应用免疫治疗更容易出现副作用。免疫治疗常年应用更为有效。</p>
+<p>使用过敏原免疫治疗的过敏性鼻炎患者应携带预充式自行注射的肾上腺素注射器，以防在诊室免疫治疗生效前发生速发严重过敏反应。</p>
+<h4 id="h25-h129">常年过敏</h4>
+<h5 id="h25-h130">（常年性过敏）</h5>
+<p>小知识</p>
+<p>常年过敏是室内接触常年存在的气体传播物质（诸如屋尘）导致的。</p>
+<ul>
+<li>
+<p>鼻充血、痒，有时流涕，口腔和咽部痒。</p>
+</li>
+<li>
+<p>症状和过敏激发因素常可提示诊断。</p>
+</li>
+<li>
+<p>最佳方法是避免接触过敏源，但使用抗组胺药等可以缓解症状。</p>
+</li>
+</ul>
+<p>（另见过敏反应概述。）</p>
+<p>常年过敏可以发生于一年任何时间，无关于季节，或者终年持续发作。常年过敏常常是对屋尘的反应。屋尘可能含有霉菌和真菌孢子、织物纤维、动物皮屑、尘螨粪便和昆虫绒毛等。蟑螂体内或体表的物质常可引起过敏症状。这些物质可以在室内长期存在，但有可能冬季症状更严重，因为冬季更多时间是在室内。（触发过敏反应的物质称为过敏原。）</p>
+<p>通常，常年过敏导致鼻部症状（过敏性鼻炎），但不引起眼部症状（过敏性结膜炎）。但是，如果不慎将过敏原揉入眼睛，可能会导致过敏性结膜炎。隐形眼镜的清洁液有时也会引起过敏反应。</p>
+<p>常年性鼻炎经常由过敏反应之外的某些事物引起，例如阿司匹林或另一种非甾体类抗炎药 (NSAID) 或另一个形式的鼻炎。</p>
+<p>您知道吗……</p>
+<ul>
+<li>蟑螂和尘螨常被视为导致过敏的元凶。</li>
+</ul>
+<h5 id="h25-h131">常年过敏的症状</h5>
+<p>常年过敏最明显的症状是慢性鼻塞。鼻流涕，产生透明水样排泄物。还有流清水涕，鼻、上颚、眼后部痒。痒可以突然逐渐出现，也可以突然出现。打喷嚏常见。</p>
+<p>连接中耳和鼻后部的咽鼓管可以变得肿胀。导致听力受损，特别是儿童。儿童还可能出现慢性耳部感染。部分病人反复鼻窦感染（慢性鼻窦炎）和鼻内增生（鼻息肉）。</p>
+<p>眼睛受累，会流泪和痒。眼白可能会变红，眼睑可以红肿。眼睛下方的皮肤可能会变暗（过敏性黑眼圈）。</p>
+<p>许多患有常年过敏的人还患有哮喘，可能由促成过敏性鼻炎和过敏性结膜炎的相同过敏触发物（过敏原）引起。</p>
+<h5 id="h25-h132">常年过敏症的诊断</h5>
+<ul>
+<li>医师的评估</li>
+</ul>
+<p>常年过敏诊断基于症状加导致发作的环境——即对特定活动（如养宠物猫）的反应。通常仅根据此信息即可做出诊断。</p>
+<h5 id="h25-h133">过敏原测试</h5>
+<p>仅当人们对治疗无反应时才需要进行测试。</p>
+<p>在这种情况下，皮肤点刺试验可以帮助确诊并确定症状的触发因素（如尘螨或蟑螂）。在这些试验中，将每种提取物各取一滴置于病人皮肤上，然后用针刺入皮肤。然后医生观察是否有风疹块和红晕反应（由红色区域包围的苍白，轻度隆起的肿胀）。</p>
+<p>如果皮肤试验结果不清楚或无法进行皮肤试验，则进行过敏原特异性免疫球蛋白（IgE）检测。在该检测中，抽取并检测血液样本。</p>
+<h5 id="h25-h134">常年过敏症的治疗</h5>
+<ul>
+<li>
+<p>皮质类固醇鼻腔喷雾剂</p>
+</li>
+<li>
+<p>抗组织胺药</p>
+</li>
+<li>
+<p>减轻充血剂</p>
+</li>
+<li>
+<p>眼药水</p>
+</li>
+<li>
+<p>有时进行过敏原免疫治疗</p>
+</li>
+<li>
+<p>对于鼻息肉，有时手术</p>
+</li>
+</ul>
+<p>避免过敏原是防治过敏的最佳方法。</p>
+<p>常年过敏的药物治疗与季节性过敏类似。它包括皮质类固醇鼻喷雾剂、抗组胺药和解充血药。</p>
+<p><strong>皮质类固醇喷鼻剂</strong> 通常非常有效，常首先应用。大部分喷鼻剂的副作用较小，尽管会引起鼻出血和鼻疼痛。</p>
+<p>口服或作为喷鼻剂的<strong>抗组胺药物，</strong> 可用来代替皮质类固醇喷鼻剂，或作为其辅助药物。抗组胺药经常随解充血药（例如伪麻黄碱）一起口服使用。</p>
+<p>许多<strong>抗组胺药-解充血药组合</strong>
+是作为单个片剂可获得的非处方药。然而，高血压病人不能使用解充血药，除非医生推荐且监测下应用。另外，服用单胺氧化酶抑制剂（一个类型的抗忧郁药）的人不能服用联合抗组胺药和解充血药的产品。抗组胺-
+减充血药不可用于幼儿。</p>
+<p>抗组胺药可能有副作用，特别是抗胆碱能作用。抗胆碱能作用包括嗜睡、口干、视物模糊、便秘、排尿困难、意识模糊和头昏眼花。</p>
+<p><strong>解充血药</strong> 也是作为滴鼻剂或喷雾剂可获得的非处方药。非处方的抗充血滴鼻剂或喷剂应用不应超过数天，因为如果应用一周以上可能会导致鼻充血加重或病程延长。</p>
+<p>喷鼻剂比口服药物的副作用更少、不那么严重。</p>
+<p><strong>其他药物</strong> 有时是有用的。色甘酸钠（一种肥大细胞稳定剂）鼻喷剂是处方药，它可以缓解流涕症状。为了有效，它必须定期使用。</p>
+<p>氮䓬斯汀（一种抗组胺药和一种肥大细胞稳定剂）和异丙托溴铵（一种抑制乙酰胆碱的药物）均为处方药，可作为鼻喷雾剂使用，可能有效。但是这些药物都有与口服抗组胺药类似的抗胆碱作用，特别是嗜睡。</p>
+<p>处方药孟鲁司特是一种白三烯抑制剂，可减少炎症并且帮助缓解流涕。最好仅在其他药物无效时才使用。可能的副作用包括意识模糊、焦虑、抑郁和肌肉运动异常。</p>
+<p><strong>定期用温水和盐（生理盐水）溶液冲洗鼻窦</strong> 有助于排除黏液和湿化鼻粘膜。这种技术被称为鼻窦灌洗。</p>
+<p>如果持续治疗后症状仍令人烦恼，可以短期口服或注射皮质类固醇（通常不超过 10 天）。如果长时间口服或注射皮质类固醇，‬会导致严重副作用。</p>
+<h6 id="h25-h135">眼症狀</h6>
+<p>应用人工泪液清洗眼睛有助于减轻刺激症状。尽量避免可能导致过敏反应的物质。在结膜炎发作时应避免应用角膜接触镜。</p>
+<p>含有抗组胺药和导致血管收缩药物（血管收缩剂）的眼药水通常有效。这些眼水为非处方药。然而，这些药物与处方眼药水相比效果较差，副作用多。</p>
+<p>含色甘酸钠的眼水是处方药，它可以预防而非治疗过敏性结膜炎。预期可能要接触抗原之前可以应用色甘酸钠眼水。</p>
+<p>如果症状很严重，可以应用含皮质类固醇的眼水，它也是处方药。在皮质类固醇滴眼剂治疗期间，眼科医生应定期检查眼睛是否有眼压升高和感染的情况。</p>
+<p>口服抗组胺药（例如非索非那定）也可能有效，尤其是当身体的其他部位（如耳、鼻或喉）也受到过敏影响时。</p>
+<h6 id="h25-h136">过敏原免疫治疗（脱敏）</h6>
+<p>如果其他治疗无效，过敏原免疫治疗部分病人有效。</p>
+<p>脱敏是一种试图教导患者的免疫系统不要对过敏原产生反应的过程。给予患者逐渐加量的过敏原。首剂剂量很小，甚至过敏者也不会因此产生反应。不过，小剂量是为了让人的免疫系统习惯过敏原。随后会逐渐增加剂量。每次增加的剂量都很小，小到免疫系统仍然不会有反应。持续增加剂量，直到患者对曾经引起症状的过敏原数量不再出现反应。</p>
+<p>免疫治疗需要下列条件：</p>
+<ul>
+<li>
+<p>症状严重</p>
+</li>
+<li>
+<p>无法避免接触过敏源</p>
+</li>
+<li>
+<p>通常用于治疗过敏性鼻炎或过敏性结膜炎的药物不能控制症状</p>
+</li>
+</ul>
+<p>全年过敏的免疫治疗包括逐渐增加舌头下（舌下）过敏原的剂量或向皮肤内注射过敏原。因为脱敏有时会引起严重的过敏反应，每次治疗后病人需要在诊室留观至少30分钟。如果接受舌下免疫疗法的人在第一次给药后没有产生反应，患者可在家中自行使用后续剂量。</p>
+<p>枯草热的过敏原免疫治疗需要在花粉季节后开始，为下一个季节做准备。在过敏季节因为花粉过敏原已经激活了免疫系统，如果此时应用免疫治疗更容易出现副作用。免疫治疗常年应用更为有效。</p>
+<h6 id="h25-h137">手术</h6>
+<p>对于慢性鼻窦炎和鼻息肉患者，有时需要行手术改善鼻窦引流及清除感染灶或切除息肉。在手术之前和之后，定期冲洗鼻窦可能有益。</p>
+<h5 id="h25-h138">常年过敏症的预防</h5>
+<p>如果可能的话，建议避免或去除过敏原，从而防止症状的发生，也免于用药。</p>
+<p>如果病人对屋尘、动物皮屑或其他室内过敏原过敏，一些环境改变可预防或减轻症状：</p>
+<ul>
+<li>
+<p>去除积灰的物品，诸如玩具、杂志和书</p>
+</li>
+<li>
+<p>移除软玩具</p>
+</li>
+<li>
+<p>更换装上软垫的家具和地毯或经常用吸尘器吸尘</p>
+</li>
+<li>
+<p>更换窗帘和使用百叶窗</p>
+</li>
+<li>
+<p>经常用热水清洗床单、枕套和毯子</p>
+</li>
+<li>
+<p>用热气熏蒸房间</p>
+</li>
+<li>
+<p>用细密织物覆盖床垫和枕头，使尘螨和过敏原颗粒不能穿透</p>
+</li>
+<li>
+<p>使用合成纤维枕头</p>
+</li>
+<li>
+<p>经常清扫房屋，包括除尘、吸尘和湿拖</p>
+</li>
+<li>
+<p>应用空调和除湿设备以降低室内湿度，高湿度会增加尘螨孵化</p>
+</li>
+<li>
+<p>安装高效空气过滤器</p>
+</li>
+<li>
+<p>将宠物限制在某些房间内或将不让宠物进屋并经常洗澡</p>
+</li>
+<li>
+<p>消灭蟑螂</p>
+</li>
+</ul>
+<h3 id="h25-h139">免疫缺陷病</h3>
+<h4 id="h25-h140">免疫缺陷病概述</h4>
+<p>小知识</p>
+<p>免疫缺陷病由免疫系统功能异常引起，导致感染反复发生，程度更严重，持续时间更长。</p>
+<ul>
+<li>
+<p>免疫缺陷病常常是应用药物或长期严重疾病（诸如恶性肿瘤）导致，但有时是遗传性的。</p>
+</li>
+<li>
+<p>患者常出现频繁、异常或异常严重或延长的感染，可能发生自身免疫性疾病或癌症。</p>
+</li>
+<li>
+<p>医生常根据症状怀疑免疫缺陷，并进行血液检查来明确其特异疾病。</p>
+</li>
+<li>
+<p>可以给予患者抗微生物药物（例如抗生素）以预防和治疗感染。</p>
+</li>
+<li>
+<p>如果抗体（免疫球蛋白）太少或它们不发挥正常功能，则可以给予免疫球蛋白。</p>
+</li>
+<li>
+<p>对于某些严重的免疫缺陷病，有时会进行干细胞移植。</p>
+</li>
+</ul>
+<p>（另见免疫系统概述。）</p>
+<p>免疫缺陷病影响免疫系统防御机体避免外来或异常细胞（诸如细菌、病毒、真菌和恶性肿瘤细胞）侵袭的能力。结果，不常见的细菌性、病毒性或真菌性感染或淋巴瘤或其他癌症可能出现。</p>
+<p>一些患有免疫缺陷病的人还患有自身免疫性疾病（例如免疫性血小板减少症)。在自身免疫性疾病中，免疫系统攻击身体自身组织。有时，自身免疫性疾病在免疫缺陷引起任何症状前形成。</p>
+<p>免疫缺陷病有两种类型：</p>
+<ul>
+<li>
+<p><strong>原发性：</strong> 这些疾病通常在出生时存在并且是通常具有遗传性的遗传疾病。常在婴儿期或儿童期表现明显。但是，某些原发性免疫缺陷病（如普通变异型免疫缺陷病）直到成年才被发现。有许多种原发性免疫缺陷病。全部均相对罕见。</p>
+</li>
+<li>
+<p><strong>继发性：</strong> 这些疾病通常在晚年出现，并且经常因使用某些药物所致或因另一个疾病所致，例如糖尿病或人类免疫缺陷病毒(HIV)感染。它们比原发性免疫缺陷病更常见。</p>
+</li>
+</ul>
+<p>一些免疫缺陷病可以使寿命缩短。有些可以终生存在而不影响寿命，有些治疗或者不经治疗可以缓解。</p>
+<h5 id="h25-h141">免疫缺陷病病因</h5>
+<h6 id="h25-h142">原发性免疫缺陷</h6>
+<p>原发性免疫缺陷病可以由突变引起，有时在特定基因中发生突变。如果突变的基因在X（性别）染色体上，所产生的疾病称作X连锁的疾病。X-连锁的疾病更常出现于男孩中。约60％的原发性免疫缺陷病患者是男性。</p>
+<p>原发性免疫缺陷病按哪个免疫系统组成部分受累分类：</p>
+<ul>
+<li>
+<p>体液免疫，其涉及B细胞（淋巴细胞），一个产生抗体（免疫球蛋白）的白细胞类型</p>
+</li>
+<li>
+<p>细胞免疫，其涉及T细胞（淋巴细胞），一个帮助确定和摧毁外来或异常细胞的白细胞类型</p>
+</li>
+<li>
+<p>体液免疫和细胞免疫（B细胞和T细胞）</p>
+</li>
+<li>
+<p>吞噬细胞（吞噬和杀伤微生物的细胞）</p>
+</li>
+<li>
+<p>补体蛋白（帮助免疫细胞杀死细菌并识别外源细胞以便破坏的蛋白质）</p>
+</li>
+</ul>
+<p>受累的免疫系统组分可能会缺失、数量减少或功能异常。</p>
+<p>伴随B细胞的问题是最常见的原发性免疫缺陷病，比例超过半数。</p>
+<p>一些原发性免疫缺陷病</p>
+<p>一些原发性免疫缺陷病</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>一些原发性免疫缺陷病受累的免疫系统组成部分</th>
+<th>疾病</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>普通变异型免疫缺陷病特异抗体缺乏（选择性免疫球蛋白缺乏），诸如IgA缺乏症婴儿暂时性低免疫球蛋白血症X连锁无丙种球蛋白血症</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>细胞免疫：</strong> T细胞（淋巴细胞）缺陷</td>
+<td>慢性黏膜皮肤念珠菌病DiGeorge综合征X连锁淋巴组织增生综合征</td>
+</tr>
+<tr>
+<td><strong>联合体液免疫和细胞免疫：</strong> B细胞和T细胞缺陷</td>
+<td>共济失调-毛细血管扩张高免疫球蛋白血症E综合征重症联合免疫缺陷病Wiskott-Aldrich综合征</td>
+</tr>
+<tr>
+<td><strong>吞噬细胞：</strong> 这些细胞的运动性或杀伤活性的问题</td>
+<td>Chédiak-Higashi综合征（罕见）慢性肉芽肿性疾病周期性中性粒细胞减少症白细胞粘附缺陷</td>
+</tr>
+<tr>
+<td><strong>补体蛋白：</strong> 补体蛋白功能不全</td>
+<td>补体成分1（C1）抑制物缺乏症（遗传性血管水肿）C2、C3、C4、C5、C6、C7、C8和/或C9缺乏</td>
+</tr>
+</tbody>
+</table></div>
+<h6 id="h25-h143">继发性免疫缺陷病</h6>
+<p>这些疾病可能是由于</p>
+<ul>
+<li>
+<p>具有某些长期（慢性）疾病和/或严重疾病，如糖尿病或肝硬化</p>
+</li>
+<li>
+<p>药物</p>
+</li>
+<li>
+<p>罕见情况下，放射治疗</p>
+</li>
+</ul>
+<p>几乎任何严重疾病病程长时都可以导致免疫缺陷病。例如，糖尿病因为高血糖可以影响白细胞的正常功能而导致免疫缺陷病。人类免疫缺陷病毒 (HIV)
+感染可能导致继发性免疫缺陷病。</p>
+<p>许多类型的癌症可以导致免疫缺陷病。例如，任何影响骨髓的癌症（如白血病或淋巴瘤）都可以阻止骨髓产生作为免疫系统一部分的正常白血球（B细胞和T细胞）。</p>
+<p>营养不良——无论所有营养物质还是仅为其一——可以影响免疫系统。当营养不良导致体重明显下降时，免疫系统通常会受损。</p>
+<p>继发性免疫缺陷病也发生于老年人和住院患者中。</p>
+<p>免疫抑制剂是用于抑制免疫系统活动的药物。例如，有些用于防止移植器官或组织排异。它们可以给予自身免疫性疾病患者以抑制身体对其自身组织的攻击。</p>
+<p>皮质类固醇是一种免疫抑制剂，用于抑制各种疾病导致的炎症，诸如类风湿性关节炎。然而，免疫抑制剂也抑制机体抵御感染和破坏恶性肿瘤细胞的能力。</p>
+<p>化疗和放疗也可以抑制免疫系统，有时导致免疫缺陷病。</p>
+<p>可以导致免疫缺陷的疾病</p>
+<p>可以导致免疫缺陷的疾病</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>可以导致免疫缺陷的疾病类型</th>
+<th>举例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>血</td>
+<td>再生障碍性贫血白血病多发性骨髓瘤镰状细胞贫血</td>
+</tr>
+<tr>
+<td>癌症</td>
+<td>多种癌症类型</td>
+</tr>
+<tr>
+<td>染色体</td>
+<td>唐氏综合症</td>
+</tr>
+<tr>
+<td>感染性</td>
+<td>水痘巨细胞病毒感染EB病毒感染人类免疫缺陷病毒 (HIV) 感染麻疹某些细菌性感染</td>
+</tr>
+<tr>
+<td>激素</td>
+<td>糖尿病</td>
+</tr>
+<tr>
+<td>腰豆</td>
+<td>慢性肾病肾病综合征</td>
+</tr>
+<tr>
+<td>肝脏</td>
+<td>慢性肝炎肝功能衰竭</td>
+</tr>
+<tr>
+<td>肌肉与骨骼系统</td>
+<td>系统性红斑狼疮（狼疮）</td>
+</tr>
+<tr>
+<td>脾</td>
+<td>切除脾脏</td>
+</tr>
+<tr>
+<td>其他</td>
+<td>酒精使用障碍烧伤营养不良</td>
+</tr>
+</tbody>
+</table></div>
+<p>一些可能导致免疫缺陷病的药物</p>
+<p>一些可能导致免疫缺陷病的药物</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>一些可能导致免疫缺陷病的药物类型</th>
+<th>举例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>抗惊厥药</td>
+<td>拉莫三嗪苯妥英丙戊酸</td>
+</tr>
+<tr>
+<td>化疗药物</td>
+<td>阿仑单抗Busulfan环磷酰胺马法兰</td>
+</tr>
+<tr>
+<td>皮质类固醇</td>
+<td>甲基泼尼松龙泼尼松</td>
+</tr>
+<tr>
+<td>免疫抑制剂（抑制免疫系统的药物）</td>
+<td>硫唑嘌呤环孢素麦考酚酯西罗莫司他克莫司</td>
+</tr>
+<tr>
+<td>其他药物，例如实验室生产的靶向并抑制免疫系统特定组成部分的抗体</td>
+<td>阿达木单抗依那西普英夫利西单抗利妥昔单抗托珠单抗</td>
+</tr>
+</tbody>
+</table></div>
+<h6 id="h25-h144">老年人中的免疫缺陷病</h6>
+<p>随着年龄的增长，免疫系统在几个方面的有效性降低（见年龄增长对免疫系统的影响）。例如，随着人们年龄的增长，它们产生的T细胞减少。T细胞帮助机体识别并抵抗外来或异常细胞。</p>
+<p>营养不良常见于老年人，可损害免疫系统。通常，营养不良被认为是热量缺乏，但也可能是一种或多种必需营养素缺乏。在老年人中，可能缺乏对于免疫力特别重要的两种营养素：钙和锌。缺钙在老年人中更常见，部分原因是随着年龄的增长，肠道吸收钙的能力下降。而且，老年人的饮食中可能没有足够的钙量。锌缺乏在居住于福利机构或待在家中的老年人中非常常见。</p>
+<p>某些老年人中更常见的疾病（如糖尿病和慢性肾脏疾病）以及老年人更可能使用的某些疗法（如免疫抑制剂）也会损害免疫系统。</p>
+<h5 id="h25-h145">免疫缺陷病的症状</h5>
+<p>免疫缺陷病患者倾向于一个接一个地患有感染。通常，呼吸感染（例如鼻窦感染和肺部感染）首先出现并且经常复发。多数人最终发生持续、反复或者导致并发症的严重细菌感染。例如，咽喉痛和头痛感冒会发展成肺炎。然而，患有多种感冒并不必然地暗示一种免疫缺陷病。例如，儿童常见感染的更可能原因是在日托或学校时反复暴露于感染。</p>
+<p>口腔、眼和消化道的感染常见。鹅口疮是口腔真菌感染，它通常是免疫缺陷病的早期征象。口腔可能会生疮。患者可能患有慢性齿龈疾病（牙龈炎）和频繁的耳部和皮肤感染。细菌感染（例如，葡萄球菌）可能会导致脓肿形成（脓皮病）。患有某些免疫缺陷病的患者可以具有许多巨大、醒目的疣（由病毒引起）。</p>
+<p>许多患者出现发热、恶寒、食欲减退和/或体重减轻。</p>
+<p>腹痛可能出现，可能原因在于肝或脾肿大。</p>
+<p>婴儿和幼童可能会有慢性腹泻，可能会生长发育比预期缓慢（称为发育停滞）。相比于那些症状出现较晚的儿童，儿童期早期出现症状的儿童更可能患有更严重的免疫缺陷病。</p>
+<p>其他症状取决于感染的严重程度和持续时间。</p>
+<p>原发性免疫缺陷病可能作为综合征的组成部分连同其他症状一起发生。这些其他症状经常比免疫缺陷病的那些症状更容易识别。例如，医生可以识别DiGeorge综合征，原因是患病婴儿具有低位耳、回缩的小下颌和宽眼距。</p>
+<p>虽然免疫缺陷病患者可能抵抗细菌和其他“外来”物质的能力下降，但它们可能对自身组织产生免疫反应，并发生一种自身免疫性疾病的症状。</p>
+<h5 id="h25-h146">免疫缺陷病的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>皮肤试验</p>
+</li>
+<li>
+<p>生物活检</p>
+</li>
+<li>
+<p>有时进行基因检测</p>
+</li>
+</ul>
+<p>医生必须首先怀疑免疫缺陷病存在。然而他们会进行检查来判断特异的免疫系统异常。</p>
+<p>存在下列一种或多种因素时，医生怀疑免疫缺陷病：</p>
+<ul>
+<li>
+<p>出现反复感染（一般鼻窦炎、支气管炎、中耳感染或肺炎）。</p>
+</li>
+<li>
+<p>感染严重或不寻常。</p>
+</li>
+<li>
+<p>重度感染由正常情况下不引起重度感染的生物（例如 <em>肺囊虫属</em> 、真菌或巨细胞病毒）引起。</p>
+</li>
+<li>
+<p>反复感染对治疗无反应。</p>
+</li>
+<li>
+<p>家族成员也有频繁、重度的反复感染。</p>
+</li>
+</ul>
+<h6 id="h25-h147">病史</h6>
+<p>为了有助于鉴定免疫缺陷病的类型，医生询问在哪个年龄此人开始出现反复或不寻常感染或其他特征性症状。不同类型的免疫缺陷病更可能取决于感染开始的年龄，如以下情况：</p>
+<ul>
+<li>
+<p>6月龄以下：通常T细胞异常</p>
+</li>
+<li>
+<p>6至12月龄：可能存在涉及B细胞和T细胞的问题</p>
+</li>
+<li>
+<p>12月龄以上：通常B细胞和抗体产生异常</p>
+</li>
+</ul>
+<p>感染的类型也有助于医生判断免疫缺陷病的类型。例如，知道哪种器官（耳、肺、脑或膀胱）受累，是哪种感染性生物（细菌、真菌或病毒）和哪种生物物种可能起到辅助作用。</p>
+<p>医生会询问病人的危险因素，诸如糖尿病、特定药物的应用、毒性物质暴露（例如一些杀虫剂或苯）以及近亲患免疫缺陷病的可能性（家族史）。也可以询问此人过去和目前的性活动、静脉用药情况和先前输血以确定HIV感染是否可能是原因。</p>
+<h6 id="h25-h148">体格检查</h6>
+<p>体检结果可能提示免疫缺陷病及有时提示免疫缺陷病的类型。例如，当发现以下情况时，医生怀疑某些类型的免疫缺陷病：</p>
+<ul>
+<li>
+<p>脾脏肿大。</p>
+</li>
+<li>
+<p>淋巴结和扁桃体有问题。</p>
+</li>
+</ul>
+<p>在某些类型的免疫缺陷病中，淋巴结非常小。在其他一些类型中，淋巴结和扁桃体肿胀并且触痛。</p>
+<h6 id="h25-h149">检查</h6>
+<p>需要实验室检查确定免疫缺陷病的诊断以及明确免疫缺陷病类型。</p>
+<p>进行<strong>血液检查，</strong>
+包括全血细胞计数（CBC）。CBC可检测特异性免疫缺陷病的特征性血细胞异常。血液分析可以确定白细胞总数及各种主要白细胞类型的比例。显微镜检查可以判断白细胞的异常。医生还测定免疫球蛋白水平及给予此人疫苗后产生的某些特异性抗体的水平。如果任何检查异常，都要进行进一步检查。</p>
+<p>如果怀疑免疫缺陷病的原因是T细胞异常，可以行<strong>皮试</strong>
+。皮试类似用于筛查结核的结核菌素皮试。在皮肤下注射来自常见传染性生物（例如酵母）的少量蛋白质。如果48小时内发生反应（红、热、肿），说明T细胞功能正常。无反应可能暗示T细胞异常。为确认T细胞异常，医生科进行额外的验血检查以确定T细胞数目和评估T细胞功能。</p>
+<p>进行<strong>活检</strong> 可以帮助医生确定哪种特定免疫缺陷病引起症状。活检时，医生从淋巴结和/或骨髓中取出组织样本。检查样本以确定是否存在某些免疫细胞。</p>
+<p>如果医生怀疑免疫系统问题，则可能需要进行<strong>基因检测</strong>
+。已经确定了导致许多免疫缺陷病的基因突变或突变。因此，基因检测有时可以帮助识别特定的免疫缺陷病。如果一个人有免疫缺陷的遗传原因，其一些家庭成员也可能患有这种疾病或是异常基因的携带者。因此，医生通常建议对近亲进行评估，有时包括基因检测。</p>
+<h5 id="h25-h150">免疫缺陷病筛查</h5>
+<p>也可能在已知携带遗传性免疫缺陷病基因的人群中进行基因检测，通常是血液检查。这些人可能希望进行检查，以了解他们是否携带该疾病的基因，以及他们的小孩受累的几率。检查前遗传咨询有益。</p>
+<p>几种免疫缺陷病，例如X连锁无免疫球蛋白血症、维-奥二氏综合征、重症联合免疫缺陷病和慢性肉芽肿性疾病，可以在胎儿中检测到通过检验胎儿周围液体（羊水）或胎儿血液的样本（产前检查）。对于有免疫缺陷病家族史且其突变已经确定的推荐这种检查。对于有免疫缺陷病家族史且其突变已经确定的推荐这种检查。</p>
+<p>新生儿接受筛查，通过验血查看是否具有异常 T 细胞或 T 细胞过少，即 T 细胞受体重排删除环 (TREC)
+检测。这种检验可以鉴定某些细胞性免疫缺陷病，例如重症联合免疫缺陷病。早期鉴定患有重症联合免疫缺陷病的婴儿可能有助于防止他们在童年死亡。美国当前要求全部新生儿接受
+TREC 检测。</p>
+<h5 id="h25-h151">免疫缺陷病的治疗</h5>
+<ul>
+<li>
+<p>一般措施和预防感染的一些疫苗</p>
+</li>
+<li>
+<p>可能需要抗生素和抗病毒药</p>
+</li>
+<li>
+<p>有时使用免疫球蛋白</p>
+</li>
+<li>
+<p>有时进行干细胞移植</p>
+</li>
+</ul>
+<p>治疗免疫缺陷病通常包括预防感染，发生感染时的治疗，以及尽可能替代缺失的部分免疫系统。</p>
+<p>采用适当治疗，许多免疫缺陷病患者具有正常寿命。但是，某些患者终生需要强化治疗和频繁治疗。其他患者，例如那些重症联合免疫缺陷病患者，在婴儿期期间死亡，除非给予他们干细胞移植。</p>
+<h6 id="h25-h152">预防感染</h6>
+<p>预防和治疗感染的策略取决于免疫缺陷病的类型。例如，抗体缺陷导致的免疫缺陷病患者细菌感染风险增加。下列方法可以降低其风险：</p>
+<ul>
+<li>
+<p>良好的个人卫生（包括精心的牙科保健）</p>
+</li>
+<li>
+<p>禁生食</p>
+</li>
+<li>
+<p>不饮用可能遭污染的水</p>
+</li>
+<li>
+<p>避免接触感染者</p>
+</li>
+<li>
+<p>用静脉内或皮下给予的免疫球蛋白（从免疫系统正常的人的血液获得的抗体）正在定期治疗</p>
+</li>
+</ul>
+<p>如果特定免疫缺陷病不影响抗体产生，则给予<strong>疫苗</strong>
+。给予疫苗以刺激身体产生识别和攻击特定细菌或病毒的抗体。如果个人免疫系统不能产生抗体，给予疫苗不导致抗体的产生并且甚至可能导致疾病。例如，如果疾病不影响抗体的产生，则给予患有这种疾病的人流感疫苗一年一次。医生还可以将这种疫苗给予此人的紧密接触家庭成员及已经与此人密切接触的人。</p>
+<p>通常，含有活的但毒性减弱生物（病毒或细菌）的疫苗不给予具有 B 细胞或 T
+细胞异常的人，因为这些疫苗可能在这类人群中引起感染。这些疫苗包括轮状病毒属疫苗、麻疹-腮腺炎-风疹疫苗、水痘（水痘）疫苗、一种水痘-
+带状疱疹（带状疱疹）疫苗、卡介苗（BCG）疫苗、流感疫苗作为鼻喷雾剂给予以及口服脊髓灰质炎疫苗。在美国不再使用口服脊髓灰质炎病毒疫苗，但是在世界其他某些地区还在使用。</p>
+<h6 id="h25-h153">治疗感染</h6>
+<p>一旦出现发热或其他感染迹象，以及进行可能将细菌引入血液的外科手术和牙科手术前，通常给予<strong>抗生素</strong>
+。如果某种疾病（例如重症联合免疫缺陷病）增加了发生严重感染或特定感染的风险，则可以长期给予患者抗生素以预防这些感染。</p>
+<p>患有免疫缺陷病的患者受病毒感染的危险性增加（例如因 T 细胞异常所致的免疫缺陷病），在刚出现感染体征时就给予<strong>抗病毒药物</strong>
+。这些药物包括用于治疗流感的奥司他韦或扎那米韦、用于治疗疱疹或水痘的阿昔洛韦，以及用于治疗 SARS-CoV-2（引起 COVID-19
+的病毒）感染的奈玛特韦+利托那韦。</p>
+<h6 id="h25-h154">替换免疫系统的缺失部分</h6>
+<p><strong>免疫球蛋白</strong>
+可以有效地替代影响B细胞产生抗体的免疫缺陷者的缺失抗体（免疫球蛋白）。免疫球蛋白可以每月一次静脉注射，或者每周一次或每月一次皮下注射。皮下注射的免疫球蛋白可在家中给药，通常由患有此疾病的患者在家给药。</p>
+<p><strong>干细胞移植</strong>
+可以纠正一些免疫缺陷病，特别是重症联合免疫缺陷病。干细胞可自骨髓或血液（包括脐带血）获取。一些大型医学中心可以进行干细胞移植，它通常用于治疗严重疾病。</p>
+<p><strong>胸腺组织移植</strong> 有时有助于治疗某些免疫缺陷病。</p>
+<p><strong>基因治疗</strong>
+是一种干预措施，具有治愈遗传疾病的潜力。基因治疗是将正常基因插入某人的细胞以纠正导致疾病的遗传异常。基因疗法已成功用于各种原发性免疫缺陷病，如重症联合免疫缺陷病、慢性肉芽肿性疾病、腺苷脱氨酶缺乏和其他。虽然手术有各种局限性和障碍，但基因疗法为未来可能治愈带来希望。</p>
+<h5 id="h25-h155">免疫缺陷病的预防</h5>
+<p>可以预防和/或治疗可能造成继发性免疫缺陷病的某些疾病，因此辅助预防免疫缺陷病形成。例如以下示例：</p>
+<ul>
+<li>
+<p><strong>HIV感染：</strong> 预防HIV感染的措施：安全性行为和避免共用针头注射毒品可以降低其传播。另外，抗逆转录病毒药物通常可以有效地治疗 HIV 感染。</p>
+</li>
+<li>
+<p><strong>癌症：</strong> 如果病人不需要长期使用免疫抑制剂，有效的治疗会使免疫系统功能恢复。</p>
+</li>
+<li>
+<p><strong>糖尿病：</strong> 良好的血糖控制可以改善白细胞功能，防止感染。</p>
+</li>
+</ul>
+<h5 id="h25-h156">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>免疫缺陷病基金会：原发性免疫缺陷病的综合信息，从诊断和治疗到改善患者生活质量</li>
+</ol>
+<h4 id="h25-h157">共济失调-毛细血管扩张</h4>
+<p>共济失调-毛细血管扩张是一种遗传性疾病，特征在于共济失调、毛细血管膨大和引起感染敏感性增加的免疫缺陷病。</p>
+<ul>
+<li>
+<p>在患有共济失调 - 毛细血管扩张症的儿童中，不协调通常在他们开始行走时发展，并且肌肉逐渐减弱，导致他们极度残疾。</p>
+</li>
+<li>
+<p>血液检查可以帮助医生诊断本病。</p>
+</li>
+<li>
+<p>治疗涉及抗生素（预防感染）和免疫球蛋白。</p>
+</li>
+</ul>
+<p>（另见免疫缺陷病概述。）</p>
+<p>共济失调 - 毛细血管扩张症是一种原发性免疫缺陷病。通常，本病为常染色体（非性连锁）隐性遗传疾病。即意味着从父母双方处各获得 1 个致病基因。</p>
+<p>共济失调-
+毛细血管扩张症患者对感染的易感性增加是因为B细胞和T细胞（淋巴细胞）功能异常，B细胞和T细胞能帮助机体防御微生物以及避免出现可导致癌症的异常细胞。通常，某种类型的抗体（免疫球蛋白）——IgA和IgE——也减低。</p>
+<p>共济失调-毛细血管扩张症还导致小脑（负责协调机体运动的脑部）异常，这与免疫缺陷病无关，并且引起协调失常。</p>
+<h5 id="h25-h158">共济失调-毛细血管扩张症的症状</h5>
+<p>通常在儿童学习走路时出现不协调（共济失调），但也可以延迟至 4 岁出现。逐渐口齿不清，并且肌力进行性下降，导致严重残疾。智力残疾可以出现并且进展。</p>
+<p>在1和6岁之间（但是经常直至4岁才发生），皮肤和眼中的毛细血管变得膨大及可见。膨大的毛细血管（毛细血管扩张），称作蜘蛛状静脉，通常在眼球、耳和颈侧上最明显。</p>
+<p>蜘蛛网状静脉</p>
+<p>蜘蛛网状静脉（也称为毛细血管扩张）是在皮肤下可见扩张的细小静脉。</p>
+<p>图像由医学博士 Thomas Habif 提供。</p>
+<p>内分泌系统可以受累，导致睾丸小（男孩）、不育和糖尿病。</p>
+<p>鼻窦感染和肺部感染复发，经常导致肺炎和慢性肺部疾病，例如支气管扩张症（因慢性炎症所致的气道不可逆性变宽）。</p>
+<p>癌症风险、尤其白血病、淋巴瘤、脑肿瘤和胃癌风险增加。</p>
+<p>共济失调-毛细血管扩张症通常在30岁前进展为瘫痪、痴呆和死亡。</p>
+<h5 id="h25-h159">共济失调-毛细血管扩张症的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>基因检测</p>
+</li>
+</ul>
+<p>医生根据症状怀疑共济失调-毛细血管扩张症。</p>
+<p>检测血液IgA水平及遗传学检查有助于确诊。</p>
+<p>如果医生根据他们的检查结果怀疑内分泌失调或癌症，那么检查这些疾病的检查就完成了。</p>
+<h5 id="h25-h160">共济失调-毛细血管扩张症的治疗</h5>
+<ul>
+<li>抗生素和免疫球蛋白</li>
+</ul>
+<p>为了有助于预防感染，医生向患者给予抗生素和免疫球蛋白（从免疫系统正常的人的血液获得的抗体），这提供遗失的免疫球蛋白。免疫球蛋白可以每月一次静脉注射，或者每周一次或每月一次皮下注射。</p>
+<p>然而，这些药物不能缓解其他问题。</p>
+<h5 id="h25-h161">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>免疫缺陷病基金会：共济失调-毛细血管扩张：共济失调-毛细血管扩张症的一般信息，包括诊断和治疗信息</li>
+</ol>
+<h4 id="h25-h162">Chédiak-Higashi综合征</h4>
+<h5 id="h25-h163">（Chédiak-Higashi综合征）</h5>
+<p>Chédiak-Higashi
+综合征是一种非常罕见的遗传性免疫缺陷病，其特征为反复发生细菌性呼吸道感染和其他感染，并且在头发、眼睛和皮肤中缺乏色素（白化病）。</p>
+<ul>
+<li>
+<p>Chédiak-Higashi综合征患者皮肤苍白、头发呈浅色或白色、眼睛呈粉红色或浅蓝灰色。</p>
+</li>
+<li>
+<p>医生检查血液样本以检查异常情况，并进行基因检测以确认诊断。</p>
+</li>
+<li>
+<p>治疗包括抗生素预防感染，其他药物帮助免疫系统更好地发挥功能，如果可能的话，干细胞移植。</p>
+</li>
+</ul>
+<p>（另见免疫缺陷病概述。）</p>
+<p>Chédiak-Higashi综合征是一种原发性免疫缺陷病。通常，本病为常染色体（非性连锁）隐性遗传疾病。即意味着从父母双方处各获得 1 个致病基因。</p>
+<p>Chédiak-
+Higashi综合征患者更容易感染，因为吞噬细胞（各种白细胞，包括中性粒细胞、嗜酸性粒细胞、单核细胞和巨噬细胞）功能不正常。吞噬细胞（吞噬和杀伤微生物的细胞）。</p>
+<h5 id="h25-h164">Chédiak-Higashi综合征的症状</h5>
+<p>在Chezdiak-
+Higashi综合征中，很少或没有形成色素黑色素（称为白化病）。黑色素给予皮肤、眼睛和头发颜色。通常，皮肤苍白，头发是浅色或白色的，并且眼睛可能是粉红色或浅蓝灰色的。</p>
+<p>该疾病也可能导致视力问题。例如，视力锐度（视力）可能会减少，眼睛可能对光敏感（感光灵敏度）。常见眼球震颤，可导致视力模糊。眼球震颤是指眼球反复、快速地向某一个方向运动，然后又慢慢地漂移到它们原来的位置。</p>
+<p>Chédiak-Higashi综合征通常也会引起口腔溃疡、牙龈炎和牙周病。</p>
+<p>Chédiak-Higashi综合征患者也有很多感染。感染通常涉及呼吸道、皮肤和口腔内膜。</p>
+<p>在大约80％的人中，Chédiak-
+Higashi综合征发展，引起发烧、黄疸（皮肤和眼睛呈黄色）、肝脏和脾脏肿大、淋巴腺肿大、易于出血和瘀伤。该疾病也会影响神经系统，导致虚弱、笨拙、行走困难和癫痫发作。一旦出现这些症状，该综合征通常在30个月内就会致命。</p>
+<h5 id="h25-h165">Chédiak-Higashi综合征的诊断</h5>
+<ul>
+<li>
+<p>血样检查</p>
+</li>
+<li>
+<p>基因检测</p>
+</li>
+</ul>
+<p>抽取血样，然后在显微镜下对样本进行检查。白细胞的某些异常提示Chédiak-Higashi综合征。</p>
+<p>采用血样的基因检测可明确诊断。</p>
+<p>因为这种疾病非常罕见，所以只有在患有提示Chédiak-Higashi综合征的症状时才会筛查家庭成员。</p>
+<h5 id="h25-h166">Chédiak-Higashi综合征的治疗</h5>
+<ul>
+<li>
+<p>抗生素预防感染</p>
+</li>
+<li>
+<p>干扰素-α以及有时皮质类固醇</p>
+</li>
+<li>
+<p>干细胞移植</p>
+</li>
+</ul>
+<p>Chédiak-Higashi 综合征的治疗涉及使用抗生素以帮助预防感染和使用干扰素 γ（一种改变免疫系统的药物）以帮助免疫系统更好地发挥功能。</p>
+<p>皮质类固醇和脾的切除（脾切除术）有时会暂时缓解症状。</p>
+<p>但是，除非进行了干细胞移植，否则大多数患者在7岁时死于感染。移植从具有相同组织类型的供者获得的干细胞可能会治愈患者。通常情况下，在移植前给予儿童化疗药（移植前预处理化疗），以降低移植细胞排斥的风险。约60％的儿童在移植后5年仍存活。</p>
+<h5 id="h25-h167">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>免疫缺陷病基金会：慢性肉芽肿性疾病和其他吞噬细胞疾病：原发性免疫缺陷病的综合信息，包括Chédiak-Higashi综合征，从诊断和治疗到改善受影响患者的生活质量</li>
+</ol>
+<h4 id="h25-h168">慢性肉芽肿性疾病(CGD)</h4>
+<p>慢性肉芽肿性疾病是一种吞噬细胞（一种白细胞）功能异常的遗传性免疫缺陷病。</p>
+<ul>
+<li>
+<p>慢性肉芽肿性疾病患者的持续感染出现于皮肤、肺、淋巴结、口腔、鼻、尿路和肠中。</p>
+</li>
+<li>
+<p>医生根据血液检查诊断疾病。</p>
+</li>
+<li>
+<p>治疗涉及预防感染并减少感染次数和严重程度的药物，以及输血和干细胞移植。</p>
+</li>
+</ul>
+<p>（另见免疫缺陷病概述。）</p>
+<p>慢性肉芽肿性疾病是一种原发性免疫缺陷病。它通常是X连锁隐性遗传病。X连锁意味着该疾病是由X（性别）染色体上基因突变所致。X连锁隐性遗传病仅发生于男孩。有时慢性肉芽肿性疾病是常染色体（非X连锁）隐性遗传病。对于常染色体隐性遗传病，需要两个基因，一个来自父母一方。</p>
+<p>正常情况下，吞噬细胞（白细胞类型，包括中性粒细胞、嗜酸性粒细胞、单核细胞和巨噬细胞）吞噬和杀伤微生物。但是当患有慢性肉芽肿性疾病时，吞噬细胞可以吞噬细菌和真菌，但是不能产生物质（诸如过氧化氢和超氧化物）杀伤它们。</p>
+<h5 id="h25-h169">CGD的症状</h5>
+<p>慢性肉芽肿性疾病症状常首发于幼童期，但亦可在青春期。慢性感染出现于皮肤、肺、淋巴结、口腔、鼻、尿路和肠中。患者可以出现骨感染（骨髓炎）。脓袋（脓肿）可以围绕肛门并且在肺和肝中出现。</p>
+<p>淋巴结往往充满细菌并肿大。淋巴结上的皮肤可以破损并引起脓流出。</p>
+<p>肝和脾增大。</p>
+<p>患儿可能生长缓慢。</p>
+<h5 id="h25-h170">CGD的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>有时进行基因检测</p>
+</li>
+</ul>
+<p>为了诊断慢性肉芽肿性疾病，医生进行血液检查，检测吞噬细胞应对微生物的活性。</p>
+<p>医生可能也会做基因检测，以明确有无导致该疾病的特定突变。</p>
+<h5 id="h25-h171">CGD的治疗</h5>
+<ul>
+<li>
+<p>预防和治疗感染的抗生素和抗真菌药物</p>
+</li>
+<li>
+<p>干扰素γ</p>
+</li>
+<li>
+<p>输注粒细胞</p>
+</li>
+<li>
+<p>干细胞移植</p>
+</li>
+</ul>
+<p>定期和无限期给予抗生素，通常是甲氧苄啶/磺胺甲基异噁唑，以预防感染。通常还定期给予抗真菌药物（例如伊曲康唑），有助于预防真菌感染。</p>
+<p>干扰素 γ（一种修正免疫系统的药物）一周注射 3 次，可以减少感染次数和严重程度。</p>
+<p>当其他常规治疗已经无效时，输注粒细胞可能会挽救生命。粒细胞是一种包含一些吞噬细胞的白细胞。</p>
+<p>干细胞移植已治愈了一些慢性肉芽肿性疾病患者。具有相似组织和血型（但不携带异常基因）的近亲是最佳供体。如果他们愿意捐赠，可以测试他们以确定其组织和血型是否与患病相容。在移植前，给予患者抑制免疫系统的药物（免疫抑制剂），有助于预防移植排斥。</p>
+<h5 id="h25-h172">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>免疫缺陷病基金会：慢性肉芽肿性疾病和其他吞噬细胞疾病：慢性肉芽肿性疾病的一般信息，包括诊治信息</li>
+</ol>
+<h4 id="h25-h173">慢性黏膜皮肤念珠菌病</h4>
+<p>慢性黏膜皮肤念珠菌病是一种遗传性免疫缺陷病，是因T细胞（一种白细胞）功能异常所致的 <em>念珠菌</em> （一种真菌）持续或反复感染。</p>
+<ul>
+<li>
+<p>慢性黏膜念珠菌病可以导致口腔感染、头皮、皮肤和指甲频繁或慢性真菌感染。</p>
+</li>
+<li>
+<p>为了诊断疾病，医生在显微镜下检查感染区域的样本，并进行血液检查以检查导致免疫缺陷病的突变。</p>
+</li>
+<li>
+<p>抗真菌药物通常可控制感染，但必须长时间使用。</p>
+</li>
+</ul>
+<p>（另见免疫缺陷病概述。）</p>
+<p>因为T细胞（一种淋巴细胞）功能异常，身体抵抗真菌感染（包括 <em>念珠菌</em>[一种酵母菌] 感染
+[念珠菌病]）的能力较低。如果免疫系统的其他部分（例如抗体）有作用，则身体仍可能能够战胜其他感染。但是，在患有这种疾病的一些患者中，抗体功能也异常，从而使得这些患者易患其他感染。</p>
+<p>慢性粘膜念珠菌病是一种罕见的原发性免疫缺陷病，归因于特定基因中的某个突变。取决于哪种基因具有该突变，可能需要 1 个或两个突变（1
+个突变来自各自亲本）以引起本病。</p>
+<h5 id="h25-h174">慢性黏膜皮肤念珠菌病的症状</h5>
+<p>在慢性黏膜念珠菌病患者中，通常在婴儿期出现顽固的念珠菌感染，但有时可以在成年早期发生。</p>
+<p>真菌可以导致口腔感染（鹅口疮）以及头皮、皮肤和指甲感染。口腔、食道、消化道、眼睑和阴道（阴道酵母菌感染）黏膜也可以发生感染。</p>
+<p>婴儿常表现为难治性的鹅口疮、尿布疹，或两者并存。严重程度不定。</p>
+<p>慢性皮肤黏膜念珠菌病可能会导致一个或多个指甲变厚、开裂并变色。毁容性皮疹可能覆盖面部和头皮。皮疹结壳并增厚并可能渗出。在头皮上，皮疹可以引起毛发脱落。</p>
+<p>念珠菌感染</p>
+<p>指甲感染（念珠菌病）</p>
+<p><em>念珠菌</em> 引起的指甲感染可影响指甲板（甲癣—见于指甲底部）、指甲边缘（甲沟炎）或两者。</p>
+<p><em>念珠菌</em> 引起的指甲感染可影响指甲板（甲癣—见于指甲底部）、指甲边缘（甲沟炎）或两者。</p>
+<p>图片由 CDC/Sherry Brinkman 通过美国疾病控制与预防中心公共健康图像库提供。</p>
+<p>鹅口疮</p>
+<p>口腔内可见奶油样白斑，擦掉后可能会出血。这是鹅口疮的典型表现，由 <em>念珠菌</em> 感染导致。</p>
+<p>口腔内可见奶油样白斑，擦掉后可能会出血。这是鹅口疮的典型表现，由 <em>念珠菌</em> 感染导致。</p>
+<p>图像由医学博士 Thomas Habif 提供。</p>
+<p><em>念珠菌</em> 引起的食道感染</p>
+<p>这张照片显示食管中发白斑点，这是酵母 <em>念珠菌</em> 感染的典型特征。</p>
+<p>这张照片显示食管中发白斑点，这是酵母 <em>念珠菌</em> 感染的典型特征。</p>
+<p>照片由 Kristle Lynch 医学博士提供。</p>
+<p>指甲感染（念珠菌病）</p>
+<p><em>念珠菌</em> 引起的指甲感染可影响指甲板（甲癣—见于指甲底部）、指甲边缘（甲沟炎）或两者。</p>
+<p><em>念珠菌</em> 引起的指甲感染可影响指甲板（甲癣—见于指甲底部）、指甲边缘（甲沟炎）或两者。</p>
+<p>图片由 CDC/Sherry Brinkman 通过美国疾病控制与预防中心公共健康图像库提供。</p>
+<p>鹅口疮</p>
+<p>口腔内可见奶油样白斑，擦掉后可能会出血。这是鹅口疮的典型表现，由 <em>念珠菌</em> 感染导致。</p>
+<p>口腔内可见奶油样白斑，擦掉后可能会出血。这是鹅口疮的典型表现，由 <em>念珠菌</em> 感染导致。</p>
+<p>图像由医学博士 Thomas Habif 提供。</p>
+<p><em>念珠菌</em> 引起的食道感染</p>
+<p>这张照片显示食管中发白斑点，这是酵母 <em>念珠菌</em> 感染的典型特征。</p>
+<p>这张照片显示食管中发白斑点，这是酵母 <em>念珠菌</em> 感染的典型特征。</p>
+<p>照片由 Kristle Lynch 医学博士提供。</p>
+<p>通常，这种疾病是慢性的，但是它不影响寿命。</p>
+<p>许多患者也有以下病征：</p>
+<ul>
+<li>
+<p>内分泌病，例如甲状旁腺机能减退（甲状旁腺功能减退）、糖尿病和肾上腺机能减退（艾迪生病）</p>
+</li>
+<li>
+<p>自身免疫性肝炎</p>
+</li>
+<li>
+<p>其他自身免疫疾病（当免疫系统发生功能障碍并攻击人体自身组织时），例如格雷夫斯病</p>
+</li>
+</ul>
+<h5 id="h25-h175">慢性黏膜皮肤念珠菌病的诊断</h5>
+<ul>
+<li>
+<p>取感染部位的样本在显微镜下进行检查</p>
+</li>
+<li>
+<p>有时进行基因检测</p>
+</li>
+</ul>
+<p>当患者频繁发生口腔、头皮、皮肤和指甲感染并且具有特征性皮肤变化时，医生怀疑 <em>念珠菌</em> 感染。在显微镜下检查来自感染区域的样本并鉴定该酵母菌可确认是否存在
+<em>念珠菌</em> 感染。</p>
+<p>因为没有免疫缺陷病的人偶尔会发生 <em>念珠菌</em> 感染，医生会检查是否存在常见的 <em>念珠菌</em> 感染危险因素，如糖尿病或近期使用抗生素。如果频繁出现 <em>念珠菌</em>
+感染的患者没有 <em>念珠菌</em> 感染风险因素，诊断可能是慢性皮肤黏膜念珠菌病。</p>
+<p>血液检验可以对特定遗传性突变确诊。</p>
+<h5 id="h25-h176">慢性黏膜皮肤念珠菌病的治疗</h5>
+<ul>
+<li>
+<p>抗真菌药</p>
+</li>
+<li>
+<p>有时使用免疫球蛋白</p>
+</li>
+</ul>
+<p>通常，对皮肤应用抗真菌药物可以控制慢性皮肤黏膜念珠菌病感染。如果感染不能控制，氟康唑或其他相似的口服抗真菌药物有效。需要长时间用药。</p>
+<p>有时给予免疫球蛋白（从具有正常免疫系统的人的血液中获得的抗体）。药物可以每月一次静脉注射或者每周一次或每月一次皮下注射。</p>
+<p>根据需要，治疗内分泌疾病和自身免疫疾病。</p>
+<p>干细胞移植已用于具有特定基因突变的少数患者；但是，在慢性皮肤黏膜念珠菌病患者中不常使用移植。</p>
+<h5 id="h25-h177">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>免疫缺陷病基金会：其他原发性细胞免疫缺陷病：慢性皮肤黏膜念珠菌病及其他原发性细胞免疫缺陷病的一般信息，包括诊断和治疗信息</li>
+</ol>
+<h4 id="h25-h178">普通变异型免疫缺陷病 (CVID)</h4>
+<p>普通变异型免疫缺陷病是一种免疫缺陷病，其特征为B细胞（一种产生抗体的白细胞）数目正常，但抗体（免疫球蛋白）水平很低。</p>
+<ul>
+<li>
+<p>普通变异型免疫缺陷病患者可能有慢性咳嗽，咳血或呼吸困难（由于频繁的窦和肺部感染）并可能有腹泻。</p>
+</li>
+<li>
+<p>为了诊断这种疾病，医生会测量免疫球蛋白的水平，并确定人体对疫苗产生免疫球蛋白的程度。</p>
+</li>
+<li>
+<p>终生输注免疫球蛋白可以补充缺失的免疫球蛋白，并给予抗生素治疗频繁的感染。</p>
+</li>
+</ul>
+<p>（另见免疫缺陷病概述。）</p>
+<p>普通变异型免疫缺陷病是原发性免疫缺陷病。通常在 20 岁和 40
+岁之间诊断出来，但可以在一生中更早或更晚出现。B细胞（一种淋巴细胞）的数目通常正常，但是细胞不成熟并且因此不能产生免疫球蛋白（抗体）。部分本病患者，T细胞也存在功能异常。</p>
+<p>一些免疫缺陷病患者会出现自身免疫性疾病。在自身免疫疾病中，免疫系统攻击身体自身组织。例如自身免疫性血液疾病（免疫性血小板减少症、自身免疫性溶血性贫血和恶性贫血等），以及艾迪生病、甲状腺炎和类风湿性关节炎等其他自身免疫性疾病。</p>
+<p>10％患者出现胃癌和淋巴瘤。</p>
+<p>引起普通变异型免疫缺陷的遗传性突变可以是遗传的，但是更经常地，它们自发出现。</p>
+<h5 id="h25-h179">CVID的症状</h5>
+<p>常见反复鼻窦感染和肺部感染，尤其肺炎。病人可能有慢性咳嗽、咳血和呼吸困难。患有频繁肺部感染的常见变异性免疫缺陷病患者可能发生支气管扩张，其中气道扩展（扩张），使得难以清除黏液，并且使肺部难以吸入和呼出空气。</p>
+<p>可以出现腹泻，消化道不能很好吸收食物。脾脏可以增大。</p>
+<p>大多数患者具有正常寿命，但是如果另一种疾病，例如淋巴瘤或自身免疫性疾病，形成并且难以治疗，寿命可能缩短。</p>
+<h5 id="h25-h180">CVID的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>当人们出现典型症状时，医生怀疑普通变异型免疫缺陷病。</p>
+<p>进行血液检验以测量免疫球蛋白水平以及确定身体对应于疫苗多大程度地产生免疫球蛋白。</p>
+<p>如果诊断为普通变异型免疫缺陷病，医生每年进行一次检查，以检查患有这种疾病的患者常发生的疾病，如自身免疫性疾病、癌症和肺部疾病。检查可能包括血液检查、肺活量测定
+（肺部检查测量吸入和呼出多少空气以及每次呼吸时间）和成像（如计算机断层扫描）。</p>
+<h5 id="h25-h181">CVID的治疗</h5>
+<ul>
+<li>
+<p>免疫球蛋白</p>
+</li>
+<li>
+<p>治疗感染的抗生素</p>
+</li>
+</ul>
+<p>终生输注免疫球蛋白（从免疫系统正常的人的血液获得的抗体）以提供缺失的免疫球蛋白。药物可以每月一次静脉注射或者每周一次或每月一次皮下注射。</p>
+<p>迅速给予抗生素以治疗感染。有时需要定期服用抗生素预防感染。</p>
+<p>根据需要使用抑制或改变免疫系统活性的药物（例如利妥昔单抗、依那西普、英夫利西单抗或皮质类固醇）治疗自身免疫性疾病。</p>
+<h5 id="h25-h182">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>免疫缺陷病基金会：CVID社区中心：普通变异型免疫缺陷病的一般信息，包括有关诊断和治疗的信息和给受影响患者的建议</li>
+</ol>
+<h4 id="h25-h183">DiGeorge综合征</h4>
+<p>DiGeorge综合征是一种先天性免疫缺陷病，其中胸腺在出生时不存在或发育不良，导致T细胞出现问题（T细胞是一种白细胞，有助于识别和破坏外来或异常细胞）。还存在其他出生缺陷。</p>
+<ul>
+<li>
+<p>DiGeorge综合征患儿出生时有几种异常，包括心脏缺陷、甲状旁腺发育不良或缺失、胸腺发育不良或胸腺缺如以及典型面部特征。</p>
+</li>
+<li>
+<p>T细胞问题会导致反复感染。</p>
+</li>
+<li>
+<p>医生进行血液检查，胸部X光检查并评估胸腺，并且通常做超声心动图检查心脏缺陷。</p>
+</li>
+<li>
+<p>如果孩子没有T细胞，移植胸腺组织或干细胞对于维持生命是必需的。</p>
+</li>
+</ul>
+<p>（另见免疫缺陷病概述。）</p>
+<p>DiGeorge综合征是一种原发性免疫缺陷病。通常，它是染色体异常导致，但常无家族史。大多数病例自发出现，没有任何明确的原因。男孩和女孩发病率近似。</p>
+<p>胎儿不能正常发育，可以出现下列异常：</p>
+<ul>
+<li>
+<p><strong>心脏：</strong> 儿通常有先天性心脏病（出生时出现心脏缺陷）。</p>
+</li>
+<li>
+<p><strong>甲状旁腺：</strong> 患儿常甲状旁腺（帮助调节血钙水平）发育不全或缺如。因此血钙减低，导致肌肉痉挛（抽搐）。痉挛常在出生后48小时内出现。</p>
+</li>
+<li>
+<p><strong>面部：</strong> 一般而言，患儿有典型的面部特征，包括低位耳、后缩的小下颌和眼距增宽。可能有腭裂。</p>
+</li>
+<li>
+<p><strong>胸腺：</strong> 胸腺是T细胞正常发育所必需的器官。因为这种腺体缺失或发育不全，T细胞数目低，这限制它们战胜许多感染的能力。感染出生后很快开始并且经常复发。然而，T细胞的功能有很大差异。同时，T细胞功能有可能自发改善。</p>
+</li>
+</ul>
+<p>预后常取决于心脏病的严重程度。</p>
+<h5 id="h25-h184">DiGeorge综合征的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>有时进行影像学检查（如胸片和超声心动图）</p>
+</li>
+</ul>
+<p>医生基于症状怀疑DiGeorge综合征。</p>
+<p>以下原因可能需要血液检查：</p>
+<ul>
+<li>
+<p>确定血细胞总数及T细胞和B细胞数目</p>
+</li>
+<li>
+<p>评价T细胞和甲状旁腺的功能</p>
+</li>
+<li>
+<p>确定身体对应于疫苗多大程度地产生免疫球蛋白</p>
+</li>
+</ul>
+<p>胸部X线可以检查胸腺的大小。</p>
+<p>因为DiGeorge综合征经常影响心脏，通常进行超声心动图 。超声心动图使用高频声波（超声）波来生成心脏图像，从而检测心脏结构的异常，如出生缺陷。</p>
+<p>可以进行基因检测以寻找异常。</p>
+<h5 id="h25-h185">DiGeorge综合征的治疗</h5>
+<ul>
+<li>
+<p>补钙和补维生素D</p>
+</li>
+<li>
+<p>有时移植胸腺组织或干细胞</p>
+</li>
+</ul>
+<p>有一定T细胞的儿童有可能免疫功能正常，而不需要治疗。一旦出现感染要立即治疗。病人需要口服钙和维生素D来防止肌肉痉挛。</p>
+<p>对于T细胞缺如的儿童，本病若不行胸腺组织移植将是致命的。这种移植可以治愈免疫缺陷病。在胸腺组织移植前，要先置于培养皿并进行处理以清除其成熟T细胞。成熟T细胞会将受体组织识别为异物而进行攻击，导致移植物抗宿主病。或者，可能会进行干细胞移植。</p>
+<p>有时心脏病比免疫缺陷病更严重，有时需要手术治疗以防止严重心脏衰竭或死亡。</p>
+<h5 id="h25-h186">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>免疫缺陷病基金会：DiGeorge综合征：有关DiGeorge综合征的综合信息，包括有关诊断和治疗的信息和给受影响患者的建议</li>
+</ol>
+<h4 id="h25-h187">高IgE综合征</h4>
+<h5 id="h25-h188">（高免疫球蛋白血症E综合征；Buckley综合征）</h5>
+<p>高 IgE 综合征是一种遗传性免疫缺陷病，特征为婴儿期出现复发性皮肤脓肿、鼻窦感染和肺部感染及重度皮疹。免疫球蛋白E（IgE）水平极高。</p>
+<ul>
+<li>
+<p>多数高 IgE 综合征患儿有皮肤、关节、肺或其他器官脓肿。</p>
+</li>
+<li>
+<p>血液检查可以诊断本病。</p>
+</li>
+<li>
+<p>治疗包括给予抗生素预防或治疗感染，减轻皮疹的药物或药物以及修饰免疫系统的药物。</p>
+</li>
+</ul>
+<p>（另见免疫缺陷病概述。）</p>
+<p>IgE是5种抗体中的一种，有助于保护机体免受感染。在高IgE综合征中IgE水平较高，但这不是免疫缺陷的原因。免疫系统的其他部分有缺陷。为什么IgE水平高属于未知。</p>
+<p>高IgE综合征是一种原发性免疫缺陷病。它可以通过以下两种方式之一遗传：</p>
+<ul>
+<li>
+<p>作为一种常染色体（非性连锁）显性疾病：就是说，只需要 1 个来自父母一方的疾病基因。</p>
+</li>
+<li>
+<p>作为一种常染色体隐性遗传病：即意味着从父母双方处各获得 1 个致病基因。</p>
+</li>
+</ul>
+<p>高IgE综合征取决于哪个基因受影响。两种形式都会引起类似症状。</p>
+<h5 id="h25-h189">高IgE综合征的症状</h5>
+<p>高IgE综合征的症状通常在婴儿期开始。多数患儿有皮肤、关节、肺或其他器官脓肿。脓肿通常由葡萄球菌感染引起，并常频繁复发。</p>
+<p>患者可出现呼吸道感染，包括在肺炎治愈后可能留下巨大囊肿（填充液体的囊）的肺炎。</p>
+<p>痒性皮疹形成。</p>
+<p>骨脆弱，导致多发骨折。可能有粗糙面部特征。乳牙脱落延迟。</p>
+<p>患者患癌的风险增加。</p>
+<p>生存期取决于肺部感染的严重程度。</p>
+<h5 id="h25-h190">高IgE综合征的诊断</h5>
+<ul>
+<li>
+<p>血检以测量 IgE 含量</p>
+</li>
+<li>
+<p>有时进行基因检测</p>
+</li>
+</ul>
+<p>当婴儿皮肤脓肿和肺炎频繁发生时，怀疑有高 IgE 综合征。通过血液检查发现高水平IgE来确诊。</p>
+<p>可以进行基因测试以检查异常基因。</p>
+<h5 id="h25-h191">高IgE综合征的治疗</h5>
+<ul>
+<li>抗生素</li>
+</ul>
+<p>连续给予抗生素，通常是甲氧苄啶/磺胺甲基异噁唑，以预防葡萄球菌感染。</p>
+<p>皮疹用保湿霜、抗组胺药来治疗，如果可能感染，则用抗生素治疗。</p>
+<p>呼吸道感染需要应用抗生素治疗。</p>
+<p>调节免疫系统的某些药物，例如干扰素 γ，有时有益。</p>
+<h5 id="h25-h192">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>免疫缺陷病基金会：高IgE综合征：高IgE综合征的综合信息，包括有关诊断和治疗信息和给受影响患者的建议</li>
+</ol>
+<h4 id="h25-h193">高IgM综合征</h4>
+<p>高IgM综合征的特征在于免疫球蛋白 M (IgM) 正常或高水平以及其他免疫球蛋白水平降低或缺乏。结果，人们更容易感染细菌。</p>
+<ul>
+<li>
+<p>患有高IgM综合征的儿童频繁出现鼻窦和肺部感染。</p>
+</li>
+<li>
+<p>医生通过测量血液中的免疫球蛋白水平或进行基因检测来诊断疾病。</p>
+</li>
+<li>
+<p>治疗包括免疫球蛋白、抗生素预防感染，并在可能的情况下进行干细胞移植。</p>
+</li>
+</ul>
+<p>（另见免疫缺陷病概述。）</p>
+<p>IgM是5种抗体中的一种，有助于保护机体免受感染。在高IgM综合征中，IgM水平较高，有时也正常，但这不是免疫缺陷的原因。其他免疫球蛋白可能不存在或者水平较低。缺乏这些其他免疫球蛋白使得患有高
+IgM 综合征的人抵抗感染的能力下降。</p>
+<p>高IgM综合征是一种原发性免疫缺陷病。它可以通过以下方式之一遗传：</p>
+<ul>
+<li>
+<p>作为一种X连锁疾病：即因X（性别）染色体上某基因中突变所致。X连锁疾病仅影响男孩。</p>
+</li>
+<li>
+<p>作为一种常染色体隐性遗传病：即意味着从父母双方处各获得 1 个致病基因。</p>
+</li>
+</ul>
+<p>大多数高IgM综合征病例是X连锁的。</p>
+<p>这种疾病如何影响人们，取决于哪个基因受到影响。</p>
+<h5 id="h25-h194">X-连锁高IgM综合征</h5>
+<p>在 X 连锁高 IgM 综合征中，B 细胞仅产生 IgM，而不产生其他类型的免疫球蛋白。IgM水平可能正常或偏高。</p>
+<p>此类型婴儿经常发生真菌 <em>耶氏肺孢子菌</em> 引起的肺炎。儿童在出生后的前2年内出现频繁的窦和肺部感染。</p>
+<p>许多儿童在青春期前死亡，而那些活得更长的儿童经常发生肝硬化或淋巴瘤。</p>
+<h5 id="h25-h195">常染色体隐性遗传高IgM综合征</h5>
+<p>一般而言，这些症状与X连锁型的症状相似。</p>
+<p>有几种常染色体隐性遗传形式。在其中的一些中，淋巴结、脾脏和扁桃体增大，并且可能发生自身免疫性疾病。在自身免疫疾病中，免疫系统攻击身体自身组织。</p>
+<h5 id="h25-h196">高IgM综合征的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>基因检测</p>
+</li>
+</ul>
+<p>医生根据症状怀疑有高IgM综合征。然后测量免疫球蛋白的水平。高水平或正常水平的 IgM 和低水平或不存在其他免疫球蛋白支持诊断。</p>
+<p>在可能的情况下，采用基因检测明确诊断。</p>
+<p>产前基因检测可以提供给考虑怀孕的女性，如果她们的家庭成员患有某些可能引起高IgM综合征的基因突变。</p>
+<h5 id="h25-h197">高IgM综合征的治疗</h5>
+<ul>
+<li>
+<p>免疫球蛋白</p>
+</li>
+<li>
+<p>有时可使用抗生素预防感染</p>
+</li>
+<li>
+<p>如果可能，进行干细胞移植</p>
+</li>
+</ul>
+<p>患有高IgM综合症的人通常会被免疫球蛋白替代一些缺失的免疫球蛋白。免疫球蛋白由从具有正常免疫系统的人的血液中获得的抗体组成。</p>
+<p>某些患有这种综合征的人被给予甲氧苄氨嘧啶/磺胺甲恶唑（一种抗生素）来预防 <em>耶氏肺孢子菌</em> 感染。</p>
+<p>如果可能，从具有相同组织类型的同胞获得干细胞进行移植。</p>
+<h5 id="h25-h198">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>免疫缺陷病基金会：高IgM综合征：高IgM综合征的综合信息，包括有关诊断和治疗的信息和给受影响患者的建议</li>
+</ol>
+<h4 id="h25-h199">白细胞粘附缺陷</h4>
+<p>白细胞粘附缺陷是一种免疫缺陷病，白细胞（白血球）不能正常发挥功能，导致频繁的软组织感染。</p>
+<ul>
+<li>
+<p>白细胞粘附缺陷的症状通常在婴儿期开始，并且包括软组织（例如牙龈、皮肤和肌肉）中的频繁感染。</p>
+</li>
+<li>
+<p>特殊血液检查可以帮助医生诊断本病。</p>
+</li>
+<li>
+<p>治疗涉及预防感染的抗生素和白细胞输注，但干细胞移植是唯一有效的治疗方法。</p>
+</li>
+</ul>
+<p>（另见免疫缺陷病概述。）</p>
+<p>白细胞粘附缺陷是一种原发性免疫缺陷病。它是一种常染色体隐性遗传病。即意味着从父母双方处各获得 1 个致病基因。</p>
+<p>在白细胞粘附缺陷中，白细胞表面缺乏几种蛋白质之一，这导致白细胞不能移动并附着（粘附）到血管和外来细胞。因此，白血球不易传播到感染部位，杀死和摄取细菌和其他外来入侵者。</p>
+<p>这种疾病有 3 种类型，通过受累免疫系统的特定生化部分进行区分。</p>
+<h5 id="h25-h200">白细胞粘附缺陷的症状</h5>
+<p>白细胞粘附缺陷症状常首发于婴儿期。</p>
+<p>在严重感染的婴儿中，感染在软组织中发生，例如牙龈、皮肤和肌肉。这些感染复发和/或变得更糟，受影响的组织可能死亡。感染区域没有脓液形成。感染变得越来越难以控制。</p>
+<p>伤口愈合不好。</p>
+<p>通常，脐带脱落缓慢，出生后需要3周或更长时间。正常情况下，脐带在出生后一两周内会自行脱落。</p>
+<p>大多数患有严重疾病的儿童在5岁前死亡，除非成功进行干细胞移植。</p>
+<p>受影响较轻的婴儿很少有严重的感染。他们可以在没有治疗的情况下一直活到成年。</p>
+<p>在患有一种白细胞粘附缺陷形式的儿童中，智力和身体发育通常较慢。</p>
+<h5 id="h25-h201">白细胞粘附缺陷的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>进行全血细胞计数。此外，特殊的血液检查，包括分析白细胞表面的蛋白质（称为流式细胞术），被用于诊断白细胞粘附缺陷。</p>
+<p>建议兄弟姐妹进行基因检测。</p>
+<h5 id="h25-h202">白细胞粘附缺陷的治疗</h5>
+<ul>
+<li>
+<p>抗生素</p>
+</li>
+<li>
+<p>粒细胞输血</p>
+</li>
+<li>
+<p>干细胞移植</p>
+</li>
+</ul>
+<p>治疗白细胞粘附缺陷包括通常连续给予抗生素以预防感染。粒细胞（一种白细胞）的输血也有帮助。</p>
+<p>然而，干细胞移植是唯一有效的治疗方法。已用于有特定基因突变的少数患者。它可能提供治愈。</p>
+<p>正在研究采用基因疗法治疗此病。</p>
+<p>对于一种类型的疾病患儿，服用岩藻糖（糖）补充剂可能有帮助</p>
+<h5 id="h25-h203">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>免疫缺陷病基金会：白细胞粘附缺陷：关于白细胞粘附缺陷的综合信息，包括有关诊断和治疗的信息和给受影响患者的建议</li>
+</ol>
+<h4 id="h25-h204">选择性免疫球蛋白 A (IgA) 缺乏症</h4>
+<p>选择性IgA缺乏症导致低水平的免疫球蛋白A（IgA）。IgG和IgM水平正常。</p>
+<ul>
+<li>
+<p>多数选择性 IgA 缺乏症病人没有症状或很少症状，但一些患者有慢性肺感染、鼻窦炎和其他疾病。</p>
+</li>
+<li>
+<p>医生通过测量血液中的免疫球蛋白水平来诊断疾病。</p>
+</li>
+<li>
+<p>抗生素用于治疗或有时预防感染。</p>
+</li>
+</ul>
+<p>选择性免疫球蛋白缺乏症通常是遗传的。它导致一个类型（类别）的抗体（免疫球蛋白）低水平，即便其他免疫球蛋白的水平正常。</p>
+<p>免疫系统能产生几个类别的免疫球蛋白，如免疫球蛋白A
+(IgA)、IgD、IgE、IgG和IgM。每一种类都以不同方式（另见抗体）保护机体免受感染。一种或多种免疫球蛋白缺乏会增加严重感染的风险。</p>
+<p>任何免疫球蛋白类别的水平都可能低，但最常见受影响的类别是IgA。</p>
+<p>选择性IgA缺乏症是最常见的原发性免疫缺陷病。它可能由特定基因的突变或药物（如苯妥英[用于治疗癫痫发作疾病]或柳氮磺吡啶[用于治疗类风湿性关节炎]）引起。尚不清楚基因突变的遗传模式，但是有选择性
+IgA 缺乏症家庭成员会使风险增加约 50 倍。</p>
+<p>某些患有选择性IgA缺乏症的人如果接触输血中的IgA或免疫球蛋白（从具有正常免疫系统的人的血液中获得的抗体），则会产生针对IgA的抗体。罕见情况下，这些抗IgA抗体可以在下一次给予这类患者输血或免疫球蛋白时触发重度过敏（超敏）反应。</p>
+<h5 id="h25-h205">选择性IgA缺乏症的症状</h5>
+<p>多数选择性IgA缺乏症病人很少症状或没有症状。其他患者出现慢性肺部感染、鼻窦炎，变态反应、哮喘、鼻息肉、慢性腹泻或罕见情况下自身免疫疾病，例如系统性红斑狼疮（狼疮）或炎症肠病（这通常引起经常复发或可能是严重的胃肠道症状）。一些人随时间推移出现普通变异型免疫缺乏症。</p>
+<p>一些患者自发地改善。寿命通常不受影响。如果发生自身免疫性疾病或另一种免疫性疾病（如普通变异型免疫缺陷病），寿命可能会缩短。</p>
+<h5 id="h25-h206">选择性IgA缺乏症的诊断</h5>
+<ul>
+<li>在接种疫苗前后进行血液检验以测量免疫球蛋白水平</li>
+</ul>
+<p>如果人们出现以下情况，则医生在这些人中怀疑选择性IgA缺乏症</p>
+<ul>
+<li>
+<p>反复感染</p>
+</li>
+<li>
+<p>对输血或免疫球蛋白出现超敏反应</p>
+</li>
+<li>
+<p>胃肠道症状可能因炎症肠病所致</p>
+</li>
+<li>
+<p>患有选择性IgA缺乏症、寻常可变性免疫缺乏症或自身免疫性疾病的家庭成员</p>
+</li>
+</ul>
+<p>可以检测血液免疫球蛋白水平来确诊。</p>
+<p>通常，人体的免疫系统会通过产生某种物质（例如抗体）并动员识别和/或攻击疫苗中所代表的特定细菌或病毒的白细胞来对疫苗作出反应。然后，只要接种疫苗的人暴露于特定细菌或病毒，免疫系统就会自动产生这些抗体，并采取其他措施来预防或减轻疾病。选择性IgA缺乏症患者不会对某种疫苗产生抗体。医生在接种疫苗前后测量IgA抗体（免疫球蛋白）水平。接种疫苗后无IgA增加有助于诊断。</p>
+<h5 id="h25-h207">选择性IgA缺乏症的治疗</h5>
+<ul>
+<li>
+<p>给予抗生素治疗或者有时预防感染</p>
+</li>
+<li>
+<p>对输血或免疫球蛋白有过敏反应的人使用医疗标识手环或标签</p>
+</li>
+</ul>
+<p>通常情况下，选择性IgA缺乏症不需要治疗。</p>
+<p>向患有感染的人给予抗生素。如果疾病严重，则事先给予抗生素以防止感染形成。</p>
+<p>对输血或免疫球蛋白有过敏反应的人应当携带医疗证件以警示医生采取这类反应的防护措施。</p>
+<p>如果药物停用，因使用药物产生的选择性 IgA 缺乏症通常会消退。</p>
+<h5 id="h25-h208">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>免疫缺陷病基金会：选择性IgA缺乏症：选择性IgA缺乏症的综合信息，包括有关诊断和治疗的信息和给受影响患者的建议</li>
+</ol>
+<h4 id="h25-h209">选择性抗体缺乏症伴正常免疫球蛋白</h4>
+<p>选择性抗体缺乏症伴正常免疫球蛋白的特征如下：对某些类型的抗原（体内外来物质）反应不充分，但是对其他抗原则不是如此，即便患者具有正常或接近正常水平的抗体（免疫球蛋白）。</p>
+<ul>
+<li>
+<p>有选择性抗体缺乏症伴正常免疫球蛋白的人有频繁鼻窦感染和肺部感染。</p>
+</li>
+<li>
+<p>医生通过测量血液中的免疫球蛋白水平和评估人们对疫苗的反应程度来诊断疾病。</p>
+</li>
+<li>
+<p>治疗包括接种肺炎球菌结合疫苗、治疗感染和预防感染的抗生素以及有时候使用免疫球蛋白。</p>
+</li>
+</ul>
+<p>（另见免疫缺陷病概述。）</p>
+<p>抗体（免疫球蛋白）是免疫系统产生的物质，可帮助机体抵御感染、癌症和异物。共有 5 个类别的免疫球蛋白：免疫球蛋白A
+(IgA)、IgD、IgE、IgG和IgM。每一种都以不同方式保护机体免受感染。一种或多种免疫球蛋白缺乏会增加严重感染的风险。</p>
+<p>选择性抗体缺乏症伴正常免疫球蛋白是一种原发性免疫缺陷病。它是频繁引起鼻窦感染和肺部感染的最常见免疫缺陷病之一。患有这种疾病的人对某些疫苗（称作多糖疫苗），例如一种肺炎球菌疫苗，具有不充分的免疫反应。</p>
+<p>疫苗含有预期用于防止细菌或病毒的抗原。通常，人体的免疫系统会通过产生某种物质（例如抗体）并动员识别和/或攻击疫苗中所代表的特定细菌或病毒的白细胞来对疫苗作出反应。然后，只要接种疫苗的人暴露于特定细菌或病毒，免疫系统就会自动产生这些抗体，并采取其他措施来预防或减轻疾病。选择性抗体缺乏者不会对多糖疫苗产生抗体。</p>
+<p>患病人出现许多鼻窦感染和肺部感染以及有时出现变态反应症状，例如慢性鼻漏和鼻塞（鼻炎）、皮疹和哮喘。疾病严重程度各异。</p>
+<p>一些儿童具有本身随时间消散的疾病形式。</p>
+<h5 id="h25-h210">诊断</h5>
+<ul>
+<li>进行血液检验以测量免疫球蛋白水平和对疫苗的反应</li>
+</ul>
+<p>直至2岁后才检查儿童的这种疾病，因为较小的健康儿童可能患有频繁的鼻窦感染和肺部感染及对某些疫苗的反应弱。</p>
+<p>检验由测量免疫球蛋白水平以及评估身体对应于疫苗多大程度产生免疫球蛋白的血液检验组成。正常水平的抗体和对某些疫苗的不充分反应证实本诊断。</p>
+<h5 id="h25-h211">治疗</h5>
+<ul>
+<li>
+<p>接种肺炎球菌结合疫苗</p>
+</li>
+<li>
+<p>治疗感染的抗生素</p>
+</li>
+<li>
+<p>有时使用免疫球蛋白</p>
+</li>
+</ul>
+<p>作为儿童常规疫苗接种的一部分，儿童接种肺炎球菌结合疫苗以预防肺炎球菌感染。具有正常免疫球蛋白的选择性抗体缺乏儿童对该疫苗有反应，这种疫苗与肺炎球菌多糖疫苗不同。</p>
+<p>治疗鼻窦感染和肺部感染和变态反应症状。偶尔，当治疗后感染继续复发时，人们被给予抗生素（如阿莫西林和甲氧苄氨嘧啶/磺胺甲恶唑）以防止感染复发。</p>
+<p>罕见情况下，当尽管使用这些抗生素，感染仍频繁复发时，给予人们免疫球蛋白（从免疫系统正常的人的血液获得的抗体）。免疫球蛋白可以静脉注射或皮下注射。</p>
+<h5 id="h25-h212">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>免疫缺陷病基金会：其他抗体缺乏症：选择性抗体缺陷的综合信息，包括有关诊断和治疗的信息和给受影响患者的建议</li>
+</ol>
+<h4 id="h25-h213">重症联合免疫缺陷病(SCID)</h4>
+<p>重症联合免疫缺陷病是导致低水平抗体（免疫球蛋白）和低或无T细胞（淋巴细胞）的原发性免疫缺陷病。</p>
+<ul>
+<li>
+<p>大部分患有重症联合免疫缺陷病的婴儿通常在 6 个月大前会出现肺炎、持续性病毒感染、鹅口疮和腹泻。</p>
+</li>
+<li>
+<p>医生通过测量血液中B细胞和T细胞的数量以及免疫球蛋白水平并进行测试以评估B细胞和T细胞的功能，从而诊断这种疾病。</p>
+</li>
+<li>
+<p>本病患者所处环境要受到保护以避免接触可能的感染。</p>
+</li>
+<li>
+<p>治疗涉及预防感染的抗生素和免疫球蛋白，但唯一有效的治疗方法是干细胞移植以及可能的基因治疗。</p>
+</li>
+</ul>
+<p>（另见免疫缺陷病概述。）</p>
+<p>重症联合免疫缺陷病是一种严重、可能致命的免疫缺陷病。它在出生时存在并且可以由许多不同基因中的突变引起。所有类型均为遗传性。</p>
+<p>最常见形式因X（性别）染色体上基因中的突变引起（称作X连锁疾病）并且几乎完全出现在男孩中。另一种形式是常染色体（非性连锁）隐性遗传病。即意味着从父母双方处各获得
+1 个致病基因。</p>
+<p>本疾病的另一种形式因缺乏腺苷脱氨酶所致。这种酶分解白细胞中的有毒物质，如果腺苷脱氨酶不足，则毒性物质堆积，杀死白细胞。因此，抗感染的白细胞较少。</p>
+<p>因为没有T细胞，以及没有T细胞的帮助，B细胞不能产生抗体（免疫球蛋白），因此免疫球蛋白水平低。</p>
+<p>此外，天然杀伤细胞功能不正常。天然杀伤细胞是一种白细胞，可识别并杀死异常细胞（例如某些感染的细胞和癌细胞）。</p>
+<p>在重症联合免疫缺陷病的人群中，免疫系统几乎无法抵御细菌、病毒和真菌。结果是反复持续感染。</p>
+<h5 id="h25-h214">SCID的症状</h5>
+<p>大部分患有重症联合免疫缺陷病的婴儿通常在 6 个月大前会出现肺炎、持续性病毒感染、鹅口疮和腹泻。也可能发生更严重的感染，包括 <em>肺孢子菌</em>
+肺炎。这些情况导致患儿不能正常生长发育（称发育停滞）。他们可能会出现脱屑性皮疹。</p>
+<p>所有患病婴儿具有严重发育不良的胸腺。</p>
+<p>如果不经治疗，这些孩子常在1岁前夭折。</p>
+<h5 id="h25-h215">SCID的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>可能是新生儿的筛查测试</p>
+</li>
+</ul>
+<p>症状会提示本病。血液检查可以检测 B 细胞和 T 细胞数目和免疫球蛋白水平以及评估 B 细胞和 T 细胞的功能。</p>
+<p>新生儿接受筛查，通过验血查看是否患有重症联合免疫缺陷，以确定他们是否具有异常 T 细胞或 T 细胞过少，即 T 细胞受体重排删除环 (TREC)
+检测。在美国许多州现在要求TREC检验全部新生儿。早期鉴定患有本疾病的婴儿可能有助于防止它们在童年死亡。</p>
+<p>医生可以使用基因测试以鉴定造成本疾病的突变并且因此有助于决定疾病有多严重及预后是什么。</p>
+<h5 id="h25-h216">SCID的治疗</h5>
+<ul>
+<li>
+<p>保护性隔离病房</p>
+</li>
+<li>
+<p>抗生素，抗真菌药物和免疫球蛋白预防感染</p>
+</li>
+<li>
+<p>干细胞移植</p>
+</li>
+<li>
+<p>有时更换腺苷脱氨酶或基因治疗</p>
+</li>
+</ul>
+<p>本病患者所处环境（称为保护性隔离）要受到保护以避免接触可能的感染。过去，患儿常被严格隔离，有时隔离在一个塑料帐篷里，所以本病曾被称为塑封男孩综合征。</p>
+<p>用抗生素和免疫球蛋白（从免疫系统正常的人的血液获得的抗体）治疗有助于防止感染，但无法治愈疾病。</p>
+<p>唯一有效的治疗是移植干细胞（例如，来自组织型相同的未患病同胞）。如果在 3 个月龄前行移植，几乎所有婴儿都会存活。</p>
+<p>如果腺苷脱胺酶缺乏且不能行骨髓干细胞移植，酶注射替代治疗有部分效果。</p>
+<p>基因治疗可能有效，这取决于重症联合免疫缺陷的类型。基因治疗过程是先从患儿骨髓内取出部分白细胞，在细胞内植入正常基因，然后将细胞会输到患儿体内。但是，这种疗法不能用于治疗X连锁形式的重症联合免疫缺陷病，因为白血病是这类治疗后的风险。</p>
+<h5 id="h25-h217">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>免疫缺陷病基金会：IDF和SCID中心：重症联合免疫缺陷病的综合信息，包括有关诊断和治疗的信息和给受影响患者的建议</li>
+</ol>
+<h4 id="h25-h218">各种脾病和免疫缺陷病</h4>
+<p>脾脏对于免疫系统功能非常重要。脾脏过滤血液，清除并破坏血流中的细菌和其他感染病原体。它还可以产生抗体（免疫球蛋白）。（另见免疫缺陷病概述。）</p>
+<p>对于生来无脾脏或者因为疾病脾脏受损或被切除的人来说，发生严重细菌感染的风险增加。</p>
+<p>没有脾脏的患者尤其需要肺炎球菌疫苗和 脑膜炎球菌疫苗。他们可能需要在与常规儿童期疫苗接种计划不同的时间接种这些疫苗。</p>
+<p>患有脾病或无脾的人在首个感染体征时给予抗生素。无脾的儿童要使用抗生素，通常为青霉素或氨苄西林，持续用药至 5
+岁，以防止血液感染。如果他们还患有免疫缺陷病，他们可以无限期用这些抗生素。</p>
+<h4 id="h25-h219">婴儿暂时性低免疫球蛋白血症</h4>
+<p>婴儿暂时性低免疫球蛋白血症，婴儿延迟生成正常量的抗体（免疫球蛋白）。</p>
+<p>（另见免疫缺陷病概述。）</p>
+<p>抗体（免疫球蛋白）是免疫系统产生的物质，可帮助机体抵御感染、癌症和异物。一种或多种免疫球蛋白缺乏会增加严重感染的风险。出生时免疫系统尚未完全发育。婴儿的免疫球蛋白多数来源于母体，在生前经胎盘转移到胎儿体内。母体的免疫球蛋白可以保护婴儿，直至婴儿可以自己生成，这通常发生于6月龄。几乎同时，来源于母体的免疫球蛋白水平下降。免疫球蛋白也通过母乳传播给接受母乳喂养的婴儿。</p>
+<p>婴儿暂时性低免疫球蛋白血症的患儿，延迟生成正常量的免疫球蛋白。因此，在3～6个月龄时开始免疫球蛋白水平减低，而大约12～36个月龄时恢复正常。</p>
+<p>暂时性低免疫球蛋白血症很少会导致严重感染，一般不被认为是真正的免疫缺陷病。然而，一些婴儿出现频繁的鼻窦感染、肺感染或消化道感染、念珠菌病（真菌感染）和/或脑膜炎。</p>
+<p>这种情况在早产儿比较常见，因为它们接受来源于母体的免疫球蛋白较少。</p>
+<p>血液检查可以检测免疫球蛋白水平以及评估疫苗接种后免疫球蛋白的生成。通常，患有本病的婴儿响应于对其所给予的疫苗和响应于它们所暴露的传染性生物产生正常量的抗体。然而，如果婴儿、尤其那些早产婴儿，频繁出现感染，则可以给予他们抗生素以防止更多感染形成。</p>
+<p>这种疾病可以持续数月至数年，但通常在不治疗的情况下消散。</p>
+<h5 id="h25-h220">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>免疫缺陷病基金会：婴儿暂时性低免疫球蛋白血症：婴儿暂时性低丙种球蛋白血症的综合信息，包括诊断信息和给看护者的建议</li>
+</ol>
+<h4 id="h25-h221">Wiskott-Aldrich综合征</h4>
+<p>Wiskott-Aldrich综合征是一种遗传性免疫缺陷病，特征为抗体（免疫球蛋白）生成异常，T细胞（淋巴细胞）功能异常，血小板计数减低和湿疹。</p>
+<ul>
+<li>
+<p>患有Wiskott-Aldrich综合征的人容易出血，首发症状通常是血性腹泻。</p>
+</li>
+<li>
+<p>诊断基于血液检查结果，有时还包括基因检测结果。</p>
+</li>
+<li>
+<p>需要行干细胞移植以延长生命。</p>
+</li>
+</ul>
+<p>（另见免疫缺陷病概述。）</p>
+<p>抗体（免疫球蛋白）是免疫系统产生的物质，可帮助机体抵御感染、癌症和异物。抗体由一种称为B细胞的白细胞产生。T细胞是白细胞，可识别并攻击外来细胞和物质。一种或多种免疫球蛋白缺乏或T细胞缺乏会增加严重感染的风险。</p>
+<p>Wiskott-
+Aldrich综合征是一种原发性免疫缺陷病。通常仅累及男孩。它因X（性别）染色体（称为X连锁疾病）上某基因的突变引起。这个基因编码的蛋白质是T细胞和B细胞（白细胞）发挥作用所需的。因此，本病这些细胞功能异常。B细胞不能正常生成免疫球蛋白。</p>
+<p>血小板（帮助凝血的细胞碎片）小且形状异常。脾脏将其清除和破坏，导致血小板数目下降（血小板减少症）。</p>
+<h5 id="h25-h222">Wiskott-Aldrich综合征的症状</h5>
+<p>因为血小板数目低，出血问题，通常血性腹泻，可能是首个症状。病人在年幼时就可以出现湿疹。</p>
+<p>因为免疫球蛋白水平低及T细胞功能异常，所以病毒性感染和细菌性感染的易患性、尤其呼吸道的病毒性感染和细菌性感染的易患性升高。形成癌症（例如淋巴瘤和白血病）和自身免疫疾病（例如溶血性贫血、炎症肠病和血管炎）的风险增加。</p>
+<p>预期寿命缩短。早亡最经常地因出血所致，但它可以因感染、自身免疫疾病或癌症所致。</p>
+<h5 id="h25-h223">Wiskott-Aldrich综合征的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>有时进行基因检测</p>
+</li>
+</ul>
+<p>血液检查可以帮助医生诊断Wiskott-Aldrich综合征。这些检测用于确定：</p>
+<ul>
+<li>
+<p>白细胞总数以及不同白细胞类型的百分数</p>
+</li>
+<li>
+<p>血小板数目</p>
+</li>
+<li>
+<p>免疫球蛋白水平</p>
+</li>
+<li>
+<p>针对疫苗和通常触发免疫反应的其他物质（抗原）产生的抗体的数量和类型</p>
+</li>
+<li>
+<p>T细胞功能</p>
+</li>
+</ul>
+<p>可以进行基因检测以鉴定突变并证实诊断。建议近亲进行。</p>
+<p>如果诊断出Wiskott-Aldrich综合征，医生会定期进行血液检查以检查白血病和淋巴瘤。</p>
+<h5 id="h25-h224">Wiskott-Aldrich综合征的治疗</h5>
+<ul>
+<li>
+<p>干细胞移植</p>
+</li>
+<li>
+<p>预防感染的药物</p>
+</li>
+<li>
+<p>替代缺失抗体的免疫球蛋白</p>
+</li>
+<li>
+<p>血小板输血</p>
+</li>
+<li>
+<p>有时使用艾曲泊帕</p>
+</li>
+<li>
+<p>有时使用基因疗法</p>
+</li>
+</ul>
+<p>需要行干细胞移植以延长生命。不进行干细胞移植，大部分患有 Wiskott-Aldrich 综合征的儿童在 15 岁前死亡。</p>
+<p>持续给予抗生素以防止感染，并且给予免疫球蛋白（从免疫系统正常的人的血液获得的抗体）以提供缺失的抗体，从而帮助防止感染。抗病毒药物（阿昔洛韦）可用于预防病毒感染。给予血小板输注以缓解出血问题。</p>
+<p>如果血小板计数太低，出血风险增加，可以输注血小板或使用药物艾曲泊帕。如果出血问题严重，医生可能会摘除脾（脾切除术）。然而，如果可能，则避免这种手术，因为它升高严重血液感染（败血症）的风险。基因疗法可以纠正基因突变并降低感染频率。</p>
+<h5 id="h25-h225">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>免疫缺陷病基金会：Wiskott-Aldrich综合征：关于Wiskott-Aldrich综合征的综合信息，包括有关诊断和治疗的信息和给受影响患者的建议</li>
+</ol>
+<h4 id="h25-h226">X连锁无丙种球蛋白血症</h4>
+<h5 id="h25-h227">（Bruton病）</h5>
+<p>X-连锁无丙种球蛋白血症是一种因X（性别）染色体上某基因突变所致的遗传性免疫缺陷病。本病导致无B细胞（一种淋巴细胞）和抗体（免疫球蛋白）水平很低或无抗体。</p>
+<ul>
+<li>
+<p>X连锁无丙种球蛋白血症的婴儿在约6个月大时开始出现鼻、耳、皮肤、鼻窦和肺部复发性咳嗽和/或感染。</p>
+</li>
+<li>
+<p>医生通过测量免疫球蛋白水平和B细胞数量来诊断疾病。</p>
+</li>
+<li>
+<p>免疫球蛋白在整个生命周期中给予，并且可以连续给予抗生素。</p>
+</li>
+</ul>
+<p>（另见免疫缺陷病概述。）</p>
+<p>抗体（免疫球蛋白）是免疫系统产生的物质，可帮助机体抵御感染、癌症和异物。抗体由一种称为B细胞的白细胞产生。一种或多种免疫球蛋白缺乏会增加严重感染的风险。</p>
+<p>X 连锁无丙种球蛋白血症是一种原发性免疫缺陷病，由 X（性别）染色体上的基因突变（称为X 连锁疾病）引起。X连锁疾病仅累及男孩。</p>
+<h5 id="h25-h228">X连锁无丙种球蛋白血症的症状</h5>
+<p>在出生后的前6个月，来自于母体的免疫球蛋白可以保护婴儿避免感染。在约6月龄，这些免疫球蛋白的水平开始下降，并且患病婴儿开始出现反复咳嗽、鼻感染（鼻炎）和/或耳、皮肤、窦和肺感染。这些感染通常归因于细菌例如肺炎球菌、链球菌和
+<em>嗜血杆菌</em> 。有时出现少见的脑部病毒感染。</p>
+<p>由于缺乏通常存在于扁桃体的 B 细胞，从而不能产生免疫球蛋白，所以扁桃体非常小，并且淋巴结无法形成。</p>
+<p>X-连锁无丙种球蛋白血症增加关节中形成感染（感染性关节炎）、因气道慢性炎症所致的不可逆性加宽（支气管扩张症）和某些癌症的风险。</p>
+<p>在早期诊断和治疗下，除非脑感染出现，否则寿命经常不受影响。</p>
+<h5 id="h25-h229">X连锁无丙种球蛋白血症的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>有时进行基因检测</p>
+</li>
+</ul>
+<p>进行血液检验以测量免疫球蛋白水平和B细胞数目。</p>
+<p>可以进行基因检测以确认X连锁无丙种球蛋白血症的诊断，但通常不需要。建议近亲进行检测。</p>
+<p>如果在他们的家族中发现导致X连锁无丙种球蛋白血症的突变，则建议产前基因筛查。</p>
+<h5 id="h25-h230">X连锁无丙种球蛋白血症的治疗</h5>
+<ul>
+<li>
+<p>免疫球蛋白</p>
+</li>
+<li>
+<p>抗生素</p>
+</li>
+</ul>
+<p>终生输注免疫球蛋白（从免疫系统正常的人的血液获得的抗体）以提供缺失的免疫球蛋白，从而帮助预防感染。免疫球蛋白可以静脉注射或皮下注射。</p>
+<p>细菌感染要及时应用抗生素，也可以长期应用抗生素。</p>
+<p>X连锁无丙种球蛋白血症患者不能接种含有活的但减弱的生物体（病毒或细菌）的疫苗。这些疫苗包括轮状病毒属疫苗、麻疹-腮腺炎-
+风疹疫苗、水痘（水痘）疫苗、一种水痘-带状疱疹（带状疱疹）疫苗、卡介苗（BCG）疫苗和流感疫苗作为鼻喷雾剂给予。</p>
+<p>即使应用了这些方法，仍然常出现慢性鼻窦和肺部感染。</p>
+<p>造血干细胞移植和基因疗法正在研究中。</p>
+<h5 id="h25-h231">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>免疫缺陷病基金会：无丙种球蛋白血症：X连锁和常染色体隐性：无丙种球蛋白血症的综合信息，包括有关诊断和治疗的信息和给受影响患者的建议</li>
+</ol>
+<h4 id="h25-h232">X连锁淋巴组织增生综合征</h4>
+<h5 id="h25-h233">（邓肯综合症）</h5>
+<p>X连锁淋巴组织增生综合征是由T细胞和天然杀伤细胞的异常引起的免疫缺陷病，并导致对Epstein-Barr病毒感染的异常反应。</p>
+<ul>
+<li>
+<p>携带X连锁淋巴组织增生综合征的人在感染Epstein-Barr病毒后会产生严重的，有时是致命性的传染性单核细胞增多症。</p>
+</li>
+<li>
+<p>医生通过基因检测以及有时其他检测来诊断这种疾病。</p>
+</li>
+<li>
+<p>需要干细胞移植以挽救生命并且可能治愈该疾病。</p>
+</li>
+</ul>
+<p>（另见免疫缺陷病概述。）</p>
+<p>T细胞是白细胞，可识别并攻击外来细胞和物质。天然杀伤细胞是一种T细胞，可识别并杀死异常细胞（例如某些感染的细胞和癌细胞）。T细胞缺乏或功能异常会增加严重感染的风险。</p>
+<p>X连锁淋巴组织增生综合征是一种原发性免疫缺陷病。它是一种X连锁隐性遗传病。X连锁意味着该病症是由于X（性）染色体上一个或多个基因的突变造成的。X连锁隐性遗传病仅发生于男孩。</p>
+<p>有两种类型，它们来自不同的基因突变，但引起类似的症状。</p>
+<p>在第一种类型中，过多的白细胞（帮助身体抵抗感染）是对Epstein-
+Barr病毒（EBV）感染反应产生。EBV可引起多种疾病，包括传染性单核细胞增多症。而且，天然杀伤细胞不能起作用。</p>
+<p>第二种类型可引起罕见但严重的疾病，称为噬血细胞性淋巴组织细胞增多症，这种疾病可导致婴幼儿免疫缺陷病。在噬血细胞性淋巴组织细胞增多症中，免疫系统中过多血细胞被激活。结果是广泛的炎症。有时这种过度激活是由感染性微生物（如EBV）触发的。</p>
+<h5 id="h25-h234">X连锁淋巴组织增生综合征的症状</h5>
+<p>通常，X连锁淋巴组织增生综合征患者在出现Epstein-
+Barr病毒（EBV）感染前无症状。然后，可出现严重的致命性感染性单核细胞增多症。肝功能障碍，导致肝衰竭。存活的患者可能出现其他疾病，如淋巴瘤、再生障碍性贫血（另一种免疫缺陷病）以及
+脾肿大。</p>
+<h5 id="h25-h235">X连锁淋巴组织增生综合征的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>基因检测</p>
+</li>
+<li>
+<p>有时进行骨髓活检</p>
+</li>
+</ul>
+<p>在患有严重 EBV 感染、其他特征性问题或具有类似症状的家庭成员的年轻男孩中，医生怀疑 X 连锁淋巴组织增生综合征。</p>
+<p>可通过基因检测确认诊断。然而，基因检测可能需要数周才能完成，因此医生可以进行专门的血液检查，例如流式细胞术（分析白细胞表面的蛋白质），以检查免疫细胞的异常情况。</p>
+<p>实验室和影像学检查每年进行一次，以检查淋巴瘤和贫血。有时也会进行骨髓活检来检查这些疾病。</p>
+<p>推荐家庭成员进行基因检测。</p>
+<p>如果在他们的家族中发现导致X连锁淋巴组织增生综合征的突变，则建议进行产前基因筛查。</p>
+<h5 id="h25-h236">X连锁淋巴组织增生综合征的治疗</h5>
+<ul>
+<li>干细胞移植</li>
+</ul>
+<p>约 80％ 接受干细胞移植的患者存活。但如果不进行移植，75% 的人会在 10 岁前死亡，所有的人在 40 岁前死亡。如果在 EBV
+感染或其他疾病变得太严重之前完成移植，可以治愈 X 连锁淋巴组织增生综合征。</p>
+<p>利妥昔单抗（一种改变免疫系统活性的药物）在移植前有助于预防严重的 EBV 感染。</p>
+<p>基因疗法目前在 X 连锁淋巴增生综合征患者中进行研究。</p>
+<h5 id="h25-h237">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>免疫缺陷病基金会：其他原发性细胞免疫缺陷病：原发性细胞免疫缺陷病的一般信息，包括诊断和治疗信息</li>
+</ol>
+<h4 id="h25-h238">ZAP-70缺乏</h4>
+<p>ZAP-70（zeta相关蛋白70）缺乏是免疫系统的遗传疾病，导致T细胞异常，阻止T细胞被激活以抵抗特定感染。</p>
+<p>（另见免疫缺陷病概述。）</p>
+<p>T细胞是白细胞，可识别并攻击外来细胞和物质。T细胞缺乏或功能异常会增加严重感染的风险。ZAP-70缺乏是原发性免疫缺陷病。其遗传是常染色体隐性遗传。</p>
+<p>在婴幼儿中，ZAP-70缺乏引起的反复感染与重症联合免疫缺陷病(SCID)中反复感染相似。但是，在儿童几岁之前，不能确诊这种缺陷。</p>
+<p>血液检查可以检测B细胞和T细胞数目和免疫球蛋白水平以及评估B细胞和T细胞功能。</p>
+<p>除非儿童接受了干细胞移植，否则该疾病是致命的。</p>
+<h5 id="h25-h239">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>免疫缺陷病基金会：原发性免疫缺陷病的一般信息，包括诊断和治疗信息</li>
+</ol></div>
+<div class="pager"><a href="section_24.html"><span class="dir">上一节</span>血液紊乱</a><a href="section_26.html" style="text-align:right"><span class="dir">下一节</span>骨、关节及肌肉疾病</a></div>
+</div>
+<button class="totop" id="totop" onclick="scrollTo(0,0)" title="回到顶部">↑</button>
+<script>
+(function(){
+  // 跨页锚点：直接定位，不要从顶部缓慢滑下来
+  if(location.hash){
+    var hit=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(hit){
+      var sb=document.documentElement.style.scrollBehavior;
+      document.documentElement.style.scrollBehavior='auto';
+      hit.scrollIntoView();
+      setTimeout(function(){document.documentElement.style.scrollBehavior=sb||'';},0);
+    }
+  }
+  var bar=document.getElementById('bar'),totop=document.getElementById('totop');
+  function onScroll(){
+    var h=document.documentElement;
+    var top=h.scrollTop||document.body.scrollTop;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(top/max*100):0)+'%';
+    totop.classList.toggle('show',top>600);
+    spy();
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // 字号
+  function setFs(d){
+    var cur=parseFloat(getComputedStyle(document.body).fontSize);
+    var n=Math.min(22,Math.max(14,cur+d*0.5));
+    document.body.style.fontSize=n+'px';
+    localStorage.setItem('docfs',n);
+  }
+  window.setFs=setFs;
+  var saved=localStorage.getItem('docfs');
+  if(saved) document.body.style.fontSize=saved+'px';
+
+  // 页码
+  var pgOn=localStorage.getItem('showpg')==='1';
+  function applyPg(){
+    document.body.classList.toggle('hide-pg',!pgOn);
+    document.getElementById('pgBtn').classList.toggle('on',pgOn);
+  }
+  window.togglePg=function(){pgOn=!pgOn;localStorage.setItem('showpg',pgOn?'1':'0');applyPg();};
+  applyPg();
+
+  // 目录筛选
+  var f=document.getElementById('olFilter');
+  f.addEventListener('input',function(){
+    var v=f.value.trim();
+    document.querySelectorAll('#outline details').forEach(function(d){
+      d.classList.toggle('hidden', v && d.textContent.indexOf(v)<0);
+      if(v) d.open=true;
+    });
+    document.querySelectorAll('#outline .leaf').forEach(function(a){
+      a.classList.toggle('hidden', v && a.textContent.indexOf(v)<0);
+    });
+  });
+
+  // 滚动高亮
+  var links={},ids=[];
+  document.querySelectorAll('#outline a[href^="#"]').forEach(function(a){
+    var id=a.getAttribute('href').slice(1); links[id]=a; ids.push(id);
+  });
+  var current=null;
+  function spy(){
+    var best=null;
+    for(var i=0;i<ids.length;i++){
+      var el=document.getElementById(ids[i]);
+      if(!el) continue;
+      if(el.getBoundingClientRect().top<120) best=ids[i]; else break;
+    }
+    if(best===current) return; current=best;
+    document.querySelectorAll('#outline a.active').forEach(function(a){a.classList.remove('active');});
+    if(best&&links[best]){
+      links[best].classList.add('active');
+      var d=links[best].closest('details'); if(d&&!d.open) d.open=true;
+    }
+  }
+
+  // 移动端点目录后关闭
+  document.querySelectorAll('#outline a').forEach(function(a){
+    a.addEventListener('click',function(){document.body.classList.remove('nav-open');});
+  });
+})();
+</script>
+</body></html>

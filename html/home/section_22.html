@@ -1,0 +1,1676 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>默沙东诊疗手册 · 家庭版 · 药物</title><style>
+:root{
+  --bg:#f5f6f8; --paper:#ffffff; --ink:#1b1f24; --ink2:#454c54; --muted:#8b929b;
+  --line:#e9ebef; --accent:#0b6b62; --accent-soft:#e9f4f1; --warn:#b42318; --warn-soft:#fff5f4;
+  --shadow:0 1px 2px rgba(16,24,40,.04), 0 10px 30px rgba(16,24,40,.05);
+  --fs:17px; --lh:1.9; --sw:304px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:var(--fs);line-height:var(--lh);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* 顶栏 */
+.topbar{position:fixed;inset:0 0 auto 0;height:56px;z-index:60;display:flex;align-items:center;gap:12px;
+  padding:0 18px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tb-back{font-size:13.5px;color:var(--ink2);white-space:nowrap;padding:6px 10px;border-radius:8px}
+.tb-back:hover{background:#f0f2f5;text-decoration:none}
+.tb-title{font-size:14.5px;font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+.tb-tools{display:flex;align-items:center;gap:4px}
+.tb-btn{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;height:30px;min-width:30px;
+  padding:0 8px;font-size:13px;cursor:pointer;line-height:1}
+.tb-btn:hover{background:#f4f6f8;border-color:#dfe3e8}
+.tb-btn.on{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:transparent}
+.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .1s linear}
+
+/* 侧栏 */
+.sidebar{position:fixed;top:56px;left:0;bottom:0;width:var(--sw);padding:16px 12px 48px;overflow-y:auto;
+  border-right:1px solid var(--line);background:var(--bg);z-index:40}
+.sidebar::-webkit-scrollbar{width:8px}
+.sidebar::-webkit-scrollbar-thumb{background:#d8dce1;border-radius:8px}
+.ol-head{font-size:12px;letter-spacing:.12em;color:var(--muted);margin:4px 0 8px 10px}
+.ol-filter{width:100%;padding:8px 11px;border:1px solid var(--line);border-radius:9px;margin-bottom:12px;
+  font-size:13px;background:#fff;color:var(--ink);outline:none}
+.ol-filter:focus{border-color:#bfe0d8;box-shadow:0 0 0 3px var(--accent-soft)}
+.outline{font-size:13.5px;line-height:1.55}
+.outline details{margin:0}
+.outline summary{list-style:none;cursor:pointer;padding:7px 10px;border-radius:8px;font-weight:600;color:#2b3238;
+  display:flex;gap:7px;align-items:flex-start}
+.outline summary::-webkit-details-marker{display:none}
+.outline summary:before{content:"▸";font-size:10px;color:#aab1b9;line-height:1.9;flex:none;display:inline-block;transition:transform .15s}
+.outline details[open]>summary:before{transform:rotate(90deg)}
+.outline summary:hover{background:#eceff2}
+.outline .leaf{display:block;padding:7px 10px;border-radius:8px;color:var(--ink2);font-weight:600}
+.outline .leaf:hover{background:#eceff2;text-decoration:none}
+.outline .sub{padding:2px 0 8px 0}
+.outline .sub a{display:block;padding:5px 10px 5px 22px;border-radius:8px;color:#3d444c;font-size:13px;
+  line-height:1.5;font-weight:600}
+.outline .sub a.lv4{padding-left:34px;font-size:12.5px;color:#6f777f;font-weight:400}
+.outline .sub a.lv4:hover{color:#2b3238}
+.outline .sub a.lv5,.outline .sub a.lv6{display:none}
+.outline .sub a:hover{background:#eceff2;text-decoration:none}
+.outline a.active{background:var(--accent-soft)!important;color:var(--accent)!important;font-weight:600}
+.outline .hidden{display:none}
+
+/* 正文 */
+.main{margin-left:var(--sw);padding:78px 32px 120px}
+.doc{width:100%;max-width:860px;margin:0 auto;word-wrap:break-word;overflow-wrap:break-word;background:var(--paper);border-radius:16px;padding:56px 64px 88px;box-shadow:var(--shadow)}
+.doc>:first-child{margin-top:0}
+.doc h1{font-size:31px;line-height:1.32;font-weight:700;letter-spacing:-.01em;margin:0 0 10px}
+.doc h2{font-size:23px;line-height:1.45;font-weight:700;margin:2.4em 0 .7em;padding-bottom:.45em;border-bottom:1px solid var(--line)}
+.doc h3{font-size:19.5px;line-height:1.5;font-weight:700;margin:2.1em 0 .5em;scroll-margin-top:72px}
+.doc h4{font-size:17.5px;line-height:1.55;font-weight:600;margin:1.8em 0 .4em;color:#20272e;scroll-margin-top:72px}
+.doc h5{font-size:16px;line-height:1.6;font-weight:600;margin:1.6em 0 .3em;color:#586470}
+.doc p.cap{font-size:15px;line-height:1.85;color:#59636d;margin:1.2em 0 .2em;font-weight:600}
+.doc p.cap+ p{margin-top:.2em}
+.doc h6{font-size:14px;line-height:1.6;font-weight:600;margin:1.4em 0 .2em;color:#7d8791}
+.doc h2:first-of-type{margin-top:1.4em}
+.doc [id]{scroll-margin-top:74px}
+.doc p:has(> a[id]:only-child){margin:0}
+.doc p{margin:0 0 1.05em}
+.doc ul,.doc ol{margin:0 0 1.15em;padding-left:1.45em}
+.doc li{margin:.28em 0}
+.doc li>p{margin:0 0 .3em}
+.doc strong{font-weight:600;color:#101418}
+.doc em{font-style:normal;color:#2a3138;background:#fbf7ea;padding:0 .1em;border-radius:2px}
+.doc blockquote{margin:1.4em 0;padding:14px 18px;background:#f7faf9;border-left:3px solid #9dd0c5;
+  border-radius:0 10px 10px 0;color:var(--ink2);font-size:15.5px;line-height:1.8}
+.doc blockquote p:last-child{margin-bottom:0}
+.doc h1+blockquote{margin:14px 0 30px;padding:14px 18px;background:#fafbfc;border:1px solid var(--line);
+  border-left:3px solid #e2e6ea;border-radius:10px;font-size:13px;line-height:2.05;color:var(--muted)}
+.doc code{background:#f1f3f5;padding:.12em .38em;border-radius:4px;font-size:.9em;font-family:ui-monospace,Consolas,monospace}
+.doc hr{border:none;border-top:1px solid var(--line);margin:2.2em 0}
+.doc img{max-width:100%;height:auto;border-radius:10px}
+.table-wrap{overflow-x:auto;margin:1.4em 0;border:1px solid var(--line);border-radius:10px;-webkit-overflow-scrolling:touch}
+.doc table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.7}
+.doc th,.doc td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.doc th{background:#f7f9fa;font-weight:600;white-space:nowrap}
+.doc tr:last-child td{border-bottom:none}
+
+/* 页码标记 */
+.pgmark{display:flex;align-items:center;gap:14px;margin:26px 0 18px;color:#c2c8cf;
+  font-size:11px;letter-spacing:.14em;user-select:none;font-variant-numeric:tabular-nums}
+.pgmark:before,.pgmark:after{content:"";flex:1;height:1px;background:var(--line)}
+body.hide-pg .pgmark{display:none}
+
+/* 前置页折叠 */
+.front{background:#fafbfc;border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin:18px 0 26px}
+.front summary{cursor:pointer;font-size:13.5px;color:var(--muted);list-style:none}
+.front summary::-webkit-details-marker{display:none}
+.front summary:before{content:"▸ "}
+.front[open] summary:before{content:"▾ "}
+.front .inner{margin-top:14px;font-size:14px;color:var(--muted);line-height:1.8}
+.front .inner h1,.front .inner h2,.front .inner h3{font-size:15px;margin:.8em 0 .3em;border:none;padding:0}
+.front .inner .pgmark{margin:12px 0 10px}
+
+/* 翻页 */
+.pager{max-width:860px;margin:22px auto 0;display:flex;gap:12px;justify-content:space-between}
+.pager a{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 18px;
+  font-size:14px;box-shadow:var(--shadow)}
+.pager a:hover{border-color:#bfe0d8;text-decoration:none}
+.pager .dir{display:block;font-size:12px;color:var(--muted);margin-bottom:2px}
+
+.totop{position:fixed;right:26px;bottom:26px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--ink2);font-size:17px;cursor:pointer;box-shadow:var(--shadow);z-index:50;display:none}
+.totop.show{display:block}
+
+/* 导航首页 */
+.nav{max-width:1080px;margin:0 auto;padding:52px 24px 96px}
+.hero{padding:8px 4px 26px}
+.hero .kicker{font-size:12.5px;letter-spacing:.16em;color:var(--accent);margin-bottom:10px}
+.hero h1{margin:0 0 10px;font-size:34px;line-height:1.3;letter-spacing:-.015em}
+.hero p{margin:0;color:var(--ink2);font-size:15.5px;max-width:640px}
+.searchbox{margin-top:22px;display:flex;gap:10px;max-width:720px}
+.searchbox input{flex:1;padding:15px 18px;border:1px solid var(--line);border-radius:12px;font-size:16px;
+  background:#fff;box-shadow:var(--shadow);outline:none;color:var(--ink)}
+.searchbox input:focus{border-color:#bfe0d8;box-shadow:0 0 0 4px var(--accent-soft)}
+.searchbox button{padding:15px 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer}
+.results{margin-top:14px;max-width:720px}
+.result{display:block;background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 15px;margin:7px 0;font-size:14.5px}
+.result:hover{border-color:#bfe0d8;text-decoration:none}
+.result .meta{color:var(--muted);font-size:12.5px;margin-left:8px}
+
+.danger{background:var(--warn-soft);border:1px solid #f6d5d2;border-radius:14px;padding:18px 22px;margin:8px 0 4px}
+.danger h3{color:var(--warn);margin:0 0 8px;font-size:15.5px}
+.danger ul{margin:0;padding-left:20px;font-size:14.5px;color:#5d3430;line-height:1.85}
+
+.sec{margin-top:44px}
+.sec h2{font-size:19px;margin:0 0 4px;font-weight:700}
+.sec .hint{font-size:13.5px;color:var(--muted);margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;color:var(--ink2);border:1px solid var(--line);border-radius:20px;padding:7px 15px;
+  font-size:13.5px;cursor:pointer}
+.chip:hover{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+.tile h3{margin:0 0 4px;font-size:15.5px;display:flex;align-items:center;gap:8px;font-weight:600}
+.tile h3 .ico{font-size:15px;opacity:.9}
+.tile p{margin:0;font-size:13px;color:var(--muted);line-height:1.65}
+.tile-link{display:block;position:relative;transition:border-color .15s,transform .15s}
+.tile-link:after{content:"→";position:absolute;right:16px;top:14px;color:#c8d0d4;font-size:15px}
+.tile-link:hover:after{color:var(--accent)}
+.tile-link:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px)}
+.tile-link h3{margin-bottom:6px}
+.crow{display:flex;gap:14px;padding:9px 2px;border-bottom:1px solid var(--line);font-size:14px;align-items:baseline}
+.crow:last-child{border-bottom:none}
+.cname{width:112px;flex:none;color:var(--ink);font-weight:600;font-size:13.5px}
+.clinks{display:flex;flex-wrap:wrap;gap:5px 7px}
+.clinks a{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;line-height:1.7;
+  background:#eff2f4;color:#5c656d;transition:background .12s,color .12s}
+.clinks a.l{background:#f6f1ea;color:#7b6a54}
+.clinks a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.catlist{background:#fff;border:1px solid var(--line);border-radius:13px;padding:6px 20px;box-shadow:var(--shadow)}
+.tile .links{display:flex;flex-wrap:wrap;gap:6px 12px}
+.tile .links a{font-size:13px;color:var(--ink2)}
+.tile .links a:hover{color:var(--accent)}
+
+/* 首页核心关注九宫格 */
+.coregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.core{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 16px 14px;
+  position:relative;transition:border-color .15s,transform .15s,box-shadow .15s}
+.core:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px);
+  box-shadow:0 6px 18px rgba(16,24,40,.06)}
+.core .n{display:block;font-size:11px;letter-spacing:.12em;color:#b0b7bf;margin-bottom:7px;
+  font-variant-numeric:tabular-nums}
+.core b{display:block;font-size:15.5px;font-weight:600;color:var(--ink)}
+.core em{display:block;font-style:normal;font-size:13px;color:var(--muted);line-height:1.6;margin-top:4px}
+.core:after{content:"→";position:absolute;right:14px;top:14px;color:#d2d8dd;font-size:13px}
+.core:hover:after{color:var(--accent)}
+.tailnote{margin:14px 0 0;font-size:13px;color:var(--muted);line-height:1.7}
+.tailnote a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+@media (max-width:760px){
+  .coregrid{grid-template-columns:repeat(2,1fr)}
+  .core{padding:13px 14px}
+}
+@media (max-width:470px){
+  .coregrid{grid-template-columns:1fr}
+}
+.bookrow{display:flex;align-items:flex-start;gap:16px;background:#fff;border:1px solid var(--line);
+  border-radius:13px;padding:18px 20px;margin-bottom:10px;box-shadow:var(--shadow)}
+.bookrow .num{font-size:12px;color:var(--muted);letter-spacing:.1em;padding-top:3px;width:26px;flex:none}
+.bookrow h3{margin:0 0 4px;font-size:16px}
+.bookrow p{margin:0 0 8px;font-size:13.5px;color:var(--muted);line-height:1.65}
+.bookrow .tag{color:#9aa2ab!important;font-size:12.5px!important;margin-top:6px!important}
+.bookrow .open{font-size:13.5px;white-space:nowrap;padding-top:2px}
+.steps{counter-reset:s}
+.steps li{margin:.5em 0;font-size:14.5px;color:var(--ink2)}
+.foot{margin-top:52px;font-size:12.5px;color:var(--muted);line-height:1.9;border-top:1px solid var(--line);padding-top:20px}
+.notice{font-size:13px;color:var(--muted);margin-top:8px}
+
+.menu-btn{display:none}
+@media (max-width:1000px){
+  :root{--sw:0px}
+  .sidebar{transform:translateX(-100%);transition:transform .22s ease;width:290px;background:#fff}
+  body.nav-open .sidebar{transform:none;box-shadow:0 10px 40px rgba(0,0,0,.14)}
+  .main{margin-left:0;padding:74px 14px 100px}
+  .doc{padding:30px 22px 56px;border-radius:12px}
+  .doc h1{font-size:25px}.doc h2{font-size:20px}.doc h3{font-size:18px}.doc h4{font-size:16.5px}
+  .tb-title{display:none}
+  .menu-btn{display:inline-block}
+  .nav{padding:34px 16px 80px}
+  .hero h1{font-size:26px}
+  .searchbox{flex-direction:column}
+  .bookrow{flex-direction:column;gap:10px}
+}
+@media print{
+  .topbar,.sidebar,.pager,.totop,.front{display:none}
+  .main{margin:0;padding:0}
+  .doc{box-shadow:none;padding:0;max-width:none}
+  .pgmark{color:#999}
+}
+</style></head><body class="hide-pg">
+<div class="topbar">
+  <button class="tb-btn menu-btn" onclick="document.body.classList.toggle('nav-open')" title="目录">☰</button>
+  <a class="tb-back" href="../index.html">← 首页</a>
+  <div class="tb-title">默沙东诊疗手册 · 家庭版 · 药物</div>
+  <div class="tb-tools">
+    <button class="tb-btn" onclick="setFs(-1)" title="缩小字号">A－</button>
+    <button class="tb-btn" onclick="setFs(1)" title="放大字号">A＋</button>
+    <button class="tb-btn" id="pgBtn" onclick="togglePg()" title="显示/隐藏原书页码">页码</button>
+  </div>
+  <div class="progress"><i id="bar"></i></div>
+</div>
+<aside class="sidebar" id="sidebar">
+  <div class="ol-head">本页目录</div>
+  <input id="olFilter" class="ol-filter" placeholder="筛选标题…">
+  <nav class="outline" id="outline"><details open><summary>药物</summary><div class="sub"><a class="lv3" href="#h22-h2">药物概述</a><a class="lv4" href="#h22-h3">药物安全性和有效性概述</a><a class="lv4" href="#h22-h8">评估药物的有效性和安全性</a><a class="lv4" href="#h22-h18">用药错误</a><a class="lv4" href="#h22-h25">药物不良反应</a><a class="lv3" href="#h22-h32">给药和药物代谢动力学</a><a class="lv4" href="#h22-h33">给药和药物代谢动力学简介</a><a class="lv4" href="#h22-h34">给药</a><a class="lv4" href="#h22-h47">药物的吸收</a><a class="lv4" href="#h22-h53">体内药物分布</a><a class="lv4" href="#h22-h54">药物的代谢</a><a class="lv4" href="#h22-h55">药物的消除</a><a class="lv4" href="#h22-h59">纳米医学</a><a class="lv3" href="#h22-h60">商品名与仿制药</a><a class="lv4" href="#h22-h61">仿制药和药物命名概述</a><a class="lv4" href="#h22-h65">仿制药的生物等效性与可互换性</a><a class="lv4" href="#h22-h70">生物制剂</a><a class="lv3" href="#h22-h72">药物效应动力学</a><a class="lv4" href="#h22-h73">药物效应动力学的定义</a><a class="lv4" href="#h22-h74">药物作用</a><a class="lv4" href="#h22-h78">作用部位的选择性</a><a class="lv3" href="#h22-h83">影响药物反应的因素</a><a class="lv4" href="#h22-h84">药物反应概述</a><a class="lv4" href="#h22-h86">服药依从性</a><a class="lv4" href="#h22-h91">药物相互作用</a><a class="lv4" href="#h22-h101">基因组成与药物反应</a><a class="lv4" href="#h22-h102">药物耐受性和抗药性</a><a class="lv3" href="#h22-h106">非处方药</a><a class="lv4" href="#h22-h107">非处方药概述</a><a class="lv4" href="#h22-h114">非处方药使用的注意事项</a></div></details></nav>
+</aside>
+<div class="main">
+
+<div class="doc" id="doc"><h2 id="h22-h1">药物</h2>
+<h3 id="h22-h2">药物概述</h3>
+<h4 id="h22-h3">药物安全性和有效性概述</h4>
+<p>药物为任何用以诊断、治愈、缓解、治疗或预防疾病，或影响机体结构、功能的物质（食品和器械除外）。（口服避孕药是影响身体功能而非疾病的一种药物示例）
+简单可行的对药物的定义是任何影响机体及其生命过程的物质。</p>
+<p>药物在英文中除了称“Medication”，还称“drug”。对于某些人来说，“drug”一词特指那种可以产生欣快感、并非出于医疗目的使用的物质。有史以来，在无医疗需求的情况下使用影响意识的药物总是与正当使用药物共存。一部分此类药物有合理合法的医学目的，其他的则没有（请参见物质相关性障碍概述）。</p>
+<h5 id="h22-h4">处方药或非处方药</h5>
+<p>在美国法律中，药物分为两类：处方药和非处方药。</p>
+<p><strong>处方药</strong>
+——在医生监督下可安全使用的药物，须凭由政府批准的执业专科医生（如内科医生、牙科医生、足科医生、从业护士、医生助理或兽医）开具的处方才能获得。</p>
+<p><strong>非处方药</strong> ——认定在无医学监督情况下也可安全使用的药物（如阿司匹林），直接售卖给消费者或经柜台销售。在美国，美国食品药品管理局 (FDA)
+为判定药物为处方药或非处方药的政府机构。</p>
+<p>膳食补充剂可以含有维生素、氨基酸、矿物质和药草或其他的植物源性生物质（植物药)。由于这些产品的目的是补充饮食，而不是治疗或预防疾病，因此它们不被归类为药物，在上市前无需获得
+FDA
+的批准。这些产品不必达到与药品相同的安全性和有效性标准，生产商也不得声称产品可治疗特定的病症。如果不正确使用或大量使用它们，膳食补充剂可能会引起健康问题。此外，对于特定的健康状况，服用膳食补充剂而不是医务人员开具的药物，可能会导致病情恶化或没有改善。</p>
+<h5 id="h22-h5">药物名称</h5>
+<p>了解些许药物命名的知识可能有助于理解药品说明书。每种药品都至少有三个名称——化学名、通用名（非专利名或正式名）、商品名（专用名或商标名）（请参见侧边栏名称里有什么？）。</p>
+<p><strong>化学名</strong> 表述药物的原子或分子结构。药物的化学名通常很复杂，且使用不便，因此给予了药物通用名称。</p>
+<p>某一类药物的<strong>通用名</strong> 通常有相同的结尾。例如，治疗诸如高血压等疾病的所有β受体阻滞药的名称均以“lol（洛尔）”结尾，如美托洛尔、普萘洛尔。</p>
+<p><strong>商品名</strong>
+由生产或分销药品的制药公司选择。获得专利的药物通常以商品名出售（品牌药）。在制药公司专利失效后生产的品牌药的仿制形式产品可以按通用名（例如布洛芬）或按制造商自有商品名出售。</p>
+<h5 id="h22-h6">药物分组和类别</h5>
+<p>理解药物属于哪个类别也有用。通常药物按治疗作用分类，即按药物被用来治疗何种疾病分类。例如，用于治疗高血压的药物称为抗高血压药，用于治疗呕吐的药物称为止吐药。</p>
+<p>每一个治疗类别下，药物又被细分成亚类。一些亚类是基于药物在体内的作用机制。例如，利尿药、钙通道阻滞剂、β受体阻滞药和血管紧张素转换酶（ACE）抑制药等都是抗高血压药类别中作用机制不同的各亚类药物。</p>
+<h5 id="h22-h7">充分利用药物治疗</h5>
+<p>有病症的患者可以向医生、护士或药剂师告知以下情况，使自己的治疗方案尽可能安全有效：</p>
+<ul>
+<li>
+<p>感觉哪里不舒服</p>
+</li>
+<li>
+<p>近几周服用过哪些药物（处方药和非处方药）和膳食补充剂（包括草药）</p>
+</li>
+<li>
+<p>是否有药物、食物或其他物质的过敏史及异常反应</p>
+</li>
+<li>
+<p>是否有特殊的饮食习惯或食物禁忌</p>
+</li>
+<li>
+<p>是否怀孕、计划怀孕或者正在哺乳</p>
+</li>
+</ul>
+<p>此外，患者还可以通过以下方式帮助确保安全有效地使用药物：</p>
+<ul>
+<li>
+<p>了解所服用药品的商品名、通用名或两者兼有</p>
+</li>
+<li>
+<p>不论处方药还是非处方药，服药前应仔细阅读包装上的药品说明书</p>
+</li>
+<li>
+<p>明确药物的适应症，了解药物是否已起效，以及药物可能具有的副作用</p>
+</li>
+<li>
+<p>了解正确的服药剂量、服药次数和服药时间</p>
+</li>
+<li>
+<p>知道药物应当服用多长时间</p>
+</li>
+<li>
+<p>明确漏服药物时应如何处理</p>
+</li>
+<li>
+<p>使用简单的工具，如图表或药物整理器，以便在正确的时间服药</p>
+</li>
+<li>
+<p>使用有刻度的量勺，而不是家用量勺来量取液体药物</p>
+</li>
+<li>
+<p>除非医嘱要求，否则不要咀嚼、掰开、研碎胶囊或片剂</p>
+</li>
+<li>
+<p>服药期间不饮酒（如有建议）</p>
+</li>
+<li>
+<p>正确贮存药品（阴凉处、干燥处、避光、放在儿童和宠物接触不到的地方）</p>
+</li>
+<li>
+<p>用药治疗特定病症结束后妥善处置药物</p>
+</li>
+<li>
+<p>妥善处置过期药物</p>
+</li>
+<li>
+<p>不要误用他人的处方药</p>
+</li>
+<li>
+<p>随身携带药物清单</p>
+</li>
+<li>
+<p>检查病历中的药物清单是否正确（与医生、护士或药剂师核对清单，或登录患者账户或门户网站）。</p>
+</li>
+<li>
+<p>如有任何疑问，请联系医务人员或药剂师</p>
+</li>
+</ul>
+<p>安全用药取决于个人当前的医疗问题和其他药物、既往病史和家族史、遵循安全用药规范以及按照医务人员的建议进行后续治疗。</p>
+<h4 id="h22-h8">评估药物的有效性和安全性</h4>
+<p>药物开发是发现或创造新药并证明其有效性和安全性的过程。因为所有药物在起效同时也会对身体造成伤害，安全性是相对的。常用的有效剂量与引起严重的、甚至是威胁生命的不良反应的剂量之间的差异，称为安全系数。安全系数大是理想选择，但是当治疗危险疾病或没有其他选项时，往往必须接受较小的安全系数。</p>
+<p>理想情况下，药物既有效，也基本安全。青霉素就是一个例子。青霉素即使剂量很大，也几乎无毒，除非是对它过敏的人。相比之下，巴比妥类药物曾被普遍用作助眠剂，但现在已很少作为处方药使用。巴比妥类药物无论是作为治疗药物还是违禁药物使用，都会干扰呼吸，危险地降低血压，过量服用还会导致死亡。而医生更常开处新一代助眠药（如替马西泮和唑吡坦），因为它们的安全范围比巴比妥类更广。</p>
+<p>很难设计出同时有较大的安全系数、有效且不良反应少的药物。因此，有时也会使用一些安全系数小的药物。例如，服用华法林（一种“血液稀释剂”或抗凝剂）预防血液凝固，但可能引起大出血。当血液凝固的风险非常大，必须承受出血的风险时，就会使用这种药物。服用华法林的患者需要经常接受监测，以确保调整剂量，使预防血栓的效果维持在适当的水平，而不会不必要地增加出血风险。</p>
+<p>为确保治疗方案尽可能安全有效，患者应告知医务人员其病史、正在使用的药物（包括非处方药）和膳食补充剂（包括草药）以及任何其他相关健康信息。另外，医生、护士或药师应向患者解释治疗目标、药物不良反应类型和其他可能出现的问题，使患者最大程度参与到治疗方案中。</p>
+<h5 id="h22-h9">了解更多信息</h5>
+<p>以下是一些可能有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>临床研究参与信息和研究中心 (CISCRP): 一个非营利组织，旨在教育和告知患者、医学研究人员、媒体和政策制定者他们在临床研究中所扮演的角色</p>
+</li>
+<li>
+<p>ClinicalTrials.gov: 在世界各地进行的私人和公共资助的临床研究数据库</p>
+</li>
+</ol>
+<h5 id="h22-h10">药物设计与研发</h5>
+<p>目前使用的许多药物都是通过对某种物质可能产生的效果进行初步观察，然后在动物和人体中进行实验而开发出来的。不过，现在许多药物都是在实验室环境中专门设计的。当明确疾病引起的异常生化和细胞学改变后，人们就会设计一些化合物用于预防和纠正这些异常改变。当新的化合物展现出前景时，通常会对它的结构进行多次修改，以优化其有效性和安全性。</p>
+<p>理想情况下，药物</p>
+<ul>
+<li>
+<p>高度靶向其靶点，对其他身体系统没有影响或影响极小——亦即，它没有副作用，或副作用极小（请参见药物不良反应概述）。</p>
+</li>
+<li>
+<p>药效很强：低剂量便可发挥作用，即使在难治性疾病中也应如此。</p>
+</li>
+<li>
+<p>口服有效（消化道吸收良好）：方便使用。</p>
+</li>
+<li>
+<p>在身体组织和体液中相对稳定：理想情况下，一天一剂就足够了（短效药物可能更适用于那些只需短暂治疗的疾病）。</p>
+</li>
+</ul>
+<p>在药物开发期间确定标准或平均剂量。但每个人对药物的反应不同。许多因素，包括年龄（请参见衰老与药物）、体重、基因组成、合并疾病情况均可影响药物疗效（请参见药物反应概述）。医生在给患者开处药物时应考虑以上因素。</p>
+<h6 id="h22-h11">药物开发阶段</h6>
+<p>（请参见从实验室到药店一表，查看药物开发阶段概述。）</p>
+<h6 id="h22-h12">早期研发</h6>
+<p>在早期开发中，在实验室动物中研究了一种最初似乎可用于治疗疾病的药物。很多药物会在这个阶段因毒性过大或疗效不显著而被停止研究。</p>
+<p>如果一种药物在早期开发后似乎很有前景，则会启动进一步人体研究的审批程序，并向美国食品药品监督管理局 (FDA) 提交申请。如果 FDA
+批准该申请，则允许药物在人体中试验（即临床研究的阶段)。</p>
+<h6 id="h22-h13">临床研究</h6>
+<p>仅在志愿者充分知情同意情况下开展，分为以下几个阶段。FDA 批准需要三个阶段的临床研究：</p>
+<ul>
+<li>
+<p>Ⅰ 期评估药物在人体内的安全性和毒性。对少数健康成人使用不同剂量药物，以确定首次出现中毒的剂量。</p>
+</li>
+<li>
+<p>Ⅱ 期评估药物对目标疾病的疗效和合适剂量。向多达约 100 名患有目标疾病的人使用不同剂量的药物，以观察是否有任何获益。</p>
+</li>
+<li>
+<p>Ⅲ 期在更大规模的患有目标疾病的人群（经常数百至数千人）中检验药物。选定的这些人尽可能类似于在现实中可能使用该药物的人。进一步研究药物的有效性，并且记录任何新的副作用。Ⅲ 期通常将新药与已有药物、安慰剂或安慰剂加已有药物进行对比研究。</p>
+</li>
+</ul>
+<h6 id="h22-h14">批准</h6>
+<p>如果研究表明该药物足够有效和安全，就会向 FDA 提交新药申请 (NDA)，由 FDA
+决定该药物是否足够有效和安全，以便在市场上销售。整个过程大概要十年时间。平均说来，在实验室研究的 4000 种药物中只有大约 5 种能进行人体试验，而这 5
+种只有 1 种会获批上市。</p>
+<p>每个国家有其自己的审批流程，可能与美国的流程有所不同。药品在一个国家获批使用，并不意味着在另一个国家可以使用。</p>
+<h6 id="h22-h15">IV 期（上市后）</h6>
+<p>新药批准上市后，有时会进行 IV 期研究；生产厂家必须监测药物使用情况，并及时向 FDA
+报告任何新的不良反应。这种监测非常重要，因为只有在大量使用这种药物时，也就是在药物上市后，才能发现极少发生的重要副作用（也许每 10,000
+人中才会发生一次）。</p>
+<p>如有新证据表明药物可能引起严重不良反应，FDA 会将该药物撤市。例如，减肥药芬氟拉明因其可致严重心脏病而撤市。</p>
+<p>从实验室到药店</p>
+<p>从实验室到药店</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>从实验室到药店阶段</th>
+<th>试验组</th>
+<th>目的</th>
+<th>典型时长</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>早期研发</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>实验室研究（如细胞培养和动物实验）</td>
+<td>确定药物的化学和物理特性，并且评定药物在活体生物中的安全性和有效性</td>
+<td>2-6.5 年</td>
+</tr>
+<tr>
+<td>临床研究</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Ⅰ 期</td>
+<td>20-80 名健康志愿者</td>
+<td>明确不同剂量药物的安全性和血药浓度水平</td>
+<td>1.5 年</td>
+</tr>
+<tr>
+<td>Ⅱ 期</td>
+<td>患有或可能发展成目标疾病的（多达）100人</td>
+<td>确立药物的有效性和剂量范围并确定副作用</td>
+<td>2 年</td>
+</tr>
+<tr>
+<td>Ⅲ 期</td>
+<td>300－30000 患有目标疾病的患者</td>
+<td>确定最有效的剂量方案，更多了解药物有效性以及在 Ⅰ 期、Ⅱ 期研究中未观察到的不良反应，对比药物和已有药物、安慰剂或已有药物加安慰剂的相对疗效</td>
+<td>3.5 年</td>
+</tr>
+<tr>
+<td>FDA 评审</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>政府评估早期研发和临床研究阶段的所有信息</td>
+<td>决定药物的安全性和有效性是否已得到足够证据支持</td>
+<td>0.5–1 年</td>
+</tr>
+<tr>
+<td>Ⅳ 期（上市后药物监测）</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>所有服药人群，特别是特殊人群，如孕妇、儿童和老年人</td>
+<td>发现在 Ⅰ 期、Ⅱ 期、Ⅲ 期的研究中未出现的问题，如长期用药可能出现的问题和罕见的问题</td>
+<td>一直进行</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="h22-h16">安慰剂</h5>
+<p>安慰剂是外观与药物相似但不含活性药物成分的物质。</p>
+<p>安慰剂的外观与真正的药物非常相似，但是由无活性成分（如淀粉或蔗糖）组成。</p>
+<p>尽管不存在有效成分，但是一些服用安慰剂的人会觉得病情好转。而一些人会出现“副作用”。这种现象，称作安慰剂效应，似乎因两种原因而发生。第一个原因是巧合性变化。许多医学疾病和症状会在无治疗的情况下消失，因此，服用安慰剂的人可能恰巧感觉好转或变差。当这种变化出现时，人们可能会不正确地将之归功于或归咎于安慰剂。二是预期（有时也称为暗示）效应。患者会预期药物能够使病情好转。</p>
+<p>安慰剂效应主要影响症状而非疾病本身。例如，安慰剂不可能促进骨骼愈合，但可能使疼痛似乎减轻。不是每个人都对安慰剂有反应，也无法预测谁会有反应。</p>
+<p>由于每种药物都具有安慰剂效应，故在新药的研发过程中，研究者会首先对比药物与安慰剂的相对疗效。真正的作用必须排除安慰剂效应。通常，研究参加者中一半使用药物，另一半使用外观相同的安慰剂。理想情况下，研究参加者和研究者都不知道参加者使用的到底是药物还是安慰剂（即双盲）。</p>
+<p>研究完成后，将使用药物和使用安慰剂的研究参加者所发生的变化进行对比。药物与安慰剂比较必须有显著性差异，方可证明它的有效性。在一些研究中，50%
+接受安慰剂的研究参加者症状得到改善（安慰剂效应），这使得评价药物本身的有效性变得艰难。</p>
+<h5 id="h22-h17">药物的益处与风险</h5>
+<p>每一药物都既有治疗作用又有不良作用（药物不良反应）。医生在用药过程中，必须权衡利弊，考虑药物疗效的同时也要审视其潜在的危害。当预期疗效大于可能的危害时，才可使用药物。此外，医生也必须考虑停药带来的后果。潜在疗效与危害永远无法以数学方法来精确确定。</p>
+<p>评估药物疗效和风险时，医生会考虑疾病严重程度，及其对患者生活质量的影响。对于病情相对较轻的疾病（如咳嗽、感冒、肌肉拉伤或偶尔的头痛等），只有药物不良反应的风险很低的时候才可用药。对于这类病况，非处方药通常有效并良好耐受。</p>
+<p>根据说明书用药时，治疗较轻疾病的非处方药都有较宽的安全范围（药物常用有效剂量与严重不良反应剂量之间的差异）。</p>
+<p>相反，对于严重或威胁生命的疾病（如心脏病发作、卒中、癌症或器官移植排异），较高的严重药物不良反应风险通常是可以接受的。</p>
+<p>不同人对于生活质量和愿意承担的风险有着不同的观念态度。例如，有些人比其他人更愿意接受特定癌症化疗的不良反应，以换取延长生命的些许机会。</p>
+<p>在愿意接受的风险大小的方面，人们也各不相同。例如，某种药物有 1/50 的几率会造成严重出血，对某些人是不可接受的，但其他一些人会觉得合理。</p>
+<h4 id="h22-h18">用药错误</h4>
+<p>用药错误是指医务人员和患者在开药方、给药、服药或储药时犯的错误。用药错误可能使人生病并引起疾病加重。据估计，全世界每年因用药错误造成的损失超过 400
+亿美元。（另见药物安全性和有效性概述。）</p>
+<p>用药错误可能由以下情况引起：</p>
+<ul>
+<li>
+<p>患者弄混药物并且错误服用。</p>
+</li>
+<li>
+<p>医生选择错误的药物或开出剂量错误的处方。</p>
+</li>
+<li>
+<p>护理人员读错药品容器的标签，给予错误的药物或剂量。</p>
+</li>
+<li>
+<p>护理人员将药物给予错误的患者。</p>
+</li>
+<li>
+<p>药剂师或患者不正确地储存药物，从而削弱药物的效价。</p>
+</li>
+<li>
+<p>患者使用过期药物。</p>
+</li>
+<li>
+<p>当药物空腹吸收好时，患者采取餐时服药，或者当需要食物防止药物副作用时，患者采取不与餐同服。</p>
+</li>
+</ul>
+<p>用药错误最常因患者弄混何时和如何服用药物所致，造成服用错误的药物或剂量。常见的混淆原因包括人们将不止一种药物放入一个瓶子中、药瓶上的说明磨损、不理解药瓶上的说明、拥有不止一瓶相同药物、拥有多瓶药物而患者不确定哪一瓶何时要用（和哪一瓶已经用过)。</p>
+<h5 id="h22-h19">使用药物整理器</h5>
+<p>药物整理器</p>
+<p>周药物整理器为每天不同时间留有不同的格子。</p>
+<p>Robert S. Porter医学博士提供的照片</p>
+<p>药物整理器可能有用，特别是当患者一天服用几种不同药物时。这些整理器有独立格子，可对应一周的每一天以及一天内多达 4
+个不同时间。患者或其护理人员在相应格子放入一周的药物量。例如，如果规定药物在每天早晨服用一次，他们会将一个剂量放入每天的“早晨”格子。在当天的相应时间，患者服用那个格子内的全部药物。因为格子里的全部药物同时服用，所以不同药物混在一起不是问题。除提醒患者之外，这些整理器可以让护理人员观察患者是否已经服用药物。有些药店可以预先包装药物，帮助患者坚持服药。</p>
+<h5 id="h22-h20">了解处方</h5>
+<p>当取得处方时，患者应当确定他们理解怎样用药和何时用药。如果他们不理解，他们应当要求药剂师解释如何用药。</p>
+<h5 id="h22-h21">处方药</h5>
+<p>医生有时在开药时会犯错，特别是给某些特定人群开药时。老人、孕妇和儿童尤其面临风险，因为他们一般需要不同药物、不同剂量或不同药物和剂量。其他差错包括药物相互作用，其中一种药物会增加或减少另一种药物的作用。</p>
+<p>药物相互作用更可能在服用多种药物的人中出现。为了尽量降低这种风险，医生需要了解病人正在服用的所有药物，包括其他医务人员开具的处方药、非处方药和膳食补充剂（包括药草）。患者应当保存他们当前全部在用的药物和剂量的书面清单，并且在每次医疗保健预约就诊或急诊科就诊时都携带该清单。如果对患者正在使用哪些药物存疑，则要求患者在医疗保健预约就诊时携带其全部药物，以供核查。</p>
+<h5 id="h22-h22">药物分发和给药</h5>
+<p>在医疗机构中可能会错误地给予药物。药物可能被给予错误的人、在错误时间给药、或通过错误途径给药。通过静脉给药时，某些药物必须缓慢给药，且不能同时给予某些药物。许多机构现在拥有计算机化的药房系统，这些系统分配个人药物的每个剂量时都标示有一个条码，该条码经扫描与个人身份手环匹配。这类系统可以帮助降低药物差错发生率。</p>
+<h5 id="h22-h23">正确储存药物</h5>
+<p>药物必须以适当方式储存。例如，许多药物必须远离热源，并且一些药物必须冷藏。邮购药房必须小心，药物不应当在配送期间过热。如果患者在家不正确地储存药物，药物有可能在规定失效日期前降低效价。例如，很多人把药物存放在浴室柜中，但由于高温潮湿，这并不是理想的存放地点。处方信息中说明了推荐的药物温度范围。</p>
+<p>患者应当检查标签以查看药物是否需要储存在冰箱中或放在阴凉处。另一方面，不必要的预防措施可能会增加人们按医嘱服药的难度。例如，未打开的胰岛素应当冷藏，但正在使用的开瓶胰岛素通常可以安全地储存在冰箱外。此外，如果儿童无法接触到药物，药物可以用非儿童安全盖存放。</p>
+<h5 id="h22-h24">服用过期药物</h5>
+<p>因为药物随时间变质，所以过期药物经常无效。一些药物（例如阿司匹林或四环素）变质成有毒物质，并且如果过期使用，实际上会有害。因此，药物过期后不应使用。</p>
+<h4 id="h22-h25">药物不良反应</h4>
+<p>药物不良反应（不良作用）指任何不想要的药物作用。有多种不同类型：</p>
+<ul>
+<li>
+<p>剂量相关</p>
+</li>
+<li>
+<p>过敏</p>
+</li>
+<li>
+<p>特异质</p>
+</li>
+</ul>
+<p><strong>剂量相关的药物不良反应</strong> 代表了过度增强的药物治疗作用。例如，如果降压药物过度降低血压，则服用降压药物的人可能感到眩晕或头晕。</p>
+<p>糖尿病患者可能因胰岛素或另一种降糖药使血糖降低过多，而出现虚弱、多汗、恶心和心悸等症状。</p>
+<p>这类药物不良反应通常可预知，但往往不能避免。药物剂量过高（过量反应）、患者对药物高度敏感，或其他药物减慢该药代谢而使其血药浓度升高时（请参见药物相互作用），常引发此类药物不良反应。剂量相关反应可能严重，也可能不严重，但较为普遍。</p>
+<p><strong>药物过敏反应</strong>
+并非剂量相关，而是需要过去有对某种药物的暴露经验。当人体免疫系统对药物产生不适当的反应时，就会产生过敏反应（有时称为致敏）。患者致敏后，之后再暴露于该药物就会产生数种不同类型的过敏反应之一。有时，医生可以进行皮试，以帮助预测药物过敏反应。</p>
+<p><strong>特异质药物不良反应</strong>
+尚不清楚。这种类型的药物不良反应不可预测。特异质药物不良反应的例子包括皮疹、黄疸（皮肤发黄）、贫血、白细胞计数下降、肾损害、可能损害视力或听力的神经损伤。这些反应往往更严重，但一般在极少数的人中发生。这些人在身体代谢药物的方式或对药物反应的方式方面可能存在遗传差异。</p>
+<p>此外，还有一些药物不良反应与药物治疗作用无关，但其发生机制大多是明确的，通常可以预知。例如长期服用阿司匹林或其他非甾体类抗炎药 (NSAID)
+的患者易出现胃刺激和出血症状。其原因在于这些药物减少了前列腺素的产生，而前列腺素可以保护胃肠道抵御胃酸的侵蚀。</p>
+<h5 id="h22-h26">药物不良反应的严重性</h5>
+<p>药物不良反应（不良作用）指任何不想要的药物作用。目前，没有通用的标准来衡量药物不良反应的严重性。美国食品药品监督管理局 (FDA)
+将药物不良反应分类为严重或非严重。其评估常带有很强的主观性。</p>
+<p>轻度非严重药物不良反应并不一定意味着患者必须停药，尤其是在没有有效替代药物时。但是医生往往会重新评估给药剂量和给药频次（每日用药次数）以及给药时间（如饭前或饭后，早晨或睡前）。也可用其他药物控制药物不良反应（如应用粪便软化剂来缓解便秘）。</p>
+<p>非严重药物不良反应可能包括消化紊乱（恶心、便秘、腹泻）、头痛、疲乏和不适、隐约肌肉疼痛、皮疹、排尿困难、情绪变化或某些血液成分的暂时性变化（例如白细胞计数可逆性降低）。</p>
+<p>严重不良反应包括那些威胁生命的（如肝衰竭、心律失常或某些类型的过敏反应）、可致人体永久或显著伤残的、需住院治疗或可致出生缺陷的不良反应。这些不良反应比较少见。一旦出现重度反应，通常应立即停药，并及时进行相应治疗。然而，有时医生不得不继续使用这些高风险药物（例如，对癌症患者使用化疗药物，对接受器官移植的患者使用免疫抑制剂）。医生会尽一切办法预防或控制严重药物不良反应的发生。</p>
+<p>致命不良反应是指直接或者间接引起死亡的药物不良反应。致命不良反应可能是一些药物从市场上下架的原因。</p>
+<p>在美国，可自愿通过 MedWatch 安全报告计划报告可疑药物不良反应。报告可以帮助 FDA 持续评估风险。</p>
+<h5 id="h22-h27">药物不良反应的风险因素</h5>
+<p>许多因素都会增加发生药物不良反应（任何不想要的药物作用）的几率。它们包括：</p>
+<ul>
+<li>
+<p>遗传因素</p>
+</li>
+<li>
+<p>某些先前存在的疾病</p>
+</li>
+<li>
+<p>同时使用多种药物</p>
+</li>
+<li>
+<p>老人或儿童</p>
+</li>
+<li>
+<p>妊娠</p>
+</li>
+<li>
+<p>母乳喂养</p>
+</li>
+<li>
+<p>肾功能或肝功能下降</p>
+</li>
+</ul>
+<p><strong>遗传因素</strong>
+使一些人对某些药物的毒性作用更敏感。目前已经确定了多种影响身体对药物反应的基因。例如，某些基因的差异会影响药物在肝脏中的代谢，使药物水平升高并增加药物不良反应的几率。然而，这些差异的检测很复杂，目前尚未在临床实践中常规使用。</p>
+<p><strong>某些先前存在的疾病</strong> 可能改变药物吸收、代谢、消除及身体对药物的反应（请参见药物-疾病相互作用），从而升高药物不良反应风险。</p>
+<p>身心的相互作用（如心态、观念、自我信念和对医务人员的信心）如何影响药物不良反应还有待研究。</p>
+<h6 id="h22-h28">使用多种药物</h6>
+<p>无论处方药还是非处方药，同时使用多种药物都会增加药物不良反应发生的风险（请参见药物间相互作用）。随着所用药物数量增加，发生不良反应的概率和严重程度也会增加。</p>
+<p>使用酒精也会增加发生药物不良反应的风险。</p>
+<p>如果医生或药师能够定期审查患者服用的全部药品并进行适当调整，就可减少药物不良反应发生的风险。</p>
+<h6 id="h22-h29">年龄</h6>
+<p>婴幼儿发生药物不良反应的风险很高，主要有两个原因：一是他们代谢药物的能力尚未完全发育成熟；二是他们仍在生长发育，新组织还在发育中。例如，由于牙釉质正在形成，如果给婴幼儿（约
+8 岁以下）服用抗生素四环素，可能会使牙釉质永久变色。</p>
+<p>18 岁以下儿童在流感或出水痘时服用阿司匹林 (Aspirin)，可能会导致雷耶综合征 (Reye syndrome)。</p>
+<p>由于多种原因，老年人发生药物不良反应的风险较高（请参见衰老与药物）。他们通常有多种健康问题而同时使用数种处方药和非处方药。</p>
+<p>且随着年龄增长，肝脏对多种药物的代谢能力以及肾脏对药物的清除能力均降低，从而增加肾脏的损害及其他药物不良反应发生的风险。此外，在老年人中营养不良与脱水很常见，使这些与年龄相关的问题变得更加严重。</p>
+<p>老年人对许多药物的作用更为敏感。例如老年人更易发生头晕、食欲不振、抑郁、意识障碍或共济失调，从而引发跌倒或骨折。引起这些不良反应的药物包括多数抗组胺药、催眠药、抗焦虑药、抗高血压药、抗高血糖药和抗抑郁药。</p>
+<h6 id="h22-h30">妊娠和哺乳</h6>
+<p>许多药物，如抗高血压药物中的血管紧张素转换酶 (ACE) 抑制剂和血管紧张素 II 受体阻滞剂 (ARB)，对胎儿的正常发育及健康会构成危害。</p>
+<p>孕妇在妊娠期间应尽可能不使用任何药物，特别是前三个月（请参见一表）。在怀孕的前三个月，发育中的胎儿特别容易受到药物的影响，因此只能服用必需的药物（由主治医生推荐）和产前维生素。然而，有些药物（包括
+ACE 抑制剂和 ARB）会在孕中期和孕晚期增加风险。</p>
+<p>怀孕期间，任何处方药、非处方药及膳食补充剂（包括中草药）都应在医生的监督下使用。</p>
+<p>社会性药物（酒精与尼古丁）和违禁药品（可卡因和阿片类药物，如海洛因）也会对妊娠及胎儿构成风险，因此应避免摄入。</p>
+<p>药物和草药均可能经母乳被婴儿摄入（请参见哺乳期间的药物和物质使用）。哺乳期的女性不应服用某些药物，而有些药物则可以服用，但是需要医生的监督。</p>
+<p>哺乳期女性在使用任何药物前，都应当咨询医务人员。“社会性药物”和违禁药品对哺乳中的婴儿是有害的。</p>
+<h5 id="h22-h31">过量毒性</h5>
+<p>过量毒性是指意外的过量用药（由于医师、药师或用药患者的疏忽），或有意的过量用药（自杀或谋杀）而导致严重的、往往有害甚至有时致命的毒性反应。</p>
+<p>当两种药物的药效相当时，医生往往会选用过量毒性风险较低的药物。例如，如果需要辅助睡眠，医生可能会推荐使用褪黑素或开处唑吡坦，作为比苯二氮卓类药物（例如替马西泮或三唑仑）更安全的选择，因为苯二氮卓类药物有可能导致依赖，并且过量使用会有风险。安全因素也是新型抗抑郁药出现的原因，如氟西汀和帕罗西汀，这些新型抗抑郁药已广泛替代了疗效相同的老药，如丙咪嗪和阿米替林（参见表）。</p>
+<p>儿童有发生用药过量毒性反应的高风险。色彩鲜亮的药片和胶囊，多为成人剂量，常会引起幼儿的注意。在美国，联邦规定要求所有口服处方药都应使用儿童不易开启的容器包装，除非有人签署豁免书以表明这类包装导致使用不便。</p>
+<p>美国许多大城市都建立了毒物控制中心，提供有关化学药品和药物中毒信息，且大多数电话簿都列出了当地毒物控制中心的号码。应该将这些号码抄录并贴在电话机旁，或设置成电话自动拨号。</p>
+<h3 id="h22-h32">给药和药物代谢动力学</h3>
+<h4 id="h22-h33">给药和药物代谢动力学简介</h4>
+<p><strong>给药</strong> 是通过数种手段（途径)之一给予药物。<strong>药物代谢动力学</strong> 阐述身体如何处置药物，包括吸收、分布、代谢和排泄过程。</p>
+<p>药物吸收、代谢及排出概述</p>
+<p>视频</p>
+<p>药物治疗要求药物到达组织中能发挥其药效的特定靶点或位点。药物通常会被引入身体（给药过程），有时候给药部位与靶点相距较远。药物必须进入血流（吸收过程）并转运至需要药物的靶点（分布过程）。一部分药物在发挥作用前在体内发生化学改变（代谢过程），一部分药物在那之后代谢，并且还有一部分药物根本不代谢。最终步骤是从身体移除药物及其代谢物（副产物）（消除过程)。</p>
+<p>有许多因素，包括患者的体重、遗传组成、肝肾功能都可影响这些动力学过程（请参见药物反应概述和遗传组成和药物反应）。衰老所引起的变化也会影响身体对药物的处置（请参见衰老和药物）。</p>
+<h4 id="h22-h34">给药</h4>
+<p>将药物通过几个途径输入身体。它们可以被</p>
+<ul>
+<li>
+<p>经口给予（口服）</p>
+</li>
+<li>
+<p>经血管（静脉注射 [IV]）、经肌内（肌肉注射 [IM]）、经脊髓腔（鞘内注射）、或经皮下（皮下注射 [sc]）</p>
+</li>
+<li>
+<p>置于舌下（舌下）或置于齿龈和颊之间（经颊）</p>
+</li>
+<li>
+<p>经直肠（直肠给药）、经阴道（阴道给药）</p>
+</li>
+<li>
+<p>置于眼中（通过眼途径）或耳内（通过耳途径）</p>
+</li>
+<li>
+<p>经鼻吸入鼻黏膜（鼻腔给药）</p>
+</li>
+<li>
+<p>吸入肺中，通常经口腔（通过吸入）或口鼻部（通过雾化）</p>
+</li>
+<li>
+<p>涂抹于皮肤（皮肤给药）等发挥局部或全身作用</p>
+</li>
+<li>
+<p>通过贴剂贴于皮肤（透皮给药）发挥全身作用</p>
+</li>
+</ul>
+<p>每种途径具有特定目的、优点和缺点。</p>
+<p>（另请参见给药和药物代谢动力学简介。）</p>
+<h5 id="h22-h35">口服途径</h5>
+<p>许多药物可以作为液体剂、胶囊剂、片剂或咀嚼片剂口服给药。口服给药最方便、最安全和最经济，因此是最常用的给药方式。但是，由于药物要经过消化道，使其应用有局限性。口服药物从口腔和胃就开始被吸收。然而，大部分药物通常从小肠吸收。药物穿过肠壁、行进至肝脏，之后通过血流转运至其靶部位。多数药物在小肠壁和肝脏会发生化学结构改变（代谢），从而降低血液中的药物量。因此静脉给药只需较小剂量就可达到相同作用。</p>
+<p>口服给药时，消化道内的食物和其他药物可影响药物的吸收速度和程度。因此，有些药物应空腹服用，有些应与食物同时服用，有些不能与其他一些特定的药物或食物同服，还有些药物则根本不能口服。</p>
+<p>某些口服的药物会刺激消化道。例如，阿司匹林和大部分的其他非甾体类抗炎药（NSAID）可能损伤胃和小肠的衬层，从而可能引起或加重事先存在的溃疡。另一些药物通过消化道吸收较少或不规律，还有些药物可被胃酸和消化酶破坏。</p>
+<p>当不能利用口服途径时，需要其他给药途径，例如：</p>
+<ul>
+<li>
+<p>当患者不能经口摄入任何东西时</p>
+</li>
+<li>
+<p>当药物必须迅速给药或以精确或极高剂量给药时</p>
+</li>
+<li>
+<p>当药物从消化道吸收不良或不规律时</p>
+</li>
+</ul>
+<h5 id="h22-h36">注射途径</h5>
+<p>注射给药（肠胃外给药）包括以下途径：</p>
+<ul>
+<li>
+<p>皮下（皮下）</p>
+</li>
+<li>
+<p>肌肉内（肌肉内）</p>
+</li>
+<li>
+<p>静脉内（静脉内）</p>
+</li>
+<li>
+<p>鞘内（脊髓周围）</p>
+</li>
+</ul>
+<p>药物可制成在注射部位吸收时间较长的制剂，吸收时间可以数小时、数天，甚至更长。与那些吸收较快的制剂相比，这些制剂可减少给药次数。</p>
+<p>对于<strong>皮下途径，</strong>
+将针头插入紧邻皮肤下方的脂肪组织。药物注射后进入小血管（毛细血管），由血流转运出去。或者，药物通过淋巴管到达血流（见图）。蛋白类药物体积较大，例如胰岛素，常通过淋巴循环转运至血液，这类药物如果由毛细血管运输速度会非常慢。皮下给药用于多种蛋白类药物，因为此类药物口服后很容易在消化道中被降解。</p>
+<p>某些药物（如用于激素计划生育的孕酮）可通过皮下植入塑料胶囊给药（植入）。这种给药途径的主要优点在于提供长期治疗作用（例如，植入用于避孕的依托孕烯可以持续有效长达
+3 年)。</p>
+<p>当需要较大量的药品时，<strong>肌内途径</strong>
+优于皮下途径。因为肌肉位于皮肤和脂肪组织的下层，注射时需要较长的针头。肌肉注射的部位通常在上肢、大腿和臀部。药物吸收入血的速度与肌肉的血流情况有关：血流量越少，药物吸收所需时间越长。</p>
+<p>对于<strong>静脉内途径，</strong>
+将针头直接插入静脉。药液可单次给药或者连续静脉输注给药。输液时，药液在重力作用下（通过可折叠塑料袋）或者更常见的是通过输液泵进入插在前臂的导液管中，然后进入血流。静脉给药是精确快速给药的最好方法，是一种易于调控，且能发挥全身作用的给药方式。静脉给药适用于刺激性药物，而这类药物如果经皮下或肌肉注射，会引起疼痛和组织损伤。静脉内注射可能比皮下或肌肉注射更难实施，因为可能难以向静脉插入针头或导管，尤其对于肥胖症患者。</p>
+<p>静脉给药时，药物瞬时入血液，起效速度比其他给药途径都迅速。因此医务人员应密切监测静脉注射后的患者情况，以了解药物是否发挥作用或是引起不良反应。另外，通过这种途径给药的药物效果往往持续较短时间。因此，一些药物必须通过连续输注法给药，以保持其效果恒定。</p>
+<p><strong>鞘内途径</strong>
+是将针头插入脊柱下部的两块椎骨之间，并插入脊髓周围的间隙中。然后将药液注射入椎管。通常要用少量局部麻醉药麻醉注射部位。当脑部、脊髓、脑膜需要快速给药或局部给药时，一般采用这种给药途径，例如治疗这些部位的感染。麻醉药和镇痛药（例如吗啡）有时也采用此种方式给药。</p>
+<p>透皮给药</p>
+<p>当药物经皮肤给药时，可通过针头（皮下、肌内或静脉途径）、通过贴剂（透皮）或通过植入剂。</p>
+<h5 id="h22-h37">舌下和颊部途径</h5>
+<p>将一些药物置于舌下（舌下服用）或置于齿龈和齿之间（颊含方式），从而它们可以溶解并直接吸收入位于舌下的小血管。不应吞咽这些药物。舌下途径对用来缓解心绞痛的硝酸甘油特别适合，因为吸收迅速，并且药物可立即进入血流，而无需经过肠壁和肝脏。但大多数药物不能采用此种给药方式，因其吸收不规律，也不完全。</p>
+<h5 id="h22-h38">直肠给药</h5>
+<p>口服的多种药物也可以作为栓剂经直肠给药。在这种情况下，药物与蜡状基质混合，塞入直肠后，基质会熔融、液化。因为直肠的肠壁很薄且血供丰富，药物吸收很快。栓剂常用于因恶心、不能吞咽、或者许多手术要求的术前术后饮食限制而不能口服药物的患者。可以经直肠直接给药的药物包括对乙酰氨基酚（发热）、地西泮（癫痫）、泻药（便秘）。对直肠有刺激性的药物则可通过注射给药。</p>
+<h5 id="h22-h39">阴道给药</h5>
+<p>一些药物可以作为溶液剂、片剂、乳膏剂、凝胶剂、栓剂或环剂经阴道为女性给药。药物经阴道黏膜被缓慢吸收。这种给药方式通常用于绝经期妇女的雌激素补充，以缓解诸如干燥、疼痛、红肿等阴道症状。</p>
+<h5 id="h22-h40">眼部给药</h5>
+<p>用来治疗眼病（例如青光眼、结膜炎和损伤）的药物可以与无活性物质混合，以制成液体剂、凝胶剂或油膏剂，从而可以将它们用于眼睛。滴眼液虽使用方便，但容易流失，导致药物不能被很好吸收。凝胶制剂和油膏制剂使药物与眼表面保持较长时间接触，但是它们可能模糊视力。固体植入剂可持续缓慢地释放药物，但很难放置到眼部的正确位置并固定在那里。</p>
+<p>眼部给药常发挥局部疗效。例如人工泪液，用于缓解眼睛干涩。其他药物（例如，用来治疗青光眼的那些药物，例如乙酰唑胺和倍他洛尔，用来扩瞳的那些药物，例如苯肾上腺素和托吡卡胺）在经角膜和结膜吸收后产生局部作用（直接作用于眼）。这些药物中的一部分随后进入血流，并且可能对身体其他部分造成不良副作用。</p>
+<h5 id="h22-h41">耳途径</h5>
+<p>用来治疗耳炎症和感染的药物可以直接施加至患耳。含有溶液或悬液的滴耳剂一般仅施加至外耳道。在施加滴耳剂前，患者应当用湿布彻底清洁耳部并擦干。除非药物长时间使用或过度使用，几乎没有药物进入血流，从而没有全身性副作用或全身性副作用极微小。可以通过耳途径给药的药物包括氢化可的松（缓解炎症）、环丙沙星（治疗感染）和苯佐卡因（麻醉耳部)。</p>
+<h5 id="h22-h42">鼻腔给药</h5>
+<p>如果欲将药物吸入并经过鼻道内的薄黏膜吸收，必须将药物转化成空气中的微小液滴（雾化)。一旦吸收，则药物进入血流。通过这种途径给药的药物一般迅速起效。但一些药物可刺激鼻腔。鼻腔给药适用于纳洛酮（用于逆转阿片类药物过量）、尼古丁（用于戒烟）、降钙素（用于治疗骨质疏松）、舒马普坦（用于治疗偏头痛）和皮质类固醇（用于过敏）药物。一些鼻腔给药的药物可直接作用于鼻粘膜，如鼻减充血剂和皮质类固醇（用于治疗过敏）。</p>
+<h5 id="h22-h43">吸入途径</h5>
+<p>与通过鼻腔途径给药的药物相比，通过口腔吸入给药的药物必须雾化成更小的液滴，以使药物能通过气管（气道）进入肺部。进入肺部的深度取决于微粒的大小。液滴越小，进入越深，则吸收的药物量就越多。药物到达肺部后会被吸收入血。</p>
+<p>通过吸入施用药物</p>
+<p>可以使用直接递送药物至气道的吸入器施用药物。</p>
+<p>Justin Kaplan, MD.友情提供照片</p>
+<p>相对而言，极少数药物以这种方式给药，原因是必须小心监护吸入过程，以确保患者在规定的时间内接受正确的药量。此外，可能需要专用设备，以产生通过这种途径给药的药物。通常，该方法用于给予特异性作用于肺部的药物，如装在定量容器中的雾化平喘药（称为吸入器），以及给予全身麻醉用气体。</p>
+<h5 id="h22-h44">雾化途径</h5>
+<p>类似于吸入途径，通过雾化给予的药物必须雾化成小粒子以到达肺部。雾化需要使用专用装置，最常见的是超声或射流雾化器系统。恰当地使用这些装置有助于最大程度地将药递送至肺部。雾化的药物包括妥布霉素（用于囊性纤维化）、喷他脒（用于
+<em>杰氏肺囊虫</em> 所导致的肺炎）和沙丁胺醇（用于哮喘发作）。</p>
+<p>副作用可包括药物在肺中直接沉积时出现的副作用（例如咳嗽、哮鸣、呼吸急促和肺刺激作用）、药物扩散入环境（可能影响服药人之外的人群）和污染雾化用装置（尤其当装置重复使用并且未经充分清洁时)。正确使用装置有助于防范副作用。</p>
+<h5 id="h22-h45">皮肤途径</h5>
+<p>用于皮肤的药物通常发挥其局部作用，因此最常用于治疗浅表性皮肤病，例如银屑癣、湿疹、皮肤感染（病毒、细菌和真菌感染）、瘙痒和干皮肤。药物与非活性物质混合。根据非活性基质稠度不同，制剂可分为软膏、乳膏、洗剂、溶液剂、散剂和凝胶（请参见外用制剂）。</p>
+<h5 id="h22-h46">经皮给药</h5>
+<p>一些药物通过皮肤上的贴剂以在全身范围内给药。药物与化学物质（如乙醇）混合可提高皮肤的渗透性，不注射即可透过皮肤进入血液。通过贴剂，可以缓慢和连续给药多个小时或多天或甚至更长时间。因此血药浓度可保持相对恒定。贴剂特别适用于会被人体迅速清除的药物，因为如果以其他方式给药，这类药物将不得不频繁给药。但贴剂对皮肤会有刺激性。此外，贴剂受制于药物可以渗透皮肤的速度。只有每日给药剂量相对较小的药物才能制成贴剂。硝酸甘油（治疗胸痛）、东莨菪碱（治疗晕动病）、尼古丁（用于戒烟）、可乐定（治疗高血压）和芬太尼（缓解疼痛）等。</p>
+<h4 id="h22-h47">药物的吸收</h4>
+<p>药物吸收是指给药后药物进入血液循环的过程。</p>
+<p>（另请参见给药和药物代谢动力学简介。）</p>
+<p>药物的吸收过程会影响生物利用度——药物到达作用靶点的速度和程度。影响吸收（并因此影响生物利用度）的因素包括</p>
+<ul>
+<li>
+<p>设计和生产药品的方式</p>
+</li>
+<li>
+<p>理化特性</p>
+</li>
+<li>
+<p>其含有的其他成分</p>
+</li>
+<li>
+<p>服药人的生理特征</p>
+</li>
+<li>
+<p>怎样储存药物</p>
+</li>
+</ul>
+<p>药品是药物的实际剂型——片剂、胶囊剂、栓剂、透皮贴剂或溶液剂。它由药物（活性成分）和辅料（非活性成分）组成。活性成分是指使用后可产生所需效果（例如降低血压)的化学物质（药物）。辅料（非活性成分，如稀释剂、稳定剂、崩解剂和润滑剂）与药物混合，以使之更易吞服或有助于它在消化道内崩解。例如，为了生产片剂，可以将活性成分/非活性成分的混合物制成小颗粒，并压制成片剂形式。辅料的种类和数量以及压片的强度会影响片剂崩解和药物吸收的速度。生产商需要调整这些影响因素来使片剂吸收达到最佳。</p>
+<p>含有相同主药（活性成分）的药品会因其所含非活性辅料的差异，导致吸收程度不同。因此即使剂量相同，不同产品的疗效也可能不同。不仅含有相同活性成分，实际上还在相同时间点产生相同血液浓度的药品视为生物等效（请参见仿制药的生物等效性与可替代性）。生物等效性可以保证治疗的等效性（即不同产品有相同治疗效果），具有生物等效性的药品可相互交换使用。</p>
+<h5 id="h22-h48">片剂</h5>
+<p>如果片剂释药过快，血药浓度可快速升高，易引起药物过量反应。如果片剂释药过慢，大部分药物还没有被吸收就以原形随粪便排出，会造成血药浓度过低。生产商通过调整方案保证药物以合适的速度释放。</p>
+<h5 id="h22-h49">荚膜</h5>
+<p>胶囊是将药物和辅料填充在明胶壳内。外壳遇湿后释放内容物。这个过程通常很快发生。药物颗粒的大小和辅料的性质可影响药物释放和吸收的速度。液体内容物比固体颗粒内容物释放得快。</p>
+<h5 id="h22-h50">肠溶包衣</h5>
+<p>如果口服药物会损伤胃黏膜或在胃酸环境中会分解，可将药物片剂或胶囊涂一层包衣，以防止它在到达小肠之前溶出。这些保护性的衣膜称为肠溶包衣。这些包衣只有在小肠的弱酸性环境或在消化酶的作用下才会溶解。但是，肠衣并不总是如预期那样溶解。片剂或胶囊剂可能会完好无损地经粪便排出，特别是在老年人中。</p>
+<h5 id="h22-h51">控释制剂</h5>
+<p>一些药物有特殊制剂工艺，可缓慢释放活性药物或在一定时间内反复小剂量释药，一般为 12 小时或者更长时间。这样的制剂称为调释、控释、持续释放或长时间释放。</p>
+<h5 id="h22-h52">生物利用度低的原因</h5>
+<p>许多因素可能会影响口服药物的吸收和生物利用度。生理特征包括</p>
+<ul>
+<li>
+<p>胃排空需要多长时间</p>
+</li>
+<li>
+<p>胃的酸度 (pH) 是多少</p>
+</li>
+<li>
+<p>药物通过消化道的速度有多快</p>
+</li>
+</ul>
+<p>其他因素包括个人年龄、性别、身体活动水平和应激水平。</p>
+<p>食物、其他药物和消化系统疾病会影响药物的吸收和生物利用度。例如，高纤维性食物和钙补充剂可能与药物结合，从而阻碍药物吸收。通便剂和腹泻可加快药物通过消化道，减少药物吸收。外科手术切除部分消化道（例如胃和结肠）也会影响药物吸收。</p>
+<p>药品储存在何处和多长时间可能影响药物的生物利用度。贮藏方法不当或贮藏时间过长会造成药物变质而无效，甚至产生毒副作用。某些药物须冷藏、置于阴凉处、干燥处或暗处保存。必须始终严格遵守贮藏要求及有效期。</p>
+<h4 id="h22-h53">体内药物分布</h4>
+<p>药物分布是指药物在血管和不同组织中的转运（例如脂肪、肌肉和脑）以及药物在组织中的相对分布比例。</p>
+<p>（另请参见给药和药物代谢动力学简介。）</p>
+<p>药物吸收入血后（请参见药物吸收），很快随血液循环运至全身。循环一次的平均时间为一分钟。随着血液再循环，药物随血流前往身体各组织。</p>
+<p>一旦吸收，大部分药物会不均匀地扩散遍及身体各处。溶解在水中的药物（水溶性药物），例如抗高血压药阿替洛尔，主要分布于血液和细胞周围的体液（细胞间液）。溶解在脂质中的药物（脂溶性药物），例如抗焦虑药
+clorazepate，主要分布在脂肪组织中。一些药物主要浓集于身体某个小部位（例如，碘主要浓集于甲状腺），原因是那里的组织对这种药物具有特别吸引力（亲和力）和蓄积能力。</p>
+<p>药物分布到不同组织的速度取决于药物跨膜转运的能力。例如抗生素利福平是一种脂溶性很高的药物，可迅速进入脑组织，但是水溶性抗生素青霉素则几乎不进入脑组织。一般来说，脂溶性药物比水溶性药物跨膜转运的速度更快。转运机制帮助一些药物进入或排出组织。</p>
+<p>一些药物非常缓慢地离开血流，原因是它们与血液中循环的蛋白质紧密结合。有些药物迅速离开血流并进入其他组织，原因是它们与血液蛋白质结合不太紧密。实际上，几乎所有的药物分子都要与血浆蛋白结合。与蛋白结合的药物通常是无活性的。当游离型药物分布到组织中，血药浓度降低，血浆蛋白就会逐渐释放与之相结合的药物。因此，血液中结合型药物相当于药物的储备库。</p>
+<p>一些药物可在某些特定的组织中蓄积（例如地高辛在心脏和骨骼肌中蓄积），同样可以作为药物的储备库。这些组织缓慢释放药物入血，避免血药浓度快速降低，从而延长作用时间。例如蓄积在脂肪组织中的药物，从脂肪组织中清除的速度缓慢，以至于在患者停药后数天内仍有药物在血液中循环。</p>
+<p>药物在不同人体内的分布情况不同。例如，肥胖症患者可储存大量的脂溶性药物，但体型偏瘦的患者储存的脂溶性药物就很少。老年人，即使体型偏瘦也可储存大量脂溶性药物，因为其脂肪组织的比例相对较高。</p>
+<h4 id="h22-h54">药物的代谢</h4>
+<p>药物代谢是指身体对药物进行化学结构改变的过程。</p>
+<p>（另请参见给药和药物代谢动力学简介。）</p>
+<p>在体内，一些药物化学结构可发生改变（代谢）。代谢产物可以是无活性的，或者疗效和毒性与原药相似或不同。一些药物以无活性形式给药后，代谢为活性产物，称为前体药物。所产生的活性代谢物发挥所需的治疗作用。代谢物可以进一步代谢，而非从身体排泄。后续代谢物随后排泄。排泄涉及从身体消除药物，例如在尿或胆汁中消除。</p>
+<p>大多数药物须经肝脏代谢，肝脏是药物代谢的主要地方。在肝脏时，酶将前体药物转化为活性代谢物或将活性药物转化成非活性形式。肝脏代谢药物的主要机制是借助特定类别的细胞色素
+P-450 酶。这些细胞色素 P-450
+酶的含量可调控多种药物的代谢率。但这种酶的代谢能力有限，所以当血药浓度过高时，其代谢能力将会达到饱和（请参见遗传组成和药物反应）。</p>
+<p>许多物质（例如药品和食品）对细胞色素 P-450 酶有影响。如果这些物质 <em>降低</em>
+该酶分解某药物的能力，那么这种药物的作用（包括副作用）就加强了。反之，如果这些物质 <em>增强</em> 了这些酶对某药物的分解效能，那么相应地该药物的作用就降低了。</p>
+<p>在婴儿刚出生时，代谢酶系统并未完全成熟，所以新生儿对某些药物的代谢不完全。随着逐渐衰老，酶的活性会相应降低，所以老年人与新生儿一样，也不能像年轻人和儿童那样正常代谢药物（请参见衰老和药物）。因此，比起年轻人和中年人，新生儿和老年人须给予更小的单位体重剂量。某些疾病，包括囊性纤维化、肝病和肾病，可改变酶活性，从而影响药物代谢。
+此外，患者之间代谢酶的遗传差异可能影响某些药物（包括氯吡格雷、华法林、奥美拉唑和可待因）的代谢。</p>
+<p>某些药物（例如他汀类药物）被转运至肝内肝外方式上的基因变异可能会增加一个人出现药物副作用或药物相关性肝损伤的风险。</p>
+<h4 id="h22-h55">药物的消除</h4>
+<p>药物消除是指从身体排出药物的过程。</p>
+<p>（另请参见给药和药物代谢动力学简介。）</p>
+<p>全部药物最后均从身体消除。它们可以在发生化学改变（代谢）后被消除，或它们可以原样被消除。大多数药物，尤其是水溶性药物及其代谢产物，大部分经肾脏从尿液中排出。因此，药量主要取决于肾功能。一些药物可经胆汁（由肝脏分泌，储存在胆囊中的黄绿色液体）排泄。</p>
+<h5 id="h22-h56">药物从尿液排出</h5>
+<p>药物的性质等因素会影响肾脏排泄药物的能力。药物及其代谢产物必须是水溶性的，且在血液中与蛋白的结合不能过于紧密，才能大量经尿液排泄。饮食、药物和肾脏疾病均可影响尿液的酸度，从而影响肾脏对药物的排泄率。在治疗某些药物中毒时，抗酸剂（例如碳酸氢钠）或酸性物质（例如氯化胺）可以改变尿液的酸度，加快药物的排泄。</p>
+<p>肾脏排泄药物的能力还取决于</p>
+<ul>
+<li>
+<p>尿流量</p>
+</li>
+<li>
+<p>经过肾脏的血流量</p>
+</li>
+<li>
+<p>肾脏状况</p>
+</li>
+</ul>
+<p>某些疾病（特别是高血压、糖尿病，复发性肾脏感染）、使用高浓度的有毒化学物质、与衰老相关的变化均可影响肾功能。随着年龄增长，肾功能逐渐减退。例如，85
+岁老年人的肾脏排泄药物能力仅仅是 35 岁年轻人的一半。</p>
+<p>在肾功能减退的人群中，主要经肾脏排泄的药物即使应用“常规”剂量，也可能因剂量过高而引发副作用。医务人员有时会根据患者肾功能减退的程度调整给药剂量。肾功能受损者所需的药物剂量比肾功能正常者低。</p>
+<p>医务人员有数种方式评估肾功能下降。有时，他们完全基于患者年龄进行评估。但通过血或尿肌酐（体内废物）的水平评估患者肾功能会更加精确。他们使用这些结果计算身体按什么效率移除肌酐（称作肌酐清除率——请参见肾功能检查），这反映肾在多大程度上发挥作用。</p>
+<h5 id="h22-h57">药物从胆汁排出</h5>
+<p>一些药物经肝脏以原型从胆汁排泄。另一些药物在肝脏中转化成代谢产物后从胆汁排泄。在这两种情况下，胆汁均进入消化道。在那里，药物随粪便排出，或被重新吸收入血流而进行再循环。</p>
+<p>如果患者的肝功能异常，医生应调整主要经肝脏代谢药物的使用剂量。然而，评估肝脏不同于评估肾功能，没有简单的方法可以评估肝脏代谢（并消除）药物的程度。</p>
+<h5 id="h22-h58">其他形式的药物消除</h5>
+<p>一些药物可以通过唾液、汗液、乳汁甚至呼气排泄。但通过这些途径排泄的药物量很少。仅因为药物可能影响哺乳婴儿，母乳中药物的排泄很重要（请参见哺乳期禁用的药物和物质）。呼气排泄是吸入型麻醉剂的重要排泄途径。</p>
+<h4 id="h22-h59">纳米医学</h4>
+<p>纳米医学使用纳米技术（称为纳米颗粒的微小颗粒和称为纳米机器人的机器）来改善向特定靶器官的药物递送。靶向特定器官可使医生尽可能达到他们所给药药物的最佳有效性和安全性。纳米颗粒的大小通常从
+1 到 100 nm（ <em>纳米</em> -等于“十亿分之一米”）不等，其形状和表面化学性质都影响身体对药物的反应，包括</p>
+<ul>
+<li>
+<p>药物吸收的速度</p>
+</li>
+<li>
+<p>药物的立即生物利用度</p>
+</li>
+<li>
+<p>药物在组织中如何分布</p>
+</li>
+<li>
+<p>药物的代谢方式</p>
+</li>
+<li>
+<p>药物从体内排出的方式</p>
+</li>
+</ul>
+<p>大多数纳米药物通过口服或静脉注射给药，并通过在某些组织（包括肿瘤）的积聚达到效果。</p>
+<p>纳米颗粒旨在长时间留在靶器官中，并引起最小的副作用。</p>
+<p>（另请参见给药和药物代谢动力学简介。）</p>
+<h3 id="h22-h60">商品名与仿制药</h3>
+<h4 id="h22-h61">仿制药和药物命名概述</h4>
+<p>药物是用于治疗疾病的物质。一种药物通常有若干名称。当首次发现药物时，给予它一个化学名，该化学名描述药物的原子或分子结构。对于普通用途，这个化学名通常太过复杂冗长。接下来，为该化学名起一个简短的形式或代码名称（例如
+RU486）以便研究者之间谈论方便。</p>
+<p>在美国，当一种药物获得美国食品药品监督管理局（FDA——负责确保在美国上市的药物安全有效的政府机构）批准时，它会被给予：</p>
+<ul>
+<li>
+<p>通用名（正式名）</p>
+</li>
+<li>
+<p>商品名（专用名、商标名或商号）</p>
+</li>
+</ul>
+<p>例如，苯妥英 (phenytoin) 是通用名，而狄兰汀 (Dilantin) 是同一药物的商品名，该药为常用的抗癫痫药物。</p>
+<p>在美国，<strong>通用名</strong> 由专门的官方机构——美国药物命名委员会 (USAN) 赋予。</p>
+<p><strong>商品名</strong> 由申请药物审批的公司决定，并将该商品名作为该公司的专有财产。</p>
+<p>当药物受专利保护时，公司按药物的商品名营销药物。当药物专利保护到期时（不再受专利保护），公司可以按通用名或商品名营销其产品。其他公司申请销售该专利到期的药物时，必须使用相同的通用名，但是可以创建自己的商品名。因而，相同的仿制药可以按通用名（例如布洛芬）销售，也可以按各种商品名（例如
+Advil [雅维]、Motrin [美林]）销售。</p>
+<p>通用名和商品名都必须是唯一的，以防止开药和配发处方药时将一种药品误认为另一种药品。为防止此类可能出现的混淆，FDA 必须事先批准拟用商品名，方可使用。</p>
+<p>政府官员、医生、研究人员及其他人等在撰写关于新化合物的文章时，通常使用该药物的通用名，因为仅涉及药物性质，而不涉及某个公司的某个药物品牌或是特定的产品。然而，医生往往在处方上使用商品名，因为这更易记忆，并且医生通常通过商品名了解新药物。</p>
+<p>通用名一般比商品名更复杂且更难记忆。多数通用名是药物化学名、结构或分子式的缩写。相反，商品名通常朗朗上口，经常与药物的预期用途有关，并且相对容易记忆，从而医生会开具该药物并且消费者会通过名称查找到它。商品名经常提示药物的特征。例如，美托洛尔
+(Lopressor) 降低血压；瑞易宁 (Glucotrol) 控制高血糖（葡萄糖）水平；美他沙酮 (Skelaxin)
+松弛骨骼肌。有时，商品名不过是药物通用名的缩写形式，如米诺环素称作 Minocin。</p>
+<p>术语 <em>“仿制”</em>
+在用于食品或家庭产品等物品时，用来描述某个品牌产品的不太贵、有时效果较低或质量较低的模仿品。然而，仿制药尽管比同等的品牌药便宜，但通常却与品牌药同样有效且质量相同（请参见仿制药的生物等效性与可互换性）。事实上，控制商品名的公司的品牌产品很多也是仿制药生产商生产的。有时，一种药物有不止一种仿制型。例如，许多生产商销售对乙酰氨基酚（一种常用于缓解疼痛和发烧的非处方药）的多种产品。</p>
+<p>名称中有什么?</p>
+<p>名称中有什么?</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称中有什么?化学名</th>
+<th>通用名</th>
+<th>商品名</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>N-（4-羟基苯基）乙酰胺</td>
+<td>对乙酰氨基酚</td>
+<td>泰诺</td>
+</tr>
+<tr>
+<td>1-甲基-5-苯基-7-氯-1,3-二氢-2 <em>H</em> -1,4-苯并二氮杂䓬-2-酮</td>
+<td>安定</td>
+<td>安定</td>
+</tr>
+<tr>
+<td>4- [4-（ <em>对</em> - 氯苯基）-4-羟基哌啶]-4'-氟代丙基</td>
+<td>氟哌啶醇</td>
+<td>Haldol</td>
+</tr>
+<tr>
+<td><em>(1S, 2S)dl</em> -苏式-2-(甲基氨基)-1-苯基丙烷-1-醇</td>
+<td>伪麻黄碱</td>
+<td>速达菲</td>
+</tr>
+<tr>
+<td>6-甲氧基-2-[(S)-(4-甲氧基-3,5-二甲基吡啶-2-基)甲基亚磺酰基]-1H-苯并咪唑</td>
+<td>艾美拉唑</td>
+<td>Nexium</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="h22-h62">药物专利保护</h5>
+<p>在美国，当一个公司开发一种新药后，可以申请专利保护，专利保护内容包括药物本身、药物的制作工艺、药物的使用方法，甚至是药物给药和释放入血的方式。因此，公司通常会拥有某个药物的数项专利。药物的专利保护期通常为
+20 年。有时可以提交附加专利以延长专利期。通常，一个药物从被发现（即获得专利）到被批淮用于人类需要 10
+年时间，研发公司则只剩下一半的专利年限时间独占该药物市场。美国食品药品监督管理局 (FDA) 可能选择加速批准用于治疗晚期
+HIV、癌症及其他危及生命疾病的药物，尤其在当前尚无有效治疗手段的情况下。</p>
+<p>当药物专利到期后，其他公司即可生产并销售这个已得到 FDA
+批准的药的仿制品。由于仿制药厂家无需回收药物研发初始成本并且通常在营销方面花费少得多，因此他们一般按照低于原研专利药（品牌药）的价格出售其产品。仿制药可以按其通用名或商品名（品牌仿制药）销售，但不可按原专利持有人使用的商品名销售。</p>
+<p>并非所有专利到期的药物都有仿制品。有时，药物太复杂以至于不能仿制，或无充分检验以证明仿制药与品牌药同效。有时，该药物的市场非常小，以至于生产另一种产品未必具有良好商业意义。</p>
+<h5 id="h22-h63">非处方仿制药</h5>
+<p>一些仿制的无需医生开具处方的药物（非处方药）通常由连锁药店或集团以自有品牌出售，通常价格较低。这些药物的评估方式与仿制处方药类似。</p>
+<p>药师可以向消费者建议那些与原研药物具有相同疗效的仿制非处方药。然而，消费者会因药物的外观、口感、用药的前后一致性或其他特点而对某个药物有特别偏好。</p>
+<h5 id="h22-h64">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>美国食品药品监督管理局：该政府机构确保所有人类和兽用药物、生物制剂和医疗器械的安全性和有效性。它还确保国家食品供应、化妆品和放射性产品的安全性。</li>
+</ol>
+<h4 id="h22-h65">仿制药的生物等效性与可互换性</h4>
+<p>药物是用于治疗疾病的物质。当一家公司开发另一公司的专利药仿制型时，新公司的药物配制专家必须弄清怎样生产该药物。他们不能仅仅复制品牌药的化学结构，也不能仅仅从化学生产商处购买活性成分。（另见仿制药和药物命名概述。）</p>
+<p>尽管 250 毫克 (mg) 品牌化学物质与 250 毫克仿制化学物质相同，但是含有这种化学物质的 250 毫克的一片仿制药的体内效果可能与 250
+毫克的一片品牌药相同或不同。这是因为每一个应用于产品的独特配方均会影响药物吸收入血的速度和程度。非活性成分如包衣、稳定剂、填充剂、黏合剂、矫味剂是将化合物变成可用的产品形式所必须的。这些成分可以用来：</p>
+<ul>
+<li>
+<p>提供一定的体积，从而使药片的大小足以被摄取</p>
+</li>
+<li>
+<p>防止药片从生产到使用过程中破碎</p>
+</li>
+<li>
+<p>辅助药片于胃或肠中溶解</p>
+</li>
+<li>
+<p>提供令人愉快的味道和颜色</p>
+</li>
+</ul>
+<p>非活性成分通常是不影响身体的无害物质。然而在少数人中，某些非活性成分会引起罕见、有时非常严重的过敏反应，因而有些人会更青睐于某个品牌的药物。例如在很多药物中作为防腐剂使用的亚硫酸氢盐（如焦亚硫酸钠，sodium
+metabisulfite），会导致一些人发生过敏性哮喘反应（哮鸣、呼吸急促、胸闷）。因此含有亚硫酸氢盐的药物都会在显著位置进行标注。</p>
+<h5 id="h22-h66">生物等效性</h5>
+<p>仿制药的生产商必须进行相关研究以确定仿制药与原研药具有生物等效性——即仿制药在释放其活性成分（主药）入血的速度与程度几乎和原研药相同。因为仿制药中的活性成分已经在检验专利药时经证实是安全和有效的，所以生物等效性研究仅需要证实仿制产品在血液中随时间产生的药物水平几乎相同，因此仅需要人数相对少的（24
+至 36 名）健康志愿者。</p>
+<p>虽然当人们提起仿制处方药时，通常想到的是口服剂型，如片剂、胶囊剂和液体制剂，但其他剂型，如注射剂、贴剂、吸入剂等等，也同样必须满足生物等效性标准。在美国，美国食品药品管理局
+(FDA) 为不同药物剂型设置了不同的生物等效性标准。</p>
+<p>品牌药生产商在销售已批准药物的新形式前，也必须证明生物等效性。新形式包括现有品牌药的新剂型或规格和研发的任何其他改进形式。有时，最初测试的原药品剂型会因为一些商业目的而被改变。如片剂可能需要提高其硬度，增加或改变调味剂或着色剂,或改变药物的非活性成分（辅料）以使消费者更易接受。</p>
+<h5 id="h22-h67">评估与批准程序</h5>
+<p>在美国，美国食品药品管理局 (FDA) 对同一种药物的每一种仿制药进行评估。如果研究显示原研品牌药和仿制型是基本上生物等效的，则 FDA
+会批准仿制药。FDA
+还会确认新仿制药含有适当量的活性成分，新仿制药根据联邦标准（药品生产质量管理规范）生产，以及仿制型在大小、颜色和形状方面不同于其对应的品牌药——这是法律要求。</p>
+<h5 id="h22-h68">可互换性和替代性</h5>
+<p>理想情况下，任何与品牌药生物等效的仿制药均可与之互换。当药物失去专利保护，可能只有仿制药可用。为降低药费，很多医生会尽可能地开仿制药。即便医生已经开具专利药，药剂师仍可以配发仿制药，除非医生已在处方上写明不能进行替代。此外，医疗保险机构为节省资金，也会要求尽可能处方和使用仿制药。一些保险方案可能允许消费者选择医生开具的更昂贵品牌产品，只要消费者支付费用差价即可。但是，在一些州立计划中，消费者可能没有选择权。如果医生开具仿制药，药剂师必须配发仿制药。在大部分州，即便医生和药剂师推荐仿制药，消费者仍可以坚持用专利药。</p>
+<p>有时仿制药作为替代品并不合适。例如，一些现有的仿制型可能并不与品牌药具有完全生物等效性。药剂师不得用此类仿制药替代品牌药。如果血液中药物量的微小差异会大大影响药物的疗效，尽管有生物等效的仿制药可供使用，但仿制药通常不能代替品牌药。此外，如果患者对仿制药中的某种非活性成分（辅料）过敏，也不能随意用仿制药替代专利药。因此，如果医生在处方上指定品牌药但消费者想要等效性仿制型，则消费者或药剂师应当与医生讨论此问题。</p>
+<p>给药量必须非常精确的药物不太可能互换，因为有效剂量和有害剂量的差异（安全系数）或与无效剂量之间的差异微小。用来治疗心力衰竭患者的地高辛就是例子。从地高辛品牌药转向仿制产品可能造成问题，因为这两种形式可能并不充分地生物等效。但有些仿制的地高辛已通过美国FDA的生物等效性认证。药剂师和医生可以回答哪些仿制药可与其对应的品牌药互换及哪些不可互换的问题。</p>
+<p>FDA
+每年都会定期更新一本有关可替代药物的指南手册。该手册名为《己获批通过疗效等效性评估的药物》（也被称为“橙皮书”，因为它的封面是明快的橙色），提供纸质版与电子版，面向公众开放，但主要供医生和药剂师使用。</p>
+<p>使用仿制药替代原研药有时会给消费者带来其他问题。医生可以写明要求品牌产品的处方并且与消费者讨论该品牌产品。如果药剂师配发等效仿制药时，标签上未同时标注品牌药名称，消费者可能会误以为药剂师发错了药品。为了防止这种混淆，当用仿制产品替代时，大部分药房现在会在标签上包含商品名。</p>
+<h5 id="h22-h69">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>橙皮书：《己获批通过疗效等效性评估的药物》：该资源提供每月更新的可下载的数据文件。</li>
+</ol>
+<h4 id="h22-h70">生物制剂</h4>
+<h5 id="h22-h71">（生物类似药）</h5>
+<p>药物是用于治疗疾病的物质。传统药物如抗生素和降压药被称为小分子药物。</p>
+<p><strong>生物药物</strong>
+是来自生物源（人、动物、微生物或酵母）的复杂产品。生物制品包括用于治疗疾病的病毒、基因、血液和身体组织、抗体、毒素或抗毒素、疫苗和相关产品。无法开发出与生物制品化学结构完全相同的版本，但可以开发出具有与原研生物制品相同的安全性、有效性和剂量强度的生物制品，这类产品通常被称为生物类似药。</p>
+<p>在美国，美国食品药品管理局 (FDA)
+要求生产商将拟议产品作为生物类似药或互换药而不是作为等效仿制药提交批准。生物类似药十分类似于作为比较的原研品牌生物药。生物类似药品中仅允许临床非活性组分的细微差异。生物类似药不被视为仿制药，因为它们具有较大的复杂结构，由活细胞而不是化学物质制成。另外，预计互换药物提供与原研品牌生物药相同的益处和风险。Zarxio
+是非格司亭（癌症患者中用于辅助维持白细胞计数的药物）的生物类似药。它是 FDA 批准作为生物类似药产品而不是作为可互换产品的首个药品。这意味着 Zarxio
+可以由医生开具，但是在处方医生未批准的情况下，药剂师不能用它替代（更换）非格司亭。</p>
+<h3 id="h22-h72">药物效应动力学</h3>
+<h4 id="h22-h73">药物效应动力学的定义</h4>
+<p>药物动力学（药效动力学）涉及药物对人体的影响。</p>
+<p>药物效应动力学描述了药物的以下特性：</p>
+<ul>
+<li>
+<p>治疗作用（如缓解疼痛、降低血压）</p>
+</li>
+<li>
+<p>副作用（请参见药物作用和化学相互作用)</p>
+</li>
+<li>
+<p>药物作用于身体的地方（作用部位)</p>
+</li>
+<li>
+<p>药物如何作用于身体（作用机制）</p>
+</li>
+</ul>
+<p>药物对身体的影响可能受到许多因素的影响，例如：</p>
+<ul>
+<li>
+<p>患者年龄（请参见衰老与药物）</p>
+</li>
+<li>
+<p>患者的基因组成</p>
+</li>
+<li>
+<p>除正在接受治疗的疾病之外的其他医疗状况（请参见药物反应概述）</p>
+</li>
+</ul>
+<h4 id="h22-h74">药物作用</h4>
+<p>药物仅影响现有生物功能运行的速率。（另请参见药物动力学的定义。）
+药物不改变这些功能的基本性质或不创造新功能。例如药物可加快或减慢生化反应，引起肌肉收缩、肾细胞调节体内水钠潴留或排泄、腺体分泌（如黏液、胃酸或胰岛素）和神经信号传导。</p>
+<p>已受损且身体无法修复的功能，也不能靠药物恢复。药物作用的这种重大局限性就是治疗组织损伤性疾病或退行性疾病（如心力衰竭、关节炎、肌营养不良、多发性硬化、帕金森病和阿尔茨海默病）时大多失败的根本原因。虽然如此，一些药物仍有助于身体自身修复。例如抗生素通过抗感染，可使身体修复由感染引起的损伤。</p>
+<p>一些药物是激素，如胰岛素、甲状腺素、雌激素或可的松。它们可以用来替代身体缺失的天然激素。</p>
+<h5 id="h22-h75">药物作用的可逆性</h5>
+<p>药物与受体（细胞上或细胞内的药物结合位点）之间或药物与酶（调节体内化学反应的蛋白质）之间的大多数相互作用是可逆的：药物作用一段时间后，可脱离受体或酶，受体或酶即恢复其正常功能。有时，这种相互作用会持续（在患者停止用药后继续，有时是永久性的），药物的作用会持续到产生更多的酶或新的细胞。例如，奥美拉唑，一种用于管理胃食管反流和溃疡的药物，不可逆（永久性）地抑制参与胃酸分泌的酶。</p>
+<h5 id="h22-h76">药物亲和力和内在活性</h5>
+<p>药物的作用受抵达受体的药物量和药物与细胞表面上其受体之间吸引程度（亲和力）影响。一旦药物与相应受体结合，就根据其自身能力（内在活性）发挥药效。药物的亲和力和内在活性由其化学结构决定。</p>
+<p>激活受体的药物（激动剂）必须既具有巨大亲和力，又具有巨大内在活性：它们必须有效结合其受体，并且与其受体结合的药物（药物-
+受体复合体物）必须能够在靶向的区域产生作用。相反，阻断受体的药物（抑制剂）必须有效结合，但具有少许或没有内在活性，因为其功能是阻止激动剂与其受体相互作用。</p>
+<h5 id="h22-h77">药物效价、效力和有效性</h5>
+<p>药物的作用可以就效价、效力和有效性进行评价。</p>
+<p><strong>效价</strong> （规格）指药物产生某种作用（如缓解疼痛或降低血压）所需的药物量（通常以毫克表述）。例如5 mg药物A止痛的效果相当于10
+mg药物B，那么A药的效价就是B药的两倍。</p>
+<p><strong>疗效</strong> 是药物产生作用（例如减少由于体液潴留引起的肿胀
+[水肿]）的能力。例如，利尿药呋塞米通过尿消除的盐和水比利尿药氢氯噻嗪多得多。因此，呋塞米具有比氢氯噻嗪更大的效力。</p>
+<p><strong>有效性</strong>
+不同于效力之处在于，它考虑药物在实际使用时发挥的效果。一种在临床试验中有效的药物往往在实际使用中并不非常有效。例如，一种药物可能在降低血压方面具有高效力，但是可能具有低有效性，因为它造成许多副作用，以至于人们服用它的频度往往比他们应当服用的频度低或完全停服该药物。因此，有效性往往低于效力。</p>
+<p>更大效价、效力或有效性并不必然地意味着一个药物优于另一种。医生在判断一个药物对患者的相对优劣时，会考虑多方面的因素，例如副作用、潜在毒性、药效持续时间（决定每天的用药次数）、药费等问题。</p>
+<h4 id="h22-h78">作用部位的选择性</h4>
+<p>大多数药物经吞咽、注射、吸入或经皮肤、舌下黏膜或颊内黏膜、直肠吸收后，进入血流并在全身循环。（另请参见药物动力学的定义。）
+一些药物直接给予到需要它们发挥作用的区域。例如，将滴眼剂直接滴入眼中。药物在预期会产生药效的细胞或组织（靶点）发生相互作用。这种相互作用称作选择性。</p>
+<p>选择性是相对于其他部位，药物作用于给定部位的程度。</p>
+<p><strong>一些药物选择性相对较差</strong> ，会对许多组织或器官产生影响。例如阿托品，临床常用于解除消化道平滑肌痉挛，同样会松弛眼部和呼吸道平滑肌。</p>
+<p><strong>相对选择性较强的药物</strong> ，例如，阿司匹林和布洛芬等非甾体抗炎药 (NSAID)（请参见非阿片类止痛药），针对炎症存在的任何区域。</p>
+<p><strong>有些药物具有高度选择性</strong> ，仅作用于单一系统或器官。例如治疗心力衰竭的药物地高辛，主要作用于心脏，提高心脏泵血功能。安眠药靶向脑的某些神经细胞。</p>
+<p>药物在何处发挥其作用与它们如何与特定细胞或物质（如酶）相互作用有关。</p>
+<h5 id="h22-h79">细胞上的受体</h5>
+<p>绝大多数细胞在其表面有很多不同类型的受体。受体是有特异 3 维结构的分子，可与某些物质特异性结合，就如同一把钥匙只能开一把锁。</p>
+<p>受体能够使细胞外部的天然（源于体内）物质影响细胞活动。这类物质的例子包括神经递质（神经系统中细胞间传递消息的化学物质）和激素（由一个器官释放入血流以影响另一个器官的化学物质)。这些影响可刺激或抑制细胞内生理过程。药物就是模仿这些内源性物质作用于受体的方式，发挥药效的。例如，吗啡或其他镇痛药物与内啡肽（由人体产生的一种内源性物质，发挥控制疼痛的作用）是影响同样的大脑受体，因而发挥同样控制疼痛的作用。</p>
+<p>一些药物仅与一个类型的受体结合。另一些药物，如同万能钥匙那样，可以结合至遍及身体各处的几个类型的受体。所谓药物的选择性就是指药物与受体结合的选择性。</p>
+<p>特异性结合</p>
+<p>细胞表面上的受体有着 3 维结构，可与特定物质（如药物、激素、神经递质）相结合，这些物质须具备与受体完全适合的 3 维结构，就像钥匙和锁的关系。</p>
+<h6 id="h22-h80">激动剂和拮抗剂</h6>
+<p>靶向受体的药物划分为激动剂或拮抗剂。<strong>激动剂</strong> 可激活或刺激受体，使细胞生理功能增强或减弱。<strong>拮抗剂</strong>
+阻断内源性激动剂（通常为神经递质）与受体结合的过程，从而阻断或减弱细胞对内源性激动剂的反应。</p>
+<p>激动剂与拮抗剂可同时应用治疗哮喘。例如沙丁胺醇可与异丙托溴铵合用。沙丁胺醇是呼吸系统中细胞表面肾上腺素能神经受体激动剂，通过松弛支气管平滑肌舒张气道（支气管扩张）。异丙托溴铵（拮抗剂）结合至其他（胆碱能）受体，阻断乙酰胆碱（一种引起平滑肌细胞收缩和随后气道缩窄（支气管收缩)的神经递质）结合。两种药物通过不同机制都起到舒张气道（帮助患者轻松呼吸）的作用。</p>
+<p>β受体阻滞剂，如普萘洛尔，是一类广泛使用的拮抗剂。β-受体阻滞剂主要用于治疗高血压、心绞痛（心肌供血不足引起的胸痛）、某些心律失常，并预防偏头痛。它们阻断或减少应激期间释放的激动剂神经递质肾上腺素
+(adrenaline) 和去甲肾上腺素 (noradrenaline)
+对心脏的刺激。当体内局部β受体激动剂浓度过高时，拮抗剂如β受体阻滞剂最有效。这与交通管理类似，路障在下午5点拦住的车辆要多于凌晨3点，同样剂量的β受体阻滞剂对正常心脏功能影响较小，而对于紧张时激素大量释放时的影响较大，因而能更好保护心脏不会受过度刺激。</p>
+<p>体内靶点：细胞受体</p>
+<p>体内靶点：细胞受体</p>
+<p>体内靶点：细胞受体体内某些内源性物质，如神经递质和激素，选择作用于细胞表面的特定受体。当这些物质与细胞的相应受体结合后，可激活受体，继而在该细胞中产生或抑制某一特定反应。药物也可靶向受体并与之结合。一些药物是激动剂，激活受体的方式与内源性物质相同。另一些药物是拮抗剂，可阻断内源性物质对受体的作用。每一类受体都有许多不同亚型，药物可作用于受体的一种或多种亚型。
+受体类型| 内源性激动剂| 产生的作用| 靶向受体的药物
+肾上腺素能| | |
+α1| 肾上腺素和去甲肾上腺素| “应急”反应：收缩皮肤、消化道、泌尿道内血管分解肝糖原（释放能量） 减少胃肠蠕动 收缩泌尿生殖器官平滑肌|
+激动剂：甲氧明、去氧肾上腺素拮抗剂：多沙唑嗪、哌唑嗪、坦索罗辛、特拉唑嗪
+α2| 肾上腺素和去甲肾上腺素| 减少胰岛素分泌、抑制血小板聚集、减弱皮肤和小肠血管收缩、减少神经释放去甲肾上腺素| 激动剂：可乐定拮抗剂：育亨宾
+β1| 肾上腺素和去甲肾上腺素| 加快心率、增加心肌收缩力、增加肾素（控制血压的激素）分泌|
+激动剂：多巴酚丁胺、异丙肾上腺素拮抗剂：β受体阻滞剂（用于治疗高血压和心脏病），如阿替洛尔、美托洛尔
+β2| 肾上腺素和去甲肾上腺素| 松弛血管、气道、消化道和泌尿道平滑肌分解肌糖原（释放葡萄糖供能）| 激动剂：沙丁胺醇、异他林、特布他林拮抗剂：普萘洛尔
+胆碱能神经受体| | |
+毒蕈碱型| 乙酰胆碱| 减慢心率、减弱心肌收缩力收缩气道舒张全身血管增加胃、小肠、膀胱动力，增加唾液腺、泪腺和汗腺分泌|
+激动剂：乌拉胆碱、卡巴胆碱拮抗剂：阿托品、异丙托溴铵、东莨菪碱
+烟碱类| 乙酰胆碱| 收缩骨骼肌| 激动剂：不常用拮抗剂：阿曲库铵、泮库溴铵、筒箭毒碱
+组胺能| | |
+H1| 组胺| 过敏反应产物收缩气管、消化道平滑肌舒张小血管嗜睡（镇静作用）|
+激动剂：不常用拮抗剂：西替利嗪、氯苯那敏、氯马斯汀、苯海拉明、非索非那定、氯雷他定
+H2| 组胺| 刺激胃酸分泌| 激动剂：不常用拮抗剂：西咪替丁、法莫替丁、尼扎替丁
+血清素能| | |
+| 血清素| 脑内部血管收缩促进消化道动力收缩血管对睡眠、记忆、感觉、体温调节、情绪、食欲、激素分泌的影响|
+部分激动剂：Buspirone激动剂*：舒马普坦和佐米曲普坦拮抗剂：美西麦角、昂丹司琼
+多巴胺能| | |
+| 多巴胺| 参与运动、情绪、思维、学习、寻求奖励方面的机制增加肾血流，促进尿液排出| 激动剂：普拉克索、罗匹尼罗拮抗剂：奥氯平、利培酮
+* 称作选择性血清素再摄取抑制剂 (SSRI) 的抗抑郁药物通过增强血清素的效果发挥作用，但不是激动剂（它们不作用于血清素受体）。</p>
+<ul>
+<li>称作选择性血清素再摄取抑制剂 (SSRI) 的抗抑郁药物通过增强血清素的效果发挥作用，但不是激动剂（它们不作用于血清素受体）。</li>
+</ul>
+<h5 id="h22-h81">酶</h5>
+<p>一些药物作用于酶而不是与细胞上的受体结合，酶是一类调节化学反应速率的物质。靶向酶的药物分为抑制剂与激活剂（诱导剂）。例如，降胆固醇药洛伐他汀抑制一种称作HMG-
+CoA还原酶的酶，该酶在身体产生胆固醇时起关键作用。抗生素利福平的副作用是激活涉及代谢口服避孕药的酶。如果女性同时服用避孕药和利福平，则避孕药很快被代谢（分解为无活性产物）消除，导致避孕药无效。</p>
+<h5 id="h22-h82">化学相互作用</h5>
+<p>一些药物在不改变细胞功能及不与受体结合的情况下产生效果。例如，大部分抗酸药通过简单化学反应减少胃酸。抗酸药是与酸发生化学相互作用以中和胃酸的碱。</p>
+<h3 id="h22-h83">影响药物反应的因素</h3>
+<h4 id="h22-h84">药物反应概述</h4>
+<p>每个人对药物的反应不同。一个人对药物的反应方式受许多因素影响，包括：</p>
+<ul>
+<li>
+<p>遗传组成</p>
+</li>
+<li>
+<p>年龄</p>
+</li>
+<li>
+<p>体型</p>
+</li>
+<li>
+<p>使用其他药物和膳食补充剂（如 草药）</p>
+</li>
+<li>
+<p>进食（包括饮料）</p>
+</li>
+<li>
+<p>基础疾病（如肾脏或肝脏疾病）</p>
+</li>
+<li>
+<p>药物的储存（药物是否储存时间过长、是否储存在错误环境下）</p>
+</li>
+<li>
+<p>产生耐受性和抗药性</p>
+</li>
+</ul>
+<p>患者是否遵医嘱用药（依从性）也影响他们对药物的反应。这些因素可以影响身体怎样吸收药物、身体怎样分解（代谢）和消除药物或药物对身体产生什么作用。</p>
+<p>由于影响药物作用的因素很多，医生必须为每一个人选择合适的药物并仔细调整剂量。若患者同时服用其他药物或者患有其他疾病，则可能存在药物间、药物与疾病间的相互作用，这也会使药物及其剂量的选择更加复杂。</p>
+<p>每种新药都会确定标准或平均剂量。但是，平均剂量的概念就像衣服的“一刀切”，它可能很适合不同的人，但也可能几乎不适合任何人。然而，有些药物的剂量不需要调整，因为相同剂量在几乎每个人中都效果良好。</p>
+<h5 id="h22-h85">年龄对药物反应的影响</h5>
+<p>婴儿和老人尤其会存在药物反应问题。他们的肝肾功能较弱，故经肝代谢或经肾排泄的药物会在体内蓄积，可能引起用药问题。</p>
+<p>相比于儿童和年轻人，老年人患有更多疾病，因而服用更多种类的药物（请参见衰老和药物）。服用的药物种数越多，越有可能出现药物间、药物与疾病间的相互作用。随着年龄老去，患者用药的依从性也会有所下降，例如不能在特定时间服药和避免同服某些食物。</p>
+<p>影响药物作用的因素很多</p>
+<h4 id="h22-h86">服药依从性</h4>
+<p>依从性是指患者在多大程度上按要求服用所开具的药物。</p>
+<p>（请参见药物反应概述。）</p>
+<p>服药遵守性（依从性）是重要的。然而，仅约半数带着处方离开医生诊疗室的患者会按要求服药。在患者不依从服药方案的众多原因当中，最常见的是忘记用药。那么关键的问题就是：为何患者会忘记？
+有时，心理否认机理发挥作用。患病造成顾虑，而不得不服药会不断提醒患者患有这种疾病。或者涉及治疗的某些事情，例如可能的副作用，可大大加重患者的顾虑，导致其不愿意遵守治疗计划。</p>
+<p>不遵医嘱服药的原因</p>
+<ul>
+<li>忘记服药</li>
+<li>不理解或错误理解说明</li>
+<li>出现副作用（可能感觉治疗过程比疾病更糟糕）</li>
+<li>发觉药物味道或气味糟糕</li>
+<li>服药时发现不方便的限制事项（例如必须避免光照、酒精或乳制品）</li>
+<li>需要频繁地服药或遵循复杂的说明</li>
+<li>否认疾病（排斥诊断结果或其意义）</li>
+<li>认为药物没用或不需要</li>
+<li>错误地认为病已治好（例如仅因发烧消失就认为感染已结束）</li>
+<li>担心对药物产生依赖</li>
+<li>担心开销</li>
+<li>不在乎（不关心）好转</li>
+<li>遭遇困难（例如片剂或胶囊难以吞咽、打开药瓶困难或不能取到药物）</li>
+<li>不信任医务人员</li>
+</ul>
+<h5 id="h22-h87">不遵医嘱的后果</h5>
+<p>最明显的是，如果患者不遵医嘱进行治疗，症状可能无法缓解或疾病可能无法治愈。然而，不遵医嘱可以造成其他严重或代价高昂的后果。预计不遵医嘱每年导致
+125,000 例因心血管病（例如心脏病发作和中风）所致的死亡。此外，据认为，如果患者按要求服用药物，可以避免多达 23% 的患者入住疗养院、10%
+的入院和众多的找医生就诊、诊断检验及不必要的治疗。</p>
+<p>不遵医嘱不仅增加医疗成本，它还可能使生活质量恶化。例如，青光眼患者漏服药可能导致视神经损伤和失明，心脏病患者漏服药可能导致不规律的心脏节律和心搏骤停，高血压患者漏服药可能导致中风。不服用全部规定剂量的抗生素可能造成感染再次复发，并且可能导致耐药细菌（对常用抗生素不再产生应答的细菌）问题。</p>
+<h5 id="h22-h88">儿童和遵守医嘱</h5>
+<p>与成人相比，儿童更不愿意按要求服药。对于慢性病（例如 1
+型糖尿病或哮喘）患儿，由于治疗计划复杂并且持续时间长，遵医嘱很难。让儿童服用味道不好的药物、用看起来吓人的药（例如滴眼剂或需要面罩盖住面部的那些药物）、或需要注射的药物，也可能很困难。</p>
+<p>有时，父母不理解医生的说明。此外，家长（和患者自身）在与医生会面后不久就会忘记医生提供的许多信息。他们记得最多的是前半部分的讨论内容，并且与治疗细节相比，更多地记得诊断结果。这就是为何医生力图保持治疗计划简单，并经常提供书面说明的原因。</p>
+<h5 id="h22-h89">老人和遵医嘱</h5>
+<p>尽管依从性可能不受老年本身的影响，但它会受到老年人中常见的几个因素的影响，例如一般的医疗或行为健康状况、使用更多种药物、及药物间的相互作用和副作用风险升高。服用几种药物造成更难记住何时服用每种药物、且使药物间不良相互作用的风险升高，特别是当同时服用非处方药时更是如此。医生或许能够简化药物方案（通过使用一种药物达到两种目的或通过减少必须服药的次数），以改善依从性及降低相互作用风险。</p>
+<p>因为老人通常比年轻人对药物更敏感，所以他们更可能出现药物不良反应并且可能需要更低剂量的某些药物（请参见衰老和药物）。</p>
+<h5 id="h22-h90">改善遵医嘱的情况</h5>
+<p>如果患者与医生和药剂师保持良好关系，则他们更可能遵守治疗方案。这类关系涉及双向交流。</p>
+<p><strong>交流</strong>
+可以始于信息交换。通过提出问题，医生可能会帮助患者接受其疾病的严重程度、明智地权衡治疗计划的优点和缺点、确保他们正确了解其情况。患者通过讨论他们的顾虑，可以了解到，否认其疾病及关于治疗的错误观念可能导致忘记按要求服药，引发不良后果。医生和药剂师可以通过透彻地解释如何服用药物、为何这种药物是必要的、及治疗的预期，来鼓励患者遵守医嘱。当患者知道药物所起的作用时，无论好坏，他们及参与治疗的医务人员可以更好地判断药物多大程度地发挥作用以及是否正在形成潜在的严重问题。书面说明有助于患者避免因记不清他们与医生和药剂师的讨论内容而造成的错误。</p>
+<p>良好沟通是重要的，特别是当患者有不止一位医务人员时，因为这可确保全部医务人员均了解其他医务人员开的药，并可形成一体化治疗计划。这种计划有助于减少副作用和药物间相互作用并且可能产生更简单的给药方案。</p>
+<p><strong>参与治疗计划决策</strong>
+可使患者更愿意遵守该计划。通过参与，患者对计划承担责任，因此更有可能遵循该计划。承担责任包括帮助监测治疗效果的好坏、并且与至少一位医务人员讨论其顾虑。即使医务人员没有询问，患者也应当报告不良的或意外的作用，而不是自行调整药物剂量或停用药物。当患者有合理原因不遵守治疗计划，并且能解释这些原因时，医生或其他医务人员通常可以作出适当调整。对患者而言，明智的做法是保存一份全部药物的最新清单，在任何就诊时都带着。</p>
+<p><strong>相信医务人员关心他们</strong>
+，也能让患者更愿意遵守治疗计划。患者如听到关心自己的医务人员的解释，就更可能对自己接受的治疗表示满意，并且更喜欢医务人员。人们对医务人员的喜欢越多，就越可能遵守治疗计划。</p>
+<p><strong>从同一处药房取得全部药物</strong>
+也能有用，因为药师会保存患者正在服用的药物的计算机化记录，并可监护患者可能的重复用药和药物间相互作用的情况。服用处方药的患者应当告知其药师他们正在服用的非处方药和膳食补充剂（例如草药）。另外，患者可以询问药师对药物的预期、如何正确服用、及哪些药物彼此相互作用。</p>
+<p>往往可以找到特定疾病患者的<strong>互助小组</strong>
+。这些小组可以经常强化遵守治疗计划的重要性，并且提供解决各种问题的建议。互助小组的名称和电话号码可以通过当地医院和社区委员会获得。</p>
+<p><strong>记忆辅助工具</strong>
+可以帮助患者记得服药。例如，提醒卡可以置于家中不同区域，或可将服用药物与特定日常任务（例如刷牙）关联起来。可以响铃的腕表可以用来提醒何时要服药。医务人员或患者可以在日历上标记药物剂量和服用时间。当服用药物时，患者在相应位置标注。</p>
+<p>药师可以提供<strong>有助于患者按医嘱服药的药盒</strong> 。可用泡罩板装好 1
+个月的每日剂量，并标注日历日，这样患者看到空的泡罩就知道自己服过多少次药了。可在每个容器上放置与药片或胶囊颜色相同的盖子或标签纸，以帮助患者根据容器上的说明匹配药物。可以使用多格药物整理器，这些整理器含有对应本周各天和/或每天不同时间的格子（请参见药物差错）。患者或护理人员定期（例如每周伊始时）装满各格子。通过查看整理器，患者可以确定是否已服过药。</p>
+<p>也有的<strong>容器带有计算机化的盖子</strong>
+。这些盖子在给药时间会嘟嘟作响或闪动，并且可以记录容器每天打开过多少次，以及自上次打开容器起已经过去多少小时。另一个备选项是采用寻呼机的寻呼业务（可从基于用户的电信公司获得)。</p>
+<h4 id="h22-h91">药物相互作用</h4>
+<p>药物对人体的作用可能与预期有所不同，因为药物会与以下因素产生相互作用：</p>
+<ul>
+<li>
+<p>患者正在服用的另一种药物（药物-药物相互作用）</p>
+</li>
+<li>
+<p>食品、饮料、补充剂（药物-营养素相互作用）</p>
+</li>
+<li>
+<p>患者所患的另一种疾病（药物-疾病相互作用）</p>
+</li>
+</ul>
+<p>药物相互作用的影响通常是非预期的，甚至有害。相互作用可能会</p>
+<ul>
+<li>
+<p>增强一种或多种药物的作用，导致副作用或毒性</p>
+</li>
+<li>
+<p>减弱一种或多种药物的作用，导致治疗失败</p>
+</li>
+</ul>
+<h5 id="h22-h92">药物间的相互作用</h5>
+<p>药物-药物相互作用不仅涉及处方药，还涉及非处方药。药物间相互作用的类型包括重复用药、相反（拮抗）作用、改变身体对药物的处理过程。</p>
+<h6 id="h22-h93">重复用药</h6>
+<p>同时服用两种作用相同的药物时，药物副作用便会增加。当患者无意间服用具有相同活性成分的两种药物（至少一种经常是非处方药）时，重复用药可能发生。例如，患者可能同时服用感冒制剂和安眠药（二者均含有苯海拉明）、或感冒制剂和止疼药（二者均含有对乙酰氨基酚）。这种重复用药多出现在复方制剂或使用商品名销售（看上去名称不同，但实际含有相同成分）的药品中。</p>
+<p>因此明确药物成分非常重要，应仔细查看每种新药以避免重复用药。例如，许多处方止疼药含有阿片类药物和对乙酰氨基酚。服用这种产品却不知其成分的患者可能会服用非处方对乙酰氨基酚用于额外缓解，这会带来毒性风险。</p>
+<p>重复用药问题也可能出现在作用相似的两种不同药物中。当患者到多位医生处就医和/或在多个药店取药时，特别容易发生重复用药。医生因并不知晓其他医生为患者开的药物，可能无意中又开了相似的药物。例如，当两位医生同时开具安眠药，或一位医生开具安眠药、另一位医生开具另一种药（如抗焦虑药，也含有类似镇静作用），就可能导致过度镇静和眩晕。</p>
+<p>患者应告知医生其正在使用的所有药物，或者在一个药房中取药，以降低这种重复用药风险。患者应随身携带最新的用药清单并在就医时告知医生。同时，患者不应在未经医生或药师同意的情况下，服用之前的处方药（例如安眠药或止痛药），因为之前的药物可能与现用药物之一重复或引发其他相互作用。</p>
+<h6 id="h22-h94">相反（拮抗）作用</h6>
+<p>两种作用相反的药物可能相互影响，从而降低一种或两种药的疗效。例如非甾体抗炎药（NSAIDs）中用于缓解疼痛的布洛芬，可引起水钠潴留。利尿药（例如氢氯噻嗪和呋塞米）可除去体内多余的水和盐。如患者同时服用这两种药物，NSAID
+会降低利尿药疗效。某些治疗高血压和心脏病的β受体阻滞剂（如普萘洛尔）可拮抗治疗哮喘的β肾上腺素受体激动剂（如沙丁胺醇）的作用。这两类药物均作用于相同的细胞受体——β2受体（请参见一表）——但一种阻滞该受体，另一种激动该受体。</p>
+<h6 id="h22-h95">改变</h6>
+<p>药物可以改变机体对其他药物的吸收、分布、代谢和排泄过程（请参见给药和药物动力学）。</p>
+<p>抑酸药（如 H2 受体阻断剂和质子泵抑制剂）可增加胃内 PH 值，减少某些药物（如抗真菌药酮康唑）的吸收。</p>
+<p>肝脏中的某些酶可使多数药物分解失活（代谢）。一些药物可影响（激活或失活）肝脏酶系，从而加快或者减慢其他药物的代谢。例如，巴比妥类药物（例如苯巴比妥）通过增加肝酶活性，使抗凝血药华法林更快失活，因此在相同时间段服用时效果较差。相反，如红霉素和环丙沙星之类的药物通过降低酶系统的活性，可增加华法林的活性，带来出血风险。服用华法林的患者同时服用影响肝酶的药物时，医生应密切监测患者，调整华法林剂量以抵消这些效果。停用其他药物后，应重新调整华法林剂量。此外，还有许多药物也可影响肝酶活性。</p>
+<p>香烟中的化学物质可以增加一些肝酶的活性。因此吸烟会降低一些药物的药效，如茶碱（扩张气管药物）。</p>
+<p>有些药物会影响其它药物的肾清除率。例如，大剂量维生素 C
+会增加尿的酸性，因而可以改变某些药物的排泄速率和活性。例如，排泄速率可以因酸性药物（例如阿司匹林）而降低，但可能因碱性药物（例如伪麻黄碱）而增加。</p>
+<p>因为存在如此多的药物相互作用，所以当开更多药物或配发处方时，许多医生和药剂师会通过查询参考书和计算机软件程序来降低风险。许多药房的电脑系统可自动审核用药医嘱和处方，确定是否存在药物相互作用。</p>
+<p>如何降低药物-药物相互作用的风险</p>
+<ul>
+<li>服用新药（包括非处方药和膳食补充剂，如草药）前应咨询医生和药师。</li>
+<li>保存正在服用的全部药物的清单。定期与医生或药剂师讨论这份清单。</li>
+<li>保存全部疾病清单。定期与医生讨论这份清单。</li>
+<li>选择能提供全面服务（包括检查可能的药物相互作用）并为患者保存完整用药记录的药房。在这家药房配发全部处方药。</li>
+<li>了解全部所开药物的目的和作用。</li>
+<li>了解药物可能产生的副作用。</li>
+<li>了解服药方式、一天应该服药的时间以及是否能与其他药物同时服用。</li>
+<li>与药剂师一起回顾非处方药使用情况。讨论出现的任何疾病和正在服用的任何处方药。</li>
+<li>按照指示服药。</li>
+<li>出现可能与服药有关的症状时要通知医生或药师。</li>
+<li>如果在不止一个医生处就医，要确保每一个提供诊疗的医生都知道你正在服用的所有药物。</li>
+</ul>
+<h5 id="h22-h96">药物-营养素相互作用</h5>
+<p>营养素包括食物、饮料（包括酒精）和膳食补充剂。使用这些物质可改变药物疗效。</p>
+<h6 id="h22-h97">食物</h6>
+<p>药物跟食物一样，口服后需经胃和小肠吸收。因此，消化道中存在食物可能减少药物吸收。这样的相互作用通常可以通过在餐前 1 小时或餐后 2 小时用药来避免。</p>
+<h6 id="h22-h98">膳食补充剂</h6>
+<p>膳食补充剂，包括草药，是含有维生素、矿物质、药草或氨基酸等并且意图作为正常膳食补充物的产品（除烟草外）。补充剂作为食品而非作为药品接受管理，因此它们并未像药品那样被广泛地检验过。然而，它们可能会与处方药或非处方药相互作用。患者应告知医生和药师其正在服用的膳食补充剂，以避免此类相互作用。</p>
+<h6 id="h22-h99">饮酒</h6>
+<p>尽管多数人不认为酒精是一种营养剂，但其确实可影响身体生理过程，并与许多药物发生相互作用。例如同时服用酒精和抗生素甲哨唑会引起面红、头痛、心悸、恶心和呕吐。医生或药师可帮您解答有关酒精-
+药物的相互作用问题。</p>
+<p>一些药物-食物相互作用</p>
+<p>一些药物-食物相互作用</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>一些药物-食物相互作用受影响的药物</th>
+<th>相互作用的食物</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>双膦酸盐（例如阿仑膦酸盐、伊班膦酸盐和利塞膦酸盐）</td>
+<td>所有食物</td>
+<td></td>
+</tr>
+<tr>
+<td>食物，甚至橘子汁、咖啡、矿泉水，都可显著降低这些药物的吸收和药效。阿仑膦酸和利塞膦酸应在早餐、饮料和当天其他药物服用前至少 30</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>分钟用白水送服，伊班膦酸盐应在餐前至少 1 小时服用。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ol>
+<li>某些苯二氮卓类（例如三唑仑）</li>
+<li>钙通道阻滞剂（例如非洛地平、硝苯地平和尼索地平）</li>
+<li>环孢素</li>
+<li>雌激素和口服避孕药</li>
+<li>某些他汀类药物（如阿托伐他汀、洛伐他汀和辛伐他汀）</li>
+</ol>
+<p>| 葡萄柚汁| 葡萄柚汁可抑制药物代谢酶，因而增强某些药物的作用（很多此类药物并未列出）。
+地高辛| 燕麦片| 燕麦和其他谷物中含有纤维，大量食用可影响地高辛吸收。
+MAO 抑制剂（如苯乙肼、反苯环丙胺）| 富含酪胺的食物，包括多种奶酪（如美国奶酪、切达干酪、蓝奶酪、布里干酪、马苏里拉奶酪、帕尔马干酪）、酸奶、酸奶油、腌肉（如腊肠和萨拉米香肠）、肝脏、鱼干、鱼子酱、鳄梨、香蕉、酵母提取物、葡萄干、泡菜、酱油、蚕豆、红酒、某些啤酒、含咖啡因食品 | 服用 MAO 抑制剂药物（常用于治疗抑郁）的患者同时食用这些食物可引发严重头痛和潜在致命的血压升高（高血压危象）风险。必须避开这些食物。
+四环素、口服喹诺酮类| 钙或含钙食物，如牛奶和其他奶制品| 这些食物可减少四环素吸收，应在餐前 1 小时或餐后 2 小时服用药物。
+华法林（抗凝血药）| 维生素 K 含量高的食物（例如花茎甘蓝、抱子甘蓝、菠菜和羽衣甘蓝）|
+这些食物可降低抗凝药（如华法林）的药效，增加血栓风险。更重要的是使富含维生素 K 的食物的每日摄入量保持稳定，而不是限制此类食物的摄入。
+MAO = 单胺氧化酶。</p>
+<p>MAO = 单胺氧化酶。</p>
+<h5 id="h22-h100">药物-疾病相互作用</h5>
+<p>有时药物可治疗一种疾病，但也会加重另一种疾病。例如用于治疗心脏病和高血压的β受体阻滞剂可加重哮喘，或者会使糖尿病患者无法识别其严重低血糖。一些用于治疗感冒的药物可加重青光眼。患者应在医生处方新药前告知医生其所有疾病情况。糖尿病、高或低血压、溃疡、青光眼、前列腺肥大、尿失禁和失眠等疾病特别重要，因为患这些疾病的患者更易出现药物-
+疾病相互作用。</p>
+<p>药物-疾病相互作用可能在任何年龄段出现，但常见于患有多种疾病的老年人（请参见衰老和药物）。</p>
+<h4 id="h22-h101">基因组成与药物反应</h4>
+<p>个体间基因（遗传性）组成的差异会影响身体对药物的作用以及药物对身体的作用。研究遗传因素对药物反应影响的学科称为药理遗传学。在某些情况下，可在开始疗法之前，对代谢药物的酶的水平进行测定。这应在处方前就考虑。</p>
+<p>一些人因为遗传因素，其身体处理（代谢）药物会较缓慢。因此，药物可能蓄积于体内，造成毒性。而另一些人代谢药物的速度非常快，以至于在服用常规剂量后，血液中的药物浓度无法升高至有效水平。</p>
+<p>在美国，一些人群中的 <em>N</em>
+-乙酰转移酶（一种代谢某些药物的肝酶）作用缓慢。这类人群称作慢速乙酰化型个体。在使用某些药物（如经该酶代谢的抗结核药异烟肼）时，相比于快速乙酰化型个体，慢速乙酰化型个体的血药浓度会更高，药效持续时间更长。</p>
+<p>其他人具有低水平的假性胆碱酯酶，这是一种使诸如琥珀酰胆碱药物灭活的血液酶，琥珀酰胆碱有时在外科手术期间给药，以暂时松弛肌肉。如果手术后琥珀胆碱不能被快速灭活，肌肉松弛状态会延长，患者术后就不能恢复正常自主呼吸，从而延长呼吸机使用时间。他们可能需要更长时间的呼吸机。</p>
+<p>一些有非洲或美国黑人血统的人缺乏葡萄糖-6-磷酸脱氢酶（G6PD），G6PD 可保护红细胞免受某些化学毒物的破坏。例如，在缺乏 G6PD
+的人群中，一些药物（例如用来治疗疟疾的氯喹和伯氨喹）会破坏红细胞并且造成溶血性贫血。</p>
+<p>一些人由于遗传缺陷而致肌肉对吸入式麻醉药（如氟烷、异氟烷、七氟烷等）过度敏感。当给予这些人一种这样的麻醉药连同肌肉松弛药（通常为琥珀酰胆碱）时，可能出现一种威胁生命的疾病，称作恶性高热。它造成高烧。肌肉僵硬、心跳加速、血压下降。</p>
+<h4 id="h22-h102">药物耐受性和抗药性</h4>
+<p><strong>药物耐受性</strong> 是患者对药物或物质的削弱反应，当反复使用药物或物质并且身体适应于药物或物质持续存在时，这种反应出现。<strong>抗药性</strong>
+是指病原微生物或肿瘤细胞对通常有效的药物产生的抵抗能力。</p>
+<p>（请参见药物反应概述。）</p>
+<h5 id="h22-h103">药物耐受性</h5>
+<p>反复使用药物或物质时，患者可能会产生药物耐受性。例如长期使用吗啡或酒精时，为达到相同疗效需不断增加剂量。通常，由于药物和物质代谢速度加快（通常是因为参与药物和物质代谢的肝酶变得更活跃），药物/物质和受体之间的结合位点（细胞受体）的数量和结合强度（亲和力）下降而导致药物耐受性（请参见细胞受体）。</p>
+<p>药物耐受性与依赖性和成瘾性不同。</p>
+<h5 id="h22-h104">抗药性</h5>
+<p>当微生物（细菌或病毒）株系不再被通常对它们有效的抗生素和抗病毒药物杀死或抑制(或在临床实践中，需要显著高于正常的剂量以产生效果)时，称它们出现抗药性。同样，肿瘤细胞可对化疗药物产生抗药性。</p>
+<p>不论是否接触药物，生长的微生物或细胞均会自发产生突变而出现抗药性。多数突变会以有害的方式改变微生物或细胞结构或生化过程。但有些突变可改变微生物或细胞中受药物影响的组分，降低药效（即产生抗药性）。因为突变很罕见，正常情况下，各细胞群内仅有少量微生物或细胞突变。但如果药物杀灭所有或多数正常微生物或细胞，则存活的微生物或细胞中会有更高比例是抗药的。如果快速停药或用药方法不当，身体自身免疫系统往往不能杀死抗药细胞，就会导致抗药细胞复制并将抗药性传递给后代细胞。</p>
+<h5 id="h22-h105">预防和治疗</h5>
+<p>为防止产生抗药性，医生仅在必要时使用抗生素（如感冒的病毒感染就不应使用），并要求患者服用一个完整疗程。治疗某些严重感染（例如
+HIV）时，医生通常同时给予两种或两种以上药物，因为细胞同时对两种药物产生抗药的可能性很小。但一种药物短疗程治疗后换用另一种药物可能导致多种药物的抗药性。在结核病治疗中，多药抗药性已成为特别严重的问题。</p>
+<p>一旦药物耐受性或抗药性出现，医生便可能增加给药剂量或换用另一种药物。</p>
+<h3 id="h22-h106">非处方药</h3>
+<h4 id="h22-h107">非处方药概述</h4>
+<p>非处方药 (OTC) 是指不需处方便可购买的药品。</p>
+<p>OCT 可以帮助人们缓解许多症状，并在不看医生的情况下轻松治愈一些简单的疾病。但安全有效使用这类药物需要一些相关知识、常识以及责任心。</p>
+<p>除了人们通常认为的阿司匹林和对乙酰氨基酚等药物属于 OTC 外，在美国，食品药品管理局 (FDA) 还将许多其他常见药品视为
+OTC。一些牙膏、漱口水、某些类型的眼药水、去疣药、含有抗生素的急救霜和软膏、甚至去屑洗发水都被归为 OTC。哪些产品可被归为 OTC，由各国自行决定。</p>
+<p>部分 OTC 最早是处方药。在美国，一些 OTC 最初是处方药，经过多年处方使用后，那些具有良好安全性的药物，可被美国 FDA
+批准为非处方药在柜台销售。镇痛药布洛芬和抗胃灼热药法莫替丁就是这样的例子。通常情况下，就相同的药来说，OTC 版本每剂药物的活性成分含量低于处方药。在确定
+OTC 的适当剂量时，生产商和负责监督药品的监管机构（如美国的 FDA）会尽量在安全性和有效性之间取得平衡。</p>
+<p>OTC 的耐受性并不一定比同类处方药好。例如，OTC 安眠药苯海拉明会引起与许多处方安眠药一样严重的不良反应，尤其是在老年人中。</p>
+<h5 id="h22-h108">美国药物监管史</h5>
+<p>曾几何时，美国大多数药物都无需处方即可购买。在美国食品药品管理局(FDA)存在前，几乎任何东西都可以放入瓶中并作为可靠治疗药出售。某些非处方药(OTC)里含有乙醇、可卡因、大麻和阿片等成分，但没有相关说明告知消费者。1938
+年的《食品、药品和化妆品 (FD&amp;C) 法案》(Food, Drug, and Cosmetic Act) 授予 FDA
+发布法规的部分权力，但至于哪些药只能经处方销售，而哪些药不需要处方即可购买，这一法案并没有给出明确指导。</p>
+<p>1951 年，FD&amp;C 法案的一个修正案尝试对处方药与 OTC
+间的区别进行明确划分，并解决安全性问题。处方药被定义为在没有医生指导的情况下使用会导致上瘾、有毒或不安全的化合物。除此之外的药物则不需要处方就可以在柜台自行购买。</p>
+<p>正如 1962 年的 FD&amp;C 法案修正案所载，OTC
+需要同时具备有效性与安全性。但是有效性与安全性的测定有时很困难。对于某个人有效的药物对其他人并不一定有效，而且任何药物都有可能导致副作用（也称为不良反应、不良事件、或药物不良反应）。直到
+2007 年一项新的法律生效，要求公司报告与 OTC 有关的严重不良事件时，美国才有了一个有组织的系统来报告 OTC 的不良反应（请参见 OTC
+产品和膳食补充剂）。</p>
+<h5 id="h22-h109">安全因素</h5>
+<p>当美国食品药品管理局 (FDA) 决定是否将某个处方药改为 OTC（非处方药）时，安全性是其关注的一个主要因素。大多数 OTC
+已经被广泛研究过，不同于保健食品、膳食补充剂（包括草药）以及补充疗法。然而，所有的药物都是双刃剑，既有有利一面，也有有害一面，如果人们选择接受药物治疗，则必须承担药物治疗所带来的某种程度的风险。确定可接受的风险度是一种主观判断。</p>
+<h6 id="h22-h110">将处方药重新分类为非处方药</h6>
+<p>以下问题可以帮助监管机构确定一种药物是否安全到可以让人在柜台上买到：</p>
+<ul>
+<li>
+<p>药物是否经过长期临床使用并对其不良反应有完全认识？</p>
+</li>
+<li>
+<p>药物可能造成什么样的有害反应（包括误用引起）？</p>
+</li>
+<li>
+<p>药物是否会导致上瘾？</p>
+</li>
+<li>
+<p>作为非处方药的益处大于风险吗?</p>
+</li>
+</ul>
+<p>其他有助于确定一种病症在卫生保健机构之外诊断和治疗的难易程度的问题：</p>
+<ul>
+<li>
+<p>普通人能否通过自我诊断病情来选择药物？</p>
+</li>
+<li>
+<p>普通人在没有医生和其他医务人员帮助的情况下，能否正确使用药物治疗此病？</p>
+</li>
+</ul>
+<p>最后，人们需要了解如何使用药物，所以包装内外的说明书是很重要的考虑因素：以下问题有助于确定药品标签中包含哪些信息：</p>
+<ul>
+<li>
+<p>使用说明是否能写清楚？</p>
+</li>
+<li>
+<p>是否写上防止不安全使用的警告内容?</p>
+</li>
+<li>
+<p>一般人可以理解说明书上的信息吗?</p>
+</li>
+</ul>
+<h5 id="h22-h111">非处方药的选择和使用</h5>
+<p>安全性取决于用药是否得当。对于 OTC
+来说，用药是否得当通常取决于患者对病情的自我诊断，这就为错误用药留下了隐患。举例来说，绝大多数头痛并不危险，但在极少数情况下，头痛可能是脑部肿瘤或脑出血的早期表现。同样，与严重胃灼热相似的症状有可能是心脏病即将发作的信号。归根结底，人们还是需要根据常识来判断一个症状或疾病是轻微的还是需要就医，如果不确定，需咨询医生或药剂师。</p>
+<p>以下是选择和使用 OTC 的一些指南：</p>
+<ul>
+<li>
+<p>尽可能确保自我诊断的准确性。切勿假定这个问题是“常见问题”。</p>
+</li>
+<li>
+<p>选择一种产品的原因在于其成分适用于疾病，而不是因为该产品具有熟悉的商品名。</p>
+</li>
+<li>
+<p>选择成分最少的产品。声称减轻所有可能症状的产品可能会使人们使用不必要的药物，导致额外的风险，并增加费用。</p>
+</li>
+<li>
+<p>仔细阅读药品说明书，掌握正确剂量和注意事项，包括哪些医疗状况不能用药。</p>
+</li>
+<li>
+<p>有疑问时，应咨询药师或医生什么药品最适合治疗您的症状。</p>
+</li>
+<li>
+<p>请药师检查该药是否可能与患者正在使用的其他药物发生相互作用。</p>
+</li>
+<li>
+<p>咨询药师以了解药物不良反应。</p>
+</li>
+<li>
+<p>服用剂量不要超过推荐剂量。</p>
+</li>
+<li>
+<p>用药时间不能超过药品说明书上建议的最长疗程。如果症状恶化，请停止用药，并致电医务人员。</p>
+</li>
+<li>
+<p>所有的药品都要放在儿童不能触及的地方，包括非处方药。</p>
+</li>
+</ul>
+<h5 id="h22-h112">阅读非处方药的说明书</h5>
+<p>人们在购买 OTC
+时，应该仔细阅读并严格遵循药品说明书。由于同一药物有不同的剂型，比如速释与控释或缓释制剂，商品名可能相同但用量说明不同，因此每次购买药品时应仔细核对说明书，并注意药物的剂量和用法。想当然地认为每次购买的剂量相同是不安全的。</p>
+<p>同样，不同配方的药物可能使用相同商品名，但成分会有差异，所以检查药物说明书上的成分也十分重要。例如，有几种不同的 Tylenol®
+制剂，其成分和剂量各不相同，有些 Maalox® 产品含有氢氧化铝和氢氧化镁，而其他产品含有碳酸钙。</p>
+<p>所以在选择药品时应该仔细阅读说明书，然后根据自身情况决定哪种药物最适合。FDA 要求 OTC
+说明书能帮助人们了解该药物的益处与风险，以及如何正确使用该药物。如果患者对 OTC 有任何疑问或不太理解说明书，应向药师咨询。</p>
+<p>OTC 说明书往往未列出潜在副作用的完整范围。因此，许多人假定这些药物几乎没有副作用，即便有，也是少量副作用。举例来说，某个 OTC
+止痛药的包装说明提醒人们，将该药连续使用不能超过 10
+天。然而，长期使用该药可能会引发严重不良反应（比如危及生命的消化道出血）的信息却并没有在药盒、药瓶或说明书上被提及。这样，有慢性疼痛或炎症的患者就有可能长时间使用该药，而未意识到这样可能会造成严重后果。</p>
+<p>阅读药物说明书</p>
+<p>在美国，非处方药的说明书要明确指出药物的益处和用药风险以及正确的用法。说明书的标题为“药品说明”。首先列出药物所含有效成分，接着是适应证、警告、用药指导、药品其他信息、及其非活性成分。<strong>活性成分：</strong>
+药物自身即为活性成分。复方药则含有多种药物活性成分。列出药物的通用名以及每片药片、胶囊或剂量单位中的药量。相同通用名的药物可采用各种不同商品名（品牌名）销售。<strong>适应证：</strong>
+列出药品建议用于治疗的症状或疾病。<strong>警告：</strong>
+列出何时不能用药、何时需咨询医生或药师（及用药多久后应咨询医生和药师）、什么因素会影响药品预期效果，它们通常包括以下部分。</p>
+<ul>
+<li>“请勿使用”部分列出患者不应使用该药物或仅在医生指导下使用该药物的情况。</li>
+<li>“如果你存在以下情况，请在使用前咨询医生”部分列出一些情况，在这些情况下服药可能会带来更多问题或不安全性。这部分涉及药物-疾病相互作用。</li>
+<li>在“如果你正在服用以下药物，请在服用本药之前应咨询医生或药师”部分，列出了影响本药物的安全性与有效性的其他药物。这部分指药物间相互作用。</li>
+<li>在“当使用本产品时”部分，列出了使用本药品时发生的常见不良反应、对药物的有效性或安全性可能产生影响的食物（药物-食品相互作用）、其他特殊注意事项（例如不要在服药期间驾驶车辆）。</li>
+<li>“停止并询问医生”部分列出任何需要患者立即停止使用药品的反应。</li>
+<li>最后一部分列出专门针对于孕妇、哺乳妇女以及儿童的警告，包括过量用药的处理。</li>
+</ul>
+<p><strong>用药指导：</strong> 针对不同年龄段给出服用剂量与用药间隔，因为在各种因素中，患者的体重与年龄影响他们对药物的反应。<strong>其他信息：</strong>
+一些特殊说明，例如如何储存药物以防止其变质。<strong>非活性成分：</strong>
+除药物外，药品还含有为方便药物给药而添加的物质，如能扩大体积或提供令人愉快的味道和颜色的成分。活性成分相同的不同药品可能在非活性成分方面存在差异。通常非活性成分是对人体无害的，但某些非活性成分会导致少数人产生过敏反应，因此这部分人应该使用不含这些致敏成分的药物。</p>
+<h5 id="h22-h113">了解更多信息</h5>
+<p>以下是可能对你有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>OTC产品和膳食补充剂：报告与使用非处方药 (OTC) 和膳食补充剂相关的不良事件的网站。</li>
+</ol>
+<h4 id="h22-h114">非处方药使用的注意事项</h4>
+<p>特定人群，例如年幼和年老者、体质差的人以及怀孕和哺乳者，更容易受到药物（包括非处方药
+(OTC)）带来的伤害。当这类人使用药物时，应当采取特殊防护措施，这可能包括医生的监督。</p>
+<p>为避免药物间的不良相互作用，在同时用处方药与 OTC 之前应咨询药师或医生。有慢性疾病的患者也应咨询药剂师或医生。OTC
+不能治疗严重疾病，而且可使某些疾病恶化。皮疹或失眠等非预期的药物反应发生时，应立即停药并就医。</p>
+<h5 id="h22-h115">儿童</h5>
+<p>儿童的身体代谢和对药物的反应与成年人不同。在发现某种药物对儿童会产生危害之前，此药可能已在成年患者中广泛使用多年。例如，多年以后科学家们才发现，如果患有水痘或流行性感冒的儿童使用了阿司匹林会增加他们发生雷耶综合征的危险。医生和家长常常惊讶地发现，许多即使标明有儿童推荐剂量的非处方
+(OTC) 药物，其实却并未针对儿童进行过充分的测试。</p>
+<p>要给予儿童正确的药物剂量可能是很难的。尽管儿童用药剂量常常按年龄段（例如 2 至 6 岁或 6 至 12
+岁的儿童）划分，但年龄并不是最佳衡量标准。在任一年龄范围的儿童可能在身高上有很大差异，因此专家建议使用儿童的体重来确定 OTC 的剂量。</p>
+<p>如果药品说明书上没有给出儿童用药剂量，父母不能胡乱猜测使用。如果有疑问，父母应咨询某位药剂师或医生。通常此类咨询可防止儿童使用危险高剂量潜在有效药物。</p>
+<p>许多儿童用药常常采用液体剂型。纵使药品的说明书上给出了明确的使用剂量，儿童仍有可能服用错误剂量，因为父母都是拿普通茶匙量药。而在厨房使用的汤匙中，只有量匙能准确量取液体制剂。然而，对于计量儿童用剂量，圆柱形量匙好得多，而为了计量精确量的药物并送入婴儿口腔，首选口用注射器。使用前，应当从口用注射器端部取下堵头。如果堵头意外地卡在气管里，儿童可能会窒息。有时，儿童用药的产品包装内配备药物量取装置。如果是这样，应当使用包装中的装置计量适宜剂量。</p>
+<p>几种儿童用药物有不止一种形式。每次使用一种新的儿童用药物时，成人必须仔细阅读说明书。</p>
+<p>儿童用非处方咳嗽和感冒治疗药</p>
+<p>儿童特别容易咳嗽和感冒，并且这些疾病的症状可能让他们很不舒服。父母和护理人员想要缓解症状及帮助儿童感觉更舒服，这是可以理解的。但对 4
+岁以下儿童不应给予非处方咳嗽或感冒药。在未咨询儿童医疗保健提供者的情况下，不应给 4 至 6
+岁儿童使用非处方咳嗽或感冒药。护理人员应当确保仅使用针对儿童年龄和体重配制的产品。</p>
+<h5 id="h22-h116">老年人</h5>
+<p>年龄增长会影响身体处理（代谢）药物的速度和方式（请参见衰老与药物），老年人往往可能患有多种疾病，需要同时使用多种药物。因此和年轻人相比，他们更易发生药物不良反应或药物相互作用。越来越多的处方药说明书上都会明确指出老年人是否需要不同的剂量，但在非处方
+(OTC) 药物的说明书中却很少见。</p>
+<p>许多非处方药对老年人有潜在危险。当药物常规以最大剂量使用时，这种风险将会增加。例如，患有关节炎的老年人可能频繁使用镇痛药或抗炎药，这可能伴随严重后果，如出血性消化性溃疡。而这种溃疡对老年人来说有可能造成生命危险，并且常常在没有先兆的情况下发生。</p>
+<p>许多抗组胺药（如苯海拉明）被归类为“镇静性”抗组胺药，可能对老年人造成特殊风险。许多夜间使用的镇痛药、镇咳药、感冒药、抗过敏药以及安眠药都含镇静类抗组胺成分。这类抗组胺药可导致嗜睡或疲乏，而且可使在老年人中常见的某些疾病恶化（例如闭角型青光眼和前列腺增大）。抗组胺药还能引起头晕或站立不稳，导致跌倒和骨折。此外，老年人服用抗组胺药后，特别是在大剂量或合用其他药物时，有时还会产生视力模糊、头晕、口干、排尿困难、便秘、意识不清等不良反应。非索非那定、西替利嗪和氯雷他定属于“非镇静作用”抗组胺药，它们不太可能引起嗜睡或其他副作用。</p>
+<p>老年人可能对抗酸药的潜在副作用更敏感。他们服用含铝的抗酸药更易发生便秘，服用含镁的抗酸药则更易腹泻和脱水。</p>
+<p>就诊时，老年人应将正在用的 OTC 都告知医生，包括维生素、矿物质和中草药。这有助于医师评估整个用药方案，并确定患者的某些症状是否由于使用某种 OTC
+导致。</p>
+<p>了解镇静性抗组胺类药物</p>
+<p>很多种类的非处方药物（例如感冒药、抗过敏药、晕动病药以及安眠药）都含有抗组胺类药物成分。许多抗组胺药（即镇静性抗组胺药）都会降低人的机敏性，同时还有很多其他不良反应，有某些病症的患者使用此类药可能非常危险。因此，能够确定哪些产品含有这些抗组胺药是有用的。在包装物上，有效成分下面会列示非处方抗组胺药。具有这种副作用的抗组胺药包括：</p>
+<ol>
+<li>溴苯那敏</li>
+<li>马来酸氯苯那敏</li>
+<li>右溴苯那敏</li>
+<li>茶苯海明</li>
+<li>苯海拉明</li>
+<li>多西拉敏</li>
+<li>苯茚胺</li>
+<li>苯吡丙胺</li>
+<li>美吡拉敏</li>
+<li>曲普利啶</li>
+</ol>
+<h5 id="h22-h117">孕妇和哺乳期妇女</h5>
+<p>药物可从孕妇转移到胎儿身上（主要通过胎盘，请参见孕期给药），也能通过母乳传递给婴儿。有些这样的药物可能影响或伤害胎儿或婴儿，因此孕妇和哺乳期女性如需使用非处方
+(OTC) 药物或中草药，在使用前应先咨询医生或药师。若可以，也要再次核对 OTC 药品说明书，确保没有警告孕妇和哺乳期女性禁用的提示。</p>
+<p>某些类型的药物特别棘手。比如抗组胺类药（通常镇咳药、感冒药、抗过敏药、晕动病药、安眠药都含该成分）以及非甾体类抗炎药
+(NSAID)。除非有医生指导，孕妇在妊娠期最后 3 个月不能服用非甾体类抗炎药，否则会对胎儿产生影响并可能造成分娩并发症。</p>
+<h5 id="h22-h118">患有慢性疾病的人群</h5>
+<p>不合理使用 OTC 会使许多慢性疾病加重。OTC 主要为了方便相对健康人群临时使用，有慢性或严重疾病的患者、以及准备将 OTC
+作为每日常规用药的人群，在购买 OTC 前应先咨询医务人员。这些情况下，药物的使用已超出日常自我护理的范围，因此患者必须询问专家意见。</p>
+<p>慢性疾病与非处方药物</p>
+<p>慢性疾病与非处方药物</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>慢性疾病与非处方药物疾病</th>
+<th>非处方药物</th>
+<th>注意事项</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>酒精使用障碍</td>
+<td>感冒药</td>
+<td>正在从酒精使用障碍中恢复的人要注意避免服用任何含有酒精的产品，包括感冒药。一些产品含有多达 25%</td>
+</tr>
+<tr>
+<td>的乙醇。许多非处方药含有可能导致嗜睡或头晕的成分，而酒精会使嗜睡或头晕加重。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>糖尿病</td>
+<td>减轻充血剂</td>
+<td>糖尿病患者在使用血管收缩药前需要咨询医生，因为这些药会加重糖尿病，并有严重副作用。</td>
+</tr>
+<tr>
+<td></td>
+<td>止咳糖浆</td>
+<td>糖尿病患者可能需要帮助找出不含糖的液体产品，其中包括止咳糖浆。</td>
+</tr>
+<tr>
+<td>前列腺肥大</td>
+<td>抗组织胺药减轻充血剂</td>
+<td>前列腺肥大患者在使用抗组胺药和减充血剂前需要咨询医生或药师，这些药会引起严重副作用。</td>
+</tr>
+<tr>
+<td>青光眼</td>
+<td>抗组织胺药减轻充血剂</td>
+<td>服用抗组胺药或减充血剂可能加重某种类型青光眼。</td>
+</tr>
+<tr>
+<td>心脏病</td>
+<td>制酸药感冒药镇痛药</td>
+<td>心脏病患者需咨询医生或药师，以帮助他们挑选不会与其处方药产生相互作用的抗酸药或感冒药。某些镇痛药（如</td>
+</tr>
+<tr>
+<td>NSAIDs）可能会加重心力衰竭。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>减轻充血剂</td>
+<td>心脏病患者使用减充血剂前需咨询医生或药师，这些药会引起严重副作用。</td>
+</tr>
+<tr>
+<td>高血压</td>
+<td>镇痛药 制酸药</td>
+<td>患高血压的人选择镇痛药和抗酸药前应当咨询医生或药师。</td>
+</tr>
+<tr>
+<td></td>
+<td>减轻充血剂</td>
+<td>患高血压的人服用减充血剂前应当咨询医生或药师，因为副作用可能会很危险。</td>
+</tr>
+<tr>
+<td>甲状腺功能亢进症（甲状腺过度活动）</td>
+<td>减轻充血剂</td>
+<td>患甲状腺功能亢进的人服用减充血剂前应当咨询医生或药师，因为副作用可能会很危险。</td>
+</tr>
+<tr>
+<td>肾脏疾病</td>
+<td>制酸药NSAID</td>
+<td>肾病患者选用抗酸药或使用非甾体类抗炎药之前需咨询医生或药师。</td>
+</tr>
+<tr>
+<td>NSAIDs=非甾体类抗炎药；OTC=非处方。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>NSAIDs=非甾体类抗炎药；OTC=非处方。</p>
+<h5 id="h22-h119">药物间的相互作用</h5>
+<p>许多患者在咨询医生和药师时都疏于提及自己所使用的非处方 (OTC)
+药物。那些偶尔使用的药物（例如用于治疗感冒、便秘或是阵发性头痛的药物）就更少提及了。医务人员在开处方或配药时，可能也不会想起询问患者使用的 OTC、
+膳食补充剂或草药。事实上，许多 OTC 和草药都会与很多种药物发生不良的相互作用（请参见药物相互作用）。</p>
+<p>有些药物的相互作用是很危险的，会进而影响药物的有效性或导致药物不良反应。例如同时服用阿司匹林和抗凝血剂华法林会增加异常出血风险。含有铝或镁的抗酸药可以减少地高辛（用于治疗心脏病）的吸收。即使服用多种维生素和矿物质也同样会影响某些处方药发挥作用。例如，抗生素四环素、环丙沙星或左氧氟沙星与含钙、镁或铁的产品同服可能无效。</p>
+<p>然而，非处方药物间的相互作用并没有得到系统性研究。在副作用或死亡事件被报告后，许多严重问题才被意外发现。即使在 OTC
+药品说明书上印有药物相互作用的警告，但警示语对大多数人来说仍然没有意义。例如，某些含有伪麻黄碱的感冒药的说明书警告：不要将产品与单胺氧化酶抑制剂（MAOI-
+有时用于抑郁症和某些其他医学问题）一起使用，不要在 MAOI 停药后的 2
+周内使用。但大多数患者根本不知道他们正服用的抗抑郁药就是一种单胺氧化酶抑制剂（例如苯乙肼和反苯环丙胺），所以这个警示也起不了什么作用。</p>
+<p>最好的避免药物间相互作用的办法是咨询医生或药师的意见。要注意的是应将所有正在使用的药物都告诉医生，无论是处方药还是 OTC。</p>
+<h5 id="h22-h120">药物重叠</h5>
+<p>另一个潜在的用药问题就是药物重叠。用于治疗不同疾病的非处方药物可能含有相同药物活性成分。除非人们仔细阅读他们使用的每个药品的说明书，否则很容易发生用药过量。举例来讲，某个患者可能同时服用安眠药和感冒药，两者都含苯海拉明，这导致患者服用的剂量可能是安全剂量的两倍。许多产品含有对乙酰氨基酚。同时使用两种含有对乙酰氨基酚的药物（例如一种药用于治疗头痛，另外一种用于治疗过敏反应或是鼻窦疾病）的患者可能会超过药物推荐剂量，这可能是危险的。</p>
+<h5 id="h22-h121">了解更多信息</h5>
+<p>以下是可能对你有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>OTC产品和膳食补充剂：报告与使用非处方药 (OTC) 和膳食补充剂相关的不良事件的网站。</li>
+</ol></div>
+<div class="pager"><a href="section_21.html"><span class="dir">上一节</span>脑、脊髓及神经障碍</a><a href="section_23.html" style="text-align:right"><span class="dir">下一节</span>营养</a></div>
+</div>
+<button class="totop" id="totop" onclick="scrollTo(0,0)" title="回到顶部">↑</button>
+<script>
+(function(){
+  // 跨页锚点：直接定位，不要从顶部缓慢滑下来
+  if(location.hash){
+    var hit=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(hit){
+      var sb=document.documentElement.style.scrollBehavior;
+      document.documentElement.style.scrollBehavior='auto';
+      hit.scrollIntoView();
+      setTimeout(function(){document.documentElement.style.scrollBehavior=sb||'';},0);
+    }
+  }
+  var bar=document.getElementById('bar'),totop=document.getElementById('totop');
+  function onScroll(){
+    var h=document.documentElement;
+    var top=h.scrollTop||document.body.scrollTop;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(top/max*100):0)+'%';
+    totop.classList.toggle('show',top>600);
+    spy();
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // 字号
+  function setFs(d){
+    var cur=parseFloat(getComputedStyle(document.body).fontSize);
+    var n=Math.min(22,Math.max(14,cur+d*0.5));
+    document.body.style.fontSize=n+'px';
+    localStorage.setItem('docfs',n);
+  }
+  window.setFs=setFs;
+  var saved=localStorage.getItem('docfs');
+  if(saved) document.body.style.fontSize=saved+'px';
+
+  // 页码
+  var pgOn=localStorage.getItem('showpg')==='1';
+  function applyPg(){
+    document.body.classList.toggle('hide-pg',!pgOn);
+    document.getElementById('pgBtn').classList.toggle('on',pgOn);
+  }
+  window.togglePg=function(){pgOn=!pgOn;localStorage.setItem('showpg',pgOn?'1':'0');applyPg();};
+  applyPg();
+
+  // 目录筛选
+  var f=document.getElementById('olFilter');
+  f.addEventListener('input',function(){
+    var v=f.value.trim();
+    document.querySelectorAll('#outline details').forEach(function(d){
+      d.classList.toggle('hidden', v && d.textContent.indexOf(v)<0);
+      if(v) d.open=true;
+    });
+    document.querySelectorAll('#outline .leaf').forEach(function(a){
+      a.classList.toggle('hidden', v && a.textContent.indexOf(v)<0);
+    });
+  });
+
+  // 滚动高亮
+  var links={},ids=[];
+  document.querySelectorAll('#outline a[href^="#"]').forEach(function(a){
+    var id=a.getAttribute('href').slice(1); links[id]=a; ids.push(id);
+  });
+  var current=null;
+  function spy(){
+    var best=null;
+    for(var i=0;i<ids.length;i++){
+      var el=document.getElementById(ids[i]);
+      if(!el) continue;
+      if(el.getBoundingClientRect().top<120) best=ids[i]; else break;
+    }
+    if(best===current) return; current=best;
+    document.querySelectorAll('#outline a.active').forEach(function(a){a.classList.remove('active');});
+    if(best&&links[best]){
+      links[best].classList.add('active');
+      var d=links[best].closest('details'); if(d&&!d.open) d.open=true;
+    }
+  }
+
+  // 移动端点目录后关闭
+  document.querySelectorAll('#outline a').forEach(function(a){
+    a.addEventListener('click',function(){document.body.classList.remove('nav-open');});
+  });
+})();
+</script>
+</body></html>

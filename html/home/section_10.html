@@ -1,0 +1,5959 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>默沙东诊疗手册 · 家庭版 · 激素和代谢性障碍</title><style>
+:root{
+  --bg:#f5f6f8; --paper:#ffffff; --ink:#1b1f24; --ink2:#454c54; --muted:#8b929b;
+  --line:#e9ebef; --accent:#0b6b62; --accent-soft:#e9f4f1; --warn:#b42318; --warn-soft:#fff5f4;
+  --shadow:0 1px 2px rgba(16,24,40,.04), 0 10px 30px rgba(16,24,40,.05);
+  --fs:17px; --lh:1.9; --sw:304px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:var(--fs);line-height:var(--lh);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* 顶栏 */
+.topbar{position:fixed;inset:0 0 auto 0;height:56px;z-index:60;display:flex;align-items:center;gap:12px;
+  padding:0 18px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tb-back{font-size:13.5px;color:var(--ink2);white-space:nowrap;padding:6px 10px;border-radius:8px}
+.tb-back:hover{background:#f0f2f5;text-decoration:none}
+.tb-title{font-size:14.5px;font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+.tb-tools{display:flex;align-items:center;gap:4px}
+.tb-btn{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;height:30px;min-width:30px;
+  padding:0 8px;font-size:13px;cursor:pointer;line-height:1}
+.tb-btn:hover{background:#f4f6f8;border-color:#dfe3e8}
+.tb-btn.on{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:transparent}
+.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .1s linear}
+
+/* 侧栏 */
+.sidebar{position:fixed;top:56px;left:0;bottom:0;width:var(--sw);padding:16px 12px 48px;overflow-y:auto;
+  border-right:1px solid var(--line);background:var(--bg);z-index:40}
+.sidebar::-webkit-scrollbar{width:8px}
+.sidebar::-webkit-scrollbar-thumb{background:#d8dce1;border-radius:8px}
+.ol-head{font-size:12px;letter-spacing:.12em;color:var(--muted);margin:4px 0 8px 10px}
+.ol-filter{width:100%;padding:8px 11px;border:1px solid var(--line);border-radius:9px;margin-bottom:12px;
+  font-size:13px;background:#fff;color:var(--ink);outline:none}
+.ol-filter:focus{border-color:#bfe0d8;box-shadow:0 0 0 3px var(--accent-soft)}
+.outline{font-size:13.5px;line-height:1.55}
+.outline details{margin:0}
+.outline summary{list-style:none;cursor:pointer;padding:7px 10px;border-radius:8px;font-weight:600;color:#2b3238;
+  display:flex;gap:7px;align-items:flex-start}
+.outline summary::-webkit-details-marker{display:none}
+.outline summary:before{content:"▸";font-size:10px;color:#aab1b9;line-height:1.9;flex:none;display:inline-block;transition:transform .15s}
+.outline details[open]>summary:before{transform:rotate(90deg)}
+.outline summary:hover{background:#eceff2}
+.outline .leaf{display:block;padding:7px 10px;border-radius:8px;color:var(--ink2);font-weight:600}
+.outline .leaf:hover{background:#eceff2;text-decoration:none}
+.outline .sub{padding:2px 0 8px 0}
+.outline .sub a{display:block;padding:5px 10px 5px 22px;border-radius:8px;color:#3d444c;font-size:13px;
+  line-height:1.5;font-weight:600}
+.outline .sub a.lv4{padding-left:34px;font-size:12.5px;color:#6f777f;font-weight:400}
+.outline .sub a.lv4:hover{color:#2b3238}
+.outline .sub a.lv5,.outline .sub a.lv6{display:none}
+.outline .sub a:hover{background:#eceff2;text-decoration:none}
+.outline a.active{background:var(--accent-soft)!important;color:var(--accent)!important;font-weight:600}
+.outline .hidden{display:none}
+
+/* 正文 */
+.main{margin-left:var(--sw);padding:78px 32px 120px}
+.doc{width:100%;max-width:860px;margin:0 auto;word-wrap:break-word;overflow-wrap:break-word;background:var(--paper);border-radius:16px;padding:56px 64px 88px;box-shadow:var(--shadow)}
+.doc>:first-child{margin-top:0}
+.doc h1{font-size:31px;line-height:1.32;font-weight:700;letter-spacing:-.01em;margin:0 0 10px}
+.doc h2{font-size:23px;line-height:1.45;font-weight:700;margin:2.4em 0 .7em;padding-bottom:.45em;border-bottom:1px solid var(--line)}
+.doc h3{font-size:19.5px;line-height:1.5;font-weight:700;margin:2.1em 0 .5em;scroll-margin-top:72px}
+.doc h4{font-size:17.5px;line-height:1.55;font-weight:600;margin:1.8em 0 .4em;color:#20272e;scroll-margin-top:72px}
+.doc h5{font-size:16px;line-height:1.6;font-weight:600;margin:1.6em 0 .3em;color:#586470}
+.doc p.cap{font-size:15px;line-height:1.85;color:#59636d;margin:1.2em 0 .2em;font-weight:600}
+.doc p.cap+ p{margin-top:.2em}
+.doc h6{font-size:14px;line-height:1.6;font-weight:600;margin:1.4em 0 .2em;color:#7d8791}
+.doc h2:first-of-type{margin-top:1.4em}
+.doc [id]{scroll-margin-top:74px}
+.doc p:has(> a[id]:only-child){margin:0}
+.doc p{margin:0 0 1.05em}
+.doc ul,.doc ol{margin:0 0 1.15em;padding-left:1.45em}
+.doc li{margin:.28em 0}
+.doc li>p{margin:0 0 .3em}
+.doc strong{font-weight:600;color:#101418}
+.doc em{font-style:normal;color:#2a3138;background:#fbf7ea;padding:0 .1em;border-radius:2px}
+.doc blockquote{margin:1.4em 0;padding:14px 18px;background:#f7faf9;border-left:3px solid #9dd0c5;
+  border-radius:0 10px 10px 0;color:var(--ink2);font-size:15.5px;line-height:1.8}
+.doc blockquote p:last-child{margin-bottom:0}
+.doc h1+blockquote{margin:14px 0 30px;padding:14px 18px;background:#fafbfc;border:1px solid var(--line);
+  border-left:3px solid #e2e6ea;border-radius:10px;font-size:13px;line-height:2.05;color:var(--muted)}
+.doc code{background:#f1f3f5;padding:.12em .38em;border-radius:4px;font-size:.9em;font-family:ui-monospace,Consolas,monospace}
+.doc hr{border:none;border-top:1px solid var(--line);margin:2.2em 0}
+.doc img{max-width:100%;height:auto;border-radius:10px}
+.table-wrap{overflow-x:auto;margin:1.4em 0;border:1px solid var(--line);border-radius:10px;-webkit-overflow-scrolling:touch}
+.doc table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.7}
+.doc th,.doc td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.doc th{background:#f7f9fa;font-weight:600;white-space:nowrap}
+.doc tr:last-child td{border-bottom:none}
+
+/* 页码标记 */
+.pgmark{display:flex;align-items:center;gap:14px;margin:26px 0 18px;color:#c2c8cf;
+  font-size:11px;letter-spacing:.14em;user-select:none;font-variant-numeric:tabular-nums}
+.pgmark:before,.pgmark:after{content:"";flex:1;height:1px;background:var(--line)}
+body.hide-pg .pgmark{display:none}
+
+/* 前置页折叠 */
+.front{background:#fafbfc;border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin:18px 0 26px}
+.front summary{cursor:pointer;font-size:13.5px;color:var(--muted);list-style:none}
+.front summary::-webkit-details-marker{display:none}
+.front summary:before{content:"▸ "}
+.front[open] summary:before{content:"▾ "}
+.front .inner{margin-top:14px;font-size:14px;color:var(--muted);line-height:1.8}
+.front .inner h1,.front .inner h2,.front .inner h3{font-size:15px;margin:.8em 0 .3em;border:none;padding:0}
+.front .inner .pgmark{margin:12px 0 10px}
+
+/* 翻页 */
+.pager{max-width:860px;margin:22px auto 0;display:flex;gap:12px;justify-content:space-between}
+.pager a{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 18px;
+  font-size:14px;box-shadow:var(--shadow)}
+.pager a:hover{border-color:#bfe0d8;text-decoration:none}
+.pager .dir{display:block;font-size:12px;color:var(--muted);margin-bottom:2px}
+
+.totop{position:fixed;right:26px;bottom:26px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--ink2);font-size:17px;cursor:pointer;box-shadow:var(--shadow);z-index:50;display:none}
+.totop.show{display:block}
+
+/* 导航首页 */
+.nav{max-width:1080px;margin:0 auto;padding:52px 24px 96px}
+.hero{padding:8px 4px 26px}
+.hero .kicker{font-size:12.5px;letter-spacing:.16em;color:var(--accent);margin-bottom:10px}
+.hero h1{margin:0 0 10px;font-size:34px;line-height:1.3;letter-spacing:-.015em}
+.hero p{margin:0;color:var(--ink2);font-size:15.5px;max-width:640px}
+.searchbox{margin-top:22px;display:flex;gap:10px;max-width:720px}
+.searchbox input{flex:1;padding:15px 18px;border:1px solid var(--line);border-radius:12px;font-size:16px;
+  background:#fff;box-shadow:var(--shadow);outline:none;color:var(--ink)}
+.searchbox input:focus{border-color:#bfe0d8;box-shadow:0 0 0 4px var(--accent-soft)}
+.searchbox button{padding:15px 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer}
+.results{margin-top:14px;max-width:720px}
+.result{display:block;background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 15px;margin:7px 0;font-size:14.5px}
+.result:hover{border-color:#bfe0d8;text-decoration:none}
+.result .meta{color:var(--muted);font-size:12.5px;margin-left:8px}
+
+.danger{background:var(--warn-soft);border:1px solid #f6d5d2;border-radius:14px;padding:18px 22px;margin:8px 0 4px}
+.danger h3{color:var(--warn);margin:0 0 8px;font-size:15.5px}
+.danger ul{margin:0;padding-left:20px;font-size:14.5px;color:#5d3430;line-height:1.85}
+
+.sec{margin-top:44px}
+.sec h2{font-size:19px;margin:0 0 4px;font-weight:700}
+.sec .hint{font-size:13.5px;color:var(--muted);margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;color:var(--ink2);border:1px solid var(--line);border-radius:20px;padding:7px 15px;
+  font-size:13.5px;cursor:pointer}
+.chip:hover{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+.tile h3{margin:0 0 4px;font-size:15.5px;display:flex;align-items:center;gap:8px;font-weight:600}
+.tile h3 .ico{font-size:15px;opacity:.9}
+.tile p{margin:0;font-size:13px;color:var(--muted);line-height:1.65}
+.tile-link{display:block;position:relative;transition:border-color .15s,transform .15s}
+.tile-link:after{content:"→";position:absolute;right:16px;top:14px;color:#c8d0d4;font-size:15px}
+.tile-link:hover:after{color:var(--accent)}
+.tile-link:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px)}
+.tile-link h3{margin-bottom:6px}
+.crow{display:flex;gap:14px;padding:9px 2px;border-bottom:1px solid var(--line);font-size:14px;align-items:baseline}
+.crow:last-child{border-bottom:none}
+.cname{width:112px;flex:none;color:var(--ink);font-weight:600;font-size:13.5px}
+.clinks{display:flex;flex-wrap:wrap;gap:5px 7px}
+.clinks a{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;line-height:1.7;
+  background:#eff2f4;color:#5c656d;transition:background .12s,color .12s}
+.clinks a.l{background:#f6f1ea;color:#7b6a54}
+.clinks a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.catlist{background:#fff;border:1px solid var(--line);border-radius:13px;padding:6px 20px;box-shadow:var(--shadow)}
+.tile .links{display:flex;flex-wrap:wrap;gap:6px 12px}
+.tile .links a{font-size:13px;color:var(--ink2)}
+.tile .links a:hover{color:var(--accent)}
+
+/* 首页核心关注九宫格 */
+.coregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.core{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 16px 14px;
+  position:relative;transition:border-color .15s,transform .15s,box-shadow .15s}
+.core:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px);
+  box-shadow:0 6px 18px rgba(16,24,40,.06)}
+.core .n{display:block;font-size:11px;letter-spacing:.12em;color:#b0b7bf;margin-bottom:7px;
+  font-variant-numeric:tabular-nums}
+.core b{display:block;font-size:15.5px;font-weight:600;color:var(--ink)}
+.core em{display:block;font-style:normal;font-size:13px;color:var(--muted);line-height:1.6;margin-top:4px}
+.core:after{content:"→";position:absolute;right:14px;top:14px;color:#d2d8dd;font-size:13px}
+.core:hover:after{color:var(--accent)}
+.tailnote{margin:14px 0 0;font-size:13px;color:var(--muted);line-height:1.7}
+.tailnote a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+@media (max-width:760px){
+  .coregrid{grid-template-columns:repeat(2,1fr)}
+  .core{padding:13px 14px}
+}
+@media (max-width:470px){
+  .coregrid{grid-template-columns:1fr}
+}
+.bookrow{display:flex;align-items:flex-start;gap:16px;background:#fff;border:1px solid var(--line);
+  border-radius:13px;padding:18px 20px;margin-bottom:10px;box-shadow:var(--shadow)}
+.bookrow .num{font-size:12px;color:var(--muted);letter-spacing:.1em;padding-top:3px;width:26px;flex:none}
+.bookrow h3{margin:0 0 4px;font-size:16px}
+.bookrow p{margin:0 0 8px;font-size:13.5px;color:var(--muted);line-height:1.65}
+.bookrow .tag{color:#9aa2ab!important;font-size:12.5px!important;margin-top:6px!important}
+.bookrow .open{font-size:13.5px;white-space:nowrap;padding-top:2px}
+.steps{counter-reset:s}
+.steps li{margin:.5em 0;font-size:14.5px;color:var(--ink2)}
+.foot{margin-top:52px;font-size:12.5px;color:var(--muted);line-height:1.9;border-top:1px solid var(--line);padding-top:20px}
+.notice{font-size:13px;color:var(--muted);margin-top:8px}
+
+.menu-btn{display:none}
+@media (max-width:1000px){
+  :root{--sw:0px}
+  .sidebar{transform:translateX(-100%);transition:transform .22s ease;width:290px;background:#fff}
+  body.nav-open .sidebar{transform:none;box-shadow:0 10px 40px rgba(0,0,0,.14)}
+  .main{margin-left:0;padding:74px 14px 100px}
+  .doc{padding:30px 22px 56px;border-radius:12px}
+  .doc h1{font-size:25px}.doc h2{font-size:20px}.doc h3{font-size:18px}.doc h4{font-size:16.5px}
+  .tb-title{display:none}
+  .menu-btn{display:inline-block}
+  .nav{padding:34px 16px 80px}
+  .hero h1{font-size:26px}
+  .searchbox{flex-direction:column}
+  .bookrow{flex-direction:column;gap:10px}
+}
+@media print{
+  .topbar,.sidebar,.pager,.totop,.front{display:none}
+  .main{margin:0;padding:0}
+  .doc{box-shadow:none;padding:0;max-width:none}
+  .pgmark{color:#999}
+}
+</style></head><body class="hide-pg">
+<div class="topbar">
+  <button class="tb-btn menu-btn" onclick="document.body.classList.toggle('nav-open')" title="目录">☰</button>
+  <a class="tb-back" href="../index.html">← 首页</a>
+  <div class="tb-title">默沙东诊疗手册 · 家庭版 · 激素和代谢性障碍</div>
+  <div class="tb-tools">
+    <button class="tb-btn" onclick="setFs(-1)" title="缩小字号">A－</button>
+    <button class="tb-btn" onclick="setFs(1)" title="放大字号">A＋</button>
+    <button class="tb-btn" id="pgBtn" onclick="togglePg()" title="显示/隐藏原书页码">页码</button>
+  </div>
+  <div class="progress"><i id="bar"></i></div>
+</div>
+<aside class="sidebar" id="sidebar">
+  <div class="ol-head">本页目录</div>
+  <input id="olFilter" class="ol-filter" placeholder="筛选标题…">
+  <nav class="outline" id="outline"><details open><summary>激素和代谢性障碍</summary><div class="sub"><a class="lv3" href="#h10-h2">内分泌系统生物学</a><a class="lv4" href="#h10-h3">内分泌腺体</a><a class="lv4" href="#h10-h4">内分泌功能</a><a class="lv4" href="#h10-h6">内分泌失调</a><a class="lv4" href="#h10-h7">年龄对内分泌系统的影响</a><a class="lv3" href="#h10-h8">肾上腺疾病</a><a class="lv4" href="#h10-h9">肾上腺概述</a><a class="lv4" href="#h10-h11">肾上腺功能不全</a><a class="lv4" href="#h10-h20">库欣综合征</a><a class="lv4" href="#h10-h26">醛固酮增多症</a><a class="lv4" href="#h10-h30">非功能性肾上腺肿块</a><a class="lv4" href="#h10-h31">嗜铬细胞瘤</a><a class="lv4" href="#h10-h35">肾上腺男性化</a><a class="lv3" href="#h10-h39">胆固醇障碍性疾病</a><a class="lv4" href="#h10-h40">胆固醇及脂代谢紊乱概述</a><a class="lv4" href="#h10-h43">血脂异常</a><a class="lv4" href="#h10-h64">HDL 胆固醇升高</a><a class="lv4" href="#h10-h67">低脂血症</a><a class="lv4" href="#h10-h73">糖尿病概述</a><a class="lv4" href="#h10-h123">2 型糖尿病</a><a class="lv4" href="#h10-h144">糖尿病的急性并发症</a><a class="lv4" href="#h10-h161">糖尿病的长期并发症</a><a class="lv4" href="#h10-h175">糖尿病的药物治疗</a><a class="lv4" href="#h10-h188">低血糖</a><a class="lv3" href="#h10-h199">肥胖和代谢综合征</a><a class="lv4" href="#h10-h200">肥胖</a><a class="lv4" href="#h10-h221">代谢和减肥手术</a><a class="lv4" href="#h10-h236">代谢综合征</a><a class="lv3" href="#h10-h240">甲状旁腺疾病</a><a class="lv4" href="#h10-h241">甲状旁腺功能概述</a><a class="lv4" href="#h10-h243">甲状旁腺功能亢进</a><a class="lv4" href="#h10-h253">甲状旁腺功能减退症</a><a class="lv4" href="#h10-h260">甲状旁腺肿瘤</a><a class="lv3" href="#h10-h263">垂体疾病</a><a class="lv4" href="#h10-h264">垂体概述</a><a class="lv4" href="#h10-h274">空泡蝶鞍综合征</a><a class="lv4" href="#h10-h275">垂体增大</a><a class="lv4" href="#h10-h276">泌乳素瘤</a><a class="lv4" href="#h10-h280">巨人症及肢端肥大症</a><a class="lv4" href="#h10-h287">垂体功能减退症</a><a class="lv3" href="#h10-h303">多腺体功能低下综合征</a><a class="lv4" href="#h10-h304">多腺体功能低下综合征</a><a class="lv4" href="#h10-h309">药物诱导的自身免疫性内分泌疾病</a><a class="lv4" href="#h10-h310">IPEX 综合征</a><a class="lv4" href="#h10-h311">POEMS 综合征</a><a class="lv3" href="#h10-h316">甲状腺疾病</a><a class="lv4" href="#h10-h317">甲状腺概述</a><a class="lv4" href="#h10-h325">桥本甲状腺炎</a><a class="lv4" href="#h10-h330">甲状腺功能亢进症</a><a class="lv4" href="#h10-h341">甲状腺功能减退症</a><a class="lv4" href="#h10-h347">无痛性淋巴细胞性甲状腺炎</a><a class="lv4" href="#h10-h351">单纯性非毒性甲状腺肿</a><a class="lv4" href="#h10-h356">亚急性甲状腺炎</a><a class="lv4" href="#h10-h361">甲状腺癌</a></div></details></nav>
+</aside>
+<div class="main">
+
+<div class="doc" id="doc"><h2 id="h10-h1">激素和代谢性障碍</h2>
+<h3 id="h10-h2">内分泌系统生物学</h3>
+<h4 id="h10-h3">内分泌腺体</h4>
+<p>内分泌系统包括一组腺体和器官，这些腺体和器官产生和分泌激素，调控多种机体功能。激素是会影响其他身体部位活动的化学物质。实质上，激素起着类似信使的作用，控制和协调整个机体的功能活动。</p>
+<ul>
+<li>
+<p><em>内分泌</em> 腺会分泌激素直接进入 <em>血流</em> 。</p>
+</li>
+<li>
+<p><em>外分泌</em> 腺会将激素或其他物质释放到 <em>导管</em> 。</p>
+</li>
+</ul>
+<p>构成内分泌系统的每个器官具有不同且通常不相关的功能。而专攻内分泌系统疾病的医生则被称为内分泌专家。许多内分泌专家又进一步专注于研究特定腺体的功能和疾病。</p>
+<p>内分泌系统和激素概述</p>
+<p>视频</p>
+<p>内分泌系统的每个主要腺体都生成一种或多种特定激素，这些腺体为</p>
+<ul>
+<li>
+<p>下丘脑</p>
+</li>
+<li>
+<p>垂体</p>
+</li>
+<li>
+<p>甲状腺</p>
+</li>
+<li>
+<p>甲状旁腺</p>
+</li>
+<li>
+<p>胰腺的胰岛细胞</p>
+</li>
+<li>
+<p>肾上腺</p>
+</li>
+<li>
+<p>男性睾丸和女性卵巢</p>
+</li>
+</ul>
+<p>下丘脑（脑部与垂体相连的一个小区域）分泌多种控制垂体的激素。垂体有时被称为主腺体，因为它可分泌控制许多其他内分泌腺功能的激素。</p>
+<p>在怀孕期，胎盘除了自身的其他功能之外，还通过分泌支持妊娠的激素，从而起到内分泌腺的作用。</p>
+<p>主要内分泌腺</p>
+<p>内分泌系统的主要腺体是下丘脑、垂体、甲状腺、甲状旁腺、胰岛细胞、肾上腺、男性睾丸和女性卵巢。</p>
+<p>并不是所有分泌激素或激素样物质的器官都是内分泌系统的一部分。例如，肾脏产生两种激素：肾素，一种帮助控制血压的酶；以及促红细胞生成素，刺激骨髓生成红细胞。另外，消化系统也产生多种激素调控消化，影响胰腺分泌胰岛素，改变诸如与饥饿相关的行为。脂肪组织还产生可调节代谢（身体如何利用食物来控制体内化学过程）和食欲的激素。</p>
+<p>此外，“腺体”一词并不意味着相应器官隶属于内分泌系统。例如，汗腺、唾液腺、黏膜内腺体以及乳腺被称为外分泌腺，因为它们分泌的物质不是激素，并且它们是将物质分泌到导管中，而不是直接进入血流。</p>
+<p>胰腺既是内分泌腺，又是外分泌腺。胰腺内的特化部位生成胰岛素和其他激素，并将它们释放到血流中调节血糖（葡萄糖）水平，其他部位生成消化液，消化液通过胰管并最终进入小肠，以帮助消化食物。</p>
+<p>您知道吗……</p>
+<ul>
+<li>有些人把淋巴结肿大说成是“腺体肿大”，尤其是颈部淋巴结肿大时。但淋巴结并不是腺体。</li>
+</ul>
+<p>女性内分泌系统</p>
+<p>3D 模型</p>
+<p>男性内分泌系统</p>
+<p>3D 模型</p>
+<h4 id="h10-h4">内分泌功能</h4>
+<p>内分泌腺的主要功能是将激素直接分泌到血流中。激素影响机体另一部位（靶组织）活动的化学物质。实质上，激素起着类似信使的作用，控制和协调整个机体的功能活动。</p>
+<p>在到达靶组织后，激素与受体结合，就像钥匙与锁相配合。一旦激素与它的受体结合，通过信息传递促使靶组织发生一次特异的活动。激素受体可位于细胞核内或细胞表面上。</p>
+<p>最终，激素控制着全部器官的功能，影响着多种不同的过程，如生长和发育，繁殖和营养代谢。激素也影响机体使用和贮存能量的方式，调控体液量和血液中盐和糖的水平。极其微量的激素就能促发机体非常巨大的反应。</p>
+<p>尽管激素在整个机体中循环，每种激素却只影响特定的器官和组织。某些激素只作用于一种或两种器官，而另一些激素则对整个机体都有影响。例如，垂体分泌的促甲状腺素只作用于甲状腺。相反，甲状腺分泌的甲状腺激素对全身细胞都有影响，参与调控细胞生长、控制心率和影响热量燃烧速度等重要的功能。胰腺的胰岛细胞分泌的胰岛素会影响全身葡萄糖、蛋白和脂肪的加工（代谢）。</p>
+<p>大多数激素来源于蛋白质或构成激素的基本物质（称为氨基酸）。另一些是由胆固醇衍生而来的脂肪类物质—类固醇。</p>
+<p>主要激素</p>
+<p>主要激素</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>主要激素产生激素的部位</th>
+<th>激素</th>
+<th>功能</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>脂肪组织</td>
+<td>瘦素</td>
+<td>通过控制食欲来调节能量平衡</td>
+</tr>
+<tr>
+<td></td>
+<td>抵抗素</td>
+<td>阻滞胰岛素对肌肉的作用</td>
+</tr>
+<tr>
+<td>肾上腺</td>
+<td>醛固酮</td>
+<td>通过潴钠和排钾协助调控水钠平衡</td>
+</tr>
+<tr>
+<td></td>
+<td>皮质醇</td>
+<td>广泛影响机体尤其是抗炎功能维持血糖水平、血压、肌力协助调控水钠平衡</td>
+</tr>
+<tr>
+<td></td>
+<td>脱氢表雄酮(DHEA)</td>
+<td>用于生成雄激素（男性性激素）和雌激素（女性性激素）影响骨骼、情绪和免疫系统</td>
+</tr>
+<tr>
+<td></td>
+<td>肾上腺素和去甲肾上腺素</td>
+<td>剌激心脏、肺、血管和神经系统</td>
+</tr>
+<tr>
+<td>消化道</td>
+<td>胆囊收缩素</td>
+<td>调控胆囊收缩导致胆汁进入肠道刺激胰腺释放消化酶</td>
+</tr>
+<tr>
+<td></td>
+<td>生长激素释放肽</td>
+<td>调控释放垂体生长激素感觉饥饿</td>
+</tr>
+<tr>
+<td></td>
+<td>胰高血糖素样肽</td>
+<td>增加胰腺胰岛素的释放</td>
+</tr>
+<tr>
+<td></td>
+<td>血管活性肠肽</td>
+<td>控制平滑肌细胞活性、上皮细胞分泌和胃肠道血流</td>
+</tr>
+<tr>
+<td>下丘脑</td>
+<td>促肾上腺皮质激素释放激素</td>
+<td>刺激促皮质素（也称为促肾上腺皮质激素 [ACTH]）的释放</td>
+</tr>
+<tr>
+<td></td>
+<td>促性腺激素释放激素</td>
+<td>刺激黄体生成素和卵泡刺激素的释放</td>
+</tr>
+<tr>
+<td></td>
+<td>生长激素释放激素</td>
+<td>刺激生长激素的释放</td>
+</tr>
+<tr>
+<td></td>
+<td>生长激素抑制素</td>
+<td>抑制生长激素、促甲状腺素和胰岛素的释放</td>
+</tr>
+<tr>
+<td></td>
+<td>促甲状腺素释放激素</td>
+<td>刺激促甲状腺素和泌乳素的释放</td>
+</tr>
+<tr>
+<td>肾脏</td>
+<td>Erythropoietin</td>
+<td>促进红细胞生成</td>
+</tr>
+<tr>
+<td></td>
+<td>肾素</td>
+<td>控制影响血压的钠、钾和水分水平</td>
+</tr>
+<tr>
+<td>卵巢</td>
+<td>雌激素</td>
+<td>调控女性特征和生殖系统的发育</td>
+</tr>
+<tr>
+<td></td>
+<td>孕酮</td>
+<td>准备子宫内膜和乳腺以备受精卵着床和分泌乳汁</td>
+</tr>
+<tr>
+<td>胰腺</td>
+<td>胰高血糖素</td>
+<td>提高血糖水平</td>
+</tr>
+<tr>
+<td></td>
+<td>胰岛素</td>
+<td>降低血糖水平影响全身糖、蛋白和脂肪代谢过程</td>
+</tr>
+<tr>
+<td>甲状旁腺</td>
+<td>甲状旁腺激素</td>
+<td>控制骨形成、血钙水平以及钙和磷经肾脏的排泄</td>
+</tr>
+<tr>
+<td>垂体</td>
+<td>促皮质素（也称促肾上腺皮质激素 [ACTH]）</td>
+<td>调控肾上腺产生与分泌激素</td>
+</tr>
+<tr>
+<td></td>
+<td>生长激素</td>
+<td>调控生长和发育促进蛋白合成</td>
+</tr>
+<tr>
+<td></td>
+<td>黄体生成素与卵泡剌激素</td>
+<td>调控生殖功能，包括精子和精液产生及卵子成熟，月经周期维持控制男性和女性性征（包括毛发分布、肌肉形成、皮肤纹理结构和厚度、嗓音音调，甚至也许还包括人格特质）</td>
+</tr>
+<tr>
+<td></td>
+<td>催产素</td>
+<td>引起子宫肌肉和乳腺泌乳导管收缩</td>
+</tr>
+<tr>
+<td></td>
+<td>泌乳素</td>
+<td>促进和维持乳腺导管中乳汁的产生</td>
+</tr>
+<tr>
+<td></td>
+<td>促甲状腺激素</td>
+<td>促进甲状腺产生和分泌激素</td>
+</tr>
+<tr>
+<td></td>
+<td>加压素（抗利尿激素）</td>
+<td>使肾脏保留水分以防止脱水，并与醛固酮共同作用以帮助控制血压</td>
+</tr>
+<tr>
+<td>胎盘</td>
+<td>绒毛膜促性腺激素</td>
+<td>在妊娠早期刺激卵巢持续分泌孕激素</td>
+</tr>
+<tr>
+<td></td>
+<td>雌激素和孕激素</td>
+<td>保持子宫在妊娠期间对胎儿和胎盘的接纳</td>
+</tr>
+<tr>
+<td>睾丸</td>
+<td>睾酮</td>
+<td>调控男性特征和生殖系统的发育</td>
+</tr>
+<tr>
+<td>甲状腺</td>
+<td>降钙素</td>
+<td>倾向于降低血钙水平，并有助于调节钙平衡</td>
+</tr>
+<tr>
+<td></td>
+<td>甲状腺激素（甲状腺素和三碘甲状腺原氨酸）</td>
+<td>调控机体运转速率（代谢率）</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="h10-h5">内分泌调控</h5>
+<p>每种激素的分泌必须控制在精确的范围内以调控内分泌功能。机体能够察觉到对某种激素的需求是多还是少。</p>
+<p>许多内分泌腺的调控是通过脑内下丘脑与脑底垂体之间激素信号的相互作用而实现的。这种相互作用被称为下丘脑—垂体轴。下丘脑分泌多种激素调控垂体。</p>
+<p>垂体（有时称为主腺体）反过来会调控许多其他内分泌腺的功能。在这个反馈环中，血液中其他内分泌激素的水平决定了垂体分泌激素的加快或减缓。例如，如果垂体感觉到血液中的甲状腺激素水平低，则会释放促甲状腺激素，而这种激素会告诉甲状腺生成更多激素。如果垂体感觉到甲状腺激素水平太高，则会减少促甲状腺激素的释放量，从而减少甲状腺激素的生成量。这种反复调节（反馈）可使激素水平保持适当平衡。</p>
+<p>许多其他因素也能控制内分泌功能。例如，当婴儿吸吮母亲的乳头时会刺激母亲的垂体分泌催产素和泌乳素以刺激乳汁的分泌和流动。血糖的升高刺激胰腺的胰岛细胞分泌胰岛素。部分神经系统能刺激肾上腺分泌肾上腺激素。</p>
+<h4 id="h10-h6">内分泌失调</h4>
+<p>内分泌系统包括一组腺体和器官，这些腺体和器官产生和分泌激素，调控多种机体功能。激素是会影响其他身体部位活动的化学物质。实质上，激素起着类似信使的作用，控制和协调整个机体的功能活动。</p>
+<p>内分泌失调涉及以下任一情况</p>
+<ul>
+<li>
+<p>激素分泌太多（称为功能“亢进”）</p>
+</li>
+<li>
+<p>激素分泌太少（称为功能“减退”）</p>
+</li>
+</ul>
+<p>疾病可能是腺体本身的问题导致的，也可能是因为下丘脑-
+垂体轴（下丘脑和垂体之间激素信号的相互作用）发出的刺激信号太多或太少。而肿瘤以其细胞来源的不同可能会产生过量的激素或者挤压正常的腺体组织而导致激素产生过少。有时，机体免疫系统会攻击某个内分泌腺（自身免疫性疾病），导致激素生成减少。</p>
+<p>内分泌失调的例子包括</p>
+<ul>
+<li>
+<p>甲状腺功能亢进症</p>
+</li>
+<li>
+<p>甲状腺功能减退症</p>
+</li>
+<li>
+<p>库欣病</p>
+</li>
+<li>
+<p>艾迪生病</p>
+</li>
+<li>
+<p>肢端肥大症</p>
+</li>
+<li>
+<p>儿童身材矮小</p>
+</li>
+<li>
+<p>糖尿病</p>
+</li>
+<li>
+<p>甲状旁腺功能亢进</p>
+</li>
+<li>
+<p>甲状旁腺功能减退症</p>
+</li>
+<li>
+<p>青春期疾病和生殖功能障碍</p>
+</li>
+</ul>
+<p>通常，医生会检测血液或尿液中的激素水平，以此判断某种内分泌腺是否正常工作。有时，仅检测血液水平无法充分了解内分泌腺的功能，因此医生还会测定激素水平：</p>
+<ul>
+<li>
+<p>在一天中的某些时间检测或检测多次，或在一天中的不同时间检测（如皮质醇）</p>
+</li>
+<li>
+<p>给予刺激物或抑制剂（如含糖饮料、药物或者触发或阻断激素释放的激素）之后</p>
+</li>
+<li>
+<p>对患者采取某种措施后（如空腹）</p>
+</li>
+</ul>
+<p>内分泌疾病的治疗方法通常是替代缺乏的激素或降低过量激素的水平。但有时需针对病因治疗。例如，可以切除累及内分泌腺的肿瘤。</p>
+<p>（另见内分泌腺。）</p>
+<p>疾病</p>
+<h4 id="h10-h7">年龄对内分泌系统的影响</h4>
+<p>内分泌系统包括一组腺体和器官，这些腺体和器官产生和分泌激素，调控多种机体功能。激素是会影响其他身体部位活动的化学物质。实质上，激素起着类似信使的作用，控制和协调整个机体的功能活动。（另见内分泌腺。）</p>
+<p>大多数激素的水平随着年龄的增长而下降，但有些激素仍然可以保持甚至高于年轻人的水平。即使激素水平没有下降，但由于激素受体变得不那么敏感，内分泌功能通常还是会随着年龄增长而减弱。</p>
+<p>有些激素会随年龄增长而减少，这包括</p>
+<ul>
+<li>
+<p>雌激素（女性）</p>
+</li>
+<li>
+<p>睾酮（男性）</p>
+</li>
+<li>
+<p>生长激素</p>
+</li>
+<li>
+<p>褪黑素</p>
+</li>
+</ul>
+<p>女性绝经时，雌激素水平会下降。男性睾酮水平通常会逐渐下降。生长激素水平下降可能导致肌肉量减少，肌力下降。褪黑素水平降低可能在很大程度上造成正常睡眠-
+觉醒周期（昼夜节律）随年龄增长而丧失。</p>
+<p>通常保持不变或仅稍微减少的激素包括</p>
+<ul>
+<li>
+<p>皮质醇</p>
+</li>
+<li>
+<p>胰岛素</p>
+</li>
+<li>
+<p>甲状腺激素</p>
+</li>
+</ul>
+<p>可能增加的激素包括</p>
+<ul>
+<li>
+<p>卵泡刺激素</p>
+</li>
+<li>
+<p>黄体生成素</p>
+</li>
+<li>
+<p>甲状旁腺激素</p>
+</li>
+</ul>
+<p>一些年龄相关的激素变化可能会影响生活质量或引起令人烦恼的症状（例如潮热）。适用于绝经期女性的雌激素和孕酮治疗在绝经期专题中讨论。适用于老年男性的睾酮替代治疗在衰老对男性生殖系统的影响专题中讨论。</p>
+<h3 id="h10-h8">肾上腺疾病</h3>
+<h4 id="h10-h9">肾上腺概述</h4>
+<p>小知识</p>
+<p>人体有 2 个肾上腺，分别位于两肾的上端。它们是内分泌腺，可分泌激素进入血流。每个肾上腺有 2 部分。</p>
+<ul>
+<li>
+<p><strong>髓质</strong> ：内部分泌肾上腺素等激素，可帮助控制血压、心率、汗液分泌以及其他受交感神经系统调节的活动。</p>
+</li>
+<li>
+<p><strong>皮质</strong> ：这个靠外的部分可分泌多种不同的激素，包括糖皮质激素（可的松样激素，例如皮质醇）和盐皮质激素（尤其是醛固酮，可控制血压以及身体内盐 [氯化钠] 和钾的水平）。肾上腺皮质还会生成少量雄性类固醇激素（睾酮和类似激素）。</p>
+</li>
+</ul>
+<p>肾上腺近视图</p>
+<p>肾上腺部分受到脑的控制。下丘脑是脑部参与激素调节的一个小区域，会产生：</p>
+<ul>
+<li>
+<p>促肾上腺皮质激素释放激素 (CRH)</p>
+</li>
+<li>
+<p>加压素（也称抗利尿激素）</p>
+</li>
+</ul>
+<p>CRH 和加压素可促使垂体分泌促皮质素（也称为促肾上腺皮质激素或 ACTH）。ACTH 刺激肾上腺皮质分泌糖皮质激素（主要是皮质醇）和肾上腺雄激素。</p>
+<p>身体根据需要控制皮质醇的水平。与一天中其他时间相比，其水平在清晨最高。当身体由于生病等状况而处于应激状态时，皮质醇水平会大幅上升。</p>
+<p>主要由肾脏调控的肾素−血管紧张素−醛固酮系统可使肾上腺增加或减少醛固酮的分泌（见图）。</p>
+<h5 id="h10-h10">肾上腺疾病</h5>
+<p>肾上腺疾病可能涉及激素分泌过少或过多。</p>
+<p>当<strong>分泌的激素过少</strong>
+（称为肾上腺功能不全）时，可能的原因是肾上腺本身有问题（称为原发性肾上腺功能不全，或艾迪生病）。或者可能是身体其他部位（如垂体或下丘脑）有问题引起的。例如，垂体问题可能意味着肾上腺未受到刺激来分泌激素。下丘脑问题可能会影响垂体激素水平，进而影响肾上腺功能。</p>
+<p>当肾上腺<strong>分泌的激素过多</strong> （分泌过度，也称为肾上腺功能亢进）时，引起的疾病取决于是哪种激素分泌过多：</p>
+<ul>
+<li>
+<p>糖皮质激素（例如皮质醇）分泌过度：库欣综合征</p>
+</li>
+<li>
+<p>醛固酮分泌过度：醛固酮增多症</p>
+</li>
+<li>
+<p>肾上腺素和去甲肾上腺素分泌过度：嗜铬细胞瘤</p>
+</li>
+<li>
+<p>雄激素（男性激素）分泌过度：男性化</p>
+</li>
+</ul>
+<h4 id="h10-h11">肾上腺功能不全</h4>
+<h5 id="h10-h12">（艾迪生病）</h5>
+<p>小知识</p>
+<p>发生肾上腺功能不全时，肾上腺不能产生足够的肾上腺激素。</p>
+<ul>
+<li>
+<p>肾上腺功能不全可能由肾上腺疾病、垂体疾病或某些药物引起。</p>
+</li>
+<li>
+<p>肾上腺功能不全也可能由自身免疫反应、癌症、感染或其他一些疾病所致。</p>
+</li>
+<li>
+<p>肾上腺功能不全患者会感到虚弱、疲倦，从坐位或卧位站起时头晕，皮肤可能出现深色斑块。</p>
+</li>
+<li>
+<p>医生会测定血钠和血钾水平，检测皮质醇和促肾上腺皮质激素 (ACTH) 水平，以作出诊断。</p>
+</li>
+<li>
+<p>医生会给患者使用类固醇（有时称为糖皮质激素或皮质类固醇）并进行补液治疗。</p>
+</li>
+</ul>
+<p>（另见肾上腺概述。）</p>
+<p>肾上腺功能不全可能为：</p>
+<ul>
+<li>
+<p>原发性（艾迪生病，肾上腺本身发生的一种疾病）</p>
+</li>
+<li>
+<p>继发性（影响垂体的疾病，而垂体控制肾上腺）</p>
+</li>
+</ul>
+<p>在两类肾上腺功能不全中，肾上腺生成一种或多种肾上腺激素的数量不足。</p>
+<h5 id="h10-h13">肾上腺激素</h5>
+<p>当肾上腺皮质不够活跃时，其生成的各种肾上腺激素都往往数量不足，这些激素包括糖皮质激素（特别是皮质醇）和盐皮质激素（特别是醛固酮，可控制血压以及身体内盐
+[氯化钠] 和钾的水平）。肾上腺还会生成少量睾酮和雌激素以及其他类似的性激素（雄激素，如脱氢表雄酮
+[DHEA]），在肾上腺功能不全的患者中，这些激素的水平也会减少。</p>
+<p>因此，肾上腺激素不足可影响体内水、钠和钾的平衡，以及机体控制血压和作出应激反应的能力。此外，雄激素流失可能导致女性体毛脱落。在男性中，睾酮产生的雄性激素可以弥补这个缺陷。DHEA还具有其他与雄性激素无关的作用。</p>
+<p>肾上腺因感染或癌症被破坏时，肾上腺髓质（肾上腺素的来源）也会丧失。然而，肾上腺髓质功能丧失通常不会引起症状，因为肾上腺素也在身体其他部位产生，尤其是在交感神经系统。</p>
+<p><strong>醛固酮缺乏</strong>
+尤其会导致机体排出大量的钠并保留钾，导致血钠水平低和血钾水平高。肾脏不能正常保钠，因此当患者过量失钠时，血钠水平下降，患者出现脱水。重度脱水和血钠水平低会使血容量减少，并可能导致休克。</p>
+<p><strong>糖皮质激素缺乏</strong>
+导致对胰岛素极度敏感，以致可能使血糖水平下降至危险性偏低的水平（低血糖）。这种缺乏还会阻碍机体生成碳水化合物（对细胞发挥功能必不可少）和蛋白（用于有效抗击感染并控制炎症）。出现肌肉无力，甚至影响到心肌导致血液泵出不足。此外，血压可能降低至危险水平。</p>
+<p>肾上腺功能不全的患者无法在身体处于应激状态时额外产生所需数量的糖皮质激素。因此，当他们在生病、极度疲劳、有严重外伤、接受外科手术或者可能在严重心理应激时，很容易产生严重的症状和并发症。</p>
+<h5 id="h10-h14">原发性肾上腺功能不全（艾迪生病）</h5>
+<p>艾迪生病可在任何年龄发病，且男女发病比例相当。</p>
+<p>在 70%
+的艾迪生病患者中，肾上腺会受累于某种自身免疫反应，也就是人体免疫系统攻击并破坏肾上腺皮质（肾上腺的外部，其与作为肾上腺内部的髓质明显不同，两者分泌的激素存在差别）。</p>
+<p>在余下的 30% 患者中，可能性是肾上腺被癌症、感染（如结核）或其他类似的疾病损害。在婴儿和儿童中，艾迪生病可能是肾上腺基因异常导致的。</p>
+<p>发生艾迪生病时，垂体会产生更多的促肾上腺皮质激素（ACTH，也称为促皮质素），以尝试刺激肾上腺。ACTH
+还会刺激黑色素的生成，因此患者的皮肤和口腔黏膜通常会出现深色色素沉着。</p>
+<h5 id="h10-h15">继发性肾上腺功能不全</h5>
+<p>继发性肾上腺功能不全类似于艾迪生病。在该病中，肾上腺不够活跃是由于垂体产生的 ACTH <em>较少</em> ，而不是因为肾上腺被破坏或其他因素导致肾上腺直接衰竭。缺乏
+ACTH 对肾上腺分泌皮质醇的影响远远大于对分泌醛固酮的影响，醛固酮的分泌通常会保持正常。</p>
+<p>垂体可能因肿瘤、感染或损伤而不能产生 ACTH。使用类固醇药物持续数周以上也会抑制垂体足量分泌 ACTH，从而使肾上腺得不到充分刺激。</p>
+<p>继发性肾上腺功能不全的症状与艾迪生病相似，但不会出现深肤色斑块，并且通常也不会发生脱水。继发性肾上腺功能不全通过血液检查来诊断。与艾迪生病不同，继发性肾上腺功能不全患者的血钠和血钾水平往往接近正常，但
+ACTH 水平低。</p>
+<p>继发性肾上腺功能不全使用氢化可的松或泼尼松等类固醇药物进行治疗，这类药物属于合成型糖皮质激素。</p>
+<p>类固醇药物对肾上腺功能的抑制</p>
+<p>如果患者大剂量使用类固醇药物（例如泼尼松或地塞米松），其肾上腺功能会受到抑制。发生这种抑制的原因在于大剂量的类固醇会给下丘脑和垂体发信号，使其停止生成正常情况下可剌激肾上腺功能的激素。如果患者突然停用类固醇，身体不能足够快地恢复肾上腺功能，就会引起短暂性肾上腺功能不全（一种继发性肾上腺功能不全），患者可能出现无力或头晕等症状。发生应激时，身体也无法剌激肾上腺额外分泌所需的类固醇。因此，如果患者持续使用类固醇
+2 或 3
+周以上，医生绝不可让患者突然停药。相反，医生会在数周、有时在数月内逐渐减少药物剂量。此外，患者在使用类固醇期间，如果生病或处于其他形式的严重应激状态，可能需要增加用药剂量。如果患者在类固醇减量直至停用后的数周内生病或处于其他形式的严重应激状态，可能需要恢复使用类固醇药物。</p>
+<h5 id="h10-h16">肾上腺功能不全的症状</h5>
+<p>肾上腺功能不全患者会感到虚弱、疲倦，以及从坐位或卧位站起时头晕。这些症状可能逐渐隐袭地发生。</p>
+<p>艾迪生病患者可能出现皮肤黑色斑块。黑色斑块可能看起来像晒黑导致，但它也会出现在阳光照射不到的部位。肤色较深的患者也可以出现明显色素沉着，虽然这个变化在他们身上难以察觉。黑色斑块可能出现在前额、面部、肩部；而蓝黑色斑块可能出现在乳头、嘴唇、口腔、直肠、阴囊和阴道周围。继发性肾上腺功能不全患者通常不会出现深色皮肤斑块。</p>
+<p>艾迪生病患者的皮肤变化</p>
+<p>艾迪生病患者可能会有很多皮肤变化，例如肘部皮肤表面变黑（左上图）、掌纹变黑（右上图）、牙龈变黑（左下图），以及皮肤白斑区域（）与皮肤变黑区域（右下图）混杂存在。由于自身免疫性疾病，白癜风常伴有肾上腺功能不全。</p>
+<p>© Springer Science+Business Media</p>
+<p>大多数患者会有体重减轻、脱水、食欲下降、肌肉酸痛、恶心、呕吐和腹泻。许多患者变得不能耐受寒冷。如果病情不严重，症状只会在应激的时候变得明显。在紧张和极度渴望咸的食物的情况下，会发生周期性低血糖，尤其是儿童。</p>
+<p>Medical Myths: Adrenal Insuffi...</p>
+<p>视频</p>
+<h6 id="h10-h17">肾上腺危象</h6>
+<p>肾上腺功能不全若不治疗，可能发生肾上腺危象。这可能引起重度腹痛、极度虚弱、严重低血压、肾衰竭和休克。肾上腺危象通常发生在机体遭受应激的时候，如意外、外伤、外科手术或严重感染。肾上腺危象如不治疗，则可能致命。</p>
+<h5 id="h10-h18">肾上腺功能不全的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>由于该病的症状在开始时较轻微且发展缓慢，缺乏在疾病早期可得出明确结果的单项实验室检查，医生通常不会在疾病初期怀疑到肾上腺功能不全。有时一个较大应激就可以诱发出现明显的症状，出现肾上腺危象。</p>
+<p>血液检查可以发现低钠和高钾，还常常发现肾脏功能异常。如果医生怀疑肾上腺功能不全，则会测定皮质醇水平（可能偏低）以及 ACTH
+水平。原发性肾上腺功能不全患者的 ACTH 水平往往偏高，继发性肾上腺功能不全患者的 ACTH 水平往往偏低或正常。但是，医生可能需要在注射一种合成型
+ACTH 之前和之后检测皮质醇水平，以此确诊该病。如果皮质醇水平低，需要做进一步的试验来明确是艾迪生病还是继发性肾上腺功能低下。</p>
+<h5 id="h10-h19">肾上腺功能不全的治疗</h5>
+<ul>
+<li>肾上腺类固醇的替代</li>
+</ul>
+<p>无论病因是什么，肾上腺功能不全都会危及生命，必须使用类固醇药物并进行静脉补液治疗。通常，初始疗法是口服氢化可的松（皮质醇的药物形式）或泼尼松（一种合成型糖皮质激素）。但病情严重患者的初始疗法可能是静脉内或肌肉内给予氢化可的松，然后再改为口服氢化可的松片。由于机体大多数皮质醇都在清晨产生，所以用于替代治疗的氢化可的松应该分开服用，而早上剂量最大。患者终生都需要每天服用氢化可的松。当机体处于应激状态时（特别是由于生病导致应激时），需要使用较大剂量的氢化可的松，如果患者出现重度腹泻或呕吐，还可能需要注射给药。氢化可的松也有缓释剂型，可每天服用一次，或者有些人可能更喜欢每天服用一次泼尼松。</p>
+<p>大多数原发性肾上腺功能不全的患者每天还需服用氟氢可的松片（一种合成型盐皮质激素）来帮助身体恢复正常的钠钾排泄。尽管有证据表明脱氢表雄酮（DHEA，一种可转化为睾酮和雌激素的肾上腺激素）替代治疗可改善有些患者的生活质量，但通常无需补充睾酮。虽然艾迪生病需要终生服药，但其治疗前景是很好的。</p>
+<p>肾上腺功能不全患者应随身携带或佩戴显示其所患疾病、使用的药物和剂量的卡片或者手环或项链，以防他们发病而无法传达这些信息。患者还应随身携带一剂注射用氢化可的松，以备紧急情况时使用。</p>
+<h4 id="h10-h20">库欣综合征</h4>
+<p>小知识</p>
+<p>发生库欣综合征时，皮质醇水平过高，通常是由于使用类固醇药物或肾上腺过度分泌所致。</p>
+<ul>
+<li>
+<p>库欣综合征通常归因于使用类固醇（有时称为糖皮质激素或皮质类固醇）治疗某种疾病，或者垂体或肾上腺内有肿瘤导致肾上腺过量生成皮质醇。</p>
+</li>
+<li>
+<p>其他部位（如肺部）的肿瘤也可能导致库欣综合征。</p>
+</li>
+<li>
+<p>库欣综合征患者通常表现为躯干肥胖，面部又大又圆。</p>
+</li>
+<li>
+<p>医生通过检测皮质醇水平并做其他检查来查看有无库欣综合征。</p>
+</li>
+<li>
+<p>通过手术和放疗去除肿瘤。</p>
+</li>
+</ul>
+<p>（另见肾上腺概述。）</p>
+<p>肾上腺过量生成皮质醇的原因是肾上腺有问题或者受到垂体（可控制肾上腺和其他内分泌腺）的过度刺激。垂体异常（如肿瘤）会使垂体大量生成促肾上腺皮质激素（ACTH，也称为促皮质素，可刺激肾上腺分泌皮质醇的激素），这种疾病被称为库欣病。垂体外肿瘤（如小细胞肺癌或者肺或身体其他部位的神经内分泌肿瘤）也能产生
+ACTH，这种疾病被称为异位 ACTH 综合征。</p>
+<p>有时，在肾上腺内会形成一种非恶性肿瘤（腺瘤），其可导致肾上腺过多分泌皮质醇。肾上腺腺瘤非常常见。占总人口大约 10% 的人在其 70
+岁前就会出现肾上腺腺瘤。但仅有一小部腺瘤产生过量的激素。肾上腺癌性肿瘤非常罕见，但其中一些也会过量生成激素。</p>
+<h5 id="h10-h21">使用类固醇</h5>
+<p>由于某种严重疾病而必须大剂量使用类固醇药物（例如泼尼松或地塞米松）的患者也会发生库欣综合征。合成型糖皮质激素常用于治疗许多炎症、过敏性疾病和自身免疫性疾病。常见例子包括哮喘、类风湿性关节炎、系统性红斑狼疮、多种皮肤病和许多其他疾病。必须大剂量用药的患者与体内皮质醇分泌过多的患者表现出相同的症状。即使皮质醇以吸入方式给药（如治疗哮喘时）或局部涂抹用于治疗皮肤病，也偶尔会出现这些症状。</p>
+<p>除了引起库欣综合征之外，大剂量使用类固醇也会抑制肾上腺的功能（肾上腺功能不全）。发生这种抑制的原因在于类固醇会给下丘脑和垂体发信号，使其停止生成正常情况下可剌激肾上腺功能的激素。因此，如果患者突然停用类固醇，身体不能足够快地恢复肾上腺功能，就会引起短暂性肾上腺功能不全。发生应激时，身体也无法剌激肾上腺额外分泌所需的皮质醇。</p>
+<p>因此，如果患者持续使用类固醇 2 或 3 周以上，医生绝不可让患者突然停药。相反，医生会在数周、有时在数月内逐渐减少药物剂量。</p>
+<p>此外，患者在使用类固醇期间，如果生病或处于其他形式的严重应激状态，可能需要增加类固醇的剂量。如果患者在类固醇减量直至停用后的数周内生病或处于其他形式的严重应激状态，可能需要恢复使用类固醇。</p>
+<h5 id="h10-h22">库欣病</h5>
+<p>库欣病特指肾上腺由于垂体瘤受到过度刺激而引起的库欣综合征。出现这种疾病时，肾上腺过度活跃是因为垂体过度刺激肾上腺，而不是因为肾上腺存在异常。库欣病的症状与库欣综合征相似。</p>
+<p>库欣病通过血液检查诊断，有时也通过尿液和唾液检查诊断。可能会对垂体区域进行磁共振成像 (MRI) 或计算机断层扫描 (CT) 等影像学检查。</p>
+<p>库欣病的治疗方法是通过手术或放疗切除垂体瘤。如果垂体瘤无法切除或未能成功切除，则需手术切除肾上腺，或者给予药物以减少 ACTH
+生成，或抑制皮质醇的过量生成或阻断过量皮质醇对组织的影响。</p>
+<h5 id="h10-h23">库欣综合征的症状</h5>
+<p>库欣综合征（面部特征）</p>
+<p>这名库欣综合征患者面部浑圆。</p>
+<p>© Springer Science+Business Media</p>
+<p>过量的糖皮质激素会改变体内脂肪的总量和分布。过多的脂肪会在整个躯干堆积，在后背上方尤为明显（有时称为水牛背）。库欣综合征患者的脸又大又圆（满月脸）。手臂和大腿与增粗的躯干不成比例，显得较细。肌肉体积缩小、肌无力。皮肤变薄、容易淤青，被碰伤或割伤后愈合缓慢。腹部和胸部会出现类似妊娠纹的条纹。库欣综合征患者还容易疲劳。</p>
+<p>库欣综合征（水牛背和紫纹）</p>
+<p>这名库欣综合征患者的上背部有典型的脂肪堆积，肩膀和手臂皮肤有紫纹。</p>
+<p>© Springer Science+Business Media</p>
+<p>随着时间的推移，高糖皮质激素水平会导致血压升高（高血压）、骨脆弱（骨质疏松症）和抗感染能力下降。患肾结石和糖尿病的危险性增加；静脉血栓增加；精神异常，包括抑郁和幻觉等均可能出现。</p>
+<p>女性患者通常会出现月经周期紊乱。在有些患者中，肾上腺还会生成大量雄性激素（睾酮和类似激素），导致女性面部和躯体毛发增多，并出现秃顶。</p>
+<p>库欣综合征患儿生长缓慢，身高可能比平均身高短。</p>
+<h5 id="h10-h24">库欣综合征的诊断</h5>
+<ul>
+<li>
+<p>检测尿液、唾液或血液中的皮质醇水平</p>
+</li>
+<li>
+<p>其他血液检查</p>
+</li>
+<li>
+<p>影像学检查</p>
+</li>
+</ul>
+<p>当医生怀疑库欣综合征时，会检测皮质醇水平，其是主要的糖皮质激素。正常情况下，一天中皮质醇水平在早晨最高，而在其他时间都较低。通常，库欣综合征患者的皮质醇水平全天都很高。皮质醇水平可通过检测尿液、唾液或血液而得出。</p>
+<p>如果皮质醇水平高，医生可能建议进行地塞米松抑制试验，在该试验中，医生会在夜间或数天内给予一剂地塞米松，然后检测早晨的皮质醇水平。地塞米松是一种合成型糖皮质激素，通常可抑制垂体分泌促皮质素，应该由此引起对肾上腺分泌皮质醇的抑制。如果库欣综合征是由垂体刺激过度所致（库欣病），那么血液中的皮质醇水平会有一定程度的下降，但降幅不像无库欣综合征人的那么大。ACTH
+水平偏高进一步提示肾上腺受到垂体的过度刺激。</p>
+<p>如果库欣综合征有其他原因，那么地塞米松给药后，皮质醇水平仍会很高。例如，如果肾上腺内的肿瘤导致产生过多的皮质醇，那么垂体分泌的促皮质素水平会受到抑制，因此地塞米松不会降低血液中的皮质醇水平。有时，身体其他部位的其他类型肿瘤会产生促皮质素样物质，这类物质会刺激肾上腺过量分泌皮质醇，但这种刺激不会受到地塞米松的抑制。</p>
+<p>为了明确病因，可能需要进行影像学检查，包括垂体或肾上腺的计算机断层扫描 (CT) 或磁共振成像 (MRI) 扫描，以及肺部或腹部 CT
+扫描。但是这些影像学检查有时也无法发现肿瘤。还会进行放射性核素扫描，这可能有所帮助。</p>
+<p>如果认为病因是 ACTH 过量生成，那么有时需要从排泌垂体激素的静脉采血来明确病因。</p>
+<h5 id="h10-h25">库欣综合征的治疗</h5>
+<ul>
+<li>
+<p>高蛋白和高钾饮食</p>
+</li>
+<li>
+<p>可降低皮质醇水平或阻断皮质醇效应的药物</p>
+</li>
+<li>
+<p>手术或放疗</p>
+</li>
+</ul>
+<p>治疗措施取决于病因是在肾上腺、垂体或其他部位。</p>
+<p>如果病因是使用类固醇，医生会权衡该药物带来的益处与库欣综合征的危害。有些人即使发生库欣综合征也需继续使用类固醇。否则，医生会在数周、有时会在数月内逐渐减少用药剂量。在逐渐减量期间，如果患者生病或机体出现其他形式的严重应激，则可能需要短期增加剂量。即使在类固醇停用后数周至数月，患者仍可能由于生病而需要恢复使用类固醇，因为其肾上腺尚未从类固醇的抑制作用中完全恢复过来。</p>
+<p>患者接受库欣综合征治疗时采取的第一个措施是坚持高蛋白、高钾饮食，来支持全身健康状况的改善。有时需要使用升钾药或降血糖药物。血压的任何升高都需要予以治疗。库欣综合征患者在其静脉内形成血栓的风险也会增加，因此在大多数病例中，需定期使用血液稀释剂。这些患者还特别容易发生可能危及生命的感染。</p>
+<p>垂体瘤可通过手术或放疗（包括质子束治疗 [若可用]）的方法切除或破坏。</p>
+<p>肾上腺肿瘤（通常是良性腺瘤）一般需要手术切除。</p>
+<p>如果双侧肾上腺都存在肿瘤，尝试切除垂体或其他分泌 ACTH 的肿瘤无效，或者血液中的 ACTH 水平很高，但找不到分泌 ACTH
+的肿瘤，则可能需要切除双侧肾上腺。双侧肾上腺切除或部分肾上腺切除的患者必须终生使用类固醇。</p>
+<p>垂体和肾上腺以外分泌过多激素的肿瘤通常也会尽可能手术切除。</p>
+<p>某些药物（例如美替拉酮或酮康唑，或者奥唑司他或左旋酮康唑等更新型药物）能降低皮质醇水平，可在等待接受手术等确定性治疗期间使用。还可使用对皮质醇有阻断作用的米非司酮。症状轻微的持续性或复发性疾病患者可能受益于帕瑞肽，但这种药物往往会引起或加重糖尿病。卡麦角林也可能偶尔有用。帕瑞肽和卡麦角林可降低用来刺激肾上腺分泌皮质醇的
+ACTH 水平。</p>
+<p>什么是尼尔森综合征？</p>
+<p>为了治疗垂体手术和/或放疗后仍未消退的库欣病而接受了双侧肾上腺切除术的患者，可能会发生尼尔森综合征。出现这种疾病时，引起库欣病的垂体瘤会继续生长，从而产生大量
+ACTH
+并导致肤色变深。垂体肿瘤长大可压迫附近的脑组织，引起头痛和视野缺损。一些专家相信，通过对垂体放射治疗至少可以阻止部分患者的病情发展。如有必要，尼尔森综合征可以采用放射或手术切除垂体的方法来治疗。</p>
+<h4 id="h10-h26">醛固酮增多症</h4>
+<p>小知识</p>
+<p>发生醛固酮增多症时，醛固酮激素的过量生成会导致液体滞留、血压升高、虚弱无力，罕见情况下会发生周期性麻痹。</p>
+<ul>
+<li>
+<p>醛固酮增多症是由肾上腺肿瘤引起或是对其他疾病的反应。</p>
+</li>
+<li>
+<p>高醛固酮水平可引起高血压和低血钾。低血钾可导致乏力、麻木感、肌肉痉挛和周期性一过性瘫痪。</p>
+</li>
+<li>
+<p>医生测定血液中钠、钾和醛固酮水平。</p>
+</li>
+<li>
+<p>有时手术切除肿瘤或者服用阻断醛固酮的药物。</p>
+</li>
+</ul>
+<p>（另见肾上腺概述。）</p>
+<p>醛固酮是由肾上腺产生和分泌的激素，使肾脏排钠减少而排钾增加。虽然醛固酮的生成在一定程度上受到垂体分泌的促肾上腺皮质激素（ACTH，也称为促皮质素）的调节，但主要通过肾素−血管紧张素−醛固酮系统（见图）进行调控。肾素是一种由肾脏产生的酶，控制血管紧张素的活性，后者刺激肾上腺产生醛固酮。</p>
+<p>醛固酮增多症可能是肾上腺肿瘤（通常为非癌性腺瘤）引起的（称为康恩综合征或原发性醛固酮增多症），但有时双侧肾上腺受累且均过度活跃。有时醛固酮增多症是对其他某种因素作出的应答（称为继发性醛固酮增多症），例如一条肾动脉狭窄等某些疾病。</p>
+<p>食用大量真正的甘草可出现所有的醛固酮增多症的临床表现。真正的甘草含有一种与醛固酮功能相似的化学物质（称为甘草甜素）。但是，很多市售“甘草”糖果属于人造调味品，仅含有极少或不含真正的甘草。</p>
+<h5 id="h10-h27">醛固酮增多症的症状</h5>
+<p>对于被发现血钾水平低的高血压患者，医生会疑诊醛固酮增多症。血钾水平低一般不会引起症状，但可能导致虚弱、麻刺感、肌肉痉挛和暂时性瘫痪周期发作。有些患者会非常口渴和尿频。</p>
+<h5 id="h10-h28">醛固酮增多症的诊断</h5>
+<ul>
+<li>
+<p>检测血液中的钠、钾和激素水平</p>
+</li>
+<li>
+<p>肾上腺影像学检查</p>
+</li>
+</ul>
+<p>如果医生怀疑醛固酮增多症，则会检测血钠和血钾水平，明确血钾水平是否偏低。然而，有时醛固酮增多症患者的血钾水平正常。血钠水平可能轻度升高。</p>
+<p>医生还会检测肾素和醛固酮水平。如果醛固酮水平高，则可给予螺内酯或依普利酮等药物阻断醛固酮的作用，以观察血钠和血钾水平是否恢复正常。医生还可测量肾素水平。发生
+Conn 综合征时，肾素水平也非常低，因为高水平醛固酮会抑制肾素。在继发性醛固酮增多症患者中，肾素水平高，可刺激醛固酮的生成。</p>
+<p>如果醛固酮过量生成但肾素水平非常低，医生会检查肾上腺有无非癌性肿瘤（腺瘤）。计算机断层扫描 (CT) 或磁共振成像 (MRI)
+可能有所帮助，以及/或者更晚面世的核医学成像检查已经用来定位高醛固酮水平的来源，并区分腺瘤与双侧肾上腺受累的情况。然而，有时必须对每个肾上腺采集血液样本并进行检测，以确定激素的来源。</p>
+<h5 id="h10-h29">醛固酮增多症的治疗</h5>
+<ul>
+<li>
+<p>切除肾上腺肿瘤</p>
+</li>
+<li>
+<p>有时使用阻断醛固酮的药物</p>
+</li>
+</ul>
+<p>如果发现肿瘤，通常可以手术切除。肿瘤被切除后，低血钾水平几乎总能恢复正常，而血压可在大约 50% 至 70% 的时间恢复正常。</p>
+<p>如果没有发现肿瘤但双侧肾上腺过度活跃，并且部分切除肾上腺可能无法控制高血压，那么会完全切除肾上腺，这时会导致肾上腺功能不全，需终生接受类固醇（有时称为糖皮质激素或皮质类固醇）治疗。然而，螺内酯或依普利酮通常可以控制症状，降压药（见表）也容易获得。螺内酯会阻断睾酮的作用，可能引起男性乳房增大（男性乳房增大）、性欲下降和勃起功能障碍，因此必须避免对男性高剂量用药。依普利酮在化学上与螺内酯相关，但不会阻断睾酮，仅罕见地引起这些副作用。</p>
+<p>很少有双侧肾上腺都被切除。</p>
+<h4 id="h10-h30">非功能性肾上腺肿块</h4>
+<p>小知识</p>
+<p>非功能性肾上腺肿块是指没有激素活性的癌性或非癌性肾上腺赘生物。</p>
+<p>（另见肾上腺概述。）</p>
+<p>非功能性肾上腺肿瘤可能是非恶性的，也可能是恶性的。一些肿块为固态，另一些是囊肿（含有液体的组织袋，有时与组织材料混合）。另一些由流血或感染引发。</p>
+<p>患者一般没有症状，只是在过量出血形成肿块时，患者会腹痛并可能感觉虚弱或头晕。</p>
+<p>通常，患者是在因为其他问题进行计算机辅助断层扫描（CT）或磁共振成像（MRI）检查的时候发现肿块。在大多数情况下，借助精确的影像学检查可以提示肿块是否有可能是癌性的。发现肿块后，医生会做血液实验来检测肾上腺的功能。在大多数情况下，会发现肿块是良性的，如果肿块不活动，患者可无需接受常规随访。</p>
+<p>治疗取决于肿块的大小。当肿块大于 1.5 英寸（4 厘米）左右时，通常会手术切除。小于 0.75 英寸（2
+厘米）左右的肿块通常无需治疗，但患者需接受血液检查，看看肿块是否开始过量分泌激素。肿块大小在上述尺寸之间且激素水平正常的患者需定期进行血液检查，此外还要进行影像学检查，以确定肿块是否生长。如果出现以下情况，可能需要切除小肿块：</p>
+<ul>
+<li>
+<p>生长至约 1.5 英寸（4 厘米）以上。</p>
+</li>
+<li>
+<p>激素水平开始升高并引起症状。</p>
+</li>
+<li>
+<p>肿块可能为癌性。</p>
+</li>
+</ul>
+<h4 id="h10-h31">嗜铬细胞瘤</h4>
+<p>小知识</p>
+<p>嗜铬细胞瘤是一种通常发源于肾上腺嗜铬细胞的肿瘤，可引起儿茶酚胺过度产生，而儿茶酚胺是一种引起高血压和其他症状的强有力激素。</p>
+<ul>
+<li>
+<p>高血压是最重要的临床表现，同时还可能有心率快而重、多汗、站立时轻度头痛、呼吸急促、严重头痛和其他临床表现。</p>
+</li>
+<li>
+<p>测定血液中儿茶酚胺的水平并通过影像学检查发现肿瘤。</p>
+</li>
+<li>
+<p>通常最好的治疗方法是手术切除嗜铬细胞瘤。</p>
+</li>
+</ul>
+<p>（另见肾上腺概述和图。）</p>
+<p>大多数嗜铬细胞瘤生长在肾上腺内部（髓质）。约10%为肾上腺外的嗜铬细胞瘤。长在肾上腺内的嗜铬细胞瘤中有不到 10%
+是癌性的，而这一比例在肾上腺外生长的嗜铬细胞瘤中更高。嗜铬细胞瘤最常见于 20-40 岁人群。</p>
+<p>有些嗜铬细胞瘤患者存在一种被称为多发性内分泌腺瘤的罕见病，这使患者容易发生甲状腺、甲状旁腺和肾上腺肿瘤。在患有希佩尔-
+林道病、神经纤维瘤（冯-雷克林霍森病）或许多其他遗传病的患者中，也会发生嗜铬细胞瘤。近 50%
+的嗜铬细胞瘤患者可能患有此类遗传性或家族性疾病，重要的是要确认这一点，以证实是否存在其他肿瘤，预测形成肿瘤的可能性，并确定近亲是否受到影响。</p>
+<h5 id="h10-h32">嗜铬细胞瘤的症状</h5>
+<p>嗜铬细胞瘤可能很小。然而即使是一个很小的嗜铬细胞瘤也可以产生大量的强有力的儿茶酚胺。儿茶酚胺包括肾上腺素、去甲肾上腺素、多巴胺等激素，可使血压和心率大幅升高，并引起其他通常与危及生命的状况有关的症状。</p>
+<p>嗜铬细胞瘤的最突出体征是高血压，可能是非常严重的高血压。但在 1000 名高血压患者中，只有约 1 名患有嗜铬细胞瘤。症状包括：</p>
+<ul>
+<li>
+<p>心率加快，心脏怦怦直跳</p>
+</li>
+<li>
+<p>过度出汗</p>
+</li>
+<li>
+<p>站立时感到头重脚轻</p>
+</li>
+<li>
+<p>呼吸加快</p>
+</li>
+<li>
+<p>皮肤湿冷</p>
+</li>
+<li>
+<p>严重头痛</p>
+</li>
+<li>
+<p>胸部和胃部疼痛</p>
+</li>
+<li>
+<p>恶心和呕吐</p>
+</li>
+<li>
+<p>视力障碍</p>
+</li>
+<li>
+<p>手指有麻刺感</p>
+</li>
+<li>
+<p>便秘</p>
+</li>
+<li>
+<p>有厄运即将降临的奇怪感觉</p>
+</li>
+</ul>
+<p>当这些症状突然强烈出现时，患者会感到惊恐发作。</p>
+<p>半数患者的症状反复发作，有时由于肿瘤受压、按摩、药物（尤其是麻醉药和β-
+阻滞剂）或情感创伤而触发，罕见情况下简单的排尿动作也会诱发。然而有许多患者出现这些症状只是焦虑状态的表现，而不是由于腺体功能异常导致。</p>
+<h5 id="h10-h33">嗜铬细胞瘤的诊断</h5>
+<ul>
+<li>
+<p>血液和尿液检测</p>
+</li>
+<li>
+<p>计算机断层扫描 (CT) 或磁共振成像 (MRI)</p>
+</li>
+</ul>
+<p>医生一般不容易怀疑到嗜铬细胞瘤，因为几乎一半的患者除了持续性高血压以外就没有其他症状了。然而当年轻人出现血压升高，而且反复发作或伴随有嗜铬细胞瘤的其他症状时，医生可能会要求做某项实验室检查。例如检测血或尿中的儿茶酚胺或其代谢产物的水平。</p>
+<p>由于高血压和其他症状以及可能出现的惊恐发作或焦虑，医生可在得知病因是嗜铬细胞瘤之前，开处方给予一种 ß
+受体阻滞剂。ß受体阻滞剂会使嗜铬细胞瘤患者的高血压更为严重。这个反常的变化使嗜铬细胞瘤的诊断变得清楚。</p>
+<p>如果儿茶酚胺水平高，则进行 CT、MRI
+或其他影像学检查，这有助于确定嗜铬细胞瘤的位置。通过注射易于在嗜铬细胞瘤内积聚的放射性化学物质也是有帮助的。然后进行一次扫描，以查看其他部位是否也有放射性摄取。基因检测非常重要。</p>
+<h5 id="h10-h34">嗜铬细胞瘤的治疗</h5>
+<ul>
+<li>
+<p>手术切除肿瘤</p>
+</li>
+<li>
+<p>控制血压的药物</p>
+</li>
+</ul>
+<p>通常切除嗜铬细胞瘤是最好的治疗方法。但手术经常会延期，因为高水平的儿茶酚胺在手术过程中是危险的，所以只有在通过用药使肿瘤分泌儿茶酚胺得到控制后手术才会进行。为了阻断激素作用，通常会使用酚苄明或一种类似药物（例如多沙唑嗪）。一旦这一步完成，就可以安全的使用ß受体阻滞剂进一步控制症状了。</p>
+<p>如果嗜铬细胞瘤是恶性并已扩散，化疗很少能治愈肿瘤。一些化疗药物（例如替莫唑胺）或者更具靶向性的药物（例如舒尼替尼和贝组替凡）似乎有助于减缓肿瘤生长。使用靶向肿瘤组织的放射性同位素（例如放射性奥曲肽）进行治疗也非常有效。</p>
+<p>持续服用酚苄明或多沙唑嗪等类似药物以及 β 受体阻滞剂，几乎始终能够阻断肿瘤分泌过量儿茶酚胺引起的危险效应。</p>
+<h4 id="h10-h35">肾上腺男性化</h4>
+<p>小知识</p>
+<p>男性化是指出现夸张的男性特征，常见于女性，大多由于肾上腺过量分泌雄激素（男性类固醇激素）所致。</p>
+<ul>
+<li>
+<p>男性化是由于肾上腺肿瘤或增大的肾上腺、或卵巢肿瘤或卵巢分泌不正常的激素，而导致睾酮的过度分泌所致。</p>
+</li>
+<li>
+<p>临床表现包括面部及躯体毛发增多、秃顶、痤疮、声音低沉、肌肉发达和性欲增强。</p>
+</li>
+<li>
+<p>根据身体变化，医生可以很容易地识别出男性化。如果医生怀疑肾上腺是过多雄激素的来源，则进行地塞米松抑制试验有助于确定病因。</p>
+</li>
+<li>
+<p>尽管有些药物能降低激素的过度分泌，肾上腺肿瘤需要手术切除。</p>
+</li>
+</ul>
+<p>（另见肾上腺概述。）</p>
+<p>肾上腺性激素引起男性化的<strong>最常见</strong> 原因是：</p>
+<ul>
+<li>肾上腺皮质产激素部分增大（肾上腺腺瘤或增生）</li>
+</ul>
+<p><strong>其他病因</strong> 包括：</p>
+<ul>
+<li>
+<p>肾上腺内有产激素的肿瘤（腺瘤或癌症）</p>
+</li>
+<li>
+<p>肾上腺外存在产生肾上腺雄激素或睾酮的癌灶</p>
+</li>
+<li>
+<p>为了增大肌肉块而服用大量雄激素片或大量注射雄激素（合成代谢类固醇）</p>
+</li>
+<li>
+<p>出生时肾上腺内有一种酶（蛋白）存在异常</p>
+</li>
+</ul>
+<p>肾上腺外可产生雄激素的癌灶可能是卵巢肿瘤。某些类型的卵巢囊肿（包括多囊卵巢综合征 [PCOS]
+的囊肿）导致的卵巢增大可能引起男性化，但这类病例几乎始终是轻微的。偶尔可能会在后来发生卵巢过度分泌雄激素的现象。</p>
+<p>导致雄激素生成增加的肾上腺内酶异常通常在儿童或青少年时期诊断，这被称为先天性肾上腺增生。</p>
+<p>补充剂或外用产品（如护肤霜），尤其是那些声称对男性性功能有帮助的产品可能含有雄激素或作用效果类似于雄激素的物质。</p>
+<h5 id="h10-h36">肾上腺男性化的症状</h5>
+<p>症状取决于患者的性别和年龄。</p>
+<p>男性化的症状包括面部和躯体多毛（多毛症）、秃顶、痤疮、声音低沉、肌肉发达和性欲增强。</p>
+<p>在女性中，会出现子宫萎缩、阴蒂增大、乳房变小和正常月经停止，有时会导致不孕。</p>
+<p>在男性中，过多的肾上腺激素可能会抑制睾丸的功能并导致不育。</p>
+<p>在有某些类型先天性肾上腺增生的女婴中，生殖器可能与男婴相似。在儿童中，生长会加速。若不治疗，骨生长中心（生长板）可能过早闭合，导致身材矮小。患有这种疾病的男孩可能会性早熟。</p>
+<h5 id="h10-h37">肾上腺男性化的诊断</h5>
+<ul>
+<li>检测血液中的雄激素水平</li>
+</ul>
+<p>综合躯体出现的各种变化，医生比较容易识别男性化。可通过检查来测定血液中的雄激素水平，如果雄激素水平偏高，则判断雄激素可能是性器官分泌，还是肾上腺分泌。</p>
+<p>如果肾上腺雄激素水平很高，有些医生会借助地塞米松抑制试验来判断病变是腺瘤还是肾上腺增生。如果病变是肾上腺增生，则给予地塞米松防止肾上腺生成雄激素。如果是肾上腺腺瘤或腺癌，地塞米松仅能部分抑制或不能抑制雄激素的生成。</p>
+<p>医生可能会安排肾上腺 CT 或 MRI 扫描以观察肾上腺形态变化。</p>
+<h5 id="h10-h38">肾上腺男性化的治疗</h5>
+<ul>
+<li>
+<p>手术切除肿瘤</p>
+</li>
+<li>
+<p>有时使用类固醇药物（合成型糖皮质激素)</p>
+</li>
+</ul>
+<p>产生雄激素的肾上腺腺瘤和腺癌通常需要手术切除包含肿瘤的肾上腺组织。</p>
+<p>对于先天性肾上腺增生，小剂量类固醇（例如氢化可的松）通常可以减少雄激素的生成。</p>
+<p>如果补充剂和外用产品含有雄激素或作用效果类似于雄激素的物质，则应该停用。</p>
+<h3 id="h10-h39">胆固醇障碍性疾病</h3>
+<h4 id="h10-h40">胆固醇及脂代谢紊乱概述</h4>
+<p>机体需要脂肪（脂质）来生长和供应能量。机体也需要脂肪来合成激素以及身体活动所需的其他一些物质。机体会将过量脂肪沉积在血管壁和器官内，这会阻碍血液流动并损伤器官，通常可引起严重疾病。</p>
+<p>血液中的重要脂质为：</p>
+<ul>
+<li>
+<p>胆固醇</p>
+</li>
+<li>
+<p>甘油三酯</p>
+</li>
+</ul>
+<p><strong>胆固醇</strong> 是细胞膜、脑、神经细胞和胆汁的一种基本组分，可帮助机体吸收脂肪和脂溶性维生素。人体利用胆固醇生成维生素 D
+和多种激素，例如雌激素、睾酮和皮质醇。人体可以生成自己所需要的全部胆固醇，但也从食物中获取胆固醇。</p>
+<p>脂肪细胞内的<strong>甘油三酯</strong>
+分解后可提供机体代谢过程（包括生长）需要的能量。甘油三酯是肠道和肝内被称为脂肪酸的较小脂肪生成的。某些类型的脂肪酸可以在体内生成，但其他的则必须从食物中获取。</p>
+<p>脂肪，如胆固醇和甘油三酯不能在血液中自由循环，因为血液大部分是水。为了能在血液中流动，胆固醇和甘油三酯由蛋白质和其他的物质包装，形成一种称之为脂蛋白的微粒。</p>
+<p><strong>脂蛋白</strong> 有不同的类型。每种类型都有不同的作用、分解和排除的方式也略有不同。脂蛋白包括：</p>
+<ul>
+<li>
+<p>乳糜微粒</p>
+</li>
+<li>
+<p>高密度脂蛋白 (HDL)</p>
+</li>
+<li>
+<p>低密度脂蛋白 (LDL)</p>
+</li>
+<li>
+<p>极低密度脂蛋白 (VLDL)</p>
+</li>
+</ul>
+<p>由 LDL 传送的胆固醇，称 LDL 胆固醇 (LDL-C)；由 HDL 传送的胆固醇，称 HDL 胆固醇 (HDL-C)。</p>
+<p>人体通过加或减少脂蛋白产生的速度来调节脂蛋白的水平（也是脂质的水平）。人体也能调节脂蛋白进入血流和从血流中移出的速度。</p>
+<p>胆固醇和甘油三酯水平每天差异很大，导致这种差异的原因很多，如压力、饮食习惯、运动、生活方式、代谢变化。胆固醇水平的各个测量值之间可能会有约 10％
+的变化，而甘油三酯水平的各个测量值之间可能会有高达 25％ 的变化。</p>
+<p>脂质水平可能：</p>
+<ul>
+<li>
+<p>过高（血脂异常，也称为高脂血症）</p>
+</li>
+<li>
+<p>太低（低脂血症）</p>
+</li>
+</ul>
+<p>脂质水平异常可能因为年龄的不同、某些疾病（包括一些遗传疾病）、使用了某些药物或生活方式不同（如高脂饮食、活动少或超重等）引起。</p>
+<p>主要脂蛋白：脂质载体</p>
+<p>主要脂蛋白：脂质载体</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>主要脂蛋白：脂质载体类型</th>
+<th>起源</th>
+<th>功能</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>乳糜微粒</td>
+<td>由肠道加工食物中的脂肪形成</td>
+<td>将已消化的脂肪（如甘油三酯）转运到肌肉和脂肪细胞</td>
+</tr>
+<tr>
+<td>高密度脂蛋白（HDL）</td>
+<td>在肝脏和小肠内形成</td>
+<td>从身体的组织中清除胆固醇，并将其运送到需要胆固醇的细胞，以及运送到肝脏，以将其清除</td>
+</tr>
+<tr>
+<td>低密度脂蛋白（LDL）</td>
+<td>在 VLDL 将甘油三酯转运到脂肪细胞后形成</td>
+<td>运送胆固醇到各种细胞</td>
+</tr>
+<tr>
+<td>极低密度脂蛋白（VLDL）</td>
+<td>在肝内形成</td>
+<td>将甘油三酯从肝脏转运到脂肪细胞</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="h10-h41">脂质水平异常的并发症</h5>
+<p>某些脂质（特别是胆固醇）水平异常高会引起动脉粥样硬化等长期问题。一般说来，总胆固醇（包括 LDL-C、HDL-C 和 VLDL-C）水平高，尤其是
+LDL（“坏的”）胆固醇水平高，会增加发生动脉粥样硬化的风险，由此导致心脏病发作或卒中的风险升高。然而，不是所有类型的胆固醇增高都会增加这类风险。HDL（“好”）胆固醇水平增高可以降低风险；反之，HDL胆固醇水平降低，可以增加这类风险。</p>
+<p>甘油三酯水平对心脏病发作的影响尚不明确。但甘油三酯水平非常高（高于 500 毫克/分升 [mg/dL] 血液或 5.65
+mmol/L）会增加发生胰腺炎的风险。</p>
+<h5 id="h10-h42">检测脂质水平</h5>
+<p><strong>血脂检查</strong> （有时称为血脂全项）是指总胆固醇、甘油三酯、LDL 胆固醇和 HDL 胆固醇的水平测量。这些水平通常在患者禁食 12
+小时后进行常规测量，但在大多数情况下，非空腹检测就足够了。医生通常从 20 岁开始每 5 年进行一次这项检查，作为评估患者有无冠状动脉疾病风险的一部分。</p>
+<p>在儿童和青少年中，如果儿童有风险因素，例如有家庭成员存在重度血脂异常或在年轻时患上冠状动脉疾病，则建议在 2-8
+岁期间进行非空腹血脂检查来筛查。在没有风险因素的儿童中，通常在儿童进入青春期（通常在 9-11 岁之间）之前进行一次非空腹血脂检查来筛查，然后在 17-21
+岁之间再进行一次。</p>
+<p>实验室检测</p>
+<p>胆固醇水平</p>
+<h4 id="h10-h43">血脂异常</h4>
+<h5 id="h10-h44">（高脂血症）</h5>
+<p>小知识</p>
+<p>血脂异常是指胆固醇和/或甘油三酯水平高或高密度脂蛋白 (HDL) 胆固醇水平低。</p>
+<ul>
+<li>
+<p>生活方式、遗传因素、疾病（如甲状腺激素水平低或肾病）、药物或这些因素的组合均有诱导作用。</p>
+</li>
+<li>
+<p>这可能导致动脉粥样硬化，从而引起心绞痛、心脏病发作、脑卒中和周围动脉疾病。</p>
+</li>
+<li>
+<p>医生常常检测血中甘油三酯和不同类型胆固醇的水平。</p>
+</li>
+<li>
+<p>运动、饮食调整、药物治疗都对血脂异常的治疗有作用。</p>
+</li>
+</ul>
+<p>（另见胆固醇及脂代谢紊乱概述。）</p>
+<p>血液中的重要脂肪（脂质）是：</p>
+<ul>
+<li>
+<p>胆固醇</p>
+</li>
+<li>
+<p>甘油三酯</p>
+</li>
+</ul>
+<p><strong>胆固醇</strong> 是细胞膜、脑、神经细胞和胆汁的一种基本组分，可帮助机体吸收脂肪和脂溶性维生素。人体利用胆固醇生成维生素 D
+和多种激素，例如雌激素、睾酮和皮质醇。人体可以生成自己所需要的全部胆固醇，但也从食物中获取胆固醇。</p>
+<p>脂肪细胞内的<strong>甘油三酯</strong>
+分解后可提供机体代谢过程（包括生长）需要的能量。甘油三酯是肠道和肝内被称为脂肪酸的较小脂肪生成的。某些类型的脂肪酸可以在体内生成，但其他的则必须从食物中获取。</p>
+<p><strong>脂蛋白</strong> 是蛋白和其他物质构成的颗粒。它们运载不能自由在血液中循环的脂肪，例如胆固醇和甘油三酯。</p>
+<p>脂蛋白有不同的类型（见表），包括：</p>
+<ul>
+<li>
+<p>乳糜微粒</p>
+</li>
+<li>
+<p>高密度脂蛋白 (HDL)</p>
+</li>
+<li>
+<p>低密度脂蛋白 (LDL)</p>
+</li>
+<li>
+<p>极低密度脂蛋白 (VLDL)</p>
+</li>
+</ul>
+<p>脂蛋白以及脂质（尤其是低密度脂蛋白 [LDL]
+胆固醇）水平会随着年龄的增长而略微升高。男性的脂质水平稍高于女性，但女性绝经后的水平会有所增加。脂蛋白水平随年龄增高，可能引起血脂异常。</p>
+<p>动脉粥样硬化的发病风险随着总胆固醇（包括 LDL 胆固醇、HDL 胆固醇和 VLDL
+胆固醇）水平的升高而增加，即使未高到足以被认为是血脂异常也是如此。动脉粥样硬化可能会累及给心脏供血的动脉（引起冠状动脉疾病）、给脑部供血的动脉（导致卒中）以及给身体其他部位供血的动脉（引起外周动脉疾病）。因此，总胆固醇水平较高还会增加心脏病发作或卒中的风险。</p>
+<p>一般认为，总胆固醇水平低要比总胆固醇水平高好。</p>
+<p>虽然在正常和异常胆固醇水平之间没有明确界限，但对于成人，每分升血液低于 200 毫克 (mg/dL [&lt; 5.1="" mmol/l])=""
+的总胆固醇水平是理想的。而保持更低的血脂水平使很多人受益。在平均胆固醇水平为="" 150="" mg/dl="" (3.8="" mmol/l)=""
+的全球某些国家（如中国、日本），冠状动脉疾病不像美国等国家的那么常见。总胆固醇水平达到="" 300="" mg/dl="" (7.7=""
+mmol/l)=""&gt;</p>
+<p>总胆固醇水平只是在总体上影响发生动脉粥样硬化的危险性。总胆固醇各组分成分水平更为重要，特别是 LDL 和 HDL
+胆固醇水平。LDL（“坏”）胆固醇水平升高导致发生动脉粥样硬化的危险性增高。目前的证据表明，HDL 水平低和高都与心血管风险增加相关。专家认为，LDL
+胆固醇水平低于 100 mg/dL (2.6 mmol/L) 是理想的。</p>
+<p>甘油三酯水平增高是否会增加心肌梗死和脑卒中的危险性尚不清楚。甘油三酯水平高于 150 mg/dL (1.7 mmol/L)
+被认为是异常的，但甘油三酯水平高似乎并一定会使所有人的患病风险增加。如果甘油三酯水平高的人同时存在 HDL
+胆固醇水平低、糖尿病、慢性肾病或许多近亲属有动脉粥样硬化（有家族史），那么出现心脏病发作或卒中的风险就会增加。</p>
+<p>脂蛋白 (a) 是 LDL 与所结合的附加蛋白组合而成。水平高于约 30 mg/dL（或 75
+nmol/L）与动脉粥样硬化风险增加有关。高水平具有遗传性。脂蛋白 (a) 不受饮食或大多数降脂药的影响。通常只需检测一次。</p>
+<p>成人脂质水平的期望值*</p>
+<p>成人脂质水平的期望值*</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>成人脂质水平的期望值*脂质</th>
+<th>理想水平</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>总胆固醇</td>
+<td>低于 200 mg/dL (5.1 mmol/L)†</td>
+</tr>
+<tr>
+<td>血中低密度脂蛋白 （LDL）胆固醇水平低</td>
+<td>低于 100 mg/dL (2.6 mmol/L)</td>
+</tr>
+<tr>
+<td>血中高密度脂蛋白 （HDL）胆固醇水平高</td>
+<td>高于 60 mg/dL (1.6 mmol/L)</td>
+</tr>
+<tr>
+<td>甘油三酯</td>
+<td>低于 150 mg/dL (1.7 mmol/L)</td>
+</tr>
+<tr>
+<td>*这些水平是建议值。对于有风险因素或冠状动脉疾病或卒中等疾病的人，即使脂质水平在上述范围内，可能也需要治疗。</td>
+<td></td>
+</tr>
+<tr>
+<td>† mg/dL = 毫克/分升血液；mmol/L = 毫摩尔/升血液。</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>*这些水平是建议值。对于有风险因素或冠状动脉疾病或卒中等疾病的人，即使脂质水平在上述范围内，可能也需要治疗。
+† mg/dL = 毫克/分升血液；mmol/L = 毫摩尔/升血液。</p>
+<h5 id="h10-h45">血脂异常的病因</h5>
+<p>导致血脂异常的病因被分为</p>
+<ul>
+<li>
+<p>主要病因：遗传性原因</p>
+</li>
+<li>
+<p>继发性病因：生活方式和其他原因</p>
+</li>
+</ul>
+<p>原发性和继发性病因会诱发不同程度的血脂异常。例如，遗传性高脂血症患者如果也存在高脂血症的继发性病因，则血脂水平可能会更高。</p>
+<h6 id="h10-h46">原发性（遗传性）血脂异常</h6>
+<p>主要原因包括基因突变，其可导致体内产生过多的 LDL 胆固醇或甘油三酯，或导致人体无法清除这类物质。某些病因导致 HDL
+胆固醇生成减少或被过度清除。原发性病因往往是遗传性的，从而在家族内遗传。血脂异常的一些遗传性病因在此处以及本手册其他部分讨论。</p>
+<p>原发性血脂异常（妨碍机体对脂质的代谢和清除）患者的胆固醇和甘油三酯水平最高。患者的 HDL 胆固醇水平可以非常低。</p>
+<p>原发性血脂异常的后果包括早期动脉粥样硬化（55 岁或以下男性，60
+岁或以下女性），可导致心绞痛或心脏病发作。另一个后果是外周动脉疾病，常导致腿部血流减少，走路时疼痛（跛行）。另一种可能的后果是卒中。甘油三酯水平非常高会导致胰腺炎。</p>
+<p>对于患有引起高甘油三酯的一类遗传性疾病（如家族性高甘油三酯血症或家族性混合性高脂血症）的患者，某些疾病和药物可以导致甘油三酯水平急剧增高。疾病例子包括控制不良的糖尿病和慢性肾病。物质例子包括过量摄入酒精，以及使用某些使甘油三酯水平升高的药物，例如雌激素（口服）。</p>
+<p>症状可能包括下肢前部和上肢后部皮肤中出现含脂肪的肿块（发疹性黄瘤）、肝脾肿大、腹痛和因神经损伤引起的触觉减退。原发性血脂异常可引起胰腺炎，在某些情况下会致命。</p>
+<p>原发性血脂异常的治疗要从健康饮食和锻炼开始。减肥和戒酒也有助于治疗。使用降脂药亦有效。</p>
+<h6 id="h10-h47">家族性复合高脂血症</h6>
+<p>家族性混合性高脂血症的胆固醇水平或甘油三酯水平或两者的水平都很高。大约有1%～2%的人群受累。血脂水平通常在 30
+岁以后变得异常，但有时会在更年轻时出现异常，尤其是饮食中脂肪含量超高或肥胖或有代谢综合征的人。</p>
+<p>家族性混合型高脂血症的治疗包括限制饱和脂肪、胆固醇和糖的摄入，坚持锻炼并视情况减肥。该疾病的患者往往需要使用降脂药。</p>
+<h6 id="h10-h48">家族性异常 β 脂蛋白血症</h6>
+<p>家族性异常 β 脂蛋白血症患者的极低密度脂蛋白 (VLDL) 胆固醇、总胆固醇和甘油三酯的水平均增高。这些水平的增高是因为血中积聚了一种少见类型的
+VLDL。患者的肘部、膝盖和手掌的皮肤中可能形成脂质沉积（发疹性黄瘤），并可能导致红色或黄色肿块。这种少见的疾病可导致早期发生动脉粥样硬化。到中年时，动脉粥样硬化常引起冠状动脉和周围动脉的阻塞。</p>
+<p>家族性异常 β
+脂蛋白血症的治疗包括达到并保持建议体重，以及限制饱和脂肪和碳水化合物的摄入。通常需要用降脂药。通过治疗脂质的水平可以得以改善；动脉粥样硬化的进程减缓；皮肤内沉积的脂肪可以缩小至消失。</p>
+<h6 id="h10-h49">家族性高胆固醇血症</h6>
+<p>家族性高胆固醇血症的总胆固醇水平升高。患者可能从其父母处遗传到1个或2个异常基因。含有2个异常基因的患者比只有一个异常基因的患者更严重。约 1/200
+的人是杂合子，1/250000 至 1/1000000 的人是纯合子。</p>
+<p>受累的个体在足跟、膝、肘和手部的肌腱上有脂质沉积。个别的黄瘤可以在 10
+岁时出现。家族性高胆固醇血症会引起动脉粥样硬化迅速进展，并可由于冠状动脉疾病导致早亡。携带两个异常基因的儿童可能会在 20
+岁以内出现心脏病发作或心绞痛，携带一个异常基因的男性通常会在 30 至 50 岁之间发生冠状动脉疾病。含有 1
+个异常基因的女性的发病风险同样增加，但是发病时间通常比男性晚约 10 年。吸烟或患高血压病、糖尿病或肥胖症的人群可能在更早的年龄便出现动脉粥样硬化。</p>
+<p>家族性高胆固醇血症的治疗首先是坚持饱和脂肪含量低的饮食。当上述有效果时，减轻体重、戒烟并增加运动都是推荐的方法。通常也需要使用一种或多种降脂药。有些人需要接受血浆分离术，这是一种过滤血液以降低
+LDL 胆固醇水平的方法。某些纯合子型家族性高胆固醇血症患者可能会从肝移植中受益。早期诊断和治疗可以降低心脏病发作和中风的风险。</p>
+<h6 id="h10-h50">家族性高甘油三酯血症</h6>
+<p>家族性高甘油三酯血症患者的甘油三酯水平增高。大约有 0.2%～1%
+的人群受累。在某些受这种疾病影响的家族中，动脉粥样硬化的发生趋于年轻化；而在其他家族中则没有这种表现。</p>
+<p>必要时减肥、少喝酒并限制碳水化合物的摄入通常可将甘油三酯水平降至正常。如果这些方法无效，使用降脂药可以有所帮助。糖尿病患者控制血糖最为重要。</p>
+<h6 id="h10-h51">低 α 脂蛋白血症</h6>
+<p>低 α 脂蛋白血症的HDL胆固醇水平较低。许多异常基因可以导致 HDL 胆固醇水平降低。使 HDL 胆固醇升高的药物不会降低动脉粥样硬化的风险，因此低 α
+脂蛋白血症需通过降低 LDL 胆固醇来治疗。</p>
+<h6 id="h10-h52">家族性乳糜微粒血症综合征</h6>
+<p>家族性乳糜微粒血症综合征（以前称为脂蛋白脂肪酶缺乏症）是一种罕见疾病，由缺乏去除含甘油三酯的颗粒所需的某些蛋白质引起。出现此疾病时，机体不能从血流中去除乳糜微粒，导致甘油三酯水平极高。若不治疗，甘油三酯水平通常会显著高于
+1,000 mg/dL (11 mmol/L) 并引起胰腺炎。</p>
+<p>症状常在儿童和青年时期出现，包括：它们包括</p>
+<ul>
+<li>
+<p>反复出现腹痛</p>
+</li>
+<li>
+<p>肝脏和脾脏肿大</p>
+</li>
+<li>
+<p>在肘、膝、臀部、背部以及下肢前面和上肢后面的皮肤上，出现带粉红色的黄色结节</p>
+</li>
+</ul>
+<p>这些结节被称为疹样黄色瘤，是沉积的脂肪。摄入脂肪可以使症状加重。虽然这种病不会导致动脉粥样硬化，但可引起偶尔致命的胰腺炎。</p>
+<p>患有这些疾病的人必须严格限制饮食中各类脂肪（饱和脂肪、不饱和脂肪和多不饱和脂肪）的含量。患者可能需要服用维生素补充剂，以弥补饮食中缺失的营养素。目前正在开发一些治疗脂蛋白脂酶缺乏症和载脂蛋白
+CII 缺乏症的疗法。</p>
+<h6 id="h10-h53">继发性血脂异常</h6>
+<p>继发性病因会导致很多患者出现血脂异常。</p>
+<p>血脂异常的<strong>最重要的继发性病因</strong> 是：</p>
+<ul>
+<li>习惯久坐，饮食中摄入的总热量、饱和脂肪、胆固醇和反式脂肪（见侧栏）过多</li>
+</ul>
+<p>一些<strong>其他常见的继发性病因</strong> 包括如下：</p>
+<ul>
+<li>
+<p>有糖尿病</p>
+</li>
+<li>
+<p>摄入过多的酒精</p>
+</li>
+<li>
+<p>有慢性肾病</p>
+</li>
+<li>
+<p>有甲状腺功能减退</p>
+</li>
+<li>
+<p>有原发性胆汁性肝硬化</p>
+</li>
+<li>
+<p>使用某些药物</p>
+</li>
+</ul>
+<p>饮食对高脂血症的影响在一些人可能比另一些人更敏感，但对大多数人来说都会产生一定程度的影响。某人食用大量的动物脂肪，但其总胆固醇水平不超过正常的水平。而另一个人一直严格遵循低脂饮食，总胆固醇反而可能处于较高水平。这种差别大多是由于基因遗传决定的。一个人的遗传特性影响他体内脂肪的产生、利用和清除速度。此外，体型并不一定能预测胆固醇水平。有些肥胖的人的胆固醇水平较低，而有些体型较瘦的人的胆固醇水平却很高。摄入热量过高，可以使甘油三酯水平增高，就像摄入过多的酒精一样。</p>
+<p>您知道吗……</p>
+<ul>
+<li>不能根据体型预测胆固醇水平。有些肥胖的人的胆固醇水平较低，而有些体型较瘦的人的胆固醇水平却很高。</li>
+</ul>
+<p>有些疾病引起血脂水平升高。控制不良的糖尿病或慢性肾病会导致总胆固醇水平或甘油三酯水平升高。一些肝脏疾病（尤其是原发性胆汁性肝硬化）和甲状腺不够活跃（甲状腺功能减退）会导致总胆固醇水平升高。</p>
+<p>使用某些药物，如雌激素（口服）、口服避孕药、皮质类固醇、维甲酸和噻嗪类利尿剂（在某种程度上）、环孢素、他克莫司、用于治疗人体免疫缺损病毒 (HIV)
+感染的抗病毒药物，会引起胆固醇和/或甘油三酯水平升高。</p>
+<p>吸烟、HIV 感染、未控制好的糖尿病或肾脏疾病（如肾病综合征）可以导致 HDL 胆固醇水平降低。β-阻滞剂和促同化激素类药物也可以导致 HDL
+胆固醇的水平降低。</p>
+<h5 id="h10-h54">血脂异常的症状</h5>
+<p>血中脂质水平增高通常不会引起症状。偶尔，当水平特别高时，脂肪可以在皮肤和肌腱内沉积。甘油三酯水平高的患者的皮肤上可能会出现红色或黄色肿块，称为发疹性黄瘤。一些高胆固醇患者会出现肌腱肿块；跟腱肿块是遗传性疾病家族性高胆固醇血症的特有特征。黄斑瘤是发于眼睑和眼角上的黄白色斑块。有家族性高胆固醇血症的患者有时会出现黄色瘤和角膜边缘的不透明白色或灰色环，但胆固醇水平正常的患者也可能出现。</p>
+<p>甘油三酯水平极高会引起肝脏或脾脏肿大、手脚麻刺感或烧灼感、呼吸困难和意识模糊，并可能使胰腺炎的风险增加。胰腺炎可以引起腹部剧烈疼痛，偶尔可能会危及生命。</p>
+<p>血脂异常的症状</p>
+<p>跟腱黄色瘤</p>
+<p>基于跟腱黄色瘤，可诊断家族性高胆固醇血症。</p>
+<p>基于跟腱黄色瘤，可诊断家族性高胆固醇血症。</p>
+<p>图片由 Michael H. Davidson 医学博士惠赠。</p>
+<p>肌腱黄色瘤</p>
+<p>基于肌腱黄色瘤，可诊断家族性高胆固醇血症。</p>
+<p>基于肌腱黄色瘤，可诊断家族性高胆固醇血症。</p>
+<p>图片由 Michael H. Davidson 医学博士惠赠。</p>
+<p>发疹性黄瘤</p>
+<p>甘油三酯严重升高的患者，其躯干、背部、肘部、臀部、膝盖、手部和足部可能出现发疹性黄瘤。</p>
+<p>甘油三酯严重升高的患者，其躯干、背部、肘部、臀部、膝盖、手部和足部可能出现发疹性黄瘤。</p>
+<p>© Springer Science+Business Media</p>
+<p>眼睑黄斑瘤</p>
+<p>黄斑瘤是发于眼睑和眼角上的黄白色斑块。黄斑瘤有时可见于家族性高胆固醇血症患者，但也可见于胆固醇水平正常的患者。</p>
+<p>黄斑瘤是发于眼睑和眼角上的黄白色斑块。黄斑瘤有时可见于家族性高胆固醇血症患者，但也可见于胆固醇水平正常的患者。</p>
+<p>图片由 Michael H. Davidson 医学博士惠赠。</p>
+<p>黄褐斑（眼睑）</p>
+<p>这名男性的上眼睑有黄色皮肤赘生物，这可能是胆固醇高的迹象。</p>
+<p>这名男性的上眼睑有黄色皮肤赘生物，这可能是胆固醇高的迹象。</p>
+<p>© Springer Science+Business Media</p>
+<p>跟腱黄色瘤</p>
+<p>基于跟腱黄色瘤，可诊断家族性高胆固醇血症。</p>
+<p>基于跟腱黄色瘤，可诊断家族性高胆固醇血症。</p>
+<p>图片由 Michael H. Davidson 医学博士惠赠。</p>
+<p>肌腱黄色瘤</p>
+<p>基于肌腱黄色瘤，可诊断家族性高胆固醇血症。</p>
+<p>基于肌腱黄色瘤，可诊断家族性高胆固醇血症。</p>
+<p>图片由 Michael H. Davidson 医学博士惠赠。</p>
+<p>发疹性黄瘤</p>
+<p>甘油三酯严重升高的患者，其躯干、背部、肘部、臀部、膝盖、手部和足部可能出现发疹性黄瘤。</p>
+<p>甘油三酯严重升高的患者，其躯干、背部、肘部、臀部、膝盖、手部和足部可能出现发疹性黄瘤。</p>
+<p>© Springer Science+Business Media</p>
+<p>眼睑黄斑瘤</p>
+<p>黄斑瘤是发于眼睑和眼角上的黄白色斑块。黄斑瘤有时可见于家族性高胆固醇血症患者，但也可见于胆固醇水平正常的患者。</p>
+<p>黄斑瘤是发于眼睑和眼角上的黄白色斑块。黄斑瘤有时可见于家族性高胆固醇血症患者，但也可见于胆固醇水平正常的患者。</p>
+<p>图片由 Michael H. Davidson 医学博士惠赠。</p>
+<p>黄褐斑（眼睑）</p>
+<p>这名男性的上眼睑有黄色皮肤赘生物，这可能是胆固醇高的迹象。</p>
+<p>这名男性的上眼睑有黄色皮肤赘生物，这可能是胆固醇高的迹象。</p>
+<p>© Springer Science+Business Media</p>
+<h5 id="h10-h55">血脂异常的诊断</h5>
+<ul>
+<li>验血检测胆固醇水平</li>
+</ul>
+<p>验血检测胆固醇水平</p>
+<p>胆固醇水平</p>
+<p>胆固醇水平</p>
+<p>测定血中的脂质全套，包括总胆固醇、LDL 胆固醇、HDL 胆固醇和甘油三酯水平。</p>
+<p>当血脂水平非常高时，应做一些特殊的血液检查来进行鉴别。特殊疾病包括数种遗传性疾病（原发性血脂异常），引起的脂质异常不同，危险性也不同。</p>
+<p>您知道吗……</p>
+<ul>
+<li>人造黄油不同于条状黄油，主要用液态油制成（压榨或桶装人造黄油）并含有植物甾烷醇或甾醇，对需要限制黄油摄入量的人群而言是更为健康的黄油替代品。</li>
+</ul>
+<h5 id="h10-h56">血脂异常筛查</h5>
+<p><strong>血脂检查</strong> 是指总胆固醇、甘油三酯、LDL 胆固醇和 HDL 胆固醇的水平测量。这些水平通常在患者禁食 12
+小时后进行常规测量，但在大多数情况下，非空腹检测就足够了。医生通常从 20 岁开始每 5 年进行一次这项检查，作为评估患者有无冠状动脉疾病风险的一部分。</p>
+<p>除了检测脂质水平外，医生还会检查心血管疾病的其他风险因素，如高血压、糖尿病或高血脂家族史。</p>
+<p>在儿童和青少年中，如果儿童有风险因素，例如有家庭成员存在重度血脂异常或在年轻时患上冠状动脉疾病，则建议在 2-8
+岁期间进行非空腹血脂检查来筛查。在没有风险因素的儿童中，通常在儿童进入青春期（通常在 9-11 岁之间）之前进行一次非空腹血脂检查来筛查，然后在 17-21
+岁之间再进行一次。</p>
+<h5 id="h10-h57">血脂异常的治疗</h5>
+<ul>
+<li>
+<p>减轻体重</p>
+</li>
+<li>
+<p>锻炼</p>
+</li>
+<li>
+<p>减少饮食中的饱和脂肪</p>
+</li>
+<li>
+<p>通常使用降脂药</p>
+</li>
+</ul>
+<p>通常情况下，对于肥胖患者，最好的治疗方法就是减轻体重；吸烟者要戒烟；减少膳食中的饱和脂肪总量；增加活动量，必要时服用一些降脂的药物。</p>
+<p>经常进行体育锻炼可以帮助降低甘油三酯水平并增高 HDL 胆固醇水平。美国心脏协会 (AHA) 建议每周进行 150 分钟的中等强度锻炼或 75
+分钟的高强度锻炼，以及每周进行 2 次中等强度力量训练。</p>
+<p>儿童的治疗应谨慎。美国儿科学会以及美国心肺血研究所建议对某些血脂水平高的儿童进行治疗。建议改变饮食结构。对于某些血脂水平非常高的儿童（尤其是有家族性高胆固醇血症的儿童），经改变饮食结构无效后，可用降脂药治疗。</p>
+<h6 id="h10-h58">低脂饮食</h6>
+<p>降脂饮食富含蔬菜、水果、全谷物和瘦肉蛋白，可最大程度减少加工食品、饱和脂肪和反式脂肪。甘油三酯水平高的人还需要避免食用大量糖、精制面粉和淀粉类食物。</p>
+<p>推荐进食大量蔬菜、水果和全谷物来维持健康的胆固醇水平。这些食物含有纤维和营养素。一些食物，包括燕麦麸、燕麦片、豆类、豌豆、米糠、大麦、柑橘、草莓和苹果特别富含可溶性纤维，可以结合肠道中的脂肪，有助于降低胆固醇水平。</p>
+<p>降脂饮食含有中等量的蛋白质，强调鸡肉和鱼肉等瘦肉蛋白质来源，并尽量减少红肉，因为红肉往往饱和脂肪含量较高。</p>
+<p>降脂饮食中的脂肪类型很重要（见）。脂肪可分为饱和脂肪、多不饱和脂肪和单不饱和脂肪。饱和脂肪比其他形式的脂肪更容易升高血清胆固醇水平。饱和脂肪提供的热量不应超过每日总热量的
+5%-6%。饱和脂肪在红肉、全脂奶制品（如奶油和黄油）以及椰子油和棕榈油中含量较大。</p>
+<p>多不饱和脂肪（包括 ω-3 脂肪和 ω-6 脂肪）和单不饱和脂肪有助于降低血中的甘油三酯和 LDL
+胆固醇水平。多不饱和脂肪和单不饱和脂肪存在于植物油、坚果、多脂鱼、橄榄油和鳄梨中。</p>
+<p>反式脂肪是一种不饱和脂肪，主要存在于高度加工的食品中。已证明它们可增加 LDL 胆固醇（“坏”胆固醇）和降低 HDL
+胆固醇（“好”胆固醇），因此应避免摄入。</p>
+<p>热量平衡是降脂饮食的一个重要方面，因为保持健康的体重对控制胆固醇水平至关重要。</p>
+<p>您知道吗……</p>
+<ul>
+<li>食用燕麦麸、燕麦片、豆类、豌豆、米糠、大麦、柑橘类水果、草莓、苹果肉可有助于降低胆固醇。</li>
+</ul>
+<p>饮食中脂肪和胆固醇的推荐量</p>
+<p>饮食中脂肪和胆固醇的推荐量</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>饮食中脂肪和胆固醇的推荐量脂肪类型</th>
+<th>食物来源</th>
+<th>建议</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>不饱和脂肪酸</td>
+<td>鳄梨菜籽油红花油橄榄油坚果</td>
+<td>适度选择这些食物</td>
+</tr>
+<tr>
+<td>多不饱和脂肪</td>
+<td>某些植物油，如大豆油和玉米油富含脂肪的鱼类，如鲑鱼、鲭鱼、鲱鱼、鳟鱼一些坚果和种子，如核桃和葵花籽</td>
+<td>适度选择这些食物</td>
+</tr>
+<tr>
+<td>饱和脂肪</td>
+<td>肉类和加工肉类未脱脂乳制品，如全脂牛奶、芝士和黄油人工氢化植物油椰子油</td>
+<td>少吃这些食物（不超过总热量的 5% 至 7%）</td>
+</tr>
+</tbody>
+</table></div>
+<h6 id="h10-h59">降脂药</h6>
+<p>使用哪种降脂药治疗不仅取决于脂质水平，还取决于患者有无冠状动脉疾病、糖尿病或其他重大冠状动脉疾病风险因素。对于患有冠状动脉疾病或糖尿病的人，可以通过使用被称为他汀类药物的降脂药来降低心脏病发作或卒中的风险。极高的胆固醇水平或有其他心脏病发作或卒中高风险因素的人也可通过使用降脂药而获益。</p>
+<p>有不同类型的降脂药：</p>
+<ul>
+<li>
+<p>他汀类药物</p>
+</li>
+<li>
+<p>胆固醇吸收抑制剂</p>
+</li>
+<li>
+<p>胆酸结合剂</p>
+</li>
+<li>
+<p>前蛋白转化酶枯草杆菌蛋白酶/kexin 9 型 (PCSK9) 抑制剂</p>
+</li>
+<li>
+<p>纤维酸衍生物</p>
+</li>
+<li>
+<p>ω-3 脂肪酸补充剂</p>
+</li>
+<li>
+<p>烟酸</p>
+</li>
+<li>
+<p>贝派地酸</p>
+</li>
+</ul>
+<p>每种类型药物的降脂机制不同。因此，不同类型的药物有不同的不良反应，对脂质水平的影响程度也不同。即使使用降脂药，患者也应继续坚持降脂饮食。</p>
+<p>降脂药不仅能降低脂类水平——它们还可预防冠状动脉疾病。此外，已经显示他汀类药物可以降低早期死亡的风险。</p>
+<p>甘油三酯水平非常高且有胰腺炎风险的人，可能需要改变饮食，并使用降低甘油三酯的药物，通常是贝特类或处方药 ω-3 脂肪酸。</p>
+<p>降脂药</p>
+<p>降脂药</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>降脂药类型</th>
+<th>作用机制</th>
+<th>适应症</th>
+<th>一些潜在副作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>三磷酸腺苷柠檬酸裂解酶抑制剂</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>贝派地酸</td>
+<td>通过降低肝脏分泌降低 LDL 胆固醇</td>
+<td>动脉粥样硬化性心血管疾病患者的 LDL 胆固醇水平高，或者至少有 1</td>
+<td></td>
+</tr>
+<tr>
+<td>个异常基因（杂合子）的人出现家族性高胆固醇血症</td>
+<td>感冒或流感样疾病痛风急性发作背部、手臂或腿部疼痛胃痛</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>血管生成素样蛋白 3 抑制剂</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Evinacumab</td>
+<td>通过增加血流清除率降低甘油三酯、LDL 胆固醇和 HDL 胆固醇</td>
+<td>拥有 2 个异常基因（纯合子）的人群的家族性高胆固醇血症</td>
+<td></td>
+</tr>
+<tr>
+<td>精力下降头晕流感样疾病鼻咽炎恶心腿部或手臂疼痛</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>胆酸结合剂</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>消胆胺ColestipolColesevelam</td>
+<td>在肠道内与胆酸结合，排出体外，而不能用于生成胆汁，使肝脏从血中排出更多的 LDL 胆固醇用于生成胆汁</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>高 LDL 胆固醇</td>
+<td>腹痛与其他药物联用（减轻其他药物的作用）；胃气胀便秘恶心甘油三酯水平升高（特别是在高甘油三酯水平的人群中）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>胆固醇吸收抑制剂</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Ezetimibe</td>
+<td>减少小肠对胆固醇的吸收</td>
+<td>高 LDL 胆固醇</td>
+<td>很少严重的副反应；面部和嘴唇肿胀（极罕见）稀便肌肉痛（极罕见）</td>
+</tr>
+<tr>
+<td>纤维酸衍生物</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>苯扎贝特<em>环丙</em>非诺贝特吉非罗齐</td>
+<td>脂质分解增加；从血液中清除 VLDL 胆固醇速度加快；肝脏产生 VLDL 胆固醇减少</td>
+<td>高甘油三酯水平异常 β</td>
+<td></td>
+</tr>
+<tr>
+<td>脂蛋白血症可能的高 VLDL 胆固醇水平</td>
+<td>腹痛胃气胀腹泻胆结石肝酶升高炎症导致的肌肉疼痛（肌炎）恶心皮疹</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>微粒体甘油三酯转移蛋白抑制剂</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>洛美他派</td>
+<td>减少肝脏中甘油三酯的生成，从而减少分泌到胆汁中的甘油三酯</td>
+<td>拥有 2 个异常基因（纯合子）的人群的家族性高胆固醇血症</td>
+<td>腹泻肝损害</td>
+</tr>
+<tr>
+<td>烟酸</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>烟酸</td>
+<td>降低 LDL、VLDL 和甘油三酯，但机制尚不清楚</td>
+<td>高甘油三酯水平高 LDL 和 VLDL 胆固醇异常 β 脂蛋白血症</td>
+<td></td>
+</tr>
+<tr>
+<td>消化系统不适脸红痛风血糖增高肝酶升高瘙痒溃疡</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>ω-3 脂肪酸</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>ω-3 脂肪酸</td>
+<td>降低甘油三酯水平 可能可以减少 VLDL 的生成</td>
+<td>高甘油三酯水平</td>
+<td>嗳气腹泻</td>
+</tr>
+<tr>
+<td>PCSK9 抑制剂</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Alirocumab</td>
+<td>通过增加肝脏从血液中清除的 LDL，降低 LDL 水平</td>
+<td>家族性高胆固醇血症，以及其他有冠状动脉疾病高风险的人</td>
+<td>流感样症状少数可有肝酶升高在注射部位的皮肤反应</td>
+</tr>
+<tr>
+<td>依洛尤单抗</td>
+<td>通过增加肝脏从血液中清除的 LDL，降低 LDL 水平</td>
+<td>家族性高胆固醇血症，以及其他有冠状动脉疾病高风险的人</td>
+<td></td>
+</tr>
+<tr>
+<td>流感样症状荨麻疹在注射部位的皮肤反应</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>靶向 PCSK9 的 SiRNA</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>英克司兰</td>
+<td>通过增加肝脏从血液中清除的 LDL，降低 LDL 水平</td>
+<td>家族性高胆固醇血症，以及其他有冠状动脉疾病高风险的人</td>
+<td></td>
+</tr>
+<tr>
+<td>在注射部位的皮肤反应关节疼痛或僵硬</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>他汀类（HMG 辅酶 A 还原酶抑制剂）</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Atorvastatin氟伐他汀洛伐他汀匹伐他汀Pravastatin罗苏伐他汀辛伐他汀</td>
+<td>阻碍胆固醇的合成增加血中LDL清除</td>
+<td>高 LDL</td>
+<td></td>
+</tr>
+<tr>
+<td>胆固醇高甘油三酯联合高脂血症</td>
+<td>胃气胀便秘（轻度）疲劳头痛稀便少数可有肝酶升高由肌炎引起的肌痛、肌肉变性（横纹肌溶解）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>HDL = 高密度脂蛋白；HMG-CoA = 3-羟基-3-甲基戊二酰辅酶 A；LDL = 低密度脂蛋白；PCSK9 =</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>前蛋白转化酶枯草杆菌蛋白酶/kexin 9 型；SiRNA = 小干扰核糖核酸；VLDL = 极低密度脂蛋白。</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>*尚未在美国上市。</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>HDL = 高密度脂蛋白；HMG-CoA = 3-羟基-3-甲基戊二酰辅酶 A；LDL = 低密度脂蛋白；PCSK9 =
+前蛋白转化酶枯草杆菌蛋白酶/kexin 9 型；SiRNA = 小干扰核糖核酸；VLDL = 极低密度脂蛋白。
+*尚未在美国上市。</p>
+<h6 id="h10-h60">降胆固醇的程序</h6>
+<p>降低胆固醇水平的医疗程序仅适用于 LDL 胆固醇水平非常高并且改变饮食和使用降脂药无效的人。这类人包括家族性高胆固醇血症患者。LDL
+分离术是最常进行的程序。LDL 分离术是一种非外科程序，也就是从患者体内抽出血液，并通过一台特殊的机器将 LDL 组分与其余血液分离开来。然后将去除 LDL
+组分的血液回输到患者体内。</p>
+<h6 id="h10-h61">针对胆固醇升高的原因治疗</h6>
+<p>任何导致胆固醇水平升高或属于其风险因素的疾病也需要治疗。因此，糖尿病患者应小心控制血糖水平。肾病、肝病和甲状腺功能减退也需要治疗。如果某种药物导致胆固醇升高，医生可能会给予患者更低的剂量或改用不同的药物。</p>
+<h6 id="h10-h62">监测治疗</h6>
+<p>医生通常会在治疗开始后2〜3个月检查血液，以确定血脂水平是否下降。一旦脂质水平降到一定水平，医生会每年做一次或两次血液检查。医生的目标是达到特定的脂质水平。如果存在心血管疾病的其他风险因素，脂质水平目标会更低。</p>
+<p>由于某些降脂药有时会引起肌肉和肝脏问题，因此医生通常会在患者开始用药之前进行血液检查，之后如果患者出现副作用，则可以用初始（基线）测量值进行比较。</p>
+<h5 id="h10-h63">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>健康儿童：儿童和青少年胆固醇水平</p>
+</li>
+<li>
+<p>美国国家心肺血液研究所：血胆固醇</p>
+</li>
+</ol>
+<h4 id="h10-h64">HDL 胆固醇升高</h4>
+<p>高密度脂蛋白 (HDL) 水平升高是指血液中的 HDL 胆固醇水平异常偏高。</p>
+<p>（另见胆固醇及脂代谢紊乱概述。）</p>
+<p>HDL 胆固醇（“好”胆固醇）水平高可能降低心脏病发作和卒中的风险。但出现一些遗传性疾病时，HDL 胆固醇水平可能升高。在这些疾病中，HDL
+水平高可能无法预防心脏病发作或卒中，这很可能是因为这种疾病会引起另外一些脂质水平改变，身体分解食物的方式也会出现其他异常。</p>
+<p>HDL 水平升高可能是</p>
+<ul>
+<li>
+<p>原发性：由基因突变引起</p>
+</li>
+<li>
+<p>继发性：由其他病变引起</p>
+</li>
+</ul>
+<p>HDL 水平升高的原发性病因是</p>
+<ul>
+<li>基因突变导致 HDL 过量生成或清除减少</li>
+</ul>
+<p>HDL 胆固醇水平高的继发性病因包括以下所有：</p>
+<ul>
+<li>
+<p>无肝硬化的饮酒相关性疾病</p>
+</li>
+<li>
+<p>甲状腺过度活跃（甲状腺功能亢进）</p>
+</li>
+<li>
+<p>原发性胆汁性肝硬化</p>
+</li>
+<li>
+<p>药物（如皮质类固醇、胰岛素、苯妥英）</p>
+</li>
+</ul>
+<p>治疗引起 HDL 水平极高的疾病。</p>
+<h5 id="h10-h65">胆固醇酯转移蛋白 (CETP) 缺乏症</h5>
+<p>胆固醇酯转移蛋白 (CETP) 缺乏症是一种罕见的常染色体隐性遗传病，它是 <em>CETP</em> 基因突变导致的。CETP 可帮助将胆固醇从 HDL
+转运到其他脂蛋白，因此 CETP 缺乏症会影响低密度脂蛋白 (LDL) 胆固醇水平，并减缓从血液中清除 HDL 胆固醇的过程。患者无症状，但血液中的 HDL
+胆固醇水平高。无需治疗。</p>
+<h5 id="h10-h66">家族性高 α 脂蛋白血症</h5>
+<p>家族性高 α 脂蛋白血症是各种基因突变引起的一种常染色体显性遗传病。这种病通常是在血常规检查期间发现 HDL
+胆固醇水平升高时被诊断的。患者没有症状。无需治疗。</p>
+<h4 id="h10-h67">低脂血症</h4>
+<h5 id="h10-h68">（低脂蛋白血症）</h5>
+<p>低脂血症是指血脂水平异常偏低（总胆固醇低于 120 mg/dL [3.1 mmol/L] 或低密度脂蛋白 (LDL) 胆固醇低于 50 mg/dL [1.3
+mmol/L]）。</p>
+<ul>
+<li>
+<p>低血脂可能是由于罕见的遗传异常或者其他疾病导致的。</p>
+</li>
+<li>
+<p>有这些遗传性异常的患者可能会出现脂肪便、生长不良和智力低下的状况。</p>
+</li>
+<li>
+<p>有些遗传性异常可通过补充脂肪、维生素 E 和其他脂溶性维生素（维生素 A、D 和 K）的方式来治疗。</p>
+</li>
+</ul>
+<p>（另见胆固醇及脂代谢紊乱概述。）</p>
+<p>血脂水平低可能归因于</p>
+<ul>
+<li>
+<p>原发性病因（某种遗传性疾病）</p>
+</li>
+<li>
+<p>继发性病因（患者存在的其他疾病）</p>
+</li>
+</ul>
+<p>低血脂水平很少会引发问题，但它可能预示着其他疾病的存在。例如，胆固醇水平低可能提示</p>
+<ul>
+<li>
+<p>贫血</p>
+</li>
+<li>
+<p>癌症</p>
+</li>
+<li>
+<p>丙型肝炎等慢性感染</p>
+</li>
+<li>
+<p>消化道吸收食物的能力下降（吸收不良）</p>
+</li>
+<li>
+<p>甲状腺过度活跃（甲状腺功能亢进症）</p>
+</li>
+<li>
+<p>营养不良</p>
+</li>
+</ul>
+<p>因此，当血液检查结果显示胆固醇水平非常低时，医生可能会建议做进一步评估。一旦查明病因，便立即治疗。</p>
+<p>一些罕见的遗传性疾病，比如无β脂蛋白血症和低α脂蛋白血症，会导致血脂水平低至引发严重的后果。有些存在前蛋白转化酶枯草杆菌蛋白酶/kexin 9 型
+(<em>PCSK9</em>) 基因突变的患者也会出现血脂水平低，但不会产生严重后果，无需治疗。</p>
+<h5 id="h10-h69">无 β 脂蛋白血症</h5>
+<p>出现无 β 脂蛋白血症（Bassen-Kornzweig 综合征）时，几乎不存在 LDL 胆固醇，机体也不能生成乳糜微粒和极低密度脂蛋白
+(VLDL)。因此，脂肪及脂溶性维生素的吸收大大受损。</p>
+<p>症状首次出现在婴儿期，伴随着成长会越来越严重。生长迟缓。排粪常含有过量脂肪（这种情况称为脂肪泻），能使粪便变油、恶臭并更易浮于水中。眼部视网膜退化，导致失明（这种情况类似于色素性视网膜炎）。中枢神经系统可能受到损坏，这将导致丧失协调性（共济失调）和智力发育迟缓。</p>
+<p>根据血液检查结果诊断。进行肠道活检。还做基因检测。</p>
+<p>尽管无 β 脂蛋白血症不能治愈，但使用大剂量的维生素可能会延迟或减缓对中枢神经系统的损伤。治疗措施还包括补充膳食脂肪以及维生素 A、D 和 K。</p>
+<h5 id="h10-h70">乳糜微粒滞留症（安德森病）</h5>
+<p>乳糜微粒滞留症中（一种遗传性疾病），身体不能制造乳糜微粒。受影响的婴儿往往会出现脂肪吸收不良、脂肪痢以及生长和体重增加迟缓（以前称为发育停滞），并可能出现与无
+β 脂蛋白血症相似的中枢神经系统损伤症状。</p>
+<p>需检测血脂水平。如果婴儿的血脂水平非常低，尤其是餐后血脂水平正常升高的婴儿，医生会进行肠道活检。</p>
+<p>治疗方法是补充膳食脂肪以及维生素 A、D、E 和 K。</p>
+<h5 id="h10-h71">低 β 脂蛋白血症</h5>
+<p>在低 β 脂蛋白血症中，低 LDL 胆固醇水平是非常低的。通常来说，不会有任何的症状，也不需要任何治疗。出现最严重的低 β 脂蛋白血症时，几乎不存在 LDL
+胆固醇，且患者有类似于无 β 脂蛋白血症的症状。</p>
+<p>通过检测血脂水平作出诊断。如果家庭成员有这种失调状况，那么更可能诊断出这种疾病。</p>
+<p>最严重病例的治疗类似于无 β 脂蛋白血症，包括补充维生素 A、E、D 和 K 以及在饮食中补充脂肪。</p>
+<h3 id="h10-h72">糖尿病和低血糖（低血糖症）</h3>
+<h4 id="h10-h73">糖尿病概述</h4>
+<p>糖尿病是指身体产生的胰岛素不足和/或不能对胰岛素作出正常应答，导致血糖（葡萄糖）水平异常偏高。</p>
+<ul>
+<li>
+<p>糖尿病的症状包括多尿、烦渴，未尝试减肥体重即可减轻。</p>
+</li>
+<li>
+<p>医生通过测定血糖水平诊断糖尿病</p>
+</li>
+<li>
+<p>糖尿病可损伤血管并增加心脏病发作、卒中、慢性肾病和失明的风险。</p>
+</li>
+<li>
+<p>糖尿病可损伤神经并导致触觉异常。</p>
+</li>
+<li>
+<p>糖尿病患者需坚持健康饮食，少吃精制碳水化合物（包括糖）、饱和脂肪和加工食品。他们还需坚持锻炼，保持健康的体重，平时使用降血糖的药物；如果体重高于健康水平，还应减肥。</p>
+</li>
+</ul>
+<p>全世界有 11% 至 14% 的成年人患有糖尿病。医生通常使用全称“diabetes
+mellitus”来指称糖尿病，而不是单独使用“diabetes”一词，这是为了将糖尿病与精氨酸加压素缺乏症（以前称为尿崩症，一种相对罕见的疾病，不影响血糖水平，但与糖尿病一样，可导致排尿增加）区分开来。</p>
+<h5 id="h10-h74">血糖</h5>
+<p>构成大多数食物的 3 大营养素是碳水化合物、蛋白质和脂肪。碳水化合物有 3 类，糖类是其中之一，除此之外还有淀粉和纤维。</p>
+<p>糖有很多种类型。有些糖是单糖，有些是复合糖。食糖（蔗糖）由 2
+种较简单的糖组成，分别称为葡萄糖和果糖。乳糖由葡萄糖和被称为半乳糖的单糖构成。淀粉中的碳水化合物（如面包、意大利面食、米饭和其他类似食物）以不同单糖分子的长链形式存在。蔗糖、乳糖、碳水化合物和其他复合糖须在消化道内被酶分解成单糖后才可以被人体吸收。</p>
+<p>单糖一旦被人体吸收，通常会全部转化成葡萄糖，而葡萄糖则是身体能量的主要来源。葡萄糖是通过血液运输和由细胞吸收的糖。人体还可以从脂肪和蛋白中获取葡萄糖。血液中的“糖”的真正含义是血中的葡萄糖。</p>
+<p>您知道吗……</p>
+<ul>
+<li>糖有多种类型，“血糖”通过检查血液中的葡萄糖测量。</li>
+</ul>
+<h5 id="h10-h75">胰岛素</h5>
+<p>胰岛素是胰腺（胃后面的一个器官，也生成消化酶）释放的一种激素，可控制血糖水平。血液中的葡萄糖刺激胰腺产生胰岛素。胰岛素有助于葡萄糖从血液进入细胞。一旦进入细胞，葡萄糖就会转化为能量并立刻被利用，或者葡萄糖以脂肪或淀粉糖原的形式储存起来备用。</p>
+<p>胰岛素如何工作</p>
+<p>3D 模型</p>
+<p>正常情况下每天的血糖水平在不断发生变化。用餐后，血糖水平升高，此时会有更多的葡萄糖存在于血液中，大约在进食后两小时内，血糖会恢复到餐前水平。一旦血糖水平恢复到餐前水平，胰岛素生成就会减少。在健康人中，血糖水平的变化范围通常较窄，约
+70-110 毫克/分升 (mg/dL) 或 3.9-6.1 毫摩尔/升
+(mmol/L)。如果一个人进食了大量的碳水化合物，其血糖水平可能会升得更高。65岁以上的老年人血糖水平可能会轻度增高，尤其是在进餐后。</p>
+<p>如果人体不能产生足够的胰岛素来使葡萄糖进入细胞，或者细胞停止对胰岛素作出正常反应（称为胰岛素抵抗），那么由此导致的血液内葡萄糖水平升高和细胞内葡萄糖含量不足的问题会引起糖尿病的症状和并发症。</p>
+<h5 id="h10-h76">1 型糖尿病和 2 型糖尿病</h5>
+<p>糖尿病有两种主要类型，在所有确诊糖尿病病例中，1 型糖尿病占 5% 至 10%，2 型糖尿病占 90% 至
+95%。其余的糖尿病病例则表现为其他一些不太常见的类型。</p>
+<h6 id="h10-h77">1 型糖尿病</h6>
+<p>在 1
+型糖尿病（曾被称为胰岛素依赖型糖尿病或青少年发病型糖尿病）中，人体免疫系统会攻击胰腺的产胰岛素细胞，大多数这类细胞会被永久破坏。因此胰腺仅产生极少量或根本不产生胰岛素。大多数
+1 型糖尿病患者在 30
+岁以前发病，但也有可能在更大年龄时发病。科学家们相信，可能是在孩童时期或刚刚成年的时期由于病毒感染或营养原因等环境因素的影响，导致了胰腺的产胰岛素细胞受到免疫系统的破坏。遗传易感性会使有些人对某种环境因素更加敏感。</p>
+<h6 id="h10-h78">2 型糖尿病</h6>
+<p>在 2
+型糖尿病（曾被称为非胰岛素依赖型糖尿病或成年发病型糖尿病）中，胰腺通常会继续分泌胰岛素，有时甚至比正常水平还高，尤其是糖尿病早期。但机体对胰岛素的作用产生了抵抗，从而就没有足够胰岛素来满足机体的需求。随着
+2 型糖尿病的进展，胰腺产胰岛素的能力下降。以往 2 型糠尿病在儿童和青少年中很罕见，而现在则更为常见。通常 2 型糖尿病在 30
+岁以后发病，并随年龄增长发病率逐渐增加。</p>
+<p>一些疾病或药物能影响机体利用胰岛素并导致 2
+型糖尿病。类固醇（有时称为糖皮质激素或皮质类固醇）水平高（最常见的原因是使用泼尼松等类固醇药物，或者患有库欣综合征）,可导致胰岛素的利用率下降。</p>
+<h6 id="h10-h79">糖尿病前期</h6>
+<p>血糖水平高于正常但还未达到糖尿病诊断标准的状态，称为糖尿病前期。如果空腹血糖水平介于 100 mg/dL (5.6 mmol/L) 和 125 mg/dL
+(6.9 mmol/L) 之间，或葡萄糖耐量试验后两小时的血糖水平介于 140 mg/dL (7.8 mmol/L) 和 199 mg/dL (11.0
+mmol/L) 之间，则患者被认为是有前驱糖尿病。前驱糖尿病人群将来发生糖尿病以及心脏病的风险更高。通过饮食控制和锻炼使体重下降 5%～10%
+能显著降低发生糖尿病的风险。</p>
+<h6 id="h10-h80">糖尿病的其他类型和病因</h6>
+<p>其他类型糖尿病在病例中的占比较小。原因包括：</p>
+<ul>
+<li>
+<p>怀孕（孕期糖尿病）</p>
+</li>
+<li>
+<p>单基因糖尿病</p>
+</li>
+<li>
+<p>成人隐匿性自身免疫性糖尿病</p>
+</li>
+<li>
+<p>囊性纤维化相关糖尿病</p>
+</li>
+<li>
+<p>胰腺破坏或切除引起的糖尿病（有时称为 3c 型糖尿病)</p>
+</li>
+<li>
+<p>影响胰腺的其他疾病，如胰腺炎或血色病</p>
+</li>
+<li>
+<p>移植后糖尿病</p>
+</li>
+<li>
+<p>营养不良相关性糖尿病</p>
+</li>
+<li>
+<p>内分泌疾病，如库欣综合征或肢端肥大症</p>
+</li>
+<li>
+<p>药物，最明显的是糖皮质激素、 β 受体阻滞剂、蛋白酶抑制剂、非典型抗精神病药、免疫检查点抑制剂和钙调磷酸酶抑制剂</p>
+</li>
+</ul>
+<p>糖尿病可能发生在生长激素分泌过多（肢端肥大症）以及患有某些激素分泌瘤的患者中。重度或反复发作的胰腺炎以及其他直接损伤胰腺的疾病都会导致糖尿病。</p>
+<h6 id="h10-h81">妊娠期糖尿病</h6>
+<p>有些孕妇会发生妊娠期糖尿病，因为怀孕会导致对胰岛素作用的抵抗。</p>
+<h6 id="h10-h82">单基因糖尿病</h6>
+<p>单基因形式的糖尿病由一些遗传缺陷引起，这些遗传缺陷会影响胰腺分泌胰岛素的方式、胰岛素在体内的作用，或者细胞内的其他过程。</p>
+<h6 id="h10-h83">成人隐匿性自身免疫性糖尿病</h6>
+<p>隐匿性自身免疫性糖尿病是发生于成年期的一种糖尿病形式，患者体内存在一种或多种自身抗体。与典型的 1
+型糖尿病相比，隐匿性自身免疫性糖尿病的进展更为缓慢，有些成人患者在首次出现血糖异常时不需使用胰岛素。最初，这种形式的糖尿病可能会被误诊为 2 型糖尿病。</p>
+<h5 id="h10-h84">糖尿病的诊断</h5>
+<ul>
+<li>测量血液中的葡萄糖水平，有时是空腹测量或在摄入标准数量的糖之后测量</li>
+</ul>
+<p>如果某人血液中的葡萄糖水平异常偏高，应诊断为糖尿病（糖尿病前期）。医生可能会对有糖尿病风险但无症状、有其他通常与糖尿病相关的疾病或有糖尿病症状的人群进行筛查检测。</p>
+<h6 id="h10-h85">检测血糖</h6>
+<p>如果患者有烦渴、多尿或饥饿感增强等糖尿病症状，医生会检测血糖水平。当一个人出现逐渐加重的口渴、多尿和饥饿时、或者出现糖尿病并发症，如反复感染、足部溃疡和真菌感染时，医生也会检测血糖水平。</p>
+<p>为了准确评估血糖水平，医生通常会在患者禁食过夜后采血。如果<strong>空腹血糖</strong> 水平达到或高于 126 mg/dL (7.0
+mmol/L)，则可诊断为糖尿病。但是，也允许使用在非空腹状态下采集的血液样本（称为<strong>随机血糖水平</strong>
+）。进食后血糖水平有一定程度的升高是正常的，但不应该太高。如果随机（不是在空腹后进行）血糖水平高于 200 mg/dL (11.1
+mmol/L)，则可诊断为糖尿病。</p>
+<h6 id="h10-h86">血红蛋白 A1C</h6>
+<p>医生还会检测血液中一种蛋白——血红蛋白 A1C（亦称为糖基化血红蛋白或糖化血红蛋白）的水平，其反映血糖水平的长期趋势，而非短期变化。</p>
+<p>血红蛋白是红细胞的红色携氧物质。当血液处于高血糖水平一段时间后，葡萄糖会附着于血红蛋白上，形成糖化血红蛋白。在血检报告中，血红蛋白 A1C 水平即血红蛋白
+A1C 的百分比。</p>
+<p>通过认证的实验室（不是家中或医生诊所使用的仪器）测量的HbA1C可以被用来诊断糖尿病。HbA1C水平为6.5％或以上的人患有糖尿病。如果 HbA1C 水平在
+5.7 至 6.4 之间，则他们处于糖尿病前期，有患糖尿病的风险。</p>
+<p>实验室检测</p>
+<p>血红蛋白 A1C (HbA1C) 检测</p>
+<h6 id="h10-h87">口服葡萄糖耐量试验</h6>
+<p>在某些情况下，例如筛查孕妇有无孕期糖尿病或对有糖尿病症状但空腹血糖水平正常的老年人做检查，可行另一种血液检查，即口服葡萄糖耐量试验。然而，这项检查非常繁琐，因此不作常规糖尿病检测项目。</p>
+<p>在这个试验中，患者先空腹采集血样来检测空腹血糖水平，然后再饮用含有标准剂量葡萄糖的特制溶液。在随后的2至3个小时再采集血样并进行检测，以确定血糖水平是否异常升高。</p>
+<h5 id="h10-h88">糖尿病并发症</h5>
+<p>血糖水平的突然变化会使血生化指标发生其他变化，导致糖尿病的一些并发症迅速发生。这些并发症包括低血糖症、糖尿病酮症酸中毒和高渗性高血糖状态。</p>
+<p>其他并发症的发展更为缓慢，归因于血糖水平多年持续偏高而造成的损伤。糖尿病会损伤血管，导致血管狭窄，从而限制血流。由于全身的血管都会受累，因此患者可能出现许多糖尿病并发症。</p>
+<p>很多器官会受累，尤其是下列器官：</p>
+<ul>
+<li>
+<p>眼睛（糖尿病视网膜病变），引起失明</p>
+</li>
+<li>
+<p>肾脏（糖尿病肾病），引起慢性肾病</p>
+</li>
+<li>
+<p>神经（糖尿病性神经病），主要引起足部和腿部感觉减退</p>
+</li>
+<li>
+<p>心脏，导致心脏病发作或心力衰竭</p>
+</li>
+<li>
+<p>脑，引起卒中</p>
+</li>
+<li>
+<p>腿部，引起外周动脉疾病</p>
+</li>
+</ul>
+<p>高血糖水平还会引起机体免疫系统紊乱，因此糖尿病患者尤其容易感染细菌和真菌。</p>
+<h5 id="h10-h89">针对老年人和有医学问题人群的治疗考虑因素</h5>
+<p>对于 1 型和 2 型糖尿病患者的治疗，请分别参阅 1 型糖尿病 -治疗和 2 型糖尿病 -
+治疗。然而，不论哪种类型的糖尿病，在治疗老年人和有其他医学问题的人群时都要考虑到一些因素。</p>
+<p>老年人及患有多种疾病（尤其是严重疾病）的人群需要遵循糖尿病管理的基本准则，即教育、饮食、运动和药物，这个准则也适用于年轻人或健康人群。然而，尝试严格控制血糖水平会引起低血糖（血糖水平低）风险，可能会对身体较为虚弱或有多种疾病的患者造成伤害。</p>
+<h6 id="h10-h90">受教育程度</h6>
+<p>在学习糖尿病知识的同时，患有多种疾病的患者还可能需要学习如何在治疗他们所患的其他疾病的同时来管理糖尿病。了解如何避免并发症（如脱水、皮肤破损和血液循环问题）以及如何管理可诱发糖尿病并发症的因素（如高血压和高胆固醇水平）尤为重要。无论有无糖尿病，这些问题在老年患者中都比较常见。</p>
+<h6 id="h10-h91">饮食</h6>
+<p>许多老年患者很难实行有利于控制血糖和体重的健康均衡饮食。改变长期以来养成的饮食嗜好和习惯是十分困难的。一些人可能患有其他受饮食影响的疾病，但并不了解如何将他们所患的多种疾病的饮食建议进行整合。</p>
+<p>一些患者由于在家中、养老院或其他地方由别人为其提供餐食而无法控制他们的饮食。当患者无法自己做饭时，为其购买和烹饪食物的人必须了解患者需要控制饮食。通过与营养师会面来制定一个健康可行的饮食计划，能够使这些患者和他们的看护人从中获益。</p>
+<h6 id="h10-h92">锻炼</h6>
+<p>一些患者，特别是以前已经无法活动或者因患病（如关节炎）而导致活动受限的患者，日常生活中可能难以增加锻炼时间。但是他们可以在常规生活中增加锻炼。例如患者可以用步行来代替开车，或者爬楼梯而不坐电梯。</p>
+<h6 id="h10-h93">药物</h6>
+<p>通过药物来控制血糖，特别是胰岛素，对一些患者而言可能存在困难。视力不佳可能让患者很难看清胰岛素注射器上的剂量刻度。患有关节炎、帕金森病或中风的患者可能无法操作注射器。一些有视力或其他问题的老年患者无法准确地为胰岛素注射器填充胰岛素。如果患者使用的胰岛素剂量稳定，可以购买预充式注射器。预充式胰岛素笔对躯体活动受限的患者来说是比较容易操作的。一些注射器上的数字很大而且转动方便。</p>
+<h6 id="h10-h94">监测血糖水平</h6>
+<p>视力差、由于关节炎而手脚不灵便、震颤、中风或其他体力受限可能使一些患者检测血糖水平变得更为困难。视力不佳可能让患者很难看清血糖仪上的读数。不过，有些血糖监测仪显示的数字很大，容易读出。有些提供语音播报指令和数据。一些仪器通过皮肤来监测血糖而不需要采血。患者可以咨询糖尿病教育专家来选择一种合适的仪器。</p>
+<h6 id="h10-h95">低血糖</h6>
+<p>治疗高血糖的最常见并发症是血糖水平低（低血糖）。在虚弱的、经常需要住院的或服用多种药物的患者中这种风险最高。在治疗糖尿病的所有可用药物中，长效磺脲类药物或胰岛素最有可能导致患有严重疾病或多种疾病患者（尤其是老年人）的血糖水平偏低。当这些患者服用此类药物，他们也最容易因为低血糖出现严重症状，例如晕倒和跌倒，思考和肢体活动困难。</p>
+<p>在老年人中，低血糖可能不如年轻人明显。低血糖引起的意识模糊可能会被误认为是痴呆或药物的镇静作用。此外，有沟通困难的人（如卒中后或痴呆所致）可能无法让别人知道他们有症状。</p>
+<h4 id="h10-h96">1 型糖尿病 (DM)</h4>
+<p>小知识</p>
+<p>1 型糖尿病是一种自身免疫性疾病，与胰腺中分泌胰岛素的细胞被破坏有关，这导致胰岛素分泌受损、血液中的葡萄糖水平偏高（高血糖症），并最终形成胰岛素抵抗。</p>
+<ul>
+<li>
+<p>早期症状与高血糖症相关，包括过度口渴、过度饥饿、排尿过多和视力模糊。</p>
+</li>
+<li>
+<p>医生诊断 1 型糖尿病的方法是测量血糖水平并通过检查确定有无证据证明身体免疫系统会攻击胰腺中产生胰岛素的细胞。</p>
+</li>
+<li>
+<p>糖尿病可损伤血管并增加心脏病发作、卒中、慢性肾病和失明的风险。</p>
+</li>
+<li>
+<p>糖尿病可损伤神经并导致触觉异常。</p>
+</li>
+<li>
+<p>1 型糖尿病患者需使用胰岛素，并坚持健康饮食，也就是少吃精制碳水化合物（包括糖）、饱和脂肪和加工食品。患者还需要锻炼身体并保持健康体重。</p>
+</li>
+</ul>
+<p>1 型糖尿病是一种自身免疫性疾病，表现为血糖水平升高。在自身免疫性疾病中，身体的正常防御机制会将自身细胞视为外来物质进行攻击。</p>
+<h5 id="h10-h97">1 型糖尿病的病因</h5>
+<p>1 型糖尿病的特征是：</p>
+<ul>
+<li>胰腺细胞受到自身免疫性破坏，导致胰岛素生成不足</li>
+</ul>
+<p>对于 1
+型糖尿病，胰腺细胞受到自身免疫性破坏，因此胰岛素不分泌或严重缺乏。在遗传易感人群中，自身免疫反应可能因某种环境暴露而被触发。在数月或数年内，这种破坏缓慢进展，直到许多细胞被破坏，以至于胰腺不再能够产生足够的胰岛素来控制血糖水平。1
+型糖尿病通常发生在儿童期或青春期，是 20 岁前诊断的最常见糖尿病形式；但是，该病也可能发生在成年期。</p>
+<p>使人们对环境暴露敏感的基因包括那些调节胰岛素产生和加工的基因。这些基因在有来自某些地理区域（例如斯堪的纳维亚和撒丁岛）的血统的人群中更为常见。</p>
+<p>针对参与胰岛素生成的细胞和蛋白质的<strong>抗体</strong> 可以在体内检测到，这可以提供证据证明所患糖尿病是 1 型糖尿病。</p>
+<p>若干种<strong>病毒</strong>(特别是柯萨奇病毒和 SARS-CoV-2 [COVID-19]，以及先天性巨细胞病毒和风疹，也可能包括逆转录病毒）与 1
+型糖尿病的发病有关。病毒可能直接感染并破坏胰腺细胞，或者其可能间接导致细胞被破坏。</p>
+<p><strong>饮食</strong> 也可能是一个影响因素。婴儿期摄入牛奶、燕麦、麸质和膳食纤维与发生 1 型糖尿病的风险增加有关。糖和碳水化合物的摄入、维生素 D
+补充剂、亚硝酸盐和蛋白质也可能与 1 型糖尿病的发病有关，但尚不清楚这些因素具体有何关联。有些饮食因素（包括稍后引入牛奶、麸质和水果）可预防糖尿病的发生。</p>
+<p>自身免疫性糖尿病可发生于成年期（称为成人隐匿性自身免疫性糖尿病 [LADA]），其进展通常比儿童期 1 型糖尿病更为缓慢。</p>
+<p>某些 1 型糖尿病病例似乎不具有自身免疫性，其病因尚不清楚。</p>
+<h5 id="h10-h98">1 型糖尿病的筛查和预防</h5>
+<h6 id="h10-h99">筛查</h6>
+<p>对于大多数儿童或成人，不建议进行 1 型糖尿病筛查。医生有时对 1 型糖尿病风险较高的人（例如 1 型糖尿病患者的兄弟姐妹或子女）进行检查来筛查 1
+型糖尿病。通过检测针对胰岛素或生成和释放胰岛素的细胞和蛋白质的自身抗体，医生能够识别处在 1 型糖尿病早期阶段的患者并开始采取预防措施。</p>
+<h6 id="h10-h100">预防</h6>
+<p>尚无治疗可完全预防 1 型糖尿病的发病。然而，如果 1 型糖尿病患者的家族成员存在自身抗体但尚无糖尿病症状（1
+期），则使用一种名为替利珠单抗的药物（妥珠单抗）可能会有帮助。这种药物能将胰腺产生胰岛素的能力维持更长时间，并使 1 型糖尿病症状的出现时间延后。</p>
+<h5 id="h10-h101">1 型糖尿病的症状</h5>
+<p>许多糖尿病患者可能没有症状，尤其是在疾病早期。</p>
+<p><strong>高血糖水平的症状</strong> 包括：</p>
+<ul>
+<li>
+<p>口渴感增强</p>
+</li>
+<li>
+<p>排尿增多</p>
+</li>
+<li>
+<p>饥饿增加</p>
+</li>
+</ul>
+<p>当血糖水平超过 160-180 mg/dL (8.9-10.0 mmol/L)
+时，葡萄糖会溢到尿液中。如果尿液中的葡萄糖水平进一步升高，肾脏就会增加排水量。肾脏会过量生成尿液，因此糖尿病患者会频繁大量排尿（多尿）并出现脱水。过多的排尿产生异常的口渴（烦渴）。由于过多的热量都从尿中丢失了，患者体重会下降。为了代偿，患者常会感到非常饥饿。</p>
+<p><strong>糖尿病的其他症状</strong> 包括：</p>
+<ul>
+<li>
+<p>视力模糊</p>
+</li>
+<li>
+<p>瞌睡</p>
+</li>
+<li>
+<p>恶心</p>
+</li>
+<li>
+<p>精力或耐力下降</p>
+</li>
+</ul>
+<p>1型糖尿病患者的症状往往突然开始并且很明显。一种称为<strong>糖尿病酮症酸中毒</strong>
+的严重并发症可能会迅速发生，这种疾病表现为体内过量产酸。除了极度口渴和过度排尿这些常见的糖尿病症状之外，糖尿病酮症酸中毒的早期症状还包括恶心、呕吐、疲劳以及尤其在儿童中常见的腹痛。随着机体尝试纠正血液的酸度，呼吸趋于深快（见酸中毒），呼出的气体闻起来有水果味或像洗甲水。如果不治疗，糖尿病酮症酸中毒有时在数小时内即可发展为昏迷和死亡。</p>
+<p>1 型糖尿病在各个阶段的疾病进展：该病通常起始于抗体的形成，这表明免疫系统正在攻击身体的产胰岛素细胞，然后是发生高血糖，最后是出现症状。</p>
+<h5 id="h10-h102">1 型糖尿病的诊断</h5>
+<ul>
+<li>
+<p>测量血液中的葡萄糖水平，有时是空腹测量或在摄入标准数量的糖之后测量</p>
+</li>
+<li>
+<p>有时会检测自身抗体</p>
+</li>
+</ul>
+<p>如果空腹血糖测量、糖化血红蛋白检测或口服葡萄糖耐量试验结果，有时也包括随机血糖水平显示，某人的血糖水平异常偏高，则可作出糖尿病诊断。更详细的讨论请参阅糖尿病概述
+- 诊断。</p>
+<p>一旦诊断为糖尿病，医生通常会针对自身抗体做进一步检测，以确定病因是否为自身免疫反应，从而证实该糖尿病是否属于 1 型糖尿病。</p>
+<p>通过综合考虑血糖水平、是否存在自身抗体以及患者有无症状，可以确定 1 型糖尿病所处的阶段。</p>
+<p>年龄不是诊断特定类型糖尿病的可靠方法，因为儿童与成人都有可能患上 1 型和 2 型糖尿病。</p>
+<h5 id="h10-h103">1 型糖尿病的治疗</h5>
+<ul>
+<li>
+<p>胰岛素注射和血糖监测</p>
+</li>
+<li>
+<p>受教育程度</p>
+</li>
+<li>
+<p>饮食</p>
+</li>
+<li>
+<p>使用药物预防并发症</p>
+</li>
+</ul>
+<p>胰岛素、教育和饮食管理是治疗 1 型糖尿病的基石。</p>
+<p>严格控制血糖水平的糖尿病患者不太可能出现并发症，因此糖尿病治疗的目标是尽可能使血糖保持在接近正常范围的水平，而同时也要最大限度降低出现危险性低血糖发作的风险。</p>
+<p>糖尿病患者应该一直佩戴有医学证明的腕带或标签来向医疗保健专业人员提示他们患有糖尿病。此信息可以使医疗保健专业人员迅速开始抢救治疗，尤其是在受伤或精神状态改变的情况下。</p>
+<p>糖尿病患者应该戒烟，适量饮酒（女性每天最多一杯，男性每天最多两杯）。</p>
+<h6 id="h10-h104">糖尿病的药物治疗</h6>
+<h6 id="h10-h105">胰岛素</h6>
+<p>1
+型糖尿病患者几乎始终需要胰岛素治疗，若不使用胰岛素，病情会非常严重。通常，在皮下注射胰岛素。目标是尝试复制无糖尿病者的胰岛素分泌模式，方法是使用一种相对恒定的长效胰岛素（基础胰岛素），并在进餐时间搭配使用较短效胰岛素以帮助应对血糖的升高。</p>
+<p>或者，胰岛素泵可通过留置在皮肤内的小套管（中空塑料管）持续从储液器释放胰岛素。胰岛素的给药速率可根据当天的具体时间、患者是否正在锻炼或其他参数进行调整。出于用餐或纠正高血糖水平的需要，患者可以使用额外剂量的胰岛素。与注射胰岛素相比，胰岛素泵可以更准确地模拟身体正常生成胰岛素的方式。</p>
+<p>如果胰岛素泵与连续葡萄糖监测仪（一种粘贴在身体上的外用器械，可连续记录血糖水平）搭配使用，则称为混合闭环胰岛素输注系统。这些系统（有时称为人工胰腺）根据连续血糖监测仪提供的数据，使用一种算法计算基线胰岛素剂量，并通过胰岛素泵自动输注。但即便采用这种器械，患者仍需要自行监测血糖水平，并将胰岛素泵设定为在餐前推注胰岛素。</p>
+<p>更多信息请参阅糖尿病的治疗药物 - 胰岛素。</p>
+<h6 id="h10-h106">其他药物</h6>
+<p>某些降血压药物（血管紧张素转化酶抑制剂或血管紧张素 II 受体阻滞剂）可用于糖尿病合并高血压或慢性肾脏病的患者。</p>
+<p>对于许多成年糖尿病患者，可根据其年龄以及在动脉粥样硬化和冠状动脉疾病方面的风险因素，酌情给予他汀类药物。</p>
+<h6 id="h10-h107">糖尿病教育</h6>
+<p>糖尿病患者能从学习糖尿病知识中获益，了解饮食和运动如何影响他们的血糖水平，以及懂得如何避免并发症的发生。在糖尿病教育方面接受过培训的护士或其他临床医生可提供有关管理饮食、运动锻炼、监测血糖水平以及注射胰岛素的信息。糖尿病教育被认为是糖尿病治疗的一个重要组成部分，除了在诊断时提供之外，医生还会在患者每次就诊时重复强调这些信息。</p>
+<h6 id="h10-h108">糖尿病患者饮食</h6>
+<p>饮食控制对于任何类型糖尿病患者都非常重要。医生建议采取平衡的膳食并保持正常的体重。一些患者能从与营养学家一起制定的最佳饮食计划中受益。这类计划可能包括限制单糖、加工食品和饱和脂肪的摄入量并增加膳食纤维的摄入量。</p>
+<p>1
+型糖尿病患者可使用碳水化合物计数法或碳水化合物交换法，使其胰岛素剂量与每餐的碳水化合物含量相匹配。使用一餐中的碳水化合物“计”量计算餐前需使用的胰岛素剂量。但碳水化合物-
+胰岛素比（对于用餐时摄入的每克碳水化合物所需的胰岛素量）因人而异，糖尿病患者需多咨询在治疗糖尿病患者方面有经验的营养师，以便掌握这种方法。一些专家建议使用血糖指数（一个衡量所摄入含碳水化合物的食物对血糖水平的影响的指标）来区分代谢迅速与代谢缓慢的碳水化合物。</p>
+<p>使用胰岛素的患者应避免两餐间隔时间太长，以防发生低血糖。虽然饮食中的蛋白和脂肪对所摄入的热量也有贡献，但只有碳水化合物的量才会直接影响血糖水平。美国糖尿病协会提供了许多有帮助的饮食小建议，包括食谱。即使患者饮食得当，也需服用降胆固醇药物来降低心脏病风险。</p>
+<p>对于来自碳水化合物、蛋白质或脂肪的热量百分比应该是多少，尚无具体建议。请根据个人情况调整饮食，这有助于控制血糖水平的波动。应根据患者的年龄、身材、活动水平、味觉、偏好、文化和目标进行个体化的饮食管理，患者的其他医疗状况也应考虑在内。应该多吃全食，少吃加工食品。应该摄入优质碳水化合物，其中：纤维、维生素和矿物质的含量应该充足，并且糖、脂肪和钠的添加量应该较低。</p>
+<h6 id="h10-h109">糖尿病患者需坚持锻炼</h6>
+<p>适量锻炼（每周至少锻炼 3 天、总时至少 150
+分钟，或者如果患者存在其他导致运动锻炼受限的疾病，可以选择任何能够承受的运动量）也可帮助患者控制体重，并改善血糖水平。锻炼时血糖水平会下降，因此患者必须警惕低血糖症状。有些患者需要在长时间的运动锻炼中进食少量含糖食物和/或减少胰岛素的剂量。</p>
+<h6 id="h10-h110">足部护理</h6>
+<p>足部护理至关重要（见足部护理）。应避免足部损伤，应该使用好的皮肤保湿剂保持皮肤湿润。鞋子应该非常合脚，不会引起任何部位的剌激。鞋子还应该有适当的缓冲来分散站立时的压力。避免赤足。定期到足病医生处就诊，进行趾甲修剪和清除胼胝都可能会有所帮助。此外，应该请医生定期检查足部感觉和血流状况。</p>
+<h6 id="h10-h111">糖尿病患者的疫苗接种</h6>
+<p>所有糖尿病人群（包括 1 型糖尿病患者）都应接种推荐的疫苗，包括对抗 <em>肺炎链球菌</em> 、流感、乙型肝炎、水痘、呼吸道合胞病毒和 COVID-19 的疫苗。</p>
+<h6 id="h10-h112">胰腺和胰岛细胞的移植</h6>
+<p>1 型糖尿病患者有时会接受全胰腺移植，或仅植入供者胰腺产胰岛素的细胞。这种手术可以让 1
+型糖尿病患者维持正常的血糖水平。然而，由于必须给予免疫抑制剂来防止机体排斥移植的细胞，因此胰腺移植通常仅适用于糖尿病导致严重并发症的患者，或正在接受另一种移植器官（如肾脏）并因此无论如何也要使用免疫抑制剂的患者。</p>
+<h5 id="h10-h113">1 型糖尿病的治疗监测</h5>
+<p>监测血糖水平是糖尿病治疗的基本环节。常规血糖监测可提供所需的信息，以对药物、饮食和锻炼方案作出必要调整。等到出现低血糖或高血糖症状时再测量血糖可能是有危害的做法。</p>
+<h6 id="h10-h114">糖尿病治疗目标</h6>
+<p>专家建议，患者应将血糖保持在如下水平：</p>
+<ul>
+<li>
+<p>空腹（餐前）为 80-130 mg/dL (4.4-7.2 mmol/L)</p>
+</li>
+<li>
+<p>餐后两小时低于 180 mg/dL (10.0 mmol/L)</p>
+</li>
+</ul>
+<p>血红蛋白 A1C 水平应低于 7%。</p>
+<p>有些患者会使用动态血糖监测仪 (CGM)，CGM
+是一种连接于身体并持续记录血糖水平的外部设备。当使用此类设备时，医生会使用其他测量方法来确定血糖水平的控制情况。医生会使用一个称为时间范围的值。时间范围是指患者血糖水平达到目标水平的特定时间段所占的百分比。通常来说目标血糖范围为
+70 至 180 mg/mL (3.9 至 9.9 mmol/L)。</p>
+<p>为达到上述目标而采取的高强度治疗措施会增加血糖过低（低血糖）的风险，因此应针对低血糖会造成非常不利影响的有些人群（如老年人）调整血糖目标。</p>
+<p>许多因素都会引起血糖水平变化：</p>
+<ul>
+<li>
+<p>饮食</p>
+</li>
+<li>
+<p>锻炼</p>
+</li>
+<li>
+<p>压力性</p>
+</li>
+<li>
+<p>疾病</p>
+</li>
+<li>
+<p>药物</p>
+</li>
+<li>
+<p>一天中不同的时间</p>
+</li>
+</ul>
+<p>患者进食高碳水食物可使血糖水平迅速升高。情绪紧张、感染和许多药物会导致血糖水平升高。许多患者由于激素（生长激素和皮质醇）的正常分泌而在清晨数小时内出现血糖水平升高，这种反应被称为黎明现象。如果机体在血糖水平低时释放某些激素，血糖可能会迅速飙升（索莫吉效应）。锻炼可能会导致血糖水平下降。</p>
+<p>1 型糖尿病患者体内完全不生成胰岛素，因此血糖水平可能会更频繁地波动。感染、食物延缓通过胃以及其他激素紊乱也可能导致血糖大幅波动。</p>
+<p>对于血糖很难受控的患者，医生会检查有无其他疾病导致血糖难以受控，也会在如何监测糖尿病并使用药物方面给予患者额外指导。</p>
+<h6 id="h10-h115">监测血糖水平</h6>
+<p>在家里或任何地方都可以很容易检测血糖水平。患者应<strong>记录</strong> 血糖水平，并将其报告给医生或护士，并在就诊时带上他们的血糖仪或 CGM
+监测仪，以便提供信息帮助医生和护士进行胰岛素剂量调整。如果需要，许多患者可以学会自己调整胰岛素剂量。</p>
+<p><strong>指尖血糖测试</strong>
+是最常用的血糖监测方法。大多数的血糖监测仪只需要用采血针刺破指尖取一滴血就可以进行检测。采血针有一个能刺入手指的微小针头，或者被安置在弹簧装置上，以便能容易且迅速地刺破皮肤。大多数人觉得针刺指尖测血糖几乎没有疼痛。然后，一滴血滴在一个试纸条上。试纸条内含有化学物质，根据血糖水平发生变化。用血糖仪读取试纸条的变化，并在数码显示屏上报告结果。一些血糖仪允许在身体的其他部位采血，例如手掌、前臂、上臂、大腿或小腿。家用血糖仪比扑克牌还小。</p>
+<p><strong>连续血糖监测 (CGM) 系统</strong> 使用放置在皮肤下的小型血糖传感器。传感器每隔几分钟测量一次血糖水平。有两类不同用途的 CGM：</p>
+<ul>
+<li>
+<p>专业版</p>
+</li>
+<li>
+<p>个人版</p>
+</li>
+</ul>
+<p>专业版（或“设盲版”）CGM 可在一段时间内（72 小时至最长 14 天）连续采集血糖信息。医生根据这些信息给出治疗建议。专业版 CGM
+不向糖尿病患者提供数据。这类 CGM 的优势在于患者的行为和治疗不受血糖结果的影响，因此其可在现实生活的条件下更真实地反映患者的血糖情况。</p>
+<p>个人版 CGM 供患者使用，可在小型便携式监测仪或已连接的智能手机上提供实时血糖数据。CGM
+系统的报警装置可被设置为在血糖水平降至过低或升至过高时发出报警提示音，因此设备可帮助患者快速识别令人担忧的血糖变化。</p>
+<p>CGM 可以佩戴最长 14 天，通常不需要校准，并可用于胰岛素给药，无需指尖测血糖确认。还有可使 CGM
+装置与胰岛素泵建立通信的系统，可在血糖下降时停止给予胰岛素（阈值暂停）或可每天给予胰岛素（混合闭环系统）。</p>
+<p>CGM 系统在某些情况下非常有帮助，例如 1 型糖尿病患者的血糖经常迅速变化（尤其是有时血糖水平非常低），这时用指尖测试很难发现。CGM
+系统可测量患者血糖处在一定范围内的时间段，医生可基于该测量值设定治疗目标，调整胰岛素剂量。即使在不使用胰岛素的人群中，CGM
+系统也能提供有关不同食物和活动如何影响血糖的宝贵信息。</p>
+<h6 id="h10-h116">血红蛋白 A1C</h6>
+<p>医生可以通过检测血糖化血红蛋白（HbA1C）来监测治疗。血红蛋白是血中运输氧气的蛋白质，当血糖水平升高的时候，血红蛋白会发生变化。这些变化在一定时期内与血糖水平成正比。血红蛋白
+A1C 水平越高，患者的血糖水平就越高。因此，与只显示某一时刻血糖水平的血糖检测不同，HbA1C的检测可显示前几月内的血糖水平是否得以控制。</p>
+<p>糖尿病患者的治疗目标为HbA1C水平低于7％。虽然有时达到这个水平很困难，但 HbA1C
+的水平越低，患者发生并发症的可能性越低。根据某些患者的具体健康状况，医生可能建议略微提高或降低目标值。但高于 9% 表示血糖控制差，而高于 12%
+则表示血糖控制非常差。多数糖尿病专科医生建议每3～6个月检测一次HbA1C。</p>
+<h6 id="h10-h117">果糖胺</h6>
+<p>果糖胺，一种糖化氨基酸，对于检测近几周内的血糖控制情况也有帮助，通常用于血红蛋白 A1C 检测结果不可靠的人群，例如因铁、叶酸或维生素 B12
+缺乏引起贫血的患者，或血红蛋白异常（如镰状细胞病或地中海贫血）的患者。</p>
+<h6 id="h10-h118">尿液检查</h6>
+<p>酮是身体在将脂肪作为燃料使用时产生的化学物质。当没有足够的胰岛素将葡萄糖（一种糖）转移到可将其作为燃料使用的细胞时，就会发生这种情况。如果 1
+型糖尿病患者出现酮症酸中毒的症状、体征或触发因素（例如恶心或呕吐、腹痛、发热、感冒或流感样症状，尤其是发生低血糖或持续性高血糖时），应测量<strong>尿酮</strong> 。</p>
+<p>虽然可以检测尿糖水平，但尿液检测不是进行监测和调整治疗的好办法。由于尿糖水平不一定能够反映目前的血糖水平，尿糖检测可能产生误导作用。在血糖水平很低或极高的时候，尿糖水平可能没有任何变化。</p>
+<h5 id="h10-h119">1 型糖尿病的并发症</h5>
+<p>预防、识别和治疗糖尿病并发症是糖尿病护理的主要目标之一。</p>
+<p>1 型糖尿病及其治疗措施引起的急性（立即发生）并发症包括糖尿病酮症酸中毒和低血糖。</p>
+<p>有关特定并发症的详细讨论，请参阅糖尿病的长期并发症。</p>
+<h6 id="h10-h120">1 型糖尿病的长期并发症</h6>
+<p>各类糖尿病（包括 1 型糖尿病）的大多数并发症都由血管问题引起。血糖水平长时间持续偏高使得微血管和较大血管都变窄，具体原因有 2 个：</p>
+<ul>
+<li>
+<p>以糖为主要成分的复杂物质沉积在微血管壁，使其增厚并渗漏。</p>
+</li>
+<li>
+<p>血糖水平控制不佳会使血液中的脂肪物质含量增加，导致较大血管内出现动脉粥样硬化和血流减少。</p>
+</li>
+</ul>
+<p>增厚和狭窄会使流向身体许多部位的血液减少，从而引起多种问题，包括眼睛问题、肾脏疾病、神经问题、足部溃疡、动脉粥样硬化、中风和外周动脉疾病。</p>
+<p>1 型糖尿病患者也有发生其他自身免疫性疾病的风险。其中最常见的是甲状腺疾病、乳糜泻和恶性贫血（维生素 B12
+缺乏症）。较少见的关联疾病包括艾迪生病、自身免疫性肝病和重症肌无力。</p>
+<h6 id="h10-h121">1 型糖尿病并发症的筛查</h6>
+<p>1 型糖尿病患者会接受许多筛查检测。诊断后不久，患者应接受血压、血脂水平和甲状腺功能检查。诊断后约 5
+年，患者应开始进行眼部检查、足部检查和肾功能筛查（包括尿液和血液检测）。大多数这类检查在余生中每 1 至 2
+年进行一次。根据患者的年龄、症状或其他风险因素，可以进行针对心力衰竭、外周动脉疾病、恶性贫血和乳糜泻的其他筛查检测。</p>
+<h5 id="h10-h122">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国糖尿病协会：糖尿病综合信息，包括适用于糖尿病患者的资料</p>
+</li>
+<li>
+<p>Breakthrough TD1（以前称为青少年糖尿病研究基金会 [JDRF]）：1 型糖尿病的一般信息</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化系统疾病和肾脏疾病研究所：糖尿病的一般信息，包括有关最新研究和社区外展计划的信息</p>
+</li>
+</ol>
+<h4 id="h10-h123">2 型糖尿病</h4>
+<p>2 型糖尿病是由于胰岛素抵抗或胰岛素分泌不足而引起的一种疾病。</p>
+<ul>
+<li>
+<p>对胰岛素作用的抵抗通常发生在症状出现之前，大多与肥胖或代谢综合征相关。</p>
+</li>
+<li>
+<p>早期症状与高血糖症（血糖水平高）相关，包括过度口渴、过度饥饿、排尿过多和视力模糊。</p>
+</li>
+<li>
+<p>医生通过测定血糖水平诊断糖尿病</p>
+</li>
+<li>
+<p>糖尿病可损伤血管并增加心脏病发作、卒中、慢性肾病和失明的风险。</p>
+</li>
+<li>
+<p>糖尿病可损伤神经并导致触觉异常。</p>
+</li>
+<li>
+<p>2 型糖尿病患者需要坚持健康饮食，少吃精制碳水化合物（包括糖）、饱和脂肪和加工食品。患者还需要锻炼身体并保持健康体重。大多数患者还需要使用药物来降低血糖水平。</p>
+</li>
+</ul>
+<p>2 型糖尿病在成年糖尿病患者中的占比达到 90% 左右。</p>
+<h5 id="h10-h124">2 型糖尿病的病因</h5>
+<p>2 型糖尿病由于胰岛素抵抗而引起。</p>
+<p>在 2
+型糖尿病中,身体对胰岛素产生抵抗，使得胰岛素分泌不足。胰岛素抵抗导致身体没有能力抑制肝脏生成葡萄糖，并会减少对葡萄糖的摄取。这两方面联合作用使得血液中的葡萄糖水平偏高（高血糖症）。胰岛素水平通常非常高，尤其是在疾病早期。在病程的较晚阶段，胰岛素生成量可能下降，从而进一步加重高血糖症。</p>
+<p>肥胖和体重增加是 2 型糖尿病患者形成胰岛素抵抗的重要决定因素。对于肥胖和体重增加，存在一些遗传决定因素，但也受饮食、运动和生活方式的影响。</p>
+<p>该病通常发生在成人中，并随着年龄的增长而变得更加常见；在美国，约 30% 的 18 至 44 岁成人存在空腹血糖调节受损或糖耐量受损的问题，而在 65
+岁以上的成人中有接近 50%
+存在这类问题。在老年人中，餐后血浆葡萄糖水平比年轻人高，尤其是在摄入高碳水化合物负荷的餐食之后。血糖水平恢复正常所需的时间也更长，部分原因是内脏和腹部脂肪积聚的增加和肌肉质量的下降。</p>
+<p>环境和遗传因素都会导致 2 型糖尿病。许多 2 型糖尿病患者的亲属也会受到影响，但尚未发现任何致病基因。</p>
+<h5 id="h10-h125">2 型糖尿病的筛查和预防</h5>
+<h6 id="h10-h126">筛查</h6>
+<p>对于以下有 2 型糖尿病风险的人群，接受筛查检测很重要：</p>
+<ul>
+<li>
+<p>年满 35 岁</p>
+</li>
+<li>
+<p>超重或肥胖</p>
+</li>
+<li>
+<p>习惯久坐</p>
+</li>
+<li>
+<p>有糖尿病家族史</p>
+</li>
+<li>
+<p>有前驱糖尿病</p>
+</li>
+<li>
+<p>有妊娠期糖尿病史或曾经分娩过体重超过约 9 磅（4.1 千克）的婴儿</p>
+</li>
+<li>
+<p>高血压</p>
+</li>
+<li>
+<p>脂质紊乱，如高胆固醇</p>
+</li>
+<li>
+<p>有心血管疾病</p>
+</li>
+<li>
+<p>有多囊卵巢病</p>
+</li>
+<li>
+<p>具有涉及高风险的种族或族裔血统（非洲裔、西班牙裔、拉美裔、亚裔、美洲印第安人)</p>
+</li>
+<li>
+<p>患有脂肪性肝病（以前称为脂肪肝）</p>
+</li>
+<li>
+<p>HIV感染</p>
+</li>
+</ul>
+<p>存在这些风险因素的人至少应每 3
+年接受一次糖尿病筛查。所采用的筛查检测项目包括空腹血糖水平、糖化血红蛋白检测或口服葡萄糖耐量试验（有关这些检测的更多信息，请参阅糖尿病概述 -
+诊断）。如果检测结果在正常和异常之间的边界，医生会更频繁地进行筛查检测，至少每年一次。</p>
+<p>肥胖是发生 2 型糖尿病的主要风险因素，大多数 2 型糖尿病患者超重或肥胖。因为肥胖导致胰岛素抵抗，肥胖的人可能需要大量的胰岛素才能维持正常的血糖水平。</p>
+<p>糖尿病风险也可通过美国糖尿病协会的风险计算工具进行评估。</p>
+<h6 id="h10-h127">预防</h6>
+<p>改变生活方式可以预防 2 型糖尿病。超重的人只要将体重减轻 7% 并增加体力活动（例如，每天走 30 分钟）就可使糖尿病风险降低 50%
+以上。二甲双胍、胰高血糖素样肽 (GLP-1)
+受体激动剂（包括利拉鲁肽、司美格鲁肽和替尔泊肽）以及用于治疗糖尿病的其他药物，可以降低血糖调节受损患者发生糖尿病的风险。</p>
+<h5 id="h10-h128">2 型糖尿病的症状</h5>
+<p>2型糖尿病患者在确诊前数年或数十年都可能没有症状。许多 2
+型糖尿病患者可在出现重度高血糖之前，通过常规血糖检查进行诊断。症状也可能很轻。多尿和口渴起初不明显，在数周或数月内逐渐加重。最后患者感到极度疲乏，并出现视力模糊和脱水。</p>
+<p>有些人也可能出现过度饥饿、体重减轻、恶心、呕吐和/或感染。有时，2 型糖尿病的首发症状是一种并发症，例如肾脏疾病、眼部疾病或触觉问题（神经病）。</p>
+<p>除了上述症状之外，2 型糖尿病患者经常超重或肥胖。患者可能在颈部和其他部位的皮肤上有深色斑块（黑棘皮病），或出现皮赘。</p>
+<p>2 型糖尿病的皮肤症状</p>
+<p>Acanthosis Nigricans (Elbow Fold)</p>
+<p>In people with acanthosis nigricans, the folds of skin may become dark and
+thick because of type 2 diabetes.</p>
+<p>In people with acanthosis nigricans, the folds of skin may become dark and
+thick because of type 2 diabetes.</p>
+<p>RICHARD USATINE MD / SCIENCE PHOTO LIBRARY</p>
+<p>Acanthosis Nigricans (Skin Tags)</p>
+<p>In people with acanthosis nigricans, the skin on the neck may become dark and
+thick and multiple skin tags may develop because of type 2 diabetes.</p>
+<p>In people with acanthosis nigricans, the skin on the neck may become dark and
+thick and multiple skin tags may develop</p>
+<p>... 阅读更多</p>
+<p>RICHARD USATINE MD / SCIENCE PHOTO LIBRARY</p>
+<p>黑棘皮病</p>
+<p>黑棘皮病是由胰岛素抵抗引起的皮肤变黑和增厚。它常见于 2 型糖尿病儿童和青少年的颈后和腋下。</p>
+<p>黑棘皮病是由胰岛素抵抗引起的皮肤变黑和增厚。它常见于 2 型糖尿病儿童和青少年的颈后和腋下。</p>
+<p>照片由 Thomas Habif 医学博士提供。</p>
+<p>Acanthosis Nigricans (Elbow Fold)</p>
+<p>In people with acanthosis nigricans, the folds of skin may become dark and
+thick because of type 2 diabetes.</p>
+<p>In people with acanthosis nigricans, the folds of skin may become dark and
+thick because of type 2 diabetes.</p>
+<p>RICHARD USATINE MD / SCIENCE PHOTO LIBRARY</p>
+<p>Acanthosis Nigricans (Skin Tags)</p>
+<p>In people with acanthosis nigricans, the skin on the neck may become dark and
+thick and multiple skin tags may develop because of type 2 diabetes.</p>
+<p>In people with acanthosis nigricans, the skin on the neck may become dark and
+thick and multiple skin tags may develop</p>
+<p>... 阅读更多</p>
+<p>RICHARD USATINE MD / SCIENCE PHOTO LIBRARY</p>
+<p>黑棘皮病</p>
+<p>黑棘皮病是由胰岛素抵抗引起的皮肤变黑和增厚。它常见于 2 型糖尿病儿童和青少年的颈后和腋下。</p>
+<p>黑棘皮病是由胰岛素抵抗引起的皮肤变黑和增厚。它常见于 2 型糖尿病儿童和青少年的颈后和腋下。</p>
+<p>照片由 Thomas Habif 医学博士提供。</p>
+<h5 id="h10-h129">2 型糖尿病的诊断</h5>
+<p>糖尿病的诊断依据是空腹血糖、糖化血红蛋白 (HbA1C)、口服葡萄糖耐量试验或在有特定症状时检测随机血糖得出的异常结果。（请参阅糖尿病概述 - 诊断。）</p>
+<p>一旦诊断为糖尿病，可根据若干特征将其归类为 2 型糖尿病。患者的年龄以及存在超重或肥胖的情况可能提示其患有 2 型糖尿病。通常，30
+岁以上成人发生的糖尿病大多属于 2 型糖尿病。但请注意，儿童可以并且确实能够发展为 2 型糖尿病，因此完全根据年龄区分并不可靠。与 1 型糖尿病患者相比，2
+型糖尿病患者更可能伴随出现超重或肥胖。若有与胰岛素抵抗相关的皮肤特征（黑棘皮病、皮赘），则提示 2
+型糖尿病。最后，如果医生针对糖尿病的自身免疫性病因进行了检测，但没有找到相关证据，则患者更可能患有 2 型糖尿病</p>
+<p>如果血糖测量值介于正常范围与糖尿病诊断范围之间，可诊断为<strong>糖尿病前期</strong> 。有时，其被视为 2
+型糖尿病发生之前的前兆或过渡状态。糖尿病前期是发生糖尿病的一个重要风险因素，可能存在于糖尿病发病前的许多年。</p>
+<p>您知道吗……</p>
+<ul>
+<li>人们可能有 2 型糖尿病但没有症状，因此有风险因素的人进行推荐的筛查很重要。</li>
+</ul>
+<h5 id="h10-h130">2 型糖尿病的治疗</h5>
+<ul>
+<li>
+<p>饮食改变</p>
+</li>
+<li>
+<p>锻炼</p>
+</li>
+<li>
+<p>体重减轻</p>
+</li>
+<li>
+<p>受教育程度</p>
+</li>
+<li>
+<p>通常口服或注射药物，包括二甲双胍、钠-葡萄糖共转运蛋白 2 (SGLT2) 抑制剂和胰高血糖素样肽-1 (GLP1) 受体激动剂</p>
+</li>
+<li>
+<p>有时使用胰岛素</p>
+</li>
+<li>
+<p>使用药物预防并发症</p>
+</li>
+</ul>
+<p>饮食、锻炼和教育是 2 型糖尿病治疗的基石。减肥对超重患者很重要。</p>
+<p>严格控制血糖水平的糖尿病患者较少出现并发症，因此糖尿病的治疗目标是尽可能将血糖水平保持接近正常范围。</p>
+<p>糖尿病患者应该一直佩戴有医学证明的腕带或标签来向医疗保健专业人员提示他们患有糖尿病。此信息可以使医疗保健专业人员迅速开始抢救治疗，尤其是在受伤或精神状态改变的情况下。</p>
+<p><strong>糖尿病酮症酸中毒</strong> 和<strong>高渗性高血糖状态</strong> 可导致昏迷和死亡，因此属于医学急症。这两种状况的治疗方法相似，重点都是静脉输注液体和胰岛素。</p>
+<h6 id="h10-h131">2 型糖尿病的常规治疗</h6>
+<p>糖尿病患者能从学习糖尿病知识中获益，了解饮食和运动如何影响他们的血糖水平，以及懂得如何避免并发症的发生。在<strong>糖尿病教育</strong>
+方面接受过培训的护士或其他临床医生可提供有关管理饮食、运动锻炼、监测血糖水平以及使用药物的信息。</p>
+<p>糖尿病患者应该戒烟，适量饮酒（女性每天最多一杯，男性每天最多两杯）。</p>
+<h6 id="h10-h132">糖尿病患者饮食</h6>
+<p>饮食控制对于任何类型糖尿病患者都非常重要。医生建议采取平衡的膳食并保持正常的体重。糖尿病患者应该与营养学家或糖尿病教育者会面，共同制定一项最佳饮食计划。这类计划包括：</p>
+<ul>
+<li>
+<p>食用全食</p>
+</li>
+<li>
+<p>不食用单糖和加工食物</p>
+</li>
+<li>
+<p>补充膳食纤维</p>
+</li>
+<li>
+<p>限制富含碳水化合物和脂肪的食物（尤其是饱和脂肪）</p>
+</li>
+<li>
+<p>确保摄入足够的维生素和矿物质</p>
+</li>
+<li>
+<p>限制钠的摄入量，特别是同时患有高血压的患者</p>
+</li>
+</ul>
+<p>虽然饮食中的蛋白和脂肪对所摄入的热量也有贡献，但只有碳水化合物的量才会直接影响血糖水平。美国糖尿病协会提供了许多有帮助的饮食小建议，包括食谱。即使患者饮食得当，也需服用降胆固醇药物来降低心脏病风险。一些专家建议使用血糖指数（一个衡量所摄入含碳水化合物的食物对血糖水平的影响的指标）来区分代谢迅速与代谢缓慢的碳水化合物。</p>
+<p>使用胰岛素的患者应避免两餐间隔时间太长，以防发生低血糖。</p>
+<h6 id="h10-h133">糖尿病患者需坚持锻炼</h6>
+<p>适量锻炼（每周至少锻炼 3 天，总时至少 150
+分钟）也可帮助患者控制体重，并改善血糖水平。锻炼时血糖水平会下降，因此患者必须警惕低血糖症状。有些患者需要在长时间的运动锻炼中进食少量含糖食物和/或减少胰岛素的剂量。</p>
+<p>有些人（例如心脏病患者）在开始锻炼计划之前，应接受正式的运动负荷测试。</p>
+<h6 id="h10-h134">糖尿病患者需减肥</h6>
+<p>大多数 2 型糖尿病患者都超重或肥胖。有些 2
+型糖尿病患者可以通过达到并维持正常体重来避免或推迟用药。减肥对这些人而言也很重要，因为超重会引起糖尿病并发症。如果糖尿病肥胖患者仅通过饮食和锻炼的方式难以减肥，医生可给予减肥药或建议做减肥手术（通过手术实现减肥）。某些糖尿病药物可以诱导体重减轻，尤其是
+GLP-1
+受体激动剂类药物。有时，当患者因手术或药物治疗而迅速减肥时，医生会开处方给予额外的蛋白质和维生素并要求进行力量训练，以确保患者维持肌肉质量并且不会发生营养不良。</p>
+<p>您知道吗……</p>
+<ul>
+<li>2 型糖尿病的常规治疗一般会要求改变生活方式，包括减肥、控制饮食和坚持锻炼。定期监测血糖水平通常是预防糖尿病并发症所必需的。</li>
+</ul>
+<h6 id="h10-h135">糖尿病的药物治疗</h6>
+<p>用于治疗糖尿病的药物很多。有些 2
+型糖尿病患者可通过饮食管理和运动锻炼实现血糖水平受控，但大多数患者需要口服或注射药物来降低血糖水平。这些药物包括胰岛素、二甲双胍、磺脲类（格列吡嗪、格列本脲和格列美脲）、GLP-1
+受体激动剂（或一种相关药物“替尔泊肽”）、 SGLT-2
+抑制剂和其他药物。药物选择以患者存在的其他疾病、血糖控制情况、个人偏好和费用为指导。有些人也需注射胰岛素。许多人需要使用不止一种药物。</p>
+<p>Dr. Braunstein Talks About GLP...</p>
+<p>视频</p>
+<h6 id="h10-h136">其他药物</h6>
+<p>某些降血压药物（血管紧张素转化酶抑制剂或血管紧张素 II 受体阻滞剂）可用于糖尿病合并高血压或慢性肾脏病的患者。</p>
+<p>对于许多成年糖尿病患者，可根据其年龄以及在动脉粥样硬化和冠状动脉疾病方面的风险因素，酌情给予他汀类药物。</p>
+<h6 id="h10-h137">足部护理</h6>
+<p>足部护理对糖尿病患者至关重要（参阅足部护理）。应避免足部损伤，应该使用好的皮肤保湿剂保持皮肤湿润。鞋子应该非常合脚，不会引起任何部位的剌激。鞋子还应该有适当的缓冲来分散站立时的压力。避免赤足。定期到足病医生处就诊，进行趾甲修剪和清除胼胝都可能会有所帮助。此外，应该请医生定期检查足部感觉和血流状况。</p>
+<h6 id="h10-h138">糖尿病患者的疫苗接种</h6>
+<p>所有糖尿病人群（包括 2 型糖尿病患者）都应接种推荐的疫苗，包括对抗 <em>肺炎链球菌</em> 、流感、乙型肝炎、水痘、呼吸道合胞病毒和 COVID-19 的疫苗。</p>
+<h5 id="h10-h139">监测 2 型糖尿病</h5>
+<p>并发症的发病风险会随着血糖水平的升高而增加，因此患者必须仔细监测血糖水平以确保治疗有效。对于所有血糖很难受控的患者，医生会检查有无其他疾病导致血糖难以受控，也会在如何监测糖尿病并服用药物方面给予患者额外指导。</p>
+<p>2 型糖尿病患者通常使用糖化血红蛋白检测法进行血糖监测。一般每年检测 2 到 4 次，大多数患者的目标水平是低于
+7%。对于某些低血糖风险较高的患者，目标水平在 7.5% 至 8.5% 之间。</p>
+<p>如果 2
+型糖尿病患者注射胰岛素，应连续监测血糖和/或经常进行指尖血糖水平检测。即使患者不注射胰岛素，连续监测血糖也有助于了解饮食选择和运动锻炼对血糖水平的影响。</p>
+<p>有关不同血糖监测方法的更详细讨论，请参阅 1 型糖尿病 - 监测。</p>
+<h5 id="h10-h140">2 型糖尿病的并发症</h5>
+<p>预防、识别和治疗糖尿病并发症是糖尿病护理的主要目标之一。</p>
+<p>糖尿病患者可能出现许多严重的长期并发症，这些并发症会累及全身很多部位，尤其是血管、神经、眼睛和肾脏。2 型糖尿病患者可能因血糖水平升高而出现并发症。然而，2
+型糖尿病可能在诊断前已存在一段时间，因此 2 型糖尿病的并发症在被发现时可能更严重或已达到晚期。</p>
+<p>2 型糖尿病及其治疗措施引起的急性（立即发生）并发症包括糖尿病酮症酸中毒、高渗性高血糖状态和低血糖。</p>
+<p>有关特定并发症的更详细讨论，请参阅糖尿病的长期并发症。</p>
+<h6 id="h10-h141">2 型糖尿病的长期并发症</h6>
+<p>各类糖尿病（包括 2 型糖尿病）的大多数并发症都由血管问题引起。血糖水平长时间持续偏高使得微血管和较大血管都变窄，具体原因有 2 个：</p>
+<ul>
+<li>
+<p>以糖为主要成分的复杂物质沉积在微血管壁，使其增厚并渗漏。</p>
+</li>
+<li>
+<p>血糖水平控制不佳会使血液中的脂肪物质含量增加，导致较大血管内出现动脉粥样硬化和血流减少。</p>
+</li>
+</ul>
+<p>增厚和狭窄会使流向身体许多部位的血液减少，从而引起多种问题，包括眼睛问题、肾脏疾病、神经问题、足部溃疡、动脉粥样硬化、中风和外周动脉疾病。</p>
+<p>即使不是大多数，也有很多 2 型糖尿病成年患者存在代谢功能障碍相关脂肪性肝病 (MASLD)，使其面临发生代谢功能障碍相关脂肪性肝炎 (MASH)
+和肝硬化的风险。</p>
+<h6 id="h10-h142">2 型糖尿病并发症的筛查</h6>
+<p>在诊断之时以及此后至少每年一次，2 型糖尿病患者需接受监测，明确有无糖尿病并发症，如肾脏、眼睛和神经损伤。典型的筛查检测包括下列项目：</p>
+<ul>
+<li>
+<p>足部检查，检查足部感觉并看看有无循环不良的症状（溃疡、脱发）</p>
+</li>
+<li>
+<p>眼部检查（由眼科医生进行）</p>
+</li>
+<li>
+<p>尿液和血液肾功能检查</p>
+</li>
+<li>
+<p>血压测量</p>
+</li>
+<li>
+<p>血液检查，以评估有无肝病</p>
+</li>
+<li>
+<p>血液检查，检测胆固醇水平</p>
+</li>
+<li>
+<p>有时做心电图或进行其他心脏检查</p>
+</li>
+</ul>
+<h5 id="h10-h143">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国糖尿病协会：糖尿病综合信息，包括适用于糖尿病患者的资料</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化系统疾病和肾脏疾病研究所：糖尿病的一般信息，包括有关最新研究和社区外展计划的信息</p>
+</li>
+</ol>
+<h4 id="h10-h144">糖尿病的急性并发症</h4>
+<p>糖尿病患者在高血糖方面的两种严重并发症是糖尿病酮症酸中毒（更常见，且不限于 1 型糖尿病患者）和高渗性高血糖状态（虽然总体上仍然罕见，但更常发生在 2
+型糖尿病患者中）。酒精性酮症酸中毒并非由糖尿病引起，但在此处讨论是因为其与糖尿病酮症酸中毒具有相似性。</p>
+<h5 id="h10-h145">糖尿病酮症酸中毒</h5>
+<p>糖尿病酮症酸中毒是糖尿病的一种急性并发症，大多发生在 1 型糖尿病的患者中。该病由高血糖不受控而引起。如果不治疗，可导致昏迷、脑损伤和死亡。</p>
+<ul>
+<li>
+<p>糖尿病酮症酸中毒的症状包括恶心、呕吐、腹痛以及呼气有特征性的水果味。</p>
+</li>
+<li>
+<p>糖尿病酮症酸中毒的诊断依据是血液检查结果显示葡萄糖、酮和酸的含量高。</p>
+</li>
+<li>
+<p>糖尿病酮症酸中毒的治疗方法是静脉补液和静脉输注胰岛素。</p>
+</li>
+<li>
+<p>如不治疗，糖尿病酮症酸中毒可进展成昏迷和死亡。</p>
+</li>
+</ul>
+<p>（另见糖尿病概述。）</p>
+<p>在糖尿病中，血液中的糖（葡萄糖）含量会升高。</p>
+<p>葡萄糖是机体的主要能量来源之一。胰岛素是胰腺分泌的一种激素，可帮助葡萄糖从血液进入细胞。一旦进入细胞，葡萄糖就转化为能量，或以脂肪或糖原的形式贮存起来备用。</p>
+<p>胰岛素不足会使大多数细胞无法利用血液中的葡萄糖。但细胞为了生存仍需要能量，因此会启用备用机制来获取能量。脂肪细胞开始分解，产生大量的叫做酮体的复合物。酮体为细胞提供能量，但同时也使血液变得更为酸性（酮症酸中毒）。</p>
+<p>糖尿病患者发生的酮症酸中毒被称为糖尿病酮症酸中毒。糖尿病酮症酸中毒主要发生在 1 型糖尿病患者中，因为他们体内几乎或完全不生成胰岛素。但是在罕见情况下，有些
+2 型糖尿病患者会发生酮症酸中毒。酗酒者也可发生酮症酸中毒，但属于另一种不同类型（酒精性酮症酸中毒），其血糖水平通常仅轻度升高。</p>
+<h6 id="h10-h146">糖尿病酮症酸中毒的病因</h6>
+<p>糖尿病酮症酸中毒有时是患者发生糖尿病的首发症状（通常见于儿童——另见儿童和青少年糖尿病(DM)）。在知道自己有糖尿病的患者中，发生糖尿病酮症酸中毒的原因主要有
+2 个：</p>
+<ul>
+<li>
+<p>患者停用胰岛素</p>
+</li>
+<li>
+<p>生病导致对身体构成应激</p>
+</li>
+</ul>
+<p>生病时通常会增加身体对能量的需求。因此，人在生病时往往需要更多的胰岛素来将额外的葡萄糖转移到细胞。如果患者在生病时不增加胰岛素的剂量，则会出现糖尿病酮症酸中毒。</p>
+<p>引发糖尿病酮症酸中毒的常见疾病包括：</p>
+<ul>
+<li>
+<p>感染（如肺炎和尿道感染）</p>
+</li>
+<li>
+<p>心脏病发作</p>
+</li>
+<li>
+<p>中风</p>
+</li>
+<li>
+<p>胰腺炎</p>
+</li>
+</ul>
+<p>罕见情况下，有些药物，特别是钠-葡萄糖共转运蛋白-2 (SGLT2) 抑制剂，甚至会导致 2 型糖尿病患者出现糖尿病酮症酸中毒。</p>
+<p>一些 2 型糖尿病患者容易发生酮症酸中毒。这类糖尿病叫做酮症倾向糖尿病，但有时被称为 Flatbush
+糖尿病。这类糖尿病是一种不常见的变异体，更容易发生在患肥胖症人群以及非裔人群中。</p>
+<h6 id="h10-h147">糖尿病酮症酸中毒的症状</h6>
+<p>糖尿病酮症酸中毒早期的症状包括极度口渴、多尿、体重减轻、恶心、呕吐、疲乏，尤其在儿童中还会有腹痛。呼吸变得深快，因为机体尝试纠正血液的酸度。呼出的气体有水果味，像洗甲水，因为酮的气味会逸入呼气中。如不治疗，糖尿病酮症酸中毒会进展成昏迷和死亡（特别是儿童）。</p>
+<h6 id="h10-h148">糖尿病酮症酸中毒的诊断</h6>
+<ul>
+<li>进行血液和尿液检查，以测定葡萄糖、酮、酸和电解质的含量</li>
+</ul>
+<p>医生通过测量血液和尿液中酮和酸的含量来诊断糖尿病酮症酸中毒。糖尿病酮症酸中毒患者的血糖水平也偏高，但未发生糖尿病酮症酸中毒的人同样可能出现高血糖水平。</p>
+<p>医生通常还会做检查，例如胸部 X 片检查和尿液分析（查看有无基础感染）以及心电图 (ECG) 检查（查看有无心脏病发作）。</p>
+<h6 id="h10-h149">糖尿病酮症酸中毒的治疗</h6>
+<ul>
+<li>
+<p>静脉输注液体和电解质</p>
+</li>
+<li>
+<p>静脉输注胰岛素</p>
+</li>
+</ul>
+<p>糖尿病酮症酸中毒是一种医学急症。需要住院治疗，通常是入住重症监护室。静脉输注大量液体，同时输注电解质（例如钠、钾、氯化物，有时也添加磷酸盐），以补充由于过量排尿而流失的体液和电解质。</p>
+<p>通常，采用静脉注射的方式给予胰岛素，以使其迅速起效，并会调整剂量。</p>
+<p>血糖、酮体和电解质水平每几个小时测量一次。医生还测量血液的酸度。同时，医生还会检测血液的酸度，如果酸中毒严重还需要进行额外的纠酸治疗。不过，用胰岛素控制血糖水平、补液，以及给予补充电解质治疗就能使机体恢复正常的酸碱平衡。一旦血糖接近正常，可静脉给予葡萄糖（一种类型的糖）与胰岛素联用，以停止酮的生成。</p>
+<h6 id="h10-h150">了解更多信息</h6>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国糖尿病协会：糖尿病综合信息，包括适用于糖尿病患者的资料</p>
+</li>
+<li>
+<p>Breakthrough TD1（以前称为青少年糖尿病研究基金会 [JDRF]）：1 型糖尿病的一般信息</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化系统疾病和肾脏疾病研究所：糖尿病的一般信息，包括有关最新研究和社区外展计划的信息</p>
+</li>
+</ol>
+<h5 id="h10-h151">高渗性高血糖状态 (HHS)</h5>
+<h5 id="h10-h152">（非酮症高渗性综合征；非酮症高渗性昏迷）</h5>
+<p>高渗性高血糖状态是一种糖尿病并发症，最常见于 2 型糖尿病患者。它意味着血糖水平非常高并出现脱水。如果不治疗，可导致昏迷、痫性发作和死亡。</p>
+<ul>
+<li>
+<p>高渗性高血糖状态的症状包括极度脱水和意识模糊。</p>
+</li>
+<li>
+<p>高渗性高血糖状态的诊断依据是血液检查结果显示血、血钠和其他物质的水平非常高。</p>
+</li>
+<li>
+<p>治疗方法是静脉输注液体和胰岛素。</p>
+</li>
+<li>
+<p>并发症包括昏迷、癫痫发作和死亡。</p>
+</li>
+</ul>
+<p>（另见糖尿病。）</p>
+<p>糖尿病有两种类型，即 1 型和 2 型。出现 1 型糖尿病时，机体几乎不生成胰岛素，胰岛素是一种由胰腺分泌的激素，可帮助糖（葡萄糖）从血液转到细胞。出现 2
+型糖尿病时，机体生成胰岛素，但细胞不能对胰岛素作出正常应答。两种类型的糖尿病均表现为血糖（葡萄糖）水平升高。</p>
+<p>如果 2 型糖尿病长时间得不到治疗，血糖水平会极度升高（甚至超过 1,000 毫克/分升 [mg/dL] 或 55.5 毫摩尔/升 [mmol/L]
+血液）。如此高的血糖水平会使患者大量排尿，最终导致重度脱水。但与 1
+型糖尿病不同，患者生成的胰岛素够用，足以防止身体产生酮和发生糖尿病酮症酸中毒。然而，由于出现脱水和高血糖，血液中钠和其他物质的水平也会升高，导致患者的血液异常浓缩（高渗性）。因此，这种疾病被称为高渗性高血糖状态。</p>
+<h6 id="h10-h153">高渗性高血糖状态的病因</h6>
+<p>出现高渗性高血糖状态有 2 个主要原因：</p>
+<ul>
+<li>
+<p>患者停止服用糖尿病治疗药物</p>
+</li>
+<li>
+<p>感染或其他疾病导致身体受到应激</p>
+</li>
+</ul>
+<p>类固醇（有时称为糖皮质激素或皮质类固醇）等某些药物也会使血糖水平升高，并引起高渗性高血糖状态。患者经常服用的高血压治疗药物（如利尿剂）会加重脱水，并引发高渗性高血糖状态。</p>
+<h6 id="h10-h154">高渗性高血糖状态的症状</h6>
+<p>高渗性高血糖状态的主要症状是精神变化。这种变化可能是轻度意识模糊和定向障碍，也可能是困倦和昏迷。有些患者会出现痫性发作和/或类似于卒中的局部暂时性麻痹。精神状态改变之前可能出现的其他症状包括尿频和极度口渴。</p>
+<h6 id="h10-h155">高渗性高血糖状态的诊断</h6>
+<ul>
+<li>进行血液检查，以测量血糖水平和总体血液浓度（渗透压)</li>
+</ul>
+<p>如果最近发生过意识模糊的患者发现血糖水平非常高，则医生会疑诊高渗性高血糖状态。医生会做额外的血液检查，如果检查结果显示血液非常浓并且血流中的酮水平或酸度低，则会确诊该病。</p>
+<h6 id="h10-h156">高渗性高血糖状态的治疗</h6>
+<ul>
+<li>
+<p>静脉输注液体和电解质</p>
+</li>
+<li>
+<p>静脉给予胰岛素</p>
+</li>
+</ul>
+<p>高渗性高血糖状态的治疗方法与糖尿病酮症酸中毒很像。患者必须住院治疗，通常是入住重症监护室。必须通过静脉补充液体和电解质。通常，采用静脉注射的方式给予胰岛素，以使其迅速起效，并会调整剂量。血糖水平必须逐渐恢复正常，以免液体突然转移到脑部。与糖尿病酮症酸中毒相比，血糖水平往往更容易控制，血液酸度问题也不严重。</p>
+<h5 id="h10-h157">酒精性酮症酸中毒</h5>
+<p>酒精性酮症酸中毒是饮酒和饥饿引起的一种并发症，会使血流中的酸过量，导致呕吐和腹痛。</p>
+<p>（另见糖尿病。）</p>
+<p>一次大量饮酒的人经常反复呕吐并停止进食。如果呕吐和饥饿持续一天或更久，肝脏正常贮存的糖（葡萄糖）会减少。葡萄糖贮存量低再加上不进食会导致血糖水平低。血糖水平低会导致胰岛素的分泌量减少。没有胰岛素，大多数细胞都无法从血液中的葡萄糖获得能量。但细胞为了生存仍需要能量，因此会转而启用备用机制来获取能量。脂肪细胞开始分解，产生大量的叫做酮体的复合物。酮体为细胞提供能量，但同时也使血液变得更为酸性（酮症酸中毒）。这种酮症酸中毒与糖尿病引起的酮症酸中毒相似，不同之处在于血糖水平偏低或正常。</p>
+<h6 id="h10-h158">酒精性酮症酸中毒的症状</h6>
+<p>酒精性酮症酸中毒的症状包括：</p>
+<ul>
+<li>
+<p>过度口渴</p>
+</li>
+<li>
+<p>恶心</p>
+</li>
+<li>
+<p>呕吐</p>
+</li>
+<li>
+<p>腹痛</p>
+</li>
+</ul>
+<p>呼吸变得深快，因为机体尝试纠正血液的酸度。酒精使用障碍患者的类似症状可能由于急性胰腺炎、甲醇（木醇）或乙二醇（防冻剂）中毒或糖尿病酮症酸中毒而引起。在诊断酒精性酮症酸中毒之前，医生必须排除上述其他病因。</p>
+<h6 id="h10-h159">酒精性酮症酸中毒的诊断</h6>
+<ul>
+<li>血液和尿液检测</li>
+</ul>
+<p>医生作出诊断的依据是患者的特征性症状及其与酗酒的关系，同时也会考虑显示血流中酮和酸含量增加，但血糖正常或偏低的实验室检查结果。</p>
+<h6 id="h10-h160">酒精性酮症酸中毒的治疗</h6>
+<ul>
+<li>
+<p>静脉给予硫胺素以及其他维生素和矿物质</p>
+</li>
+<li>
+<p>静脉输注生理盐水和葡萄糖</p>
+</li>
+</ul>
+<p>为了治疗酒精性酮症酸中毒，医生会静脉给予硫胺素（维生素
+B1），然后静脉输注生理盐水和葡萄糖溶液。可在生理盐水溶液中添加其他维生素和矿物质（例如镁，通常也添加钾）。</p>
+<h4 id="h10-h161">糖尿病的长期并发症</h4>
+<p>小知识</p>
+<p>糖尿病患者可能出现许多严重的长期并发症，这些并发症会累及全身很多部位，尤其是血管、神经、眼睛和肾脏。</p>
+<p>（另见糖尿病概述、1 型糖尿病 - 并发症和 2 型糖尿病 - 并发症。）</p>
+<p>糖尿病患者可能会出现许多严重的长期并发症，这主要归因于血液中的葡萄糖（糖）水平升高。虽然大多数并发症在糖尿病发病数年后出现，但一些并发症却可以在糖尿病发生数月内出现。大多数并发症都会逐步进展。在糖尿病患者中，严格控制血糖水平会使得并发症不那么可能发生或加重。</p>
+<p>2 型糖尿病可能在诊断前已存在一段时间，因此 2 型糖尿病的并发症在被发现时可能更严重或已进入较晚期阶段。</p>
+<h5 id="h10-h162">糖尿病并发症的病因</h5>
+<p>大多数糖尿病并发症是血管病变造成的。长时间的高血糖水平使得大小血管都变窄，从而导致身体绝大部分区域的血流减少。血管变窄使身体许多部位的血流下降，导致疾病。血管变窄有若干原因：</p>
+<ul>
+<li>
+<p>糖基化复合物沉积在小血管壁使之增厚和易于渗漏。</p>
+</li>
+<li>
+<p>血糖水平控制不佳会使血液中的脂肪物质含量增加，导致较大血管内出现动脉粥样硬化和血流减少。</p>
+</li>
+</ul>
+<h5 id="h10-h163">糖尿病并发症的类型</h5>
+<p>随着时间的推移，血管增厚和变窄会损害眼睛、肾脏（慢性肾脏病）、神经（神经病）、皮肤、心脏（心绞痛、心力衰竭）、脑（中风）和腿部（外周动脉疾病伴行走时腿部疼痛）。糖尿病患者也更容易感染。2
+型糖尿病患者还可能发生肝损伤。</p>
+<h6 id="h10-h164">糖尿病引起的眼部问题</h6>
+<p>眼部血管受损会导致视力丧失（糖尿病视网膜病变）。激光手术可以治疗眼部渗漏的血管并阻断对视网膜的持续性损害。有时可采用其他形式的手术或可注射的药物。因此，糖尿病患者应该每年进行一次眼部检查以明确损害程度。</p>
+<h6 id="h10-h165">糖尿病引起的肾损伤</h6>
+<p>肾脏会发生功能障碍，导致慢性肾病，可能需要透析或肾移植。医生通常会检查糖尿病患者尿液是否有蛋白（白蛋白）水平异常升高，这是肾脏损害的早期指标。出现肾脏并发症的首发体征时，通常会给予患者能减缓肾损害进展的药物，例如血管紧张素转化酶
+(ACE) 抑制剂或血管紧张素 II 受体阻滞剂 (ARB)、钠-葡萄糖共转运蛋白 2 (SGLT2) 抑制剂，以及胰高血糖素样肽-1 (GLP-1)
+受体激动剂。</p>
+<h6 id="h10-h166">糖尿病引起的神经损伤</h6>
+<p>神经损害可以有多种表现形式。如果是单一的神经功能障碍，一个手臂和一条腿可能突然出现无力。如果支配手、腿和足的神经受损（糖尿病性多发性神经病变），则可能出现感觉异常，手臂和腿部可能出现麻刺感或烧灼样疼痛以及无力。由于皮肤神经损害使患者不能感受压力和温度变化，所以皮肤容易反复受伤。</p>
+<h6 id="h10-h167">糖尿病引起足部问题</h6>
+<p>糖尿病引起机体许多变化。下列足部变化很常见，并且难以治疗：</p>
+<ul>
+<li>
+<p>神经病变（神经损害）影响足部感觉，因此患者感觉不到疼痛。刺激和其他形式的损伤可能无法被察觉。在感到疼痛以前，损害可能已经有穿透皮肤了。</p>
+</li>
+<li>
+<p>感觉的变化导致糖尿患者足部承重方式的变化，将身体重量集中在某区域，由此形成胼胝。胼胝（和干燥的皮肤）使皮肤皲裂的风险增加。</p>
+</li>
+<li>
+<p>糖尿病会导致足部血液循环障碍，使皮肤损伤时更易形成<strong>溃疡</strong> 并使溃疡愈合缓慢。</p>
+</li>
+</ul>
+<p>因为糖尿病还能影响机体抵抗感染的能力，因此一旦溃疡形成就很容易感染。由于存在神经病变，患者可能感觉不到感染引起的不适，直至感染严重并难以治疗时才被发现，从而导致坏疽。糖尿病患者需要截除足部或下肢的概率可达非糖尿患者的30倍之多。</p>
+<p>足溃疡</p>
+<p>此图显示足底有一处大溃疡。糖尿病患者的足部和腿部尤其容易出现溃疡。</p>
+<p>© Springer Science+Business Media</p>
+<h6 id="h10-h168">糖尿病的大血管并发症</h6>
+<p>心脏、脑部和腿部的大血管发生动脉粥样硬化可导致心脏病发作、中风和外周动脉疾病。与无糖尿病者相比，糖尿病人群发生动脉粥样硬化的年龄往往更小。</p>
+<h6 id="h10-h169">糖尿病引起的心力衰竭和心肌病</h6>
+<p>目前认为糖尿病性心肌病由许多因素引起，包括心外膜动脉粥样硬化、高血压和左心室肥大、微血管疾病、内皮和自主神经功能障碍、肥胖，以及代谢紊乱。患者会由于左心室收缩和舒张功能受损而发生心力衰竭，在一次心脏病发作（心肌梗死）之后，更有可能发生心力衰竭。</p>
+<p>2 型糖尿病合并心力衰竭的患者（无论是射血分数降低的心力衰竭还是射血分数保留的心力衰竭）应使用钠-葡萄糖共转运蛋白 2 (SGLT2)
+抑制剂进行治疗。射血分数保留的有症状心力衰竭合并肥胖的患者也可使用胰高血糖素样肽-1 (GLP-1) 受体激动剂。</p>
+<h6 id="h10-h170">糖尿病感染</h6>
+<p>糖尿病患者常发生细菌和真菌感染，典型部位是皮肤和口腔。当血糖水平高时，白细胞不能有效的抵御感染，任何感染都可能变得十分严重。糖尿病患者出现的任何感染都容易变得严重，达到消退的时间也更长。有时，感染是糖尿病的首发症状。</p>
+<p>其中一种这类感染是念珠菌病（酵母菌感染）。 <em>念珠菌</em> 是一种常寄生在口腔、消化道和阴道的酵母菌，通常是无害的。但在糖尿病患者中， <em>念珠菌</em>
+会在黏膜和皮肤潮湿部位过度生长，导致这些部位出现皮疹。</p>
+<p>糖尿病患者尤其容易发生足部和腿部溃疡和感染，因为皮肤的血液循环不良。通常，这些伤口愈合缓慢或完全不愈合。不愈合的伤口通常会感染，这可能导致坏疽（组织死亡）和骨感染（骨髓炎）。可能需要对患足或部分患腿截肢。</p>
+<h6 id="h10-h171">糖尿病引起的肝损伤</h6>
+<p>2
+型糖尿病患者也经常发生脂肪性肝病（以前称为脂肪肝），也就是脂肪沉积物异常积聚在肝内。脂肪性肝病有时可进展为更严重的肝病，包括肝硬化。如果测量肝脏功能的血液检查或肝脏成像结果异常，医生会诊断肝脏问题，并通过肝活检来确认诊断。减肥、保持血糖水平良好受控并治疗高胆固醇会有所帮助。</p>
+<p>糖尿病并发症</p>
+<p>糖尿病并发症</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>糖尿病并发症受累组织或器官</th>
+<th>后果</th>
+<th>并发症</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>血管</td>
+<td>脂肪物质（动脉粥样硬化斑块）会堆积并阻塞心脏、脑部、腿部和阴茎的大动脉或中等大小的动脉。小血管壁被破坏而不能正常向组织转运氧并可能形成渗漏</td>
+<td></td>
+</tr>
+<tr>
+<td>循环不良导致伤口愈合缓慢，并引起心脏病发作、卒中、手脚坏疽、勃起功能障碍和感染。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>眼睛</td>
+<td>视网膜的小血管受损，导致形成脆弱且易出血的新血管。</td>
+<td>视力下降，并最终导致失明。</td>
+</tr>
+<tr>
+<td>肾脏</td>
+<td>肾脏的小血管增厚。蛋白渗漏进入尿液。血液滤过异常。</td>
+<td>肾脏发生功能障碍，最终导致慢性肾病。</td>
+</tr>
+<tr>
+<td>肝脏</td>
+<td>脂肪异常沉积，在肝脏内聚集。</td>
+<td>肝纤维化（瘢痕）可能累积并导致肝硬化，肝硬化是一种损害肝功能的慢性疾病</td>
+</tr>
+<tr>
+<td>周围神经</td>
+<td>神经由于糖代谢异常和血液供应不足，导致神经受损。</td>
+<td>下肢突然或逐渐无力。手脚感觉减退、发麻和疼痛。</td>
+</tr>
+<tr>
+<td>自主神经系统</td>
+<td>控制血压、消化等体内过程的神经受损。</td>
+<td>血压波动，患者站立时血压可能下降。吞咽困难。消化功能异常、发作性腹泻。出现勃起功能障碍。</td>
+</tr>
+<tr>
+<td>皮肤</td>
+<td>皮肤血流减少和感觉减退导致皮肤反复损伤。</td>
+<td>溃疡、深部感染（糖尿病性溃疡）。损伤愈合缓慢。</td>
+</tr>
+<tr>
+<td>血</td>
+<td>白细胞功能受损。</td>
+<td>患者更容易发生感染，尤其是尿路和皮肤感染。</td>
+</tr>
+<tr>
+<td>结缔组织</td>
+<td>糖代谢异常导致组织增厚或挛缩。</td>
+<td>出现腕管综合征和杜普伊特伦挛缩。</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="h10-h172">监测和预防糖尿病并发症</h5>
+<p>在诊断之时以及此后至少每年一次，2 型糖尿病患者需接受监测，明确有无糖尿病并发症，如肾脏、眼睛和神经损伤。患者确诊 1 型糖尿病后，医生会在 5
+年后开始监测并发症。典型的筛查检测包括下列项目：</p>
+<ul>
+<li>
+<p>足部检查，检查足部感觉并看看有无循环不良的症状（溃疡、脱发）</p>
+</li>
+<li>
+<p>眼部检查（由眼科医生进行）</p>
+</li>
+<li>
+<p>尿液和血液肾功能检查</p>
+</li>
+<li>
+<p>血压测量</p>
+</li>
+<li>
+<p>血液检查，以评估有无肝病（对于 2 型糖尿病患者）</p>
+</li>
+<li>
+<p>血液检查，检测胆固醇水平</p>
+</li>
+<li>
+<p>有时做心电图或进行其他心脏检查</p>
+</li>
+</ul>
+<p>通过严格控制血糖或早期药物治疗，可以预防或延缓并发症的恶化。心血管危险因素，如高血压和高胆固醇水平，需要的话可以在每次就诊时进行测定并给予药物治疗。</p>
+<p>适当的足部护理和定期眼科检查有助于预防或延缓糖尿病并发症的发生。</p>
+<p>所有糖尿病人群都应接种推荐的疫苗，包括对抗 <em>肺炎链球菌</em> 、流感、乙型肝炎、水痘、呼吸道合胞病毒和 COVID-19 的疫苗。</p>
+<p>对于可诱发循环问题的高血压和高胆固醇水平，治疗同样有助于预防一些糖尿病并发症的发生。40-75
+岁的糖尿病患者应接受他汀类药物治疗，以降低胆固醇水平和心血管风险。40 岁以下或 75 岁以上且心脏病风险升高的患者也应服用他汀类药物。</p>
+<p>糖尿病患者的另一个常见问题是牙龈病（牙龈炎），因此定期看牙医进行洗牙和预防性护理比较重要。</p>
+<p>您知道吗……</p>
+<ul>
+<li>严格控制血糖的患者可以推迟糖尿病并发症或者使糖尿病并发症的发生降到最低限度。</li>
+</ul>
+<h6 id="h10-h173">预防低血糖</h6>
+<p>尝试使用某些常用降糖药物（例如胰岛素或磺酰脲类
+[格列本脲、格列吡嗪、格列美脲之类的药物]）严格控制血糖水平时，面临的一个挑战是可能出现血糖水平偏低（低血糖症）的情况。发现低血糖是十分重要的，因为低血糖需要紧急治疗。症状可能包括阵发饥饿感、心跳飞快、颤抖、出汗和思维不清晰。</p>
+<p>如果低血糖非常严重，必须迅速给机体补充糖，以防止永久性伤害并缓解症状。大多数情况下，可以让糖尿病患者吃糖来治疗。虽然葡萄糖相对食物中的其他糖（主要是蔗糖）起效更快，但几乎所有的糖都是有效的。许多糖尿病患者随身携带葡萄糖片或葡萄糖凝胶包。其他可以选择的方法包括喝一杯牛奶（含有乳糖）、糖水或果汁、吃块蛋糕、一些水果或其他甜食。在较为严重的情况下，可能需要医疗保健专业人员紧急给病人静脉内注射葡萄糖。</p>
+<p>低血糖的另一种治疗方法是使用胰高血糖素。胰高血糖素可注入肌肉或以鼻用粉剂的形式吸入，在几分钟内就可以使肝脏释放大量葡萄糖。对于经常发生低血糖的患者，可以使用装有胰高血糖素预充式注射器或自动注射笔的便携小药盒，以便在不能经口摄入糖的紧急情况下使用。</p>
+<h5 id="h10-h174">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国糖尿病协会：糖尿病综合信息，包括适用于糖尿病患者的资料</p>
+</li>
+<li>
+<p>Breakthrough TD1（以前称为青少年糖尿病研究基金会 [JDRF]）：1 型糖尿病的一般信息</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化系统疾病和肾脏疾病研究所：糖尿病的一般信息，包括有关最新研究和社区外展计划的信息</p>
+</li>
+</ol>
+<h4 id="h10-h175">糖尿病的药物治疗</h4>
+<p>小知识</p>
+<p>许多糖尿病患者需要使用药物来降低血糖水平，缓解症状并预防糖尿病并发症。</p>
+<p>糖尿病有 2 种主要类型：</p>
+<ul>
+<li>
+<p>1 型，机体免疫系统会攻击胰腺中生成胰岛素的细胞，其中超过 90% 的细胞会被永久破坏</p>
+</li>
+<li>
+<p>2 型，机体对胰岛素的效果产生抵抗</p>
+</li>
+</ul>
+<p>1 型糖尿病的常规治疗需要注射胰岛素并频繁监测血糖水平，通常与饮食管理或调整相结合。</p>
+<p>2 型糖尿病的常规治疗需要改变生活方式，包括减肥、健康饮食和运动锻炼。大多数人还需使用药物来降低血糖水平，有时需要注射胰岛素。服用 2
+型糖尿病药物的患者也通常需要每天监测血糖一次到多次。</p>
+<p>医生用药治疗糖尿病时务必谨慎，因为胰岛素和一些口服药物会使血糖水平过低（低血糖）。</p>
+<h5 id="h10-h176">胰岛素替代治疗</h5>
+<p>1 型糖尿病患者需要接受胰岛素治疗，若不使用胰岛素，病情会非常严重。许多 2
+型糖尿病患者也需要胰岛素。通常，在皮下注射胰岛素。某些人还可使用吸入式胰岛素，但这种剂型不常用。目前胰岛素不能口服，但可以口服的剂型正在测试中。</p>
+<p>通常在手臂、大腿和腹部将胰岛素注射到皮下脂肪层。针头很细的注射器使注射过程几乎没有疼痛。</p>
+<p>装有胰岛素笔芯的胰岛素笔为许多患者携带胰岛素提供了方便，尤其是那些出门在外又需要一天多次注射胰岛素的患者。</p>
+<p>胰岛素泵可通过留置在皮肤内的小套管（中空塑料管，一次埋植可使用数日）持续从储液器输送胰岛素。胰岛素的给药速率可根据当天的具体时间、患者是否正在锻炼或其他参数进行调整。出于用餐或纠正高血糖水平的需要，患者可以使用额外剂量的胰岛素。胰岛素泵模拟机体正常情况下生成胰岛素的方式。对于大多数
+1 型糖尿病患者以及每天需要注射 3 次以上的 2
+型糖尿病患者，可考虑进行胰岛素泵治疗。对一些患者来说，胰岛素泵使血糖控制得更好；但对另外一些患者而言，佩戴胰岛素泵非常麻烦，而且埋设套管的部位可有疼痛。</p>
+<p>当连续葡萄糖监测仪与胰岛素泵搭配使用以计算并自动输送基础胰岛素剂量时，该系统被称为混合闭环胰岛素输注系统或人工胰腺。但是，使用该系统的患者仍需监测血糖水平，并在餐前自行注射胰岛素。</p>
+<h6 id="h10-h177">胰岛素的类型</h6>
+<p>按照起效速度和作用持续时间，胰岛素可分为 4 种基本类型：</p>
+<ul>
+<li>
+<p><strong>速效 胰岛素</strong>包括赖脯胰岛素、门冬胰岛素和谷赖胰岛素。这类胰岛素起效最快，一小时左右即可达到最大活性，作用持续时间为 3-5 小时。速效胰岛素在用餐开始时或用餐前 15 分钟内注射。</p>
+</li>
+<li>
+<p><strong>短效 胰岛素</strong>（例如常规胰岛素）起效稍慢，但作用持续时间比速效胰岛素更长。常规胰岛素在 2～4 小时内作用达到最大活性，作用持续时间为 6～8 小时。这种胰岛素在餐前 30 分钟注射。</p>
+</li>
+<li>
+<p><strong>中效 胰岛素</strong>（例如低精蛋白锌胰岛素 [有时也称为中性鱼精蛋白锌胰岛素 (NPH)] 或 U-500 胰岛素）在 0.5 至 2 小时内开始起效，在 4 至 12 小时达到最大活性，作用持续时间为 13 至 26 小时（取决于具体使用的中效胰岛素）。这种胰岛素可在早上使用以使药效覆盖一天中的上半段时间，或在晚上使用以使药效覆盖整个晚上。</p>
+</li>
+<li>
+<p><strong>长效 胰岛素</strong>（例如甘精胰岛素、地特胰岛素、U-300 甘精胰岛素或德谷胰岛素）在最初几小时内几乎没有效果，但作用持续时间可达到 20 至 40 小时（取决于具体使用其中哪类胰岛素）。依柯胰岛素是一种长效胰岛素，作用可持续一周或更长时间。</p>
+</li>
+</ul>
+<p>速效胰岛素和短效胰岛素常用于每日注射数次并需在餐前额外注射胰岛素的患者。</p>
+<p>市面上的某些胰岛素混合物已预先混合。另外，需要高剂量胰岛素的人可使用浓缩胰岛素。</p>
+<p>在患者无法或不愿注射胰岛素的某些情况下，可使用<strong>吸入式</strong>
+胰岛素。吸入式胰岛素以吸入器（类似于哮喘吸入器）的形式提供，患者将胰岛素吸入肺部以便机体吸收。吸入式胰岛素的起效方式与速效胰岛素相似，需要每天给药多次。患者还需要注射长效胰岛素。患者使用吸入式胰岛素时，医生会每
+6-12 个月检查一次肺功能。</p>
+<p>胰岛素制剂能在室温下保持稳定长达一个月，因此在工作或旅行中能随身携带。然而，胰岛素不应暴露在极端温度下，如果需要储存一个月以上，则应冷藏。</p>
+<h6 id="h10-h178">胰岛素类型和剂量的选择</h6>
+<p>胰岛素的选择比较复杂。医生在决定哪种胰岛素最好以及需要使用多大剂量胰岛素时，会考虑以下因素：</p>
+<ul>
+<li>
+<p>机体对所生成胰岛素的反应情况</p>
+</li>
+<li>
+<p>餐后血糖水平会上升多少</p>
+</li>
+<li>
+<p>是否可以使用其他降糖药物代替胰岛素</p>
+</li>
+<li>
+<p>患者是否愿意和能够监测血糖水平并据此调整胰岛素的用量</p>
+</li>
+<li>
+<p>患者愿意多久注射一次胰岛素</p>
+</li>
+<li>
+<p>患者每天的活动差异有多大</p>
+</li>
+<li>
+<p>患者出现低血糖（血糖水平低）症状的可能性有多大</p>
+</li>
+</ul>
+<p><strong>1 型糖尿病</strong> 患者通常使用胰岛素泵或可注射给药的“基础-餐时”胰岛素方案。在基础-
+餐时胰岛素方案中，患者根据血糖水平以及预期餐前和睡前碳水化合物摄入量使用单剂长效（基础)胰岛素和多剂较短效胰岛素。胰岛素泵通过输送恒定数量的基础胰岛素并允许用户对餐时推注胰岛素进行设定，可达到相同的目的。混合闭环系统根据血糖水平自动调节胰岛素剂量，但用户仍需基于碳水化合物摄入量来设定餐时胰岛素。</p>
+<p>一种更简单的方法是在一次晨间给药时联合使用 2
+种胰岛素：一种速效胰岛素和一种中效胰岛素。在晚餐或睡觉前注射第二种胰岛素或同时注射这两种胰岛素。这种方法的可调节性和精确性不如基础-餐时胰岛素方案。</p>
+<p>如果 <strong>2 型糖尿病</strong>
+患者持续出现非故意的体重减轻、有高血糖症状，或在已使用其他药物进行治疗的情况下血糖水平仍然非常高，则通常会使用胰岛素。胰岛素往往会与其他药物联合使用。与 1
+型糖尿病一样，使用胰岛素的 2 型糖尿病患者可以采用基础-餐时胰岛素方案、胰岛素泵或每日两次预混胰岛素注射方案。</p>
+<p>对于所有使用胰岛素的患者，可能需要根据饮食、活动水平、体重减轻或增加、压力和疾病方面的变化进行剂量调节。</p>
+<h6 id="h10-h179">低血糖</h6>
+<p>胰岛素治疗的最常见并发症是血糖水平低（低血糖）。低血糖更常见于尝试严格控制血糖水平的患者。</p>
+<p>轻度或中度低血糖的症状包括头痛、出汗、心悸、头重脚轻、视力模糊、躁动和意识模糊。更严重的低血糖症状包括癫痫发作和意识丧失。在老年人中，低血糖可能引起卒中样症状。</p>
+<p>频繁发生低血糖的人可能意识不到低血糖发作，因为他们不再有症状（无症状性低血糖）。</p>
+<p>医生会告诉患者如何识别低血糖的症状，以及如何治疗这些症状。通常，患者可以吃甜食（如糖果或果汁）以让血糖水平快速升高。患者也可随身携带葡萄糖片，以备发生低血糖时服用。低血糖患者可能会意识模糊，意识不到自己发生了低血糖，因此家庭成员或者亲信务必熟悉低血糖的症状。</p>
+<h6 id="h10-h180">胰岛素抗体</h6>
+<p>在非常罕见的情况下，机体会对注射的胰岛素产生抗体，因为注射的胰岛素与机体生成的胰岛素不完全一样。这些抗体可能会干扰胰岛素的活性，从而需要注射非常大的剂量。</p>
+<h6 id="h10-h181">胰岛素过敏反应</h6>
+<p>胰岛素注射可能损伤皮肤和皮下组织。过敏反应虽然很少见，但有时会产生疼痛和灼烧感，伴有注射部位周围发红、发痒伴肿胀，可持续数小时。在非常罕见的情况下，患者可能在注射胰岛素后出现过敏性反应。</p>
+<h6 id="h10-h182">胰岛素引起的皮肤反应</h6>
+<p>胰岛素注射可能导致脂肪沉积，使皮肤看起来高低不平，或者破坏脂肪，导致皮肤凹陷。虽然这种皮肤反应不是过敏反应，但会导致所注射胰岛素的吸收减少。因此务必轮流使用注射部位，例如一天在大腿上注射，第二天在腹部注射，第三天在手臂注射，即可避免这些问题。</p>
+<h5 id="h10-h183">口服降糖药物</h5>
+<p>口服降糖药物（用来使偏高的血糖下降的药物）通常能够充分降低 2 型糖尿病患者的血糖水平。然而，这类药物对 1
+型糖尿病无效。虽然口服降糖药物有若干类型，但其作用方式主要有 4 种：</p>
+<ul>
+<li>
+<p>可刺激胰腺分泌更多胰岛素的药物（“胰岛素促泌剂”）</p>
+</li>
+<li>
+<p>增强身体对胰岛素应答的药物（“胰岛素增敏剂”)</p>
+</li>
+<li>
+<p>延缓肠道吸收葡萄糖的药物</p>
+</li>
+<li>
+<p>增加在尿糖排泄的药物</p>
+</li>
+</ul>
+<p><strong>胰岛素 促泌剂</strong>包括磺脲类药物（例如格列本脲、格列吡嗪和格列美脲）和氯茴苯酸类（例如瑞格列奈和那格列奈）。</p>
+<p><strong>胰岛素 增敏剂</strong>包括双胍类（例如二甲双胍）和噻唑烷二酮类（例如吡格列酮）。</p>
+<p><strong>延缓肠吸收葡萄糖的药物</strong> 包括 α-葡萄糖苷酶抑制剂（例如阿卡波糖和米格列醇）。</p>
+<p><strong>增加尿糖排泄的药物</strong> 包括钠-葡萄糖共转运蛋白-2 (SGLT2) 抑制剂（例如卡格列净、达格列净和恩格列净）。</p>
+<p><strong>二肽基肽酶-4 (DPP 4) 抑制剂</strong>
+（例如西他列汀、沙格列汀、利格列汀和阿格列汀）既可刺激胰腺分泌更多的胰岛素，也能延缓肠吸收葡萄糖。这些药物通过增加胰高血糖素样肽-1 (GLP-1) 起效。</p>
+<p>对于通过饮食控制和运动不能有效降低血糖水平的 2
+型糖尿病患者，通常给予降糖药物。诊断时可开始服用一种药物或多种药物，这取决于血糖水平和对减肥药的需求。一种常见的一线药物是二甲双胍，但如果一种药物不足，可使用多种口服药物、口服药物加胰岛素、注射用胰高血糖素样肽-1
+(GLP-1) 药物或含有 GLP-1 和葡萄糖依赖性促胰岛素多肽 (GIP) 的联合药物。糖尿病的治疗通常需要随时间的推移调整药物和增加药物。</p>
+<p>某些口服降糖药物的常见副作用</p>
+<p>某些口服降糖药物的常见副作用</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>某些口服降糖药物的常见副作用药物</th>
+<th>一些副作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>双胍类药物</td>
+<td>所有双胍类药物都会导致：</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>腹泻</li>
+<li>体液酸性增加（少见）</li>
+<li>肝功能衰竭（少见）</li>
+</ul>
+<p>二甲双胍| —
+缓释型二甲双胍| —
+磺脲类| 所有磺脲类都会导致：</p>
+<ul>
+<li>体重增加</li>
+<li>低血糖</li>
+</ul>
+<p>Acetohexamide| 腹泻恶心体液潴留（水肿）
+氯丙酰胺| 低血钠
+格列美脲| 头晕头痛
+格列吡嗪| 腹泻恶心低血细胞计数（贫血）
+格列吡嗪缓释片| 腹泻恶心
+格列本脲| 消化不良
+微粉化格列本脲| 消化不良
+妥拉磺脲| 恶心呕吐
+甲苯磺丁脲| 头痛低血细胞计数
+格列奈类药物| 所有氯茴苯酸类都会导致：</p>
+<ul>
+<li>低血糖</li>
+</ul>
+<p>那格列奈| 体重稍微增加
+Repaglinide| —
+噻唑烷二酮类药物| 所有噻唑烷二酮类都会导致：</p>
+<ul>
+<li>体重增加</li>
+<li>体液潴留（水肿）</li>
+<li>骨折风险增加</li>
+</ul>
+<p>吡格列酮| 发生膀胱癌的风险可能增加
+罗格列酮| 心脏病发作可能增加
+α-葡萄糖苷酶抑制剂| 所有α-葡萄糖苷酶抑制剂都会导致：</p>
+<ul>
+<li>腹泻</li>
+<li>腹痛</li>
+<li>胃气胀</li>
+<li>气体相关症候群</li>
+</ul>
+<p>阿卡波糖| —
+米格列醇| —
+二肽基肽酶-4 抑制剂| 所有的二肽基肽酶-4 抑制剂都会导致：</p>
+<ul>
+<li>头痛</li>
+<li>上呼吸道感染</li>
+<li>增加胰腺发炎（胰腺炎）的风险</li>
+</ul>
+<p>阿格列汀| 关节疼痛
+利拉利汀| 腹泻
+沙格列汀| 关节疼痛
+西格列汀| 腹泻 关节疼痛
+钠-葡萄糖共转运蛋白-2 (SGLT2) 抑制剂| 所有钠-葡萄糖共转运蛋白-2 (SGLT2) 抑制剂可能：</p>
+<ul>
+<li>增加排尿</li>
+<li>引起头晕</li>
+<li>增加发生生殖器真菌感染和尿道感染的风险</li>
+</ul>
+<p>SGLT2 抑制剂可能会：</p>
+<ul>
+<li>增加骨折风险</li>
+<li>增加发生糖尿病酮症酸中毒的风险</li>
+<li>使胆固醇水平升高</li>
+<li>增加生殖器周围部位发生危及生命的感染（福尼尔坏疽）的风险</li>
+</ul>
+<p>贝格列净| —
+卡格列净| 截肢（罕见）风险增加
+达格列净| —
+恩格列净| —
+Ertugliflozin| —</p>
+<h5 id="h10-h184">注射用降糖药物</h5>
+<p>胰岛素是最常用的注射用降糖药物。其使用已在上文讨论过。</p>
+<p>注射用降糖药物还有其他 3 类：</p>
+<ul>
+<li>
+<p>胰高血糖素样肽 1 (GLP-1) 药物</p>
+</li>
+<li>
+<p>含有 GLP-1 和葡萄糖依赖性促胰岛素多肽 (GIP) 的联合用药</p>
+</li>
+<li>
+<p>胰淀素样药物</p>
+</li>
+</ul>
+<p>注射用降糖药物与其他降糖药物一起给药。</p>
+<p><strong>胰高血糖素 样肽药物</strong>（GLP-1
+药物）主要通过促使胰腺增加胰岛素分泌而起效。这些药物还可减缓食物从胃中排出（从而减缓血糖升高速度），并能减少食欲和促进减肥。GLP-1
+药物通过注射给药。最常见的副作用是恶心和呕吐。这些药物可能会增加发生胰腺炎（胰腺发炎疼痛）的风险，但尚无明确证据。它们不得用于有甲状腺髓样癌个人病史或家族史的患者，因为动物研究显示会增加发生某些类型的甲状腺肿瘤的风险。截至目前，大型临床试验的数据表明，这些类型的癌症在人类中的发病率并没有增加。</p>
+<p>Dr. Braunstein Talks About GLP...</p>
+<p>视频</p>
+<p>替尔泊肽是一种作用于 GLP-1 受体（如 GLP-1 药物）和葡萄糖依赖性促胰岛素多肽 (GIP)
+受体的药物，后者也影响胰岛素分泌，并可导致体重减轻。该药物也可用于 2 型糖尿病和肥胖症患者。它还可以与吡格列酮联合使用，用于脂肪性肝病合并糖尿病的患者。</p>
+<p><strong>胰淀素样药物</strong>
+可模拟胰淀素的作用，胰淀素是一种胰腺激素，可帮助调节餐后血糖水平。普兰林肽是目前唯一可用的胰淀素样药物。它可抑制胰高血糖素的分泌。胰高血糖素会使血糖升高，因此普兰林肽有助于降血糖。该药物也可减缓食物从胃中排出，有助于让患者感觉饱腹。在
+1 型或 2 型糖尿病患者中，这种药物以注射方式给药，并与随餐胰岛素联用。</p>
+<p>注射用降糖药物的常见副作用*</p>
+<p>注射用降糖药物的常见副作用*</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>注射用降糖药物的常见副作用*药物</th>
+<th>一些潜在副作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>胰高血糖素样肽药物</td>
+<td>所有的胰高血糖素样肽药物都会导致：</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>恶心</li>
+<li>呕吐</li>
+<li>腹泻或便秘</li>
+</ul>
+<p>它们还会增加发生胰腺炎症（胰腺炎）和某些类型的甲状腺癌的风险
+阿必鲁泰| —
+度拉鲁肽| —
+Exenatide | 肾损害（罕见）
+艾塞那肽缓释剂| 注射部位结节
+利拉鲁肽| —
+利西拉肽| —
+司美格鲁肽†| 可能加重糖尿病引起的眼部损伤（糖尿病视网膜病变）
+双重葡萄糖依赖性促胰岛素多肽 (GIP) 和 GLP-1 受体激动剂|
+替尔泊肽| 腹泻恶心或食欲下降
+胰淀素样药物
+Pramlintide| 恶心低血糖
+*胰岛素是最常用的注射用降糖药物。
+† 司美格鲁肽也可用作口服片剂。</p>
+<p>*胰岛素是最常用的注射用降糖药物。
+† 司美格鲁肽也可用作口服片剂。</p>
+<h5 id="h10-h185">缓解疾病的药物</h5>
+<p><strong>单克隆抗体</strong> teplizumab 可以延缓一些 1 型糖尿病患者的症状发作。患者每天输注一次 teplizumab，持续 14
+天，药物可延迟症状出现约 2 年。</p>
+<h5 id="h10-h186">给予糖尿病患者其他药物</h5>
+<p>糖尿病患者有发生并发症（如心脏病发作和卒中）的风险，因此患者务必服药预防或治疗这些并发症。除非由于某种原因患者不能服用其中一种药物（例如对该药物过敏），否则给予他们以下药物：</p>
+<ul>
+<li>
+<p>血管紧张素转化酶 (ACE) 抑制剂或血管紧张素 II 受体阻滞剂 (ARB)：适用于有高血压或慢性肾病的糖尿病患者</p>
+</li>
+<li>
+<p>阿司匹林：适用于有心血管疾病风险因素的糖尿病患者</p>
+</li>
+<li>
+<p>他汀类药物：适用于 40-75 岁的糖尿病患者，可降低心血管疾病风险</p>
+</li>
+</ul>
+<h5 id="h10-h187">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国糖尿病协会：糖尿病综合信息，包括适用于糖尿病患者的资料</p>
+</li>
+<li>
+<p>Breakthrough TD1（以前称为青少年糖尿病研究基金会 [JDRF]）：1 型糖尿病的一般信息</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化系统疾病和肾脏疾病研究所：糖尿病的一般信息，包括有关最新研究和社区外展计划的信息</p>
+</li>
+</ol>
+<h4 id="h10-h188">低血糖</h4>
+<h5 id="h10-h189">（低血糖）</h5>
+<p>小知识</p>
+<p>低血糖是指血液中的糖（葡萄糖）水平异常偏低。</p>
+<ul>
+<li>
+<p>低血糖大多是使用控制糖尿病的药物引起的。引起低血糖的不常见原因包括使用其他药物、危重疾病或器官衰竭、对碳水化合物有反应（易感人群）、胰腺中有产生胰岛素的肿瘤以及某些类型的减肥（减重）手术。</p>
+</li>
+<li>
+<p>血糖下降会引起症状，例如饥饿感、出汗、颤抖、疲劳、无力、思维混乱。</p>
+</li>
+<li>
+<p>重度低血糖会引起意识模糊、痫性发作和昏迷等症状。</p>
+</li>
+<li>
+<p>如果患者出现这些症状并且检测发现血糖水平偏低，则可作出诊断。</p>
+</li>
+<li>
+<p>摄入或接受任何形式的糖均可纠正低血糖症的症状。</p>
+</li>
+<li>
+<p>可能需要减少导致低血糖症的药物剂量，或者寻找引起低血糖症的其他原因。</p>
+</li>
+</ul>
+<p>（另见糖尿病概述。）</p>
+<p>正常情况下，机体会将血糖水平保持在约 70-110 毫克/分升 (mg/dL) 或 3.9-6.1 毫摩尔/升 (mmol/L)
+的范围内。在低血糖时，葡萄糖水平变得过低。虽然糖尿病（一种涉及血糖水平的疾病）以血液中的葡萄糖水平偏高（高血糖）为典型特征，但由于胰岛素或其他降血糖药物治疗的副作用，许多糖尿病患者会周期性地出现低血糖。低血糖在没有糖尿病的人群中很少见。</p>
+<p>血糖水平极低可能会干扰某些器官系统的功能。脑部对血糖水平低尤其敏感，因为糖是脑的主要能量来源。为了防止血糖水平大幅跌落至低于惯常范围，脑部会通过刺激下列器官作出应答：</p>
+<ul>
+<li>
+<p>刺激肾上腺分泌肾上腺素</p>
+</li>
+<li>
+<p>刺激肾上腺分泌皮质醇</p>
+</li>
+<li>
+<p>刺激胰腺分泌胰高血糖素</p>
+</li>
+<li>
+<p>刺激垂体分泌生长激素</p>
+</li>
+</ul>
+<p>所有这些激素都会促使肝脏释放葡萄糖进入血液，但有时这些激素引起的血糖水平上升不足以消除低血糖。如果血糖水平仍然过低，脑部就无法获得充足能量，从而导致意识模糊、癫痫发作或意识丧失。</p>
+<h5 id="h10-h190">低血糖的病因</h5>
+<h6 id="h10-h191">用药引起低血糖</h6>
+<p>大多数低血糖病例发生在糖尿病患者中，并且原因是患者使用胰岛素或其他糖尿病药物（尤其是磺脲类药物，例如格列本脲、格列吡嗪和格列美脲，参见糖尿病的药物治疗：口服糖尿病药物）来降低血糖水平。在患者极力尝试将血糖水平保持尽可能靠近正常水平，或使用胰岛素的患者未频繁检查血糖水平时，低血糖更为常见。减少食物摄入或发生慢性肾病的糖尿病患者更容易发生低血糖。老年人比年轻人更容易发生由磺脲类糖尿病药物导致的低血糖。</p>
+<p>如果使用药物治疗糖尿病后，患者进食比平时少或体力活动比平时多，药物可能会过度地降低血糖水平。患 1 型糖尿病或长期患有 2 型糖尿病（至少 10
+年）的患者在这些情况下特别容易发生低血糖，因为他们可能无法产生足够的胰高血糖素或肾上腺素来抵消低血糖。</p>
+<p>在糖尿病药物以外的其他某些药物中，最值得注意的是喷他脒（用于治疗一种最常见于晚期 HIV 的肺炎）和奎宁（用于治疗肌肉痉挛），偶尔会引起低血糖。</p>
+<p>一种罕见的与药物相关的低血糖症有时会发生在偷偷使用胰岛素或其他降糖药物的人身上，其用药治疗糖尿病属于某种精神障碍，例如假装急病求医癖
+[之前称为孟乔森综合征]）。</p>
+<h6 id="h10-h192">空腹状态下发生低血糖</h6>
+<p>原本健康的人即使长时间禁食（甚至长达数天）和长时间剧烈运动（即使在禁食一段时间后）也很少出现低血糖。</p>
+<p>然而，有一些种疾病或病症使人体在停止进食一段时间后不能维持适当的血糖水平（空腹低血糖）。对于酗酒而不进食的人，酒精可能妨碍肝脏形成葡萄糖。对于患有病毒性肝炎、肝硬化或癌症等晚期肝病的患者，肝脏可能无法贮存和生成足够的葡萄糖。如婴幼儿控制葡萄糖利用的酶系统存在异常（如糖原贮积病），也可能出现空腹低血糖。</p>
+<p>空腹低血糖的一个罕见原因是胰岛素瘤（胰腺中一种产胰岛素的肿瘤）。使垂体和肾上腺减少激素生成的疾病（最值得注意的是艾迪生病）会引起低血糖。慢性肾病、心力衰竭、癌症、脓毒症等其他疾病也会引起低血糖，尤其是在危重人群中。</p>
+<h6 id="h10-h193">进食后发生低血糖</h6>
+<p>人在摄入含大量碳水化合物的餐食后，如果身体产生的胰岛素超过需要量，则可发生低血糖（反应性低血糖或餐后低血糖）。然而，这类反应比较罕见。在某些情况下，血糖水平正常的人会出现类似于低血糖的症状。</p>
+<p>某些类型的减肥手术（如胃旁路手术）后，糖的吸收速度非常快，这会刺激胰岛素过量分泌，从而可能导致低血糖。</p>
+<p>某些糖（果糖和半乳糖）和氨基酸（亮氨酸）的罕见代谢问题也可能引起低血糖，如果存在这类问题的人吃了含有这些物质的食物，也会出现低血糖。</p>
+<h5 id="h10-h194">低血糖的症状</h5>
+<ul>
+<li>
+<p>轻度低血糖：出汗、神经紧张、发抖、晕厥、心悸和饥饿</p>
+</li>
+<li>
+<p>重度低血糖：头晕、疲劳、虚弱、头痛、注意力不集中、意识模糊、言语不清、视力模糊、癫痫发作和昏迷</p>
+</li>
+</ul>
+<p>在血糖水平下降到低于 60 mg/dL (3.3 mmol/L)
+之前，很少发生低血糖症状。有些人在血糖水平仍略高于上述值时，便会出现低血糖症状，该情况在血糖水平迅速下降时尤其明显，而有些人则在血糖水平远低于上述值时，才出现症状。</p>
+<p>身体首先通过释放胰高血糖素来对血糖水平的下降作出应答，胰高血糖素是刺激体内贮存的葡萄糖释放的主要激素。它也可以释放其他激素，包括来自肾上腺的肾上腺素以及皮质醇和生长激素。肾上腺素还可刺激身体释放体内贮存的葡萄糖，但也会引起类似于焦虑发作的症状：出汗、神经紧张、颤抖、晕厥、心悸和饥饿感。</p>
+<p>较严重的低血糖可降低大脑的葡萄糖供应，导致头晕、疲乏、无力、头痛、注意力不集中、思维混乱、出现可被误诊为醉酒的不当行为、言语不清、视力模糊、抽搐和昏迷。严重而持久的低血糖可能会永久性损害大脑。</p>
+<p>症状可能慢慢地开始或突然地开始，在数分钟内从轻微的不适发展到严重的意识模糊或恐慌。有时，患有多年糖尿病的患者（特别是经常发生低血糖的患者）不再能够感觉到低血糖的早期症状，并可能在没有任何其他征兆的情况下晕厥，甚至昏迷。这被称为未察觉低血糖。</p>
+<p>有胰岛素瘤的患者在整夜禁食后，很可能在次日清晨出现症状，尤其是若在早餐前锻炼则会将血液中储存的葡萄糖进一步耗尽。起初，肿瘤患者通常只是偶尔出现低血糖，但在数个月或数年后，发作可能会变得更加频繁和严重。</p>
+<h5 id="h10-h195">低血糖的诊断</h5>
+<ul>
+<li>
+<p>血液检查，以测量血糖水平，有时在空腹时</p>
+</li>
+<li>
+<p>有时进行血液检查，以确定引起低血糖的原因</p>
+</li>
+</ul>
+<p>当已知患糖尿病的患者描述症状时，医生应该怀疑出现低血糖。在患者出现症状时，通过测量血中葡萄糖水平下降而确诊。</p>
+<p>对于没有糖尿病的原本健康的人，医生通常能根据症状、病史、体检和简单的测试来识别低血糖。对于没有糖尿病但出现低血糖症状的人，应由医学专业人士进行评估，以确定引起低血糖的根本原因。</p>
+<p>医生首先测量血糖水平。当非糖尿病患者出现低血糖的典型症状且被检测出低血糖水平时，则可确诊，特别是如果这种低血糖和症状的伴随关系出现超过一次时。如果摄入糖的几分钟内，症状随着血糖升高而缓解，也支持该诊断。</p>
+<p>当非糖尿病患者的症状和血糖之间的关系仍不明确时，可能需要其他的测试。通常，下一步是在医院或其他受到密切监护的环境中测量禁食后的血糖水平。可能还需要更多的测试。</p>
+<p>如果认为低血糖的病因是使用诸如喷他脒或奎宁等药物，则停用该药物并测量血糖水平，以确定血糖是否升高。如果原因仍不清楚，可能需要其他实验室检查。</p>
+<p>如果怀疑胰岛素瘤，可能需要在空腹期间（有时长达 72 小时）测量血液胰岛素水平。如果胰岛素水平偏高，测量提示肿瘤，医生会在治疗前尽力找到肿瘤。</p>
+<p>您知道吗？</p>
+<ul>
+<li>有时，一个实验室错误（例如血液样本储存太久）会导致血糖水平人为偏低，称为假性低血糖。</li>
+</ul>
+<h5 id="h10-h196">低血糖的治疗</h5>
+<ul>
+<li>
+<p>以口服或静脉注射的方式补充糖，使血糖水平升高</p>
+</li>
+<li>
+<p>改变用药剂量</p>
+</li>
+<li>
+<p>每天少食多餐</p>
+</li>
+<li>
+<p>有时手术切除肿瘤</p>
+</li>
+</ul>
+<p>容易发生低血糖的人应携带或佩戴医疗识别卡，以将其病情告知医疗保健专业人员。</p>
+<h6 id="h10-h197">低血糖的紧急治疗</h6>
+<p>低血糖症状可通过摄入任何种类的糖（如糖果、葡萄糖片剂、或甜饮料，例如一杯果汁）在数分钟内缓解。反复发生低血糖的人（尤其是糖尿病患者）往往喜欢随身携带葡萄糖片剂，因为片剂迅速起效并提供稳定的糖量。摄入糖后再进食一种能提供更持久碳水化合物的食物（如面包或薄脆饼干）可能对这些患者有益。当低血糖很严重或持续时间很长且患者无法口服糖时，医生应立刻进行静脉内注射葡萄糖，以防止脑损伤。</p>
+<p>已知存在严重低血糖发作风险的人可随身携带胰高血糖素以备急用。给予胰高血糖素可刺激肝脏释放大量葡萄糖。可注射给药或采用鼻用吸入器给药，并且通常在 5 至 15
+分钟内即可让血糖恢复到适当水平。胰高血糖素药盒易于使用，家庭成员或亲信应学会如何给予胰高血糖素。</p>
+<h6 id="h10-h198">针对低血糖的病因治疗</h6>
+<p>如果一种药物导致低血糖，应调整剂量或更换药物。</p>
+<p>有些人可能在餐后数小时出现轻度低血糖（55 至 70 mg/dL [2.8 至 3.9
+mmol/L]）,尤其是摄入碳水化合物含量高的餐食之后。这可以通过减少餐食中的碳水化合物和少食多餐的方式进行管理。
+有时，提倡限制碳水化合物（特别是单糖）的摄入量，以防止餐后发生低血糖（称为反应性低血糖或餐后低血糖）。阿卡波糖等
+α-葡萄糖苷酶抑制剂可减缓碳水化合物的吸收，目前也已成功用于反应性低血糖和减肥手术后出现低血糖的患者。</p>
+<p>胰岛素瘤应手术切除。然而，由于这些肿瘤很小且难以定位，应由专科医生进行手术。手术前，可能使用药物（例如奥曲肽或二氮嗪）来控制患者的症状。有时肿瘤不止一个，如果外科医生没有找到所有肿瘤，可能需要第二次手术。</p>
+<h3 id="h10-h199">肥胖和代谢综合征</h3>
+<h4 id="h10-h200">肥胖</h4>
+<p>小知识</p>
+<p>肥胖症是一种以超重为特征的慢性、反复发作的复杂疾病。</p>
+<ul>
+<li>
+<p>肥胖症受多种因素的影响，包括遗传、激素、行为和环境。</p>
+</li>
+<li>
+<p>肥胖症会增加糖尿病、高血压、心脏病、某些癌症等许多疾病的发病风险，并可导致早逝。</p>
+</li>
+<li>
+<p>增加活动量和减少热量摄入是治疗肥胖症患者的重要部分。</p>
+</li>
+<li>
+<p>药物和减重（减肥）手术对于许多肥胖症患者长期成功治疗也很重要。</p>
+</li>
+<li>
+<p>只需减重 5%～10% 就有助于减少许多体重相关问题，如糖尿病、高血压和高胆固醇水平。</p>
+</li>
+</ul>
+<p>（也可参见青少年肥胖症。）</p>
+<p>超重和肥胖是通过体重指数（BMI）判定的。BMI 即体重（公斤）与身高（平方米）的比值：</p>
+<ul>
+<li>
+<p>超重定义为 BMI 25 至 29.9。</p>
+</li>
+<li>
+<p>肥胖症的定义是 BMI 为 30 至 39.9。</p>
+</li>
+<li>
+<p>重度肥胖症的定义是 BMI 达到 40 或更高。</p>
+</li>
+</ul>
+<p>对于亚裔和其他一些民族，正常和超重的 BMI 范围略低于上述标准范围。儿童和青少年的定义也不同。</p>
+<p>BMI不能区分肌肉（非脂肪组织）和脂肪组织。因此，仅根据 BMI，有些人即使体内脂肪比例非常低，但仍可能被诊断为肥胖症。例如，有些人（如健身者）具有较高的
+BMI，因为他们有大量的肌肉（这比脂肪重量更重），但他们却很少脂肪。这些人不被视为有肥胖症。</p>
+<p>肥胖症在全世界越来越常见。在美国，肥胖症很常见，自 20 世纪 70 年代后期以来几乎翻了两番。全国成年人肥胖率约为 40%。</p>
+<p>预防肥胖要比治疗肥胖更简单。一旦人们增加过多的体重，身体就会抵制减肥。例如，当人们节食或者减少热量的摄入时，身体就会通过增加食欲，并减少在休息时的热量消耗，来弥补减少的热量。</p>
+<h5 id="h10-h201">肥胖症的病因</h5>
+<p>肥胖由综合因素导致，包括缺乏体力活动的机会、高热量食物的供应量增加、以及存在容易导致肥胖的基因。但最终，摄入的热量长期高于人体需要量，便会导致肥胖症。多余的热量以脂肪的形式（脂肪组织）贮存在人体内。</p>
+<p>人体需要的热量是因人而异的，取决于年龄、性别、活动量和个体的代谢率。人体在休息时（基础）的代谢率（即休息时人体消耗的热量）大多数取决于人体的肌肉组织（非脂肪组织）含量和人体总重量。人的肌肉组织越发达，其基础代谢率也就越高。</p>
+<p>正常存在于肠道内的细菌（称为肠道菌群）发生变化可能会增加肥胖症风险。正常情况下，这些细菌对身体的有益作用之一是促进食物的消化。如果消化系统内细菌的数量和类型发生变化，身体处理食物的方式可能会改变。</p>
+<p>一个人的居住地会影响生活方式的选择和行为。那些获取新鲜水果蔬菜渠道有限且汽水消费率较高的社区，往往肥胖率也更高。这些社区的肥胖症发病率往往更高。能够进入安全的娱乐空间（公园和自行车道）有助于鼓励体育活动。乘坐公共交通工具，而不是开车，也会有所帮助，因为它减少了久坐，增加了行走量。</p>
+<p>肥胖原是可以干扰正常发育和代谢的化合物，例如香烟烟雾、双酚 A、空气污染、阻燃剂、邻苯二甲酸酯、多氯联苯。早年暴露于肥胖原会增加肥胖症发病风险。</p>
+<h6 id="h10-h202">缺乏运动</h6>
+<p>在技术先进的国家，缺乏体力活动很常见，导致肥胖人数增加。发达的技术使人们锻炼的机会大大减少，特别是电梯、汽车和远程控制的应用。人们大多数时间都在坐着不动用电脑、看电视或玩电子游戏。同样，人们的工作也越来越多的由体力劳动变为在办公室或桌旁办公。与体力劳动的人相比，坐着工作的人消耗较少的热量并且需要摄入的热量也较少。如果不相应地减少热量摄入，人的体重就会增加。</p>
+<h6 id="h10-h203">饮食</h6>
+<p>能量密度高的食物，即在相对较小的数量（体积）中含有大量热量的食物，会促使体重增加。大多这些食物里富含更多的加工过的碳水化合物、更多的脂肪和较少的纤维素。脂肪是富含能量的。1
+克脂肪含 9 卡路里热量，但是 1 克碳水化合物或蛋白质只含 4 卡路里热量。能量密度高的食物在技术先进的国家很常见。</p>
+<p>方便食物，如在自动贩卖机和快餐店出售的高能量快餐，在一定程度上导致了肥胖人群的增加。高热量的饮料，如苏打水、果汁、咖啡和酒，都对肥胖的产生起很大的作用。例如，一瓶
+12 盎司的苏打水或者是一瓶啤酒含 150 卡路里热量；一杯 12 盎司的咖啡（含奶制品和糖）或者是果汁冰沙可以含 500
+或者更多卡路里。高果糖玉米糖浆（许多瓶装饮料中用于增甜）经常被单独列出，作为特别容易造成肥胖的因素。然而，最近的研究表明，高果糖玉米糖浆与所含糖分的热量相似的食物比较，在导致肥胖方面没有差异。</p>
+<p>餐馆的大份量食物、大包装的食品和饮料使人们吃得过饱。此外，餐厅和包装食品的烹煮方式往往使热量更高。因此，人们可能在不知不觉中摄入更多的热量。</p>
+<h6 id="h10-h204">基因</h6>
+<p>肥胖往往发生于家庭成员中。40% 至 60% 的人的基因有助于决定体重指数
+(BMI)。但家族倾向不仅仅是与遗传基因有关，也与环境因素有关，这两种因素的影响很难区分。基因会影响身体在休息和运动过程中消耗热量的速度。基因也可以影响食欲和摄入食物的量。与基因影响脂肪的累积数量相比，基因可能对脂肪的积累部位有更大的影响，尤其是腰部周围和腹部的脂肪。</p>
+<p>大多数人的体重都是受多个基因的影响，其中每一个基因的作用都很小。只有一个基因异常时，很少导致肥胖。</p>
+<p>在极少数情况下，以下的基因突变可导致肥胖：</p>
+<ul>
+<li>
+<p>黑皮素 4 受体基因：受体是细胞表面的结构，当某些物质（例如化学信使）与其结合时，它们会抑制细胞或在细胞中产生作用。黑皮素 4 受体广泛存在与大脑之内，帮助身体调节消耗的能量。它们有助于人体调节热量的消耗。该基因的突变可能在少数儿童的肥胖症中起作用。</p>
+</li>
+<li>
+<p><em>Ob</em> 基因：这 Ob 基因控制瘦素（leptin）的产生，瘦素是一种由脂肪细胞产生的激素。瘦素可以进入大脑并作用于下丘脑的感受器（脑内可帮助调节食欲的部位）。瘦素的作用是减少食物的摄取和增加热量（或能量）的消耗。 <em>ob</em> 基因的突变可以抑制瘦素的生成，并且导致极少数的儿童严重肥胖。在这些情况下，调控瘦素可以使体重降低到正常水平。</p>
+</li>
+</ul>
+<h6 id="h10-h205">背景</h6>
+<p>某些事件会增加超重或肥胖的风险。</p>
+<p>儿童期不良事件或者童年受过言语辱骂、身体伤害或性虐待与肥胖症患病风险升高有关。美国疾病控制与预防中心的儿童期不良事件研究表明，儿童期曾在言语、身体或性方面受到虐待的情况会使肥胖症患病风险增加
+8%，重度肥胖症患病风险增加 17.3%。</p>
+<p>此外，儿童期开始的肥胖症可能持续到成年。</p>
+<h6 id="h10-h206">孕期和更年期</h6>
+<p>妊娠期体重增加是正常的。但是，对于妇女来说，妊娠期体重增加就是她们肥胖的开始，如果连生几个孩子就会使问题更为严重。大约有 15％
+的妇女每次怀孕可导致体重永久性地增加 20 斤或以上。如果几次生育的相隔时间很短，也可能加重该问题。母乳喂养可以帮助妇女恢复体重。</p>
+<p>如果孕妇有肥胖症或吸烟，体重调节可能会受到干扰，导致童年和日后的体重增加。</p>
+<p>绝经后很多妇女的体重增加。这种体重的增加主要是由于缺乏运动。激素的改变可导致脂肪重新分布并积聚在腰部。脂肪积聚在该部位可增加一些疾病（如代谢综合征）的发病风险。</p>
+<h6 id="h10-h207">衰老</h6>
+<p>随着年龄的增长，肥胖症越来越常见。随着年龄的增长，人们的组织结构比例也在发生变化，如肌肉组织的减少。这些都可以导致身体脂肪的堆积和基础代谢率的降低（因为肌肉消耗更多的热量）。</p>
+<h6 id="h10-h208">生活方式</h6>
+<p>睡眠剥夺或睡眠缺乏（一般认为每晚睡眠时间小于 7 小时）都会导致体重增加。失眠导致激素水平改变，从而使人食欲增加并喜食高热量食物。</p>
+<p>戒烟通常会导致体重增加，并可能阻碍人们戒烟。尼古丁可以降低食欲，增加代谢率。停止吸入尼古丁后，摄入的食物增加，并且代谢率降低，使消耗的热量减少。结果体重可能增加
+5%～10%。</p>
+<h6 id="h10-h209">激素</h6>
+<p>内分泌疾病很少引起肥胖。下面是最常见的可以引起肥胖的内分泌疾病：</p>
+<ul>
+<li>
+<p><strong>库欣综合征（Cushing Syndrome）</strong> 是由于身体胆固醇水平升高而引起的。库欣综合征可能是由脑垂体良性肿瘤、或肾上腺肿瘤、或其他部位（如肺部）肿瘤所导致。库欣综合征导致肥胖的典型部位是颜面部，如满月脸和水牛背。</p>
+</li>
+<li>
+<p><strong>多囊卵巢综合征</strong> 影响 5%～10% 左右的女性。受影响的妇女往往超重或患肥胖症。睾酮和其他雄激素水平升高，导致脂肪堆积在腰背部，相比于其他部位，腰背部的脂肪堆积更易引起疾病。</p>
+</li>
+</ul>
+<p>您知道吗……</p>
+<ul>
+<li>内分泌疾病很少引起肥胖。</li>
+</ul>
+<h6 id="h10-h210">进食障碍</h6>
+<p>以下 2 种饮食障碍性疾病与肥胖症有关：</p>
+<ul>
+<li>
+<p><strong>暴食症</strong> 的特征是暴饮暴食，在短时间内无节制的食用大量食物，并且经常伴有负罪感、悔恨和失控感。暴饮暴食严重的人不会去刻意“排泄”（如刻意呕吐或服用泻药或利尿剂）。</p>
+</li>
+<li>
+<p><strong>夜间进食综合征</strong> 是指白天吃少量食物，而在晚上食用大量食物或摄入大量热量，并且夜间会醒来吃食物。在极少数情况下，服用安眠药唑吡坦可引起类似的问题。</p>
+</li>
+</ul>
+<h6 id="h10-h211">药物</h6>
+<p>很多常见病使用的药物可以促使体重增加。这些药物包括用于治疗以下疾病的药物：</p>
+<ul>
+<li>
+<p>某些心理健康问题，包括抑郁症和精神病（抗抑郁药和抗精神病药物）</p>
+</li>
+<li>
+<p>癫痫发作（抗癫痫药）</p>
+</li>
+<li>
+<p>高血压（降压药，如 β-受体阻滞剂）</p>
+</li>
+<li>
+<p>类固醇（有时也称为糖皮质激素或皮质类固醇）</p>
+</li>
+</ul>
+<h5 id="h10-h212">肥胖症的症状</h5>
+<p>肥胖症最明显的症状就是人的整体外观的改变。</p>
+<h6 id="h10-h213">并发症</h6>
+<p>肥胖症增加了很多疾病的患病风险。实际上，每个器官和系统都可以被累及。这些体重相关性疾病可以导致一些症状，如呼吸急促、运动时呼吸困难、打鼾、皮肤问题（如肥胖纹）、关节和背部痛。</p>
+<p>肥胖可以增加许多疾病的患病风险，如：</p>
+<ul>
+<li>
+<p>胆固醇和其他脂肪（脂质）水平异常，称为血脂异常</p>
+</li>
+<li>
+<p>高血压</p>
+</li>
+<li>
+<p>代谢综合征，包括人体对胰岛素作用的抵抗（称为胰岛素抵抗）、血液中的胆固醇和其他脂肪水平异常、以及高血压</p>
+</li>
+<li>
+<p>冠状动脉疾病</p>
+</li>
+<li>
+<p>心力衰竭</p>
+</li>
+<li>
+<p>糖尿病或血糖水平高但尚未达到糖尿病标准</p>
+</li>
+<li>
+<p>乳腺癌、子宫癌、卵巢癌、结肠癌、前列腺癌、胰腺癌或肾癌</p>
+</li>
+<li>
+<p>胆结石或其他胆囊疾病</p>
+</li>
+<li>
+<p>胃食管反流病 (GERD)</p>
+</li>
+<li>
+<p>男性睾酮水平低、勃起功能障碍或生育能力下降</p>
+</li>
+<li>
+<p>女性月经失调、不育或流产风险增大，以及多囊卵巢综合征</p>
+</li>
+<li>
+<p>皮肤疾病</p>
+</li>
+<li>
+<p>静脉曲张</p>
+</li>
+<li>
+<p>脂肪肝和肝硬化</p>
+</li>
+<li>
+<p>血栓（深静脉血栓形成和肺栓塞）</p>
+</li>
+<li>
+<p>阻塞性睡眠呼吸暂停</p>
+</li>
+<li>
+<p>关节炎、痛风、下背痛或其他关节疾病</p>
+</li>
+<li>
+<p>抑郁、焦虑和躯体变形障碍</p>
+</li>
+</ul>
+<p>如果睡眠时颈部过多的脂肪压迫气道，可导致阻塞性睡眠呼吸暂停。一晚可出现数百次片刻的呼吸暂停。这种疾病往往未被确诊。它可能导致大声打鼾和白天过度嗜睡，并增加高血压、异常心律、代谢综合征、心脏病发作、心力衰竭以及中风的风险。</p>
+<p>肥胖会增加过早死亡的风险。肥胖越严重，早死的风险越高。这是美国最常见的可预防死亡原因之一。</p>
+<p>肥胖会导致社会、经济和心理问题。例如，肥胖症人群可能找不到满意的工作或失业，或者他们可能身体形象不佳并感到自卑。</p>
+<p>如不治疗，肥胖症会加重，增加并发症的风险和严重程度。</p>
+<p>减肥后，大多数人在 5 年内恢复治疗前体重。此外，当停用减肥药时，体重往往会恢复。</p>
+<h5 id="h10-h214">肥胖症的诊断</h5>
+<ul>
+<li>
+<p>体重指数 (BMI)</p>
+</li>
+<li>
+<p>腰围</p>
+</li>
+<li>
+<p>测定身体成分</p>
+</li>
+</ul>
+<p>通过确定体重指数 (BMI) 来诊断肥胖症。然而，体重指数存在一些局限性。体重指数未将性别和年龄考虑在内，仅根据族群略作调整。对于亚裔和其他一些民族，超重的
+BMI 范围略低。</p>
+<p>体重指数也不能区分非脂肪组织和脂肪组织。因此，医生不能确定体重指数高是由肌肉增加（如健美运动员）还是脂肪过多所致。在这类情况下，医生会测定身体成分（体内脂肪与肌肉的百分比）。</p>
+<p>需测量腰围。此项测量有助于鉴别和量化腹型肥胖（内脏型肥胖），腹型肥胖是指脂肪堆积在腰部周围和腹内。腹型肥胖比皮下脂肪分布在全身的肥胖更有害。与测量患者的体重指数相比较，测量腰围以及了解是否存在代谢综合征，更有助于医生估计某些并发症（如心脏疾病）的风险。</p>
+<p><strong>身体成分</strong> （身体脂肪和肌肉的百分比）可以使用以下方法确定：</p>
+<ul>
+<li>
+<p>测量皮褶厚度和上臂周长</p>
+</li>
+<li>
+<p>生物电阻抗，可在医生诊室进行</p>
+</li>
+<li>
+<p>水下称重法（静流称重法）</p>
+</li>
+</ul>
+<p>通常在上臂后部的三头肌上测量皮褶厚度。皮褶包括皮肤和皮下脂肪层，可通过捏起皮肤来测量。</p>
+<p>生物电阻抗分析直接估计体内总水分的百分比，并间接确定体内脂肪的百分比。它在健康人和只有少数慢性疾病（如中度肥胖或糖尿病）的人中最可靠。</p>
+<p>水下称重法是测定人体脂肪百分比的最准确方法。但该方法昂贵且耗时。因此，该方法更常用于科学研究，而不是临床诊疗。</p>
+<p>当男性脂肪水平 &gt; 25% 时，则认为其有肥胖症。对女性来说，这一水平则为 &gt; 32%。</p>
+<p>通常需要验血。测量血糖（葡萄糖），以检查是否处在糖尿病前期或有糖尿病，并测量胆固醇和其他脂肪水平，明确有无高胆固醇和其他脂肪水平异常。医生还会测量血压，明确有无高血压。这些检查可帮助医生确定患者有无代谢综合征（其总共包括三种疾病）。</p>
+<p>医生也会检查常见于肥胖症患者的其他疾病，例如阻塞性睡眠呼吸暂停、脂肪肝和抑郁症。</p>
+<h5 id="h10-h215">肥胖症的治疗</h5>
+<ul>
+<li>
+<p>饮食</p>
+</li>
+<li>
+<p>体育锻炼</p>
+</li>
+<li>
+<p>行为改变</p>
+</li>
+<li>
+<p>减肥药</p>
+</li>
+<li>
+<p>代谢和减肥手术</p>
+</li>
+</ul>
+<p>最初，肥胖的治疗涉及生活方式的改变，如改变饮食结构、增加体育锻炼和矫正行为。药物和减重（减肥）手术对于长期减肥也很重要，但经常使用不足，因为人们可能难以获得这些治疗或难以得到保险公司的报销，或者因为医生或患者的偏好。</p>
+<p>只需减重 5%～10% 就有助于降低很多体重相关健康问题（如糖尿病、高血压和高胆固醇水平）的发病风险或严重程度。</p>
+<p>减重成功需要动力和强烈的意愿。那些成功减重的人都具有一个现实性的目标，并认识到只有长期改变生活方式才能健康减肥，而不是使用一时流行的减肥食谱或减肥药。</p>
+<p>寻求医疗从业人员（如营养师或医生）的支持是有益的。家庭成员的支持也至关重要。</p>
+<p>需要定期联系的团体支持项目能增强责任感，并提高成功减重的可能性。辅导员通常每周举行会面，并辅以教学和指导材料。</p>
+<p>由于患者在治疗结束时往往会恢复体重，肥胖症需要终生管理计划，类似于针对任何其他慢性疾病的计划。</p>
+<p>您知道吗……</p>
+<ul>
+<li>体重只需减少 5％ 至 10％，即可减少与体重相关的疾病风险。</li>
+</ul>
+<h6 id="h10-h216">改变饮食习惯</h6>
+<p>健康、均衡饮食的减肥方式需要减少热量的摄入，并选择可提供优质营养的各种食品。</p>
+<p>采用高纤维饮食，同时适度减少卡路里摄入并补充瘦蛋白质，似乎是减重并保持体重的最佳方式。极低热量饮食可以更迅速地降低体重，但是这种饮食应该由医生进行监控。</p>
+<p>建议对饮食进行下列调整：</p>
+<ul>
+<li>
+<p>进食小份食物，避免或小心选择零食</p>
+</li>
+<li>
+<p>吃早餐（不吃早餐会导致一天中的其他时间摄入过多的热量）</p>
+</li>
+<li>
+<p>每天吃 5 份或更多的水果和蔬菜</p>
+</li>
+<li>
+<p>以新鲜水果、蔬菜和沙拉代替精制碳水化合物和加工食品</p>
+</li>
+<li>
+<p>食用含脂肪少的蛋白质——如鱼肉或鸡胸肉，或者食用植物蛋白，如大豆类</p>
+</li>
+<li>
+<p>从全脂转向无脂或低脂奶制品</p>
+</li>
+<li>
+<p>不饮用高热量饮料，如苏打水、果汁或酒精，以饮水代替饮用这些饮料</p>
+</li>
+<li>
+<p>限制餐厅及快餐消费</p>
+</li>
+<li>
+<p>限制饮酒</p>
+</li>
+<li>
+<p>远离有害脂肪（如饱和脂肪和反式脂肪），改为食用对身体好的脂肪（如存在于橄榄油和菜籽油中的单不饱和脂肪以及存在于深海鱼类和植物油中的多不饱和脂肪），并限制脂肪摄入量。</p>
+</li>
+</ul>
+<p>食用升糖指数低的食物和含鱼油（包括深海鱼类，如鲑鱼和金枪鱼）的食物、或来自植物的单不饱和脂肪（如橄榄油），可能会降低发生心脏疾病和糖尿病的风险。</p>
+<p>应食用能提供维生素 D 的脱脂或低脂奶制品，以预防维生素 D 缺乏。</p>
+<p>定期或偶尔进食代餐，有助于部分人减肥和保持苗条。</p>
+<h6 id="h10-h217">体育锻炼</h6>
+<p>增加体育锻炼是健康减肥和保持身材的基本方法。体育锻炼不只包括专门的练习（即有组织的体育锻炼），也包括在生活中的锻炼，如选择爬楼梯而不是乘电梯，做园艺，尽量步行而不是乘车。生活中的活动可以消耗大量的热量。节食期间不进行锻炼的人更容易恢复节食前的体重。</p>
+<p>慢跑、快步走（时速为每小时 5 至 6
+千米）、骑自行车、网球单打、滑冰和越野滑雪等有氧运动所消耗的热量高于活动强度较低的运动（参见选择适当的运动）。例如，快步走每分钟能够消耗约 4
+卡路里的热量，因此每天 1 小时的快步走就能够消耗约 240 卡路里的热量。跑步每分钟消耗约 6〜8 卡路里的热量（每小时约 360 至 480
+卡路里）。一般指南建议，人们需要每星期至少步行 150 分钟，以促进健康。为了减肥和保持苗条，人们需要每周花 300〜360
+分钟做适度的体育锻炼，或每星期做剧烈的有氧运动（如跑步或使用椭圆健身机）150
+分钟。剧烈的有氧运动还可带来其他一些健康益处，包括降低冠状动脉疾病的风险和增加耐力。</p>
+<p>为了从锻炼中获得最大收益，人们应加入力量训练（使用哑铃或其他形式的阻力训练）。强化锻炼可以增加代谢率，以致机体在休息时消耗更多的热量。</p>
+<h6 id="h10-h218">行为改变</h6>
+<p>最终，为了有效地减肥和保持不反弹，人们应该改变他们的一些行为方式。减重项目帮助人们改善他们的行为是最有效的。为了改变行为方式，人们需要一些技巧，例如：</p>
+<ul>
+<li>
+<p>解决问题</p>
+</li>
+<li>
+<p>压力管理</p>
+</li>
+<li>
+<p>自我监控</p>
+</li>
+<li>
+<p>外在诱因管理</p>
+</li>
+<li>
+<p>刺激控制</p>
+</li>
+</ul>
+<p><strong>解决问题</strong> 包括对以下情况进行预先确认和计划：容易进食不健康食物的情况（如外出吃饭或旅行），或使体育锻炼机会减少的情况（例如越野驾驶）。</p>
+<p>为了<strong>管理压力</strong> ，人们应学会辨别高压环境，制定方法去管理压力，这些方法不应包括进食，而应该包括散步、冥想、或深呼吸。</p>
+<p>为了<strong>自我监控</strong>
+，人们应记录饮食日志，包括食物中的卡路里数量，并定期称体重。人们可以记录何时何地进食、他们进食时的心情如何、以及与何人一起进食。有了这个信息，就可以观察和记录行为和进食的模式，避免导致体重增加或不健康饮食的情况。</p>
+<p><strong>外在诱因管理</strong>
+包括犒赏有助于减肥或保持苗条的行为（不用食物作为奖品）。例如，如果人们多步行或少吃某些食物，他们可以通过买新衣服或者去看场电影来犒赏自己。奖励也可以来自其他人
+- 例如，家庭成员或支持小组成员的一致好评。人们可以通过使用社交媒体相互联系和联系医疗保健专业人员获得支持。</p>
+<p>为了<strong>控制可能触发不健康饮食的因素</strong>
+，人们应该学会找出影响健康饮食和积极生活方式的因素。他们可以制定策略来克服它们。例如，人们可以避免在上班途中路过快餐店，或不在家里存放甜食。为了制定一套积极的生活方式，人们可以从事积极的爱好（如园艺）、多步行、以走楼梯代替乘坐电梯、将车停在停车场的尽头（使步行距离更长）。</p>
+<p>互联网资源、移动设备的应用程序和其他技术设备也有助于人们制定一套积极的生活方式，保持减肥效果。应用程序可以帮助人们建立减肥目标、监测其减肥情况、跟踪饮食摄入量、以及记录体育锻炼。</p>
+<h6 id="h10-h219">药物</h6>
+<p>对于有肥胖症或超重和体重相关疾病的患者，减肥药（也称为抗肥胖药）可能有用。与调整饮食、增加体育锻炼及包括行为矫正的系统性训练相比，药物治疗是最有效的。</p>
+<p>一些减肥药一般需要短期使用。而另一些则需要长期使用。如果患者在用药治疗 12 周后未减肥，应停用或换一种减肥药。</p>
+<p>目前可用的抗肥胖药物包括：</p>
+<ul>
+<li>
+<p>奥利司他</p>
+</li>
+<li>
+<p>芬特明</p>
+</li>
+<li>
+<p>芬特明和托吡酯联合用药</p>
+</li>
+<li>
+<p>纳曲酮和安非他酮联合用药</p>
+</li>
+<li>
+<p>利拉鲁肽</p>
+</li>
+<li>
+<p>索马鲁肽</p>
+</li>
+<li>
+<p>替尔泊肽</p>
+</li>
+</ul>
+<p>这些药物适用于体重指数 (BMI) 达 30 或以上的人，或 BMI 达 27 或以上并有并发症（如高血压或糖尿病）的人。</p>
+<p>Dr. Braunstein Talks About GLP...</p>
+<p>视频</p>
+<p><strong>奥利司他</strong>
+可以抑制肠道内脂肪的分解和吸收，实际上起着低脂饮食的作用。奥利司他是非处方药，也可通过处方购买。它导致消化道内的脂肪不被吸收。这些脂肪可以引起腹胀、胀气和稀便，但这些问题往往可逐渐缓解。奥利司他应与含脂肪的餐同服。奥利司他可以干扰以下脂溶性维生素的吸收：维生素
+A、D、E 和 K。如果没有吸收足够的维生素
+D，有些人便会出现骨质疏松，更容易发生骨折。服用奥利司他的人应补充含有这些营养素的维生素补充剂。因此，使用奥利司他的患者需要在服用奥利司他前或后至少 2
+小时服用补充脂溶性维生素的药物。</p>
+<p><strong>芬特明</strong> 通过影响大脑控制食欲区域的化学信使，来降低食欲。仅可通过处方购买芬特明。它只能短期使用。它可能会提高血压和心率，并引起失眠、焦虑和便秘。</p>
+<p>仅可凭处方购买<strong>芬特明和托吡酯</strong> （用于治疗癫痫和偏头痛的药物）。这种联合用药可使体重减轻长达 2
+年。但是，它们可能导致出生缺陷，所以育龄妇女仅可在采取避孕措施和每月验孕的情况下服用。这些药物可引起睡眠问题和影响注意力，并且可提高心率。</p>
+<p><strong>纳曲酮+安非他酮</strong>
+仅可凭处方提供。如果将该联合疗法与节食和锻炼相结合，可帮助患者减肥。单用纳曲酮可阻断阿片类药物的效应，并帮助酒精使用障碍者戒酒。纳曲酮也有助于抑制饥饿感。单用安非他酮可治疗抑郁症并帮助患者戒烟。安非他酮也可减少食欲。联合用药的副作用包括血压升高、恶心、呕吐和头痛。高血压不受控、有过癫痫发作或有癫痫的患者不应服用此药。</p>
+<p><strong>利拉鲁肽</strong> 是一种 GLP-1 受体激动剂，用于治疗 2
+型糖尿病和肥胖症。利拉鲁肽通过使食物减慢通过胃而起效。它必须注射给药。副作用包括头痛、腹泻、恶心、呕吐、胰腺发炎（胰腺炎）和低血糖（低血糖症）。患有一种甲状腺癌（称为甲状腺髓样癌）或
+2 型多发性内分泌腺瘤综合征 (MEN 2) 的患者不得服用利拉鲁肽。</p>
+<p><strong>司美格鲁肽</strong> 是一种 GLP-1 受体激动剂药物，用于治疗 2
+型糖尿病和肥胖症。该药物有每周注射剂型和口服制剂两种剂型。司美格鲁肽有助于胰腺释放适量胰岛素，是一种食欲抑制剂。与利拉鲁肽一样，司美格鲁肽的最常见副作用是恶心和腹泻。司美格鲁肽不应用于患过甲状腺髓样癌的人或有亲属曾患甲状腺髓样癌的人。此外，患有称为多发性内分泌腺瘤综合征
+2 型 (MEN2) 的内分泌系统疾病的患者不应服用司美格鲁肽。</p>
+<p><strong>替尔泊肽</strong> 是一种 GLP-1/GIP 受体激动剂组合药物，用于治疗 2
+型糖尿病和肥胖症。它可导致无糖尿病的成人体重大幅持续下降。它还可降低心脏和内分泌疾病的风险。可能的副作用包括胰腺炎、低血糖和甲状腺肿瘤。多发性内分泌腺瘤综合征
+2 型及甲状腺髓样癌患者不应服用。</p>
+<p>所有 GLP-1
+激动剂的作用机制之一是延缓胃肠道运动。典型的副作用，尤其在患者治疗初期，可能包括恶心、呕吐和便秘。患者通常从低剂量开始治疗，并逐步调整剂量至最佳疗效，同时控制可能出现的副作用。</p>
+<p>一些非处方的食品辅助剂，如药草，声称可以通过增加代谢或增加饱腹感而达到减肥的效果。这些辅助剂的有效性未经验证，并且其中可能包含有害的添加剂和兴奋剂（如麻黄、咖啡因、瓜拉那和苯丙醇胺），应该避免使用。</p>
+<h5 id="h10-h220">老年人肥胖症</h5>
+<p>在美国，老年人肥胖的比例在不断增加。老年人发生肥胖症的情况令人担忧，因为超重会增加发生下列健康问题的风险，随着年龄的增长，这些健康问题趋于常见：糖尿病、癌症、血液内的脂肪（脂质）水平异常（血脂异常）、高血压、心力衰竭、冠状动脉疾病和关节疾病。</p>
+<p>一些与年龄有关的变化可导致增加体重：</p>
+<ul>
+<li>
+<p><strong>体育活动减少：</strong> 一些导致体育活动减少的因素与衰老相关。这包括退休后不再工作、运动能力丧失、患病引起活动时疼痛（如关节炎）以及平衡功能障碍。其他因素也可能限制体力活动。例如，因为没有人行道、有太多的车辆或安全顾虑，致使人们不想走路。</p>
+</li>
+<li>
+<p><strong>肌肉组织丢失：</strong> 肌肉组织部分丢失，因为生长激素和性激素（女性雌激素和男性睾酮）水平降低。但老年人的肌肉组织损失的主要原因是不活动。人们的肌肉组织越少，他们休息时燃烧的热量就越少，于是就更容易使体重增加。</p>
+</li>
+<li>
+<p><strong>身体的脂肪增加：</strong> 当肌肉组织的数量减少时，体内脂肪的百分比就会增加。脂肪组织消耗热量较少。此外，一个有着正常体重指数（BMI；只与身高和体重有关）的老年人具有较高的脂肪含量，意味着可能比预期更易发生与体重相关的健康问题。在老年人中，用腰围来预测健康风险胜于用体重指数预测。</p>
+</li>
+<li>
+<p><strong>体内脂肪转移到腰部：</strong> 随着年龄的增长，体脂趋于向腰部转移。堆积在腰部和腹部（相对于臀部和大腿）的脂肪可增加发生高血压、糖尿病、冠状动脉疾病等健康问题的风险。</p>
+</li>
+</ul>
+<p>医生建议需要减肥的老年人应加强体育锻炼，改变饮食习惯。体育锻炼可提高肌肉的力量、耐力和整体健康，并减少发生糖尿病等慢性疾病的风险。运动应包括力量训练和耐力训练。</p>
+<p>老年人比年轻人面临着更大的营养不良风险。因此，当他们尝试减肥，他们应确保有一个健康和均衡的饮食。</p>
+<p>减肥药的研究尚未在老年人中进行，服用减肥药的风险可能超过收益。然而，奥利司他可能对患有糖尿病或高血压的超重或肥胖症老年人有用。减重（减肥）手术已被证明对身体功能良好的老年人安全有效。</p>
+<p>老年人减肥是否存在健康风险还存在争议。医生根据个人的不同情况帮助老年人制定减肥策略。对老年人来说，减肥最好在医生的监督下进行。</p>
+<h4 id="h10-h221">代谢和减肥手术</h4>
+<p>小知识</p>
+<p>代谢和减重（减肥）手术改变胃、肠道或两者，使有肥胖症或超重并出现与肥胖相关的代谢性疾病（如糖尿病或血脂异常）或其他体重相关并发症（如高血压、睡眠呼吸暂停或心脏病）的患者减肥。</p>
+<p>在美国，每年约有 26
+万人接受代谢和减肥手术。这个数字约占全世界减肥手术总数的三分之二。这些手术可极大地降低体重。患者可能减掉四分之一甚至更多多余的体重。开始时，体重减轻很快，然后在
+1-2
+年内逐渐变慢。减重手术后体重往往可以维持几年的时间。减轻体重可大大降低体重相关性疾病（如睡眠呼吸暂停和糖尿病）的严重程度和风险。减轻体重还可以改善情绪、自尊心、形象、运动水平、改善工作能力和人际关系。</p>
+<p>减肥手术的专家建议对体重指数 (BMI) 超过 35 的人进行手术，无论其他健康状况如何，以及对 BMI 30 至 34.9
+的代谢性疾病（如糖尿病和心脏病）患者进行手术。许多这类人也有资格服用减肥药。如何将减肥药与手术结合使用还在研究中。</p>
+<p>接受手术治疗的患者需要做到以下几点：</p>
+<ul>
+<li>
+<p>理解代谢和减肥手术的风险和效果</p>
+</li>
+<li>
+<p>手术后能主动调整饮食和生活方式</p>
+</li>
+<li>
+<p>尝试过其他减肥方法</p>
+</li>
+<li>
+<p>身体和心理上能够接受手术</p>
+</li>
+</ul>
+<p>手术前的特定检测以及转诊和施行手术之间的时间长短可能取决于患者的保险公司。</p>
+<p>通常情况下，在考虑代谢和减肥手术时，不将年龄单独地列为考虑因素。代谢和减肥手术对 18 岁以下的患者有良好的短期和长期效果。</p>
+<p>如果患者存在以下情况，则不适合手术：</p>
+<ul>
+<li>
+<p>精神疾病不受控（如重度抑郁症）</p>
+</li>
+<li>
+<p>有物质使用障碍</p>
+</li>
+<li>
+<p>癌症未缓解或有另一种危及生命的疾病</p>
+</li>
+</ul>
+<h5 id="h10-h222">代谢和减肥手术的类型</h5>
+<p>代谢和减肥手术使用两种方法之一：</p>
+<ul>
+<li>
+<p>微创手术</p>
+</li>
+<li>
+<p>开腹手术</p>
+</li>
+</ul>
+<p>通常使用微创技术——腹腔镜或机器人辅助手术。在腹腔镜手术中，将装有摄像头的管子（腹腔镜）插入肚脐附近的小切口。然后有 4 至 6
+个其他的手术器械也会通过那个小切口进入腹腔。在机器人辅助手术中，外科医生使用机器人手臂握住和操纵穿过小切口的器械。传统开放手术使用上下腹部的长切口，现在仅在某些情况下施行。微创技术与开放性手术相比，可减少疼痛和缩短愈合时间。</p>
+<p>代谢和减肥手术可能包括</p>
+<ul>
+<li>
+<p>缩小胃的大小，有时需旷置一段小肠（例如，Roux-en-Y 胃旁路术）</p>
+</li>
+<li>
+<p>内镜手术（如在胃内放置球囊）</p>
+</li>
+</ul>
+<p>这两个手术均可限制食物的摄入量。此外，它们还会导致代谢和激素的变化，从而促进体重减轻，例如，使患者更快感到饱腹感。</p>
+<p>在美国进行的最常见手术包括：</p>
+<ul>
+<li>
+<p>袖状胃切除术</p>
+</li>
+<li>
+<p>Roux-en-Y 胃旁路术</p>
+</li>
+<li>
+<p>修正手术（如缩小胃囊的大小）</p>
+</li>
+<li>
+<p>胆胰分流并十二指肠转位术 (BPD/DS)</p>
+</li>
+<li>
+<p>单吻合口十二指肠-回肠旁路术并袖状胃切除术</p>
+</li>
+<li>
+<p>内镜下手术</p>
+</li>
+<li>
+<p>可调节胃束带手术</p>
+</li>
+</ul>
+<p>现在很少进行一些手术，如垂直带状胃成形术和可调节胃束带手术。</p>
+<h6 id="h10-h223">袖状胃切除术</h6>
+<p>袖状胃切除术是美国最常用的代谢和减肥手术。它可导致体重大幅降低，并持续减重。</p>
+<p>切除大部分胃，将胃变成一根狭窄的管道（袖状）。不改变小肠。</p>
+<p>产生的袖状胃容纳的食物较少，从而减少热量的消耗。患者也会感觉不那么饥饿。</p>
+<p>袖状胃切除术导致某些激素的变化，这可能会导致饱腹感更快地出现，可能有助于减肥。这些变化还改善了人体利用葡萄糖的方式，可能有助于降低糖尿病的严重程度。</p>
+<p>严重并发症很少见。如果胃内容物漏出袖状胃之外，可能会发生感染。胃食管反流病 (GERD) 可能会进展或恶化。术前因 GERD
+而出现明显症状的患者，不建议其进行袖状胃切除术。任何外科手术都会发生严重出血。</p>
+<h6 id="h10-h224">Roux-en-Y 胃旁路术</h6>
+<p>Roux-en-Y
+胃旁路术将胃的一小部分与其余部分分离，做成一个小胃囊。因此，一次可以进食的食物量大幅度减少。胃囊被连接到小肠的下段（称为空肠）。于是，一大部分胃和一大段小肠被绕过。经手术重新排列的小肠类似于
+Y
+型，手术因此而得名。胃囊与肠之间的接口变窄。因此，食物缓慢地从胃囊进入小肠，患者可能在较长时间内都有饱腹感。由于食物绕过了胃被分离的下部和小肠的上部（十二指肠），而它们是消化和吸收食物的主要部位，因此吸收的食物量和热量降低。将胃和十二指肠的旁路部分连接到小肠的下部，这样消化液（由肝脏和胰酶产生的胆酸）仍然可以与食物混合，使食物被消化。这样也可使维生素和矿物质等营养素被吸收，从而减少营养不良的风险。</p>
+<p>胃旁路术会导致某些激素发生变化。这些变化可能导致饱腹感更快地出现，并可能有助于减肥。这些变化也改善了人体利用葡萄糖（一种糖）的方式，可能有助于降低糖尿病的严重程度或使糖尿病缓解。</p>
+<p>大多数人需留院一天或更长时间。</p>
+<p>对于很多做过胃旁路术的人来说，食用高脂肪食物和精制糖可能导致倾倒综合征。倾倒综合征的症状包括消化不良、恶心、腹泻、腹痛、出汗、头晕和虚弱。当未消化的食物过快地从胃进入小肠即可导致倾倒综合征。与袖状胃切除术类似，如果胃内容物在新连接处漏出胃并出血，胃旁路术的并发症可能包括感染。肠梗阻是一种罕见的并发症，可在手术后随时发生。</p>
+<p>消化道部分分流术</p>
+<p>该手术（称为 Roux-en-Y 胃旁路术）将胃的一小部分与其余部分分离，做成一个小胃囊。胃囊被连接到小肠的下段，经手术重新排列的小肠类似于 Y
+形，从而导致部分胃和小肠被旷置。但是，消化液（胆汁和胰酶）仍然可以同食物混合，使人体仍然能够吸收维生素和矿物质，从而减低了患营养不良的风险。</p>
+<h6 id="h10-h225">修正手术</h6>
+<p>有时，当患者尚未达到体重目标或在体重减轻后恢复体重，或发生了不同的并发症，需要进行第二次（称为修正）手术。例如，如果在袖状胃切除术后发生胃食管反流病
+(GERD)。GERD 可以通过 Roux-en-Y 胃旁路术进行治疗。</p>
+<p>修正手术可能比原手术更复杂，并发症风险稍高。但是，这些手术在由有经验的减肥外科医生进行时是安全和有效的。</p>
+<p>修正手术的类型取决于原手术和修正原因。例如，如果进行了胃旁路术，胃囊可能会扩张，需要缩小。或者，外科医生可能会缩短与胃相连的小肠部分。这些手术可减少热量和营养素的吸收以及人可以吃的食物量。</p>
+<p>在进行修正手术之前，通常进行内镜检查。将一根柔性观察导管穿过口腔和喉咙，检查消化道上部。也可进行钡餐 X 线检查。在患者吞入钡剂后进行 X
+线检查，钡剂能勾勒消化道的外形，从而帮助医生发现其异常。</p>
+<h6 id="h10-h226">胆胰分流并十二指肠转位术</h6>
+<p>在美国，胆胰分流并十二指肠转位术在减肥手术病例中的占比不足 5%。然而，每年进行的手术数量正在增加。</p>
+<p>胆胰分流并十二指肠转位术通常仅在肥胖症非常严重的患者中进行。</p>
+<p>该手术有三个主要步骤：</p>
+<ul>
+<li>
+<p>袖状胃切除术</p>
+</li>
+<li>
+<p>分离小肠第一段（十二指肠）</p>
+</li>
+<li>
+<p>在下段小肠（回肠）和十二指肠之间建立连接</p>
+</li>
+</ul>
+<p>在回肠的两个部分之间建立额外的连接，以产生类似于 Roux-en-y 胃旁路术中的 Y 形。</p>
+<p>首先，进行袖状胃切除术以切除大部分胃。</p>
+<p>然后，小肠的第一部分（十二指肠）在胃末段后被分离。将肠的下部（回肠）连在十二指肠上，使食物从十二指肠的起始部分进入回肠。然后，在回肠的两个部分之间建立第二连接。</p>
+<p>因此，大部分小肠中段（空肠）被绕过。这导致消化液（胆汁酸和胰酶）不能像正常那样较好地与食物混合，从而减少营养素和热量吸收。患者体重会明显减轻，但如果患者不服用补充剂，可能会出现营养缺乏。手术后，医生会进行检查，看是否有维生素和矿物质缺乏。胆胰分流并十二指肠转位术也可帮助代谢综合征患者。</p>
+<p>胆胰分流并十二指肠转位术可以按一个或两个手术来做：首先，仅进行袖状胃切除术，然后在初始体重减轻后进行胆胰分流并十二指肠转位术。</p>
+<h6 id="h10-h227">单吻合口十二指肠-回肠旁路术并袖状胃切除术</h6>
+<p>单吻合口十二指肠-
+回肠旁路术并袖状胃切除术与胆胰分流并十二指肠转位术相似，但略为简单、用时更少，且营养缺乏的风险较低，因为小肠吸收营养物质的部分更长。主要的区别是，单吻合口十二指肠-
+回肠旁路术并袖状胃切除术仅涉及一个连接。</p>
+<p>首先，进行袖状胃切除术以切除胃的大部分，并形成较小的香蕉形胃。</p>
+<p>然后，小肠第一段（十二指肠）在胃下方切开。另一切口是从小肠下端（回肠）的几英尺处切开。然后将附着于胃的十二指肠切口末端连接到回肠。由于新小肠段的长度仍然相对较长，因此吸收的营养素更多。</p>
+<p>手术后，患者仍需服用营养补充剂并接受监测是否有营养素缺乏，尽管与胆胰分流并十二指肠转位术后相比，营养素缺乏发生的可能性较低。体重大幅下降并持续，患者感到饥饿感减轻，血糖得到控制。</p>
+<p>这种手术可能会加重或导致胃食管反流症状。也可能发生胆汁反流。</p>
+<h6 id="h10-h228">内镜下手术</h6>
+<p>新的内镜下手术可以帮助治疗不能接受手术或不愿接受手术的患者。</p>
+<p>有一项手术是将未充气的球囊向下经咽喉放入胃部，向球囊中注入盐水。球囊可减少胃可容纳的食物量，使人们在进食少量食物后感觉饱胀。6
+个月后，取出球囊。患者最初能够减轻体重，但在长时间后体重可能会恢复。</p>
+<p>另一种手术是内镜下胃袖状成形术。医生将内镜通过口腔向下经咽喉插入胃，并通过内镜引导器械进入胃中。然后医生从内部缝合胃，使胃变小。这种手术并发症发生率低。最常见的并发症包括恶心、胃肠出血、胃内容物渗漏和感染。</p>
+<p>胃食管反流不太可能发生在内镜下胃袖状成形术后。此外，内镜下胃袖状成形术是可逆的。5 年后的结果表明体重下降得以维持，尽管部分患者需要进行修复手术。</p>
+<h6 id="h10-h229">可调节胃束带手术</h6>
+<p>可调节胃束带手术如今在美国很少使用。接受过这种手术的患者常需移除束带，并进行袖状胃切除术或胃旁路术。</p>
+<p>可调节胃束带手术将束带绑在胃的上端，将胃分成较小的上部分和较大的下部分。食物仍可通过结扎的束带进入肠道，但是束带减缓了这个过程。将一段导管的一端连在束带上，另一端连在一个有端口的装置上。将这个端口埋在皮肤下面，以便于术后调整束带的松紧。医生可以通过这个端口往束带中注射液体，使之膨胀，从而缩小胃上部和胃下部之间的通路。或者如果发生问题或束带捆扎过紧，医生也可从束带中抽出液体，使该通路变宽。当通道缩小，胃上部充满得更快，会向大脑发出胃已经满了的信号。这样，患者进餐减少而逐渐减轻体重。</p>
+<p>长期并发症包括胃食管反流、食管炎、束带滑脱和束带下组织退化。</p>
+<p>胃束带手术</p>
+<p>这个手术是将一个可以调节的束带放置于胃的上部。其可以通过调节束带的尺寸来调节食物通过胃的通路的大小。在腹部切一个小切口后，插入内视镜（腹腔镜）。通过腹腔镜，医生将束带放置于胃的上部。束带的内部是一个充气环，该环通过另一端的小端口连接到管道。端口位于皮肤下面。一个特殊的针头可以通过皮肤插入端口。通过这个针头可向束带中注入或抽出盐水。这样，胃内通道的大小就可以调节了。当通道变小，胃上面的部分就会很容易充满，从而使患者很容易有饱腹感，从而减小食量。</p>
+<h5 id="h10-h230">代谢和减肥手术的评估</h5>
+<p>患者在代谢和减肥手术前需接受评估，以确定手术是否可能对他们有利。医生会尝试确定患者在手术后遵循所需生活方式改变的准备程度和能力。</p>
+<p>需要进行体格检查和其他检测。检查可包括以下内容：</p>
+<ul>
+<li>
+<p>手术前进行常规检查，以确定重要的器官是否功能良好</p>
+</li>
+<li>
+<p>血液检查，包括肝功能检测（确定肝功能是否正常以及肝脏是否受损）以及检测血糖、胆固醇和其他血脂水平（空腹）</p>
+</li>
+<li>
+<p>验血测量维生素 D、维生素 B12、叶酸和铁的含量</p>
+</li>
+<li>
+<p>心电图，查明有无冠状动脉疾病</p>
+</li>
+<li>
+<p>有时评估消化道（使用 X 线检查或内窥镜检查）</p>
+</li>
+<li>
+<p>有时做腹部（包括胆囊）超声</p>
+</li>
+<li>
+<p>有时做超声心动图（心脏超声）</p>
+</li>
+<li>
+<p>有时做肺功能检查，以评估肺部功能是否正常，例如，患者有无哮喘或慢性阻塞性肺疾病 (COPD)</p>
+</li>
+<li>
+<p>有时做甲状腺功能检查</p>
+</li>
+<li>
+<p>有时进行睡眠评估（包括多导睡眠描记术）和睡眠呼吸暂停测试</p>
+</li>
+</ul>
+<p>当检测到某些疾病后，可采取措施来控制它们，从而减少手术的风险。例如，治疗高血压。建议吸烟的患者应在手术前至少 6
+周停止吸烟，并最好永久戒烟。吸烟增加呼吸疾病的风险、以及术后消化道溃疡和出血的风险。</p>
+<p>还要进行精神健康和营养评估。患者应告诉医生他们所用的药物和药草。某些药物，包括抗凝剂（如华法林）和阿司匹林，必须在手术前停用。</p>
+<h5 id="h10-h231">代谢和减肥手术后</h5>
+<p>手术后给予止痛药。</p>
+<p>代谢和减肥手术后，一些症状是常见的，并不意味着有问题。然而，以下症状出现时应打电话或看医生：</p>
+<ul>
+<li>
+<p>切口处感染的迹象，如红肿、剧烈疼痛、肿胀、难闻的气味、或渗血</p>
+</li>
+<li>
+<p>伤口的缝合边缘分离</p>
+</li>
+<li>
+<p>持续或增加的腹痛</p>
+</li>
+<li>
+<p>持续发烧或寒战</p>
+</li>
+<li>
+<p>呕吐</p>
+</li>
+<li>
+<p>切口部位持续出血</p>
+</li>
+<li>
+<p>心律失常</p>
+</li>
+<li>
+<p>腹泻</p>
+</li>
+<li>
+<p>黑便，柏油样便，恶臭</p>
+</li>
+<li>
+<p>气短</p>
+</li>
+<li>
+<p>出汗</p>
+</li>
+<li>
+<p>突然苍白</p>
+</li>
+<li>
+<p>胸痛</p>
+</li>
+</ul>
+<p>患者恢复到正常饮食的时间各不相同。在最初 2
+周，只能进食流质食物。患者在一天中多次少量饮用。他们应按医嘱尽可能多地摄入液体。大部分液体应为液体蛋白质补充剂。在接下来的 2
+周，患者应摄入主要由糊状或泥状的高蛋白质食物构成的软质膳食和蛋白质补充剂。4 个星期后，他们通常可以开始吃固体食物。</p>
+<p>以下的建议可以帮助患者避免消化不良和不适感：</p>
+<ul>
+<li>
+<p>小口吃食物</p>
+</li>
+<li>
+<p>彻底咀嚼食物</p>
+</li>
+<li>
+<p>避免高脂肪和高糖食物，如快餐、蛋糕、饼干</p>
+</li>
+<li>
+<p>每餐只吃少量</p>
+</li>
+<li>
+<p>进食固体食物时，应避免饮用液体</p>
+</li>
+</ul>
+<p>适应新的饮食习惯是很困难的。患者可能受益于咨询服务和/或支持小组。</p>
+<p>通常，患者可以在手术后恢复他们的常规用药。但片剂可能要磨碎后使用，如果患者正在服用长效或缓释制剂药物，医生必须将它们转换成速释制剂。</p>
+<p>患者应在手术后一天开始散步或做腿部练习。为了防止血栓，他们不应该在床上呆很长时间。他们可以在 1
+周后恢复他们的日常活动，几星期后开始常规的运动（如有氧运动和力量训练）。他们在做任何抬重物和体力劳动前，应咨询医生，通常在 6 周内避免做繁重的体力活动。</p>
+<h6 id="h10-h232">可能带来的问题</h6>
+<p>患者会疼痛，并有恶心和呕吐。便秘很常见。喝更多的液体和不在床上待太长时间可以帮助缓解便秘。</p>
+<p>任何手术后均有可能发生严重并发症，如切口问题、感染、血栓移行到肺部（肺栓塞）以及其他肺部疾病（参见手术后）。</p>
+<p>此外，下列并发症可能在代谢和减肥手术后发生：</p>
+<ul>
+<li>
+<p><strong>肠梗阻：</strong> 在少数人中，肠道会因扭转或瘢痕组织形成而发生阻塞。梗阻可以在术后几个星期到几个月甚至几年后发生。症状有严重腹痛、恶心、呕吐。</p>
+</li>
+<li>
+<p><strong>吻合口瘘：</strong> 约 1%-3% 的患者在胃和小肠之间的新连接处发生吻合口瘘。渗漏通常发生在手术后不久。这会导致胃内容物泄漏到腹腔（腹膜腔），引起严重感染（腹膜炎）。症状包括心率加快、腹部疼痛、发热、呼吸急促和全身不适感。</p>
+</li>
+<li>
+<p><strong>出血：</strong> 出血可发生在胃和小肠的连接处、消化道的其他地方、或腹腔。患者会呕血或血便、黑便、柏油样便。</p>
+</li>
+<li>
+<p><strong>胆结石 ：</strong> 许多完全遵循快速减重饮食的人可患胆结石。高达 15% 接受代谢和减肥手术的患者日后需要行胆囊切除术。</p>
+</li>
+<li>
+<p><strong>肾结石 ：</strong> Roux-en-Y 胃分流术会略微增加肾结石的风险，因为草酸盐会积聚在尿液内。尿内草酸盐水平高可导致形成钙结石。为了预防结石形成，建议术后患者不要吃含草酸盐的食物。草酸盐含量高的食物包括菠菜、大黄、 杏仁、带皮烤土豆、玉米糁和大豆粉。</p>
+</li>
+<li>
+<p><strong>痛风 ：</strong> 肥胖症会增加发生痛风的风险。有痛风的患者在接受代谢和减肥手术后，痛风发作可能会更频繁。</p>
+</li>
+<li>
+<p><strong>营养缺乏：</strong> 如果患者不尽量进食足够的蛋白质，就可能患蛋白质缺乏。维生素和矿物质（如维生素 B12 和 D、钙和铁）也可能在手术后不被吸收。如果长期呕吐，可能出现硫胺素缺乏。患者需要终身服用维生素补充剂，并偶尔需要矿物质或其他补充剂（视手术类型而定）。</p>
+</li>
+<li>
+<p><strong>生殖健康：</strong> 育龄女性的生育能力在手术后可能会改善。这些女性应考虑在减肥手术前后采取避孕措施，避免在手术前和术后 12～18 个月内怀孕。</p>
+</li>
+<li>
+<p><strong>死亡：</strong> 在经特别认证的医院中，死亡率约为 0.1%。在其他医院，死亡（和严重并发症）的风险可能更高。死亡原因包括血栓移行到肺、胃或肠吻合口瘘引起的严重感染、心脏病发作、肺炎和小肠梗阻。曾发生血栓或阻塞性睡眠呼吸暂停的患者，以及术前身体机能欠佳或需要开放性手术的患者具有较高风险。极度肥胖的患者、男性患者，或年龄较大患者可能有较高死亡风险。</p>
+</li>
+</ul>
+<h6 id="h10-h233">体重减轻</h6>
+<p>代谢和减肥手术后的平均体重下降值取决于手术类型。体重下降值通常用体重的超重部分的下降百分比来表示。超重重量是指人们的实际重量和理想重量之差。</p>
+<p>尽管大多数人会反弹一些体重，但许多研究表明，大部分减去的体重至少能维持 5 年。</p>
+<h6 id="h10-h234">随访</h6>
+<p>Roux-en-Y 胃旁路术或袖状胃切除术后的最初几个月内，医生通常会每 4～12 周安排一次随访，因为这段时间体重减轻得最快。接下来随访一般每 6～12
+个月一次。</p>
+<p>在这些随访时，医生会测量患者的体重和血压，并与患者讨论饮食习惯的问题。患者应该报告任何出现的问题。定期进行血液检查。可以测量骨密度，以检查维生素 D
+缺乏导致的骨质流失。</p>
+<p>术后，医生也检查患者是否对某些药物有不同的反应。这些药物包括那些用于治疗高血压（降压药）、糖尿病（降糖药和胰岛素）或高胆固醇（降脂药）的药物。术后，在体重减轻和这些疾病变得不严重后，可完全停用这些药物。</p>
+<h6 id="h10-h235">其他好处</h6>
+<p>代谢和减肥手术后，术前存在的许多疾病往往可消除或减轻。这些疾病包括一些心脏问题、糖尿病、阻塞性睡眠呼吸暂停、关节炎和抑郁症。Roux-en-Y 胃旁路术后
+6 年，高达 62％ 的患者的糖尿病可缓解。</p>
+<p>死亡风险减少了 25％，主要因为心脏疾病或癌症所致的死亡风险下降。</p>
+<h4 id="h10-h236">代谢综合征</h4>
+<h5 id="h10-h237">（X 综合征；胰岛素抵抗综合征）</h5>
+<p>小知识</p>
+<p>代谢综合征的特征是腰围大（由于腹部脂肪过多）、高血压、抵抗胰岛素的作用（胰岛素抵抗）或糖尿病，以及血液内的胆固醇和其他脂肪水平异常（血脂异常）。</p>
+<ul>
+<li>
+<p>腹部过度肥胖会增加高血压、冠状动脉疾病和 2 型糖尿病的发病风险。</p>
+</li>
+<li>
+<p>诊断代谢综合征之前，医生需测量腰围、血压以及空腹血糖和血脂水平。</p>
+</li>
+<li>
+<p>增加体育锻炼、改变饮食习惯、运用行为疗法和药物治疗都有助于减轻体重。</p>
+</li>
+<li>
+<p>糖尿病、高血压以及血胆固醇和脂肪水平异常（血脂异常）都可以得到治疗。</p>
+</li>
+</ul>
+<p>代谢综合征是一种严重疾病。在美国，60 岁以上的人中超过 40% 的可能患有这种病。甚至儿童和青少年都有代谢综合征，但是很多人却对它不甚了解。</p>
+<p>腹部脂肪过多的人（苹果型身材）比屁股脂肪多的人（梨形身材）更容易患有代谢综合征。下列人群易在腹部堆积脂肪：</p>
+<ul>
+<li>
+<p>大多数男性</p>
+</li>
+<li>
+<p>绝经后女性</p>
+</li>
+</ul>
+<p>腹部脂肪堆积增加了下述疾病的患病风险：</p>
+<ul>
+<li>
+<p>冠状动脉疾病</p>
+</li>
+<li>
+<p>高血压</p>
+</li>
+<li>
+<p>2 型糖尿病</p>
+</li>
+<li>
+<p>血液内的脂肪（包括胆固醇）水平异常（血脂异常）</p>
+</li>
+<li>
+<p>代谢功能障碍相关性脂肪变性肝病（以前称为脂肪肝）</p>
+</li>
+<li>
+<p>痛风</p>
+</li>
+<li>
+<p>多囊卵巢综合征（女性）</p>
+</li>
+<li>
+<p>慢性肾病</p>
+</li>
+<li>
+<p>阻塞性睡眠呼吸暂停</p>
+</li>
+<li>
+<p>勃起功能障碍（男性）</p>
+</li>
+</ul>
+<p>长期压力可能增加发生代谢综合征的风险。它还可能导致激素变化，导致过多脂肪在腹部积聚，并导致身体停止对胰岛素的正常反应（称为胰岛素抵抗）。长期压力可能导致高密度脂蛋白（HDL，即“好的脂蛋白”）胆固醇水平下降。脂质水平异常（如
+HDL 水平低）会增加代谢综合征的风险。</p>
+<p>代谢综合征在吸烟者中比在不吸烟者中更常见。吸烟会增加甘油三酯水平并降低 HDL 水平。</p>
+<p>代谢综合征本身并不会引起症状。</p>
+<p>（也可参见肥胖症。）</p>
+<h5 id="h10-h238">代谢综合征的诊断</h5>
+<ul>
+<li>
+<p>腰围</p>
+</li>
+<li>
+<p>血压测量</p>
+</li>
+<li>
+<p>空腹血液检查，测量血糖和血液中脂肪（血脂）水平</p>
+</li>
+</ul>
+<p>即使那些不超重或看起来瘦的人也会在腹部储存多余的脂肪，因此每个人都应该测量腰围。腰围越大，患有代谢综合征及其并发症的可能性越大。多大腰围会增加肥胖引起并发症的风险因族群和性别而异。</p>
+<p>如果腰围超标，医生应该测量其血压、空腹血糖和血脂水平。血糖和血脂水平通常会同时出现异常。</p>
+<p>代谢综合征有许多种不同定义，但当男性腰围达到或超过 40 英寸（102 厘米）或女性腰围达到或超过 35 英寸（88
+厘米）（提示腹部脂肪过多）并且存在以下至少两种情况或正针对下述至少两种情况接受治疗时，最常被诊断为代谢综合征：</p>
+<ul>
+<li>
+<p>空腹血糖水平为 100 mg/dL（毫克/分升）或以上</p>
+</li>
+<li>
+<p>血压为 130/85 mmHg（毫米汞柱）或以上</p>
+</li>
+<li>
+<p>空腹血中甘油三酯（一种脂肪）水平为 150 mg/dL 或以上</p>
+</li>
+<li>
+<p>高密度脂蛋白（HDL—有益的）胆固醇水平男性在 40mg/dL 以下，女性在 50mg/dL 以下</p>
+</li>
+</ul>
+<h5 id="h10-h239">代谢综合征的治疗</h5>
+<ul>
+<li>
+<p>增加体育活动和摄取有益心脏健康的饮食</p>
+</li>
+<li>
+<p>治疗高血糖、高血压和脂肪水平异常</p>
+</li>
+<li>
+<p>有时使用二甲双胍或他汀类药物</p>
+</li>
+<li>
+<p>治疗肥胖的药物、代谢和减肥手术</p>
+</li>
+<li>
+<p>戒烟</p>
+</li>
+<li>
+<p>压力管理</p>
+</li>
+</ul>
+<p>代谢综合征的初始治疗包括增加体育活动和摄取有益心脏健康的饮食。如果有必要，也需针对代谢综合征的每个部分进行药物治疗。</p>
+<p>如果患者有糖尿病或高血糖，则一些能够增强身体对胰岛素敏感性的药物可能有帮助，例如二甲双胍或者罗格列酮、吡格列酮等噻唑烷二酮类药物。而且，体育活动对糖尿病患者很重要，因为它能使身体更加有效地利用血糖并且有助于降低血糖水平。</p>
+<p>高血压和血脂水平异常也应治疗。如有必要，可用药降低血压（抗高血压药）或降低血脂水平（他汀类药物）。</p>
+<p>Dr. Braunstein Talks About GLP...</p>
+<p>视频</p>
+<p>肥胖症患者可用抗肥胖症药治疗，如奥利司他、芬特明和利拉鲁肽，如果需要，可采用减重（代谢和减肥）手术。</p>
+<p>应该对冠状动脉疾病的其他风险因素（若存在）加以控制。举例来说，应劝导吸烟者戒烟。</p>
+<p>减轻压力（压力可能增加代谢综合征的风险）的方法包括深呼吸锻炼、冥想、心理支持和咨询。</p>
+<h3 id="h10-h240">甲状旁腺疾病</h3>
+<h4 id="h10-h241">甲状旁腺功能概述</h4>
+<p>（另见甲状腺概述、高钙血症和低钙血症。）</p>
+<p>通常有 4
+个豌豆大小的甲状旁腺，分别位于甲状腺各角的后面，但其确切位置甚至腺体总数都变化很大。甲状旁腺之所以如此命名，是因为它们位于甲状腺附近。甲状腺是一个小腺体，宽约
+2 英寸（5 厘米），位于颈部喉结正下方的皮下浅表处。</p>
+<p>甲状旁腺分泌甲状旁腺激素 (PTH)，PTH 通过其对骨、肾和肠道的作用调节血液和组织内的钙水平。当血液中的钙水平太低（称为低钙血症）时，PTH
+会升高血钙水平。钙水平下降可能由以下任一情况所致：</p>
+<ul>
+<li>
+<p>某种甲状旁腺疾病会引起甲状旁腺激素水平低（甲状旁腺功能减退症）</p>
+</li>
+<li>
+<p>饮食中的钙太少</p>
+</li>
+<li>
+<p>某种肾脏疾病</p>
+</li>
+<li>
+<p>某些药物</p>
+</li>
+</ul>
+<p>若不纠正，低钙血症会发生进展并引起肌肉痉挛、意识错乱、抑郁、健忘以及嘴唇、手指和脚部刺痛。也可导致肌肉僵硬、酸痛。血钙水平急剧下降会引起肌肉痉挛、癫痫发作和异常心律。</p>
+<p>有时，甲状旁腺增大（甲状旁腺增生）或肿瘤（甲状旁腺腺瘤）发生在上述其中一种情况下，即使无低钙血症，增大的腺体或肿瘤也会分泌过多的 PTH。PTH
+升高使血钙水平升高（高钙血症）。高钙血症可引起疲劳、消化问题、尿频、肌肉和骨痛，有时甚至导致意识模糊。甲状旁腺腺瘤通常是非癌性的。</p>
+<p>极少数情况下，一些甲状旁腺腺瘤患者的其他内分泌腺中也会发生肿瘤，这种遗传性疾病被称为多发性内分泌瘤。更罕见的是产生甲状旁腺激素的其他器官的恶性肿瘤。</p>
+<p>甲状旁腺</p>
+<h5 id="h10-h242">甲状旁腺激素的功能</h5>
+<p>甲状旁腺细胞在血钙水平低时会有感知，然后会释放 PTH 进入血流。PTH 会在几分钟内通过以下途径使血液中的钙增加：</p>
+<ul>
+<li>
+<p>迅速释放储存在骨内的钙和磷酸盐（骨重吸收）</p>
+</li>
+<li>
+<p>帮助肾脏保留钙</p>
+</li>
+<li>
+<p>增加肠道从饮食中吸收钙的能力</p>
+</li>
+</ul>
+<p>PTH 会增强肾脏对滤过血液中的钙的重吸收（另见肾脏）。PTH 还会减少肾脏对磷酸盐的重吸收，从而增加尿液中的磷酸盐排出量。</p>
+<p>PTH 也刺激维生素 D 转化为其最活跃的形式——骨化三醇。这种转化也有助于提高血钙水平，因为骨化三醇会增加肠道从饮食中吸收的钙量。</p>
+<p>PTH 和维生素 D 都有助于调节骨生长和骨重建（另见维生素 D 缺乏）。</p>
+<p>然而，PTH
+长期升高会导致骨重吸收过多。在骨重吸收过程中，参与骨生长和愈合的特化骨细胞（破骨细胞）会分解骨组织，并将其矿物质释放到血液中。这会导致钙从骨组织转移入血的数量增加，并最终导致骨质疏松症和与骨质流失相关的其他疾病。</p>
+<p>医生一般会通过一种特殊血液检查（称为放射免疫测定）来检测某人的 PTH 水平。</p>
+<h4 id="h10-h243">甲状旁腺功能亢进</h4>
+<p>当甲状旁腺过度活跃导致血液中的甲状旁腺激素 (PTH) 水平升高时，会发生甲状旁腺功能亢进症。PTH 水平升高继而导致血钙水平高（高钙血症）。</p>
+<ul>
+<li>
+<p>症状由血钙水平高引起，包括虚弱和疲劳、便秘、食欲不振、记忆力减退、注意力不集中、意识错乱和排尿增多。</p>
+</li>
+<li>
+<p>诊断方法是检测血液中的甲状旁腺激素水平和钙水平。</p>
+</li>
+<li>
+<p>可以手术切除一个或多个过度活跃的腺体。</p>
+</li>
+</ul>
+<p>甲状旁腺位于甲状腺附近。但其确切位置、甚至是腺体总数都存在相当大的变异性。甲状旁腺分泌甲状旁腺激素 (PTH)，PTH
+通过其对骨、肾和肠道的作用调节血液和组织内的钙水平。（另见甲状旁腺功能概述。）</p>
+<p>甲状旁腺功能亢进症的最常见病因是甲状旁腺腺瘤（一种非癌性肿瘤）。甲状旁腺腺瘤通常孤立存在。但是，甲状旁腺腺瘤可能是某些遗传性疾病的一部分，在这些遗传性疾病中，患者有若干内分泌腺出现肿瘤（多发性内分泌肿瘤综合征）。</p>
+<p>甲状旁腺功能亢进症也可能由甲状旁腺 <em>增生</em>
+所致。增生是指器官或组织整体增大。甲状旁腺增生时，每个甲状旁腺都肿大。在显微镜下检查时，腺体细胞看起来正常，因此不被视为一种癌症，但需要药物治疗或手术来减少甲状旁腺组织的数量，并使过度活跃的甲状旁腺恢复为正常。</p>
+<p>甲状旁腺</p>
+<p>甲状旁腺功能亢进症有 3 种类型：</p>
+<ul>
+<li>
+<p>原发性甲状旁腺功能亢进，由一个或多个甲状旁腺发生疾病而引起</p>
+</li>
+<li>
+<p>继发性甲状旁腺功能亢进，由身体其他部位发生可降低血钙水平的疾病引起（使甲状旁腺增加 PTH 分泌，以升高血钙水平）</p>
+</li>
+<li>
+<p>三发性甲状旁腺功能亢进，由与血钙水平无关的 PTH 过度分泌引起，且病因不是甲状旁腺腺瘤</p>
+</li>
+</ul>
+<h5 id="h10-h244">原发性甲状旁腺功能亢进</h5>
+<p>原发性甲状旁腺功能亢进，由一个或多个甲状旁腺发生疾病引起 PTH 过多分泌所致。约 85%
+的原发性甲状旁腺功能亢进患者有一个甲状旁腺腺瘤（非癌性肿瘤），仅累及一个甲状旁腺。约 15%
+的病例由所有甲状旁腺增生或肿大引起。甲状旁腺癌通常仅累及一个甲状旁腺，发生于不到 1% 的病例。</p>
+<p>原发性甲状旁腺功能亢进的发病率随年龄增长而增加，绝经后女性的发病率更高。有时也会在患者接受颈部放射后 30 或 30 年以上发生。</p>
+<p>原发性甲状旁腺功能亢进可导致高钙血症（血钙水平高）、低磷酸盐血症（血液中的磷酸盐水平低）和骨重吸收过多（钙从骨组织转移到血液中）。骨重吸收过多进而导致骨质疏松症。</p>
+<h5 id="h10-h245">继发性甲状旁腺功能亢进症</h5>
+<p>继发性甲状旁腺功能亢进是由于非甲状旁腺疾病引起的低钙血症（血钙水平低）导致 PTH
+长期分泌过多时发生。继发性甲状旁腺功能亢进最常见于晚期慢性肾病患者，会在肾内活性维生素 D 的生成量减少以及其他因素导致低钙血症和 PTH
+分泌长期受到刺激时发病。身体为应对慢性肾病而形成的高磷酸盐血症（血液中的磷酸盐过多）也会诱发继发性甲状旁腺功能亢进。</p>
+<h5 id="h10-h246">三发性甲状旁腺功能亢进</h5>
+<p>如果无论血钙水平如何，PTH
+都会分泌，则表明发生了三发性甲状旁腺功能亢进。三发性甲状旁腺功能亢进通常发生在长期患有继发性甲状旁腺功能亢进症的患者以及患有慢性肾病数年的患者中。</p>
+<h5 id="h10-h247">甲状旁腺功能亢进症的症状</h5>
+<p>甲状旁腺功能亢进症通常无症状。若出现症状，则由高钙血症（血钙水平高）引起，包括虚弱和疲劳、便秘、食欲不振、注意力不集中、记忆力减退、意识错乱和排尿增多。</p>
+<h6 id="h10-h248">并发症</h6>
+<p>高钙血症经常会使尿钙水平高（高钙尿症），这可导致肾结石。慢性高钙血症也可引起肌肉无力和萎缩。</p>
+<p>过量 PTH 会刺激骨细胞（破骨细胞）的活性，随着时间的推移，会导致骨因钙流失而脆弱。</p>
+<h5 id="h10-h249">甲状旁腺功能亢进症的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>影像学检查</p>
+</li>
+</ul>
+<p>甲状旁腺功能亢进症患者经常无症状。医生一般是在某次血液检查（通常由于其他原因而做）显示血钙水平升高（高钙血症）时首次发现甲状旁腺功能亢进症。当出现症状时，通常是模糊和非特异性的。</p>
+<p>一旦确诊为高钙血症，医生通常会检查血液中的 PTH 水平。经常重复检查。如果发现高钙血症患者的 PTH
+水平持续升高，则可确诊甲状旁腺功能亢进症。正常情况下，PTH 会调节血钙水平。当血钙水平低时，甲状旁腺会增加 PTH
+的分泌，以升高血钙水平。当血钙水平高时，甲状旁腺会减慢 PTH 的分泌。因此，PTH 水平升高或甚至仍在正常范围内的升高与高钙水平同时出现是不正常的。</p>
+<p>有时会进行颈部影像学检查（例如，超声、磁共振成像或计算机断层扫描），以精确定位异常的甲状旁腺。</p>
+<h5 id="h10-h250">甲状旁腺功能亢进症的治疗</h5>
+<ul>
+<li>
+<p>经常要进行手术</p>
+</li>
+<li>
+<p>采取措施降低血钙水平</p>
+</li>
+</ul>
+<h6 id="h10-h251">手术</h6>
+<p>切除甲状旁腺的手术（甲状旁腺切除术）适用于有症状、血钙水平升高以及有或正在发生骨和肾脏并发症的患者。血钙水平轻度升高但无症状的原发性甲状旁腺功能亢进患者是否需要手术治疗尚不清楚。</p>
+<p>许多专家建议以下情况需手术治疗</p>
+<ul>
+<li>
+<p>实验室血液和尿液检查值达到一定水平（例如，钙和肌酐异常）。</p>
+</li>
+<li>
+<p>髋部和/或腰椎的骨密度低。</p>
+</li>
+<li>
+<p>患者有肾结石病史。</p>
+</li>
+<li>
+<p>患者年龄小于 50 岁。</p>
+</li>
+<li>
+<p>患者接受处方治疗时可能无法按时复查。</p>
+</li>
+</ul>
+<p>手术期间会切除长出腺瘤的甲状旁腺。在切除异常腺体之前和之后，会检测血液中的甲状旁腺激素 (PTH) 水平。如果 PTH 水平在腺瘤切除后 10 分钟下降
+50% 或更多，则认为治疗成功。</p>
+<p>如果患者的所有甲状旁腺都增生，则会手术切除每个腺体。一小部分外观正常的甲状旁腺会被再植入至位于颈部一侧或前臂皮肤下方的对应胸锁乳突肌内。再植入是为了预防甲状旁腺功能减退症（PTH
+缺乏）。有时会将甲状旁腺组织留置并冷冻（称为冻存），以便同一患者日后发生持续性甲状旁腺功能减退症时为其进行移植。</p>
+<p>当甲状旁腺功能亢进症为轻度时，术后 24～48
+小时内的血钙水平会降至略低于正常值。对于中度和重度甲状旁腺功能亢进症，术后头几天必须密切监测钙水平，以确保血钙水平不会过低。</p>
+<p>在原发性甲状旁腺功能亢进患者中，血钙水平轻度升高，但无症状或无并发症，以及在不能或选择不进行手术的患者中，可以通过降低血钙水平的措施治疗基础的高钙血症。</p>
+<p>医生会鼓励患者保持活动，因为不活动可能会加重高钙血症。医生也可能建议患者遵循低钙饮食，大量饮用液体以尽量降低发生肾结石的可能性，并避免使用可升高血钙水平的药物（例如，可用于治疗高血压或心力衰竭的噻嗪类利尿剂）。</p>
+<p>对于原发性甲状旁腺功能亢进症引起更严重高钙血症且不能手术的患者，医生有时会开一些降低 PTH 和钙水平的药物，例如西那卡塞或依特卡肽。</p>
+<h6 id="h10-h252">肾衰竭患者发生甲状旁腺功能亢进症</h6>
+<p>肾衰竭患者的甲状旁腺功能亢进症由涉及维生素
+D、钙、磷酸盐和甲状旁腺激素等的一系列复杂问题所致。肾衰竭导致血液中钙水平降低、磷酸盐水平升高，肠道吸收钙所需的活性形式维生素 D
+水平降低。为应对这些改变，甲状旁腺激素水平升高。</p>
+<p>如果肾衰竭患者存在<strong>高磷酸盐血症</strong>
+（血液中的磷酸盐过多），应予以预防或治疗。医生会要求患者限制饮食中的磷酸盐摄入量，并开处方给予磷酸盐结合剂，例如碳酸钙、醋酸钙、镧药物或司维拉姆，随每餐服用。这两种方法通常都需要，特别是在接受透析的肾衰竭患者中。</p>
+<p>肾衰竭患者经常需要服用维生素 D
+补充剂以改善对钙的吸收，但钙吸收率提高后也会增加对磷酸盐的吸收，导致甲状旁腺功能亢进症。对于晚期肾病患者，尤其是肾衰竭患者，需要密切监测钙和磷酸盐水平，并经常调整所服用药物的剂量。</p>
+<p>如果补充维生素 D、限制磷酸盐摄入或使用磷酸盐结合剂这些治疗措施无效或不能安全实施，医生也可对接受透析的患者给予西那卡塞或依特卡肽，以降低 PTH 水平。</p>
+<h4 id="h10-h253">甲状旁腺功能减退症</h4>
+<p>甲状旁腺功能减退症是指甲状旁腺激素 (PTH) 缺乏，通常由自身免疫性疾病、治疗相关的甲状旁腺损伤或手术切除甲状旁腺所致。</p>
+<p>（另见甲状旁腺功能概述。）</p>
+<ul>
+<li>
+<p>甲状旁腺功能减退症的症状由血钙水平低引起，包括手部或口周刺痛以及肌肉痉挛。</p>
+</li>
+<li>
+<p>作出诊断之前需要验血检测甲状旁腺激素和钙的水平。</p>
+</li>
+<li>
+<p>患者需补充维生素 D 和钙以治疗甲状旁腺功能减退症。</p>
+</li>
+</ul>
+<p>甲状旁腺位于甲状腺附近。但其确切位置、甚至是腺体总数都存在相当大的变异性。甲状旁腺分泌甲状旁腺激素 (PTH)，PTH
+通过其对骨、肾和肠道的作用调节血液和组织内的钙水平。</p>
+<p>甲状旁腺功能减退症由甲状旁腺激素 (PTH) 分泌不足所致，存在以下情况时会引起 PTH 分泌不足</p>
+<ul>
+<li>
+<p>若干甲状旁腺在手术切除甲状旁腺（甲状旁腺切除术）或甲状腺（甲状腺切除术）的过程中被切除或损伤</p>
+</li>
+<li>
+<p>一种遗传性自身免疫性疾病（身体的免疫系统功能异常导致身体攻击自身组织）</p>
+</li>
+<li>
+<p>一种使甲状旁腺缺失或萎缩的遗传性疾病</p>
+</li>
+</ul>
+<p>甲状旁腺功能减退症患者会出现血钙水平低（低钙血症）和血液中的磷酸盐水平高（高磷酸盐血症）。长期甲状旁腺功能减退症可导致大量钙从尿液中排出（高钙尿症），从而增加肾结石和骨密度降低（骨质减少症）的风险。</p>
+<p>甲状旁腺</p>
+<h5 id="h10-h254">术后甲状旁腺功能减退症</h5>
+<p>术后甲状旁腺功能减退症是一种常见但通常短暂存在的疾病，发生于甲状腺部分切除后（甲状腺次全切除术）。约有不到 3%
+的患者在甲状腺次全切除术后会发生永久性甲状旁腺功能减退症。患者通常在术后约 24 至 48
+小时出现低钙血症（血钙水平低），但数月或数年后仍可能发生低钙血症。</p>
+<p>完全切除甲状腺（例如为了治疗甲状腺癌）或手术切除过度活跃的甲状旁腺后，PTH
+缺乏更常见。即使未切除所有甲状旁腺或将一小块正常腺体再植入肌肉内（甲状旁腺次全切除术），也可能发生重度低钙血症。甲状旁腺次全切除术后发生重度低钙血症的危险因素包括</p>
+<ul>
+<li>
+<p>术前血钙水平高</p>
+</li>
+<li>
+<p>切除了一个很大的甲状旁腺腺瘤（非癌性肿瘤）</p>
+</li>
+<li>
+<p>慢性肾病</p>
+</li>
+<li>
+<p>维生素 D 缺乏</p>
+</li>
+</ul>
+<h5 id="h10-h255">遗传性甲状旁腺功能减退症</h5>
+<p>一些人患有一种遗传性疾病，表现为甲状旁腺缺失或发育不良。另一些人由于遗传原因使其免疫系统具有攻击自身甲状旁腺（有时也包括其他腺体）的倾向。</p>
+<h5 id="h10-h256">假性甲状旁腺功能减退症</h5>
+<p>假性甲状旁腺功能减退症是一组少见的遗传性疾病，与真正的甲状旁腺功能减退症相似，区别在于假性甲状旁腺功能减退症是由靶器官对 PTH 效应产生 <em>抵抗</em>
+所致，而不是因为 PTH <em>缺乏</em> 。假性甲状旁腺功能减退症有若干类型，每种类型都有不同的复杂遗传原因。</p>
+<h5 id="h10-h257">甲状旁腺功能减退症的症状</h5>
+<p>甲状旁腺功能减退症的症状由低钙血症引起，包括手部或口周刺痛以及肌肉痉挛。重度病例可出现手足抽搐。手足抽搐是指肌肉周期性发生痛性痉挛。</p>
+<h5 id="h10-h258">甲状旁腺功能减退症的诊断</h5>
+<ul>
+<li>验血检测甲状旁腺激素 (PTH) 和钙的水平</li>
+</ul>
+<p>甲状旁腺功能减退症患者会出现低钙血症（血钙水平低）和高磷酸盐血症（血液中的磷酸盐水平高）。低钙血症促使 PTH 分泌增加，因此血液中的 PTH
+水平应该升高以应对低钙血症。于是在低钙血症患者中，医生可根据以下血液检查结果作出诊断：</p>
+<ul>
+<li>
+<p>低 PTH 水平、甚至仍在正常范围的低水平是不合适的，提示甲状旁腺功能减退症。</p>
+</li>
+<li>
+<p>如果 PTH 水平检测不到，则提示特发性甲状旁腺功能减退症。</p>
+</li>
+<li>
+<p>PTH 水平高提示假性甲状旁腺功能减退症或维生素 D 代谢异常。</p>
+</li>
+</ul>
+<h5 id="h10-h259">甲状旁腺功能减退症的治疗</h5>
+<ul>
+<li>钙和维生素 D</li>
+</ul>
+<p>对于术后甲状旁腺功能减退症患者，一般只需要口服钙和维生素 D 补充剂。</p>
+<p>有时需要经静脉补钙。</p>
+<p>如果钙和维生素 D
+补充剂对甲状旁腺功能减退症的效果不佳，医生可能会开处方使用重组甲状旁腺激素治疗。重组甲状旁腺激素可降低发生甲状旁腺功能减退症长期并发症（例如高钙尿症和骨矿物质密度降低）的风险，并减少钙和维生素
+D 的必需剂量。医生会监测患者血液中的钙和磷酸盐水平，可能需要增加或减少重组甲状旁腺激素的剂量。</p>
+<h4 id="h10-h260">甲状旁腺肿瘤</h4>
+<p>甲状旁腺位于甲状腺附近。但其确切位置、甚至是腺体总数都存在相当大的变异性。甲状旁腺分泌甲状旁腺激素 (PTH)，PTH
+通过其对骨、肾和肠道的作用调节血液和组织内的钙水平。</p>
+<p>大多数甲状旁腺肿瘤为良性（非癌性）。甲状旁腺肿瘤会分泌甲状旁腺激素 (PTH)，分泌量远高于甲状旁腺的正常分泌水平。</p>
+<p>PTH
+水平升高（称为甲状旁腺功能亢进症）可导致血钙水平升高（高钙血症）。起初，高钙血症患者会出现虚弱和疲劳、便秘、食欲不振、注意力不集中、记忆力减退和排尿增多。如果严重，高钙血症会导致意识错乱并最终昏迷。如果这种疾病未被发现及治疗，可危及生命。</p>
+<p>（另见甲状旁腺功能概述和图。）</p>
+<h5 id="h10-h261">甲状旁腺腺瘤</h5>
+<p>甲状旁腺腺瘤是良性肿瘤，会过量分泌 PTH，导致甲状旁腺功能亢进症。除了高钙血症之外，甲状旁腺功能亢进症还会导致</p>
+<ul>
+<li>
+<p>低磷血症（血液中的磷酸盐水平低）</p>
+</li>
+<li>
+<p>骨内储存的钙和磷酸盐被释放入血（骨重吸收），导致骨质疏松症</p>
+</li>
+</ul>
+<p>甲状旁腺腺瘤通常作为孤立性肿瘤发生，更常见于老年女性。然而，遗传性多发性内分泌肿瘤 (MEN) 综合征患者可能发生多发性甲状旁腺腺瘤。MEN
+综合征是罕见的遗传性疾病，若干内分泌腺（直接将激素释放入血的腺体）会形成良性（非癌性）或恶性（癌性）肿瘤。或者，内分泌腺可能只是肿大但不形成肿瘤。</p>
+<p>大多数甲状旁腺腺瘤无症状，在由于其他原因验血后显示血钙水平高时才会被发现。如果出现症状，则通常由高钙血症或肾结石引起。</p>
+<p>医生会根据高钙血症患者的 PTH 水平升高而诊断甲状旁腺功能亢进症。如果医生发现 PTH 水平升高，需进一步做以下检查：</p>
+<ul>
+<li>
+<p>测定血液和尿液中的钙水平</p>
+</li>
+<li>
+<p>测定血液和尿液中的磷酸盐水平</p>
+</li>
+<li>
+<p>影像学检查（评估骨密度并确定是否存在肾结石）</p>
+</li>
+</ul>
+<p>医生有时会进行各种影像学检查，例如高分辨率计算机断层扫描 (CT) 并联合或不联合活检、磁共振成像
+(MRI)、高分辨率超声，或者血管造影术，以在手术前识别腺瘤。</p>
+<p>治疗方法通常是手术切除受影响的甲状旁腺。对于钙水平仅轻度升高而没有症状或并发症的患者，医生可能会转而采用定期监测病情（称为主动监测）的策略。</p>
+<p>有时，医生会开西那卡塞或依特卡肽等药物来减少 PTH 的分泌。</p>
+<h5 id="h10-h262">甲状旁腺癌</h5>
+<p>甲状旁腺癌很少见。</p>
+<p>甲状旁腺癌的危险因素包括</p>
+<ul>
+<li>
+<p>颈部放射治疗</p>
+</li>
+<li>
+<p>甲状旁腺肿瘤家族史</p>
+</li>
+<li>
+<p>多发性内分泌肿瘤 (MEN) 综合征</p>
+</li>
+</ul>
+<p>由甲状旁腺癌引起的甲状旁腺功能亢进症和高钙血症比由甲状旁腺腺瘤引起的更严重。</p>
+<p>症状由高钙血症引起，包括虚弱和疲劳、便秘、食欲不振、注意力不集中、记忆力减退、意识错乱和排尿增多。</p>
+<p>医生在诊断甲状旁腺癌时，会验血检测 PTH
+水平是否升高，并通过影像学检查来定位肿瘤。由于甲状旁腺癌的一些危险因素往往在家族中遗传，医生有时会建议对家族成员进行基因筛查。</p>
+<p>甲状旁腺癌通常手术切除。有时也需要进行放射治疗和/或化疗。</p>
+<p>甲状旁腺癌通常生长缓慢。如果外科医生能够彻底切除整个腺体，则患者实现长期无复发生存的可能性很大。任何复发的癌症通常生长缓慢，并在颈部局部扩散。甲状旁腺癌偶尔会转移（扩散到身体其他部位）。</p>
+<h3 id="h10-h263">垂体疾病</h3>
+<h4 id="h10-h264">垂体概述</h4>
+<p>小知识</p>
+<p>垂体是一个豌豆大小的腺体，位于脑基底部的骨性结构（蝶鞍）中。蝶鞍保护着垂体，但小得几乎没有留有垂体增大的空间。</p>
+<p>垂体调控着其他许多内分泌腺的功能，因此它有时也被称为主腺。而垂体主要由恰好位于大脑中垂体上方部位的下丘脑控制调节。通过感知垂体调控下的腺体（靶腺）产生的激素水平，下丘脑或垂体就能决定靶腺需要刺激的强度。</p>
+<p>垂体及其靶器官</p>
+<p>垂体有两个不同的部分：</p>
+<ul>
+<li>
+<p>前叶，占垂体重量的 80%</p>
+</li>
+<li>
+<p>后叶</p>
+</li>
+</ul>
+<p>前后两叶由垂体柄与下丘脑连接，垂体柄由包含血管和神经细胞的投射束（神经纤维或轴突）组成。下丘脑释放的激素通过连接垂体的血管控制垂体前叶。它通过神经冲动调控垂体后叶功能。</p>
+<p>并不是所有由垂体激素都是持续产生的。大多数为每一到三小时脉冲式释放一次，其活性和非活性期也在变化。促肾上腺皮质激素
+(ACTH)、生长激素和催乳素等有些激素遵从昼夜节律：激素水平在一天内周期性升降，通常峰值出现在刚睡醒时，谷值出现在即将入睡时。其它激素的水平根据其它因素而变化。其他激素的水平随某些因素而变化，如调控生育功能的黄体生成素和卵泡刺激素在女性的月经周期中发生变化。</p>
+<p>垂体：主腺</p>
+<p>垂体：主腺</p>
+<p>垂体：主腺垂体是一个豌豆大小的腺体，位于大脑基底部，能产生一些激素。其产生的每种激素都会作用于身体的特定部位（靶器官或组织）。由于垂体控制着大部分其他内分泌腺的功能，它常被称为主腺。
+<strong>激素</strong>| <strong>靶器官</strong>
+促肾上腺皮质激素 (ACTH)| 肾上腺
+β-黑色细胞刺激素| 皮肤
+内啡肽| 脑和免疫系统
+脑啡肽| 脑
+卵泡刺激素| 卵巢或睾丸
+生长激素| 肌肉和骨骼
+黄体生成素| 卵巢或睾丸
+催产素<em>| 子宫和乳腺
+泌乳素| 乳腺
+促甲状腺激素| 甲状腺
+加压素（抗利尿激素）</em>| 肾脏
+*这些激素在下丘脑生成，但储存在垂体，并从中释放。</p>
+<p>*这些激素在下丘脑生成，但储存在垂体，并从中释放。</p>
+<h5 id="h10-h265">前叶激素</h5>
+<p>垂体前叶产生和释放（分泌）6 种主要激素：</p>
+<ul>
+<li>
+<p><strong>促肾上腺皮质激素</strong> (ACTH)，也称为促皮质素，刺激肾上腺生成皮质醇和其他激素</p>
+</li>
+<li>
+<p><strong>卵泡刺激素</strong> 和<strong>黄体生成素</strong> （促性腺激素），刺激睾丸生成精子、卵巢生成卵子、性器官分泌性激素（睾酮和雌激素）</p>
+</li>
+<li>
+<p><strong>生长激素</strong> ，调控机体生长和发育，通过刺激肌肉形成和减少脂肪组织而对体形有重要影响</p>
+</li>
+<li>
+<p><strong>泌乳素，</strong> 刺激乳腺产生乳汁</p>
+</li>
+<li>
+<p><strong>促甲状腺激素，</strong> 刺激甲状腺分泌甲状腺激素</p>
+</li>
+</ul>
+<p>前叶还生成多种其他激素，包括使肤色变黑的激素（β-促黑素细胞激素）、抑制痛觉（脑啡肽和内啡肽）以及协助调控免疫系统（内啡肽）的激素。</p>
+<h5 id="h10-h266">后叶激素</h5>
+<p>垂体后叶只产生 2 种激素：</p>
+<ul>
+<li>
+<p>加压素</p>
+</li>
+<li>
+<p>催产素</p>
+</li>
+</ul>
+<p>加压素（也称抗利尿激素）可控制肾脏排水量，因此对维持体内水平衡非常重要。</p>
+<p>催产素可在分娩期间以及分娩后不久使子宫收缩，避免过量出血。催产素还会刺激乳腺导管收缩，从而使哺乳期女性的乳汁流向乳头（顺流）。催产素在男性和女性中还有一些其他作用。</p>
+<h5 id="h10-h267">垂体功能异常</h5>
+<p>垂体功能异常通常是由一种非恶性肿瘤（腺瘤）的生长所致。肿瘤可导致一种或多种垂体激素产生过多，也可通过压迫正常垂体细胞引起一种或多种激素分泌不足。</p>
+<p>肿瘤还可能引起垂体增大，激素分泌可能会受到干扰，也可能不受干扰。有时垂体肿瘤自身可过多分泌一种激素，同时又压迫垂体细胞导致另一种激素分泌不足。</p>
+<p>有时，过多的脑脊液会填满垂体周围的间隙，并对垂体造成压迫（导致空蝶鞍综合征）。这种压力可能导致垂体生成的激素过量或不足。</p>
+<p>一种垂体激素过少或过多，可引起许多症状。</p>
+<p><strong>垂体激素分泌过多</strong> 会引起以下疾病：</p>
+<ul>
+<li>
+<p>肢端肥大症或巨人症：生长激素</p>
+</li>
+<li>
+<p>库欣病：促肾上腺皮质激素 (ACTH)</p>
+</li>
+<li>
+<p>乳溢症（男性或非哺乳期女性出现乳汁分泌）：泌乳素</p>
+</li>
+<li>
+<p>勃起功能障碍：泌乳素</p>
+</li>
+<li>
+<p>不育（尤其是女性）：泌乳素</p>
+</li>
+</ul>
+<p><strong>垂体激素分泌不足</strong> 会引起以下疾病：</p>
+<ul>
+<li>
+<p>精氨酸加压素缺乏症：加压素</p>
+</li>
+<li>
+<p>垂体功能减退症：多种激素</p>
+</li>
+</ul>
+<p>医生通过几种检查手段来诊断垂体功能异常。最常用的磁共振成像 (MRI)
+影像学检查可显示垂体是否增大（例如，存在垂体肿瘤时）或缩小（例如，发生垂体功能减退症时）。通常据此确定腺体中是否有肿瘤存在。</p>
+<p>医生能通过简单的血液检查测出垂体激素水平。根据病人的症状，选择检测哪种垂体激素的水平。一些垂体激素的水平不易测定，因为这些激素水平在一天中随着机体的需要而波动巨大。对于这些激素，随机检测血液样本常不能提供有用的信息。</p>
+<p>对这样一些激素，医生给病人一种在正常情况下能影响激素产生的药物，然后再测定这些激素的水平。例如，给病人注射胰岛素，则病人的促肾上腺皮质激素、生长激素和泌乳素水平都会增高。医生往往不直接检测生长激素水平，而是检测另一种激素，即胰岛素样生长因子-1（IGF-1）。生长激素常突然升高并迅速下降，而IGF-1水平反映每日整体的生长激素分泌。因此解释垂体激素的血液检查结果是十分复杂的。</p>
+<h4 id="h10-h268">精氨酸 加压素缺乏症（中枢性尿崩症）</h4>
+<h5 id="h10-h269">（加压素敏感性尿崩症）</h5>
+<p>小知识</p>
+<p>精氨酸加压素缺乏症（中枢性尿崩症）是指加压素（抗利尿激素）缺乏导致过量生成非常稀的尿液（多尿）。</p>
+<ul>
+<li>
+<p>精氨酸加压素缺乏症有若干病因，包括脑肿瘤、脑损伤、脑部手术、结核病以及一些其他疾病。</p>
+</li>
+<li>
+<p>主要症状是极度口渴和多尿。</p>
+</li>
+<li>
+<p>诊断依靠尿液检测、血液检测和禁水试验。</p>
+</li>
+<li>
+<p>精氨酸加压素缺乏症患者通常使用加压素或去氨加压素药物治疗。</p>
+</li>
+</ul>
+<p>（另见垂体概述。）</p>
+<p>加压素是由下丘脑（位于垂体正上方的脑部区域）生成、储存在垂体后叶并从中释放的一种激素。加压素可通过给肾脏发信号使其减少尿液生成量来调节体内含水量。因为利尿剂可
+<em>增加</em> 尿液的生成，所以加压素以前被称为 <em>抗</em> 利尿激素。</p>
+<h5 id="h10-h270">精氨酸加压素缺乏症的病因</h5>
+<p><strong>精氨酸 加压素缺乏症</strong>由加压素缺乏引起。加压素缺乏可能是：</p>
+<ul>
+<li>
+<p>遗传性的</p>
+</li>
+<li>
+<p>由其他病变引起</p>
+</li>
+<li>
+<p>不明原因</p>
+</li>
+</ul>
+<p>可引起精氨酸加压素缺乏症的其他疾病包括：</p>
+<ul>
+<li>
+<p>下丘脑或垂体手术期间发生的意外损伤</p>
+</li>
+<li>
+<p>脑损伤，尤其是颅底骨折</p>
+</li>
+<li>
+<p>肿瘤</p>
+</li>
+<li>
+<p>结节病</p>
+</li>
+<li>
+<p>结核病</p>
+</li>
+<li>
+<p>通向大脑的动脉中的动脉瘤（动脉壁隆起）</p>
+</li>
+<li>
+<p>通向大脑的动脉阻塞</p>
+</li>
+<li>
+<p>某些形式的脑炎</p>
+</li>
+<li>
+<p>某些形式的脑膜炎</p>
+</li>
+<li>
+<p>罕见疾病朗格汉斯细胞组织细胞增多症</p>
+</li>
+</ul>
+<p>某些其他疾病也会导致口渴和排尿增加。例如，在妊娠后半期，可能会出现一种称为妊娠期尿崩症的罕见疾病。这种疾病的发生是因为胎盘产生了一种会破坏加压素的酶。</p>
+<p><strong>精氨酸加压素抵抗症</strong> （肾性尿崩症）是一种疾病，发生该病时加压素含量充足，但肾脏异常导致其对加压素无反应。</p>
+<h5 id="h10-h271">精氨酸加压素缺乏症的症状</h5>
+<p>症状可发生在任何年龄，可缓慢发生或突然起病。通常只有以下症状：</p>
+<ul>
+<li>
+<p>过度口渴</p>
+</li>
+<li>
+<p>尿量过多</p>
+</li>
+</ul>
+<p>患者排尿过多，经常在夜间因小便醒来。病人可饮入大量的液体（每天可高达3-30升）以补充经尿液丢失的水分。冰水往往是首选饮料。一旦无法补偿，就会很快出现脱水，进而导致低血压和休克。病人持续排出大量稀释性尿液，在夜间尤为明显。</p>
+<h5 id="h10-h272">精氨酸加压素缺乏症的诊断</h5>
+<ul>
+<li>禁水试验</li>
+</ul>
+<p>对于多尿患者，医生会怀疑存在精氨酸加压素缺乏症。首先检查尿糖以排除糖尿病（导致排尿过多的一个更常见的原因）。血液检查提示许多电解质水平异常，包括血钠升高。</p>
+<p><strong>禁水试验</strong> 是诊断精氨酸加压素缺乏症的最佳检查。在禁水试验中，患者需在 12
+小时左右的时间内禁水，医生在此期间会定时检测尿量、血电解质水平和体重。由医生全程监护试验中病人的情况。在 12
+小时结束时或更早时间，如果患者血压下降、心率加快或体重减轻 5%
+以上，医生会停止试验，并注射加压素。如果使用加压素后，患者的多尿症状消失、尿渗透压增加、血压上升以及心率恢复正常，那么精氨酸加压素缺乏症的诊断就可以成立。如注射加压素后多尿症状持续存在、尿渗透压仍低、血压和心率未恢复，则诊断为精氨酸加压素抵抗症。</p>
+<p>医生有时会测量血液中循环加压素或和肽素（加压素激素的一部分）的水平，以确认精氨酸加压素缺乏症。然而，加压素与和肽素水平难以测量，且这些检测并非常规可提供。非禁水情况下测定和肽素和加压素水平通常对诊断没有帮助。此外，禁水试验的结果非常准确，因此通常不需要直接测量加压素或和肽素。</p>
+<h5 id="h10-h273">精氨酸加压素缺乏症的治疗</h5>
+<ul>
+<li>Desmopressin</li>
+</ul>
+<p>去氨加压素（一种长效加压素）作为鼻喷剂使用，每天两次，有时也可作为片剂服用或作为注射剂用于皮下或静脉注射。调整剂量使机体保持水平衡且尿量正常。加压素过量使用会导致体液潴留、肿胀和其他问题。精氨酸加压素缺乏症如在进行手术或神志不清，则应注射加压素治疗。</p>
+<p>有时，可用噻嗪类利尿剂和吲哚美辛等前列腺素抑制剂控制精氨酸加压素缺乏症。这种联合用药可能有助于将尿量减少到正常水平。对于精氨酸加压素缺乏症严重的患者，利尿剂不太可能完全缓解症状。前列腺素抑制剂也可对减少因精氨酸加压素抵抗症而产生的尿量有一定作用。</p>
+<h4 id="h10-h274">空泡蝶鞍综合征</h4>
+<p>在空泡蝶鞍综合征中，蝶鞍（脑底可容纳垂体的骨性结构）充满脑脊液，致使部分或完全压迫垂体，并可能使蝶鞍增大。</p>
+<p>（另见垂体概述。）</p>
+<p>正常情况下分隔脑脊液和蝶鞍的组织屏障在空泡蝶鞍综合征患者中出现缺陷。因此，脑脊液会对垂体和蝶鞍壁造成更大的压力。蝶鞍可能增大，垂体可能萎缩，导致影像学检查显示蝶鞍有空泡。</p>
+<p>空泡蝶鞍综合征最常见于超重和患高血压的中年妇女。较少情况下发生在垂体手术、放疗、或垂体肿瘤梗死（坏死）后。</p>
+<p>空泡蝶鞍综合征可以完全没有症状，也极少出现严重的症状。大约半数患者有头痛，一些患者有高血压。少数患者有的脑脊液鼻漏或视力障碍。</p>
+<p>空蝶鞍综合征可通过计算机断层扫描 (CT) 或磁共振成像 (MRI)
+进行诊断。可通过检测血液中的激素水平来检查垂体功能，以排除激素过量或不足。但垂体功能通常是正常的。</p>
+<p>很少需要治疗。只有当垂体生成的激素过多或过少时（取决于哪些激素受到影响），才给予治疗。治疗方法可以是补充缺乏的激素或给予减少激素过量生成的药物。</p>
+<h4 id="h10-h275">垂体增大</h4>
+<p>小知识</p>
+<p>垂体增大通常归因于肿瘤，但也可能是由于垂体出血或受累于一些其他疾病（如结核病或结节病）所致。</p>
+<p>在有些情况下，垂体增大是由增生（细胞数量增加）所致，而增生可能是因其他腺体分泌的激素水平低而引起（例如，甲状腺分泌的甲状腺激素水平低会导致垂体增大，从而增加促甲状腺激素的生成）。垂体在妊娠期间也会因增生而正常增大。导致增大的这些原因很少引发症状。</p>
+<p>在另一些情况下，垂体增大可能引起头痛等症状。因为日益增大的垂体常常会压迫垂体上方的视神经，可能会出现视野缺损。视野缺损开始时通常只影响双眼最外侧的视野。</p>
+<p>同时可发生垂体激素产生过多或不足。</p>
+<p>诊断依据是计算机断层扫描 (CT) 或磁共振成像 (MRI)。通过检测血液中的激素水平来检查垂体功能。</p>
+<p>治疗取决于垂体增大的病因。例如，如果增大是由肿瘤所致，则可根据肿瘤的类型、大小和引起的症状，采用手术、放疗或药物治疗肿瘤。</p>
+<p>（另见垂体概述。）</p>
+<h4 id="h10-h276">泌乳素瘤</h4>
+<p>小知识</p>
+<p>泌乳素瘤是由垂体特殊细胞（泌乳素细胞）组成的非癌性垂体肿瘤。泌乳素瘤最常见的症状是乳溢症，即男性或女性在孕期和孕后以外的时间分泌母乳。</p>
+<ul>
+<li>
+<p>泌乳素瘤引起垂体分泌过多的泌乳素（高泌乳素血症）。</p>
+</li>
+<li>
+<p>高泌乳素血症可导致男性和女性溢乳或非预期泌乳以及不育。</p>
+</li>
+<li>
+<p>诊断需要依靠检测血液中泌乳素水平。</p>
+</li>
+<li>
+<p>进行放射检查以找出病因。</p>
+</li>
+<li>
+<p>如果单用药物无法控制泌乳素生成，或不能使肿瘤缩小，则可能进行手术，有时也可能进行放疗。</p>
+</li>
+</ul>
+<p>（另见垂体概述。）</p>
+<p>在男性和女性中，乳溢症的最常见病因是垂体有分泌催乳素的肿瘤（泌乳素瘤）。泌乳素是刺激乳房产生乳汁的激素。</p>
+<p>初诊时，泌乳素瘤通常非常小。男性的泌乳素瘤往往比女性更大，这可能是因为男性发现的时间较晚。</p>
+<p>垂体正上方的其他肿瘤不产生泌乳素，但如果它压迫了垂体柄，则也可以增加泌乳素的分泌。压迫垂体柄能够防止多巴胺激素到达垂体，多巴胺通常可 <em>降低</em>
+泌乳素的生成。</p>
+<p>泌乳素分泌过多和乳溢症的发生还可能由药物（包括吩噻嗪类、某些治疗高血压的药物
+[特别是甲基多巴和维拉帕米]、阿片类药物和避孕药）以及垂体外的某些疾病引起。这类疾病包括甲状腺不够活跃（甲状腺功能减退）、慢性肾病、肝脏疾病和某些肺癌。</p>
+<p>您知道吗？</p>
+<ul>
+<li>乳溢症在男性和女性中均会发病。</li>
+</ul>
+<h5 id="h10-h277">泌乳素瘤的症状</h5>
+<p>尽管意外泌乳可能是泌乳素瘤的唯一症状，但许多女性患者还会出现月经停止（闭经）或月经次数减少。有泌乳素瘤的女性的雌激素水平通常较低，这会使阴道干涩，从而引起性交不适。有些女性还会出现性欲减退和多毛症（面部和身体毛发过度生长）。一些女性（罕见情况下也包括一些男性）不育。</p>
+<p>男性泌乳素瘤患者中约有三分之二对性失去兴趣（性欲减退），并出现勃起功能障碍。他们的睾酮水平通常较低。</p>
+<p>女性雌激素水平低、男性睾酮水平低会增加骨质疏松症的风险。</p>
+<p>如果泌乳素瘤较大，则可能会压迫垂体正上方的脑神经，引起患者头痛或在特定视野看不清。</p>
+<h5 id="h10-h278">泌乳素瘤的诊断</h5>
+<ul>
+<li>
+<p>检测血液中的催乳素水平</p>
+</li>
+<li>
+<p>计算机断层扫描或磁共振成像</p>
+</li>
+</ul>
+<p>如果女性出现月经稀少或闭经或是在非正常时间有乳汁分泌（乳溢），通常怀疑存在泌乳素瘤。如果男性性欲减退且血液睾酮水平下降，特别是有泌乳表现时，可怀疑是乳溢症。</p>
+<p>确诊依靠发现血中泌乳素水平升高。</p>
+<p>为了检查垂体附近有无泌乳素瘤或其他肿瘤，进行计算机断层扫描 (CT) 或磁共振成像
+(MRI)。如果没有发现肿瘤，也没有其他引起高泌乳素水平的原因（如药物），最大可能的病因，尤其对于女性患者，仍然是垂体肿瘤。在这种情况下，肿瘤可能太小而不能被扫描检查发现。</p>
+<p>如果影像学检查发现泌乳素瘤较大，眼科专家需要对患者进行视野检测以明确肿瘤对视力的影响。</p>
+<h5 id="h10-h279">泌乳素瘤的治疗</h5>
+<ul>
+<li>
+<p>抑制催乳素生成的药物</p>
+</li>
+<li>
+<p>有时进行手术或放疗</p>
+</li>
+</ul>
+<p>模拟多巴胺作用的药物可用于治疗，多巴胺是大脑中一种能阻断泌乳素合成的化学物质。治疗药物包括溴隐亭和卡麦角林。这些药物为口服药，必须持续用药才有效。然而，有时患者可以安全地停用这些药物。</p>
+<p>在大多数人中，这些药物可降低催乳素水平，从而恢复经期，停止乳溢症（男/女），并使女性雌激素水平和男性睾酮水平升高。这些药物通常能够使患者恢复生育力。药物常能缩小肿瘤和改善视力问题。</p>
+<p>当病人的泌乳素水平不是很高，而且CT或MRI检查显示只有一个很小的泌乳素瘤或完全没有肿瘤时，医生可能不建议治疗。这可能适用于没有因高泌乳素水平而导致不孕的、具有正常月经的、且没有受溢乳困扰的妇女，以及睾酮水平不低的男性。</p>
+<p>为了克服泌乳素瘤导致低雌激素水平的影响，可以使用雌激素或含有雌激素的口服避孕药治疗有小泌乳素瘤且无怀孕意愿，以及未接受多巴胺激动剂治疗的女性。但是雌激素治疗不会缩小肿瘤。大多数专家推荐至少两年内每年进行一次
+CT 或 MRI 检查以确定肿瘤没有实质性地增大。</p>
+<p>对于有较大肿瘤的患者，医生通常采用类似多巴胺的药物（多巴胺激动剂，如溴隐亭或卡麦角林）进行治疗或做手术治疗。如果药物能够降低泌乳素水平而且使症状消失，那么不需要进行外科手术。这类药物总体安全，但当它们以远大于治疗泌乳素水平升高时使用的剂量治疗帕金森病时，曾报告出现心脏瓣膜过量结缔组织形成（纤维化）和瓣膜漏血。在按照泌乳素瘤治疗剂量接受治疗的患者中进行的后续研究并未显示对心脏瓣膜存在上述相同的影响。</p>
+<p>虽然手术对治疗小的和大的泌乳素瘤也有效，但通常不是首选，这是因为药物治疗不仅安全有效而且容易实施。然而，对于肿瘤较大、对药物没有反应或不耐受药物且有神经或视觉症状的患者，可能需要手术。</p>
+<p>如必须进行手术治疗，多巴胺激动剂可在手术前使用，帮助缩小肿瘤。术后也需要使用此类药物，这是因为大的分泌泌乳素的肿瘤不可能通过手术完全治愈。泌乳素瘤偶尔会缩小并减少分泌泌乳素，因此，可停用多巴胺激动剂，而泌乳素水平不会再次升高。停用多巴胺激动剂的情况更多见于肿瘤较小的患者和怀孕后的女性。</p>
+<p>与其他垂体肿瘤一样，如果药物或手术治疗对泌乳素瘤无效，有时需要采用放射治疗。</p>
+<h4 id="h10-h280">巨人症及肢端肥大症</h4>
+<p>小知识</p>
+<p>生长激素生成过多导致过度生长。如果这种情况发生在儿童时期，则称为<strong>巨人症</strong> 。如果这种情况发生在成人时期，则称为<strong>肢端肥大症</strong> 。</p>
+<ul>
+<li>
+<p>生长激素的过度分泌几乎都是由良性垂体肿瘤所致。</p>
+</li>
+<li>
+<p>患病儿童身材非常高大，而成年患者出现骨骼畸形但不再长高。</p>
+</li>
+<li>
+<p>心脏衰竭、虚弱和视力问题十分常见。</p>
+</li>
+<li>
+<p>诊断依据是血液检查以及头颅和手部影像学检查。</p>
+</li>
+<li>
+<p>可进行头部计算机断层扫描 (CT) 或磁共振成像 (MRI) 查找病因。</p>
+</li>
+<li>
+<p>生长激素过度分泌的治疗是手术、放射治疗和药物治疗相结合的综合治疗。</p>
+</li>
+</ul>
+<p>（另见垂体概述。）</p>
+<p>生长激素是垂体前叶生成的。生长激素刺激骨骼、肌肉和许多内脏器官生长。生长激素过多可引起这些组织异常旺盛的生长。生长激素的过度分泌几乎都是由良性垂体肿瘤（腺瘤）所致。某些少见的胰腺和肺部肿瘤也能产生一些可刺激垂体生成过量的生长激素，导致相似的临床表现。</p>
+<h5 id="h10-h281">巨人症和肢端肥大症的症状</h5>
+<p>如果生长激素过量生成起源于儿童骨骺生长板（骨末端的骨生长部位）闭合之前，则这种状况会引起巨人症。长骨过度增长。患者身形异常巨大，而手臂和腿变长。青春期可能延迟，生殖器可能发育不全。</p>
+<p>大部分病人生长激素过度分泌开始于 30 至 50
+岁之间，在骨骼的生长板闭合很久以后才出现。因此，成人生长激素增多不导致骨骼增长，但会导致肢端肥大症，这时骨骼发生变形而不是变长。由于这种变化缓慢出现，常常许多年后才被发现。</p>
+<p>您知道吗？</p>
+<ul>
+<li>肢端肥大症的女性患者可在非哺乳期泌乳。</li>
+</ul>
+<p>肢端肥大症</p>
+<p>这张照片显示一个人的额头和鼻子增大、下巴突出和皮肤增厚。</p>
+<p>© Springer Science+Business Media</p>
+<p>患者的面部特征变得粗大，手和脚肿大。需要更大的戒指、手套和鞋帽。颚骨（下颌骨）的过度生长会导致颚突出（下颌前突）。下颌骨长大，下巴异常突出（凸颌），而且由于喉部软骨增厚导致声音低沉沙哑。由于肋骨变厚形成桶状胸。关节疼痛很常见。许多年后可能发生致残性的退行性关节炎。</p>
+<p>巨人症</p>
+<p>右边的女性在婴儿时被诊断为巨人症。她比站在左边的母亲高几英尺。</p>
+<p>BETTINA CIRONE/科学图片库</p>
+<p>在巨人症和肢端肥大症，舌体变大且沟痕增多。体毛粗糙、明显变黑，而且皮肤变厚。皮肤皮脂腺和汗腺变大，汗多，经常带有难闻的气味。</p>
+<p>心脏通常会扩大，其功能可能会严重损伤，随后发生心力衰竭。身体其他器官可能增大。</p>
+<p>有时由于增生的组织压迫神经，患者会出现感觉功能障碍和上下肢无力。而将信息从眼部传递到大脑的神经也有可能受压，这将导致视力丧失，特别是外侧视野。同时大脑受压可引起剧烈头痛。</p>
+<p>几乎所有肢端肥大症女性患者都有月经紊乱。由于泌乳素水平升高，某些女性即使不在哺乳期也会泌乳（乳溢症）。大约三分之一的男性肢端肥大症患者会发生勃起功能障碍。</p>
+<p>发生糖尿病、高血压、睡眠呼吸暂停和某些可能癌变的肿瘤（特别是累及大肠的肿瘤）的可能性也会增加。未治疗的肢端肥大症患者预期寿命将缩短。</p>
+<h5 id="h10-h282">巨人症和肢端肥大症的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>影像学检查</p>
+</li>
+</ul>
+<p>儿童的快速生长在初期可能看起来无异常。然而，异常的过度生长最后会变得很明显。</p>
+<p>而对于成年患者，由于生长激素过高引起的改变发展缓慢，因此肢端肥大症经常在最初症状出现后许多年才被诊断。过去许多年拍摄的系列照片可以帮助医生确立这一诊断。</p>
+<p>头颅影像学检查可能显示骨骼增厚，鼻窦增大。双手X线片可显示指尖骨增厚和骨周围组织肿胀。</p>
+<p>血糖和血压水平可增高。</p>
+<p>为了检查垂体内有无异常增生物，通常会进行计算机断层扫描 (CT) 或磁共振成像
+(MRI)。由于在诊断前许多年肢端肥大症就可能已经存在，大多数病人经过上述扫描常可发现肿瘤。</p>
+<p>可通过血液检查进行确诊，检查结果通常会显示生长激素和胰岛素样生长因子-1（IGF-1）水平均增高。由于生长激素是呈短脉冲式释放，而且其水平可以发生剧烈的波动，甚至没有肢端肥大症的人也可能这样。医生必须给予在正常情况下可抑制生长激素水平的某种物质，最常用的是一份葡萄糖饮品，结果显示正常的抑制作用未出现。当肢端肥大症的临床特征明显，IGF-1
+水平高，或者 CT 或 MRI 显示垂体内有肿瘤时，则不必进行这项检查。</p>
+<p>一旦确诊为肢端肥大症，通常会进行其他检查，以检测可能已发生的并发症，如糖尿病、高血压或消化系统肿瘤。</p>
+<h5 id="h10-h283">巨人症和肢端肥大症的治疗</h5>
+<ul>
+<li>
+<p>手术</p>
+</li>
+<li>
+<p>放疗</p>
+</li>
+<li>
+<p>药物</p>
+</li>
+</ul>
+<p>停止或减少生长激素的过度生成很困难。医生可能需要联合使用手术、放射治疗和药物治疗。</p>
+<h6 id="h10-h284">手术</h6>
+<p>对大多数肿瘤引起巨人症和肢端肥大症的患者而言，由有经验的外科医生做手术切除垂体瘤被认为是最佳首选疗法。在大多数病例中，通常不会引起其他垂体激素的缺乏。</p>
+<p>遗憾的是，肿瘤在被发现时，通常已经很大，单纯手术往往不能治愈。术后通常需要长期药物治疗。</p>
+<p>放射治疗有时用作后续治疗，特别是术后仍残存大量肿瘤病灶以及肢端肥大症的症状在实施其他治疗后仍持续存在时。</p>
+<h6 id="h10-h285">药物</h6>
+<p>还可以使用药物治疗生长激素水平升高。作用于肿瘤以抑制生长激素分泌的药物和阻断生长激素与其受体相互作用的药物已经上市销售。这两类药物均可减轻与生长激素分泌过多相关的症状。</p>
+<p>应根据患者具体情况选择治疗药物，但大多数患者会使用一类被称为生长抑素受体配体的药物，这类药物可减少生长激素的分泌，从而减少 IGF-1
+的生成。在许多病例中，这类药物也会缩小肿瘤。这类药物包括奥曲肽、兰瑞肽和帕瑞肽。每种药物通常每月给药一次。</p>
+<p>培维索孟是一种生长激素受体阻滞剂，也用于治疗肢端肥大症。它可能对对生长抑素受体配体无反应的患者有用。它通过干扰肿瘤产生的生长激素的作用来减少 IGF-1
+的生成。该药物每日皮下注射一次，对大多数人而言，当剂量增至适当水平时有效。</p>
+<p>偶尔会使用卡麦角林治疗肢端肥大症，尤其是血清 IGF-1
+水平未明显高于正常值的较轻微病例。卡麦角林不如生长抑素受体配体有效，但该药物采用口服而非注射的给药方式，因此在有些患者中可能更受欢迎。</p>
+<p>上述所有药物只要坚持使用，对控制许多患者的肢端肥大症都有效；但不能治愈该病。</p>
+<h6 id="h10-h286">放疗</h6>
+<p>放疗会对肿瘤进行单次或多次更小剂量的照射，创伤性低于手术。但放疗可能需要数年时间才能完全发挥减少生长激素分泌的作用。在等待放疗完全发挥作用的时间里，患者可以使用生长抑素受体配体。</p>
+<p>之后，放疗经常导致其他垂体激素缺乏，因为正常组织通常也会在放疗中受累。</p>
+<p>可以使用两种类型的放疗：</p>
+<ul>
+<li>
+<p>常规放疗</p>
+</li>
+<li>
+<p>立体定向放疗</p>
+</li>
+</ul>
+<p>在常规放疗中，会在 6 至 8 周的时间内向组织进行多次小剂量放射治疗。然而，常规放疗也可能损害肿瘤附近的健康组织。</p>
+<p>立体定向放射疗法采用多个不同的照射方向（因此并不总是经过相同的正常组织），旨在与多种放射类型相结合，包括直线加速器、质子束和伽玛刀。</p>
+<h4 id="h10-h287">垂体功能减退症</h4>
+<p>小知识</p>
+<p>垂体功能减退症是由垂体功能低下导致一种或多种腺体激素缺乏的疾病。</p>
+<ul>
+<li>
+<p>垂体功能减退症的症状取决于所缺乏的激素，可能包括身材矮小、不育、畏寒、疲劳和不能泌乳。</p>
+</li>
+<li>
+<p>诊断依据血液中垂体激素水平检测和垂体影像学检查。</p>
+</li>
+<li>
+<p>治疗着重于以合成激素进行替代治疗，以及对任何垂体瘤的手术和放射治疗。</p>
+</li>
+</ul>
+<p>垂体是一个豌豆大小的腺体，位于脑的底部。它可分泌许多控制多数其他内分泌腺功能的激素。（另见垂体概述。）</p>
+<h5 id="h10-h288">垂体功能减退症的病因</h5>
+<p>垂体功能减退症是一种不常见的疾病。它是由许多因素引起的，包括某些炎性疾病、垂体瘤或垂体血供不足。</p>
+<h6 id="h10-h289">原发性影响垂体的原因</h6>
+<p>垂体功能减退症的病因主要影响垂体，包括：</p>
+<ul>
+<li>
+<p>垂体肿瘤</p>
+</li>
+<li>
+<p>垂体血供不足（由于严重的失血，血栓，贫血或其他原因）</p>
+</li>
+<li>
+<p>感染</p>
+</li>
+<li>
+<p>炎性疾病（如结节病）</p>
+</li>
+<li>
+<p>抗癌单克隆抗体药物（易普利姆玛或相关药物）引起的垂体炎症</p>
+</li>
+<li>
+<p>辐射（脑部肿瘤放射治疗）</p>
+</li>
+<li>
+<p>手术切除垂体组织</p>
+</li>
+<li>
+<p>自身免疫性疾病</p>
+</li>
+<li>
+<p>手术损伤垂体或与之相关的血管以及支配神经</p>
+</li>
+<li>
+<p>创伤（如颅底骨折）</p>
+</li>
+</ul>
+<h6 id="h10-h290">主要影响下丘脑的病因</h6>
+<p>下丘脑是脑中位于垂体正上方的区域，控制垂体功能。影响下丘脑并因此影响垂体的病因包括：</p>
+<ul>
+<li>
+<p>下丘脑肿瘤</p>
+</li>
+<li>
+<p>炎性疾病</p>
+</li>
+<li>
+<p>颅脑外伤</p>
+</li>
+<li>
+<p>下丘脑激素缺乏</p>
+</li>
+</ul>
+<h5 id="h10-h291">垂体功能减退症的症状</h5>
+<p>症状取决于缺乏的是哪种垂体激素。尽管垂体功能减退症有时会突然出现非常明显的症状，但症状通常都是逐渐出现的，可以在很长时间不被发现。</p>
+<p>一些患者的垂体合成某种激素减少。更典型的是几个激素的水平同时降低（全垂体功能减退症）。生长激素、黄体生成素、卵泡刺激素的合成减少经常发生在促甲状腺素和促肾上腺皮质减少之前。</p>
+<h6 id="h10-h292">生长激素缺乏</h6>
+<p>儿童缺乏生长激素通常会导致总体生长不良和身材矮小。生长激素缺乏如果发生在成人时期，则不会影响身高，因为骨骼的生长已经停止。成人可能会出现不特定于生长激素缺乏症的症状，例如精力不足、身体成分改变（如脂肪增加和肌肉减少），以及胆固醇水平改变。</p>
+<h6 id="h10-h293">促性腺激素(卵泡刺激素和黄体生成素)缺乏</h6>
+<p>在绝经前女性中，缺乏促性腺激素可导致月经周期停止（闭经）、不孕、阴道干燥以及某些女性性征消失。</p>
+<p>对于男性而言，缺乏这类激素可导致睾丸变小（萎缩）、精子生成减少，进而引起不孕、勃起功能障碍以及某些男性性征消失。</p>
+<p>这些激素的缺乏会导致儿童的青春期延迟。卡尔曼综合征患者也会出现黄体生成素和卵泡刺激素的缺乏，这时患者还可能出现唇裂、腭裂、色盲或嗅觉缺失。</p>
+<h6 id="h10-h294">促甲状腺素缺乏症</h6>
+<p>促甲状腺素缺乏症会导致甲状腺不够活跃（甲状腺功能减退），这会引起意识模糊、畏寒、体重增加、便秘、皮肤干燥等症状。但大部分甲状腺功能减退的病因是甲状腺本身的问题，而不是因垂体激素水平下降所致。</p>
+<h6 id="h10-h295">促肾上腺皮质激素缺乏症</h6>
+<p>促肾上腺皮质激素 (ACTH)
+缺乏症会导致肾上腺不够活跃（肾上腺功能不全），这会引起疲劳、低血压、低血糖（葡萄糖）和应激耐受性下降。这是最严重的垂体激素缺乏。如果人体无法生成ACTH，人可能会死亡。</p>
+<h6 id="h10-h296">泌乳素缺乏</h6>
+<p>泌乳素缺乏可减少或消除妇女在产后分泌乳汁的能力。引起泌乳素水平降低和另外一些垂体激素缺乏的原因之一是席汉综合征，它是一种少见的分娩并发症。引起席汉综合征的典型原因是分娩时失血过多和休克，这会导致垂体被部分破坏。其症状包括疲乏、阴毛和腋毛脱落、无乳汁分泌。目前尚未发现泌乳素缺乏可以引起男性疾病。</p>
+<h6 id="h10-h297">下丘脑疾病</h6>
+<p>下丘脑是脑部靠近垂体的一个小区域。它可产生控制垂体的激素和神经冲动。因此，累及下丘脑的肿瘤可能引起垂体激素缺乏。肿瘤还可能影响控制食欲的中枢，导致肥胖。</p>
+<h6 id="h10-h298">垂体卒中</h6>
+<p>垂体卒中是由于垂体的供血血管梗死而引起的一系列症状，可导致组织破坏和出血。大多数垂体卒中的患者患有垂体瘤。症状包括剧烈头痛、颈项强直、发烧、视野缺损、以及眼球运动障碍。出血导致垂体肿胀，压迫丘脑，造成嗜睡或昏迷。垂体可能会突然停止产生激素，尤其是ACTH，导致低血压和低血糖。</p>
+<h5 id="h10-h299">垂体功能减退症的诊断</h5>
+<ul>
+<li>
+<p>血检测量激素水平</p>
+</li>
+<li>
+<p>影像学检查</p>
+</li>
+</ul>
+<p>由于垂体对其他内分泌腺有调控作用，垂体激素缺乏常使其他腺体分泌的激素减少。因此医生如发现其他腺体如甲状腺或肾上腺功能低下时，应想到垂体功能降低的可能性。当症状提示多个腺体不够活跃时，医生可能会疑诊垂体功能减退症或多腺体功能低下综合征。</p>
+<p>评估通常首先是检测垂体所生成激素（一般为促甲状腺素、催乳素、黄体生成素和卵泡刺激素）的血液水平，并同时检测由靶器官所产生激素（一般为甲状腺激素、男性睾酮和女性雌激素）的水平。</p>
+<p>例如，由于垂体功能障碍导致甲状腺功能减退的病人不仅有甲状腺激素水平低下，垂体分泌的促甲状腺素水平也可能低下或正常偏低。相比之下，由甲状腺本身发生功能障碍导致的甲状腺功能减退会引起甲状腺激素水平低、促甲状腺素水平
+<em>高</em> 。</p>
+<p>评估垂体分泌生长激素的情况是很困难的，因为没有任何一个血液水平可以准确反映这种情况。通常，身体每晚有数个生长激素分泌高峰，分泌的激素会被迅速使用。这样，在任何某个给定时间点的生长激素血浓度都不能表明这一天内生长激素的产生是否正常。因此，医生们转而通过测定血液中胰岛素样生长因子-1（IGF-1）的水平来评估生长激素。IGF-1的产生受生长激素调控，IGF-1的水平随垂体分泌的生长激素的总量缓慢而成比例地变化。对于婴幼儿，医生则测定类似物质胰岛素样生长因子结合蛋白
+3 (IGFBP-3) 的水平。检测 IGF-1 不足以诊断成人生长激素缺乏症，因为 IGF-1
+水平正常的人仍可能存在生长激素缺乏症。在许多病例中，会进行一项刺激试验尝试让垂体分泌生长激素。</p>
+<p>由于黄体生成素和卵泡刺激素的水平随着月经周期而波动，所以要解释在女性中测定的结果有困难。但绝经后未服用雌激素的妇女，黄体生成素和卵泡刺激素的水平通常都升高。如果发现这些激素的水平偏低，则可能提示垂体损伤或其他激素分泌不足。</p>
+<p>ACTH 生成的评估通常是检测受刺激（例如注射合成型 ACTH [ACTH
+刺激试验]）后的靶激素（皮质醇）水平，或注射胰岛素后出现的低血糖水平（胰岛素耐量试验）。如果皮质醇的水平不变，而血液中的ACTH水平正常或降低，可确定ACTH生成缺乏。</p>
+<p>一旦血液检查证实存在垂体功能减退症，则通常会借助计算机断层扫描 (CT) 或磁共振成像 (MRI) 评估垂体，以明确有无结构性异常。CT 或 MRI
+有助于显示个别（局部）异常组织生长部位，并帮助判断垂体总体上是增大还是萎缩。给垂体供血的血管可使用脑血管造影术来检查。</p>
+<h5 id="h10-h300">垂体功能减退症的治疗</h5>
+<ul>
+<li>
+<p>病因的治疗</p>
+</li>
+<li>
+<p>替代缺乏的激素</p>
+</li>
+</ul>
+<p>直接治疗垂体功能低下的病因（如有可能），对缺乏的激素进行替代治疗。</p>
+<h6 id="h10-h301">病因的治疗</h6>
+<p>对于肿瘤导致的垂体激素缺乏，手术切除肿瘤往往是最合适的首选治疗。肿瘤切除也通常会减少压迫症状，以及由肿瘤引起的视力问题。除了很大的肿瘤外，一般经鼻手术（经蝶骨）就可完成切除。</p>
+<p>超电压或质子束照射垂体也可以破坏肿瘤。较大的肿瘤和扩散到垂体所在的大脑基底部的骨结构（蝶鞍）以外的肿瘤，可能无法单独利用手术切除。如果遇到这些情况，医生可在手术后用超电压放射治疗杀死剩余的肿瘤细胞。</p>
+<p>对垂体照射往往会导致所有残余的正常垂体功能缓慢丧失。这种功能丧失可能是部分性或完全性丧失。因此必须定期评估靶腺的功能，一般在治疗后的第一年中每3-6个月一次，以后每年一次，至少10年。</p>
+<p>产生泌乳素的肿瘤可用多巴胺激动剂类药物，如溴隐停或卡麦角林进行治疗。这些药物在降低泌乳素水平的同时亦可使肿瘤缩小。</p>
+<h6 id="h10-h302">激素替代治疗</h6>
+<p>治疗重点还是替代缺乏的激素，但通常不是替代垂体激素，而是替代靶激素。例如，缺乏促甲状腺素的患者使用甲状腺激素。缺乏ACTH的患者使用肾上腺皮质激素，如氢化可的松。缺乏黄体生成素和卵泡刺激素的患者使用雌激素、孕激素、或睾酮。一些患者可使用这些激素进行治疗以诱导生育力。</p>
+<p>生长激素是唯一一种 <em>可</em>
+被替代的垂体激素。生长激素必须注射给药。生长激素缺乏的儿童在骨骺闭合前使用，可防止儿童身材矮小。在生长激素缺乏症成人患者中，生长激素治疗可改善身体成分，增加骨密度并提高生活质量。</p>
+<h3 id="h10-h303">多腺体功能低下综合征</h3>
+<h4 id="h10-h304">多腺体功能低下综合征</h4>
+<h5 id="h10-h305">（自身免疫性多腺体综合征；多内分泌缺陷综合征）</h5>
+<p>多腺体功能低下综合征是遗传性疾病，表现为多个内分泌（产生激素）腺体出现功能低下。</p>
+<p>内分泌腺是分泌一种或多种特定激素的器官。内分泌腺功能障碍的真正原因可能与自身免疫反应有关，也就是机体的免疫防御系统错误地攻击机体自身的细胞。遗传因素和环境因素（如病毒感染、饮食因素或服用某些药物）可能与之有关。多腺体功能低下综合征分为三种类型：</p>
+<ul>
+<li>
+<p><strong>1 型：</strong> 1 型也称为自身免疫性多内分泌腺病-念珠菌病-外胚层营养不良三联征 (APECED)。这种类型发生在儿童中，患者的甲状旁腺和肾上腺不够活跃。患者也容易发生慢性酵母菌感染（称为慢性黏膜皮肤念珠菌病）。真菌感染可能是疾病的首发症状，5岁以下的儿童尤为明显。患者可能存在其他自身免疫性疾病，包括甲状腺疾病、糖尿病、自身免疫性肝炎以及某些引起营养素吸收困难（吸收不良）的消化系统疾病。</p>
+</li>
+<li>
+<p><strong>2 型：</strong> 2 型也称为施密特综合征。此型在成人（尤其是女性）中发病，表现为肾上腺和甲状腺功能低下，但有时甲状腺功能可变得亢进。2 型多腺体功能低下患者还可能会发生糖尿病。</p>
+</li>
+<li>
+<p><strong>3型：</strong> 此型与2型很相似，只是该型肾上腺功能正常。</p>
+</li>
+</ul>
+<p>多腺体功能低下综合征患者的症状取决于受累的内分泌器官。激素缺乏症不一定同时出现，可能在数年后才出现。这些低下综合征并不是按特定的顺序发生的，也不是所有人都会出现与每种类型相关的全部低下综合征。</p>
+<h5 id="h10-h306">多腺体功能低下综合征</h5>
+<p>多腺体功能低下综合征患者的症状取决于受累的内分泌器官。</p>
+<ul>
+<li>
+<p>肾上腺不够活跃：无力、食欲不振、呕吐、深色皮肤斑块；重症患者会出现低血压，若不治疗，可导致死亡</p>
+</li>
+<li>
+<p>甲状腺不够活跃：体重增加、便秘、头发和皮肤干燥，有时无法耐受寒冷天气</p>
+</li>
+<li>
+<p>甲状旁腺不够活跃：口腔周围有麻刺感、手脚抽筋和癫痫发作</p>
+</li>
+</ul>
+<h5 id="h10-h307">多腺体功能低下综合征的诊断</h5>
+<ul>
+<li>血检测量激素水平</li>
+</ul>
+<p>医生通常因为特异性的症状而考虑多腺体功能低下综合征的诊断。通过检测血液样本中的激素水平低下而确诊。有时，医生还会检测特异性抗体，看看是否对受累腺体有自身免疫反应。</p>
+<p>其他内分泌器官可能多年都不会出现功能障碍，因此医生通常会对有激素缺乏症的患者定期验血，以确保尽快发现所有新出现的激素缺乏症。</p>
+<p>由于该综合征往往是遗传性的，患者的亲属可以进行基因检测。</p>
+<h5 id="h10-h308">多腺体功能低下综合征的治疗</h5>
+<ul>
+<li>激素替代治疗</li>
+</ul>
+<p>治疗方法是对所有缺乏的激素进行替代治疗。多发性激素缺乏的治疗可能比单一激素缺乏的治疗更复杂。</p>
+<p>容易发生真菌感染的患者可能需要长期抗真菌药治疗。</p>
+<p>在某些情况下，使用免疫抑制剂治疗在这些疾病中出现的自身免疫反应。</p>
+<h4 id="h10-h309">药物诱导的自身免疫性内分泌疾病</h4>
+<p>接受被称为免疫检查点抑制剂的抗癌药物治疗的患者，发生自身免疫性疾病（包括内分泌疾病）的风险会增加。已出现垂体发炎（垂体炎）、自身免疫性甲状腺疾病（引起甲状腺功能减退症，有时引起甲状腺功能亢进症）、1
+型糖尿病和肾上腺不够活跃。</p>
+<p>医生会检查血液中的激素水平。</p>
+<p>治疗方法包括替代记录为缺乏的激素。这些可能包括甲状腺激素、胰岛素或皮质醇替代治疗（使用氢化可的松、泼尼松或泼尼松龙等药物）。</p>
+<h4 id="h10-h310">IPEX 综合征</h4>
+<p>IPEX 综合征是一种罕见的遗传性自身免疫性疾病，会引起多种内分泌腺（产生激素的腺体）功能障碍、肠道炎症，有时还会导致皮肤病。</p>
+<p>（另见多腺体功能低下综合征。）</p>
+<p>内分泌腺是分泌一种或多种特定激素的器官。IPEX 综合征可能与自身免疫反应有关，也就是机体的免疫防御系统错误地攻击机体自身的细胞。</p>
+<p>该疾病的命名来自于患者最常见的症状。IPEX 表示</p>
+<ul>
+<li>
+<p><em>I</em> ：免疫失调（免疫系统有问题）</p>
+</li>
+<li>
+<p><em>P</em> ：多内分泌腺病（不止一个内分泌腺有病变）</p>
+</li>
+<li>
+<p><em>E</em> ：肠病（肠道疾病）</p>
+</li>
+<li>
+<p><em>X</em> ：X 连锁（缺陷基因位于 X 染色体上）</p>
+</li>
+</ul>
+<p>主要影响男孩，因为这种病是通过 X 连锁隐性基因遗传的。X 染色体（性染色体之一）携带缺陷基因。女孩有两条 X 染色体，因此如果一条 X
+染色体有缺陷基因，那么女孩的另一条 X 染色体仍携带功能正常的基因。男孩只有一条 X 染色体，因此如果他们遗传了母亲的缺陷基因，则会患上该病。</p>
+<p>IPEX 综合征表现为淋巴结、扁桃体、腺样体和脾脏严重肿大、1
+型糖尿病、刺激性皮肤斑块（湿疹）、食物过敏和感染。肠病会引起持续性腹泻和营养不良，从而导致体重下降和生长迟缓。</p>
+<p>儿童的症状和体格检查的结果对诊断有提示作用。医生可利用基因检测来确诊。也可能会建议携带缺陷基因的男孩的家人接受基因检测。</p>
+<p>未接受治疗的 IPEX 综合征患者通常在出生后的第一年内死亡。干细胞移植可以延长生命，并减少自身免疫性疾病的某些症状。</p>
+<h4 id="h10-h311">POEMS 综合征</h4>
+<h5 id="h10-h312">（克罗-深濑综合征；Takatsuki 病；PEP 综合征）</h5>
+<p>POEMS 综合征是一种罕见的疾病，会影响多个器官系统，并且会导致多个内分泌腺功能失调。</p>
+<p>（另见多腺体功能低下综合征。）</p>
+<p>内分泌腺是分泌一种或多种特定激素的器官。POEMS
+综合征可能是由于血液中循环的抗体（免疫球蛋白）损害器官（特别是内分泌腺）而导致。抗体由被称为浆细胞的细胞产生。出现某些浆细胞病时，异常浆细胞会增殖，并产生过量会损伤器官的抗体，从而发生
+POEMS 综合征。POEMS 综合征有时会在癌症患者中出现。它不是由癌症本身引起的，但却是一种仅在患者患有癌症时才发生的疾病（称为副肿瘤综合征）。</p>
+<h5 id="h10-h313">POEMS 综合征的症状</h5>
+<p>POEMS 综合征是根据受累人群经常出现的体征和症状命名的：</p>
+<ul>
+<li>
+<p><em>P</em> ：多发性神经病（神经损伤）</p>
+</li>
+<li>
+<p><em>O</em> ：器官肿大（肝、脾及淋巴结肿大）</p>
+</li>
+<li>
+<p><em>E</em> ：内分泌病（激素水平异常）</p>
+</li>
+<li>
+<p><em>M</em> ：单克隆丙种球蛋白病（血液抗体异常）</p>
+</li>
+<li>
+<p><em>S</em> ：皮肤改变</p>
+</li>
+</ul>
+<p>患者可能有以下病征：</p>
+<ul>
+<li>
+<p>肝肿大</p>
+</li>
+<li>
+<p>淋巴腺肿大</p>
+</li>
+<li>
+<p>睾酮水平低（性腺功能减退）</p>
+</li>
+<li>
+<p>2 型糖尿病</p>
+</li>
+<li>
+<p>甲状腺激素水平低（甲状腺功能减退）</p>
+</li>
+<li>
+<p>甲状旁腺激素水平升高（甲状旁腺功能亢进）</p>
+</li>
+<li>
+<p>肾上腺不够活跃（艾迪生病）</p>
+</li>
+<li>
+<p>某些抗体过量生成（丙球蛋白病）</p>
+</li>
+<li>
+<p>皮肤异常，例如皮肤变黑和增厚、多毛以及由小血管组成的小良性肿瘤（血管瘤）</p>
+</li>
+<li>
+<p>骨骼受破坏的部位</p>
+</li>
+</ul>
+<p>液体可能积存在腿部、腹部，或肺周围的膜层之间的间隙（称为胸膜腔）或视神经附近。胸膜腔积液会引起呼吸困难和胸痛。液体积存在视神经附近并挤压视神经会引起视力问题。</p>
+<p>患者也可能有慢性和间歇性发热。</p>
+<h5 id="h10-h314">POEMS 综合征的诊断</h5>
+<p>POEMS 综合征的诊断依据是医生查体时发现存在某些症状和表现，以及血液检查显示某些抗体和激素水平异常。</p>
+<h5 id="h10-h315">POEMS 综合征的治疗</h5>
+<ul>
+<li>
+<p>放疗</p>
+</li>
+<li>
+<p>化疗</p>
+</li>
+</ul>
+<p>治疗方法包括进行化疗和/或放疗来减少异常浆细胞的数量。有时，在放疗和化疗后进行自体干细胞移植。约 60％ 的患者在确诊后的生存期为 5 年。</p>
+<h3 id="h10-h316">甲状腺疾病</h3>
+<h4 id="h10-h317">甲状腺概述</h4>
+<p>小知识</p>
+<p>甲状腺是一个小腺体，宽约 2 英寸（5
+厘米），位于颈部皮肤下。腺体分成两半（叶），由中间部位（称为峡部）连接起来，使甲状腺看起来就像一个蝶形领结。正常情况下，甲状腺无法看到，也几乎触摸不到，但如果甲状腺增大（甲状腺肿），医生很容易就能触摸到它。如果甲状腺增大，医生很容易能触摸到，颈部可以出现一个明显凸出的包块（甲状腺肿，有时在喉结下方或两侧）。</p>
+<p>甲状腺激素调控着机体化学反应进行的速度（代谢率）。甲状腺激素以下列 2 种方式影响代谢率：</p>
+<ul>
+<li>
+<p>刺激体内几乎每个组织产生蛋白质</p>
+</li>
+<li>
+<p>增加细胞的耗氧量</p>
+</li>
+</ul>
+<p>甲状腺激素会影响许多至关重要的身体功能，如心率、热量燃烧速率、皮肤维护、生长、产热、生育力和消化。</p>
+<p>甲状腺的位置</p>
+<p>老年化专题：老年人的甲状腺变化</p>
+<p>增龄本身对于甲状腺和甲状腺激素的影响极为有限。随着年龄变老，甲状腺缩小，在颈部的位置降低。甲状腺激素三碘甲状腺原氨酸 (T3)
+水平可能稍微下降，但是生命功能的变化速度很小。但是甲状腺疾病的发病率随着年龄的增加而增加。累及甲状腺功能的疾病，尤其是甲状腺功能亢进和甲状腺功能减退，在老年人中很容易由于假象而被误诊。此类疾病相关的症状容易与其他状况混淆甚至于被认为是老龄化表现。甲状腺功能亢进或减退会极大地破坏老人的感觉和损害他们的日常生活能力。因此这类假象需要被认清，从而使老年患者得到有效治疗。有些专家建议
+70 岁以上人群每年或每几年测量一次血液中的促甲状腺激素水平，但是，许多就此问题开展过研究的医疗机构并 <em>不</em>
+建议对无症状的成人进行筛查，以防止对实验室检查结果轻微异常的人群过度治疗。</p>
+<h5 id="h10-h318">甲状腺激素</h5>
+<p>甲状腺激素有两种：</p>
+<ul>
+<li>
+<p>T4：甲状腺素（也称四碘甲状腺原氨酸）</p>
+</li>
+<li>
+<p>T3：碘甲状腺原氨酸</p>
+</li>
+</ul>
+<p>作为甲状腺分泌的主要激素，T4 对提升机体代谢率的作用很小（如有）。相反,T4转化为T3，更积极的激素。T4在肝脏和其他组织中转化为更有活性的T3
+。许多因素调控T4 向T3转化，其中包括机体随时的需要和是否存在其他的疾病。</p>
+<p>大多数T4和T3在血液中与甲状腺素结合球蛋白结合。只有少量 T4 和 T3
+在血液中游离。然而，正是这种游离型激素才具有活性。当游离的激素被机体利用以后，一部分结合形式的激素会与结合球蛋白分离。</p>
+<p>甲状腺需要碘（食物和水中所含的一种元素）才能分泌甲状腺激素。甲状腺摄取和加工处理碘以合成甲状腺激素。随着甲状腺激素被利用，激素中少量的碘被释放出来，回到甲状腺，再循环合成甲状腺激素。奇妙的是，如果经血液循环运送到甲状腺的碘较多，致使甲状腺暴露于高浓度碘时，其释放的甲状腺激素会有轻度减少。</p>
+<p>甲状腺也产生降钙素，它可以通过帮助骨钙沉积来增加骨强度。</p>
+<h5 id="h10-h319">身体如何调节甲状腺激素</h5>
+<p>机体调节甲状腺激素水平的机制复杂。首先，位于大脑垂体上方的下丘脑分泌促甲状腺素释放激素以刺激垂体合成促甲状腺素（TSH）。就如其名字所示，TSH刺激甲状腺合成甲状腺激素。垂体减慢或加速释放TSH取决于血液循环中甲状腺激素水平过高还是过低。</p>
+<h5 id="h10-h320">甲状腺的诊断检查</h5>
+<p>医生首先会对患者做检查，触诊患者的颈部，以确定甲状腺是否肿大或有肿物（结节）。</p>
+<p>根据检查的结果，也可能需要其他测试。</p>
+<h6 id="h10-h321">血液检测甲状腺功能</h6>
+<p>为了确定甲状腺功能是否正常，医生通常测量血液中的激素水平。医生会测定下列物质的含量：</p>
+<ul>
+<li>
+<p>TSH</p>
+</li>
+<li>
+<p>T4</p>
+</li>
+<li>
+<p>有时测定 T3</p>
+</li>
+</ul>
+<p>通常，血液中的 TSH 是衡量甲状腺功能的最佳指标。这种激素的作用是刺激甲状腺，因此当甲状腺不够活跃（甲状腺功能减退）时，血液 TSH
+水平较高，则需要增加刺激；当甲状腺过度活跃（甲状腺功能亢进）时，血液 TSH
+水平较低，则需要减少刺激。然而，在少见的垂体功能异常的病例中，TSH水平无法准确的反映甲状腺功能。当检查患者是否有甲状腺问题时，始终会测量
+TSH，有时还会进行其他检查。此外，对于甲状腺功能低下（甲状腺功能减退）的患者，通常每几个月或每年测量一次 TSH，以检查是否需要调整药物剂量。</p>
+<p>当医生测定血液中甲状腺激素 T4和 T3水平时，他们通常测定游离和结合两种形式（总T4和总 T3）。进入血液循环的 T4 和 T3
+有很大一部分会与一种称为甲状腺素结合球蛋白的蛋白质相结合。如果甲状腺结合球蛋白水平异常，则总甲状腺激素水平会被误判，因此医生有时仅测定血液中的游离甲状腺激素水平（游离
+T4 和游离
+T3）。在肾脏疾病患者、某些导致肝脏蛋白合成障碍的疾病或者服用促蛋白合成类固醇的患者中，甲状腺结合球蛋白会降低。在孕妇、使用口服避孕药或其他形式的雌激素的女性以及早期肝炎患者中，这种蛋白的水平较高。</p>
+<h6 id="h10-h322">甲状腺超声和放射性摄取甲状腺扫描</h6>
+<p>如果医生触摸到甲状腺有一个或多个肿物（结节），可能需要进行超声。超声使用声波测量腺体的大小，确定赘生物是实性的还是充满液体的（囊性），确认结节内是否存在钙，并确定甲状腺内的血管数量和突出程度。</p>
+<p>进行<strong>放射性摄取法甲状腺扫描</strong>
+（一种放射性核素扫描）时，将少量放射性物质（如碘或锝）注入血流中。该放射性物质聚集在甲状腺内，并使用一种设备（伽玛照相机）生成显示所有形态异常的甲状腺图像。当使用放射性碘时，照相机可以计算被甲状腺摄取的碘所占的百分比。</p>
+<p>甲状腺对放射性碘的摄取取决于甲状腺的功能情况如何，因此甲状腺扫描还能帮助确定甲状腺某个特定区域的功能较甲状腺其余部位相比是正常、过度活跃，还是不够活跃。</p>
+<h6 id="h10-h323">其他甲状腺检查</h6>
+<p>如果医生怀疑自身免疫性疾病，则会进行血液检查，检测攻击甲状腺的抗体。</p>
+<p>如果医生怀疑甲状腺癌，则会使用一根小针采集甲状腺组织样本进行检查（活检）。医生通常借助超声检查来识别活检部位。</p>
+<p>如怀疑为甲状腺髓样癌，则要测定降钙素水平，因为这些肿瘤会分泌降钙素。</p>
+<h6 id="h10-h324">甲状腺疾病的筛查</h6>
+<p>一些专家建议对 70 岁以上人群每年或每几年测量一次血液中的 TSH
+水平，以筛查甲状腺疾病。然而，一些研究过这个问题的专业医学协会并不建议对无症状的成人进行筛查，以避免因轻微实验室异常而对患者过度治疗。建议所有新生儿接受甲状腺功能减退（先天性甲状腺功能减退）筛查，该病如果不及时治疗，可能导致脑部和其他器官发育严重缺陷。</p>
+<h4 id="h10-h325">桥本甲状腺炎</h4>
+<h5 id="h10-h326">（自身免疫性甲状腺炎）</h5>
+<p>小知识</p>
+<p>桥本氏甲状腺炎是指甲状腺发生慢性、自身免疫性炎症。</p>
+<ul>
+<li>
+<p>桥本氏甲状腺炎是一种自身免疫反应，由体内抗体攻击甲状腺细胞所致。</p>
+</li>
+<li>
+<p>最初，甲状腺功能可能正常，也可能不够活跃（甲状腺功能减退），或在罕见情况下可能过度活跃（甲状腺功能亢进）。</p>
+</li>
+<li>
+<p>大多数患者最终会出现甲状腺功能减退。</p>
+</li>
+<li>
+<p>甲状腺功能减退症患者通常感觉疲劳和畏寒。</p>
+</li>
+<li>
+<p>诊断依据是体格检查和血液检查的结果。</p>
+</li>
+<li>
+<p>甲状腺功能减退患者需终身服用甲状腺激素替代治疗。</p>
+</li>
+</ul>
+<p>（另见甲状腺概述。）</p>
+<p>甲状腺炎是指甲状腺发生的所有炎症。甲状腺炎症是病毒感染或自身免疫性疾病引起的。</p>
+<p>桥本氏甲状腺炎是最常见的一类甲状腺炎，也是甲状腺功能减退的最常见病因。由于未知的原因，机体会攻击自己（自身免疫性反应）。甲状腺被白细胞入侵，产生攻击甲状腺的抗体（抗甲状腺抗体）。</p>
+<p>许多桥本氏甲状腺炎患者最初表现为甲状腺不够活跃。其余的大部分患者则在起病时功能正常（尽管有一小部分患者以功能亢进为最初表现）但最终发展成功能减退。</p>
+<p>一些桥本氏甲状腺炎患者还有其他内分泌疾病（如糖尿病、肾上腺不够活跃或甲状旁腺不够活跃）和其他自身免疫性疾病（如恶性贫血、类风湿性关节炎、干燥综合征或系统性红斑狼疮
+[狼疮]）。</p>
+<p>桥本氏甲状腺炎最常见于女性，特别是老年女性，且有家族遗传趋势。这种疾病更常发生在有某些染色体异常（包括唐氏综合征、特纳综合征和克莱恩费尔特氏综合征）的患者中。</p>
+<h5 id="h10-h327">桥本氏甲状腺炎的症状</h5>
+<p>桥本氏甲状腺炎起病常为无痛、质硬、增大的甲状腺或颈部的胀满感。甲状腺腺体通常质地如橡胶，有时感到高低不平。如果甲状腺不够活跃，患者可能感觉疲倦、畏寒并出现其他甲状腺功能减退症状。少数最初表现为甲状腺过度活跃（甲状腺功能亢进）的患者可能感觉到心跳（心悸）、神经紧张和怕热。</p>
+<h5 id="h10-h328">桥本氏甲状腺炎的诊断</h5>
+<ul>
+<li>
+<p>甲状腺功能血液检查（测量促甲状腺激素和甲状腺素，有时，如果怀疑甲状腺功能亢进，还要测量三碘甲状腺原氨酸）</p>
+</li>
+<li>
+<p>甲状腺抗体</p>
+</li>
+<li>
+<p>有时进行甲状腺超声检查</p>
+</li>
+</ul>
+<p>医生会先对甲状腺进行触诊。他们触摸受检查者的颈部，看甲状腺是否肿大、触痛或是否有肿物（结节）。在桥本氏甲状腺炎中，甲状腺可能增大，也可能不增大，通常很坚硬，有时可能含有结节。</p>
+<p>如果感觉甲状腺有肿物（结节)，可能会进行甲状腺超声检查。</p>
+<p>医生会检测血液中甲状腺激素——甲状腺素 (T4)
+和促甲状腺素（TSH；垂体分泌的一种激素，能刺激甲状腺分泌甲状腺激素）——的水平，以确定甲状腺的功能状况（甲状腺功能血液检查）。如果医生怀疑此人存在甲状腺功能亢进，那么也可能会测量血液中三碘甲状腺原氨酸
+(T3) 的水平。医生还会进行血液检查，以检测可攻击甲状腺的抗体。</p>
+<h5 id="h10-h329">桥本氏甲状腺炎的治疗</h5>
+<ul>
+<li>
+<p>一般来说，如果患者有甲状腺功能减退的症状，且血液中 TSH 水平升高，则会给予甲状腺激素替代治疗</p>
+</li>
+<li>
+<p>避免从食物或营养补充剂中摄入过多的碘</p>
+</li>
+</ul>
+<p>多数患者最终出现甲状腺功能减退，然后必须余生接受甲状腺激素替代治疗。甲状腺激素还有助于使已增大的甲状腺缩小。</p>
+<p>桥本氏甲状腺炎患者若不使用甲状腺激素替代治疗，应避免食用天然来源的高剂量碘（可导致甲状腺功能减退），如海带片和海藻；不过，可以食用碘盐和碘强化面包，因为它们含碘较少。</p>
+<h4 id="h10-h330">甲状腺功能亢进症</h4>
+<h5 id="h10-h331">（甲状腺毒症，包括 Graves 病）</h5>
+<p>小知识</p>
+<p>甲状腺功能亢进是指甲状腺功能增强导致血中甲状腺激素水平升高，机体重要功能活动速度加快。</p>
+<ul>
+<li>
+<p>格雷夫斯病（Graves病）是最常见的导致甲状腺功能亢进的原因。</p>
+</li>
+<li>
+<p>心率和血压可能升高，可能发生心律失常，患者可能出现多汗、紧张和焦虑、失眠、体重下降，以及排便频率增加。</p>
+</li>
+<li>
+<p>血液检查可以诊断本病。</p>
+</li>
+<li>
+<p>通常情况下，甲巯咪唑或丙基硫氧嘧啶可以控制甲状腺功能亢进。</p>
+</li>
+<li>
+<p>有时需要使用放射性碘或实施手术。</p>
+</li>
+</ul>
+<p>甲状腺激素调控着机体化学反应进行的速度（代谢率）。甲状腺激素会影响许多至关重要的身体功能，如心率、热量燃烧速率、皮肤维护、生长、产热、生育力和消化。甲状腺激素有两种：</p>
+<ul>
+<li>
+<p>T4：甲状腺素（也称四碘甲状腺原氨酸）</p>
+</li>
+<li>
+<p>T3：碘甲状腺原氨酸</p>
+</li>
+</ul>
+<p>垂体生成促甲状腺素 (TSH)，而 TSH 可刺激甲状腺产生甲状腺激素。垂体减慢或加速释放TSH取决于血液循环中甲状腺激素水平过高还是过低。</p>
+<p>（另见甲状腺概述。）</p>
+<p>美国约1％的人患有甲状腺功能亢进。该病可发生于任何年龄，但更常见于 20-50 岁的女性。</p>
+<p>Graves 病可导致新生儿和儿童甲状腺功能亢进。在新生儿中，该病是由母亲妊娠期通过胎盘传递的异常抗体刺激新生儿甲状腺而引起。</p>
+<h5 id="h10-h332">甲状腺功能亢进症的病因</h5>
+<p><strong>最常见的原因</strong> 包括：</p>
+<ul>
+<li>
+<p>Graves 病</p>
+</li>
+<li>
+<p>毒性（产生激素的）多结节性甲状腺肿</p>
+</li>
+<li>
+<p>单一毒性结节</p>
+</li>
+<li>
+<p>甲状腺炎</p>
+</li>
+</ul>
+<p><strong>格雷夫斯病</strong>
+是一种自身免疫性疾病，它是甲状腺功能亢进的最常见病因。自身免疫性疾病是指人体的免疫系统产生抗体去攻击人体的自身组织。抗体通常破坏细胞和降低其发挥作用的能力。然而，格雷夫斯病却使抗体刺激甲状腺产生和分泌过多的甲状腺激素到血液中。这种引起甲状腺功能亢进的疾病常有遗传性，而且常导致甲状腺肿大。</p>
+<p><strong>毒性多结节性甲状腺肿</strong> （Plummer
+病）可产生许多结节（小肿块），其中一个或多个结节可能开始生成并分泌过量的甲状腺激素。这种疾病随着年龄的增长更加常见，在青少年和年轻成年人中不常见。</p>
+<p><strong>甲状腺炎</strong>
+是甲状腺的炎症。炎症病因可能是病毒感染（亚急性甲状腺炎）、产后自身免疫性甲状腺炎症（无痛性淋巴细胞性甲状腺炎）以及少见的慢性自身免疫性炎症（桥本氏甲状腺炎）。起初，发炎的甲状腺释放存储的激素，所以炎症可引起甲状腺功能亢进。随后，由于贮存的激素被耗尽，通常出现甲状腺功能减退。但是，亚急性和无症状性淋巴细胞性甲状腺炎患者的甲状腺通常会恢复正常功能。</p>
+<p><strong>毒性（高功能）甲状腺结节</strong>
+（良性肿瘤或腺瘤）是甲状腺内局部组织异常增生。即使在没有促甲状腺素（TSH，一种由垂体生成的激素，能刺激甲状腺产生甲状腺激素）刺激的情况下，这种异常组织仍产生甲状腺激素。因此毒性结节就避开了甲状腺的正常调控机制，从而合成大量甲状腺激素。</p>
+<p>甲状腺功能亢进的<strong>其他病因</strong> 包括：</p>
+<ul>
+<li>
+<p>某些药物，包括口服太多的甲状腺激素</p>
+</li>
+<li>
+<p>罕见情况下，垂体过度活跃引起刺激过度</p>
+</li>
+</ul>
+<p><strong>药物和碘</strong> 可导致甲状腺功能亢进。药物包括胺碘酮、α-干扰素、程序性死亡受体-1 (PD-1)
+抑制剂（如纳武单抗和帕博利珠单抗）、阿仑单抗，罕见情况下还包括锂剂。服用某些祛痰剂或使用含碘造影剂进行 X
+线检查的患者，可能会发生碘过量，这在结节不受促甲状腺激素控制且碘过量时能产生大量甲状腺激素的患者中，可能会导致甲状腺功能亢进，从而发展为毒性甲状腺结节。服用过多的甲状腺激素也可引起甲状腺功能亢进，这也是
+TSH 水平降低或 T4 水平升高最常见的原因之一。</p>
+<p><strong>过度活跃的垂体</strong> 会分泌过多的 TSH，转而导致甲状腺激素过量生成。但这是引起甲状腺功能亢进的极为罕见原因。</p>
+<p>甲状腺功能亢进的其他罕见原因包括：胎盘的某些异常（导致人绒毛膜促性腺激素水平过高，可刺激甲状腺过量分泌甲状腺激素）、包含甲状腺组织的某些卵巢肿瘤，以及已扩散到身体其他部位的甲状腺癌。</p>
+<h5 id="h10-h333">甲状腺功能亢进症的症状</h5>
+<p>大多数甲状腺功能亢进患者有甲状腺增大（甲状腺肿）。可能是整个腺体都增大，或在某些区域可能出现结节。如果患有亚急性甲状腺炎，甲状腺会有触痛和疼痛。</p>
+<p>格雷夫斯病（甲状腺肿大）</p>
+<p>这名格雷夫斯病患者的甲状腺明显肿大。</p>
+<p>© Springer Science+Business Media</p>
+<p>甲状腺功能亢进的症状（无论原因如何）都表现为机体功能加快运转：</p>
+<ul>
+<li>
+<p>心动过速，血压上升</p>
+</li>
+<li>
+<p>异常心律（心律失常）引起心悸</p>
+</li>
+<li>
+<p>大量出汗和感觉热</p>
+</li>
+<li>
+<p>手震（抖动）</p>
+</li>
+<li>
+<p>紧张和焦虑</p>
+</li>
+<li>
+<p>睡眠困难（失眠）</p>
+</li>
+<li>
+<p>尽管食欲增加，但体重减轻</p>
+</li>
+<li>
+<p>虽然活力增加，但疲乏无力</p>
+</li>
+<li>
+<p>排便次数增多，偶有腹泻</p>
+</li>
+<li>
+<p>女性经期变化</p>
+</li>
+</ul>
+<p>老年甲状腺功能亢进患者可能不出现上述典型的症状，但有时会出现称为淡漠型或隐蔽型的甲状腺功能亢进。在这种情况下，患者变得无力、糊涂、沉默寡言和抑郁。</p>
+<p>甲状腺功能亢进可引起眼部病变。甲状腺功能亢进患者看起来像是在凝视。</p>
+<p>老年化专题：老年人的甲状腺功能亢进</p>
+<p>甲状腺功能亢进影响约 1% 的人，但在老年人中更常见。该病在老年人中往往更严重，因为老年人常有其他疾病。老年人的甲状腺功能亢进多由 Graves
+病所致。在绝大多数的情况下，许多甲状腺小肿块逐渐增大并分泌甲状腺激素（毒性多结节性甲状腺肿），从而导致甲状腺功能亢进。老年人更可能使用可导致甲状腺功能亢进的药物进行治疗。最常见的是胺碘酮，一种用于治疗心脏病但可能刺激或损害甲状腺的药物。甲状腺功能亢进可因为其他状况而出现不典型的症状。通常，老年人的症状与年轻人不同。在老年患者中，最为常见的症状是体重减轻和疲乏。心率可正常或增快，通常无凸眼。老年人更易出现异常心律（例如房颤）和其他心脏问题（例如心绞痛和心力衰竭）。老年人偶尔会出现多汗、紧张和焦虑、手抖、肠蠕动增加或腹泻。</p>
+<h6 id="h10-h334">Graves 病</h6>
+<p>如果甲状腺功能亢进症的病因是 Graves 病，会出现特定的眼睛症状（有时称为甲状腺眼病）和皮肤症状（称为浸润性皮肤病）。</p>
+<p>甲状腺眼病的症状包括眼周浮肿、易流泪、发炎和对光异常敏感。另外有两种特征性症状：</p>
+<ul>
+<li>
+<p>眼睛凸出（突眼症或眼球突出）</p>
+</li>
+<li>
+<p>双重视野（复视）</p>
+</li>
+</ul>
+<p>眼睛向外凸是由于眼窝（眼眶）发炎所致。由于与眼球运动有关的肌肉发生炎症而功能受损，从而眼球活动不协调或者眼球无法正常活动或活动困难，最终导致复视。眼睑可能无法完全闭合（称为眼睑迟落），导致眼睛由于异物和干燥而损伤。这些眼部改变可能先于甲状腺功能亢进的任何其他症状出现，从而提供格雷夫斯病的早期线索，但最常见的情况是，会在甲状腺功能亢进的其他症状出现之后发生眼部变化。有时甚至在甲状腺激素分泌过多的情况得到治疗和控制后，眼征才出现或加重。</p>
+<p>Graves 病患者的眼睛外观</p>
+<p>Graves 病引起的眼部症状</p>
+<p>Graves 病患者可能出现眼睛凸出、眼位不正（斜视）和眼睑不完全闭合。</p>
+<p>Graves 病患者可能出现眼睛凸出、眼位不正（斜视）和眼睑不完全闭合。</p>
+<p>经出版商允许。来自 Mulligan M、Cousins M 所著 <em>《麻醉图谱：术前准备和术中监测》</em> 。由 R Miller（丛书编辑）和 JL
+Lichtor 编辑。费城，《当代医学》，1998年。</p>
+<p>Graves 病引起的眼睛突出（凸眼）</p>
+<p>Graves 病是甲状腺功能亢进的一种，可导致眼睛外凸。</p>
+<p>Graves 病是甲状腺功能亢进的一种，可导致眼睛外凸。</p>
+<p>© Springer Science+Business Media</p>
+<p>Graves 病患者无法闭上眼睛</p>
+<p>在 Graves 病中，由于眼睛凸出，眼睑可能无法完全闭合，导致眼睛由于异物和干燥而损伤。</p>
+<p>在 Graves 病中，由于眼睛凸出，眼睑可能无法完全闭合，导致眼睛由于异物和干燥而损伤。</p>
+<p>© Springer Science+Business Media</p>
+<p>Graves 病引起的眼周浮肿</p>
+<p>Graves 病患者可能出现眼周浮肿。</p>
+<p>Graves 病患者可能出现眼周浮肿。</p>
+<p>© Springer Science+Business Media</p>
+<p>Graves 病引起的眼部症状</p>
+<p>Graves 病患者可能出现眼睛凸出、眼位不正（斜视）和眼睑不完全闭合。</p>
+<p>Graves 病患者可能出现眼睛凸出、眼位不正（斜视）和眼睑不完全闭合。</p>
+<p>经出版商允许。来自 Mulligan M、Cousins M 所著 <em>《麻醉图谱：术前准备和术中监测》</em> 。由 R Miller（丛书编辑）和 JL
+Lichtor 编辑。费城，《当代医学》，1998年。</p>
+<p>Graves 病引起的眼睛突出（凸眼）</p>
+<p>Graves 病是甲状腺功能亢进的一种，可导致眼睛外凸。</p>
+<p>Graves 病是甲状腺功能亢进的一种，可导致眼睛外凸。</p>
+<p>© Springer Science+Business Media</p>
+<p>Graves 病患者无法闭上眼睛</p>
+<p>在 Graves 病中，由于眼睛凸出，眼睑可能无法完全闭合，导致眼睛由于异物和干燥而损伤。</p>
+<p>在 Graves 病中，由于眼睛凸出，眼睑可能无法完全闭合，导致眼睛由于异物和干燥而损伤。</p>
+<p>© Springer Science+Business Media</p>
+<p>Graves 病引起的眼周浮肿</p>
+<p>Graves 病患者可能出现眼周浮肿。</p>
+<p>Graves 病患者可能出现眼周浮肿。</p>
+<p>© Springer Science+Business Media</p>
+<p>Graves病的皮肤变化</p>
+<p>在患 Graves 病的人中，腿上皮肤会变粗糙和出现鳞屑（这种变化被称为“胫前粘液性水肿”）。</p>
+<p>© Springer Science+Business Media</p>
+<p>当格雷夫斯病影响到眼睛时，也可能会导致皮肤增厚，通常在小腿呈橘皮样改变。增厚区域的皮肤可能会发痒，用手指按压有坚硬质感。像眼后的沉积物一样，皮肤问题可以出现在其他甲状腺功能亢进的症状之前或之后。</p>
+<h6 id="h10-h335">甲状腺危象</h6>
+<p>甲状腺危象是一种危及生命的急症，是甲状腺突发极度功能亢进。所有机体功能加速到了极危险的高水平。重度心脏劳损会导致危及生命的不规则心跳（心律失常）、脉搏极快和休克。甲状腺危象还可导致发热、极度虚弱、坐立不安、情绪波动、意识模糊、神志改变（甚至昏迷）和肝脏增大伴轻度黄疸（皮肤和巩膜黄染）。</p>
+<p>甲状腺危象通常是在甲状腺功能亢进未治疗或治疗不当的情况下，由感染、外伤、手术、未控制的糖尿病、妊娠或分娩或其他应激引起。此外，抗甲状腺药物治疗中断也可能发生甲状腺危象。该病罕见于儿童。</p>
+<p>甲状腺危象可根据患者症状和检查结果确诊。使用抗甲状腺功能亢进的药物治疗患者，以及治疗并发症（如发烧和意识改变）。通常，甲状腺危象患者在重症监护病房接受治疗。</p>
+<h5 id="h10-h336">甲状腺功能亢进症的诊断</h5>
+<ul>
+<li>血液检测甲状腺功能</li>
+</ul>
+<p>医生通常根据症状和体格检查结果（包括心率和血压升高）疑诊甲状腺功能亢进。</p>
+<p>通过甲状腺功能血液检查进行确诊。通常，检查先从促甲状腺素 (TSH)
+测定开始。如果有甲状腺功能亢进，TSH水平应低于正常。可是在少见的垂体功能亢进的病例中，TSH水平可正常或升高。如果血清TSH水平降低，医生就要检查血液中甲状腺激素水平。如果怀疑病因是格雷夫斯病，医生会检查血样是否有可刺激甲状腺的抗体（促甲状腺抗体）。</p>
+<p>如果怀疑病因是甲状腺结节，会进行甲状腺扫描，显示结节是否过度活跃，也就是说是否生成过量激素。这种扫描还可以帮助医生诊断格雷夫斯病。格雷夫斯病患者的甲状腺扫描可显示整个腺体功能过高，而不仅仅局限于某一个区域。发生甲状腺炎时，扫描会显示炎症导致活动低。</p>
+<h5 id="h10-h337">甲状腺功能亢进症的治疗</h5>
+<ul>
+<li>
+<p>病因的治疗</p>
+</li>
+<li>
+<p>使用 β 受体阻滞剂阻断甲状腺激素效应</p>
+</li>
+<li>
+<p>有时使用可阻止生成甲状腺激素的药物</p>
+</li>
+<li>
+<p>有时放射性碘会对部分或全部甲状腺造成损害</p>
+</li>
+<li>
+<p>有时手术切除整个或部分甲状腺</p>
+</li>
+</ul>
+<p>甲状腺功能亢进的治疗取决于病因。大部分病例，引起甲状腺功能亢边的疾病都可能治愈，或者症状消失或明显减轻。但如果不治疗，甲状腺功能亢进会加重心脏和其他许多器官的负担。</p>
+<h6 id="h10-h338">药物治疗</h6>
+<p><strong>ß受体阻滞剂</strong>
+，例如普奈洛尔或美托洛尔，有助于控制许多甲状腺功能亢进的症状。这类药物能减慢心率、减轻房颤、控制焦虑。ß受体阻滞剂尤其适用于那些甲状腺功能亢进的症状危险、严重、处理棘手，且其他治疗方法效果差的病人。然而，β受体阻滞剂不降低甲状腺激素的过度生成。因此，还要使用其他治疗，以使激素生成恢复到正常水平。</p>
+<p><strong>丙基硫氧嘧啶</strong> 和<strong>甲巯咪唑</strong>
+是治疗甲状腺功能亢进的最常用药物。这些药物通过降低甲状腺合成甲状腺激素而发挥疗效。卡比马唑，一种在欧洲广泛使用的药物，能在体内转变为甲巯咪唑。甲巯咪唑通常是首选药物，因为丙硫氧嘧啶可能会损伤年轻人的肝脏。孕妇服用丙硫氧嘧啶或甲巯咪唑时应密切监测，因为这些药物能穿透胎盘，引起胎儿甲状腺肿或甲状腺功能减退。</p>
+<p>两种药物都是口服给药，起始剂量大，随后根据血液检查结果进行剂量调整。这些药物通常能在 2 至 3
+个月内控制甲状腺功能。较大剂量药物起效更快，但增加了发生不良反应的危险。</p>
+<p><strong>口服碘剂</strong>
+有时用来治疗甲状腺功能亢进。它仅可用于那些需要迅速治疗的患者（如发生甲状腺危象的患者）。碘剂也用于控制甲状腺功能亢进状而使患者能够进行甲状腺切除手术。它不应长期使用。</p>
+<p>甲状腺功能亢进治疗</p>
+<p>甲状腺功能亢进治疗</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>甲状腺功能亢进治疗治疗</th>
+<th>一些潜在副作用</th>
+<th>注释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>硫代酰胺</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Carbimazole甲巯咪唑丙基硫氧嘧啶</td>
+<td>过敏反应（通常为皮疹）恶心怪味白细胞减少引起感染（少见）肝功能障碍（主要使用丙基硫氧嘧啶）关节疼痛</td>
+<td></td>
+</tr>
+<tr>
+<td>减少甲状腺激素的合成 丙硫氧嘧啶还可减少甲状腺激素在其他组织中向其活性形式的转化</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>非干扰代谢药物</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>碘</td>
+<td>皮疹唾液腺疼痛</td>
+<td>减少甲状腺激素合成与释放</td>
+</tr>
+<tr>
+<td><strong>β-受体阻滞剂</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>阿替洛尔美托洛尔普萘洛尔</td>
+<td>有呼吸道疾病的人可引起喘息使外周血管疾病的症状恶化抑郁可能降低血压（低血压）</td>
+<td>阻断过量甲状腺激素对心脏产生的许多剌激作用</td>
+</tr>
+<tr>
+<td>放射性碘</td>
+<td>甲状腺功能减退症</td>
+<td>破坏甲状腺组织</td>
+</tr>
+<tr>
+<td>甲状腺切除术</td>
+<td>甲状腺功能减退症</td>
+<td>切除全部或部分甲状腺</td>
+</tr>
+</tbody>
+</table></div>
+<h6 id="h10-h339">放射性碘治疗</h6>
+<p>放射性碘可以口服给药，用来破坏部分甲状腺。放射性主要到甲状腺，因为甲状腺能摄取并浓缩碘。很少有患者需要住院治疗。治疗后，患者在2〜4天内不应靠近婴幼儿，并应与伴侣分床而睡，两床至少相隔6英尺（约2米）。放射性碘治疗后
+6 至 12 个月内应避免怀孕。接受过放射性碘治疗的患者应与孕妇、婴儿或幼儿保持至少 6 英尺的距离，持续 6 至 23
+天；时间长短取决于治疗剂量。接受放射性碘治疗的患者在机场或在其他地方可能放射性检查时可能呈现阳性，因此在使用公共交通工具时请携带医生的治疗证明。</p>
+<p>一些医生尝试调整放射性碘的剂量，使这一剂量恰好破坏过度活跃的甲状腺，但不过多的降低甲状腺功能，使甲状腺激素合成恢复正常。而另外一些医生则主张使用大剂量放射性碘完全破坏甲状腺。大多数时候，采用这种治疗的患者会出现甲状腺功能减退，必须终生接受甲状腺激素替代治疗。虽然有人担心放射性碘可能致癌，但接受过放射性碘治疗的患者在患癌风险方面只有很小幅度的增加。因为放射性碘能穿透胎盘并能进入乳汁，而且可能损伤胎儿或哺乳期婴儿的甲状腺，因此不能用于孕期或哺乳期妇女。</p>
+<p>您知道吗？</p>
+<ul>
+<li>接受放射性碘治疗后的患者在2到4天内不能接近婴幼儿。</li>
+</ul>
+<h6 id="h10-h340">其他治疗</h6>
+<p><strong>手术</strong> 切除部分或全部甲状腺，称为甲状腺切除术，是甲状腺功能亢进患者（尤其是儿童和青少年 Graves
+病患者）的治疗选择。手术同样适用于巨大甲状腺肿、对抗甲状腺功能亢进药物过敏或有严重不良反应，或不希望暴露于辐射的患者。在选择手术治疗的患者中，约90%可永久性治愈。术后常发生甲状腺功能减退，术后病人不得不终身服用甲状腺激素替代治疗。手术的少见并发症包括有声带麻痹和甲状旁腺（位于甲状腺背后的小腺体，调控血钙水平）损伤。</p>
+<p><strong>格雷夫斯病</strong>
+患者还需要针对眼征和皮肤症状进行治疗。抬高床头、滴眼药水、睡觉时用胶带使眼睑闭合，以及偶尔服用硒、替妥尤单抗或利尿剂（促进体液排出的药物）可能有助于改善甲状腺眼病的症状。棱镜可帮助矫正复视。最后，如果眼睛受到严重影响，可能需要口服或向眼周部位注射类固醇（有时称为糖皮质激素或皮质类固醇）、对眼眶进行
+X
+线治疗或实施眼部手术，以减少炎症并防止眼睛损伤。干燥等轻度眼部症状可以使用不含防腐剂的滴眼用润滑液进行治疗，有时甚至可在未经治疗的情况下，在数月或一两年内自行消退。</p>
+<h4 id="h10-h341">甲状腺功能减退症</h4>
+<p>小知识</p>
+<p>甲状腺功能减退是甲状腺功能不足导致甲状腺激素合成不足，机体重要功能活动减慢。</p>
+<ul>
+<li>
+<p>面部表情呆滞、声音沙哑、语速慢、眼睑下垂、眼睛和面部浮肿。</p>
+</li>
+<li>
+<p>通常只需要一个血液学检查即可确诊。</p>
+</li>
+<li>
+<p>甲状腺功能减退患者需终身服用甲状腺激素。</p>
+</li>
+</ul>
+<p>甲状腺激素调控着机体化学反应进行的速度（代谢率）。甲状腺激素会影响许多至关重要的身体功能，如心率、热量燃烧速率、皮肤维护、生长、产热、生育力和消化。甲状腺激素有两种：</p>
+<ul>
+<li>
+<p>T4：甲状腺素（也称四碘甲状腺原氨酸）</p>
+</li>
+<li>
+<p>T3：碘甲状腺原氨酸</p>
+</li>
+</ul>
+<p>垂体生成促甲状腺素 (TSH)，而 TSH
+可刺激甲状腺产生甲状腺激素。垂体减慢或加速释放TSH取决于血液循环中甲状腺激素水平过高还是过低。（另见甲状腺概述。）</p>
+<p>甲状腺功能减退很常见，尤其在老年人中，特别是妇女。10％左右的老年妇女患此病。然而，它可以发生于任何年龄。</p>
+<p>黏液性水肿是非常严重的甲状腺功能减退。</p>
+<h5 id="h10-h342">甲状腺功能减退症的病因</h5>
+<p>甲状腺功能减退症可能是：</p>
+<ul>
+<li>
+<p>原发性</p>
+</li>
+<li>
+<p>继发性</p>
+</li>
+</ul>
+<p>甲状腺自身疾病导致<strong>原发性甲状腺功能减退</strong> 。在美国，<strong>最常见的</strong> 病因是：</p>
+<ul>
+<li>桥本氏甲状腺炎：随着甲状腺逐渐被破坏，出现甲状腺功能减退。</li>
+</ul>
+<p>原发性甲状腺功能减退的其他病因包括：</p>
+<ul>
+<li>
+<p>甲状腺炎症（桥本氏甲状腺炎以外的甲状腺炎）</p>
+</li>
+<li>
+<p>治疗甲状腺功能亢进或甲状腺癌</p>
+</li>
+<li>
+<p>碘缺乏</p>
+</li>
+<li>
+<p>头颈部辐射</p>
+</li>
+<li>
+<p>阻止甲状腺足量生成或分泌激素的遗传性疾病</p>
+</li>
+</ul>
+<p><strong>甲状腺炎症</strong>
+（甲状腺炎）可导致永久性或暂时性甲状腺功能减退，具体取决于病因。桥本氏甲状腺炎会逐渐破坏甲状腺，通常会导致永久性甲状腺功能减退。亚急性甲状腺炎很可能是病毒感染引起的。产后自身免疫性炎症（无痛性淋巴细胞性甲状腺炎）是另一个病因。在亚急性甲状腺炎和无症状性淋巴细胞性甲状腺炎中，甲状腺功能减退通常是短暂的，因为甲状腺未被破坏。</p>
+<p><strong>治疗
+甲状腺功能亢进或甲状腺癌</strong>会导致甲状腺功能减退，因为治疗中使用的放射性碘或药物会削弱机体生成甲状腺激素的能力。手术切除甲状腺会导致缺乏甲状腺激素的生成。</p>
+<p>在盐中未加碘的国家/地区，饮食中<strong>长期缺乏碘</strong>
+，这是甲状腺功能减退的最常见原因。但缺碘引起甲状腺功能减退的情况在美国和其他有些国家/地区比较罕见，因为已在食盐中添加了碘，同时还用碘对奶牛的乳房消毒，从而使乳制品也含有碘。</p>
+<p>通常作为癌症放疗给予的<strong>头颈部辐射</strong> 还会导致甲状腺功能减退。</p>
+<p>甲状腺功能减退的较罕见病因包括某些遗传性疾病，其中甲状腺细胞中的酶出现异常，从而阻止甲状腺足量生成或分泌甲状腺激素（另见婴儿和儿童甲状腺功能减退）。</p>
+<p><strong>继发性甲状腺功能减退</strong>
+的病因是垂体不能分泌足够的促甲状腺素（TSH），而TSH是刺激甲状腺分泌甲状腺激素所必需的。继发性甲状腺功能减退比原发性甲状腺功能减退更为罕见。</p>
+<h5 id="h10-h343">甲状腺功能减退症的症状</h5>
+<p>甲状腺激素不足导致机体功能活动减慢。症状较隐匿且逐渐进展。一些患者（尤其是老年人）可能被误诊为抑郁症。</p>
+<ul>
+<li>
+<p>面部表情变得迟钝。</p>
+</li>
+<li>
+<p>声音嘶哑，说话缓慢。</p>
+</li>
+<li>
+<p>眼皮下垂。</p>
+</li>
+<li>
+<p>眼睛和脸浮肿。</p>
+</li>
+<li>
+<p>头发变得稀疏、粗糙和干燥。</p>
+</li>
+<li>
+<p>皮肤变得粗糙、干燥、有鳞屑和变厚。</p>
+</li>
+</ul>
+<p>许多甲状腺功能减退患者会出现疲劳、体重增加、便秘、肌肉痉挛和畏寒。一些患者会出现腕管综合征，这会使手部有麻刺感或疼痛。脉搏变慢，手掌和足底呈轻微橘黄色（胡萝卜素血症）。一些患者，特别是老年患者，可能会意识模糊或健忘——这些征象很容易被误诊为阿尔茨海默病或其他形式的痴呆。他们可能看起来抑郁。甲状腺功能减退女性的经期可能有变化。</p>
+<p>甲状腺功能减退中的面部变化</p>
+<p>在甲状腺功能减退的人中，面部表情迟钝，眼睑下垂，眼睛和面部变得浮肿。</p>
+<p>经出版商允许。来自 Burman K、Becker K、Cytryn A 等人. <em>临床内分泌学图集：甲状腺疾病</em> 。由SG
+Korenman（丛书主编）和MI Surks编辑。费城，《当代医学》，1999年。</p>
+<p>甲状腺功能减退患者的血液中的胆固醇水平往往偏高。</p>
+<p>Hidden Disability: Hypothyroid...</p>
+<p>视频</p>
+<h6 id="h10-h344">黏液性水肿昏迷</h6>
+<p>如不治疗，甲状腺功能减退最终会引起贫血、体温偏低和心力衰竭。病情可能会进展，出现思维混乱、神志不清或昏迷（粘液性水肿昏迷）。粘液性水肿昏迷是一种威胁生命的并发症，表现为呼吸缓慢、癫痫发作和脑血流减少等。甲状腺功能减退患者遭遇生理应激，如暴露于寒冷、感染、创伤、手术和使用抑制脑功能的镇静剂时，可诱发黏液性昏迷。</p>
+<p>老年化专题：老年人的甲状腺功能减退</p>
+<p>许多老年人有一定程度的甲状腺功能减退。约10％的女性和6％的男性患此病。甲状腺功能减退的典型症状（比如体重增加、肌肉痉挛、双手麻刺感和无法忍受寒冷）不常见于老年人。即使这些症状出现在老年人身上，有时也不太明显。老年人可能还有不典型的症状。例如，他们可能会体重下降、变得糊涂、食欲下降、关节僵硬、关节或肌肉疼痛、乏力和有摔倒倾向。因为老年人症状可能与年轻人不同，往往是微妙和模糊的，并且这些症状在没有甲状腺功能减退的老年人中较常见，所以医生可能没有认识到这些症状是由于甲状腺功能减退引起的。有些专家建议，70
+岁以上人群应该每年或每几年接受一次甲状腺疾病筛查。但是，若干家医疗机构研究过此类筛查的利弊，其并 <em>不</em>
+建议对没有任何提示甲状腺疾病的症状或体征的人群进行筛查，以避免因轻微实验室异常而对患者过度治疗。</p>
+<h5 id="h10-h345">甲状腺功能减退症的诊断</h5>
+<ul>
+<li>检测血液中的促甲状腺素 (TSH) 水平</li>
+</ul>
+<p>医生通常根据症状和体格检查结果（包括迟脉）疑诊甲状腺功能减退。</p>
+<p>通常经简单的血液检查来测定促甲状腺素（TSH）水平就可以诊断甲状腺功能减退症。如果甲状腺功能减退，TSH水平升高。</p>
+<p>对于TSH分泌不足引起的甲状腺功能减退症的罕见病例，需要第二次验血。该验血检测甲状腺激素T4（甲状腺素或四碘甲腺原氨酸）的水平。如果 T4
+游离水平也较低，则该低水平支持甲状腺功能减退症的诊断。在这种情况下，通常会进行垂体功能检查和影像学检查以评估垂体。</p>
+<p>Medical Myths: Hypothyroidism</p>
+<p>视频</p>
+<h5 id="h10-h346">甲状腺功能减退症的治疗</h5>
+<ul>
+<li>甲状腺激素替代治疗</li>
+</ul>
+<p>使用数种口服制剂中的一种进行甲状腺激素替代治疗。替代激素的首选形式是合成型
+T4（左旋甲状腺素）。另一种形式——干甲状腺——从动物的甲状腺获得，但现在不常使用。通常，干甲状腺不如合成的T4疗效理想，这是因为干甲状腺制剂中甲状腺激素的含量不稳定。</p>
+<p>在急症状态，如黏液性昏迷时，医生可静脉使用合成的T4、T3（三碘甲状腺氨酸）或两药联用。</p>
+<p>尽管有时需要使用大剂量甲状腺激素，但治疗还是以小剂量开始，这是因为剂量过大可能引起严重的不良反应。由于老年患者容易出现不良反应，因此起始剂量和剂量增加的速度要特别谨慎。剂量要逐渐增加，直到病人血液中促甲状腺素水平恢复正常。</p>
+<p>对于接受甲状腺功能减退症治疗的患者，在妊娠期间通常需要增加剂量。</p>
+<h4 id="h10-h347">无痛性淋巴细胞性甲状腺炎</h4>
+<p>无痛性淋巴细胞性甲状腺炎是一种无痛的自身免疫性甲状腺炎症，一般发生在产后，通常可自愈。</p>
+<p><em>该病可发生在妊娠期以外，但这种情况不太常见。</em></p>
+<p>（另见甲状腺概述。）</p>
+<p>无痛性淋巴细胞性甲状腺炎最常见于女性，特别是产后 3-4 个月的女性，可出现甲状腺无痛性增大。这种异常往往会在随后的怀孕中复发。</p>
+<p>在数周到数月的时间内，患者会先后发生甲状腺过度活跃（甲状腺功能亢进）和甲状腺不够活跃（甲状腺功能减退），最后甲状腺功能恢复正常。</p>
+<h5 id="h10-h348">无痛性淋巴细胞性甲状腺炎的症状</h5>
+<p>无痛性淋巴细胞性甲状腺炎通常起病于产后 3-4
+个月内。起病后的第一个阶段是甲状腺功能亢进，这时甲状腺变大，但无疼痛或压痛。随后会发生甲状腺功能减退，最后这种病通常自行消退。</p>
+<p>首先，出现甲状腺功能亢进症状，如心率和血压增加、出汗过多和感觉太热、手震颤（颤抖）以及紧张和焦虑。</p>
+<p>在第二阶段，出现甲状腺功能减退症状，这可能包括疲劳、体重增加、便秘、皮肤和头发干燥以及畏寒。</p>
+<p>您知道吗……</p>
+<ul>
+<li>无痛性淋巴细胞性甲状腺炎中的“无痛性”一词表明，甲状腺炎症不引起疼痛或压痛。</li>
+<li>“淋巴细胞性”是指在用显微镜检查甲状腺组织时观察到的一类白细胞。</li>
+</ul>
+<h5 id="h10-h349">无痛性淋巴细胞性甲状腺炎的诊断</h5>
+<ul>
+<li>血液检测甲状腺功能</li>
+</ul>
+<p>无痛性淋巴细胞性甲状腺炎的诊断依据是患者的症状、检查和甲状腺功能血液检查的结果。罕见情况下，医生做甲状腺活检来确诊。</p>
+<p>如果女性在怀孕后出现无痛性淋巴细胞性甲状腺炎，医生通常会在患者后续怀孕后检查有无这种病。</p>
+<h5 id="h10-h350">无痛性淋巴细胞性甲状腺炎的治疗</h5>
+<ul>
+<li>
+<p>用 β-阻滞剂治疗甲状腺功能亢进</p>
+</li>
+<li>
+<p>使用甲状腺激素替代疗法治疗甲状腺功能减退</p>
+</li>
+</ul>
+<p>甲状腺功能亢进时可能进行数周的治疗，通常用ß受体阻滞剂如阿替洛尔治疗。β
+受体阻滞剂有助于控制甲状腺功能亢进的许多症状。例如，这类药物能减慢心率，减少震颤，并控制焦虑。</p>
+<p>在甲状腺功能减退期，患者可能要口服甲状腺激素，但通常治疗不超过12个月。但是，有些无痛性淋巴细胞性甲状腺炎患者会发生永久性甲状腺功能减退，这些人需终生补充甲状腺激素。</p>
+<h4 id="h10-h351">单纯性非毒性甲状腺肿</h4>
+<h5 id="h10-h352">（甲状腺肿；甲状腺功能正常的甲状腺肿）</h5>
+<p>单纯性非毒性甲状腺肿是指非癌性甲状腺肿大，不会导致甲状腺激素过量生成或生成不足。</p>
+<ul>
+<li>
+<p>非癌性甲状腺肿大可能是因为饮食中缺少碘或摄入某种物质或药物。</p>
+</li>
+<li>
+<p>患者通常没有症状。</p>
+</li>
+<li>
+<p>医生可通过做血液检查来确定甲状腺的健康程度。</p>
+</li>
+<li>
+<p>医生会对肿大的病因进行治疗，但是有时患者需要手术切除部分肿大的甲状腺。</p>
+</li>
+</ul>
+<p>（另见甲状腺概述。）</p>
+<p>甲状腺肿一词有时用来描述任何形式的甲状腺肿大（如炎症或癌症引起的肿大）。单纯性非毒性甲状腺肿是一种特殊形式的非癌性肿大。</p>
+<p>在全球大多数地区，<strong>单纯性非毒性甲状腺肿的最常见病因</strong> 是：</p>
+<ul>
+<li>饮食中的碘含量不足（缺碘）</li>
+</ul>
+<p>甲状腺使用碘来合成甲状腺激素。当碘不足时，甲状腺就会增大来试图进行代偿。但在美国和其他有些国家/地区，大部分盐都进行了碘强化，因此，缺碘不是甲状腺肿的常见病因。</p>
+<p><strong>单纯性非毒性甲状腺肿的其他病因</strong> 包括：</p>
+<ul>
+<li>
+<p>使用某些药物（如胺碘酮或锂）</p>
+</li>
+<li>
+<p>食用极大量的某些食物（如木薯、西兰花、菜花和卷心菜）</p>
+</li>
+</ul>
+<p>有时，青春期、孕期或更年期甲状腺可暂时性肿大。</p>
+<p>出现单纯性非毒性甲状腺肿时，甲状腺会分泌正常量的甲状腺激素，因此患者不会出现甲状腺不够活跃或过度活跃。</p>
+<h5 id="h10-h353">单纯性非毒性甲状腺肿的症状</h5>
+<p>患者通常发现颈部的基部出现肿胀，但没有其他症状。有时，甲状腺肿也会压迫其它组织，导致咳嗽、声音嘶哑、呼吸或吞咽困难。</p>
+<p>Goiter</p>
+<p>This photo shows a goiter that is the result of a deficiency of iodine in the
+person's diet. The pronounced swelling on the left side of the person's neck
+indicates an enlarged thyroid gland.</p>
+<p>VENDOR CAPTION: The Vietnamese girl pictured here, displayed a condition known
+as a Grade-II, clinical endemic goiter, due to a deficiency of iodine in her
+diet. A goiter is an enlargement of the thyroid gland due to a dietary iodine
+deficiency. You could easily see the pronounced swelling of her anterior neck,
+indicative of an enlarged thyroid gland.</p>
+<p>CDC</p>
+<p>与亚急性甲状腺炎患者不同，单纯性非毒性甲状腺肿患者通常不会感觉甲状腺疼痛和触痛。</p>
+<h5 id="h10-h354">单纯性非毒性甲状腺肿的诊断</h5>
+<ul>
+<li>
+<p>血液检测甲状腺功能</p>
+</li>
+<li>
+<p>超声检查和甲状腺扫描</p>
+</li>
+</ul>
+<p>医生通常会做血液检查来确定甲状腺是否正常工作（甲状腺功能血液检查）。医生会检测血液中甲状腺激素——甲状腺素（T4 或四碘甲状腺原氨酸）和促甲状腺素
+(TSH)——的水平。有时，医生还会通过检测查明血液中是否存在攻击甲状腺的抗体（抗甲状腺抗体），出现该抗体即提示存在针对甲状腺的免疫反应，而这类反应会引起炎症。</p>
+<p>医生可能会进行一次放射性碘摄取试验和一次甲状腺扫描。在这些检测中，患者需要吞下（或注射）小量放射性碘。放射性碘积聚在甲状腺。扫描仪就可以监测到多少碘被腺体吸收，γ相机（监测辐射）会拍下甲状腺的照片。这些扫描会显示可能提示
+Graves 病、甲状腺结节或甲状腺炎的任何甲状腺形态异常。</p>
+<p>医生可能会进行一次超声检查（利用声波生成甲状腺图像），以找出可能癌变的所有结节。</p>
+<h5 id="h10-h355">单纯性非毒性甲状腺肿的治疗</h5>
+<ul>
+<li>
+<p>有时使用碘补充剂</p>
+</li>
+<li>
+<p>有时进行甲状腺激素替代治疗</p>
+</li>
+<li>
+<p>有时需要进行手术</p>
+</li>
+</ul>
+<p>治疗取决于甲状腺肿的大小和原因。</p>
+<p>在碘缺乏地区，患者就需要补充碘。可以将碘添加在盐、水、农作物，以消除该地区的碘缺乏。</p>
+<p>患者应不再食用抑制甲状腺激素生成的食物，例如木薯、西兰花、菜花和卷心菜。</p>
+<p>如果饮食不是病因，则可以给予某些患者左旋甲状腺素来替代甲状腺激素。这种药物可以阻止促甲状腺素的生成，并可使甲状腺肿缩小。</p>
+<p>患有非常大的甲状腺肿，可能需要手术切除部分甲状腺或可给予放射性碘缩小足够的腺体，以防止干扰呼吸或吞咽或纠正美容问题。</p>
+<h4 id="h10-h356">亚急性甲状腺炎</h4>
+<h5 id="h10-h357">（肉芽肿性甲状腺炎；亚急性肉芽肿性甲状腺炎；巨细胞性甲状腺炎）</h5>
+<p>亚急性甲状腺炎是甲状腺的急性炎症，很可能是病毒引起的。</p>
+<p>（另见甲状腺概述。）</p>
+<p>亚急性甲状腺炎通常突然起病。出现这种病时，炎症会使甲状腺过量释放甲状腺激素，导致甲状腺功能亢进，随后几乎总会出现短暂性的甲状腺功能减退，最终甲状腺功能恢复正常。</p>
+<h5 id="h10-h358">亚急性甲状腺炎的症状</h5>
+<p>起病时被许多病人称为“咽痛”的症状，而实际上被证明是颈部甲状腺疼痛。甲状腺的触痛变得越来越严重。疼痛可以从颈部的一侧转移到另一侧，延伸到下颌或耳部，当转动头部或吞咽时疼痛加重。亚急性甲状腺炎起病初期常被误诊为牙科疾病或咽部、耳部感染。</p>
+<p>许多亚急性甲状腺炎患者感到极度疲乏。患者通常会出现低热（37°C 至 38°C）。</p>
+<p>亚急性甲状腺炎患者最初可能出现甲状腺功能亢进症状，如心率和血压增加、出汗过多和感觉太热、手震颤（颤抖）以及紧张和焦虑，随后出现甲状腺功能减退症状，包括疲劳、体重增加、便秘、皮肤和头发干燥以及畏寒。</p>
+<h5 id="h10-h359">亚急性甲状腺炎的诊断</h5>
+<ul>
+<li>
+<p>血液检测甲状腺功能</p>
+</li>
+<li>
+<p>放射性碘甲状腺扫描和放射性碘摄取试验</p>
+</li>
+</ul>
+<p>亚急性甲状腺炎的诊断依据是患者的症状、体检和甲状腺功能血液检查的结果。如果患者有甲状腺功能亢进的症状，其血液 T4 水平应该偏高，TSH
+水平应该偏低。随着甲状腺功能减退的发展，血液 T4 水平可能会下降到偏低水平，而 TSH 水平则可能升高。</p>
+<p>有时可能很难区分亚急性甲状腺炎与 Graves
+病，在这种情况下，医生会进行一次甲状腺扫描和放射性碘摄取试验。发生亚急性甲状腺炎时，炎症导致甲状腺摄取的放射性很少或完全没有，而发生格雷夫斯病时摄取量则会增加。</p>
+<p>甲状腺超声检查也有助于诊断亚急性甲状腺炎。</p>
+<h5 id="h10-h360">亚急性甲状腺炎的治疗</h5>
+<ul>
+<li>有时使用缓解疼痛和炎症的药物</li>
+</ul>
+<p>大部分亚急性甲状腺炎患者可以完全康复。通常这种甲状腺炎可在几个月内自行缓解，但有时复发，更少见的是由于甲状腺破坏过多而导致永久性甲状腺功能减退。</p>
+<p>阿司匹林或其他非甾体类抗炎药（NSAID）能缓解疼痛和炎症。如果症状严重或使用抗炎药无法使其受控，医生可能建议使用泼尼松等类固醇（有时称为糖皮质激素或皮质类固醇），并在
+6 至 8 周内逐渐减少剂量。若突然或过早停用类固醇，症状通常会完全复发。</p>
+<p>当甲状腺功能亢进状严重时，建议使用ß受体阻滞剂。</p>
+<p>如果甲状腺功能减退的症状严重或甲状腺功能减退转变为永久性疾病，则可能需要使用合成型甲状腺激素（左旋甲状腺素）。</p>
+<h4 id="h10-h361">甲状腺癌</h4>
+<p>小知识</p>
+<p>甲状腺癌的病因不明，但甲状腺对放射线非常敏感。甲状腺癌最常发生于幼年时曾因良性疾病做过头部、颈部或胸部放射疗的患者（尽管对非恶性疾病已不再使用放射治疗）。</p>
+<p>（另见甲状腺概述。）</p>
+<h5 id="h10-h362">甲状腺结节</h5>
+<p>癌肿通常不是整个甲状腺增大，而是在甲状腺内出现结节。大多数甲状腺结节都不是癌（恶性）。如果某个结节存在以下情况，则癌变的可能性大：</p>
+<ul>
+<li>
+<p>是实性而不是囊性（囊肿）</p>
+</li>
+<li>
+<p>不产生甲状腺激素</p>
+</li>
+<li>
+<p>质地坚硬</p>
+</li>
+<li>
+<p>生长迅速</p>
+</li>
+<li>
+<p>发生在男性</p>
+</li>
+<li>
+<p>与颈部淋巴结肿大有关</p>
+</li>
+</ul>
+<p>颈部的无痛性包块通常是甲状腺癌的第一个表现。较大的癌症可能压迫颈部附近的组织，引起声音嘶哑、咳嗽或呼吸困难。</p>
+<p>当医生发现甲状腺有一个结节时，他们会进行一些检查。一般来说，首先进行甲状腺功能血液检查，也就是检测血液中促甲状腺素 (TSH) 和甲状腺激素
+T4（甲状腺素或四碘甲状腺原氨酸）的水平。有时还需要检测甲状腺自身抗体。</p>
+<p>如果血液检查显示甲状腺过度活跃（甲状腺功能亢进），则进行甲状腺扫描，以确定这个结节是否生成甲状腺激素。产生激素的结节（“热结节”）几乎从来不会发生癌变。如果上述检查未提示甲状腺功能亢进或桥本氏甲状腺炎，或者该结节不“热性的”，那么医生通常会进行细针穿刺活检。</p>
+<p>进行细针穿刺活检时，通过超声对结节显影，接着用细针切取一份结节样本，然后在显微镜下对其进行检查。这种活检操作并不十分疼痛，可在医生诊室进行，可以使用一种局部麻醉药并通过超声引导穿刺针的定位。</p>
+<p>还会通过超声来确定结节的大小，结节是实性的还是充满液体的，是否存在其他结节，以及是否有患癌高风险的特征。</p>
+<h5 id="h10-h363">甲状腺癌的类型</h5>
+<p>甲状腺癌起源于甲状腺的不同类型细胞：</p>
+<ul>
+<li>
+<p>滤泡细胞，分泌甲状腺激素</p>
+</li>
+<li>
+<p>滤泡旁细胞（C 细胞），可分泌降钙素（一种激素）</p>
+</li>
+</ul>
+<p>源于滤泡细胞的甲状腺癌更常见。它们包括：</p>
+<ul>
+<li>
+<p>乳头状甲状腺癌</p>
+</li>
+<li>
+<p>滤泡状甲状腺癌</p>
+</li>
+<li>
+<p>甲状腺嗜酸性细胞癌</p>
+</li>
+<li>
+<p>甲状腺未分化癌</p>
+</li>
+</ul>
+<p>大多数甲状腺癌是乳头状癌或滤泡状癌。甲状腺嗜酸性细胞癌不太常见。乳头状癌、滤泡状癌和嗜酸性细胞癌通常生长缓慢。相比之下，甲状腺未分化癌生长得更快。</p>
+<p>甲状腺髓样癌起源于滤泡旁细胞。它通常生长缓慢，但可在发育早期扩散到颈部淋巴结。</p>
+<h6 id="h10-h364">乳头状甲状腺癌</h6>
+<p>乳头状甲状腺癌是最常见的类型，占所有甲状腺癌的 80%-90%。女性发生乳头状癌的人数大约是男性的3倍。乳头状癌在 30 岁到 60
+岁之间最常见，但在老年患者中生长和扩散得更快。</p>
+<p>通常在婴儿或儿童时期因非恶性疾病接受颈部放疗或在成年后因其他肿瘤进行过颈部放疗的人发生乳头状癌的风险更大。</p>
+<p>乳头状癌在甲状腺内生长，但有时也转移到邻近的淋巴结。如果不治疗，乳头状癌可转移到更远的地方。</p>
+<p>乳头状癌几乎都可以治愈。</p>
+<p>对于较大的结节（特别是大于约 1.5 英寸或 4
+厘米的结节），通常切除大部分或整个甲状腺。放射性碘治疗常用于破坏残留的甲状腺组织或肿瘤。大量的甲状腺激素用于抑制残留甲状腺组织的生长。</p>
+<p>小于约 1.5 英寸（4 厘米）的结节与其周围紧邻的甲状腺组织一起切除（叶切除术或峡部切除术），但许多专家建议切除整个甲状腺（甲状腺切除术）。</p>
+<p>医生建议对患有非常小且不太可能扩散到附近组织的乳头状甲状腺癌患者进行主动监测。在主动监测期间，患者每 6 个月接受一次甲状腺超声，以检测癌症是否有任何扩散。</p>
+<h6 id="h10-h365">滤泡状甲状腺癌</h6>
+<p>滤泡状甲状腺癌约占所有甲状腺癌的 4%，在老年人中更常见。滤泡状癌在碘缺乏普遍的地区也更常见。</p>
+<p>滤泡状甲状腺癌比乳头状甲状腺癌更容易扩散到身体其他器官。滤泡状癌易于通过血液扩散（转移），向全身多处播散癌细胞。</p>
+<p>滤泡状癌的治疗，需要手术切除尽可能多的甲状腺组织，用放射性碘破坏残留的甲状腺组织和转移灶。</p>
+<h6 id="h10-h366">甲状腺嗜酸性细胞癌</h6>
+<p>甲状腺嗜酸性细胞癌（以前称为 Hurthle
+细胞癌）在甲状腺癌中的占比很小。嗜酸性细胞癌更易扩散到身体其他部位。预后也更差。治疗嗜酸性细胞癌需要手术切除尽可能多的甲状腺。</p>
+<h6 id="h10-h367">甲状腺未分化癌</h6>
+<p>甲状腺未分化癌约占甲状腺癌的
+1%，最常见于老年人。老年女性中稍微更多见。许多病例由特定基因突变所致。这种肿瘤生长迅速，通常在颈部形成巨大的疼痛性包块。它也易于全身转移。</p>
+<p>未分化癌的治疗方法可能包括手术切除甲状腺（有时也切除周围组织）、放疗、化疗或联合疗法。即使治疗，很多未分化癌患者也会在 1
+年内死亡。然而，有些癌症药物（包括称为检查点抑制剂的药物）显示出改善甲状腺未分化癌患者预后的前景。放射性碘治疗无效。</p>
+<h6 id="h10-h368">甲状腺髓样癌</h6>
+<p>约 4%
+的甲状腺癌是甲状腺髓样癌，起病于甲状腺，但见于一种与产生甲状腺激素的细胞不同的细胞。这种癌症来源于正常情况下遍布于甲状腺内并分泌降钙素（一种激素，有助于控制血流中的钙水平）的滤泡旁细胞。甲状腺髓样癌会导致降钙素分泌过多。由于髓样癌也产生其他激素，可出现不同寻常的症状。</p>
+<p>髓样癌易于通过淋巴管转移到淋巴结，通过血液转移至肝、肺和骨骼。甲状腺髓样癌可伴发其他类型的内分泌癌症，这被称为多发性内分泌腺瘤综合征。</p>
+<p>治疗方法是手术切除甲状腺。如果确定肿瘤已转移到淋巴结还须行其他手术。治疗这类癌症不使用放射性碘。三分之二以上患者的甲状腺髓样癌是多发性内分泌腺瘤综合征的一部分，其能够治愈。</p>
+<p>甲状腺髓样癌通常会家族性遗传，因此患者需接受基因检测，以明确导致癌症的基因突变。如果发现突变，医生可能会建议家族成员接受进一步检测，有些家族成员甚至可能需在癌症发生前切除甲状腺。</p></div>
+<div class="pager"><a href="section_09.html"><span class="dir">上一节</span>消化道功能障碍</a><a href="section_11.html" style="text-align:right"><span class="dir">下一节</span>特殊话题</a></div>
+</div>
+<button class="totop" id="totop" onclick="scrollTo(0,0)" title="回到顶部">↑</button>
+<script>
+(function(){
+  // 跨页锚点：直接定位，不要从顶部缓慢滑下来
+  if(location.hash){
+    var hit=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(hit){
+      var sb=document.documentElement.style.scrollBehavior;
+      document.documentElement.style.scrollBehavior='auto';
+      hit.scrollIntoView();
+      setTimeout(function(){document.documentElement.style.scrollBehavior=sb||'';},0);
+    }
+  }
+  var bar=document.getElementById('bar'),totop=document.getElementById('totop');
+  function onScroll(){
+    var h=document.documentElement;
+    var top=h.scrollTop||document.body.scrollTop;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(top/max*100):0)+'%';
+    totop.classList.toggle('show',top>600);
+    spy();
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // 字号
+  function setFs(d){
+    var cur=parseFloat(getComputedStyle(document.body).fontSize);
+    var n=Math.min(22,Math.max(14,cur+d*0.5));
+    document.body.style.fontSize=n+'px';
+    localStorage.setItem('docfs',n);
+  }
+  window.setFs=setFs;
+  var saved=localStorage.getItem('docfs');
+  if(saved) document.body.style.fontSize=saved+'px';
+
+  // 页码
+  var pgOn=localStorage.getItem('showpg')==='1';
+  function applyPg(){
+    document.body.classList.toggle('hide-pg',!pgOn);
+    document.getElementById('pgBtn').classList.toggle('on',pgOn);
+  }
+  window.togglePg=function(){pgOn=!pgOn;localStorage.setItem('showpg',pgOn?'1':'0');applyPg();};
+  applyPg();
+
+  // 目录筛选
+  var f=document.getElementById('olFilter');
+  f.addEventListener('input',function(){
+    var v=f.value.trim();
+    document.querySelectorAll('#outline details').forEach(function(d){
+      d.classList.toggle('hidden', v && d.textContent.indexOf(v)<0);
+      if(v) d.open=true;
+    });
+    document.querySelectorAll('#outline .leaf').forEach(function(a){
+      a.classList.toggle('hidden', v && a.textContent.indexOf(v)<0);
+    });
+  });
+
+  // 滚动高亮
+  var links={},ids=[];
+  document.querySelectorAll('#outline a[href^="#"]').forEach(function(a){
+    var id=a.getAttribute('href').slice(1); links[id]=a; ids.push(id);
+  });
+  var current=null;
+  function spy(){
+    var best=null;
+    for(var i=0;i<ids.length;i++){
+      var el=document.getElementById(ids[i]);
+      if(!el) continue;
+      if(el.getBoundingClientRect().top<120) best=ids[i]; else break;
+    }
+    if(best===current) return; current=best;
+    document.querySelectorAll('#outline a.active').forEach(function(a){a.classList.remove('active');});
+    if(best&&links[best]){
+      links[best].classList.add('active');
+      var d=links[best].closest('details'); if(d&&!d.open) d.open=true;
+    }
+  }
+
+  // 移动端点目录后关闭
+  document.querySelectorAll('#outline a').forEach(function(a){
+    a.addEventListener('click',function(){document.body.classList.remove('nav-open');});
+  });
+})();
+</script>
+</body></html>

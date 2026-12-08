@@ -1,0 +1,5125 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>默沙东诊疗手册 · 家庭版 · 肝脏及胆囊疾病</title><style>
+:root{
+  --bg:#f5f6f8; --paper:#ffffff; --ink:#1b1f24; --ink2:#454c54; --muted:#8b929b;
+  --line:#e9ebef; --accent:#0b6b62; --accent-soft:#e9f4f1; --warn:#b42318; --warn-soft:#fff5f4;
+  --shadow:0 1px 2px rgba(16,24,40,.04), 0 10px 30px rgba(16,24,40,.05);
+  --fs:17px; --lh:1.9; --sw:304px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:var(--fs);line-height:var(--lh);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* 顶栏 */
+.topbar{position:fixed;inset:0 0 auto 0;height:56px;z-index:60;display:flex;align-items:center;gap:12px;
+  padding:0 18px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tb-back{font-size:13.5px;color:var(--ink2);white-space:nowrap;padding:6px 10px;border-radius:8px}
+.tb-back:hover{background:#f0f2f5;text-decoration:none}
+.tb-title{font-size:14.5px;font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+.tb-tools{display:flex;align-items:center;gap:4px}
+.tb-btn{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;height:30px;min-width:30px;
+  padding:0 8px;font-size:13px;cursor:pointer;line-height:1}
+.tb-btn:hover{background:#f4f6f8;border-color:#dfe3e8}
+.tb-btn.on{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:transparent}
+.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .1s linear}
+
+/* 侧栏 */
+.sidebar{position:fixed;top:56px;left:0;bottom:0;width:var(--sw);padding:16px 12px 48px;overflow-y:auto;
+  border-right:1px solid var(--line);background:var(--bg);z-index:40}
+.sidebar::-webkit-scrollbar{width:8px}
+.sidebar::-webkit-scrollbar-thumb{background:#d8dce1;border-radius:8px}
+.ol-head{font-size:12px;letter-spacing:.12em;color:var(--muted);margin:4px 0 8px 10px}
+.ol-filter{width:100%;padding:8px 11px;border:1px solid var(--line);border-radius:9px;margin-bottom:12px;
+  font-size:13px;background:#fff;color:var(--ink);outline:none}
+.ol-filter:focus{border-color:#bfe0d8;box-shadow:0 0 0 3px var(--accent-soft)}
+.outline{font-size:13.5px;line-height:1.55}
+.outline details{margin:0}
+.outline summary{list-style:none;cursor:pointer;padding:7px 10px;border-radius:8px;font-weight:600;color:#2b3238;
+  display:flex;gap:7px;align-items:flex-start}
+.outline summary::-webkit-details-marker{display:none}
+.outline summary:before{content:"▸";font-size:10px;color:#aab1b9;line-height:1.9;flex:none;display:inline-block;transition:transform .15s}
+.outline details[open]>summary:before{transform:rotate(90deg)}
+.outline summary:hover{background:#eceff2}
+.outline .leaf{display:block;padding:7px 10px;border-radius:8px;color:var(--ink2);font-weight:600}
+.outline .leaf:hover{background:#eceff2;text-decoration:none}
+.outline .sub{padding:2px 0 8px 0}
+.outline .sub a{display:block;padding:5px 10px 5px 22px;border-radius:8px;color:#3d444c;font-size:13px;
+  line-height:1.5;font-weight:600}
+.outline .sub a.lv4{padding-left:34px;font-size:12.5px;color:#6f777f;font-weight:400}
+.outline .sub a.lv4:hover{color:#2b3238}
+.outline .sub a.lv5,.outline .sub a.lv6{display:none}
+.outline .sub a:hover{background:#eceff2;text-decoration:none}
+.outline a.active{background:var(--accent-soft)!important;color:var(--accent)!important;font-weight:600}
+.outline .hidden{display:none}
+
+/* 正文 */
+.main{margin-left:var(--sw);padding:78px 32px 120px}
+.doc{width:100%;max-width:860px;margin:0 auto;word-wrap:break-word;overflow-wrap:break-word;background:var(--paper);border-radius:16px;padding:56px 64px 88px;box-shadow:var(--shadow)}
+.doc>:first-child{margin-top:0}
+.doc h1{font-size:31px;line-height:1.32;font-weight:700;letter-spacing:-.01em;margin:0 0 10px}
+.doc h2{font-size:23px;line-height:1.45;font-weight:700;margin:2.4em 0 .7em;padding-bottom:.45em;border-bottom:1px solid var(--line)}
+.doc h3{font-size:19.5px;line-height:1.5;font-weight:700;margin:2.1em 0 .5em;scroll-margin-top:72px}
+.doc h4{font-size:17.5px;line-height:1.55;font-weight:600;margin:1.8em 0 .4em;color:#20272e;scroll-margin-top:72px}
+.doc h5{font-size:16px;line-height:1.6;font-weight:600;margin:1.6em 0 .3em;color:#586470}
+.doc p.cap{font-size:15px;line-height:1.85;color:#59636d;margin:1.2em 0 .2em;font-weight:600}
+.doc p.cap+ p{margin-top:.2em}
+.doc h6{font-size:14px;line-height:1.6;font-weight:600;margin:1.4em 0 .2em;color:#7d8791}
+.doc h2:first-of-type{margin-top:1.4em}
+.doc [id]{scroll-margin-top:74px}
+.doc p:has(> a[id]:only-child){margin:0}
+.doc p{margin:0 0 1.05em}
+.doc ul,.doc ol{margin:0 0 1.15em;padding-left:1.45em}
+.doc li{margin:.28em 0}
+.doc li>p{margin:0 0 .3em}
+.doc strong{font-weight:600;color:#101418}
+.doc em{font-style:normal;color:#2a3138;background:#fbf7ea;padding:0 .1em;border-radius:2px}
+.doc blockquote{margin:1.4em 0;padding:14px 18px;background:#f7faf9;border-left:3px solid #9dd0c5;
+  border-radius:0 10px 10px 0;color:var(--ink2);font-size:15.5px;line-height:1.8}
+.doc blockquote p:last-child{margin-bottom:0}
+.doc h1+blockquote{margin:14px 0 30px;padding:14px 18px;background:#fafbfc;border:1px solid var(--line);
+  border-left:3px solid #e2e6ea;border-radius:10px;font-size:13px;line-height:2.05;color:var(--muted)}
+.doc code{background:#f1f3f5;padding:.12em .38em;border-radius:4px;font-size:.9em;font-family:ui-monospace,Consolas,monospace}
+.doc hr{border:none;border-top:1px solid var(--line);margin:2.2em 0}
+.doc img{max-width:100%;height:auto;border-radius:10px}
+.table-wrap{overflow-x:auto;margin:1.4em 0;border:1px solid var(--line);border-radius:10px;-webkit-overflow-scrolling:touch}
+.doc table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.7}
+.doc th,.doc td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.doc th{background:#f7f9fa;font-weight:600;white-space:nowrap}
+.doc tr:last-child td{border-bottom:none}
+
+/* 页码标记 */
+.pgmark{display:flex;align-items:center;gap:14px;margin:26px 0 18px;color:#c2c8cf;
+  font-size:11px;letter-spacing:.14em;user-select:none;font-variant-numeric:tabular-nums}
+.pgmark:before,.pgmark:after{content:"";flex:1;height:1px;background:var(--line)}
+body.hide-pg .pgmark{display:none}
+
+/* 前置页折叠 */
+.front{background:#fafbfc;border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin:18px 0 26px}
+.front summary{cursor:pointer;font-size:13.5px;color:var(--muted);list-style:none}
+.front summary::-webkit-details-marker{display:none}
+.front summary:before{content:"▸ "}
+.front[open] summary:before{content:"▾ "}
+.front .inner{margin-top:14px;font-size:14px;color:var(--muted);line-height:1.8}
+.front .inner h1,.front .inner h2,.front .inner h3{font-size:15px;margin:.8em 0 .3em;border:none;padding:0}
+.front .inner .pgmark{margin:12px 0 10px}
+
+/* 翻页 */
+.pager{max-width:860px;margin:22px auto 0;display:flex;gap:12px;justify-content:space-between}
+.pager a{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 18px;
+  font-size:14px;box-shadow:var(--shadow)}
+.pager a:hover{border-color:#bfe0d8;text-decoration:none}
+.pager .dir{display:block;font-size:12px;color:var(--muted);margin-bottom:2px}
+
+.totop{position:fixed;right:26px;bottom:26px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--ink2);font-size:17px;cursor:pointer;box-shadow:var(--shadow);z-index:50;display:none}
+.totop.show{display:block}
+
+/* 导航首页 */
+.nav{max-width:1080px;margin:0 auto;padding:52px 24px 96px}
+.hero{padding:8px 4px 26px}
+.hero .kicker{font-size:12.5px;letter-spacing:.16em;color:var(--accent);margin-bottom:10px}
+.hero h1{margin:0 0 10px;font-size:34px;line-height:1.3;letter-spacing:-.015em}
+.hero p{margin:0;color:var(--ink2);font-size:15.5px;max-width:640px}
+.searchbox{margin-top:22px;display:flex;gap:10px;max-width:720px}
+.searchbox input{flex:1;padding:15px 18px;border:1px solid var(--line);border-radius:12px;font-size:16px;
+  background:#fff;box-shadow:var(--shadow);outline:none;color:var(--ink)}
+.searchbox input:focus{border-color:#bfe0d8;box-shadow:0 0 0 4px var(--accent-soft)}
+.searchbox button{padding:15px 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer}
+.results{margin-top:14px;max-width:720px}
+.result{display:block;background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 15px;margin:7px 0;font-size:14.5px}
+.result:hover{border-color:#bfe0d8;text-decoration:none}
+.result .meta{color:var(--muted);font-size:12.5px;margin-left:8px}
+
+.danger{background:var(--warn-soft);border:1px solid #f6d5d2;border-radius:14px;padding:18px 22px;margin:8px 0 4px}
+.danger h3{color:var(--warn);margin:0 0 8px;font-size:15.5px}
+.danger ul{margin:0;padding-left:20px;font-size:14.5px;color:#5d3430;line-height:1.85}
+
+.sec{margin-top:44px}
+.sec h2{font-size:19px;margin:0 0 4px;font-weight:700}
+.sec .hint{font-size:13.5px;color:var(--muted);margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;color:var(--ink2);border:1px solid var(--line);border-radius:20px;padding:7px 15px;
+  font-size:13.5px;cursor:pointer}
+.chip:hover{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+.tile h3{margin:0 0 4px;font-size:15.5px;display:flex;align-items:center;gap:8px;font-weight:600}
+.tile h3 .ico{font-size:15px;opacity:.9}
+.tile p{margin:0;font-size:13px;color:var(--muted);line-height:1.65}
+.tile-link{display:block;position:relative;transition:border-color .15s,transform .15s}
+.tile-link:after{content:"→";position:absolute;right:16px;top:14px;color:#c8d0d4;font-size:15px}
+.tile-link:hover:after{color:var(--accent)}
+.tile-link:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px)}
+.tile-link h3{margin-bottom:6px}
+.crow{display:flex;gap:14px;padding:9px 2px;border-bottom:1px solid var(--line);font-size:14px;align-items:baseline}
+.crow:last-child{border-bottom:none}
+.cname{width:112px;flex:none;color:var(--ink);font-weight:600;font-size:13.5px}
+.clinks{display:flex;flex-wrap:wrap;gap:5px 7px}
+.clinks a{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;line-height:1.7;
+  background:#eff2f4;color:#5c656d;transition:background .12s,color .12s}
+.clinks a.l{background:#f6f1ea;color:#7b6a54}
+.clinks a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.catlist{background:#fff;border:1px solid var(--line);border-radius:13px;padding:6px 20px;box-shadow:var(--shadow)}
+.tile .links{display:flex;flex-wrap:wrap;gap:6px 12px}
+.tile .links a{font-size:13px;color:var(--ink2)}
+.tile .links a:hover{color:var(--accent)}
+
+/* 首页核心关注九宫格 */
+.coregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.core{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 16px 14px;
+  position:relative;transition:border-color .15s,transform .15s,box-shadow .15s}
+.core:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px);
+  box-shadow:0 6px 18px rgba(16,24,40,.06)}
+.core .n{display:block;font-size:11px;letter-spacing:.12em;color:#b0b7bf;margin-bottom:7px;
+  font-variant-numeric:tabular-nums}
+.core b{display:block;font-size:15.5px;font-weight:600;color:var(--ink)}
+.core em{display:block;font-style:normal;font-size:13px;color:var(--muted);line-height:1.6;margin-top:4px}
+.core:after{content:"→";position:absolute;right:14px;top:14px;color:#d2d8dd;font-size:13px}
+.core:hover:after{color:var(--accent)}
+.tailnote{margin:14px 0 0;font-size:13px;color:var(--muted);line-height:1.7}
+.tailnote a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+@media (max-width:760px){
+  .coregrid{grid-template-columns:repeat(2,1fr)}
+  .core{padding:13px 14px}
+}
+@media (max-width:470px){
+  .coregrid{grid-template-columns:1fr}
+}
+.bookrow{display:flex;align-items:flex-start;gap:16px;background:#fff;border:1px solid var(--line);
+  border-radius:13px;padding:18px 20px;margin-bottom:10px;box-shadow:var(--shadow)}
+.bookrow .num{font-size:12px;color:var(--muted);letter-spacing:.1em;padding-top:3px;width:26px;flex:none}
+.bookrow h3{margin:0 0 4px;font-size:16px}
+.bookrow p{margin:0 0 8px;font-size:13.5px;color:var(--muted);line-height:1.65}
+.bookrow .tag{color:#9aa2ab!important;font-size:12.5px!important;margin-top:6px!important}
+.bookrow .open{font-size:13.5px;white-space:nowrap;padding-top:2px}
+.steps{counter-reset:s}
+.steps li{margin:.5em 0;font-size:14.5px;color:var(--ink2)}
+.foot{margin-top:52px;font-size:12.5px;color:var(--muted);line-height:1.9;border-top:1px solid var(--line);padding-top:20px}
+.notice{font-size:13px;color:var(--muted);margin-top:8px}
+
+.menu-btn{display:none}
+@media (max-width:1000px){
+  :root{--sw:0px}
+  .sidebar{transform:translateX(-100%);transition:transform .22s ease;width:290px;background:#fff}
+  body.nav-open .sidebar{transform:none;box-shadow:0 10px 40px rgba(0,0,0,.14)}
+  .main{margin-left:0;padding:74px 14px 100px}
+  .doc{padding:30px 22px 56px;border-radius:12px}
+  .doc h1{font-size:25px}.doc h2{font-size:20px}.doc h3{font-size:18px}.doc h4{font-size:16.5px}
+  .tb-title{display:none}
+  .menu-btn{display:inline-block}
+  .nav{padding:34px 16px 80px}
+  .hero h1{font-size:26px}
+  .searchbox{flex-direction:column}
+  .bookrow{flex-direction:column;gap:10px}
+}
+@media print{
+  .topbar,.sidebar,.pager,.totop,.front{display:none}
+  .main{margin:0;padding:0}
+  .doc{box-shadow:none;padding:0;max-width:none}
+  .pgmark{color:#999}
+}
+</style></head><body class="hide-pg">
+<div class="topbar">
+  <button class="tb-btn menu-btn" onclick="document.body.classList.toggle('nav-open')" title="目录">☰</button>
+  <a class="tb-back" href="../index.html">← 首页</a>
+  <div class="tb-title">默沙东诊疗手册 · 家庭版 · 肝脏及胆囊疾病</div>
+  <div class="tb-tools">
+    <button class="tb-btn" onclick="setFs(-1)" title="缩小字号">A－</button>
+    <button class="tb-btn" onclick="setFs(1)" title="放大字号">A＋</button>
+    <button class="tb-btn" id="pgBtn" onclick="togglePg()" title="显示/隐藏原书页码">页码</button>
+  </div>
+  <div class="progress"><i id="bar"></i></div>
+</div>
+<aside class="sidebar" id="sidebar">
+  <div class="ol-head">本页目录</div>
+  <input id="olFilter" class="ol-filter" placeholder="筛选标题…">
+  <nav class="outline" id="outline"><details open><summary>肝脏及胆囊疾病</summary><div class="sub"><a class="lv3" href="#h18-h2">肝脏和胆囊生物学</a><a class="lv4" href="#h18-h3">肝脏和胆囊概述</a><a class="lv4" href="#h18-h4">肝脏</a><a class="lv4" href="#h18-h7">胆囊和胆道</a><a class="lv4" href="#h18-h8">年龄对肝脏的影响</a><a class="lv3" href="#h18-h9">肝病的临床表现</a><a class="lv4" href="#h18-h10">肝病概述</a><a class="lv4" href="#h18-h11">腹水</a><a class="lv4" href="#h18-h17">胆汁淤积</a><a class="lv4" href="#h18-h24">脂肪性肝病</a><a class="lv4" href="#h18-h31">肝性脑病</a><a class="lv4" href="#h18-h36">成年人黄疸</a><a class="lv4" href="#h18-h50">肝衰竭</a><a class="lv4" href="#h18-h59">门静脉高压</a><a class="lv4" href="#h18-h67">肝脏血液检测</a><a class="lv4" href="#h18-h68">肝脏及胆囊影像学检查</a><a class="lv4" href="#h18-h77">肝活检</a><a class="lv3" href="#h18-h80">酒精相关性肝病</a><a class="lv4" href="#h18-h81">酒精相关性肝病</a><a class="lv3" href="#h18-h99">肝脏的血管性疾病</a><a class="lv4" href="#h18-h100">肝脏的血管性疾病概述</a><a class="lv4" href="#h18-h101">布加氏综合征</a><a class="lv4" href="#h18-h108">充血性肝肿大</a><a class="lv4" href="#h18-h109">缺血性胆管病</a><a class="lv4" href="#h18-h113">缺血性肝炎</a><a class="lv4" href="#h18-h118">门静脉血栓形成</a><a class="lv4" href="#h18-h123">肝脏的肝窦阻塞综合征</a><a class="lv3" href="#h18-h130">药物与肝脏</a><a class="lv4" href="#h18-h131">药物与肝脏</a><a class="lv4" href="#h18-h133">肝脏疾病对药物的影响</a><a class="lv4" href="#h18-h135">药物导致的肝损伤</a><a class="lv3" href="#h18-h146">肝纤维化和肝硬化</a><a class="lv4" href="#h18-h147">肝纤维化</a><a class="lv4" href="#h18-h152">肝硬化</a><a class="lv4" href="#h18-h183">肝移植</a><a class="lv3" href="#h18-h190">胆囊和胆管疾病</a><a class="lv4" href="#h18-h191">胆囊和胆管疾病概述</a><a class="lv4" href="#h18-h193">非结石性胆道疼痛</a><a class="lv4" href="#h18-h195">胆结石</a><a class="lv4" href="#h18-h203">胆囊炎</a><a class="lv4" href="#h18-h216">原发性硬化性胆管炎</a><a class="lv4" href="#h18-h221">晚期 HIV 感染导致胆管狭窄</a><a class="lv4" href="#h18-h226">IgG4 相关硬化性胆管炎</a><a class="lv4" href="#h18-h230">胆管和胆囊的肿瘤</a><a class="lv3" href="#h18-h235">肝炎</a><a class="lv4" href="#h18-h236">肝炎概述</a><a class="lv4" href="#h18-h238">急性病毒性肝炎概述</a><a class="lv4" href="#h18-h246">慢性肝炎概述</a><a class="lv4" href="#h18-h257">甲型肝炎</a><a class="lv4" href="#h18-h265">急性乙型肝炎</a><a class="lv4" href="#h18-h273">慢性乙型肝炎</a><a class="lv4" href="#h18-h293">丁型肝炎</a><a class="lv4" href="#h18-h299">戊型肝炎</a><a class="lv3" href="#h18-h305">肝脏肿瘤</a><a class="lv4" href="#h18-h306">肝脏肿瘤概述</a><a class="lv4" href="#h18-h309">肝血管瘤</a><a class="lv4" href="#h18-h311">肝脏肉芽肿</a><a class="lv4" href="#h18-h316">肝细胞腺瘤</a></div></details></nav>
+</aside>
+<div class="main">
+
+<div class="doc" id="doc"><h2 id="h18-h1">肝脏及胆囊疾病</h2>
+<h3 id="h18-h2">肝脏和胆囊生物学</h3>
+<h4 id="h18-h3">肝脏和胆囊概述</h4>
+<p>肝脏和胆囊概述</p>
+<p>视频</p>
+<p>肝脏和胆囊位于腹腔右上方，它们由管道（称为胆道）相连接，胆道将胆汁排入小肠的第一段（十二指肠）。虽然肝脏和胆囊协同执行一些相同的功能，但两者是完全不同的器官。</p>
+<p>肝脏和胆囊的视图</p>
+<h4 id="h18-h4">肝脏</h4>
+<p>小知识</p>
+<p>肝脏呈楔形，是人体最大，从某种意义来说也是最复杂的内部器官。它作为人体的化工厂，要完成很多重要的功能，从调节体内化学物质的水平到产生出血时使血液凝固的物质（凝血因子）。（也请参见肝脏和胆囊概述。）</p>
+<p>肝内原因</p>
+<p>3D 模型</p>
+<h5 id="h18-h5">肝脏的功能</h5>
+<p>肝脏可产生约一半人体的胆固醇。剩余部分来自食物。大多数肝脏产生的胆固醇用于制造胆汁，胆汁是一种绿黄色浓厚粘稠的液体，可帮助消化。胆固醇也可以制造某些激素，包括雌激素、睾酮和肾上腺素，它们是各种细胞膜的重要成分。</p>
+<p>肝脏也能制造其他物质，特别是蛋白质，机体利用蛋白质才能执行各种功能。例如凝血因子是止血所需要的蛋白质。白蛋白是一种维持血液渗透压需要的蛋白质。</p>
+<p>糖以糖原形式储存在肝脏内，然后被分解，当需要时又以葡萄糖形式释放入血，例如，在一个人进入睡眠几个小时后，没有吃东西，血糖水平太低时，葡萄糖就会释放入血。</p>
+<p>肝脏一个主要功能是分解由肠道吸收或体内其他部分产生的有害或有毒的物质，加工成无害的副产物排入胆汁或血液。分泌到胆汁中的副产物进入肠道，然后通过大便离开人体。排入血液的产物由肾脏过滤，以尿液的形式排出体外。此外肝脏也可以使一些药物发生化学（代谢）改变（参见药物的代谢），通常使它们失活或者使它们更容易排出体外。</p>
+<h5 id="h18-h6">肝脏的供血</h5>
+<p>肝脏直接从肠道接收供血，也接受心脏和其他器官的供血。来自肠道供给肝脏的血液中几乎包含了肠道所吸收的一切物质包括营养，药物和一些有害物质。这部分血流经肠壁的毛细血管汇入肝的门静脉。当血液流经肝内呈网状的细小血管时，营养物质被吸收，有害物质得到处理。</p>
+<p>肝动脉将血液从心脏送入肝脏，这种血液为肝组织输送氧气以及胆固醇和其他待处理的物质。随后来自肠道和心脏的血液在肝组织内混合，通过肝静脉回流到心脏。肝脏主要接受来自门静脉的血液和营养，但有些血液来自肝动脉。肝动脉是向肝脏胆管供血和供氧的主要系统。</p>
+<p>门静脉循环</p>
+<p>3D 模型</p>
+<h4 id="h18-h7">胆囊和胆道</h4>
+<p>小知识</p>
+<p><strong>胆囊</strong> 是一个较小的、梨形的肌性贮存囊，可储存胆汁，并通过管道（称为胆道）与肝脏相连。（也请参见肝脏和胆囊概述。）</p>
+<p><strong>胆汁</strong> 是一种黄绿色黏稠的液体。它是由胆盐，电解质（不溶性带电微粒，如钠和碳酸氢盐）胆色素，胆固醇和其他脂类（脂质）组成。胆汁有两个主要功能：</p>
+<ul>
+<li>
+<p>帮助消化</p>
+</li>
+<li>
+<p>清除体内的某些废物（主要是血红蛋白和多余的胆固醇）</p>
+</li>
+</ul>
+<p><strong>胆盐</strong> 参与消化过程，协助胆固醇、脂肪和脂溶性维生素从肠道吸收。</p>
+<p><strong>胆红素</strong>
+是胆汁中的主要色素。胆红素来自血红蛋白（血液中可携带氧的蛋白）转化而来的废物，它被排入胆汁。衰老或者是被损害的红细胞被破坏时可以释放出血红蛋白。</p>
+<p>胆汁经左肝管和右肝管流出肝脏，二者合并为肝总管，肝总管和来自胆囊的胆囊管汇合成胆总管，胆总管就是通过位于胃下几英寸处的奥狄氏括约肌（一块环形肌肉）进入小肠的。</p>
+<p>两餐间分泌的胆汁中，大约有一半会经胆总管直接进入小肠。剩下的胆汁由胆囊管流入胆囊储存起来。在胆囊内的胆汁中，高达 90%
+的水分被吸收入血，剩下的胆汁被大大的浓缩了。当食物进入小肠时，一系列激素和神经信号触发胆囊收缩，奥狄氏括约肌松弛、开放，随后由胆囊流出的胆汁进入小肠同食物相混合，执行消化功能。</p>
+<p>胆汁进入小肠并往下流动，大约 90% 的胆盐通过下段小肠的肠壁被重吸收入血，然后肝脏从血液中提取出这些胆盐并再将它们分泌到胆汁。胆盐在体内每日进行这种循环约
+10~12 次。每一次都有少量胆盐没有被吸收而到达大肠，在那里它们被细菌分解。有些胆盐在大肠被重吸收。剩下的部分经粪便排出。</p>
+<p>虽然<strong>胆囊</strong> 有它的功能，但它并不是必不可少的。如果胆囊被摘除（如胆囊炎患者），胆汁可直接从肝脏流入小肠。</p>
+<p><strong>胆结石</strong>
+是胆固醇过多（最常见的结石类型）、胆红素过多或胆盐不足时形成的硬块。胆结石可在胆囊或胆管中形成。胆囊结石通常没有症状，然而胆囊结石可阻碍胆汁从胆囊中流出，引起疼痛（胆绞痛）或者炎症。胆囊结石也可能从胆囊移动到胆管，在胆管内阻碍胆汁正常地流入小肠，从而导致黄疸（皮肤和眼白黄染）、疼痛和炎症。</p>
+<p>肿瘤也可阻塞胆汁流动。其他病因导致的胆汁流动受阻较为少见。</p>
+<p>疾病</p>
+<h4 id="h18-h8">年龄对肝脏的影响</h4>
+<p>随着年龄的增长，肝脏可发生一些结构和显微镜下的组织学改变。（也请参见讨论肝脏和胆囊正常功能的肝脏和胆囊概述。）
+例如，肝脏的大小和血流量减少。然而，肝脏检测结果一般仍能保持正常。</p>
+<p>随着年龄的增长，肝对很多物质的分解代谢能力也随之减弱。相比年轻人而言，一些药物在老年人体内不能很快地失活，因此，对于年轻人来说不会有副作用的药物剂量有可能会对老年人产生与药物剂量相关的副作用（参见衰老和药物）。因此老年人用药剂量需要相应减少。</p>
+<p>而且肝的抗应激能力也随着年龄的增长而减少。因此老年人比年轻人更容易受到肝毒性物质的伤害。老年人受损肝细胞的修复也比年轻人慢。</p>
+<p>胆汁的分泌和流动会随年龄增长而减少，因此，更容易形成胆囊结石。</p>
+<h3 id="h18-h9">肝病的临床表现</h3>
+<h4 id="h18-h10">肝病概述</h4>
+<p>肝病的临床表现呈多样化，其特征包括：</p>
+<ul>
+<li>
+<p>黄疸（皮肤和眼白黄染）</p>
+</li>
+<li>
+<p>胆汁淤积（胆汁流动减少或者停滞）</p>
+</li>
+<li>
+<p>肝肿大（肝脏肿大）</p>
+</li>
+<li>
+<p>门静脉高压（将血液从肠道运送到肝脏的静脉的血压异常增高）</p>
+</li>
+<li>
+<p>腹水（腹腔内积液）</p>
+</li>
+<li>
+<p>肝性脑病（正常情况下本可由肝清除的毒性物质不断堆积，进而导致大脑功能退化）</p>
+</li>
+<li>
+<p>肝功能衰竭</p>
+</li>
+</ul>
+<p>有时肝脏疾病的症状不明显，例如，这些症状可包括：疲倦、感觉不适、食欲减退、体重轻微下降等。但患者可能会忽视这些症状，或者这些症状也可以是许多其他疾病的典型表现，因此肝脏疾病很容易被忽视，特别是在早期阶段。</p>
+<p>另见肝脏和胆囊生物学，了解有关肝脏如何工作的更多信息。</p>
+<p>肝病的症状和并发症*</p>
+<p>肝病的症状和并发症*</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>肝病的症状和并发症*特征</th>
+<th>描述</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>黄疸</td>
+<td>皮肤和巩膜黄染</td>
+</tr>
+<tr>
+<td>胆汁淤积</td>
+<td>胆汁流动减少或停止</td>
+</tr>
+<tr>
+<td>肝肿大</td>
+<td>肝肿大</td>
+</tr>
+<tr>
+<td>腹水</td>
+<td>腹内积水有时会导致腹部肿胀</td>
+</tr>
+<tr>
+<td>肝性脑病</td>
+<td>由于血液中通常由肝清除的有毒物质集聚，引起脑功能下降，从而导致的意识障碍</td>
+</tr>
+<tr>
+<td>胃肠道出血</td>
+<td>食道和胃的静脉曲张破裂导致的大量出血</td>
+</tr>
+<tr>
+<td>门静脉高压</td>
+<td>从肠道收集血液运送至肝脏的大静脉（门静脉分支）</td>
+</tr>
+<tr>
+<td>皮肤症状</td>
+<td>面部和胸部的蜘蛛痣肝掌绯红面容瘙痒</td>
+</tr>
+<tr>
+<td>血液异常</td>
+<td>红细胞数量减少（贫血）白细胞数量减少（白细胞减少症）血小板数量减少（血小板减少症）出血倾向（凝血障碍）</td>
+</tr>
+<tr>
+<td>激素异常</td>
+<td></td>
+</tr>
+<tr>
+<td>高胰岛素水平，但低反应性（胰岛素抵抗），导致高血糖肾上腺发生疾病可导致人站起时出现头晕，疲乏，有时出现皮肤黑色斑块女性会发生停经和生育能力下降男性会出现勃起功能障碍和女性特征（女性化），例如肌肉组织丢失、乳房增大和睾丸萎缩</td>
+<td></td>
+</tr>
+<tr>
+<td>心脏和血管异常</td>
+<td>心率增加心搏出量增加低血压</td>
+</tr>
+<tr>
+<td>一般症状</td>
+<td>疲劳肌无力体重减轻食欲不振恶心发热腹痛</td>
+</tr>
+<tr>
+<td>* 所提到的症状和并发症是典型的，但并不总是会出现，有些仅见于晚期肝病（肝衰竭）。</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>所提到的症状和并发症是典型的，但并不总是会出现，有些仅见于晚期肝病（肝衰竭）。</li>
+</ul>
+<h4 id="h18-h11">腹水</h4>
+<p>腹水是指在腹部内液体积聚。</p>
+<ul>
+<li>
+<p>很多疾病都可引起腹水，但最常见的原因是将血液运输到肝脏的静脉压力增高（称为门静脉高压），这通常是由肝硬化导致的。</p>
+</li>
+<li>
+<p>如果有大量的液体聚集，腹部会明显增大，有时患者会食欲不振和出现呼吸短促。</p>
+</li>
+<li>
+<p>送实验室分析可有助于明确病因。</p>
+</li>
+<li>
+<p>通常卧床休息、低盐饮食和利尿剂可以帮助消除过多的腹水。</p>
+</li>
+</ul>
+<p>（也请参见肝病概述。）</p>
+<h5 id="h18-h12">腹水的病因</h5>
+<p>腹水<strong>最常见的病因</strong> 是：</p>
+<ul>
+<li>肝脏疾病</li>
+</ul>
+<p>腹水<strong>较不常见的病因</strong> 包括非肝脏疾病，如癌症、心力衰竭、肾衰竭、胰腺炎症（胰腺炎）和结核性腹膜炎。</p>
+<p>腹水常常是长期（慢性）缓慢发生，而不是短期（急性）肝功能障碍导致的。其最常见的病因如下：</p>
+<ul>
+<li>门静脉高压—门静脉（从肠道收集血液运送至肝脏的大静脉）及其分支的压力高</li>
+</ul>
+<p>门静脉高压的常见致病原因是肝硬化（肝脏严重瘢痕形成和损害），而肝硬化通常因酗酒、脂肪肝或慢性病毒性肝炎或其他遗传性疾病导致。门静脉高压也可由进出肝脏的血管中的血凝块或称为血吸虫病的寄生虫感染引起。</p>
+<p>腹水也可由其他不合并肝硬化的肝脏疾病所引发，如重度酒精性肝炎（过量饮酒引起的炎症），其他类型的慢性肝炎和肝静脉阻塞（布加综合征）。</p>
+<p>肝脏疾病患者的肝脏和小肠表面会渗出腹水，并在腹腔内积聚，这是由多种原因导致的，它们包括：</p>
+<ul>
+<li>
+<p>门静脉高压</p>
+</li>
+<li>
+<p>肾脏体液潴留</p>
+</li>
+<li>
+<p>调节体液的各种激素和化学物质改变</p>
+</li>
+</ul>
+<p>此外，白蛋白通常会从血管渗入腹腔。通常，作为血液中的主要蛋白，白蛋白可保持血管中的液体不渗出。一旦白蛋白漏出血管，液体也会从血管中流出。</p>
+<h5 id="h18-h13">腹水的症状</h5>
+<p>少量腹水通常并无症状，中等量可导致腰围和体重增加；大量腹水可导致腹部肿胀（腹胀），从而导致呼吸困难（由于肺部受压）、进食困难（由于胃受压）和不适。腹部有紧绷感，肚脐扁平甚至翻出。</p>
+<p>某些腹水患者由于过多液体积聚出现踝关节肿胀（导致水肿）。</p>
+<h6 id="h18-h14">腹水的合并症</h6>
+<p><strong>自发性细菌性腹膜炎</strong> （腹水感染）时有发生。这种感染常见于腹水和肝硬化（造成肝脏结构变形并损害其功能的瘢痕形成）患者，尤其是大量饮酒的患者。</p>
+<p>自发性细菌性腹膜炎患者可能感到腹部不适，有触痛感。患者可能发热，感觉全身不适。他们可能会困倦迷糊、分不清方向。如不及时治疗，这种感染可能是致命的。存活率取决于及早严格应用抗生素治疗。</p>
+<h5 id="h18-h15">腹水的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>有时可做影像学检查，如超声</p>
+</li>
+<li>
+<p>有时可做腹水分析</p>
+</li>
+</ul>
+<p>当医生敲击（叩诊）患者积聚液体的腹部，可听到液体发出沉闷声。如果患者的腹部因为肠道胀气而膨隆，则轻敲会出现中空的响声。医生可能无法检测到不足一夸脱左右的腹水。</p>
+<p>如果医生不确定有无腹水或其致病原因，可做超声检查或计算机断层扫描 (CT)。（参见肝脏及胆囊影像学检查。）
+此外，可以用针经腹壁抽取腹水样本，这个操作称为诊断性穿刺。送实验室分析可有助于明确病因。</p>
+<h5 id="h18-h16">腹水的治疗</h5>
+<ul>
+<li>
+<p>低钠盐饮食</p>
+</li>
+<li>
+<p>利尿剂</p>
+</li>
+<li>
+<p>腹水消除（治疗性腹穿）</p>
+</li>
+<li>
+<p>有时可通过外科手术改变血管流经路线（门体分流术）或进行肝移植</p>
+</li>
+<li>
+<p>自发性细菌性腹膜炎可使用抗生素治疗</p>
+</li>
+</ul>
+<p>腹水基本治疗是低钠盐饮食，目标是每天的钠量为 2,000 mg 或更少。</p>
+<p>如果饮食法无效，一般做法是给患者使用利尿剂药物（如螺内酯或呋塞米）。利尿剂使肾脏向尿中排泄更多的钠和水，从而使患者排尿增多。</p>
+<p>如腹水引起不适或导致呼吸或进食困难，可用针进行腹腔穿刺，抽出腹水，称为“治疗性穿刺”。除非患者同时使用利尿剂和严格控制盐分摄入，否则腹水很容易复发。由于大量的白蛋白通常从血液中进入腹水而丢失，因此需静脉输注白蛋白给予补充。</p>
+<p>如果有大量液体频繁地积聚或其他治疗都无效时，可能需要进行门体分流术或肝移植。门体分流可将门静脉或其分支之一与大循环中的一支静脉相连，从而绕过肝脏。但分流属侵入性手术，可引发脑功能退化（肝性脑病）和肝功能恶化等问题。</p>
+<p>如诊断为自发性细菌性腹膜炎，可给予患者抗生素。由于此感染常在一年内复发，初次感染消退后，需要给用其他抗生素防止感染再发。</p>
+<h4 id="h18-h17">胆汁淤积</h4>
+<p>胆汁淤积是胆汁流出受阻或减少。胆汁是由肝脏产生的消化液。</p>
+<ul>
+<li>
+<p>肝脏、胆管或者胰腺的疾病可导致胆汁淤积。</p>
+</li>
+<li>
+<p>皮肤和巩膜发黄、皮肤瘙痒、尿色加深、粪便颜色变浅及气味恶臭。</p>
+</li>
+<li>
+<p>需要进行实验室检查和影像检查以明确病因。</p>
+</li>
+<li>
+<p>根据病因进行治疗，但是药物可以帮助缓解瘙痒。</p>
+</li>
+</ul>
+<p>（也请参见肝脏和胆囊概述、胆囊和胆道和肝病概述。）</p>
+<p>胆汁淤积时，肝细胞（可产生胆汁）与十二指肠（小肠的第一段）之间某些部位的胆汁流出受阻。胆汁流动受阻时，胆红素（衰老或受损红细胞被分解时形成的废物）会逸出进入血液并积累。通常，胆红素与胆汁在肝内结合，通过胆管流入消化道，并从体内清除。大部分胆红素通过粪便排出，但也有少量通过尿液排出。</p>
+<p>肝脏和胆囊的视图</p>
+<h5 id="h18-h18">胆汁淤积的病因</h5>
+<p>胆汁淤积的原因分为两类：</p>
+<h6 id="h18-h19">肝内原因</h6>
+<p>原因包括急性肝炎、酒精相关性肝病、原发性胆汁性胆管炎（伴有胆管炎症和瘢痕形成）、乙型或丙型病毒性肝炎（亦伴有胆管炎症和瘢痕形成）导致的肝硬化（造成肝脏结构变形并损害其功能的瘢痕形成）、某些药物（例如阿莫西林/克拉维酸钾、氯丙嗪、咪唑硫嘌呤和口服避孕药）、激素对怀孕期间的胆汁流量的影响（称为妊娠期胆汁淤积），以及已扩散至肝脏的癌症。</p>
+<h6 id="h18-h20">肝外原因</h6>
+<p>原因包括任何阻塞胆管（使胆汁离开肝脏进入肠道的管道）的物质。这可能包括胆管结石、胆管缩窄（狭窄）、胆管癌、胰腺癌和胰腺炎症（胰腺炎）。</p>
+<h5 id="h18-h21">胆汁淤积的症状</h5>
+<p>黄疸、尿色加深、粪便颜色变浅及全身瘙痒是胆汁淤积的典型症状。黄疸是指过多的胆红素沉积在皮肤引起皮肤和眼睛黄染，肾排出过量的胆红素引起尿色加深。滞留在皮肤内的胆汁产物可引起瘙痒，搔抓患处可造成损伤皮肤。粪便颜色变浅是因为胆红素进入肠道的通路受阻，妨碍它从体内向粪便中排泄。粪便可能包含过多脂肪（一种称为脂肪痢的疾病），因为胆汁无法进入肠道帮助消化食物中的脂肪。脂肪便会产生难闻的气味。</p>
+<p>肠道内缺乏胆汁意味着钙和维生素 D 不能被很好的吸收。如果胆汁淤积持续下去，这类营养素缺乏可引起骨质丢失。同时，维生素
+K，这类凝血所需要的物质，由于在肠道中的吸收障碍，会引起出血的倾向。</p>
+<p>长时间的胆汁淤积造成的黄疸会导致肤色暗沉（有时描述为“发灰”）和皮肤黄色脂肪沉积；根据胆汁淤积的病因不同，可能还合并其他症状如腹痛、食欲减退、呕吐或发热。</p>
+<h5 id="h18-h22">胆汁淤积的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>若血液检查结果异常，可进行影像学检查，通常为超声</p>
+</li>
+<li>
+<p>有时进行肝活检</p>
+</li>
+</ul>
+<p>医生会怀疑黄疸患者患有胆汁淤积并尝试确定（根据症状和体检的结果）病因是位于肝内还是肝外。</p>
+<p>最近使用过可引起胆汁淤积的药物，也被视为肝内原因。皮肤上可见小蜘蛛状血管（称为蜘蛛痣）、脾肿大、腹内液体积聚（腹水）都是慢性肝脏疾病的体征，也提示病因位于肝内。</p>
+<p>提示着来自于肝外原因的症状是某些特殊类型的腹痛（如右上腹间断性腹痛，有时也合并有右肩痛）或者胆囊肿大（体检中可以触及，或者某些影像学检查可以检测到）。</p>
+<p>有些症状（如食欲不振、恶心和呕吐）不能提示病因是肝内还是肝外。</p>
+<p>通常，会进行血液检查以检测两种酶（碱性磷酸酶和 ɤ-谷氨酰转肽酶）的水平，这两种酶在胆汁淤积患者中都非常高。但是，如果碱性磷酸酶水平非常高，但
+ɤ-谷氨酰转肽酶水平正常，则碱性磷酸酶水平高的原因很可能不是胆汁淤积。血液检测胆红素水平只能表示胆汁淤积的严重程度，不能表明它的病因。</p>
+<p>如果血液检查结果异常，往往会进行影像学检查（通常为超声）。亦可进行计算机断层扫描 (CT) 或有时进行磁共振成像
+(MRI)，作为超声的补充或替代检查。若原因似乎是在肝脏内，通常可通过肝活检确定诊断。</p>
+<p>如果原因似乎为胆管阻塞，通常对胆管做更精确的成像检查。通常情况下，会进行以下检查中的一项：</p>
+<ul>
+<li>
+<p>内镜逆行胰胆管造影(ERCP)：通过口腔插入一根可弯曲的内视镜（内窥镜），并进入小肠，然后通过内视镜向胆管和胰管注入不透射线的造影剂（在 X 光下可见）。再进行 X 光照射。</p>
+</li>
+<li>
+<p>磁共振胰胆管成像(MRCP)：MRCP 是胆管和胰管的 MRI，它通过使用特殊的技术可使管内的液体显得明亮而周围组织发暗。</p>
+</li>
+<li>
+<p>内镜超声：将一个置有超声探头的可弯曲的可视导管（内镜）通过口腔进入小肠，而获得图像。</p>
+</li>
+</ul>
+<h5 id="h18-h23">胆汁淤积的治疗</h5>
+<ul>
+<li>
+<p>胆管阻塞可通过外科手术或内镜治疗</p>
+</li>
+<li>
+<p>肝内阻塞根据不同病因采用不同的治疗方法。</p>
+</li>
+<li>
+<p>可使用消胆胺消除瘙痒症状</p>
+</li>
+</ul>
+<p><strong>胆道梗阻</strong> 通常可用外科手术或内镜下技术（利用一根附带外科器械的可弯曲的可视导管）来进行治疗。</p>
+<p><strong>肝内梗阻</strong>
+根据不同病因采用不同的治疗方法。如果怀疑是药物引起的，需要立即停药。如果是急性肝炎引起，随肝炎病情好转，胆汁淤积和黄疸通常会消失。需嘱咐胆汁淤积患者避免或停用任何对肝有害的物质，例如酒精和某些药物。</p>
+<p>口服考来烯胺可治疗瘙痒。该药可与小肠内某些胆汁产物结合，使其不能再吸收而刺激皮肤。</p>
+<p>在没有严重肝损害的情况下，使用维生素K可以改善凝血状况。</p>
+<p>若胆汁淤积持续存在，可补充钙和维生素 D，但其对预防骨质丢失并无太大成效。</p>
+<h4 id="h18-h24">脂肪性肝病</h4>
+<h5 id="h18-h25">（脂肪变性）</h5>
+<p>脂肪性肝病（以前称为“脂肪肝”）是肝细胞内特定脂质（甘油三酯）的异常积聚。脂肪性肝病可能与超重和代谢风险因素有关，如糖尿病、胆固醇和高血压，以及酒精等毒素或偶尔使用药物或遗传性疾病有关。</p>
+<ul>
+<li>
+<p>脂肪肝患者通常没有症状，但可能会感到疲倦。</p>
+</li>
+<li>
+<p>有时，脂肪性肝病可进展为更晚期的肝病，如纤维化（瘢痕形成）和肝硬化（导致永久性损伤的严重瘢痕形成）。</p>
+</li>
+<li>
+<p>肝脏活检能确定诊断并提供有价值的信息。</p>
+</li>
+<li>
+<p>治疗主要包含控制或消除脂肪性肝病的病因，例如代谢综合征或酗酒。</p>
+</li>
+</ul>
+<p>（也请参见肝病概述。）</p>
+<p>脂肪肝可或可以不发炎。脂肪肝引起的肝脏炎症称为脂肪性肝炎。这种炎症可以发展为瘢痕形成（纤维化）。肝纤维化常会进展为肝硬化（瘢痕形成破坏肝脏结构并损害肝功能）。</p>
+<p>由非大量饮酒因素所致的脂肪肝被称为代谢功能障碍相关性脂肪性肝病（MASLD，以前称为非酒精性脂肪肝 [NAFLD]）。MASLD
+最好发于至少具有以下一项代谢综合征特征的脂肪肝患者：</p>
+<ul>
+<li>
+<p>体重超重</p>
+</li>
+<li>
+<p>血液中脂肪水平过高（甘油三酯和胆固醇）</p>
+</li>
+<li>
+<p>高血压</p>
+</li>
+<li>
+<p>胰岛素抵抗或糖尿病</p>
+</li>
+</ul>
+<p>MASLD 引起的肝脏炎症称为代谢功能障碍相关性脂肪性肝炎（MASH，以前称为非酒精性脂肪性肝炎 [NASH]）。这种炎症可以发展为纤维化和肝硬化。</p>
+<h5 id="h18-h26">脂肪性肝病的病因</h5>
+<p>在美国和其他西方国家，脂肪性肝病<strong>最常见的原因</strong> 如下：</p>
+<ul>
+<li>
+<p>大量饮酒</p>
+</li>
+<li>
+<p>肥胖</p>
+</li>
+<li>
+<p>代谢风险因素，如体重超重、胰岛素抵抗（糖尿病可出现），以及血液中脂肪（甘油三酯和胆固醇）水平过高</p>
+</li>
+<li>
+<p>毒素性</p>
+</li>
+<li>
+<p>某些药物，包括皮质类固醇、他莫昔芬和某些化疗药物</p>
+</li>
+<li>
+<p>遗传代谢性疾病（例如，戈谢病、威尔森病、Α-1 抗胰蛋白酶缺乏）</p>
+</li>
+<li>
+<p>妊娠</p>
+</li>
+</ul>
+<p>这些因素通过使机体合成更多的脂肪或者降低其对脂肪的代谢速度从而导致脂肪在肝细胞内积聚。总之，脂肪在肝细胞内积聚并储存下来。单纯摄入高脂饮食不会导致脂肪肝，但可能产生风险因素，从而导致脂肪性肝病。</p>
+<p>罕见情况下，脂肪在妊娠后期积聚在肝脏。这种疾病，称为妊娠期脂肪肝或小泡性脂肪变性，通常被认为是与脂肪肝不同的疾病。</p>
+<p>您知道吗……</p>
+<ul>
+<li>进食高脂食物本身不会引起脂肪肝，但会导致易患脂肪肝的风险因素。</li>
+</ul>
+<h5 id="h18-h27">脂肪性肝病的症状</h5>
+<p>脂肪肝通常没有症状。有些人感到疲倦。肝脏可能增大，而医生在体检中可发现。</p>
+<h5 id="h18-h28">脂肪性肝病的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>影像学检查，如超声、肝纤维化扫描 (FibroScan) 或磁共振弹性成像</p>
+</li>
+<li>
+<p>有时进行肝活检</p>
+</li>
+</ul>
+<p>如医生怀疑为脂肪肝，会询问患者对酒精的使用情况。这一信息很重要。长期过度饮酒可引发严重的肝损害。</p>
+<p>通过血液检查来发现肝脏异常（例如炎症）非常重要，因为炎症可能导致肝硬化（造成肝脏结构变形并损害其功能的瘢痕形成）。其他血液检查可帮助排除导致肝功能异常的其他原因，如病毒性肝炎。腹部超声、计算机断层扫描
+(CT) 或磁共振成像 (MRI)
+可检查肝脏中有无过多脂肪，但不一定能发现是否有炎症或者纤维化（参见肝脏及胆囊影像学检查）。此外，通过影像学检查，如磁共振弹性成像 (MRE)
+或超声弹性成像，可以确定是否存在瘢痕组织或肝硬化。然而，肥胖患者的纤维化评分有时可能因高脂肪含量而假性升高，所以患者可能需要肝活检。</p>
+<p>肝活检是最准确的检查，对于确诊是必要的。在行肝活检时，医生会局部给用麻醉剂缓解疼痛，然后将一根中空的长针经皮穿刺入肝内获取一小块肝组织，在显微镜下观察。肝活检可以帮助确定是否有脂肪肝的存在，它是来源于酒精或是其他特定因素，以及肝损伤的严重程度。</p>
+<h5 id="h18-h29">脂肪性肝病的治疗</h5>
+<ul>
+<li>
+<p>控制或消除致因</p>
+</li>
+<li>
+<p>使用药物（对于有晚期瘢痕组织或损伤的患者）</p>
+</li>
+</ul>
+<p>脂肪肝的治疗重点是减少或者消除引起脂肪肝的原因。例如，患者应：</p>
+<ul>
+<li>
+<p>停用可引起脂肪肝的任何药物</p>
+</li>
+<li>
+<p>减轻体重</p>
+</li>
+<li>
+<p>采取措施控制糖尿病、胆固醇和血压</p>
+</li>
+<li>
+<p>停止饮酒</p>
+</li>
+<li>
+<p>遵循地中海饮食</p>
+</li>
+</ul>
+<p>根据减轻的体重，体重减轻可减少肝脏脂肪含量，减轻炎症和非酒精性脂肪性肝炎，并可帮助逆转纤维化（瘢痕形成）。</p>
+<p>医生有时给予维生素 E
+和噻唑烷二酮类药物（一类药物，包括罗格列酮和匹格列酮，用于治疗糖尿病）治疗非酒精性因素引起的脂肪肝。然而，专科医生不常使用这些药物，因为它们通常会引起副作用，而且长期看可能无疗效。尤其是维生素
+E 在剂量太高时具有毒性。有晚期瘢痕组织或损害的患者可能可以使用一种名为 resmetirom 的药物，这种药物可在 30% 患者中逆转脂肪肝，并在 25%
+患者中改善瘢痕组织。临床试验正在研发更多新的治疗药物。肝脏专家（肝病学家）可以帮助患者决定他们是否适合使用这些新药。</p>
+<h5 id="h18-h30">脂肪性肝病的预后</h5>
+<p>肝脏脂肪过多本身不一定是严重的问题，但脂肪肝的病因可能是一个严重的问题，并且疾病从脂肪肝进展到炎症或瘢痕形成可能是一个严重的问题。如果酗酒是其病因，通常停止饮酒后，多余的脂肪就会消失。但是如果不能明确并移除病因，脂肪肝就会导致严重的后果。例如，如果继续过量饮酒或未停用导致脂肪肝的药物，反复的肝脏损害最终可导致肝硬化（造成肝脏结构变形并损害其功能的瘢痕形成）。</p>
+<h4 id="h18-h31">肝性脑病</h4>
+<h5 id="h18-h32">（门体脑病；肝性脑病；肝昏迷）</h5>
+<p>肝性脑病是指在重度肝病（肝硬化或门静脉高压）的患者中发生的脑功能衰退，原因是正常情况下本应由肝脏代谢去除的有毒物质在血液中积累，并进入大脑。</p>
+<ul>
+<li>
+<p>肝性脑病发生在有长期（慢性）肝脏疾病的人群中。</p>
+</li>
+<li>
+<p>肝性脑病可由消化道出血、感染、不能按医嘱用药或其他应激因素所诱发。</p>
+</li>
+<li>
+<p>患者出现精神错乱、定向障碍、嗜睡、性格行为及情绪的改变。</p>
+</li>
+<li>
+<p>医生可基于症状、检查结果及治疗反应来确诊。</p>
+</li>
+<li>
+<p>消除诱因及服用乳果糖（一种泻药）和利福昔明（一种抗生素）可帮助缓解症状。</p>
+</li>
+</ul>
+<p>（也请参见肝病概述。）</p>
+<p>小肠吸收入血的物质流经肝脏时，毒素通常会被清除。许多这类毒素是蛋白质正常的分解产物。肝性脑病是由于肝功能受损导致毒素无法被清除。此外，一些毒素还会通过门静脉系统（为肝脏供血）与体循环之间形成的异常血管（称为侧支血管）完全绕过肝脏。这些血管的形成是由于肝脏疾病和门静脉高压（门静脉的血压升高，门静脉是将血液从肠道输送至肝脏的大静脉）。</p>
+<p>用于治疗门静脉高压的门体分流术，亦可能使毒素绕过肝脏。不管是原因为何，结果都是一样的：毒素能到达大脑并影响其功能，医生不确定究竟是哪些物质对大脑有影响。而血中蛋白质的分解产物，如氨水平过高，似乎起着主要的作用。</p>
+<p>长期（慢性）肝病患者，肝性脑病通常会被一些事件所诱发，例如：</p>
+<ul>
+<li>
+<p>感染</p>
+</li>
+<li>
+<p>不按处方用药</p>
+</li>
+<li>
+<p>消化道出血，如食管增大扭曲（曲张）的静脉（食管静脉曲张）出血</p>
+</li>
+<li>
+<p>脱水</p>
+</li>
+<li>
+<p>电解质紊乱</p>
+</li>
+<li>
+<p>使用某些药物，特别是酒精、一些镇静药、止痛药（镇痛药）或利尿药</p>
+</li>
+</ul>
+<h5 id="h18-h33">肝性脑病的症状</h5>
+<p>肝性脑病的症状是肝功能减退，特别是警觉性降低及意识障碍。早期表现为逻辑思维，性格和行为的细小改变。病人的情绪起伏不定，判断力下降。正常的睡眠习惯被打乱。患者可能感到抑郁、焦虑或烦躁，难以集中精神。</p>
+<p>病人呼出的气体含有发霉的甜味。</p>
+<p>随着疾病的进展，当患者伸展手臂时，双手不能保持固定，出现拍打运动（扑翼样震颤）。他们的肌肉可能不由自主地抽搐，在突然的声音、光亮、移动或其他刺激后亦会如此。这种抽搐称为肌阵挛。此外，患者通常会出现困倦及迷糊，且动作和言语变得迟缓。定向障碍常见于脑病患者；较少见情况下，患者变得激动和兴奋。最终，随着肝功能继续恶化，患者可能失去意识，陷入昏迷。昏迷常会导致患者死亡，经过治疗亦然。</p>
+<h5 id="h18-h34">肝性脑病的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>有时会测试患者的精神状态</p>
+</li>
+<li>
+<p>有时会做脑电图 (EEG)</p>
+</li>
+</ul>
+<p>诊断主要基于症状、检查结果及对治疗的反应。医生可询问脑病可能的触发因素（如感染或药物），以找出可能的原因。他们可进行血液检查，以确定触发因素，尤其是可治疗的疾病（如感染或消化道出血），并确定诊断。还可测定血氨水平，血液检查通常显示血氨水平升高（表明肝功能失常），但测定其水平对于诊断脑病来说，并不总是一个非常可靠的方法。</p>
+<p>医生可能会进行精神状态测试，探查肝性脑病早期阶段的细小变化。还可进行脑电图 (EEG) 检查。以检测脑活动的异常，但EEG无法辨别病因是肝性脑病还是其他。</p>
+<p>在老年患者中，肝性脑病的早期诊断难度更大，因为它的起始症状（如睡眠习惯紊乱和轻度意识模糊）都可能被归因于老年痴呆或被误认为是谵妄。</p>
+<h5 id="h18-h35">肝性脑病的治疗</h5>
+<ul>
+<li>
+<p>消除诱因</p>
+</li>
+<li>
+<p>消除肠道的有毒物质</p>
+</li>
+</ul>
+<p>医生会尝试清除任何可以引起肝性脑病的诱因，如感染或药物。</p>
+<p>医生也尽量地消除肠道的有毒物质，因为这些物质可能会加重脑病。可以选择以下一种或多种措施：</p>
+<ul>
+<li>
+<p><strong>乳果糖 ：</strong> 乳果糖是一种可经口摄入的合成糖，可起到通便作用，加快食物通过肠道。因而可减少人体所吸收的氨。</p>
+</li>
+<li>
+<p><strong>抗生素：</strong> 医生可能处方口服但肠道不吸收的抗生素（如利福昔明）。这些停留在肠道内的抗生素，可减少消化过程中产生的细菌和毒素。</p>
+</li>
+</ul>
+<p>经过治疗，肝性脑病常可好转，事实上，完全恢复也是可能的，尤其是当它由一种可逆性的病因所诱发时。但慢性肝病患者今后较容易发作脑病，有些人需要持续治疗。</p>
+<h4 id="h18-h36">成年人黄疸</h4>
+<p>小知识</p>
+<p>黄疸患者的眼白和皮肤通常看起来发黄。血液中存在较多的胆红素（一种黄色的色素）时就会产生黄疸，这是一种被称为高胆红素血症的疾病。</p>
+<p>（也请参见肝病概述和新生儿黄疸。）</p>
+<p>黄疸</p>
+<p>这张照片显示眼睛和皮肤发黄（黄疸）。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>在回收衰老或受损血红细胞的正常过程中，当血红蛋白（红细胞中携带氧的部分）分解时，就会形成和释放胆红素。胆红素被血液带至肝脏，然后随胆汁（由肝脏产生的消化液）一起排泄。然后胆红素再通过胆管进入消化道，以便从身体内被清除。大部分胆红素通过粪便排出，但也有少量通过尿液排出。如果胆红素不能及时进入肝脏和胆管，就会积聚在血液中及沉积在皮肤上，从而产生黄疸。</p>
+<p>很多有黄疸的患者也产生深色尿和浅色大便。当堵塞或其他问题阻碍了胆红素从粪便中的排出，而导致更多的胆红素从尿液中排出，就会发生上述这些变化。</p>
+<p>胆红素水平升高时，胆汁分解时所形成的物质会累积，引发全身瘙痒。对成人而言，黄疸本身很少引发症状。然而，在出现黄疸的新生儿中，极高胆红素水平（高胆红素血症）可引起一种名为核黄疸的脑损伤。</p>
+<p>引起黄疸的许多疾病（尤其是重度肝病）还可引起其他症状或严重的问题。在肝病患者中，这些症状可能包括恶心、呕吐和腹痛和在皮肤上可见的小蜘蛛状血管（蜘蛛血管瘤，也称为血管蛛蜘痣）。男性可能出现乳房增大和睾丸萎缩。</p>
+<p>蜘蛛痣</p>
+<p>蜘蛛痣周围绕以细长的类似蜘蛛腿的血管（毛细血管），表现为小的、鲜红的点。许多健康人也会出现这种痣。常见于孕妇或使用口服避孕药的女性和肝硬化患者。</p>
+<p>图像由医学博士 Thomas Habif 提供。</p>
+<p>肝病引起的严重问题可能包括：</p>
+<ul>
+<li>
+<p>腹水：液体积聚在腹部内</p>
+</li>
+<li>
+<p>凝血障碍：易出血或瘀伤</p>
+</li>
+<li>
+<p>肝性脑病：是脑功能的恶化，由于肝脏功能障碍，使有毒物质在血液中积聚，到达脑部，并引起精神功能的变化（如精神错乱和嗜睡）</p>
+</li>
+<li>
+<p>门静脉高压症：将血液输送到肝脏的静脉血压升高，可导致食道或胃部出血</p>
+</li>
+</ul>
+<p>吃大量富含β-胡萝卜素的食物（胡萝卜、南瓜和某些甜瓜）的人可出现皮肤呈浅黄色，但眼睛不会变黄，这不是黄疸（而是称为胡萝卜素血症），也和肝脏疾病无关。</p>
+<p>您知道吗……</p>
+<ul>
+<li>吃过多的胡萝卜会使皮肤变黄但不会引起黄疸。</li>
+</ul>
+<h5 id="h18-h37">黄疸的病因</h5>
+<p>成年人黄疸的产生有很多原因。主要引起黄疸的疾病和药物因素有：</p>
+<ul>
+<li>
+<p>肝脏损伤</p>
+</li>
+<li>
+<p>干扰胆汁流动</p>
+</li>
+<li>
+<p>引起红细胞的破坏（溶血），从而产生更多的超出肝脏处理能力的胆红素</p>
+</li>
+</ul>
+<p>肝脏和胆囊的视图</p>
+<p>黄疸的<strong>最常见病因</strong> 是：</p>
+<ul>
+<li>
+<p>肝炎</p>
+</li>
+<li>
+<p>酒精相关性肝病</p>
+</li>
+<li>
+<p>由于胆石（通常）或肿瘤阻塞胆管</p>
+</li>
+<li>
+<p>药物或草药的毒性反应</p>
+</li>
+</ul>
+<h6 id="h18-h38">肝炎</h6>
+<p>肝炎通常是由病毒引起的肝脏炎症，但可由自身免疫性疾病或使用某些药物引起。肝炎可损害肝脏，使得输送胆红素进入胆管的能力减弱。肝炎通常由病毒引起，可能是急性的（短暂的）或慢性的（持续至少
+6 个月）。急性病毒性肝炎是黄疸的常见病因，尤其是发生在年轻人和其他健康人群的黄疸。当肝炎是由某种自身免疫性疾病或某些药物引起时，是不会在人与人之间传播的。</p>
+<h6 id="h18-h39">酒精相关性肝病</h6>
+<p>长期大量饮酒会损害肝脏。造成肝损伤的饮酒量及所需时间存在个体差异，但通常情况下，一般过度饮酒至少8至10年可引起肝损伤。</p>
+<h6 id="h18-h40">胆管梗阻</h6>
+<p>当胆管阻塞时，胆红素将在血液中积聚。大多数堵塞是由胆结石引起的，但有些是由肿瘤（例如胰腺或胆管的肿瘤）或罕见的肝脏疾病（如原发性胆汁性胆管炎或原发性硬化性胆管炎）引起。</p>
+<h6 id="h18-h41">黄疸的其他原因</h6>
+<p>一些药物、毒素和草药产品也会对肝脏造成损害（参见表）。</p>
+<p>黄疸不常见的病因包括干扰人体胆红素代谢的遗传性疾病，例如Gilbert综合症和其他少见的疾病，如慢性特发性黄疸（Dubin-Johnson
+综合征）。Gilbert
+综合症患者的胆红素水平会稍有升高，但通常不足以引起黄疸。这种疾病通常与遗传有关，常常在年轻人做常规筛查时发现，它没有其他症状也不会引起不良后果。</p>
+<p>引起红细胞过度分解的疾病（溶血）通常会引起黄疸（参见自身免疫性溶血性贫血和新生儿溶血病）。</p>
+<h5 id="h18-h42">黄疸的诊断</h5>
+<p>黄疸是显而易见的，但对于其病因的确诊需要医生的检查、血液测试，有时还需要进行其他测试。</p>
+<h6 id="h18-h43">警示体征</h6>
+<p>在有黄疸的患者中，下列症状需引起关注：</p>
+<ul>
+<li>
+<p>严重的腹部疼痛和压痛</p>
+</li>
+<li>
+<p>精神状态的变化，如嗜睡，躁动或精神错乱</p>
+</li>
+<li>
+<p>大便带血或柏油样黑便</p>
+</li>
+<li>
+<p>呕血</p>
+</li>
+<li>
+<p>发热</p>
+</li>
+<li>
+<p>容易出血或瘀伤，有时可导致小点或较大斑点的紫红色皮疹（表明皮下出血）</p>
+</li>
+</ul>
+<h6 id="h18-h44">何时就医</h6>
+<p>如果患者有任何的警示症状，应尽快去就医。没有警示症状的患者应在几天内就医。</p>
+<h6 id="h18-h45">医生会怎么做</h6>
+<p>医生首先询问有关患者症状和病史的问题。医生接下来进行体检。医生在病史及体检中的发现往往表明病因及可能需要做的检查（参见表）。</p>
+<p>医生询问出现黄疸的时间及黄疸持续的时间。还询问何时小便的颜色开始变深（通常发生在黄疸发展之前）。患者是否产生其他的症状，如瘙痒、乏力、粪便性状改变及腹痛。医生特别关注可能预示严重病因的症状。例如，食欲突然丧失、恶心、呕吐、腹部疼痛及发热提示肝炎，尤其是年轻人和在有肝炎危险因素的人群中。发热、右上腹部严重而持续疼痛提示急性胆管炎（胆管感染，一种医疗紧急情况），通常见于胆管阻塞的患者。</p>
+<p>医生会询问患者是否有肝脏疾病，是否接受过涉及胆管的手术，以及是否使用过可引起黄疸的任何药物或其他物质（例如处方药阿莫西林/克拉维酸钾、氯丙嗪、咪唑硫嘌呤和口服避孕药；酒精；非处方药；草药；以及茶叶等其他草药产品）。询问家庭成员是否也有过黄疸或其他肝脏疾病史可帮助医生确定患者是否可能患有遗传性肝脏疾病。</p>
+<p>因为肝炎是一种常见的病因，医生会特别询问有关可增加肝炎风险的状况，如：</p>
+<ul>
+<li>
+<p>在日间护理中心工作</p>
+</li>
+<li>
+<p>生活或工作在有长期居民的机构，如精神卫生保健机构、监狱或长期护理机构</p>
+</li>
+<li>
+<p>在肝炎广泛流行的地区居住或旅行</p>
+</li>
+<li>
+<p>参与肛交</p>
+</li>
+<li>
+<p>吃生贝类食物</p>
+</li>
+<li>
+<p>注射违禁药品</p>
+</li>
+<li>
+<p>接受过血液透析</p>
+</li>
+<li>
+<p>共用剃须刀或牙刷</p>
+</li>
+<li>
+<p>有纹身或身体穿洞</p>
+</li>
+<li>
+<p>在卫生保健机构工作而未进行肝炎预防接种</p>
+</li>
+<li>
+<p>1992年之前接受过输血</p>
+</li>
+<li>
+<p>与肝炎患者有过性行为</p>
+</li>
+<li>
+<p>1945 年至 1965 年出生</p>
+</li>
+</ul>
+<p>在身体检查中，医生会寻找严重疾病的症状（如发热、血压非常低及心率加快）或肝功能严重受损的迹象（如易瘀伤、小点或斑点皮疹或精神状态改变）。医生会按压患者腹部，检查有无肿块、压痛、肿胀及其他异常，如肝脏肿大或脾肿大。</p>
+<p>黄疸的病因及特征</p>
+<p>黄疸的病因及特征</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>黄疸的病因及特征病因</th>
+<th>临床特征*</th>
+<th>检查†</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>肝胆疾病</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>酒精相关性肝病</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>黄疸发展缓慢酗酒史男性可出现女性特征，包括肌肉组织丧失、皮肤光滑、乳房增大、睾丸萎缩、阴毛呈女性样生长有时由于液体的积聚，腹部膨大（腹水）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>医生的检查血液化验有时进行肝活检</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>由胆囊结石或较少见的由胰管或胆管的肿瘤引起的胆管阻塞</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>尿液茶深色；大便色浅、柔软、膨松、油性、通常异常恶臭常伴右上腹或腹部正中疼痛如果是由肿瘤产生，体重会减轻，且有时有慢性腹痛</td>
+<td>影像学检查如</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>超声（将超声波探头置于腹部）</li>
+<li>内镜超声（通过一跟可弯曲的可视导管将探头插入小肠）</li>
+<li>CT 胆道造影（将不透射线的造影剂注入静脉后进行胆管 CT 检查）</li>
+<li>MRCP（采用专门技术进行胆管和胰管的 MRI 检查）</li>
+<li>ERCP（经口将可弯曲的内视镜插入至小肠，将不透射线的造影剂注入至胆管和胰管，而后对其进行 X 光检查）</li>
+</ul>
+<p>如果影像学检查提示癌症，则进行活检
+妊娠期胆汁淤积| 剧烈瘙痒之后出现黄疸和深色尿通常在妊娠晚期出现| 血液化验通常进行超声检查
+肝炎（病毒性）| 黄疸出现之前发生的症状：</p>
+<ul>
+<li>恶心或呕吐</li>
+<li>食欲不振（不常见）</li>
+<li>疲劳</li>
+<li>右上腹的持续疼痛</li>
+<li>发热</li>
+<li>有时出现关节痛</li>
+</ul>
+<p>常见于有风险因素的人群，如娱乐性使用违禁药物或参与肛交| 血液检查以检查肝炎病毒如果是慢性肝炎，有时会行肝活检
+原发性胆汁性胆管炎（一种可引起肝脏中的小胆管破坏的自身免疫性疾病）| 黄疸出现之前常发生的症状：</p>
+<ul>
+<li>疲劳</li>
+<li>瘙痒</li>
+<li>口眼干燥</li>
+</ul>
+<p>有时右上腹不适，皮肤变黑，以及皮肤上的脂肪黄色堆积物（黄色瘤）或眼睑上的（睑黄瘤）|
+血液测试检查抗体，大多数患有该病的患者都存在这种抗体超声检查，通常行腹部 MRI 检查肝活检
+原发性硬化性胆管炎（小和大胆管的瘢痕形成及破坏）| 黄疸出现之前发生的症状：</p>
+<ul>
+<li>疲劳感不断加重</li>
+<li>瘙痒</li>
+</ul>
+<p>右上腹疼痛有时会有色浅、柔软、膨松、油性、异常恶臭粪便常见于炎症性肠病患者| 腹部 MRI 检查内镜逆行胰胆管造影 (ERCP)
+其他疾病
+红细胞被破坏（溶血），其可能病因为</p>
+<ul>
+<li>药物</li>
+<li>毒素（包括一些蛇毒）</li>
+<li>遗传性红细胞疾病</li>
+<li>酶缺陷（如 6-磷酸葡萄糖脱氢酶 [G6PD] 缺乏症）</li>
+<li>感染（例如疟疾）</li>
+</ul>
+<p>| 贫血症状（面色苍白、无力和疲乏）有时使用导致溶血的药物，或家庭成员存在红细胞疾病| 血液化验
+肝豆状核变性（可导致铜沉积在肝脏内）| 震颤，说话和吞咽困难，不自主运动，失去协调性，以及性格改变眼角膜内有黄色或黄绿色环（凯-弗环）| 眼裂隙灯检查以检查
+Kayser-Fleischer 环血液测试来测量铜及铜蛋白水平尿液测试以测量尿液排泄的铜的水平若诊断仍不明确，进行肝活检
+手术并发症，如</p>
+<ul>
+<li>胆管或其附近的手术导致的胆管瘢痕</li>
+<li>由于失血或大手术其他并发症引起的肝脏血流量减少</li>
+</ul>
+<p>| 手术后尤其是大手术之后很快出现| 医生的检查根据不同可能的病因，有时可能需要进行其他测试
+药物和毒素
+对乙酰氨基酚（高剂量或过量）某些草药，如石蚕属植物、卡瓦胡椒、绿茶提取物或吡咯双烷类某些处方药，如阿莫西林/克拉维酸、硫唑嘌呤、氯丙嗪、异烟肼以及口服避孕药大剂量摄入铁蘑菇毒素（ <em>条蕈</em> 毒素） | 使用可引起黄疸的物质| 医生的检查有时做血液检查
+*其特点包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。
+† 医生通常会检测血液中的胆红素水平，并进行血液检测来确定肝脏功能情况及是否有损伤（肝功能检查）并评估患者的凝血能力。
+CT = 计算机断层扫描；ERCP = 内镜逆行胰胆管造影；G6PD = 葡萄糖-6 -磷酸脱氢酶；MRCP = 磁共振胰胆管成像；MRI = 磁共振成像。</p>
+<p>*其特点包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。
+† 医生通常会检测血液中的胆红素水平，并进行血液检测来确定肝脏功能情况及是否有损伤（肝功能检查）并评估患者的凝血能力。
+CT = 计算机断层扫描；ERCP = 内镜逆行胰胆管造影；G6PD = 葡萄糖-6 -磷酸脱氢酶；MRCP = 磁共振胰胆管成像；MRI = 磁共振成像。</p>
+<h6 id="h18-h46">检查</h6>
+<p>检查内容包括：</p>
+<ul>
+<li>
+<p>血液检查，以评估肝脏功能是否正常，有无损伤（肝脏检测），以及有时评估黄疸的原因</p>
+</li>
+<li>
+<p>通常会进行影像学检查，如超声、计算机断层扫描 (CT) 或磁共振成像 (MRI)</p>
+</li>
+<li>
+<p>有时进行活检</p>
+</li>
+</ul>
+<p>肝脏检测（也称为肝酶检查）用于测定血液中肝脏所产生的酶和其他物质的水平。这有助于医生判断原因是否为肝功能失常或胆管阻塞。如果胆管阻塞，则通常有必要做影像学检查如超声检查。</p>
+<p>根据医生怀疑的疾病和检查及初始检测结果，可进行其他血液检测，可能包括：</p>
+<ul>
+<li>
+<p>测试评估血液凝块的能力（凝血酶原时间和部分血栓形成质时间）</p>
+</li>
+<li>
+<p>肝炎病毒或异常抗体（自身免疫性疾病引起）检查</p>
+</li>
+<li>
+<p>全血细胞计数</p>
+</li>
+<li>
+<p>血培养以检查血液感染</p>
+</li>
+<li>
+<p>血液样本显微镜检查，判断是否存在红细胞破坏过多</p>
+</li>
+</ul>
+<p>如需要影像学检查，往往首先做腹部超声。通常可以检测到胆管阻塞。亦可行计算机断层扫描(CT)或磁共振成像(MRI)。</p>
+<p>当超声显示胆管阻塞时，可能需要做其他检查以确定原因。通常可进行磁共振胰胆管成像(MRCP)或内镜下逆行胰胆管造影(ERCP)。MRCP 是胆管和胰管的
+MRI 检查，通过专门技术实现成像，使胆管和胰管内的液体显得明亮，而周围组织看起来很暗。因此，MRCP 可提供比常规 MRI 更好的导管图像。ERCP
+是将一根可弯曲的内视镜（内窥镜）通过口腔插入至小肠，并通过内视镜向胆管和胰管内注入不透射线的造影剂。然后进行 X 光照射。在条件允许时，MRCP
+检查通常是首选，因为它比较精确，且更安全。但有时也会采用 ERCP，因为通过 ERCP 检查医生可以采集活检样本、取出胆结石或实施其他操作。</p>
+<p>有时候，肝活检也是必要的。当怀疑某种病因（如病毒性肝炎、使用药物或接触到毒素）或根据其他检查结果仍不能确定诊断时，可能需要进行活检。</p>
+<h5 id="h18-h47">黄疸的治疗</h5>
+<ul>
+<li>
+<p>病因的治疗</p>
+</li>
+<li>
+<p>可使用消胆胺消除瘙痒症状</p>
+</li>
+<li>
+<p>对于胆管阻塞，可通过一些手术打通胆管（如内镜逆行胰胆管造影 [ERCP]）</p>
+</li>
+</ul>
+<p>基础疾病及其导致的任何问题均需要治疗。如果黄疸是由急性病毒性肝炎引起，黄疸不经治疗也可能会随肝炎症状的好转而逐渐消失。然而，即使黄疸消失，肝炎却可能会转为慢性肝炎。成人黄疸本身并不需要治疗（与新生儿黄疸不同——参见高胆红素血症）。</p>
+<p>通常情况下，随肝脏的病情好转，瘙痒会逐渐消失。当瘙痒比较严重时，口服考来烯胺（消胆胺）可有所帮助。但当胆管被完全阻塞时，考来烯胺是无效的。</p>
+<p>如果病因是由于胆管阻塞，可通过一些操作手段打通胆管。这种操作通常可以在ERCP检查过程中使用经内镜下的器械完成。</p>
+<h5 id="h18-h48">老年人须知：黄疸</h5>
+<p>对于老年人来说，引起黄疸的疾病所带来的症状可能与年轻人不同，或症状可能比较轻，或比较难被察觉。例如，如果老年人急性病毒性肝炎发作，与年轻人相比，他们往往较少有腹痛。而当老年人发生精神错乱时，医生可能会误诊为老年痴呆症，而未意识到病因可能是肝性脑病。也就是说，医生可能没有意识到脑功能的恶化是由于肝脏无法像通常那样清除血液中的有毒物质，从而使毒物质进入大脑。</p>
+<p>在老年人中，黄疸通常是由于胆管阻塞，而阻塞的病因为肿瘤的可能性更大。当老年人出现体重降低、只有轻度瘙痒、无腹痛并有腹部肿块时，医生会怀疑堵塞的病因是肿瘤。</p>
+<h5 id="h18-h49">关键点</h5>
+<ul>
+<li>
+<p>如果肝脏损伤严重，可能出现黄疸并伴有某些严重问题，如脑功能恶化、出血或瘀伤倾向。</p>
+</li>
+<li>
+<p>急性病毒性肝炎是黄疸的常见病因，尤其是在年轻人和其他健康人群中。</p>
+</li>
+<li>
+<p>出现黄疸，应该及时就医，以便医生及时发现是否有严重的病因。</p>
+</li>
+<li>
+<p>消胆胺可能有助于缓解瘙痒。</p>
+</li>
+</ul>
+<h4 id="h18-h50">肝衰竭</h4>
+<p>小知识</p>
+<p>肝衰竭是指肝脏功能严重恶化。如果发生肝衰竭或迅速恶化（急性肝衰竭），则可能危及生命。</p>
+<ul>
+<li>
+<p>肝衰竭可由肝脏疾病或者肝损害所引起。</p>
+</li>
+<li>
+<p>肝衰竭最常见的原因是肝硬化。</p>
+</li>
+<li>
+<p>常见的症状包括黄疸（皮肤和眼睛变黄）、乏力及食欲减退。</p>
+</li>
+<li>
+<p>其他的症状包括腹腔内液体积聚（腹水），皮肤易出现青紫及出血倾向。</p>
+</li>
+<li>
+<p>医生通常可以根据症状、体格检查和血液检查的结果来诊断肝衰竭。</p>
+</li>
+<li>
+<p>治疗通常包含控制蛋白的摄入、限盐饮食、彻底戒酒及病因治疗；有时需要进行肝移植。</p>
+</li>
+</ul>
+<p>（也请参见肝病概述。）</p>
+<h5 id="h18-h51">并发症</h5>
+<p>由于肝功能异常，下列许多情况都可能出现：</p>
+<ul>
+<li>
+<p>肝脏不能再充分处理胆红素（衰老红细胞分解时形成的废物），因此，无法从体内排出的胆红素。胆红素会在血液中积聚并沉积在皮肤上，从而产生黄疸。</p>
+</li>
+<li>
+<p>肝脏不能再合成足够的可以帮助凝血的蛋白质，从而导致皮肤易出现瘀伤及出血（凝血障碍）。</p>
+</li>
+<li>
+<p>血压通常较低，导致心跳剧烈和加快。</p>
+</li>
+<li>
+<p>血糖可能偏低，因为肝脏释放以糖原形式储存的血糖（葡萄糖）的能力受损。</p>
+</li>
+<li>
+<p>将血液从肠道运送到肝脏的静脉血压通常异常增高（称为门静脉高压）。</p>
+</li>
+<li>
+<p>腹腔内积水（腹水）。</p>
+</li>
+<li>
+<p>脑功能可能受损，因为肝脏不能正常地清除有毒物质，使这些物质在血液中积聚。这种疾病被称为肝性脑病。</p>
+</li>
+<li>
+<p>可能形成的新静脉（被称为侧支血管）可绕过肝脏。这些静脉常在食道和胃部形成，并扩张和变迂曲。这些静脉——称为食管（食管静脉曲张）或胃部静脉曲张（胃静脉曲张）——非常脆弱且容易出血。</p>
+</li>
+<li>
+<p>半数的肝衰竭患者会出现肾功能障碍。导致肾衰竭的肝衰竭称为肝肾综合征。</p>
+</li>
+<li>
+<p>当免疫系统失常时，感染风险会增加。</p>
+</li>
+<li>
+<p>患者可能代谢异常，如血液中血钾水平过低（低钾血症）或血糖水平过低（低血糖症）。</p>
+</li>
+</ul>
+<h5 id="h18-h52">肝衰竭的病因</h5>
+<p>肝衰竭最常由肝硬化（造成肝脏结构变形并损害其功能的瘢痕形成）引起。肝硬化可能由许多类型的肝脏疾病引起，包括病毒性肝炎（最常见的是乙型肝炎或丙型肝炎）、自身免疫原因或毒素（包括酒精），或药物如对乙酰氨基酚。</p>
+<p>在肝衰竭出现前，大部分肝组织已经受到损害。肝衰竭可在数天或数周内迅速进展（急性肝衰竭）也可在数月或数年内逐渐发展（慢性肝衰竭）。</p>
+<h5 id="h18-h53">肝衰竭的症状</h5>
+<p>肝衰竭的患者通常有黄疸、腹水、肝性脑病及全身状况恶化。黄疸会使人眼白和皮肤发黄。腹水可导致腹部膨胀。肝性脑病可引起精神错乱或者昏睡。大多数患者还会出现疲乏、虚弱、恶心、食欲不振等一般症状。</p>
+<p>患者呼出的气体有发霉的甜味，</p>
+<p>且容易出现瘀伤或出血。在其他人身上轻微的出血（如很小的一个伤口或者鼻出血），在患者身上会出血不止，而且医生也很难止血。失血可导致低血压（血压过低）和休克。</p>
+<p>急性肝衰竭患者可能会在几天之内从健康濒临死亡。急性肝衰竭是一种医疗急症，如果可能的话，应在肝移植中心对患者进行评估。慢性肝衰竭患者，健康的恶化可能非常缓慢，直到发生一些突发性的医疗事件，如呕血或便血。呕吐物或粪便中的血液通常是由食道和胃静脉曲张出血而引起的。</p>
+<p>如出现肾衰竭，体内产生和排出的尿液量会减少，导致毒物质在血液中累积。</p>
+<p>最终，患者会变得呼吸困难。</p>
+<p>如果不治疗或肝脏病症进行性加重，最终肝衰竭是致命的。即使治疗后，肝衰竭也可能是不可逆的。有些人会死于肾衰竭；有些人罹患肝癌。</p>
+<h5 id="h18-h54">肝衰竭的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>血液化验</p>
+</li>
+</ul>
+<p>医生通常可根据症状和体检结果诊断肝衰竭。血液检查用来评估肝功能，通常其会显示严重受损。</p>
+<p>为了检查可能的病因，医生会询问患者使用的所有物质，包括处方药和非处方药、草药及营养补充剂。还需要进行血液检测以确定可能的病因。</p>
+<p>可通过其他检查（如尿液检查）和其他血液测试，以及通常的胸部 X 光来检查可能出现的问题，包括脑功能恶化、肾衰竭和感染。检查可视患者的症状频繁进行。</p>
+<h5 id="h18-h55">肝衰竭的治疗</h5>
+<ul>
+<li>
+<p>病因治疗</p>
+</li>
+<li>
+<p>急性肝衰竭应立即治疗</p>
+</li>
+<li>
+<p>有时需进行肝移植</p>
+</li>
+</ul>
+<p>治疗通常取决于病因及特殊的症状。无论是急性或是慢性的肝衰竭，其治疗原则是相同的。</p>
+<h6 id="h18-h56">饮食限制</h6>
+<p>患者应限制钠（在盐和许多食物中）的摄入量低于每天 2,000 mg，以防止腹腔内液体积聚。患者应彻底戒酒，因为酒精可加重肝损害。</p>
+<h6 id="h18-h57">急性肝衰竭</h6>
+<p>急性肝衰竭是一种医疗急症。如果可能，应在肝移植中心对患者进行评估，并在重症监护病房中进行管理。应针对潜在病因进行治疗。例如，对乙酰氨基酚过量可使用一种称为
+N-乙酰半胱氨酸的药物进行治疗，而乙型肝炎或疱疹病毒可使用抗病毒药物治疗。急性肝衰竭的一些病因没有治疗方法，或者患者可能受到太大损害，以至于对治疗没有反应。</p>
+<p>其他治疗旨在治疗肝衰竭的并发症，包括低血压、感染、低血糖、出血或脑功能障碍或肿胀</p>
+<p>重度肝衰竭且无法恢复的患者可能需要肝移植。在等待肝移植期间，患者可能病情加重，需要药物或干预措施来支持呼吸、血压和器官。</p>
+<h6 id="h18-h58">肝移植</h6>
+<p>如能及时进行肝移植，可以恢复肝功能，有时可以让患者一直健康地存活下去，就如同他们曾经没有患过肝脏疾病。然而，肝移植并非适合所有肝衰竭患者，因为它有其自身的风险和并发症。</p>
+<h4 id="h18-h59">门静脉高压</h4>
+<p>小知识</p>
+<p>门静脉高压是门静脉（从肠道收集血液运送至肝脏的大静脉）及其分支的压力异常增高。</p>
+<ul>
+<li>
+<p>肝硬化（造成肝脏结构变形并损害其功能的瘢痕形成）是门静脉高压最常见的病因。</p>
+</li>
+<li>
+<p>门静脉高压可以引起腹部肿胀（腹水）、腹部不适、意识障碍及消化道出血。</p>
+</li>
+<li>
+<p>医生需要根据症状、体检结果，有时需要借助超声、计算机断层扫描 (CT)、磁共振成像 (MRI) 或肝活检明确诊断。</p>
+</li>
+<li>
+<p>药物可以减轻门静脉血压，但是如果发生消化道出血，则需要立即急诊治疗。</p>
+</li>
+<li>
+<p>治疗有时包括肝移植或创建一个管道，血液通过这一管道可绕过肝脏（门体分流术）。</p>
+</li>
+</ul>
+<p>（也请参见肝病概述。）</p>
+<p>门静脉循环</p>
+<p>3D 模型</p>
+<p>门静脉收集整个肠道以及脾脏、胰腺和胆囊的血流，并将这些血液输送到肝脏。它确保消化过程中吸收的营养物质首先由肝脏处理。进入肝脏后，门静脉分成左右两条分支，进而再分成遍及肝脏的细小血管，血流离开肝脏时，通过肝静脉回流到全身血液循环。</p>
+<p>肝脏和胆囊的视图</p>
+<p>有两种因素可使门静脉血管的压力增高：</p>
+<ul>
+<li>
+<p>流经门静脉血管的血流量增加</p>
+</li>
+<li>
+<p>血流经过肝脏的阻力增加</p>
+</li>
+</ul>
+<p>引起门静脉高压的最常见原因是在肝硬化的肝脏中，广泛的瘢痕形成导致流经肝脏的血流阻力增加。门静脉高压也可由进出肝脏的血管中的血栓、称为血吸虫病的寄生虫感染以及其他原因引起。肝硬化最常见的病因是：</p>
+<ul>
+<li>
+<p>饮酒</p>
+</li>
+<li>
+<p>代谢功能障碍相关性肝病 (MASLD)，以前称为非酒精性脂肪肝 (NAFLD)</p>
+</li>
+<li>
+<p>慢性丙型肝炎（肝炎已持续至少 6 个月）</p>
+</li>
+</ul>
+<p>门静脉高压可导致形成绕过肝脏的新静脉（称为侧支血管），它们与将血液从肝脏运输到体循环的门脉血管直接相连。由于这一旁路，本可正常地由肝脏处理或清除的物质（如毒素）可进入体循环。侧支血管出现在某些特定部位，最主要的部位是在食管下段及胃的上段，在这里，血管扩张并完全扭曲旋转——即出现食管（食管静脉曲张）或胃的静脉曲张（胃静脉曲张）。这些扩张的血管很脆弱，容易出血，有时造成严重后果，偶尔甚至会致命。另一些血管可出现在脐周围和直肠。</p>
+<p>门静脉高压常导致脾脏增大，因为门静脉高压干扰脾脏的血流进入门静脉。当脾增大时，白细胞的数目（计数）可降低（增加感染的危险），且血小板的数目（计数）可降低（增加出血的风险）。</p>
+<p>门静脉高压会造成富含蛋白的液体（腹水）从肝脏和肠道表面漏出到腹腔里并在其中积聚。这称之为腹水。</p>
+<h5 id="h18-h60">门静脉高压的症状</h5>
+<p>虽然门静脉高压引起的实际压力增加本身并不会引起症状，但其一些后果会引起症状。</p>
+<p>如果有大量腹水的集聚（称为腹腔积液），患者腹部增大（膨胀），有时表现为腹部明显胀大，到达一定程度时，会引起严重的腹部膨出及腹壁紧绷。这种腹胀是无痛的。肿大的脾脏，会引起左上腹部隐痛不适。</p>
+<p>食管和胃的静脉曲张很容易出血，且有时会大量出血。患者可能呕血或吐咖啡渣样深色物质。大便可呈黑色和柏油样。直肠静脉曲张出血较为少见。此时，大便可带血。这些静脉出血可能导致死亡。</p>
+<p>在腹部皮肤或直肠周围可见侧支血管。</p>
+<p>当那些应该由肝脏代谢去除的物质进入体循环并到达大脑后，它们会引起精神错乱或者昏睡（肝性脑病）。由于大多数有门静脉高压的病人同时伴有严重的肝功能失常，他们可能会有肝衰竭症状，如出血倾向。</p>
+<h5 id="h18-h61">门静脉高压的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>进行血液检查和评估心理功能的其他测试</p>
+</li>
+<li>
+<p>进行影像学检查，例如超声、磁共振成像 (MRI) 或计算机断层扫描 (CT)</p>
+</li>
+</ul>
+<p>医生通常可以根据症状和体检结果来确定门静脉高压。检查患者腹部时，医生可触诊到脾脏肿大。通过观察腹部有无肿胀及敲击腹部（叩诊）时有无沉闷音，医生可检查有无腹水。</p>
+<p>根据症状（如意识错乱）医生可怀疑肝性脑病，但可能需进行血液检查及精神功能评估测试。</p>
+<p>也可使用超声检测门静脉及附近血管的血流，以及检测腹腔积液。超声、磁共振成像 (MRI) 或计算机断层扫描 (CT)
+可用于寻找和检查侧支血管（参见肝脏及胆囊影像学检查）。</p>
+<p>在极少数情况下，我们也可以通过颈部的小切口插入导管，通过血管，进入肝脏或者脾脏，在门静脉内直接测量其压力（门静脉测压）。</p>
+<h5 id="h18-h62">门静脉高压的治疗</h5>
+<ul>
+<li>
+<p>针对出血，可使用药物减缓出血、输血和/或做内镜检查</p>
+</li>
+<li>
+<p>有时可通过外科手术改变血管流经路线（门体分流术）</p>
+</li>
+<li>
+<p>有时需进行肝移植</p>
+</li>
+</ul>
+<h6 id="h18-h63">控制出血</h6>
+<p>食管静脉曲张出血是一种医疗急症。同时给予输血以补充失血量。医生通常使用一根可弯曲的可视导管（内镜下）经口腔插入食道，以确认出血源自静脉曲张。医生可在内镜下下用橡皮圈套扎静脉。</p>
+<p>为减少食管静脉曲张出血的风险，医生通常会尝试降低门静脉压力。方法之一是让患者服用 β-受体阻滞剂，如噻吗洛尔、普萘洛尔、纳多洛尔或者卡维地洛。</p>
+<p>医生将定期监测因静脉曲张出血的患者，因为出血可能复发。</p>
+<h6 id="h18-h64">难治性出血和分流术的作用</h6>
+<p>如果出血继续或反复出现，可以进行称为经颈静脉肝内门体分流 (TIPS)
+的手术，以改变肝脏血流路线。这会使血液绕过出血的静脉，有助于减轻静脉内的压力并止血。因体循环压力较低，分流术能降低门静脉的压力。</p>
+<p>门静脉分流术有多种类型。有一种称为经颈静脉肝内门静脉分流术(TIPS)，是在X光引导下用针插入颈静脉，进入肝静脉。导管被用来创建一个通路（分流），该通路可将门静脉（或它的一个分支）直接与肝静脉中的一支相连。不太常用的做法是通过手术进行“门体分流”。</p>
+<p>分流术通常可成功止血，但也存在一定的风险，尤其对于肝性脑病患者。由于分流可能被堵塞，此操作可能需要反复进行。</p>
+<h6 id="h18-h65">肝移植</h6>
+<p>有些患者需要肝移植。</p>
+<h3 id="h18-h66">肝脏、胆囊及胆道疾病的诊断</h3>
+<h4 id="h18-h67">肝脏血液检测</h4>
+<p>肝脏检测是一种血液检查，是以一种非侵入性方式来筛查一些肝脏疾病（例如，输血性病毒性肝炎），并衡量肝脏疾病的严重程度和进展情况，以及对治疗的反应。</p>
+<p>实验室检查通常可有效检测以下项目：</p>
+<ul>
+<li>
+<p>检测肝脏炎症或损伤</p>
+</li>
+<li>
+<p>评估肝脏合成蛋白质的功能状态（即“合成”功能）</p>
+</li>
+<li>
+<p>评估胆汁在肝脏、胆囊和胆道系统中的处理与运输效率</p>
+</li>
+<li>
+<p>评估肝损伤的严重程度</p>
+</li>
+<li>
+<p>监测肝病病程和患者对治疗的反应</p>
+</li>
+<li>
+<p>重新界定诊断</p>
+</li>
+</ul>
+<p>肝脏检测是用血液样本测定肝脏所产生的酶和其他物质的水平。这些物质包括：</p>
+<ul>
+<li>
+<p>丙氨酸氨基转移酶 (ALT)</p>
+</li>
+<li>
+<p>白蛋白</p>
+</li>
+<li>
+<p>碱性磷酸酶 (ALP)</p>
+</li>
+<li>
+<p>甲胎蛋白（AFP）</p>
+</li>
+<li>
+<p>天冬氨酸氨基转移酶 (AST)</p>
+</li>
+<li>
+<p>胆红素</p>
+</li>
+<li>
+<p>γ-谷氨酰转肽酶 (GGT)</p>
+</li>
+<li>
+<p>乳酸脱氢酶 (LDH)</p>
+</li>
+<li>
+<p>5’-核苷酸酶</p>
+</li>
+<li>
+<p>凝血酶原时间 (PT) 和国际标准化比值 (INR)</p>
+</li>
+<li>
+<p>部分凝血活酶时间 (PTT)</p>
+</li>
+</ul>
+<p>某些物质的水平可反映肝脏炎症和肝细胞损伤的存在及其程度（例如
+ALT、AST）。其他物质的水平反应了肝脏执行其正常蛋白质合成（例如白蛋白）和胆汁处理及分泌（例如胆红素）功能的情况。在患有其他非肝脏相关性疾病的患者中，这些值中的一些值也会高于正常范围。</p>
+<p>肝脏检查</p>
+<p>肝功检查</p>
+<p>部分凝血活酶时间 (PTT) 检测</p>
+<p>凝血酶原时间检测和 INR (PT/INR)</p>
+<p>肝功检查</p>
+<p>部分凝血活酶时间 (PTT) 检测</p>
+<p>凝血酶原时间检测和 INR (PT/INR)</p>
+<p>总体而言，肝损伤和炎症可通过 ALT 和 AST 反映；肝脏合成蛋白质的能力可通过白蛋白和 PT
+体现；而处理和/或运输胆汁的能力则可通过胆红素、GGT、5'-核苷酸酶和 ALP 来评估。这些检查之间存在一定程度的重叠。</p>
+<p>凝血酶原时间 (PT) 用于计算国际标准化比值
+(INR)。PT和INR都用于测定血液凝成块所需的时间（肝脏会合成血液凝结所需的某些蛋白质，称为凝血因子）。PT 或 INR
+结果异常，则为急性或慢性肝病。而在急性和慢性肝病中，PT 或 INR 值升高通常表明已进展至肝衰竭。</p>
+<p>为确定任何肝脏检查异常的可能原因，医生还将采集病史，并可能进行影像学检查和/或进行肝活检。</p>
+<h4 id="h18-h68">肝脏及胆囊影像学检查</h4>
+<p>肝脏、胆囊和胆管影像学检查包括超声检查、计算机断层扫描 (CT)、磁共振成像 (MRI)、内镜逆行胰胆管造影
+(ERCP)、经皮肝穿刺胆管造影、术中胆管造影、放射性核素扫描和单纯的 X 光检查。</p>
+<p>（也请参见肝脏和胆囊概述。）</p>
+<h5 id="h18-h69">超声检查</h5>
+<p>超声检查利用声波提供肝脏、胆囊和胆道的影像。经腹超声对仅影响肝脏局部部位的异常结构（如肿瘤）的检测效果，优于对肝硬化（严重的肝脏瘢痕形成）或脂肪肝（肝内脂肪过多）等均质性地影响整个肝脏的异常病变的检测效果。它是最经济、最安全的胆囊和胆管成像技术。</p>
+<p>利用超声，医生可以迅速发现胆囊中的结石。腹部超声能鉴别黄疸（皮肤和眼白黄染）是由胆管梗阻引起，还是由肝细胞功能异常引起。如果超声显示胆管扩张（增宽），原因通常是胆管梗阻。超声还能引导医生插入探针以获得肝活检组织样本。</p>
+<p>有一种类型的超声称为多普勒超声，可显示肝血管内血液的流动情况。多普勒超声可以检测到肝动静脉的堵塞情况，特别是用于将血液从小肠运输到肝脏的门静脉。多普勒超声还可估测门静脉内高血压（一种称为门静脉高压的疾病）的影响。内镜超声是利用一个安装在内镜前端的微型超声探头，它可以从口腔进入胃然后进入十二指肠（小肠的第一段），从而近距离的观察肝和周围的器官。</p>
+<h5 id="h18-h70">CT</h5>
+<p>计算机断层扫描 (CT)
+能提供优质的肝脏及其血管图像。它对检测肝脏肿瘤和其他肿块特别有用。同时也用于检查肝脏局部脓液积聚（脓肿）以及一些均质性地影响整个肝脏的异常病变，如脂肪肝（肝脏中存在过多脂肪）。</p>
+<h5 id="h18-h71">磁共振成像</h5>
+<p>磁共振成像 (MRI)
+能检测某些肝脏病变，如血色病和脂肪肝，这些病变均质性地累及整个肝脏区域。磁共振成像可以显示血流，提供有关肝血管异常的信息。磁共振成像也可用于检测肿瘤。</p>
+<p>核磁技术还提供胆管及附近结构的影像，称为<strong>磁共振胰胆管成像(MRCP)</strong>
+。这种检查技术的效果与创伤性较大的检查（把造影剂直接注射到胆管和胰管的检查）的效果一样好。与CT相比，MRI避免了X光的暴露，但其费用比CT更昂贵，检查时间也相对更长。</p>
+<h5 id="h18-h72">内镜逆行胰胆管造影</h5>
+<p>内镜逆行胰胆管造影(ERCP)是将一个内镜（一种柔性可视导管）从口腔依次通过食道和胃，然后进入十二指肠。之后再将一根细导管插入内镜，进入胆管。医生会通过导管向胆道注入不透射线的造影剂，同时对胆道和胰管拍摄
+X 光片。</p>
+<p>ERCP 仅偶尔用于观察胆道结构，因为对于诊断性检查时，MRCP通常是首选，因为它的效果同 ERCP
+一样好，而且更加安全。然而，不同于其他诊断性检查的是，ERCP
+可让医生进行活体组织检查和进行特定的治疗，因为手术中会使用内镜。例如，使用内镜可将胆管中的结石取出，或者在胆管炎症或癌症所导致的梗阻处置入导管（支架），建立新的通道。进行
+ERCP 这个操作，可能会发生并发症（如胰腺的炎症 [胰腺炎] 或者出血）。胰腺炎是最常见的并发症，发生率约为 10%。如果在 ERCP
+的过程中进行治疗，并发症的发生几率更高。</p>
+<p>了解内镜逆行胰胆管造影术 (ERCP)</p>
+<p>在内镜逆行胰胆管造影 (ERCP) 中，不透射线造影剂通过内镜（一种柔软的可视导管）进入人体，内镜经口插入后，通过胃进入十二指肠（小肠的第一段）。刚进入
+Oddi
+括约肌后，将造影剂注入胆道中。然后造影剂回流到胆道，且通常会显现胰管情况。手术器械也可以用内镜，让医生取出一块胆管的石头或插入导管（支架）绕过因疤痕或肿瘤造成的胆管阻塞。</p>
+<h5 id="h18-h73">经皮经肝胆管造影</h5>
+<p>经皮肝穿刺胆管造影是将一根细长针经皮插入肝脏，然后将不透射线的造影剂注入肝内胆管，穿刺时需要超声。X
+光可以很清楚的观察胆道，特别是存在梗阻的胆管。跟内镜逆行胰胆管造影 (ERCP)
+一样，经皮肝穿刺胆管造影也多用于治疗或者活检，而不是单纯获取胆道的影像图片。由于经皮肝穿刺所引发的并发症，诸如出血和内部组织的损害，与 ERCP
+相比，它不是一种理想的选择，除非是在特殊情况下。</p>
+<h5 id="h18-h74">术中胆管造影</h5>
+<p>术中胆道造影是在胆囊手术中，将不透射线的造影剂直接注入胆管分支。在 X
+光下可清楚显示胆道的影像。这种检查仅仅是在其他微创性检查不能够提供足够信息的情况下偶尔应用。</p>
+<h5 id="h18-h75">放射性核素（放射性同位素）扫描</h5>
+<p>放射性核素（放射性同位素）扫描将含有放射性示踪剂的药物（可由特定器官摄取）经静脉注入体内。然后将ɤ射线照相机置于上腹部上方检测放射性活性，而后经与之连接的计算机成像。肝扫描是利用肝细胞摄取放射性物质的一种放射性核素成像。</p>
+<p><strong>胆管闪烁显像</strong>
+（肝胆闪烁显像或扫描）是一种放射性核素成像，通过追踪放射性物质的移动进行成像检查，即放射性物质被肝脏排出，经胆管进入胆囊，最后流入十二指肠（第一段小肠）。该技术在患者禁食后进行，可以检测阻塞的胆囊管（连接胆囊到胆总管的管道——参见图肝脏和胆囊的视图）。胆囊管的梗阻提示胆囊存在急性炎症（胆囊炎）。但是，随着
+MRI 和 MRCP 技术的普及，胆囊造影术的使用频率已不如从前。</p>
+<h5 id="h18-h76">肝脏及胆道 X 光</h5>
+<p>单纯的腹部 X 光检查通常不能发现肝脏、胆囊或胆道的异常。</p>
+<h4 id="h18-h77">肝活检</h4>
+<p>医生可通过探查术获得肝组织样本，但更常用的方法是用一根中空的针经皮穿刺进入肝获得样本。这种活检称为经皮肝穿刺活检，还有一种是经静脉肝活检。</p>
+<p>肝活检可以发现别的检查不能观察到的一些病变。医生常将肝活检应用于诊断肝内脂肪过多（脂肪肝）、慢性肝脏炎症（慢性肝炎）、肝代谢性疾病（如肝豆状核变性
+[铜过量沉积]和血色病 [铁超负荷]）、肝移植后并发症和转移性肝癌（扩散至肝脏的癌症）。</p>
+<p>肝脏和胆囊的视图</p>
+<h5 id="h18-h78">经皮肝穿刺活检</h5>
+<p>经皮肝穿刺活检可作为门诊操作手术进行。医生通常使用超声来定位肝脏及引导刺针，以获得异常部位的活检样本。一旦医生确定活检部位，会麻醉患者皮肤，然后将针穿刺进入肝。中空的针从肝脏出来时会带有一小片肝组织。</p>
+<p>取到样本后，受检者需在门诊留观 3 至 4 小时，因为可能出现小概率的并发症，如肝脏出血。由于出血可延迟到穿刺后 15
+天内发生，应告知受检者在这段时间内住在离医院 1 小时内的车程范围内。肝活检相关的并发症虽然不经常发生，但仍然可能会引起严重问题；肝活检引起的死亡率为
+1/10,000 至 2/10,000。肝活检后常有右上腹轻微疼痛，有时会疼痛会扩展至右肩，通常用止痛药即可缓解。</p>
+<h5 id="h18-h79">经静脉肝活检</h5>
+<p>另一种操作称为经静脉肝活检，是将导管经颈静脉插入，通过腔静脉置入肝静脉。导管针经静脉壁刺入肝脏以获得肝组织。此法较经皮穿刺肝活检引起的损伤小些。它特别适用于无法正常凝血的患者或门静脉高压相关腹水患者（两者都是严重的肝病并发症）。</p>
+<h3 id="h18-h80">酒精相关性肝病</h3>
+<h4 id="h18-h81">酒精相关性肝病</h4>
+<h5 id="h18-h82">（酒精性肝病；酒精相关性肝病）</h5>
+<p>小知识</p>
+<p>酒精相关性肝病是长期过量饮酒导致的一种肝脏损害。</p>
+<ul>
+<li>
+<p>一般来说，摄入的酒精量（数量、频率和时间）决定肝脏损害的风险和程度。</p>
+</li>
+<li>
+<p>肝脏损害最初并无征兆，随后则可能伴有发热、黄疸、疲劳、肝脏压痛、疼痛及肿大等症状，更为严重者则会出现如消化道出血和脑功能退化等问题。</p>
+</li>
+<li>
+<p>为确定饮酒问题，医生可能会向患者分发调查问卷，检测表明酒精摄入的生物标志物，并询问患者或其家人饮酒量的多少。</p>
+</li>
+<li>
+<p>对于已经出现肝病症状的过量饮酒者，医生会通过血液测试来评估其肝脏状况，有时还会进行肝活检。</p>
+</li>
+<li>
+<p>最佳治疗方法是戒酒，但要做到这一点非常困难，患者通常需要获得康复计划中的援助。</p>
+</li>
+</ul>
+<p>大约 10.9% 的 18 岁及以上的人以及 2.9% 的 12 至 17
+岁儿童估计在前一年有酒精使用障碍（参见美国国家酒精滥用和酗酒研究所：美国的酒精使用障碍 (AUD)）。</p>
+<p>大部分的酒精先会被消化道吸收，然后在肝脏中进行处理（代谢）。酒精代谢期间，会产生有害肝脏的物质。饮酒量越多，对肝脏的损害就越大。受到酒精损害的肝脏，尚可在短期内维持其功能运作，这是因为肝脏有时可从轻微损害中恢复。此外，肝脏即使大部分遭到破坏，亦可维持正常功能。但若继续饮酒，肝脏损害会加剧，最终可能导致死亡。患者若停止饮酒，某些肝损害或可逆转，他们可能会活得更长。</p>
+<p>酒精使用障碍可导致三种类型的肝损伤，通常按以下顺序发展（尽管一个人可以同时出现多种疾病）：</p>
+<ul>
+<li>
+<p><strong>脂肪积聚（ 脂肪肝或酒精相关性肝脂肪变性）：</strong> 这种肝损害最不严重，有时是可逆的。超过90%的过量饮酒者都会发生肝脏脂肪积聚。</p>
+</li>
+<li>
+<p><strong>炎症（酒精性肝炎）：</strong> 10% 到 35% 的过量饮酒者会出现肝炎。</p>
+</li>
+<li>
+<p><strong>酒精相关性肝硬化：</strong> 大约 10% 至 20% 饮酒过多的人会患上肝硬化。肝硬化是指大量的正常肝组织被无任何功能的永久性瘢痕组织（称为纤维化）所取代，进而导致肝脏内部结构被破坏，肝脏无法再正常工作。最终结果是，肝脏通常会萎缩。患者的部分或全部症状可能与酒精性肝炎相同。肝硬化通常不能逆转。</p>
+</li>
+</ul>
+<p>肝硬化可引起以下的严重并发症：</p>
+<ul>
+<li>
+<p><strong>腹水 ：</strong> 腹部可能会积聚液体，引起肿胀。</p>
+</li>
+<li>
+<p><strong>肝性（门体）脑病 ：</strong> 由于受损肝脏清除血液中有毒废物的能力不足，脑部功能可能退化。患者可出现困倦及迷糊。</p>
+</li>
+<li>
+<p><strong>门静脉高压症 ：</strong> 向肝脏供血的肝静脉可能变窄或阻塞，造成静脉血压升高。门静脉高压还会导致或引发腹水、消化道出血、脾脏增大（脾肿大）及有时发生门体脑病。</p>
+</li>
+<li>
+<p><strong>消化道出血 ：</strong> 食管和胃部静脉可能因门静脉高压而扩张并开始出血。人们会呕血或出现血便、黑便、柏油样便。</p>
+</li>
+<li>
+<p><strong>肝衰竭 ：</strong> 肝脏逐渐丧失其功能，并引发诸多并发症，这通常会导致患者健康状况恶化。肝衰竭最终可引发肾衰竭。</p>
+</li>
+<li>
+<p><strong>出血障碍 ：</strong> 由于受损肝脏无法生成足够的凝血（凝固）物质，患者更易出血和瘀伤。酒精还会令促进血凝块的血小板数量或活性降低。门静脉高血压会导致脾肿大，这也会降低血小板的数量。</p>
+</li>
+<li>
+<p><strong>脾脏肿大 ：</strong> 门静脉高压引发脾脏增大（一种称为脾肿大的疾病）。肿大的脾脏会捕获和破坏异常数量的白细胞和血小板，导致感染和出血风险增加。</p>
+</li>
+</ul>
+<h5 id="h18-h83">酒精相关性肝病的风险因素</h5>
+<p>以下人群患酒精相关性肝病的风险会增加：</p>
+<ul>
+<li>
+<p>大量饮酒</p>
+</li>
+<li>
+<p>长期饮酒</p>
+</li>
+<li>
+<p>女性</p>
+</li>
+<li>
+<p>具有更易罹患酒精相关性肝病的遗传因子</p>
+</li>
+<li>
+<p>肥胖</p>
+</li>
+<li>
+<p>减重手术</p>
+</li>
+</ul>
+<h6 id="h18-h84">饮酒</h6>
+<p>如果人们知道自己正在饮用的酒精量，就能更准确地了解酒精相关性肝病的风险。而要确定饮酒量，就需要知道酒精饮料中的酒精含量。各种饮料含有的酒精百分比有所不同：</p>
+<ul>
+<li>
+<p>啤酒：多数含 2% 至 7%</p>
+</li>
+<li>
+<p>葡萄酒：多数含 10% 至 15%</p>
+</li>
+<li>
+<p>烈性酒：多数含 40% 至 45%</p>
+</li>
+</ul>
+<p>然而，在这些不同类型饮料的通常份量中，酒精量是相似的，即使液体量有很大不同。“标准饮料”含有略低于 14 克的酒精，相当于一瓶 355 mL 酒精度为 5%
+的啤酒、一杯 148 mL 的葡萄酒或一杯 44 mL 酒精度为 40%（80 度）蒸馏酒中的酒精含量。</p>
+<p>烈性酒的酒精浓度通常以标准酒精度(proof)表示。标准酒精度约为酒精百分比的两倍。例如，80 度的烈酒含有 40% 的酒精。</p>
+<p>中度饮酒的定义是女性每天喝一杯标准量，男性每天喝两杯标准量（参见《美国居民膳食指南 2020-2025》）。然而，世界卫生组织 (WHO)
+指出，就饮酒而言，没有不会影响健康的完全安全饮酒量（参见 WHO：没有对健康来说安全的饮酒量）。</p>
+<p>美国国家酒精滥用和酒精中毒研究所 (NIAAA) 将男性大量（“有风险”）饮酒定义为每周超过 14 杯标准量，或每天超过 4 杯，女性定义为每周超过 7
+杯标准量，或每天超过 3 杯（参见 NIAAA：界定的饮酒水平）。</p>
+<p>一般而言，饮酒量越多、饮酒时间越长者，罹患酒精相关性肝病的风险就越大。不过，并非所有长期大量饮酒者都会罹患肝病，因此这其中还涉及其他因素。</p>
+<p>饮酒也可能增加酒精相关性肝病的风险。NIAAA 将暴饮界定为通常在大约 2 小时内，使血液酒精浓度水平达到 0.08 g/dL 的饮酒模式，女性饮酒 4
+杯，男性饮酒 5 杯（见国家酒精中毒院：界定的饮酒水平）。</p>
+<h6 id="h18-h85">性别</h6>
+<p>女性更易因饮酒而造成肝损害，即便在考虑到女性体型更娇小而对饮酒量做出相应调整后。女性只要饮用约为男性一般的酒精，就会发生肝脏损害。也就是说，女性每日饮酒量超过
+2/3 到 1 盎司即存在风险。女性风险可能增加，因为她们的消化系统处理酒精的能力可能较弱，因此增加了到达肝脏的酒精量。</p>
+<h6 id="h18-h86">遗传组成</h6>
+<p>遗传因子被视为决定因素之一，因为酒精相关性肝病往往具有家族性。这些家庭成员可能具有不易代谢酒精的相同基因。</p>
+<h6 id="h18-h87">肥胖</h6>
+<p>单纯肥胖或有减肥手术史的患者更容易发生酒精肝损伤。</p>
+<h6 id="h18-h88">其他因素</h6>
+<p>肝脏中铁积累和丙型肝炎亦可能增加酒精性肝损害的风险。</p>
+<p>血色病（一种遗传性疾病，会导致过量的铁吸收）患者或饮用含铁质强化葡萄酒的人群，都可能发生铁积累。不过，铁累积未必与铁的摄入量相关。</p>
+<p>16% 至 24% 的酗酒者同时患有丙型肝炎，而嗜酒加上丙型肝炎，会大大增加肝硬化的风险。</p>
+<p>存在肝脏铁积累或罹患丙型肝炎达 6 个月以上的人群，罹患肝癌（肝细胞癌）的风险会增加。</p>
+<h5 id="h18-h89">酒精相关性肝病的症状</h5>
+<p>嗜酒者通常在 30 岁或 40 岁左右时首次出现症状，约 10 年后则可能出现严重问题。</p>
+<p>脂肪肝通常没有症状。三分之一的患者肝脏肿大、光滑，但通常无压痛感。</p>
+<p>随着酒精相关性肝病发展成酒精性肝炎，症状可能从轻微到危及生命。患者可能出现发热、黄疸（皮肤发黄）、肝脏触痛、疼痛及肿大、感觉疲乏等症状。</p>
+<p>肝硬化并发症亦可能导致一些症状（参见介绍）。</p>
+<p>罹患肝硬化后，肝脏通常会萎缩。</p>
+<p>在酒精滥用造成的肝硬化患者中，10% 到 15% 的人会发展成肝癌。</p>
+<h6 id="h18-h90">与饮酒相关的症状</h6>
+<p>很多与长期饮酒相关的症状不是由肝脏疾病直接引起的。然而，由于这些症状常见于患有酒精相关肝病的患者，因此患者和医生都必须注意这些症状。</p>
+<p>大量饮酒可导致手掌纤维组织束紧张，造成手指屈曲（称为掌腱膜挛缩）和手掌呈红色（称为肝掌）。患者上身皮肤可见小蜘蛛状的血管（蜘蛛痣）。两颊唾液腺肿大，肌肉萎缩。周围神经（脑和脊髓之外的神经）可能受损，导致感觉和力量丧失。与腿上部和手臂相比，手脚更易受到影响。</p>
+<p>小指掌腱膜挛缩</p>
+<p>这张照片显示小指因手掌内肌腱周围的纤维组织带（称为筋膜）收紧而卷曲（挛缩）。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>男性嗜酒者可能会出现女性特征，如皮肤光滑、乳房增大和体毛减少。睾丸萎缩。</p>
+<p>胰腺可能发炎（称为胰腺炎），并引起剧烈腹痛和呕吐。</p>
+<p>酒精虽有热量但营养价值极低，过度饮酒会降低食欲，让人饮养不良。此外，由于酒精损伤肝脏，因此也会干扰营养物质的吸收和代谢，造成人体内的叶酸、硫胺素、其他维生素或矿物质不足。而缺乏某些矿物质可导致虚弱和发抖。此外，缺乏营养可导致或引发外周神经损伤。</p>
+<p>对于嗜酒者，缺乏硫胺素可引发韦尼克脑病，该病可导致精神错乱、行走困难和眼部问题。韦尼克脑病如不及时治疗可导致柯萨科夫综合征、昏迷甚至死亡。柯萨可夫综合征会导致失忆和精神错乱。</p>
+<p>如果消化道出血或体内缺乏造血红细胞所需的营养物质（某些维生素或铁），则可能出现贫血。</p>
+<h5 id="h18-h91">酒精相关性肝病的诊断</h5>
+<ul>
+<li>
+<p>医生评估症状</p>
+</li>
+<li>
+<p>酗酒史</p>
+</li>
+<li>
+<p>酒精生物标志物</p>
+</li>
+<li>
+<p>肝功能检查和全血细胞计数 (CBC)</p>
+</li>
+<li>
+<p>有时进行肝活检</p>
+</li>
+</ul>
+<p>对于已出现肝病症状的大量饮酒者，医生会怀疑其是否罹患酒精相关性肝病。</p>
+<p>医生可能会使用调查问卷来确定该患者是否存在饮酒问题（参见酒精滥用筛查）。当怀疑患者饮酒时，可通过询问家庭成员或使用酒精生物标志物来确认。</p>
+<p>酒精相关性肝病并无确诊检查方法，但若医生初步诊断为此病，则会通过血液测试来评估肝脏状况（肝脏检查）。还会进行全血细胞计数检查，用于查看患者的血小板计数是否偏低，同时检查是否存在贫血。</p>
+<p>实验室检测</p>
+<p>肝功检查</p>
+<p>通常不进行肝脏影像学检查。如果因其他原因进行超声检查或计算机断层扫描，医生可能会发现脂肪肝或门静脉高压、脾肿大或腹水等征象。</p>
+<p>可以通过超声或 MRI 进行弹性成像技术来确定肝硬度。肝变硬是肝纤维化的指征。在此检查中，会对肝脏施加压力或振动，同时进行超声或
+MRI。做完此项测试后，通常无需再进行活检。</p>
+<p>即使检查和测试结果表明确为酒精相关性肝病，医生亦会定期检查该患者是否患有其他肝病（尤其是病毒性肝炎），以便开展可能的治疗。一旦发现共存的肝脏问题其他原因，必须加以治疗。</p>
+<p>当肝病无法确诊或看似存在多项病因时，有时还会进行肝活检。肝活检可确诊肝病，提供证据以表明酒精系可能致因，确定病例的肝损害类型，同时查明肝脏中是否有铁积累。铁积累表明可能存在血色病。</p>
+<p>肝硬化患者需定期完成肝癌检查。包括通过超声和血液检查来测定甲胎蛋白水平，约半数肝癌患者的甲胎蛋白水平较高。</p>
+<h5 id="h18-h92">酒精相关性肝病的治疗</h5>
+<ul>
+<li>
+<p>停止饮酒（戒酒）和相关辅助</p>
+</li>
+<li>
+<p>症状和并发症的治疗</p>
+</li>
+<li>
+<p>肝损伤的治疗，有时包括使用药物或肝移植</p>
+</li>
+</ul>
+<h6 id="h18-h93">停止饮酒（戒酒）</h6>
+<p>戒酒通常是最佳治疗法。除肝移植外，戒酒是唯一可减缓或逆转酒精相关性肝病的治疗方案。不仅如此，戒酒对所有人群都是可行的，且没有副作用。</p>
+<p>戒酒十分困难，因此需要运用一些策略来激励患者，帮助他们改变自身行为。这些策略包括行为疗法和心理疗法（谈话疗法）（通常列入正式康复方案）、自助和支持小组（如
+Alcoholics
+Anonymous），以及由初级保健医生提供的咨询。此外，还可运用一些旨在探查及帮助患者理清他们想戒酒的原因（称为“动机强化疗法”）的疗法。</p>
+<h6 id="h18-h94">药物</h6>
+<p>治疗中有时会使用药物，但仅作为行为和心理疗法的补充（参见脱瘾疗法和康复）。有些药物（如纳曲酮、纳美芬、巴氯芬或阿坎酸）旨在减少戒断症状和对酒精的渴望。而服用双硫仑后再饮酒，可产生不适症状（如潮红），因此该药物也有助于戒酒。然而，双硫仑尚未显示出效果像其他药物一样好。</p>
+<h6 id="h18-h95">症状和并发症的治疗</h6>
+<p>医生会治疗酒精相关性肝病引起的问题和患者停止饮酒后的戒断症状。</p>
+<p>在戒酒的最初几天里，<strong>营养丰富的膳食和维生素补剂</strong>
+（特别是B族维生素）很重要。它们有助于矫治营养不足，而营养不足可导致乏力、颤抖、感觉和力量丧失、贫血和韦尼克脑病等一系列并发症。补充剂还能改善整体健康状况。通常情况下，炎症严重的患者应住院，并且可能需要通过饲管进食以获得足够的营养。</p>
+<p><strong>苯二氮卓类药物（镇静剂）</strong> 用于治疗戒断症状（参见急救治疗）。但对于晚期酒精相关性肝病，则镇定剂应使用小剂量或避免使用，因为它们可引发门体脑病。</p>
+<h6 id="h18-h96">肝损害的治疗</h6>
+<p>患者首先应努力戒酒。若干药物，包括某些抗氧化剂（如 S-腺苷-L-
+甲硫氨酸、磷脂酰胆碱和美他多辛）和减少炎症的药物可能是有用的，但需进一步研究。已尝试过的诸多抗氧化剂类营养补充剂（如牛奶蓟和维生素A和E）都是无效的。</p>
+<p><strong>皮质类固醇</strong> 可减轻严重的肝脏炎症，未见感染、消化道出血、肾功能衰竭或胰腺炎的患者可安全使用。</p>
+<p>对于严重肝损伤，可进行<strong>肝移植</strong>
+。移植延长患者寿命。然而，由于约半数患者在移植后开始再次饮酒，大多数移植项目要求患者开始酒精滥用咨询，并将酒精检测阴性作为第一步，以表明他们不太可能再次饮酒。</p>
+<h5 id="h18-h97">酒精相关性肝病的预后</h5>
+<p>预后取决于纤维化和炎症程度。</p>
+<p>如果患者停止饮酒，且不存在肝纤维化，那么脂肪肝和肝炎均可逆转。脂肪肝可在 6 周内完全消退。纤维化和肝硬化则通常无法逆转。</p>
+<p>医生可通过特定的活检及血液测试结果。并借助若干公式和模型（与多项测试结果相结合），更好做出预后判断。</p>
+<p>经确认患有肝硬化及相关并发症（如腹水和消化道出血）的患者，其预后会更差。5 年后仅有约半数患有这些并发症的患者尚存活。戒酒者的寿命通常比不戒酒者长。</p>
+<h5 id="h18-h98">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>匿名戒酒互助社：一个由有饮酒问题的患者组成的国际性团体，他们依赖 12 步计划来互相支持，克服饮酒的冲动。</p>
+</li>
+<li>
+<p>美国肝脏基金会：举办社区教育计划，概述肝病和健康的各个方面。还提供支持团体、有关寻找医生的信息以及参与临床试验的机会。</p>
+</li>
+</ol>
+<h3 id="h18-h99">肝脏的血管性疾病</h3>
+<h4 id="h18-h100">肝脏的血管性疾病概述</h4>
+<p>肝脏从两条大血管接受所需的氧气和营养物质：</p>
+<ul>
+<li>
+<p>门静脉</p>
+</li>
+<li>
+<p>肝动脉</p>
+</li>
+</ul>
+<p>门静脉提供三分之二的供血，这些血液中包含许多来自肠道的氧气和营养物质，它们被运送到肝脏进行处理。肝动脉提供余下三分之一的供血。这些富含氧气的血液来自心脏，给肝脏提供约
+50% 的氧气供应。接受两支血管的血供可帮助保护肝脏：如果其中的一支受到损伤，肝脏依然可以继续工作，因为它可以从另一支血管中获得氧气和营养物质供应。</p>
+<p>肝脏的供血</p>
+<p>血液经肝静脉流出肝脏，它是由肝动脉和门静脉血混合而成。肝静脉汇入人体内最大的静脉——下腔静脉，它将来自腹部和下肢的血液运送至右心。</p>
+<p>肝血管性疾病通常由供血不足而引起。如果血液流出肝脏受阻，血液会淤滞在肝脏内，导致充血，引起肝肿大。在这两种情况下，肝细胞都没有获得足够的供血（称为缺血），因而缺少氧气和营养物质。在缺血性胆管病患者中，胆管没有得到足够的血液供应。</p>
+<p>您知道吗……</p>
+<ul>
+<li>不同于身体的其他部分，肝脏是机体中唯一可以从静脉中获得超过一半血供的器官。</li>
+</ul>
+<p>心力衰竭或导致血液更容易凝结的疾病（凝血功能障碍）可导致流入或流出肝脏的血流不足。在有凝血功能障碍的患者中，血栓会阻塞门静脉或肝静脉，血流会变缓慢或被阻塞。阻塞血流的疾病包括</p>
+<ul>
+<li>
+<p>布加氏综合征是指血栓完全或者部分阻塞从肝脏流出的血流</p>
+</li>
+<li>
+<p>门静脉血栓形成是指血栓造成门静脉（将血液从肠道运输到肝脏的血管）堵塞或变窄</p>
+</li>
+<li>
+<p>肝窦阻塞综合征（以前称为静脉闭塞性疾病），当肝脏内非常小的血管被阻塞时会出现这种情况</p>
+</li>
+</ul>
+<h4 id="h18-h101">布加氏综合征</h4>
+<h5 id="h18-h102">（布加氏综合征）</h5>
+<p>布加氏综合征是指血凝块完全或者部分阻塞从肝脏流出的血流。将血液从肝脏运输到下腔静脉的小静脉和大静脉（肝静脉）的任何位置，都可能发生阻塞。</p>
+<ul>
+<li>
+<p>一些人没有症状，一些人可出现乏力、腹痛、恶心和黄疸。</p>
+</li>
+<li>
+<p>可出现腹腔积液，脾脏增大，有时会出现食管大出血。</p>
+</li>
+<li>
+<p>超声多普勒可以发现变窄和阻塞的血管。</p>
+</li>
+<li>
+<p>药物可以用来溶解或者缩小血栓，或可以在静脉间建立旁路从而使血流绕过肝脏。</p>
+</li>
+</ul>
+<p>（也请参见肝脏的血管性疾病概述。）</p>
+<p>布加氏综合征通常发生于当肝静脉栓子形成导致狭窄或梗阻时。</p>
+<p>由于出肝的血流受阻，血液就会在肝内集聚，引起肝脏增大。脾脏也可增大。肝静脉血液淤积（充血）会引起门静脉（将血液从小肠运输到肝脏）压力增高，这种压力增高，称为门静脉高压，它会引起食管静脉扩张、扭曲（静脉曲张）（食管静脉曲张）。门静脉高压和肿大受损的肝脏会导致腹腔积液（称为腹水）。肾功能异常会引起盐和水的潴留，进而加重腹水。</p>
+<p>血栓还可能堵塞下腔静脉（将血液从下半身（包括肝脏）运输到心脏的大静脉）。在皮肤表面附近可发生可见的腹部静脉曲张。</p>
+<p>最终会出现肝脏严重的瘢痕形成（肝硬化）。</p>
+<h5 id="h18-h103">布加氏综合征的病因</h5>
+<p>通常，引起血液高凝状态从而至血栓形成的原因可见以下情况：</p>
+<ul>
+<li>
+<p>慢性骨髓增生性疾病</p>
+</li>
+<li>
+<p>怀孕或服用口服避孕药丸</p>
+</li>
+<li>
+<p>红细胞增多（红细胞增多症）</p>
+</li>
+<li>
+<p>镰状细胞贫血</p>
+</li>
+<li>
+<p>炎症性肠病</p>
+</li>
+<li>
+<p>结缔组织疾病</p>
+</li>
+<li>
+<p>创伤</p>
+</li>
+</ul>
+<p>有时布加氏综合征起病突然，而且病情相当严重，尤其是在妊娠期间。在怀孕期间，血液较正常情况更容易凝固。在一些妇女中，凝血障碍性疾病首先在孕期变得明显。</p>
+<p>其他原因包括肝静脉附近的疾病，如寄生虫感染和肝脏肿瘤或肾脏肿瘤，它们会压迫或侵袭肝静脉。在亚洲和南非，下腔静脉被膜性结构阻断是较常见的原因，这种膜性结构是先天性的，但通常原因不明。</p>
+<h5 id="h18-h104">布加氏综合征的症状</h5>
+<p>症状表现不一，取决于是突发起病还是缓慢发病。</p>
+<p>通常阻塞和症状是在数月中逐渐表现出来的。常见的症状是疲乏。肝脏因肿胀而有触痛，患者会感腹痛。液体积聚在下肢引起肿胀（水肿），或积聚在腹腔引起腹水。食道内可发生静脉曲张，这些食道内的静脉曲张可能会破裂出血，有时甚至是大出血（参见消化道出血），患者可能会呕血。这种出血属医疗紧急情况。若出现肝硬化，可导致肝衰竭。肝衰竭会导致脑功能退化（肝性脑病），从而导致意识障碍甚至昏迷。</p>
+<p>一些人会突发阻塞，尤其是孕妇。突发性堵塞和渐发性堵塞的某些症状是相同的，包括疲劳、肝脏肿大触痛和上腹部疼痛。其他症状包括呕吐及皮肤和眼白黄染（黄疸）。罕见严重肝衰竭。</p>
+<h5 id="h18-h105">布加氏综合征的诊断</h5>
+<p>以下情况出现时，医生应怀疑布加氏综合征的可能：</p>
+<ul>
+<li>
+<p>肝肿大、腹水、肝衰竭、或检测后仍无法明确病因的肝硬化</p>
+</li>
+<li>
+<p>为评估肝脏以及增加血栓风险的疾病而进行的血液检测结果异常</p>
+</li>
+</ul>
+<p>若肝脏检测结果异常，需结合影像学检查，通常为多普勒超声。如果结果并不确定，需进一步行磁共振血管成像（磁共振血管造影）或计算机断层扫描 (CT)
+检查（参见肝脏及胆囊影像学检查）。</p>
+<p>如计划通过外科手术或操作扩大血管或改变血管流经路线，则需要进行静脉造影，静脉造影，即在腹股沟处的静脉中注入不透射线的造影剂（X 光下可见），然后在 X
+光下对静脉成像。</p>
+<p>肝活检可以帮助确诊，同时明确是否已发生肝硬化。</p>
+<p>实验室检测</p>
+<p>肝功检查</p>
+<h5 id="h18-h106">布加氏综合征的治疗</h5>
+<ul>
+<li>
+<p>药物（溶解或预防血栓形成）</p>
+</li>
+<li>
+<p>手术改善血流量</p>
+</li>
+<li>
+<p>肝移植（肝衰竭患者）</p>
+</li>
+</ul>
+<p>治疗取决于病情的进展快慢和严重程度。</p>
+<p>当起病突然，且病因确定是血栓，溶解纤维蛋白的药物（溶栓药物）是有帮助的。需要长期使用抗凝药物（如华法林）来预防血栓形成，增大或复发。</p>
+<p>若由膜状物导致静脉狭窄或阻塞，需要进行血管成形术以拓宽静脉或清除堵塞。此手术（称为经皮腔内血管成形术）是将一个前端带已排气气囊的导管经皮肤插入血管（如颈部静脉），并到达阻塞的静脉。然后充盈气囊，扩张狭窄静脉，然后还可置入一个金属网状管道（支架）并留置在该位置，以保持静脉开放。</p>
+<p>门静脉循环和肝静脉</p>
+<p>3D 模型</p>
+<p>另一种方法是建立另一条血管通路，以绕过肝脏。此手术称为经颈静脉肝内门体分流术
+(TIPS)，它可降低门静脉压力。操作中，将使用局部麻醉剂麻木颈部，然后将一根带切割针的导管插入颈部静脉（颈静脉），然后导管经腔静脉进入肝静脉。在肝静脉的一条分支和门静脉之间使用切割针创建连接（称为旁路），使血液可以绕过肝脏。然后，在血管分流处置入支架，保持其通畅。此分流术可以使血流绕过肝脏，来自门静脉的血流直接流入肝静脉，经下腔静脉流回心脏。但是，这种分流术会增加肝性脑病（肝功能障碍引发的脑功能退化）的风险。而且，分流血管偶尔也可发生闭塞，尤其是当患者存在高凝倾向时。</p>
+<p>肝移植可挽救生命，尤其对于严重肝衰竭患者。</p>
+<p>同时需对导致此病症的问题加以治疗：</p>
+<ul>
+<li>
+<p>食道静脉曲张（也称为血管曲张）导致的出血：可通过几种方法来止血。常见方法是通过一根经口插入食道的可弯曲的内视镜（内镜下），用橡皮圈。套扎曲张出血的静脉（称为结扎）。</p>
+</li>
+<li>
+<p>腹腔积液（也称为腹水）：低盐饮食和利尿剂可以帮助预防大量腹水出现。</p>
+</li>
+</ul>
+<p>大多数患者需要长期使用抗凝血剂，防止形成新的阻塞。</p>
+<h5 id="h18-h107">布加氏综合征的预后</h5>
+<p>如果静脉完全闭塞，若不治疗，绝大多数患者 3 年内会死于肝衰竭。如果静脉闭塞是非完全性的，生存期会长些，但也各不相同。</p>
+<h4 id="h18-h108">充血性肝肿大</h4>
+<p>充血性肝肿大就是当心力衰竭时所致的血液淤积于肝脏。</p>
+<p>（也请参见肝脏的血管性疾病概述。）</p>
+<p>严重的心力衰竭可引起从心脏至下腔静脉（将血液从身体下部运送至心脏的大静脉）的静脉回流受阻。这种充血可升高下腔静脉及分支静脉的压力，包括肝静脉。如果这种压力高到一定程度，肝脏会充血并出现功能异常。</p>
+<p>除了心衰相关主诉外，大多数患者没有任何症状。大部分患者中，充血的肝脏仅引起轻度的腹部不适。肝脏（在腹部的右上方）会触痛及肿大，在严重情况下，肝功能障碍可能导致皮肤和眼白变黄，这称为黄疸。腹部可能积聚液体，这称之为腹水。脾脏亦趋于肿大。如果为严重的慢性充血，则可能出现肝损害，甚至是严重瘢痕形成（肝硬化）。</p>
+<p>心力衰竭患者如有这些典型症状，医生会怀疑充血性肝肿大的可能。医生会对该患者进行体检并做血液检查，以评估其肝功能是否正常、有无损伤（肝脏检测），并评估凝血功能。通常会根据症状、体检和血液检查结果作出诊断。确定充血性肝肿大之所以重要，主要是因为它表明了心力衰竭的严重程度。</p>
+<p>疾病管理的重点是治疗心力衰竭。这有可能让肝功能恢复正常。</p>
+<p>实验室检测</p>
+<p>肝功检查</p>
+<h4 id="h18-h109">缺血性胆管病</h4>
+<p>缺血性胆管病是由于供血不足导致的一个或多个胆管的损伤。</p>
+<p>（也请参见肝脏的血管性疾病概述。）</p>
+<p>胆管（包括肝管及胆总管）不像肝脏，它仅有一个主要的血管供血，就是肝动脉。因此肝动脉血流受阻时，胆道就不能得到足够的氧供给。结果是胆管表面的细胞受损或死亡，这种疾病称为缺血性胆管病。以下情况下，血液流动可能受阻：</p>
+<ul>
+<li>
+<p>肝移植后出现排异反应。</p>
+</li>
+<li>
+<p>肝移植手术或者腹腔镜胆囊切除术中血管损伤。</p>
+</li>
+<li>
+<p>放疗损伤。</p>
+</li>
+<li>
+<p>患有血液更容易凝结的疾病（凝血障碍性疾病）。</p>
+</li>
+<li>
+<p>阻断肝脏肿瘤血流的手术（称为化疗栓塞）也可阻塞健康组织的血流。</p>
+</li>
+</ul>
+<p>缺血性胆管病最常发生在肝移植术后的患者人群中。</p>
+<h5 id="h18-h110">缺血性胆管病的症状</h5>
+<p>受损的胆管会发炎或变窄（造成狭窄），或两者兼有之，进而减慢或堵塞胆汁的流动。如果胆汁不能及时进入肝脏和胆管，胆汁中的色素（胆红素）就会积聚在血液中并沉积在皮肤上，导致皮肤和眼白发黄（称为黄疸）。狭窄或阻塞可阻止胆汁（包含胆红素等色素）进入小肠并随粪便排出，这会导致其大便颜色变浅，而由于通过尿液排出的胆汁增加，尿液会变暗。</p>
+<p>瘙痒症状很常见，常起始于手脚，然后波及到全身，瘙痒在夜间加重。胆道感染（胆管炎）也可能发生，引起腹痛、寒战和发热。</p>
+<h5 id="h18-h111">缺血性胆管病的诊断</h5>
+<ul>
+<li>
+<p>易患病史（例如，肝移植）</p>
+</li>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>血检和影像学检查</p>
+</li>
+</ul>
+<p>诊断基于症状及异常的血液检查结果，特别是在具有缺血性胆管病易发病症的患者中（如肝移植术后的病人）。</p>
+<p>实验室检测</p>
+<p>肝功检查</p>
+<p>超声检查可以帮助医生观察胆道，但它往往并不能确诊。进一步确诊通常需要磁共振胆管成像（一种称为磁共振胰胆管成像或 MRCP 的检查）或者是内镜逆行胰胆管造影
+(ERCP)。ERCP 是指用一根可弯曲的内视镜（内窥镜）经口插入小肠，在胆管系统中注入造影剂。</p>
+<h5 id="h18-h112">缺血性胆管病的治疗</h5>
+<ul>
+<li>
+<p>内镜逆行胰胆管造影 (ERCP) 和支架置入</p>
+</li>
+<li>
+<p>更换药物（肝移植患者）</p>
+</li>
+</ul>
+<p>除了能够观察胆道的狭窄，内镜下逆行胰胆管造影（ERCP）也可用于治疗。ERCP是将一个末端有干瘪气囊的导线通过内镜下插入，然后充盈气囊，以拓宽（扩张）变窄的部位。随后插入网状支架保持静脉开放。</p>
+<p>患者如果已接受肝移植手术，可能需要更改所使用的防止排异反应的药物，否则他们可能需要再次进行肝移植。</p>
+<h4 id="h18-h113">缺血性肝炎</h4>
+<p>缺血性肝炎是肝脏供血或供氧不足而导致的全局性肝损害。</p>
+<ul>
+<li>
+<p>心脏或呼吸衰竭会减少对肝脏的血液及氧气供应。</p>
+</li>
+<li>
+<p>患者会感恶心或者呕吐，肝脏会有增大和触痛。</p>
+</li>
+<li>
+<p>医生可进行影像学检查寻找病因。</p>
+</li>
+<li>
+<p>医生会对流入肝脏的血供减少的病况进行治疗。</p>
+</li>
+</ul>
+<p>（也请参见肝脏的血管性疾病概述。）</p>
+<p>在缺血性肝炎中，由于肝脏不能接收到足够的血液和氧气供应，肝细胞会受损或者死亡。</p>
+<p>缺血性肝病与其他类型的肝病不同。通常，“肝炎”意味着肝脏的炎症，它可能有许多的病因，最常见的是病毒（如甲肝或乙肝）。但是，在缺血性肝炎中，肝脏是没有发炎的，肝细胞会出现坏死。把它定义为肝炎是因为和病毒性和其他类型的肝炎类似，肝酶—也被称做转氨酶，会从受损的肝细胞漏出从而进入血液。</p>
+<h5 id="h18-h114">缺血性肝炎的病因</h5>
+<p>缺血性肝炎的发生是因为肝脏对于血液和氧气的需要不能得到满足。</p>
+<p>最常见的原因是<strong>全身血流量减少</strong> 。原因包括以下内容：</p>
+<ul>
+<li>
+<p>心力衰竭</p>
+</li>
+<li>
+<p>血压大幅骤降（致因可能为大出血、严重脱水或严重的全身性感染）</p>
+</li>
+</ul>
+<p>体内<strong>氧含量降低</strong> （致因可能为长期的重度呼吸系统疾病）还可能导致缺血性肝炎。</p>
+<p>重症全身感染（脓毒症）可以<strong>增加肝脏对于氧气和血液的需要量</strong> ，从而导致缺血性肝炎。</p>
+<p><strong>血管阻塞</strong>
+可引发肝脏缺血，但只有当肝动脉和门静脉同时变窄或阻塞才会如此。由于肝脏接受来自于肝动脉和门静脉的血供，其中一支血管出现狭窄或者阻塞通常不会引起缺血性肝炎。</p>
+<p>最常见的导致血管阻塞的原因是血凝块。（血凝块造成的阻塞称为血栓）。肝动脉血栓有许多原因，如以下：</p>
+<ul>
+<li>
+<p>血管损伤（如肝移植手术过程中可发生）</p>
+</li>
+<li>
+<p>肝动脉的动脉瘤</p>
+</li>
+<li>
+<p>动脉炎（血管炎）</p>
+</li>
+<li>
+<p>使用可卡因（可导致动脉痉挛）</p>
+</li>
+<li>
+<p>镰刀细胞危象</p>
+</li>
+<li>
+<p>肿瘤、某些医学操作、或者心脏感染（心内膜炎）等，它们可导致栓子形成——物质团块，如一块脂肪物质或者动脉壁上的血栓——它们可脱落，并随血流移行，最终停留在血管中</p>
+</li>
+</ul>
+<p>一些疾病可使血液更容易凝结，从而导致肝动脉或门静脉的阻塞。这些疾病可以是遗传的，也可是后天获得性的。</p>
+<h5 id="h18-h115">缺血性肝炎的症状</h5>
+<p>症状包括恶心和呕吐。肝脏可能增大和触痛。对于肝脏已有严重瘢痕形成（肝硬化）的患者，缺血性肝炎可导致肝衰竭。</p>
+<h5 id="h18-h116">缺血性肝炎的诊断</h5>
+<ul>
+<li>
+<p>肝脏血液检测和凝血检查</p>
+</li>
+<li>
+<p>有时需要影像学检查</p>
+</li>
+</ul>
+<p>患者若患有可导致缺血性肝炎的疾病，且其肝脏血液检测（用以评估肝脏是否功能正常、有无损伤）和／或凝血功能测试的结果异常，则医生会考虑缺血性肝炎的可能。</p>
+<p>并找出病因。例如，他们可以进行影像学检查，以查看心功能或是否存在肝动脉阻塞。这些影像学检查包括超声心动图、超声检查、血管磁共振成像
+(MRI)（磁共振血管造影）和动脉造影，动脉造影是将不透射线的造影剂（在 X 线下可见）注入动脉，然后进行 X 线成像。</p>
+<p>实验室检测</p>
+<p>肝功检查</p>
+<h5 id="h18-h117">缺血性肝炎的治疗</h5>
+<ul>
+<li>基础疾病的治疗</li>
+</ul>
+<p>医生侧重要治疗的病况是流入肝脏的血液减少。如果可以恢复血流量，那么缺血性肝炎通常可以解决。</p>
+<h4 id="h18-h118">门静脉血栓形成</h4>
+<p>门静脉血栓形成是指门静脉（将血液从肠道输送至肝脏的血管）因血栓而发生阻塞或狭窄。</p>
+<ul>
+<li>
+<p>大多数人都并无症状，但一些人会出现腹水、脾肿大和/或食道严重出血。</p>
+</li>
+<li>
+<p>多普勒超声检查通常可明确诊断。</p>
+</li>
+<li>
+<p>如果可能，需要针对病因、相关问题进行治疗并应用药物溶解血栓或者防止其增大或复发。</p>
+</li>
+</ul>
+<p>（也请参见肝脏的血管性疾病概述。）</p>
+<p>由于门静脉狭窄或阻塞，门静脉压力会升高。血压升高（称为门静脉高压）可导致脾脏增大（脾肿大）。还会导致食道（称为食管静脉曲张）和常见于胃部的静脉迂曲扩张（静脉曲张）（称为胃底静脉曲张）。这些静脉可能会大出血。</p>
+<p>腹腔积液（称为腹水）并不常见。但是当肝脏充血（血液瘀滞在肝脏内）或损伤时，如肝脏严重瘢痕形成（肝硬化），或者当治疗食管、胃底静脉曲张破裂大出血而经静脉大量输液时，可出现腹水。门静脉血栓也可出现在肝硬化患者中，致使他们的病情进一步恶化。</p>
+<h5 id="h18-h119">门静脉血栓形成的病因</h5>
+<p>肝硬化是门静脉血栓形成的常见原因，通常是由流经严重瘢痕化肝脏的血流缓慢所致。血流变缓后，血液更易凝块。凡可导致血液更易凝块的病况，均可能引发门静脉血栓。</p>
+<p>各年龄组人群的常见原因：</p>
+<ul>
+<li>
+<p>新生儿：脐带残端感染（肚脐）</p>
+</li>
+<li>
+<p>幼童：阑尾炎（感染可蔓延至门静脉，并引发血栓的形成）</p>
+</li>
+<li>
+<p>成人：红细胞增多（红细胞增多症）、某些癌症（肝脏、胰腺、肾脏或肾上腺）、肝硬化、损伤、血液更易凝结的疾病、外科手术和妊娠</p>
+</li>
+</ul>
+<p>常常好几种情况共同作用而导致阻塞。大约三分之一的患者病因不明。</p>
+<h5 id="h18-h120">门静脉血栓形成的症状</h5>
+<p>大部分人没有任何症状。</p>
+<p>在一些患者中，症状逐渐出现，主要来自于门静脉高压。若食管或胃底静脉曲张形成，可能会出现破裂及出血，有时会出现大出血，患者表现为呕血。血液可能进入消化道，形成黑色柏油状的恶臭粪便（称为柏油便）。</p>
+<h5 id="h18-h121">门静脉血栓形成的诊断</h5>
+<p>当患者合并有以下情况时，医生应怀疑门静脉血栓：</p>
+<ul>
+<li>
+<p>食道或胃底静脉曲张出血</p>
+</li>
+<li>
+<p>脾脏肿大</p>
+</li>
+<li>
+<p>可增加门静脉血栓形成风险的病况（例如，新生儿脐带感染或幼童急性阑尾炎）</p>
+</li>
+</ul>
+<p>血液检查可以用来评估肝功能及其是否受损（肝脏检测），但结果一般是正常的。</p>
+<p>多普勒超声检查常常可以明确诊断。它可以显示门静脉血流减少或者缺失。某些患者需要磁共振成像 (MRI) 或计算机断层扫描 (CT)
+进一步确诊（参见肝脏及胆囊影像学检查）。</p>
+<h5 id="h18-h122">门静脉血栓形成的治疗</h5>
+<ul>
+<li>
+<p>药物（溶解或预防血栓形成）</p>
+</li>
+<li>
+<p>治疗阻塞和并发症的病因</p>
+</li>
+</ul>
+<p>如果是血栓突然导致静脉栓塞，有时可以使用溶栓药物（如组织纤溶酶原激活剂）。</p>
+<p>如果疾病起病缓慢，抗凝药物如肝素，有时会长期使用从而预防血栓复发或增大。抗凝药不能溶解已经形成的血栓。</p>
+<p>新生儿和儿童，病因通常是脐带感染或急性阑尾炎，需要治疗原发病。</p>
+<p>由门静脉高压所引发的问题同样需要治疗。食道静脉曲张导致的出血可通过几种方法来止血：</p>
+<ul>
+<li>
+<p>常见方法是通过一根经口插入食道的可弯曲的内视镜（内镜下），用橡皮圈。套扎曲张出血的静脉。</p>
+</li>
+<li>
+<p>抗高血压药物，如 β-受体阻滞剂或硝酸酯类药物，可以降低门静脉压力，从而预防食管曲张静脉出血。</p>
+</li>
+<li>
+<p>奥曲肽这一药物可以减少入肝血流，而且可以降低腹腔血管的压力，可以静脉使用来帮助止血。</p>
+</li>
+</ul>
+<h4 id="h18-h123">肝脏的肝窦阻塞综合征</h4>
+<h5 id="h18-h124">（静脉闭塞性疾病）</h5>
+<p>肝窦阻塞综合征（以前称为静脉闭塞性疾病）是肝内非常小的（显微镜下可见）静脉阻塞。</p>
+<ul>
+<li>
+<p>腹水，脾脏增大，可出现严重的食管出血。</p>
+</li>
+<li>
+<p>皮肤巩膜黄染，腹部增大。</p>
+</li>
+<li>
+<p>医生可根据症状及多普勒超声作出诊断。</p>
+</li>
+<li>
+<p>如果可能，纠正或者消除病因，症状就会得到改善。</p>
+</li>
+</ul>
+<p>（也请参见肝脏的血管性疾病概述。）</p>
+<p>肝窦阻塞综合征类似于布加氏综合征，不同的是血流只是在肝内非常小的血管处被阻断，而不是肝内较大的血管或肝外的血管。因此，阻塞并不会影响到大的肝静脉和下腔静脉（大静脉将血液从下半身（包括肝脏）输送到心脏）。</p>
+<p>肝窦阻塞综合征可发生于任何年龄。</p>
+<p>由于流出肝脏的血流受阻，血液会在肝内淤积，这种淤积（充血）会使进入肝脏的血流量减少。肝细胞会因无法获得足够的血液（缺血）而受损。充血不仅致肝脏充盈肿大，还会造成门静脉压力增加（门静脉高压）。门静脉高压可引起食管的静脉扩张、迂曲（静脉曲张）（食管静脉曲张）。门静脉压力升高和肝脏充血会导致腹腔内液体积聚，称为腹水。脾脏亦趋于肿大。</p>
+<p>这种充血会使进入肝脏的血流量减少，由此产生的肝损害最终会导致严重的瘢痕形成（肝硬化）。</p>
+<p>您知道吗……</p>
+<ul>
+<li>一些草药茶可导致肝脏的肝窦阻塞综合征。</li>
+</ul>
+<p>肝脏的供血</p>
+<h5 id="h18-h125">肝窦阻塞综合征的病因</h5>
+<p>常见的病因如下：</p>
+<ul>
+<li>
+<p>摄入吡咯里西啶类生物碱，它可存在于猪屎豆和千里光类植物（用于制造一些草药茶）和其他草药中，如紫草（参见草药与肝脏）</p>
+</li>
+<li>
+<p>使用一些对肝脏有毒性的药物，包括环磷酰胺和硫唑嘌呤（免疫抑制剂）。</p>
+</li>
+<li>
+<p>放疗（在骨髓或造血干细胞移植手术前用来抑制免疫系统）</p>
+</li>
+<li>
+<p>骨髓或造血肝细胞移植术后的反应</p>
+</li>
+</ul>
+<p>在移植物抗宿主病中，移植组织中的白细胞会攻击宿主组织。这种反应可能在移植术后3周发生。</p>
+<h5 id="h18-h126">肝窦阻塞综合征的症状</h5>
+<p>可突然起病。肝脏会肿大和触痛。腹部可能因腹水而膨胀。皮肤和眼白可能变黄，这种症状称为黄疸。</p>
+<p>食管静脉曲张可能发生破裂和出血，有时甚至是大出血，引发患者呕血及常发生休克。血液进入消化道，导致大便颜色变黑，成柏油样（黑便）。若出血严重会引起休克。少数患者进展为肝衰竭，可合并脑功能退化（肝性脑病），导致意识障碍和昏迷。</p>
+<p>随着时间发展，通常在数月内，有些患者会进展为肝硬化，这取决于病因及是否反复接触有毒物质。</p>
+<h5 id="h18-h127">肝窦阻塞综合征的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>肝脏血液检测和凝血检查</p>
+</li>
+<li>
+<p>超声检查或侵入性检查</p>
+</li>
+</ul>
+<p>医生根据症状或显示肝功能异常的血液检查结果，怀疑肝窦阻塞综合征，尤其是当患者摄入过某些物质或者存在某些致病病症时（尤其是骨髓或干细胞移植术后的患者）。如果尚未进行过血液检查，应进行血液检查来评估肝功能是否正常以及肝脏有无损伤（肝脏检测），并评估凝血功能。</p>
+<p>多普勒超声检查常可确定诊断。偶尔，侵入性检查也是必要的。肝活检或肝静脉及门静脉的血管压力测定通常不必要。这种操作是通过在颈静脉中插入导管，进入肝静脉测定其压力，操作的同时可行肝活检。</p>
+<h5 id="h18-h128">肝窦阻塞综合征的治疗</h5>
+<ul>
+<li>
+<p>病因的治疗</p>
+</li>
+<li>
+<p>治疗血管阻塞导致的问题</p>
+</li>
+</ul>
+<p>血管堵塞没有特效疗法。在可行情况下，应消除或治疗其致因。例如，如果患者摄入的某种物质（如草药茶）或使用的药物会损害肝脏，则应停用。</p>
+<p>熊去氧胆酸可帮助预防骨髓移植术或造血干细胞移植术后出现的肝窦阻塞综合征。由于移植物抗宿主病引起的肝窦阻塞综合征可通过增加用于抑制免疫系统的药物或去纤苷酸钠的剂量来治疗。</p>
+<p>应对静脉阻塞导致的问题加以治疗。例如，低盐（低钠）饮食和利尿剂可以帮助预防出现腹水。</p>
+<p>如果出现门静脉高压，医生有时会尝试通过经颈静脉肝内门体分流术 (TIPS) 创建另一条血管通路。但TIPS是否有效目前尚不确知。</p>
+<p>少数病例可能有必要进行肝移植。</p>
+<h5 id="h18-h129">肝窦阻塞综合征的预后</h5>
+<p>预后取决于损害的程度以及致病条件是否造成病情复发或者继续——例如，在患者继续饮用千里光茶时。</p>
+<p>总的来说，约四分之一的肝窦阻塞综合征患者死于肝衰竭。</p>
+<p>若病因是骨髓或干细胞移植术后的移植物抗宿主病，肝窦阻塞综合征常常会在几周内自行缓解。加大用于抑制免疫系统的药物剂量，也可使移植物抗宿主病消退，但一些人会死于严重的肝衰竭。</p>
+<p>如果原因在于摄入的物质，停止使用该物质有助于防止进一步的肝损害。</p>
+<h3 id="h18-h130">药物与肝脏</h3>
+<h4 id="h18-h131">药物与肝脏</h4>
+<p>人体必须先处理药物（化学改变或代谢）才能利用并排出它们。这一处理大多在肝脏内通过肝酶完成。因此，药物与肝脏可以多种方式相互影响：</p>
+<ul>
+<li>
+<p>肝脏疾病可改变药物被代谢的方式。</p>
+</li>
+<li>
+<p>有些药物会损害肝脏。</p>
+</li>
+<li>
+<p>许多因素（如所吃的食物、人的基因构成及使用其他药物）都会影响肝脏代谢药物的方式（参见影响药物反应的因素）。</p>
+</li>
+</ul>
+<p>药物可影响其他药物在肝脏内的代谢速率。若药物的代谢加快，则可能还未发挥药效就被分解并从体内排出了；反之，若药物的代谢变缓，则会增加副作用的可能。</p>
+<h5 id="h18-h132">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>美国食品与药物管理局：有时，药物和肝脏不相容：有关如何预防药物使用对肝脏的潜在毒性作用的消费者简明信息。</li>
+</ol>
+<h4 id="h18-h133">肝脏疾病对药物的影响</h4>
+<p>肝脏疾病往往会改变药物对机体的疗效，例如，其会改变：</p>
+<ul>
+<li>
+<p>被肠道吸收的药物量</p>
+</li>
+<li>
+<p>肝脏代谢药物的速率及程度，例如使药物转为活性形式或非活性形式（即对机体不起作用的形式）</p>
+</li>
+<li>
+<p>全身内输送的药物量</p>
+</li>
+<li>
+<p>药物从体内排出的速率</p>
+</li>
+<li>
+<p>身体对药物作用的敏感程度</p>
+</li>
+</ul>
+<p>（也请参见药物与肝脏。）</p>
+<p>肝脏疾病对药物的影响，取决于具体是何种药物。肝脏疾病可提高某些药物的药效，但也会降低另一些药物的药效。如果肝脏灭活某种药物的能力降低，后者的药效就会提高。如果肝脏将某种药物转为活性形式的能力下降，或者肝脏导致机体对该药物的吸收能力或将其输送至全身的能力降低，药效就会减低。</p>
+<p>您知道吗……</p>
+<ul>
+<li>肝脏疾病可提高某些药物的药效，但也会降低另一些药物的药效。</li>
+</ul>
+<p>慢性肝病会使人们对某些药物的作用更为敏感，即使肝病不会增加体内的药量。例如，特定肝病患者仅服用小剂量的阿片类止痛药（如吗啡）或镇静剂（如劳拉西泮）就可能出现精神功能退化，他们可能会出现意识混乱、定向障碍和清醒度下降。精神功能退化可能是因为肝脏疾病使得大脑对这些药物的作用更为敏感。</p>
+<p>由于肝脏疾病很复杂，医生往往无法预测它们对特定药物的影响。因此，调整肝病患者的药物剂量可能很困难。</p>
+<h5 id="h18-h134">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>美国食品与药物管理局：有时，药物和肝脏不相容：有关如何预防药物使用对肝脏的潜在毒性作用的消费者简明信息。</li>
+</ol>
+<h4 id="h18-h135">药物导致的肝损伤</h4>
+<p>许多药物都会影响肝脏功能或造成肝损害，或两者兼有之。（也请参见药物与肝脏。）</p>
+<p>一些药物，比如他汀类药物（用于治疗胆固醇水平过高）可增加肝酶水平并导致肝损伤（通常是轻微的）而无任何症状。但是，医生可能继续为慢性肝病患者开具他汀类药物，例如代谢功能障碍相关脂肪变性肝病
+(MASLD)（之前称为非酒精性脂肪肝 [NAFLD]）、代谢功能障碍相关脂肪性肝炎 (MASH)（之前称为非酒精性脂肪肝 [NASH]）和肝硬化引起的
+MASH，因为：</p>
+<ul>
+<li>
+<p>对慢性肝病患者来说，使用他汀类药物的风险并不高于无慢性肝病的患者。</p>
+</li>
+<li>
+<p>使用他汀类药物治疗 MASLD 和 MASH 患者的高胆固醇有益。</p>
+</li>
+</ul>
+<p>然而，对于许多失代偿性肝硬化（肝硬化的晚期阶段，肝脏不能再正常工作）患者，医生一般不开他汀类药物或只开较低的剂量。</p>
+<p>极少数药物对肝脏的损害足以引发若干症状，如皮肤和眼睛发黄（黄疸）、腹痛、瘙痒、容易瘀伤和出血等等。</p>
+<p>药物性肝损伤 (DILI) 一词特指药物引起的有症状或无症状的肝损伤。它还包括由非法药物、草药、植物和营养补充剂、能量饮料、激素或抗生素造成的肝损伤。</p>
+<p>某些药物造成的肝损伤是可预测的，它发生在用药后不久，且与药物剂量有关。在美国，这种损伤（常因对乙酰氨基酚中毒造成）是突发黄疸、肝衰竭或两者同时突发的最常见原因之一。其他药物造成的肝损伤则不可测，在服药一段时间后才会被发现，且与药物剂量无关。罕见情况下，这种损伤会引发严重的肝脏疾病。</p>
+<h5 id="h18-h136">草药与肝脏</h5>
+<p>一些草药（用于改善健康的植物部分）含有会损害肝脏的物质。肝脏负责处理经口吞下的所有东西，因此成为首要受害目标。</p>
+<p><strong>吡咯里西啶类生物碱：</strong> 数百种草药都含有吡咯里西啶类生物碱，它可能会损害肝脏。这些草药包括琉璃苣、紫草科植物及某些中草药，如 <em>紫草</em> （紫草）、
+<em>款冬花</em> （款冬）、 <em>千里光</em> （活根草）和 <em>佩兰</em> （ <em>泽兰属</em>
+）。用于制茶的某些草药亦含有吡咯里西啶类生物碱。有时，牛奶、蜂蜜和麦片会被吡咯里西啶类生物碱污染，而人们会在不知情的情况下食用它们。</p>
+<p>长期摄入少量吡咯里西啶类生物碱会逐渐损害肝脏，大量摄入则可加速肝损伤的发生。吡咯里西啶生物碱可损伤肝静脉壁，阻断血液流出肝脏。</p>
+<p>患者会腹痛并可能呕吐，还会出现腿部和腹部积水，最终可能出现肝脏瘢痕组织形成（肝硬化）、肝衰竭，甚至死亡。</p>
+<p><strong>其他草药：</strong> 其他可导致肝损伤的草药包括 <em>苍术</em> 、 <em>野茶树</em> （用来制作绿茶和红茶）、白屈菜（罂粟科）、灌丛类、 <em>藤黄果</em>
+（用于支持减肥的补充剂）、绿茶提取物（用于减肥和疾病预防）、石蚕属植物、 <em>金不换</em> 、卡瓦胡椒、 <em>麻黄</em> （ <em>麻黄属</em>
+）、槲寄生、胡薄荷油（用于制茶）和 <em>小柴胡汤</em> （一种草药混合方剂）。</p>
+<p>一般来说，肝脏科医生建议避免所有草药补充剂，因为美国食品药品监督管理局 (FDA)
+对这些草药补充剂没有进行过相应的安全性检测，而且许多这些物质可能导致肝损伤，有时是肝衰竭，即使在没有任何先前已存在肝病的人群中也会如此。</p>
+<h5 id="h18-h137">风险因素</h5>
+<p>一般而言，下列因素会增加药物导致肝损伤的风险：</p>
+<ul>
+<li>
+<p>年龄（年满 18 岁或以上）</p>
+</li>
+<li>
+<p>肥胖症和糖尿病</p>
+</li>
+<li>
+<p>既往患有肝病</p>
+</li>
+<li>
+<p>具有更易受到该药物影响的基因构成</p>
+</li>
+</ul>
+<p>目前尚未完全了解饮酒和吸烟对 DILI 的影响。</p>
+<h5 id="h18-h138">分类</h5>
+<p>医生会以各种方式对药物性肝损伤进行分类，例如药物损伤肝脏的方式、肝细胞受损的方式，以及验血检测出的异常肝酶的类型。例如，药物可通过直接损害肝脏细胞（肝细胞）、阻断胆汁流出肝脏（胆汁淤积）或二者兼而有之来损害肝脏。</p>
+<p>一些可损害肝脏的药物和物质</p>
+<p>一些可损害肝脏的药物和物质</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>一些可损害肝脏的药物和物质药物类型</th>
+<th>举例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>抗生素</td>
+<td>阿莫西林/克拉维酸钾 克林霉素红霉素 NitrofurantoinRifampin磺胺类四环素类 甲氧苄啶/磺胺甲噁唑</td>
+</tr>
+<tr>
+<td>用于治疗结核病的药物（异烟肼和吡嗪酰胺）</td>
+<td></td>
+</tr>
+<tr>
+<td>抗惊厥药物</td>
+<td>Carbamazepine苯巴比妥苯妥英丙戊酸</td>
+</tr>
+<tr>
+<td>抗抑郁药</td>
+<td>安非他酮氟西汀米尔塔扎平帕罗西汀舍曲林曲唑酮三环类抗抑郁药，如阿米替林</td>
+</tr>
+<tr>
+<td>抗真菌药物</td>
+<td>酮康唑特比萘芬</td>
+</tr>
+<tr>
+<td>降压药（用于治疗高血压，有时亦用于治疗肾脏或心脏疾病）</td>
+<td>卡托普利Enalapril厄贝沙坦赖诺普利氯沙坦维拉帕米</td>
+</tr>
+<tr>
+<td>抗精神病药物</td>
+<td>吩噻嗪类，如氯丙嗪利培酮</td>
+</tr>
+<tr>
+<td>心脏药物</td>
+<td>胺碘达隆氯吡格雷</td>
+</tr>
+<tr>
+<td>激素和相关药物</td>
+<td>合成类固醇节育药（口服避孕药）雌激素</td>
+</tr>
+<tr>
+<td>止痛药</td>
+<td>对乙酰氨基酚NSAID</td>
+</tr>
+<tr>
+<td>其他药物</td>
+<td></td>
+</tr>
+<tr>
+<td>阿卡波糖（用于治疗糖尿病）别嘌呤醇（用于治疗痛风）抗逆转录病毒药物（用于治疗艾滋病毒感染）巴氯芬（一种肌肉松弛剂）赛庚啶（一种抗组织胺）硫唑嘌呤（用于防止器官移植后的排异反应）甲氨喋呤（用于治疗癌症）奥美拉唑（用于治疗胃食管反流）PD-1/PD-L1</td>
+<td></td>
+</tr>
+<tr>
+<td>抑制剂（抗癌药物）他汀类药物（用于治疗高胆固醇水平）许多类型的化疗，包括免疫检查点抑制剂</td>
+<td></td>
+</tr>
+<tr>
+<td>中草药</td>
+<td>石蚕属植物绿茶提取物卡瓦胡椒一些能量饮料</td>
+</tr>
+<tr>
+<td>NSAID = 非甾体类抗炎药。</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>NSAID = 非甾体类抗炎药。</p>
+<h5 id="h18-h139">药物相关性肝损伤的症状</h5>
+<p>肝病症状不一，一般症状包括如疲劳、周身不适、恶心、瘙痒和食欲不振，更严重症状则包括如黄疸、肝肿大、右上腹痛、精神错乱、定向障碍和清醒度下降。</p>
+<h5 id="h18-h140">药物相关性肝损伤的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>肝脏血液检测</p>
+</li>
+</ul>
+<p>患者停用疑似导致肝损伤的药物后，医生会再次进行肝脏检测。肝酶水平的显著降低，可为药物性肝损伤的诊断提供进一步的支持。</p>
+<h6 id="h18-h141">药物引起的肝脏损伤</h6>
+<p>如果药物引起的肝损害被迅速发现，患者预后会较好。</p>
+<p>医生会询问患者正在使用哪些药物，以确定其会否造成肝损害。医生还会通过血液检查来测定特定肝酶的水平，并评估肝脏功能是否正常、有无损伤（肝脏检测）。如果肝脏检测结果具有该患者所服用药物通常会导致的典型肝损伤特征，则该患者可能已出现药物性肝损伤
+(DILI)。药物有时会在停药后造成肝损伤，即使药物剂量不高，有时需要数个月 DILI 才能好转。因此，有时很难甚至无法确定该药物是否为致因。</p>
+<h6 id="h18-h142">其他原因引起的肝脏损害</h6>
+<p>鉴于任何检查都无法明确诊断，医生还需查明是否存在其他的肝损伤原因，他们会通过血液检查来判定是否为肝炎、自身免疫性疾病或其他原因。按压上腹部确定肝脏大小，以及超声检查或计算机断层扫描
+(CT) 等影像学检查，亦有助于医生确定肝损伤的其他原因。</p>
+<h5 id="h18-h143">药物相关性肝损伤的治疗</h5>
+<ul>
+<li>
+<p>停药</p>
+</li>
+<li>
+<p>给予解毒剂（如有）</p>
+</li>
+<li>
+<p>有时使用皮质类固醇</p>
+</li>
+<li>
+<p>有时需进行肝移植</p>
+</li>
+</ul>
+<p>通常情况下，停药后即可恢复。可使用药物以减轻症状（如瘙痒）。</p>
+<p>只有少数药物有解毒剂。例如，如果服用了过量的对乙酰氨基酚，可使用 <em>N</em> -乙酰半胱氨酸解毒。在某些情况下，皮质类固醇可能是合适的。</p>
+<p>如果肝损伤严重，可能需转诊至专科医生，必要时需进行肝移植。</p>
+<h5 id="h18-h144">药物相关性肝损伤的预防</h5>
+<p>在使用某些可能损害肝脏的药物（如他汀类药物）时，医生有时会定期进行血液检查以检测患者的肝酶水平。这样做可及早发现问题，且可能有助于预防肝损伤。对大多数药物来说，不需要监测肝酶水平。</p>
+<h5 id="h18-h145">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>美国食品与药物管理局：有时，药物和肝脏不相容：有关如何预防药物使用对肝脏的潜在毒性作用的消费者简明信息。</li>
+</ol>
+<h3 id="h18-h146">肝纤维化和肝硬化</h3>
+<h4 id="h18-h147">肝纤维化</h4>
+<p>肝纤维化是因肝脏试图修复及取代受损细胞。而在肝内形成的异常大量的瘢痕组织。</p>
+<ul>
+<li>
+<p>很多疾病都会损害肝脏。</p>
+</li>
+<li>
+<p>纤维化本身不引起外来症状，但可导致门静脉高压和肝硬化，这可能导致症状。</p>
+</li>
+<li>
+<p>医生通常可根据血液检查和影像学检查的结果来确诊肝纤维化及判定其严重程度，有时还需进行肝活检。</p>
+</li>
+<li>
+<p>其治疗包括矫治基础疾病（如可行）。</p>
+</li>
+</ul>
+<p>因此，肝纤维化和肝硬化都并非特定疾病。而是由肝损害的其他原因所造成。</p>
+<p>肝脏反复或持续受损时，就会形成纤维化。在单次损伤后，即使比较严重（如急性肝炎），肝脏也通常可以通过再生肝细胞，并将它们与老旧肝细胞死亡时所留下的结缔组织网（内部结构）相结合而进行自我修复。但若损伤反复或持续（比如慢性肝炎时），肝细胞就会试图修复损伤，进而形成瘢痕组织（纤维化）。胆管堵塞导致的肝纤维化出现得更快。</p>
+<p>瘢痕组织会取代肝细胞，但与后者不同的是，它不执行任何功能。瘢痕组织会使肝脏的内部结构发生变形，阻断流入肝脏及肝脏内的血流，限制肝细胞的血供。而一旦供血不足，肝细胞就会死亡，如此一来又会形成更多瘢痕组织。不仅如此，将血液从肠道运输到肝脏的静脉（门静脉）血压会升高，称之为门静脉高压。</p>
+<p>如果及时查明原因并加以矫治，肝纤维化有时是可逆的；但历经数月乃至数年的重复或持续损伤后，会形成永久性的广泛纤维化。瘢痕组织在整个肝脏中可形成索状结构，进一步破坏肝脏的内部结构，损害肝脏的自我再生能力和正常功能。这种严重的瘢痕形成称为肝硬化。</p>
+<h5 id="h18-h148">肝纤维化的病因</h5>
+<p>各种疾病、药物和物质可反复或持续地损害肝脏，从而引起肝纤维化（参见表）。</p>
+<p><strong>最常见原因</strong> 是：</p>
+<ul>
+<li>
+<p>长期过量饮酒</p>
+</li>
+<li>
+<p>病毒性丙型肝炎和乙型肝炎</p>
+</li>
+<li>
+<p>代谢功能障碍相关性脂肪性肝炎 (MASH)，以前称为非酒精性脂肪性肝炎 (NASH)：这是另一种由非酒精性因素所导致的典型脂肪肝（脂肪变性肝病）。</p>
+</li>
+</ul>
+<p>代谢功能障碍相关性脂肪变性肝病 (MASLD)
+常见于有超重、糖尿病或糖尿病前期和/或高脂（脂质）血症和高胆固醇血症的人群。脂肪肝（脂肪变性肝病）风险因素的这种组合通常被称为代谢综合征。代谢综合征可导致称为
+MASLD 的脂肪肝，在美国和全世界都很常见。一旦肝脏开始有炎症，MASLD 可进展为
+MASH。在世界范围内，慢性病毒性乙型肝炎和丙型肝炎（参见表肝炎病毒)和酒精摄入也是常见原因。肝纤维化的原因有时是未知的。</p>
+<p>一些可导致肝纤维化的疾病和药物</p>
+<p>一些可导致肝纤维化的疾病和药物</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>一些可导致肝纤维化的疾病和药物类型</th>
+<th>举例</th>
+<th>注释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>某些遗传代谢性疾病</td>
+<td>α1-抗胰蛋白酶缺乏症铁超负荷（血色病）肝豆状核变性</td>
+<td>这些疾病会对食物在体内的吸收、分解和/或处理（代谢）造成影响。如果食品未经正常分解，一些物质可在各器官（如肝脏）内积累并造成损害。</td>
+</tr>
+<tr>
+<td>感染</td>
+<td>细菌感染，如布鲁氏菌病寄生虫感染，如血吸虫病病毒感染，如慢性乙型或丙型肝炎</td>
+<td></td>
+</tr>
+<tr>
+<td>有些感染会影响身体的几乎任何器官，包括肝脏。另一些感染，如肝炎，则主要影响肝脏。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>自身免疫性疾病</td>
+<td>自身免疫性肝炎原发性胆汁性胆管炎原发性硬化性胆管炎</td>
+<td></td>
+</tr>
+<tr>
+<td>人体攻击自身组织（一种自身免疫反应）。原发性胆汁性胆管炎和原发性硬化性胆管炎会造成胆管发炎、形成瘢痕并堵塞。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>影响血液流出或流入肝脏或在肝脏内流通的疾病</td>
+<td>巴德-</td>
+<td></td>
+</tr>
+<tr>
+<td>基亚里综合征（阻塞血液从肝脏流出）心力衰竭门静脉血栓形成（血栓堵塞肝脏的主要静脉）肝窦阻塞综合征（肝脏的静脉闭塞性疾病；肝内小静脉阻塞）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>血液无法从肝脏流出时，肝脏会增大。肝细胞一旦供血不足就会死亡并被瘢痕组织所取代。肝窦阻塞综合征有时由吡咯里西啶类生物碱引起。这些物质存在于某些草药产品中，如红灌木茶(rooibos</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>tea)，用于增加这些产品健康益处。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>药物和物质</td>
+<td>饮酒 胺碘达隆 氯丙嗪 异烟肼 甲氨蝶呤 甲基多巴 类固醇（有时也称为糖皮质激素或皮质类固醇）维生素 A</td>
+<td></td>
+</tr>
+<tr>
+<td>大多数药物必须在肝脏代谢。有些药物可能会损害肝脏，患者如使用这类药物需定期进行肝血液检查。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>其他疾病</td>
+<td>代谢功能障碍相关性脂肪性肝炎 (MASH)先天性肝纤维化</td>
+<td></td>
+</tr>
+<tr>
+<td>先天性肝纤维化主要损害的是肝脏、胆囊和肾脏，它会导致肝纤维化和其他症状。这种疾病是先天性的。在代谢功能障碍相关性脂肪性肝炎 (MASH)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>中，脂肪会积聚在肝脏中，并可能出现纤维化。这种疾病好发于代谢综合征患者。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="h18-h149">肝纤维化的症状</h5>
+<p>纤维化本身并不会引发症状，症状可能是由造成肝纤维化的疾病而引发的。此外，如果肝纤维化进展，可能出现肝硬化。肝硬化可导致一系列并发症（如门静脉高压），进而引发症状。</p>
+<h5 id="h18-h150">肝纤维化的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>有时进行血液检查、影像学检查，或两者兼而有之</p>
+</li>
+<li>
+<p>有时进行肝活检</p>
+</li>
+</ul>
+<p>当患者患有的某种疾病或服用的某种药物可能导致肝纤维化，或者用于评估肝脏的常规血液检查结果表明肝脏受损或功能不良时，医生会怀疑肝纤维化的可能。并通过检查做出确诊。一旦确定为肝纤维化，医生还将通过特定检查来确定其严重程度，包括影像学检查、血液检查、肝活检，有时还会借助专门的影像学检查来确定肝硬度。</p>
+<p><strong>影像学检查</strong> （如超声、计算机断层扫描 [CT] 和磁共振成像 [MRI]
+检查）无法发现早期或中度晚期的肝纤维化。然而，这些检查可显示肝硬化和门静脉高压伴发的异常（如脾肿大或静脉曲张）。</p>
+<p><strong>结合进行某些血液检查</strong> 可区分出 2 种程度的纤维化：</p>
+<ul>
+<li>
+<p>无或轻度</p>
+</li>
+<li>
+<p>中度到重度</p>
+</li>
+</ul>
+<p>纤维化的严重程度有助于提示慢性病毒性肝炎患者的预后。</p>
+<p><strong>肝活检</strong>
+是检测肝纤维化（定量）和判断分期，并确定其原因的最可靠方法。活检通常是为了确认诊断、确定肝病病因、分期纤维化程度或是否存在肝硬化，以及评估治疗反应。由于肝活检具侵入性，且可能导致并发症，医生可先通过血液检查和影像学检查来确定纤维化程度，然后决定是否需要进行肝活检。医生依靠专门的（非侵入性的）影像学检查来替代活检。</p>
+<p><strong>专门的影像学检查</strong>
+可确定肝硬度。肝组织越硬，表明纤维化可能越严重。这些检查（瞬时弹性成像、磁共振弹性成像和声辐射力脉冲成像）利用施加于腹部的声波来确定肝组织的硬度。与肝活检不同，这些检查都不具侵入性，因而有一定的优势，</p>
+<p>瞬时弹性成像和磁共振弹性成像目前用于各类肝病的诊断和纤维化分期。此外，这些检查也可用于评估脂肪肝患者的肝脏脂肪含量。常规超声检查结果可能不可靠，因为其结果取决于操作者的技术水平。相比之下，这些专门的影像学检查报告测量值，可进行客观评估。</p>
+<p>血液检查和影像学检查相结合（其中一些高度专科化）可以提高医生准确评估纤维化程度的能力。</p>
+<h5 id="h18-h151">肝纤维化的治疗</h5>
+<p>医生会侧重治疗病因，这通常能够中止或减缓肝脏的进一步瘢痕化，或改善病情。这些治疗可包括</p>
+<ul>
+<li>
+<p>如果患者患有慢性病毒性肝炎，则使用抗病毒药物灭除病毒</p>
+</li>
+<li>
+<p>不饮酒</p>
+</li>
+<li>
+<p>如果患者患有铁超负荷（血色病）或肝豆状核变性（导致铜在肝脏和其他器官中积聚），则使用药物清除体内重金属</p>
+</li>
+<li>
+<p>停用任何引发肝纤维化的药物或补充剂</p>
+</li>
+<li>
+<p>清除或消除胆管堵塞</p>
+</li>
+<li>
+<p>代谢功能障碍相关性脂肪性肝炎患者应减轻体重和控制血糖和血脂水平</p>
+</li>
+</ul>
+<p>目前尚无药物能够有效且安全地阻止瘢痕组织的形成。对于代谢功能障碍相关性脂肪性肝炎 (MASH)，由于 Resmetirom
+和司美格魯肽能够改善炎症和纤维化，因此已获得 FDA 批准。咖啡可能有助于保护肝脏免受纤维化。</p>
+<h4 id="h18-h152">肝硬化</h4>
+<p>小知识</p>
+<p>肝硬化是由于大量正常肝组织被非功能性的瘢痕组织永久性取代而对肝脏内部结构造成的广泛破坏。肝脏反复或持续受到损害时，就会形成瘢痕组织。肝硬化在某些情况下是可逆的，但肝硬化造成的损害通常是永久性的。</p>
+<ul>
+<li>
+<p>长期过量饮酒、慢性丙型病毒性肝炎以及代谢功能障碍相关性脂肪性肝炎（MASH，曾被称为非酒精性脂肪性肝炎或 NASH，即非酒精性脂肪肝）是肝硬化最常见的病因。</p>
+</li>
+<li>
+<p>症状包括食欲减退、体重减轻、疲乏和全身不适。</p>
+</li>
+<li>
+<p>肝硬化会引发多种严重并发症，如腹腔内积液（腹水）、消化道出血及脑功能退化。</p>
+</li>
+<li>
+<p>诊断主要依据症状、体格检查结果、血液检查、影像学检查，有时还需要进行肝活检。</p>
+</li>
+<li>
+<p>医生会治疗并发症。肝硬化在某些情况下可以逆转，但肝硬化造成的损害通常是永久性的。</p>
+</li>
+<li>
+<p>肝硬化患者存在肝癌风险，因此需要定期接受超声及（如有需要）磁共振成像 (MRI) 或计算机断层扫描 (CT) 检查和血液检查，以筛查癌症。</p>
+</li>
+</ul>
+<p>肝硬化是全球常见的死亡原因之一，在 2021 年位列全球第 12 位死因。</p>
+<p>肝脏负责处理多种药物、毒素和体内废物。并分解成对身体毒害性较小和/或更易从体内排出的物质。肝脏通过将这些物质排泄入胆汁（由肝脏细胞产生的黄绿色消化液）来将其清除。当肝脏处理这些物质的能力减弱时，它们会积聚在血流中。其结果是，很多药物和毒素的作用（有时包括严重的副作用）都会增加。在这种情况下，哪怕患者服用的药物剂量之前并无不良反应，这时也会产生副作用。可能需要停用药物或用更低的剂量，并更谨慎地使用。一些示例包括阿片类药物和一些用于治疗焦虑或失眠的药物。</p>
+<p>胆红素是由肝脏负责处理及清除的一种重要体内废物。如果胆红素不能及时被肝脏处理，就会积聚在血液中，并沉积在皮肤上。然后出现黄疸（眼睛和皮肤变黄）。</p>
+<p>在肝脏内，胆汁流入小的管道（胆管），小胆管汇合形成更大的管道。这些大管道最终出肝后与胆囊（储存胆汁）相连或进入小肠。胆汁使脂肪更易被小肠吸收，并携带毒素和废物进入肠道，再从粪便中排出。当瘢痕组织阻塞胆汁流通胆管时，脂肪，包括脂溶性维生素（A、D、E
+和 K），就无法被有效吸收。此外，从体内排出的毒素及废物会减少。</p>
+<p>通常情况下，胆汁的很大一部分（胆汁盐）会被重新吸收，经血液从小肠回流到肝脏。肝脏会提取胆汁盐并重新利用它们。然而，发生肝硬化后，肝脏无法再正常提取胆汁盐。因此，肝脏无法产生足够的胆汁，这又会阻碍毒素和废物的消化和排出以及脂肪和脂溶性纤维素的吸收。</p>
+<p>各种疾病、药物或毒素会损害肝脏。如果损害是急性（突发）和有限的，肝脏可以通过再生肝细胞，并将它们与老旧肝细胞死亡时所留下的结缔组织网（内部结构）相结合而修复。如果患者可以存活足够长时间，肝脏就能修复并痊愈。但反复受到损伤的肝脏会试图取代及修复受损组织，进而形成瘢痕（肝纤维化）。瘢痕组织没有功能。当出现严重且广泛的纤维化时，瘢痕组织在整个肝脏中形成环带，破坏肝脏的内部结构，损害肝脏的自我再生能力和正常功能。这种严重的瘢痕形成称为‭肝硬化。</p>
+<p>由于肝硬化患者的肝功能受损，肝脏的以下能力下降：</p>
+<ul>
+<li>
+<p>分解并去除药物、毒素以及体内产生的废物</p>
+</li>
+<li>
+<p>处理胆汁</p>
+</li>
+<li>
+<p>产生帮助凝血的蛋白（凝血因子）</p>
+</li>
+<li>
+<p>生成白蛋白（一种防止液体从血管中漏出的蛋白质）</p>
+</li>
+</ul>
+<p>除肝功能受影响外，瘢痕组织还会阻塞从门静脉（将血液从小肠运输至肝脏）流入肝脏的血流，阻塞造成门静脉的血压升高（门静脉高压）。门静脉高压导致与门静脉连接的血管压力升高，包括胃、食管、脾脏和直肠的静脉。</p>
+<p>随着瘢痕的进展，肝脏会萎缩并变得更僵硬。</p>
+<p>您知道吗……</p>
+<ul>
+<li>肝硬化可导致皮肤和眼睛黄染（称为黄疸）。</li>
+</ul>
+<p>肝硬化</p>
+<p>3D 模型</p>
+<h5 id="h18-h153">肝硬化的病因</h5>
+<p>肝硬化最常见的病因为：</p>
+<ul>
+<li>
+<p>长期过量饮酒</p>
+</li>
+<li>
+<p>慢性病毒性丙型肝炎和乙型肝炎（持续至少 6 个月的病毒性肝炎）</p>
+</li>
+<li>
+<p>非酒精性因素所导致的脂肪肝：代谢功能障碍相关性脂肪性肝炎 (MASH)，以前称为非酒精性脂肪性肝炎 (NASH)</p>
+</li>
+</ul>
+<p>代谢功能障碍相关性脂肪性肝炎 (MASH) 通常发生在有超重、糖尿病或糖尿病前期和/或高胆固醇的人群中。</p>
+<p>任何引发肝纤维化的疾病、药物或毒素（参见表）都可造成肝硬化。一些特定病因包括某些遗传性代谢紊乱，如铁超负荷（血色病）、铜超负荷（肝豆状核变性）和 α-1
+抗胰蛋白酶缺乏症，以及自身免疫性疾病，例如自身免疫性肝炎、原发性胆汁性胆管炎 (PBC) 和原发性硬化性胆管炎 (PSC)。</p>
+<h5 id="h18-h154">肝硬化的症状</h5>
+<p>许多肝硬化患者没有症状，多年来似乎看上去都是健康的。</p>
+<p>其他患者则会出现疲倦、周身不适、食欲不振和体重下降：</p>
+<ul>
+<li>
+<p>指尖可能增大（称为杵状指）。</p>
+</li>
+<li>
+<p>可出现黄疸，导致皮肤和眼白发黄，尿色变深似可乐。</p>
+</li>
+<li>
+<p>当脂肪和脂溶性维生素吸收不良时，患者会有色浅、柔软、量多、油性且异常恶臭的粪便（称为脂肪泻）。</p>
+</li>
+</ul>
+<p>黄疸</p>
+<p>这张照片显示眼睛和皮肤发黄（黄疸）。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>许多患者会由于食欲减退、脂肪和维生素吸收不良而营养不良。一些人会出现一连串小点状或大斑块状的红紫色皮疹，表明皮下小血管出血。</p>
+<p>如果肝功能长时间受损，患者可能会全身瘙痒。</p>
+<p>长期过量饮酒或慢性肝脏疾病引发的肝硬化还伴有以下症状：</p>
+<ul>
+<li>
+<p>肌肉萎缩（萎缩）。</p>
+</li>
+<li>
+<p>手掌发红（称为肝掌）。</p>
+</li>
+<li>
+<p>指甲可能会变白（特里氏指甲）。</p>
+</li>
+<li>
+<p>手肌腱萎缩，导致手指蜷曲（称为掌腱膜挛缩）。</p>
+</li>
+<li>
+<p>皮肤上可见小蜘蛛状的血管（蜘蛛痣）。</p>
+</li>
+<li>
+<p>双颊唾液腺增大。</p>
+</li>
+<li>
+<p>脑和脊髓以外的神经（外周神经）功能失调（称为外周神经病变）。</p>
+</li>
+<li>
+<p>由于受损的肝脏无法正常分解雌激素（女性激素），导致男性可能出现乳房增大（男性乳房发育）和睾丸缩小（睾丸萎缩）。腋毛减少。</p>
+</li>
+</ul>
+<p>肝硬化的一些可能症状</p>
+<p>肝硬化掌红斑</p>
+<p>这张照片显示了一位肝硬化患者的手掌和指尖呈红色。</p>
+<p>这张照片显示了一位肝硬化患者的手掌和指尖呈红色。</p>
+<p>© Springer Science+Business Media</p>
+<p>Terry 甲</p>
+<p>甲几乎全白，甲外缘常有一条棕色至粉红色窄带，称为 Terry 甲。它们是慢性肝衰竭或肾衰竭的体征。</p>
+<p>甲几乎全白，甲外缘常有一条棕色至粉红色窄带，称为 Terry 甲。它们是慢性肝衰竭或肾衰竭的体征。</p>
+<p>© Springer Science+Business Media</p>
+<p>小指掌腱膜挛缩</p>
+<p>这张照片显示小指因手掌内肌腱周围的纤维组织带（称为筋膜）收紧而卷曲（挛缩）。</p>
+<p>这张照片显示小指因手掌内肌腱周围的纤维组织带（称为筋膜）收紧而卷曲（挛缩）。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>男性乳房发育症</p>
+<p>这张照片显示成年男性乳房组织增大。</p>
+<p>这张照片显示成年男性乳房组织增大。</p>
+<p>Biophoto Associates/科学图片库</p>
+<p>肝硬化掌红斑</p>
+<p>这张照片显示了一位肝硬化患者的手掌和指尖呈红色。</p>
+<p>这张照片显示了一位肝硬化患者的手掌和指尖呈红色。</p>
+<p>© Springer Science+Business Media</p>
+<p>Terry 甲</p>
+<p>甲几乎全白，甲外缘常有一条棕色至粉红色窄带，称为 Terry 甲。它们是慢性肝衰竭或肾衰竭的体征。</p>
+<p>甲几乎全白，甲外缘常有一条棕色至粉红色窄带，称为 Terry 甲。它们是慢性肝衰竭或肾衰竭的体征。</p>
+<p>© Springer Science+Business Media</p>
+<p>小指掌腱膜挛缩</p>
+<p>这张照片显示小指因手掌内肌腱周围的纤维组织带（称为筋膜）收紧而卷曲（挛缩）。</p>
+<p>这张照片显示小指因手掌内肌腱周围的纤维组织带（称为筋膜）收紧而卷曲（挛缩）。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>男性乳房发育症</p>
+<p>这张照片显示成年男性乳房组织增大。</p>
+<p>这张照片显示成年男性乳房组织增大。</p>
+<p>Biophoto Associates/科学图片库</p>
+<h6 id="h18-h155">肝硬化的并发症</h6>
+<p>晚期肝硬化可以导致更多的问题。</p>
+<h6 id="h18-h156">门静脉高压</h6>
+<p>门静脉高压（门静脉的高血压）是一种严重的并发症。当它引发与之相连的静脉血液淤积时，这些静脉会扩大、迂曲（称为静脉曲张）。静脉曲张可发生于食管底部（食管静脉曲张）、胃部（胃静脉曲张）或直肠（直肠静脉曲张）。曲张的静脉脆弱且易出血。食管或胃静脉曲张出血的患者可能会大量呕血（参见胃肠出血）。长期持续且缓慢的出血可造成贫血；迅速且更严重的出血则可能导致休克，甚至死亡。</p>
+<h6 id="h18-h157">腹水</h6>
+<p>门静脉高压加上肝功能受损，就可能导致腹腔内积液（腹水）。腹水会导致腹部膨胀和紧压感。另外，腹水还可能遭到感染（称为自发性细菌性腹膜炎）。</p>
+<h6 id="h18-h158">肾衰竭</h6>
+<p>肝功能衰竭最终可导致肾功能衰竭，这种病症称为肝肾综合征。如发生肝肾综合征，体内产生和排出的尿液量会减少，导致毒性物质在血液中累积。最终，肝肾综合征患者会呼吸困难。这种肾脏问题可能变得严重到需要透析治疗。</p>
+<h6 id="h18-h159">肺动脉高压</h6>
+<p>门静脉高血压可导致肺动脉血压升高（称为肺动脉高压或门脉性肺动脉高压）。该问题可引起类似心力衰竭的症状，例如呼吸困难（尤其是在平躺时）和疲劳。</p>
+<h6 id="h18-h160">脑功能恶化</h6>
+<p>肝功能衰竭还会导致脑功能退化（称为肝性脑病），这是由于受损肝脏无法再清除血液中的有毒物质。这些有毒物质随血液进入并影响大脑。</p>
+<h6 id="h18-h161">不规则出血</h6>
+<p>肝硬化可引发其他问题，影响血液凝结方式（导致凝血障碍）。有些问题会让患者更易出血，例如脾肿大。肿大的脾脏可能会捕获血细胞和血小板。造成血液中的血小板（这有助于血液凝块）数量减少。此外，受损肝脏产生促进血液凝块的蛋白质（凝血因子）的能力会减弱。</p>
+<p>然而，有些肝脏问题又会使血液更易凝结。例如，受损肝脏产生防止血液过多凝结的物质的能力会减弱。因此，可能会形成血栓，尤其是进入肝脏的血管（门静脉或脾静脉）中。</p>
+<h6 id="h18-h162">感染风险升高</h6>
+<p>由于肿大的脾脏会捕获白血细胞，后者数目可能减少（称为白细胞减少症）。当白细胞数量较低且肝脏合成抗感染蛋白质减少时，感染风险增加。</p>
+<h6 id="h18-h163">脂肪和维生素吸收差</h6>
+<p>随着时间推移，脂肪（特别是脂溶性维生素）的吸收不良可导致一系列问题。例如，维生素 D 吸收不良可引发骨质疏松症。维生素
+K（帮助血液凝结）吸收不良会使患者更易出血。</p>
+<h6 id="h18-h164">肝癌</h6>
+<p>肝硬化患者可发生肝癌（肝细胞癌或肝瘤）。一旦出现肝硬化，需要进行肝癌监测，也称为监测（定期评估），因为早期发现肝癌有可能进行治愈性治疗。</p>
+<p>肝硬化并发症引起的症状</p>
+<p>肝硬化并发症引起的症状</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>肝硬化并发症引起的症状症状</th>
+<th>可能的原因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>腹部肿胀</td>
+<td>腹水（腹腔内积液）</td>
+</tr>
+<tr>
+<td>腹部不适，常伴有发热</td>
+<td>自发性细菌性腹膜炎（腹腔内积聚的液体感染）</td>
+</tr>
+<tr>
+<td>小腿肚疼痛或肿胀</td>
+<td>深静脉血栓形成（腿部静脉中形成血栓）</td>
+</tr>
+<tr>
+<td>意识障碍及嗜睡</td>
+<td>肝性脑病（正常情况下本可由肝清除的毒性物质不断堆积，进而导致大脑功能退化）</td>
+</tr>
+<tr>
+<td>呼吸困难</td>
+<td>肝肺综合征（肺部血管受损）门脉性肺动脉高压（因负责将血液从小肠运输到肝脏的门静脉血压升高所导致的肺动脉血压高）肺栓塞（肺动脉堵塞，通常为从腿部等另一个部位游走而来的血栓所致）腹水（腹腔内积液导致横膈功能受限，引起更严重的呼吸困难）肝性胸水（肺外胸腔内积液妨碍肺部和胸部的充分扩张）</td>
+</tr>
+<tr>
+<td>疲乏和皮肤苍白</td>
+<td>肝癌（也可引起体重减轻）贫血可由以下任何原因引起：</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>出血</li>
+<li>脾脏肿大</li>
+<li>营养不良，缺乏叶酸、铁或维生素B12</li>
+<li>长期过量饮酒，这会阻碍血细胞的生成</li>
+</ul>
+<p>排尿减少，呼吸困难| 肝肾综合征（肝功能衰竭导致的肾衰竭）
+骨折，常因小创伤（如轻微跌倒）导致 | 骨质疏松症，部分由维生素 D 缺乏引起；跌倒，部分由肌肉组织损失（肌肉减少症）引起
+感染的症状| 白细胞减少症（白细胞数量减少）
+黄疸（皮肤和眼白黄染）| 处理胆红素（衰老或受损红细胞被分解时形成的废物）的能力受损
+容易出现瘀伤或易出血一连串小点状或大斑块状的红紫色皮疹，表明皮下出血| 脾脏肿大，进而会捕获血小板（有助血凝块）
+长期过量饮酒，这会阻碍血小板的产生维生素K缺乏症受损肝脏产生的凝血因子减少（帮助血液凝块的蛋白质）
+发痒（瘙痒）和皮肤或眼睑沉积黄色胆固醇沉积物（睑黄瘤）| 处理胆汁的功能受损
+直肠出血 | 直肠静脉曲张
+脾肿大| 门静脉高压（将血液运输到肝脏的静脉血压升高）
+有时会有色浅、柔软、量多、油性且异常恶臭的粪便（脂肪泻）| 脂肪吸收受损
+呕血| 门静脉高压导致的食管底部或胃部静脉曲张出血（分别称为食管静脉曲张和胃底静脉曲张）</p>
+<h5 id="h18-h165">肝硬化的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>血液测试，包括肝脏检测</p>
+</li>
+<li>
+<p>影像学检查（例如超声检查）</p>
+</li>
+<li>
+<p>有时进行肝活检</p>
+</li>
+</ul>
+<p>医生通常根据患者的症状、体检结果，以及肝硬化风险因素病史（如长期过量饮酒）怀疑肝硬化。通常在体检中，医生会察觉到肝硬化的典型症状，如脾肿大、腹部肿胀（表明腹水）、黄疸或皮疹（表明皮下出血）。然后医生通常会进行检查，以查找可引起相似症状的其他疾病。</p>
+<h6 id="h18-h166">实验室检查</h6>
+<p>将通过血液检查来评估肝功能。检查结果通常是正常的，因为这些检查的灵敏性较低，且肝脏即使受损，也能在很长一段时间内维持正常功能。肝脏甚至能在功能减少80%的情况下执行必要功能。全血细胞计数
+(CBC) 可用来检查是否存在贫血、低血小板计数及其他血液异常。其他血液检查可用来检测肝炎或者其他可能病因。</p>
+<h6 id="h18-h167">肝脏影像学检查</h6>
+<p>影像学检查可确定晚期肝硬化，但通常无法发现早期肝硬化。</p>
+<ul>
+<li>
+<p>超声检查、计算机断层扫描 (CT) 或磁共振成像 (MRI) 可显示肝脏是否萎缩或存在形态异常，这些都是肝硬化的指征。这些检查可以检测门静脉高压和腹水。</p>
+</li>
+<li>
+<p>专门的影像学检查（瞬时弹性成像、磁共振弹性成像和声辐射力脉冲成像）有助于识别早期肝硬化。</p>
+</li>
+</ul>
+<h6 id="h18-h168">肝活检</h6>
+<p>如果依然不能确诊，可通过肝活检（取一小块肝组织样本在显微镜下检查）来确诊。活检和血液检查（有时进行）也可帮助医生确定肝硬化的原因。</p>
+<h6 id="h18-h169">监测并发症</h6>
+<p>如果确诊肝硬化，应每 6
+个月进行一次超声检查，联合或不联合可能提示肝脏肿瘤的血液检查（甲胎蛋白），以检查肝癌。一旦超声检出提示癌症的异常征象，医生会在静脉注射造影剂后进行磁共振成像
+(MRI) 或 CT 检查。</p>
+<p>当确认肝硬化时，可能需要进行上消化道内镜检查（插入一根柔性可视镜）以检查静脉曲张，特别是当血液和影像学检查中出现门静脉高压迹象并且患者不适合接受药物治疗以降低门静脉高压时。内镜检查每
+2 至 3 年复查一次。如果检出静脉曲张，复查频率应更高。</p>
+<p>常规进行评估肝功能的血液检查。</p>
+<h5 id="h18-h170">肝硬化的治疗</h5>
+<p>治疗包括：</p>
+<ul>
+<li>
+<p>纠正或治疗病因，如长期过量饮酒、使用某药物、暴露于毒素、血色病或慢性肝炎</p>
+</li>
+<li>
+<p>治疗出现的并发症</p>
+</li>
+<li>
+<p>有时候会进行肝移植</p>
+</li>
+</ul>
+<p>阻止肝硬化的最好方法是在最初阶段纠正或治疗其致因，这样通常可避免进一步的损害，有时甚至会使病情好转。</p>
+<h6 id="h18-h171">治疗原因</h6>
+<p>未曾接种过甲肝和乙肝疫苗的患者，应接种上述疫苗。接种这些疫苗是为了保护肝脏免受这些病毒引起的进一步损害，这些损害可能会进展为肝硬化。</p>
+<p>为防止肝硬化进展，患者应该完全戒酒，即使酒精不是造成他们肝脏问题的主要原因（参见酒精/治疗）。一旦存在肝硬化，即使少量饮酒也可能会对肝脏造成严重损害。对于戒酒中出现的戒断症状，将加以治疗。</p>
+<p>患者应告诉医生他们目前正在使用的所有药物，包含非处方药、草药产品及膳食补充剂，因为受损的肝脏可能无法处理（代谢）这些药物。患者如果需要使用经肝代谢的药物，给予的剂量一定要小，避免加重肝损害。此外，患者正在使用的某些药物也可能损害肝脏，从而诱发肝硬化。如有可能，应停用此类药物，并在必要时改用其他药物。</p>
+<p>对于血色病，放血疗法（从体内抽取血液）是最佳治疗方法，但部分患者可能需要药物来清除体内过量的铁。对于肝豆状核变性，使用药物清除体内的铜。</p>
+<p>对于称为代谢功能障碍相关性脂肪性肝炎 (MASH) 的脂肪肝病，减肥是最佳治疗方法，并应严格控制糖尿病和高胆固醇。Resmetirom
+和司美格魯肽尚未获批用于肝硬化患者。</p>
+<p>对于慢性病毒性肝炎，使用抗病毒药物治疗，自身免疫性肝病则采用类固醇（有时也称为糖皮质激素或皮质类固醇）或其他影响免疫系统的药物治疗。</p>
+<p>通常，晚期肝硬化患者需要进行肝移植，但有时会在肝硬化之前就通过移植治疗某些原因引起的肝病。</p>
+<h6 id="h18-h172">治疗并发症</h6>
+<p>并发症的治疗包括：</p>
+<ul>
+<li>
+<p><strong>腹腔内积液（晚期肝硬化时）：</strong> 饮食中限制钠的摄入，因为过量的钠可引发积液。药物可通过增加尿量来帮助排出过多的液体。</p>
+</li>
+<li>
+<p><strong>维生素缺乏症：</strong> 补充维生素</p>
+</li>
+<li>
+<p>针对<strong>肝性脑病：</strong> 使用有助于结合肠道内（粪便中）毒素的药物、及减少胃肠道内产生这些毒素的细菌数量的抗生素</p>
+</li>
+<li>
+<p>针对<strong>消化道静脉曲张出血：</strong> 使用 β-受体阻滞剂，以降低肝内血管血压和/或用橡皮圈束扎出血的血管（称为内镜下套扎或结扎）。放置橡皮圈时，医生会使用一根观察导管（内镜下）经口腔插入。</p>
+</li>
+</ul>
+<p>在出血性静脉曲张患者中，如果 β-受体阻滞剂或套扎术无法使用或无效，医生可能会采用以下方法之一：</p>
+<ul>
+<li>
+<p><strong>内镜下氰基丙烯酸酯注射：</strong> 医生将内镜下经口腔插入消化道，然后在内镜下，将氰基丙烯酸酯（一种胶状物质）注入出血的静脉。氰基丙烯酸酯可封闭血管以止血。</p>
+</li>
+<li>
+<p><strong>气囊闭塞逆行经静脉闭塞术：</strong> 局部麻醉后，医生会选取大静脉上方的皮肤处（通常为颈部或腹股沟）做一个小切口。接着，将末端带有一个气囊的柔性细导管插入静脉，到达出血部位，充盈气囊以阻断血流。然后将一种可令瘢痕组织形成的物质注入静脉内或周围部位，以阻断静脉并止血。</p>
+</li>
+<li>
+<p><strong>经颈静脉肝内门体分流术 (TIPS)：</strong> 医生将一根导管插入颈部静脉，并在X光引导下将导管插入肝内静脉。该导管用于创建一个通路（分流），该通路可将门静脉（或它的一个分支）直接与肝静脉中的一支相连，肝静脉负责将血液从肝脏运输至体内最大的静脉，以使血液流回心脏。因此，通常流经肝脏的大部分血液会改道绕开肝脏。由于肝静脉压力下降，此操作可降低门静脉的血压。通过降低此血压，TIPS 有助于减少消化道内静脉出血和腹水。</p>
+</li>
+</ul>
+<h6 id="h18-h173">肝移植</h6>
+<p>对于某些患者，肝移植可能是最好的治疗方法。如果移植成功，移植的肝脏通常可正常工作，肝硬化和肝功能衰竭症状也会消退。肝移植可挽救晚期肝硬化或肝癌患者的生命。肝移植通常视患者若不进行肝移植的死亡几率而定。</p>
+<h5 id="h18-h174">肝硬化的预后</h5>
+<p>肝硬化有时是可逆的，但如果不治疗肝硬化的病因，病情可能会进展。进展的速度通常很难预测。肝硬化患者的预后取决于病因、严重程度、是否伴有其他症状和疾病，以及治疗效果。然而，肝脏损伤几乎是永久性的，肝脏不太可能再恢复正常。</p>
+<p>停止饮酒可让肝脏不再形成更多瘢痕。患者如若继续饮酒，即便少量酒精也会让肝硬化继续进展，从而引发严重的并发症。</p>
+<p>一旦发生呕血、腹水或脑功能退化等严重并发症，预后不良。</p>
+<h4 id="h18-h175">原发性胆汁性胆管炎 (PBC)</h4>
+<h5 id="h18-h176">（原发性胆汁性肝硬化）</h5>
+<p>原发性胆汁性胆管炎 (PBC) 是肝内胆管的炎症伴有不断进展的瘢痕形成。最终造成胆管阻塞和肝脏瘢痕化，并形成肝硬化和肝功能衰竭。</p>
+<ul>
+<li>
+<p>原发性胆汁性胆管炎 (PBC) 可能起因于自身免疫反应。</p>
+</li>
+<li>
+<p>这种疾病通常会导致瘙痒、乏力、口干、干眼和黄疸，但一些患者并无任何症状。</p>
+</li>
+<li>
+<p>通过血液检查测定特定抗体，通常可明确诊断。</p>
+</li>
+<li>
+<p>治疗措施包括减轻症状、减缓肝脏损害、治疗并发症，有时还需要进行肝移植。</p>
+</li>
+</ul>
+<p>（也请参见肝硬化。）</p>
+<p>原发性胆汁性胆管炎 (PBC) 最常见于 40—70 岁女性，但任何年龄的男性和女性都可能患病。它有家族聚集性。</p>
+<p>胆汁是由肝脏所产生的一种黄绿色、黏稠的可帮助消化的液体。胆汁还可以帮助清除体内特定废物（主要是胆红素和多余的胆固醇）和药物副产物。胆道是把胆汁从肝脏运送到胆囊，然后再将胆汁运输到小肠的小管道。原发性胆汁性胆管炎仅影响肝内小胆管及这些胆管附近的肝细胞。（另一种炎症性胆管疾病是原发性硬化性胆管炎，则会影响所有肝内外的胆管。）</p>
+<p>原发性胆汁性胆管炎是起源于胆管的炎症。炎症会阻碍胆汁从肝脏流出。滞留在肝细胞中的胆汁会引起炎症。如果炎症损害轻微，肝脏会通过生成新的肝细胞并将其连接到肝细胞死亡后留下的结缔组织网（内部结构）上进行自我修复。然而，随着炎症的蔓延，瘢痕组织（纤维化）的网格状结构会扩展至整个肝脏。瘢痕组织不执行任何功能，还会破坏肝脏内部结构。当出现广泛的瘢痕和破坏时，就会进展为肝硬化。</p>
+<h5 id="h18-h177">原发性胆汁性胆管炎的病因</h5>
+<p>病因尚不清楚，但很可能与自身免疫反应有关（患者的免疫系统攻击自身组织）。原发性胆汁性胆管炎好发于患类风湿性关节炎、硬皮病、干燥综合征或自身免疫性甲状腺炎等其他自身免疫性疾病的人群。</p>
+<p>自身免疫性疾病也被认为是可能的病因，因为 90% 至 95%
+的原发性胆汁性胆管炎（PBC）患者血液中存在某些异常抗体。这些抗体会攻击线粒体（细胞内产生能量的微小结构），然而，这些抗体并不参与胆管本身的破坏。其他免疫细胞会攻击胆管。触发这种攻击的原因尚不清楚，但可能是暴露于某种病毒或有毒物质所致。</p>
+<h5 id="h18-h178">原发性胆汁性胆管炎的症状</h5>
+<p>通常，原发性胆汁性胆管炎起病非常缓慢。约半数的患者最初并无症状，</p>
+<p>最初症状通常包括：</p>
+<ul>
+<li>
+<p>瘙痒</p>
+</li>
+<li>
+<p>疲劳</p>
+</li>
+<li>
+<p>口眼干燥</p>
+</li>
+<li>
+<p>难以集中精力</p>
+</li>
+<li>
+<p>脑雾</p>
+</li>
+</ul>
+<p>最终，大多数人会出现瘙痒和疲劳。直至数月或数年之后才可能发生其他问题：</p>
+<ul>
+<li>
+<p>患者可能皮肤变暗或神经受损（称为神经病变）。</p>
+</li>
+<li>
+<p>患者会感觉上腹部不适。</p>
+</li>
+<li>
+<p>由脂肪积聚形成的黄色小隆块，有时会出现在皮肤上（黄瘤）或眼睑上（黄斑瘤）。</p>
+</li>
+<li>
+<p>可能会出现黄疸（皮肤和眼白黄染）。</p>
+</li>
+<li>
+<p>腹腔内积聚液体（称为腹水）或身体其他部位积聚液体，如踝关节和脚（称为水肿）。</p>
+</li>
+</ul>
+<p>最终可能出现肝硬化的任何症状及并发症。脂肪，包括脂溶性维生素（A、D、E 和 K）往往吸收不良。维生素 D 吸收不良可导致骨质疏松症；维生素 K
+吸收不良则会使患者易出现瘀伤和出血。当身体无法吸收脂肪时，会出现色浅、柔软、量多、油性且异常恶臭的粪便（称为脂肪泻）。</p>
+<p>肝、脾可能肿大。但随着瘢痕的进展，肝脏会萎缩。</p>
+<h5 id="h18-h179">原发性胆汁性胆管炎的诊断</h5>
+<ul>
+<li>
+<p>体格检查</p>
+</li>
+<li>
+<p>肝脏检测异常</p>
+</li>
+<li>
+<p>抗线粒体抗体</p>
+</li>
+<li>
+<p>影像学检查</p>
+</li>
+<li>
+<p>有时进行活检</p>
+</li>
+</ul>
+<p>中年妇女如出现典型症状，如疲乏、皮肤瘙痒等，医生就应该怀疑此病。但是，许多患者在这些症状出现之前，很早就可以察觉此病的存在，因为评估肝脏的常规血液检查结果已经出现异常。</p>
+<p>体格检查时，医生可能会触及肿大、质地较硬的肝脏或脾脏增大。</p>
+<p>医生若怀疑为原发性胆汁性胆管炎，可通过肝脏检测、影像学检查、及血液检查来检测抗线粒体抗体。</p>
+<p>并进行<strong>影像学检查</strong> 以核实肝外胆管有无异常或堵塞。这些检查包括对胆管系统进行磁共振成像 (MRI)（称为磁共振胰胆管造影术，即
+MRCP）和通常进行的超声检查。如果这些检查的结果不明确，可行内镜逆行胰胆管造影术
+(ERCP)。在此操作中，会通过一根内视镜（内窥镜）经口插入胆管，将一种在 X 线下可见的物质（造影剂）注入胆管，然后进行 X
+线成像。排除了肝外梗阻，表明是肝脏本身的问题，故可支持原发性胆汁性胆管炎的诊断。</p>
+<p><strong>肝活检</strong> （取出组织样本在显微镜下检查）用于确诊，尤其是在无线粒体抗体的情况下。并确定疾病的发展阶段。</p>
+<h5 id="h18-h180">原发性胆汁性胆管炎的治疗</h5>
+<p>目前尚无治疗方法。治疗包括：</p>
+<ul>
+<li>
+<p>给予熊去氧胆酸，以减慢肝损伤的进程</p>
+</li>
+<li>
+<p>给予药物以缓解症状（主要是瘙痒）</p>
+</li>
+<li>
+<p>停止饮酒（以及可能损害肝脏的其他物质或药物）可以预防进一步的肝损伤</p>
+</li>
+<li>
+<p>治疗并发症</p>
+</li>
+<li>
+<p>最终实施肝移植</p>
+</li>
+</ul>
+<p>完全禁酒，停用对肝有损害的药物。</p>
+<p>考来烯胺（如利福平、纳曲酮（阿片类药物）、舍曲林或熊去氧胆酸结合紫外线）可缓解瘙痒。人工泪液、毛果芸香碱、西维美林或其他药物可能有助于缓解眼干。唾液替代品、毛果芸香碱或西维美林可能有助于缓解口干。</p>
+<p>使用熊去氧胆酸（尤其在疾病进展前使用），以降低肝损伤，延长寿命，并延迟肝移植的需要。对于对熊去氧胆酸无反应的患者，医生可能会给予过氧化物酶体增殖剂活化受体
+(PPAR) 激动剂，如 seladelpar 或 elafibranor
+。这些药物可以与熊去氧胆酸联合使用，也可以单独使用（适用于无法耐受熊去氧胆酸的患者）。对于熊去氧胆酸疗效不佳且无法获得 seladelpar 或
+elafibranor 的患者，可将贝特类药物（例如苯扎贝特或非诺贝特，也是 PPAR 激动剂）与熊去氧胆酸联合使用。</p>
+<p>补充钙剂和维生素 D 是必要的，它们可以预防骨质疏松症或者减缓其进展。负重锻炼，双膦酸盐类药物或雷洛昔芬，也可以帮助预防和延缓骨质疏松症。使用维生素
+A、D、E 和 K 补充剂可以纠正维生素缺乏。维生素 A、D 和 E 可口服，维生素 K 则通过口服或注射给予。</p>
+<p>对于晚期患者，肝移植是最好的治疗方法。可延长患者寿命。移植术后，一些原发性胆汁性胆管炎患者会复发，但很少会出现严重病例。</p>
+<h5 id="h18-h181">原发性胆汁性胆管炎的预后</h5>
+<p>原发性胆汁性胆管炎通常进展缓慢，但不同病例的病程发展有显著差别。症状可能在 2 至 4 年或长达 10 至 15
+年内不出现。一旦症状出现，平均预计存活时间大约为10年。某些特征可表明这种疾病将迅速进展：</p>
+<ul>
+<li>
+<p>迅速恶化的症状</p>
+</li>
+<li>
+<p>老年人</p>
+</li>
+<li>
+<p>积液和其他肝硬化症状</p>
+</li>
+<li>
+<p>存在自身免疫性疾病，如类风湿性关节炎</p>
+</li>
+<li>
+<p>特定的肝脏检测结果异常</p>
+</li>
+</ul>
+<p>当瘙痒消失、黄瘤（皮肤上的黄色小肿块）缩小、出现黄疸且血胆固醇下降时，预后不良。</p>
+<h5 id="h18-h182">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国肝脏基金会</p>
+</li>
+<li>
+<p>Organdonor.gov</p>
+</li>
+<li>
+<p>器官获取和移植网络 (OPTN)：</p>
+</li>
+<li>
+<p>器官共享联合网络 (UNOS) 活体移植</p>
+</li>
+<li>
+<p>器官共享联合网络 (UNOS)</p>
+</li>
+</ol>
+<h4 id="h18-h183">肝移植</h4>
+<p>肝移植是指将健康的肝脏或部分肝脏通过手术移植到肝功能丧失的患者体内。</p>
+<p>肝移植是第二常见的器官移植手术（肾移植最为常见）。肝移植是肝功能不再正常患者的唯一选择。</p>
+<p>大多数接受肝移植的患者是由于肝硬化（肝组织被瘢痕组织取代）导致肝脏功能受损，肝硬化通常是由丙型肝炎病毒或乙型肝炎病毒感染引起的。肝移植的其他原因包括原发性硬化性胆管炎（胆管瘢痕形成，导致肝硬化）、自身免疫性肝病，以及儿童胆管部分或完全破坏（胆道闭锁）和代谢性疾病。</p>
+<p>肝脏因酒精使用障碍而受损的患者如果戒酒可以行肝移植。对于肝癌并非很晚期的病人也可以行肝移植。</p>
+<p>自身免疫性疾病在移植肝脏中容易复发，但患者的生存率仍然较高。接受肝移植时已患有丙型肝炎的患者，或接受丙型肝炎感染者肝脏的患者，几乎都能通过抗病毒治疗成功治愈。</p>
+<p>供者和受者均要接受移植前筛查。进行这种筛查是为了确保器官足够健康，可以进行移植，并且受者没有任何影响移植的疾病。</p>
+<p>许多人在等待合适的肝源期间死亡，但肝移植后，患者的存活率相对较高（移植后 1 年存活率超过 90%，10 年存活率超过 60%）。</p>
+<h5 id="h18-h184">供者</h5>
+<p>几乎所有捐赠的肝脏都来自于那些脑死亡且心脏仍在跳动的人。供体和受体的血型和心脏大小必须匹配。组织类型不总是必须完全匹配。</p>
+<p>由于一部分健康的肝脏即可满足生存需求，因此在一些情况下，活体捐赠部分肝脏是可行的。一些移植物来自脑死亡且心脏停止跳动的人。然而，来自这些供者的肝脏通常因为没有接受血液而受到损伤。</p>
+<h5 id="h18-h185">肝移植手术</h5>
+<p>仅在死者身上可以获取全肝，但是活体供者可以捐献部分肝脏。捐献的肝脏可以保存18个小时。</p>
+<p>受损的肝脏通过腹部切口切除，然后新的肝脏连接于受者的血管和胆管。通常，需要输血。</p>
+<p>一般，手术持续4.5小时或更长，住院期7至12天。</p>
+<p>在移植当天开始用抑制免疫系统的药物（免疫抑制剂），包括类固醇（有时也称为糖皮质激素或皮质类固醇）。这些药物有助于降低受者排斥移植肝脏的风险。与其它器官移植相比，肝移植需要最低剂量的免疫抑制剂。</p>
+<h5 id="h18-h186">肝移植并发症</h5>
+<p>移植可能导致各种并发症。</p>
+<h6 id="h18-h187">排异</h6>
+<p>即使组织配型密切相合，移植器官与输血不同，如果不采取预防排异的措施，通常会出现排异。排异源于受者免疫系统攻击移植的器官所致，移植的器官被免疫系统识别为异物。排异可以轻微、容易控制，也可以严重、即使治疗仍然恶化。</p>
+<p>肝移植的排异率略低于其他器官移植，例如肾脏和心脏移植。然而，肝移植后仍需服用免疫抑制剂。</p>
+<p>如果受者出现肝脏增大、恶心、疼痛、发热、黄疸或肝功能异常（血液检查发现），医生可能会行穿刺活检。活检结果可以帮助医生判断是否有肝脏排异以及是否免疫抑制剂治疗需要调整。</p>
+<p>排异可以使用类固醇（有时也称为糖皮质激素或皮质类固醇）治疗；如果类固醇无效，则可使用其他免疫抑制剂（例如抗胸腺细胞球蛋白）治疗。如果药物治疗无效，则可考虑移植其他肝脏（如有）。</p>
+<h6 id="h18-h188">肝炎</h6>
+<p>大多数患者因病毒性肝炎导致肝硬化而接受肝移植。帮助防止移植肝脏排斥的免疫抑制剂也使身体抵御感染的能力下降。因此，几乎所有肝移植受者乙型或丙型肝炎复发。但是，抗病毒药物可有效治疗肝移植受者中发生的肝炎。</p>
+<h6 id="h18-h189">其它并发症</h6>
+<p>肝移植的一些并发症可在2个月内发生。例如，肝脏可能发生故障，血块可能阻塞血管进出肝脏，或者胆汁可能从胆管泄漏。移植后不久发生的并发症通常会导致发热、低血压以及评估肝脏的检查结果异常。</p>
+<p>之后，最常见的并发症是胆管瘢痕和狭窄。这种并发症可导致黄疸、尿色深、浅色大便、全身瘙痒。有时可通过特殊手术疏通狭窄的胆管，但通常需要再次进行肝移植。</p>
+<h3 id="h18-h190">胆囊和胆管疾病</h3>
+<h4 id="h18-h191">胆囊和胆管疾病概述</h4>
+<p>胆汁是由肝脏所产生的一种黄绿色的黏稠液体。胆汁有助于胆固醇、脂肪和脂溶性维生素从肠道的吸收从而参与消化过程。胆汁还可以帮助清除体内特定废物（主要是胆红素和多余的胆固醇）和药物副产物。</p>
+<p>胆道包含小管道（胆管），能把胆汁从肝脏运送到胆囊，然后再将胆汁运输到小肠。胆囊是一个体积较小的、梨形的囊性器官，它位于肝的下方。它可以贮存胆汁。当需要胆汁时，特别是在人进食后，胆囊收缩挤压胆汁使其经胆管流入小肠。</p>
+<p>肝脏、胆管和胆囊</p>
+<p>下列原因可以导致胆管阻塞：</p>
+<ul>
+<li>
+<p>胆囊结石排出胆囊进入胆管</p>
+</li>
+<li>
+<p>胆囊手术中损伤胆管</p>
+</li>
+<li>
+<p>各种因素造成胆管变窄，如 HIV 相关感染或硬化性疾病（原发性或 IgG4 硬化性胆管炎）</p>
+</li>
+<li>
+<p>胰腺的病变可导致穿过胰腺的胆管狭窄</p>
+</li>
+<li>
+<p>肿瘤（胰腺癌、胆囊癌、肝癌或转移性肿瘤）引起的外部压迫。</p>
+</li>
+<li>
+<p>胆管肿瘤</p>
+</li>
+<li>
+<p>寄生虫感染</p>
+</li>
+</ul>
+<p>如果胆管梗阻，胆囊可能会发炎（胆囊炎）。</p>
+<p>患者也可能在没有胆结石的情况下出现胆道疼痛（非结石性胆道疼痛），有时在手术切除胆囊后会出现疼痛或其他症状（胆囊切除术后综合征）。</p>
+<h5 id="h18-h192">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>国际胃肠病基金会 (IFFGD)： 可帮助胃肠疾病患者管理自己健康的资源</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化系统和肾脏疾病研究所 (NIDDK)： 有关消化系统如何运作的综合信息，以及相关主题（例如研究和治疗方案）的链接</p>
+</li>
+</ol>
+<h4 id="h18-h193">非结石性胆道疼痛</h4>
+<p>有时，没有胆结石或胆结石小到无法被超声检测到的患者，也会有与胆结石所引发的疼痛类似的疼痛。这被称为“非结石性胆道疼痛”。</p>
+<p>胆囊是一个体积较小的、梨形的囊性器官，它位于肝的下方。它贮存胆汁，胆汁是由肝脏产生的可帮助消化的一种液体。当需要胆汁时，比如在人进食后，胆囊收缩挤压胆汁使其经胆管流入小肠。（另见胆囊和胆管疾病概述以及图）</p>
+<p>这种疾病是由于胆汁（由胆囊生产）未按正常情况通过管道就进入小肠。胆汁排流减缓或受阻的原因包括：</p>
+<ul>
+<li>
+<p>存在小到无法被超声检测到的胆结石。</p>
+</li>
+<li>
+<p>胆囊不明原因地无法正常排空。</p>
+</li>
+<li>
+<p>胆道或小肠过于敏感。</p>
+</li>
+<li>
+<p>胆总管与胰管和小肠之间的环形肌肉（奥狄氏括约肌）机能失常。</p>
+</li>
+<li>
+<p>胆囊结石可能阻塞胆道，然后在被检测出前通过胆道。</p>
+</li>
+</ul>
+<p>如果患者诉称胆道疼痛但超声显示并无结石，医生会考虑是否为非结石性胆道疼痛。</p>
+<p>确诊的最佳方法尚未不明确。通常情况下，会进行超声或超声内镜检查。有时也可进行实验室检查和内镜逆行胰胆管造影 (ERCP)
+检查。有时候，在给患者使用一种引起胆囊收缩的药物后，会进行一种放射性核素显像，即胆管闪烁显像。如果胆囊不完全收缩，可切除胆囊可消除症状。</p>
+<p>手术切除胆囊（胆囊切除术）有时用称为腹腔镜的一根可视导管来进行，但这可能会也可能不会缓解症状。该方法是经腹壁的小切口，插入腹腔镜和外科手术器械，然后使用该器械切除胆囊。</p>
+<p>对于因小到无法被超声检测到的胆结石引起的症状，胆囊切除术亦可消除症状。</p>
+<p>药物治疗没有经证实的益处。</p>
+<h5 id="h18-h194">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>国际胃肠病基金会 (IFFGD)： 可帮助胃肠疾病患者管理自己健康的资源。</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化系统和肾脏疾病研究所 (NIDDK)： 有关消化系统如何工作的综合信息，并链接到从研究到治疗方案的所有内容的相关主题。</p>
+</li>
+</ol>
+<h4 id="h18-h195">胆结石</h4>
+<h5 id="h18-h196">（胆石病）</h5>
+<p>小知识</p>
+<p>胆石症是胆囊内的固态物质（主要是胆固醇结晶）的沉积。</p>
+<ul>
+<li>
+<p>肝脏分泌过多的胆固醇，其与胆汁一同流入胆囊后，多余的胆固醇会形成固体颗粒并积聚。</p>
+</li>
+<li>
+<p>胆囊结石有时可引起上腹部疼痛，并持续数小时。</p>
+</li>
+<li>
+<p>超声在检测胆结石方面非常准确。</p>
+</li>
+<li>
+<p>如果胆囊结石引起反复的疼痛或者引发了其他的问题，那么应该切除胆囊。</p>
+</li>
+</ul>
+<p>胆囊是一个体积较小的、梨形的囊性器官，它位于肝的下方。它贮存胆汁，胆汁是由肝脏产生的可帮助消化的一种液体。当需要胆汁时，比如在人进食后，胆囊收缩挤压胆汁使其经胆管流入小肠。（另见胆囊和胆管疾病概述以及图）</p>
+<p>大部分胆囊和胆管的问题都源于胆囊结石。以下是胆囊结石形成的危险因素：</p>
+<ul>
+<li>
+<p>女性</p>
+</li>
+<li>
+<p>老年人</p>
+</li>
+<li>
+<p>肥胖（尤其是男性）</p>
+</li>
+<li>
+<p>缺乏运动</p>
+</li>
+<li>
+<p>糖尿病和糖尿病前期</p>
+</li>
+<li>
+<p>脂质异常，如胆固醇高</p>
+</li>
+<li>
+<p>动脉粥样硬化性心脏病</p>
+</li>
+<li>
+<p>胆囊结石家族史</p>
+</li>
+</ul>
+<p>据估计，美国 20 岁以上人群中有 14% 患有胆结石。</p>
+<p>胆囊内的胆石（也称为“胆石病”）有时会进入胆管内，或者胆管内会形成结石。（称为“胆总管结石病”）。这些石头有时可导致胆管的阻塞。</p>
+<p>大部分胆囊结石不引起症状。但是如果症状或者其他问题出现，必须要进行治疗。</p>
+<p>什么是胆结石？</p>
+<p>胆囊结石通常主要由胆汁中结晶化的胆固醇构成。它们形成于胆囊中，但可能离开胆囊停留在胆管、胆总管或乏特氏壶腹内。</p>
+<p>在西方国家，大多数胆石的主要成分是胆固醇，它是一种脂质，可溶于胆汁，但不溶于水。当肝脏分泌了过多的胆固醇时，在胆汁中它处于过饱和状态，多余的胆固醇就析出成为固体颗粒（胆固醇结晶）。这些微小晶体在胆囊中积聚成块，并形成胆囊结石。</p>
+<p>其他类型胆囊结石的形成方式相同，但固体颗粒为钙化合物或胆红素（胆汁中的主要色素）。有些胆石由胆红素构成，称为胆色素胆石，它在胆囊中是黑色的，在胆管中可呈棕色。酒精性肝病和/或肝硬化、老年或者溶血性贫血（当人体过早破坏红细胞时出现）患者更易发生黑色色素结石。当胆囊或胆管发炎或感染或胆管狭窄时，可形成棕色色素结石。</p>
+<p>这些石头可位于胆囊中或者进入胆管。石头可导致胆囊管、胆总管或者十二指肠乳头部位（胆总管和胰管汇合处）梗阻。大多数进入胆管的胆固醇结石都是来自于胆囊。</p>
+<p>任何胆管的狭窄都可以诱发梗阻或者使胆汁的流速减缓，胆汁流速减缓或受阻可导致细菌感染。</p>
+<p>有时胆固醇的微小颗粒、钙盐、胆红素和其他物质相聚集，但不形成石头，我们称之为“胆泥”。当胆汁在胆囊中停留时间过长时，可形成胆泥，如在孕期出现的胆泥；若胆泥自行分解，通常可消失，如当妊娠结束时。但胆泥可发展为胆囊结石或进入并阻塞胆道。</p>
+<p>您知道吗……</p>
+<ul>
+<li>高脂食物与其他食物相比，并不会更多的引发由于胆囊结石所致的疼痛。</li>
+</ul>
+<h5 id="h18-h197">胆结石的症状</h5>
+<p>大约 80% 胆石症患者可多年不出现任何症状，特别是当结石一直位于胆囊内时。</p>
+<p>胆囊结石可引发疼痛。疼痛通常发生在结石由胆囊进入胆囊管，胆总管或者十二指肠壶腹，并且导致胆管阻塞时。然后胆囊出现肿大，引起的疼痛成为胆绞痛。疼痛可出现在上腹部，常常位于右侧肋缘下，有时很难精确定位，尤其是糖尿病患者或者老年人中。疼痛的程度会在
+15 分钟到 1 小时内逐渐加重，然后保持稳定，通常持续不到 6 小时，但偶尔会持续长达 12
+小时。这种疼痛通常非常剧烈，直到送患者去急诊科去寻求缓解。一旦疼痛开始消退，通常会在 30 至 90 分钟内，转变为钝痛。患者一般会有恶心、呕吐的症状。</p>
+<p>吃的过饱可能诱发胆绞痛，不管是否为高脂肪食物。胆囊结石不会产生打嗝或腹胀。</p>
+<p>尽管大多数胆绞痛可以自行解决，但是仍有 20%~40% 的患者每年会出现疼痛的复发，或者出现其他的并发症。在没有发病时，患者通常感觉良好。</p>
+<p>如果梗阻持续存在，胆囊会出现炎症（称为急性胆囊炎）。当胆囊出现炎症，细菌会繁殖，感染也会加重。这种炎症通常会引起发热。</p>
+<p>胆总管或者乏特氏壶腹的梗阻相比胆囊管的阻塞更加严重。胆管梗阻可使胆管拓宽（扩张），也会引起发热、寒战和黄疸（皮肤和眼白黄染）。这些症状的合并出现也暗示了一种严重感染的发生，称为急性胆管炎。细菌可在血流中播散，从而导致机体其他部位的严重感染（脓毒症）。它也会导致肝脏形成脓包（脓肿）。</p>
+<p>结石导致乏特氏壶腹梗阻，同样也可引起胰管的阻塞，导致胰腺的炎症（胰腺炎）和疼痛。</p>
+<p>胆囊结石诱发的胆囊炎症可侵蚀胆囊壁，有时会导致穿孔。穿孔会使胆囊的内容物漏出到整个腹腔，引发严重的炎症（腹膜炎）。巨大的胆囊结石进入小肠后可导致肠梗阻，称为“胆石性肠梗阻”。虽然罕见，但这种并发症更容易出现在老年人中。</p>
+<p>您知道吗……</p>
+<ul>
+<li>胆囊结石不会引起嗳气和腹胀。</li>
+<li>大约80%的胆石症患者不引起症状或者其他的问题。</li>
+</ul>
+<h5 id="h18-h198">胆结石的诊断</h5>
+<ul>
+<li>
+<p>超声检查</p>
+</li>
+<li>
+<p>磁共振成像 (MRI) 和计算机断层扫描 (CT)，用于检查胆囊结石</p>
+</li>
+<li>
+<p>磁共振胰胆管成像 (MRCP)，或者若 MRCP 结果不清晰，可采用超声内镜检查 (EUS) 和/或内镜逆行胰胆管造影 (ERCP)，以检查胆管内结石</p>
+</li>
+</ul>
+<p>Medical Advice: Abdominal Pain</p>
+<p>视频</p>
+<p>若患者出现典型上腹痛（由胆囊肿胀引起）的症状，医生应怀疑胆囊结石的可能。有时患者因其他原因行腹部超声检查时，会发现胆结石的存在。</p>
+<p>对于<strong>胆囊结石</strong> ，超声检查是首选检查方法。它诊断胆囊结石的准确率为 95%。有时超声检查会使用内镜（超声内镜或
+EUS），这是一种通过食道、胃和小肠插入的观察镜。</p>
+<p>超声内镜检查是利用一个前端安装有微型超声仪器的内镜，从口腔进入胃，然后进入小肠进行检查。它能接近胆囊和胆管，其显示的结构成像比标准超声更佳。</p>
+<p>有时也使用计算机断层扫描 (CT) 或磁共振成像 (MRI)。</p>
+<p>在检测<strong>胆管结石</strong> 方面，超声的准确性略低，但它可以显示阻塞导致胆管扩张，因此可能需要进行 MRCP 或 ERCP 检查。</p>
+<p>MRCP 使用 MRI 扫描来观察胆管内部情况。</p>
+<p>ERCP
+是将一根带手术附件的可视导管（内镜）经口插入，向下经食管、胃送入小肠（参见图）。一根细导管穿过内镜进入小肠与胆总管和胰管之间的开口，向上进入胆总管。然后通过导管将
+X 光下可见的不透射线的造影剂注入胆管，在 X 光下成像，以探查异常病灶。</p>
+<p>可行血液检查，以评估肝功能是否正常、有无损伤（肝脏检测）。血液检查结果通常是正常的，除非结石梗阻在胆管。若结石梗阻在胆管，结果通常是异常的，这表明胆汁淤滞在肝脏中（胆汁淤积）。结果往往包括胆红素和某些肝脏酶增加。</p>
+<h5 id="h18-h199">胆结石的治疗</h5>
+<ul>
+<li>
+<p>手术切除胆囊（胆囊切除术）</p>
+</li>
+<li>
+<p>有时使用药物溶解胆结石</p>
+</li>
+<li>
+<p>有些情况下胆结石可以通过内镜逆行胰胆管造影 (ERCP) 清除</p>
+</li>
+</ul>
+<p>不引起症状的胆石症不需要治疗。如果胆石症引发疼痛，需要改变饮食结构（例如，行低脂饮食），往往会有所帮助。</p>
+<h6 id="h18-h200">胆囊结石</h6>
+<p>若胆囊结石引起剧烈、反复发作性疼痛，医生可建议手术切除胆囊（胆囊切除术）。胆囊切除会防止胆绞痛的发生，同时并不会引起消化不良。术后不需要专门的饮食限制。胆囊切除术中，医生需探查胆总管是否也合并有结石。</p>
+<p>大约 90%
+的胆囊切除术可以用称为腹腔镜的内视镜完成。该方法是经腹壁的小切口，通过插入腹腔镜。和外科手术器械，切除胆囊。腹腔镜胆囊切除术可减少术后的不适感，缩短住院时间，提供更好的美容效果，并减少恢复时间。</p>
+<p>另一种切除胆囊的方式是开腹手术，它需要在腹部切开一个大的切口。</p>
+<p>或者，胆囊结石也可用某些口服药物溶解，如胆汁酸（熊去氧胆酸）。这些药物并非总是有效。药物溶石在胆固醇型结石以及胆囊管不存在梗阻时最有效。即使结石都成功地被溶解了，但是仍有半数的患者在5年内会复发。这种治疗方法的应用范围有限，医生主要在具有严重手术风险的患者（例如存在严重病况的患者——参见手术危险性）中推荐使用。</p>
+<p>熊去氧胆酸（一种口服药物）可帮助肥胖人群在因减肥手术或采用极低热量饮食或服用胰高血糖素样肽-1 (GLP-1) 受体激动剂药物而体重迅速下降时预防结石形成。</p>
+<h6 id="h18-h201">胆管结石</h6>
+<p>胆管中的大多数结石可在 ERCP
+期间清除（见图）。在此过程中，医生采用一种器械经内镜切开奥狄氏括约肌（胆总管与小肠相连的部位），称为内镜下括约肌切开术。有时，胆管端部也被切开并加宽。在行括约肌切口术后，如果结石不能自行溢出至小肠，可通过内镜插入前端带有小网篮的导管，将结石套住并从胆管中取出。括约肌被切开后，可使胆总管末端的开口增大，以便让将来所形成的结石更容易进入小肠。这项技术无法取出胆囊中的结石。</p>
+<p>ERCP 结合内镜下括约肌切开术，成功率可达 95%。达 5% 的患者在 ERCP
+结合内镜下括约肌切开术后不久会出现并发症。这些并发症包括胰腺炎症（胰腺炎）、少见的出血和胆管穿孔或感染。随后在一些患者中，发炎的胆管会变窄（称为胆管狭窄）。当胆管变窄时，胆管内更易再次形成结石，进而造成胆管内更多堵塞。</p>
+<p>大多数行 ERCP
+和内镜下十二指肠约肌切开术的患者需要后期行胆囊切除术，通常可行腹腔镜胆囊切除术。如果继续保留胆囊，胆囊中的结石会再次进入胆管，导致反复的胆管梗阻。</p>
+<h5 id="h18-h202">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>国际胃肠病基金会 (IFFGD)： 可帮助胃肠疾病患者管理自己健康的资源。</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化系统和肾脏疾病研究所 (NIDDK)： 有关消化系统如何运作的综合信息，以及链接至相关主题，例如研究和治疗方案。</p>
+</li>
+</ol>
+<h4 id="h18-h203">胆囊炎</h4>
+<p>小知识</p>
+<p>胆囊炎是胆囊的炎症，通常是由结石阻塞胆囊管引起的。</p>
+<ul>
+<li>
+<p>典型的症状表现为腹痛、发热和恶心。</p>
+</li>
+<li>
+<p>超声通常可以检测出胆囊炎症的迹象。</p>
+</li>
+<li>
+<p>可能需要切除胆囊，通常使用称为腹腔镜的观察管进行切除手术。</p>
+</li>
+</ul>
+<p>胆囊是一个体积较小的、梨形的囊性器官，它位于肝的下方。它贮存胆汁，胆汁是由肝脏产生的可帮助消化的一种液体。当需要胆汁时，比如在人进食后，胆囊收缩挤压胆汁使其经胆管流入小肠。（另见胆囊和胆管疾病概述以及图）</p>
+<p>胆囊结石是胆囊炎最常见的原因，当结石阻塞将胆汁从胆囊输送到消化道的胆囊管时，就会发生胆囊炎。</p>
+<p>胆囊炎分为急性胆囊炎和慢性胆囊炎。</p>
+<h5 id="h18-h204">急性胆囊炎</h5>
+<p>呈急性发作，导致剧烈的、持续的上腹疼痛。急性胆囊炎患者中至少有 90%
+的人患有胆结石。这种炎症起初几乎都没有感染，但随后出现感染。炎症会导致胆囊充盈增大和壁增厚。</p>
+<p>在个别情况下，没有胆石的情况下也可发生急性胆囊炎（无结石性胆囊炎）。但胆囊中可能含有胆泥（类似于胆囊结石中物质的微小颗粒）。无结石性胆囊炎较其他类型的胆囊炎更为严重，它容易发生在以下情况之后：</p>
+<ul>
+<li>
+<p>大手术</p>
+</li>
+<li>
+<p>例如重伤、重度烧伤或血流感染（脓毒症）等严重病情</p>
+</li>
+<li>
+<p>长期接受静脉营养的患者</p>
+</li>
+<li>
+<p>空腹一段长的时间</p>
+</li>
+<li>
+<p>免疫系统缺陷</p>
+</li>
+<li>
+<p>某些涉及血管炎症的疾病（血管炎），例如系统性红斑狼疮或结节性多动脉炎</p>
+</li>
+<li>
+<p>糖尿病</p>
+</li>
+<li>
+<p>动脉粥样硬化</p>
+</li>
+</ul>
+<p>急性无胆石性胆囊炎可发生于患感染性疾病伴发热的幼儿中；通常病因不明。</p>
+<h5 id="h18-h205">慢性胆囊炎</h5>
+<p>慢性胆囊炎是胆囊的长期炎症，它也常源于胆囊结石。它通常是因胆囊结石和既往的急性胆囊炎发作所致。慢性胆囊炎的特点是当胆囊结石周期性阻断胆囊管时，疼痛（胆绞痛）会反复发作。</p>
+<p>在慢性胆囊炎中，胆囊由于急性炎症反复发作而受损害，通常由胆囊结石所引起，胆囊会出现壁增厚，瘢痕形成和缩小。胆囊结石会阻塞胆囊进入胆囊管的开口，或阻塞胆囊管本身。胆囊中通常还含有胆泥。如存在广泛瘢痕，胆囊壁内可能有钙沉积，这会导致胆囊壁变硬（称为“瓷胆囊”）。</p>
+<h5 id="h18-h206">胆囊炎的症状</h5>
+<p>胆囊炎发作，无论是急性还是慢性，均起始于疼痛。</p>
+<h6 id="h18-h207">急性胆囊炎</h6>
+<p>急性胆囊炎的疼痛类似于胆绞痛（胆囊结石导致的疼痛）引发的疼痛，但是程度更剧烈，持续时间更长。在 15 到 60 分钟后，疼痛到达顶点，然后保持稳定，持续达
+6 小时或更久。它通常出现于右上腹部，常表现为剧痛。当医生按压右上腹时，患者会感锐痛，深呼吸时疼痛加重，疼痛会放射至右肩胛下方或者背部。恶心及呕吐症状常见。</p>
+<p>数几小时内，右侧腹壁肌肉会出现变僵硬。发热很常见，可伴有寒战。</p>
+<p>老年人的胆囊炎首发或唯一症状可能不明显，例如食欲不振、感觉疲乏或虚弱或呕吐，而通常不会出现发热。</p>
+<p>一般情况下，胆囊炎的症状要 2 至 3 天后才开始缓解，完全消失要 1
+周左右时间。如急性症状持续，则预示有严重并发症出现。严重疼痛加剧、高烧和寒战表明胆囊出现脓包（脓肿）或撕裂（穿孔）。脓肿源于坏疽，当组织坏死时会出现。大结石撕裂胆囊壁，并进入及阻塞小肠，进而导致腹痛和腹胀。</p>
+<p>若出现黄疸或尿色加深、粪便颜色变浅，提示胆总管可能存在结石梗阻，它会导致胆汁淤滞在肝脏中（胆汁淤积）。</p>
+<p>可引发胰腺炎症（胰腺炎）。若结石阻塞乏特氏壶腹（胆总管和胰管汇合处）可引发胰腺炎。</p>
+<h6 id="h18-h208">无胆石性胆囊炎</h6>
+<p>无胆石性胆囊炎（没有胆结石的胆囊炎）通常会导致上腹突发剧烈疼痛，而患者既往没有任何症状，或没有胆囊疾病的病史（参见非结石性胆道疼痛）。这种炎症常非常严重，可导致胆囊坏疽或穿孔。</p>
+<p>无胆石性胆囊炎患者往往会病重，例如，出于其他原因，他们可能需要在重症监护室接受护理，并会出现许多其他症状。不仅如此，这些患者可病重到无法清楚表达的程度。因此，无胆石性胆囊炎最初可能会被忽视。</p>
+<p>唯一的症状可能表现为腹部增大，触痛或不明原因的发热。</p>
+<h6 id="h18-h209">慢性胆囊炎</h6>
+<p>慢性胆囊炎患者疼痛反复发作，胆囊上方的上腹部有触痛感。与急性胆囊炎相比，慢性胆囊炎患者很少出现发热，疼痛的程度和持续时间亦不及前者严重。</p>
+<h5 id="h18-h210">胆囊炎的诊断</h5>
+<ul>
+<li>超声检查，有时进行其他影像学检查</li>
+</ul>
+<p>医生的诊断主要基于症状和影像学结果。</p>
+<p><strong>超声</strong>
+是检查胆囊结石的最佳方法。超声还可以检测胆囊周围是否存在积液，胆囊壁是否增厚，这些都是急性胆囊炎的典型症状。通常当超声探头在胆囊上方的上腹部移动时，患者会诉疼痛。</p>
+<p><strong>胆管闪烁显像</strong>
+是另一种影像学检查，在急性胆囊炎难以诊断时很有用。在该检查中，静脉内注入有放射活性的物质（放射性核素），伽玛相机可以检测到释放出的放射性，计算机可以产生图像。因此放射性核素从肝脏到胆道的运动轨迹可被追踪到，并可以拍摄肝脏、胆管、胆囊及小肠上部的影像。如果放射性核素不能充满胆囊，就意味着胆囊管很可能被胆石堵塞。当疑诊为急性无结石性胆囊炎时，还可使用胆管闪烁显像。</p>
+<p>当其他检查不能确诊时，CT 或 MRI 扫描也有助于确诊。</p>
+<p>可行<strong>肝脏检测</strong>
+（血液检查），以评估肝功能是否正常、有无损伤。但医生无法根据这些检查做出确诊，因为除非胆管堵塞，否则检查结果往往是正常或略高于正常值的。</p>
+<p>还可进行<strong>其他血液检查</strong> 。比如测定白细胞计数。白细胞计数增高提示发生炎症、脓肿、坏疽或者是胆囊穿孔。</p>
+<p>腹部的<strong>计算机断层扫描 (CT)</strong> 可检测胆囊炎的一些并发症，如胰腺炎或胆囊撕裂。</p>
+<h5 id="h18-h211">胆囊炎的治疗</h5>
+<ul>
+<li>
+<p>静脉输液和抗生素</p>
+</li>
+<li>
+<p>手术切除胆囊（胆囊切除术）</p>
+</li>
+</ul>
+<h6 id="h18-h212">住院</h6>
+<p>急性或慢性胆囊炎患者需要住院治疗。他们须禁食禁水，或静脉输注液体和电解质。肠道出现梗阻时，医生会给患者插入鼻胃管，这样可以吸出胃内容物，使胃保持排空状态，减少液体在肠道积聚并使胆囊得到休息。</p>
+<p>通常会向患者给用静脉注射抗生素（针对可能的感染）和止痛药。</p>
+<h6 id="h18-h213">胆囊切除术</h6>
+<p>外科切除胆囊（胆囊切除术）通常用腹腔镜来进行。该方法是经腹壁的小切口，插入腹腔镜和外科手术器械，然后使用该器械切除胆囊。腹腔镜包含一个微型摄像头，可使外科医生看清他在患者体内进行的手术操作。</p>
+<p>在以下情况下，通常会在出现症状后 24 至 48 小时内切除胆囊：</p>
+<ul>
+<li>
+<p>确诊为急性胆囊炎且手术危险性很小。</p>
+</li>
+<li>
+<p>老年或糖尿病患者，因为这类人群罹患胆囊炎更易感染。</p>
+</li>
+<li>
+<p>怀疑存在脓肿、坏疽或胆囊穿孔等并发症。</p>
+</li>
+<li>
+<p>胆结石引起胰腺炎</p>
+</li>
+<li>
+<p>无结石性胆囊炎需手术治疗</p>
+</li>
+</ul>
+<p>如有必要，在发作消退期间，手术可以推迟 6
+周或以上。如果患者的病症会令手术风险过高（如严重心、肺、肾疾病或肝病），在使用适当的治疗尽可能控制这些病症之前，应推迟手术。</p>
+<p>如果需要推迟或完全避免手术，可能需要胆囊引流，以帮助治疗和预防感染扩散。可通过将导管经腹壁放入胆囊内进行引流，使液体排出体外。或者，在超声内镜 (EUS)
+引导下进行内镜检查过程中，从体内放置引流管。超声内镜检查是利用一个前端安装有微型超声仪器的内镜，从口腔进入胃，然后进入小肠进行检查。超声图像可指导医生在胆囊和小肠之间或胆囊和胃之间放置引流管。</p>
+<p>对于慢性胆囊炎，有时会在当前发作消退后切除胆囊，但也可以使用保守（非手术）治疗方法。</p>
+<h6 id="h18-h214">术后疼痛</h6>
+<p>即使胆囊（和结石）被切除，一些患者仍会出现新发的或反复发作的、与胆囊炎发作相似的疼痛。也可出现腹泻。医生有时称之为胆囊切除术后综合征。该综合征的原因未知，但少数患者是因为奥狄氏括约肌（胆总管与胰管及小肠之间的一块环形肌肉）功能失常所致。这会减缓从胆管流出的胆汁和胰液分泌，进而使胆管压力升高，引起疼痛。疼痛亦可能因胆囊被切除后胆管内尚有小胆结石而引起。更常见的原因是其他不相关的问题，例如手术前就存在的肠易激综合征或消化性溃疡病。</p>
+<p>内镜逆行胰胆管造影 (ERCP) 或胆管闪烁显像（参见肝脏及胆囊影像学检查）可以用来判断术后疼痛的原因是否为胆管压力增高。进行 ERCP
+时，会将一根可视导管（内镜）通过口腔插入并送入小肠，并经该导管插入测定压力的仪器。如果压力升高，可将外科手术器械插入导管，切开并拓宽奥狄氏括约肌。当疼痛是由括约肌机能失常导致时，此手术（称为“内镜下括约肌切开术”）可缓解症状。</p>
+<h5 id="h18-h215">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>国际胃肠病基金会 (IFFGD)： 可帮助胃肠疾病患者管理自己健康的资源。</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化系统和肾脏疾病研究所 (NIDDK)： 有关消化系统如何运作的综合信息，以及链接至相关主题，例如研究和治疗方案。</p>
+</li>
+</ol>
+<h4 id="h18-h216">原发性硬化性胆管炎</h4>
+<p>小知识</p>
+<p>原发性硬化性胆管炎是由于肝内外胆管的炎症逐渐进展，形成瘢痕增生和胆管的狭窄，最终，导致胆管的阻塞和消失。肝硬化，肝衰竭，有时胆管癌可发生。</p>
+<ul>
+<li>
+<p>症状是逐渐开始的不断加重的乏力、瘙痒和随后出现黄疸。</p>
+</li>
+<li>
+<p>一种影像学检查可确诊。</p>
+</li>
+<li>
+<p>治疗主要是减轻症状，但仅肝移植可以延长生命。</p>
+</li>
+</ul>
+<p>胆汁是由肝脏产生并帮助消化的一种液体。胆汁通过较小的管道（胆管）运输，胆管经肝脏运送胆汁，并将其从肝脏运送到胆囊以及小肠。（另见胆囊和胆管疾病概述以及图）</p>
+<p>在原发性硬化性胆管炎中，胆管发炎，可导致胆管和肝组织瘢痕形成，最终变得严重（称为肝硬化的疾病）。瘢痕组织可以使胆管狭窄及完全堵塞。因此，可以帮助机体吸收脂肪的胆盐就不能正常分泌。此疾病与原发性胆汁性胆管炎相类似，但不同的是，它会同时影响肝内及肝外的胆管。其病因不明，但可能是自身免疫性疾病（免疫系统攻击机体自身组织）所致。</p>
+<p>原发性硬化性胆管炎可累及大胆管和小胆管，可主要累及小胆管，或与自身免疫性肝炎有共同特征。</p>
+<p>原发性硬化性胆管炎最常见于年轻男性，通常确诊时的年龄为 25 至 45
+岁。它好发于炎症性肠病的患者，尤其是溃疡性结肠炎。且具有家族聚集性，这表明此病或与基因有关。对于拥有更易罹患此病的基因的人群，胆管感染或损伤可引发此病。</p>
+<h5 id="h18-h217">原发性硬化性胆管炎的症状</h5>
+<p>症状通常表现为逐渐加重的疲乏、瘙痒。黄疸（皮肤和眼白黄染）会晚些出现。然而，许多患者没有症状，而是在因其他原因进行的血液检查中发现异常时才得知患有该病。</p>
+<p>有时会发生炎症或者反复的胆管感染（细菌性胆管炎）。细菌性胆管炎可导致上腹部疼痛，黄疸和发热。</p>
+<p>因为胆盐不能正常分泌，患者不能吸收足够的脂肪和脂溶性维生素（A、D、E、K）。胆汁分泌减退会导致骨质疏松症、皮肤易青紫和出血倾向、大便呈油状且气味恶臭（脂肪泻）。约四分之三的原发性硬化性胆管炎患者会出现胆结石及胆管结石。肝、脾可能肿大。</p>
+<p>随着病情发展，会出现肝硬化症状。晚期肝硬化会导致：</p>
+<ul>
+<li>
+<p>将血液从肠道运输到肝脏的静脉血压升高（门静脉高压）</p>
+</li>
+<li>
+<p>腹腔积液（腹水）</p>
+</li>
+<li>
+<p>肝衰竭，它可以是致命的</p>
+</li>
+</ul>
+<p>某些患者可以一直没有症状，直到病程已到晚期或者肝硬化已存在。无症状期可长达10年。</p>
+<p>原发性硬化性胆管炎患者中，有 10% 至 20% 可发生胆管癌（胆管细胞癌）。</p>
+<p>通常，原发性硬化性胆管炎会逐渐恶化，导致肝衰竭。</p>
+<h5 id="h18-h218">原发性硬化性胆管炎的诊断</h5>
+<ul>
+<li>
+<p>肝脏血液检测</p>
+</li>
+<li>
+<p>超声检查，随后进行其他影像学检查</p>
+</li>
+<li>
+<p>磁共振胰胆管成像(MRCP)</p>
+</li>
+<li>
+<p>内镜逆行胰胆管造影（ERCP）</p>
+</li>
+<li>
+<p>有时进行肝活检</p>
+</li>
+</ul>
+<p>当在常规年度体检时或因无关的原因而进行的检查中，肝脏检测出现异常，需要怀疑此病。随后通常进行超声检查，以检查是否存在肝外胆管的梗阻。下列检查可帮助明确诊断：</p>
+<ul>
+<li>
+<p><strong>磁共振胰胆管成像(MRCP)：</strong> 磁共振成像 (MRI) 检查可以获得胆管和胰管的图像。它可以确诊原发性硬化性胆管炎，同时可以排除其他因素所导致的胆管梗阻。</p>
+</li>
+<li>
+<p><strong>内镜逆行胰胆管造影(ERCP) ：</strong> 通过内镜，在胆管内注入在 X 光下可见的不透射线的造影剂，然后使用 X 光成像（另见图）。与 MRCP 相比，ERCP 不是一种理想选择，因为它更具侵入性且需要注入造影剂，应尽量避免使用，除非为治疗此病的并发症而需要。</p>
+</li>
+</ul>
+<p>可通过血液检查和 MRCP 定期检查是否有胆管癌和肝组织癌症。</p>
+<p>偶尔需要进行肝活检，以确定原发性硬化性胆管炎的特定类型。</p>
+<p>当患者被诊断患有原发性硬化性胆管炎时，他们还应进行结肠镜检查和活检，以确定他们是否还患有炎症性肠病。</p>
+<h5 id="h18-h219">原发性硬化性胆管炎的治疗</h5>
+<ul>
+<li>
+<p>有时使用药物</p>
+</li>
+<li>
+<p>内镜逆行胰胆管造影 (ERCP) 可缓解胆管变窄（胆管狭窄）</p>
+</li>
+<li>
+<p>有时需进行肝移植</p>
+</li>
+</ul>
+<p>患者如无症状则无需治疗，但应每年至少进行两次体检和血液检查，以监测疾病进展。</p>
+<p>如果抗组胺药不能缓​​解瘙痒，熊去氧胆酸和考来烯胺可能有助于缓解瘙痒。抗生素用来治疗反复发作的细菌性胆管炎。根据需要进行内镜逆行胰胆管造影 (ERCP)
+以扩大（扩张）阻塞的导管。有时，可暂时用导管使胆管保持张开（支架）。</p>
+<p>肝移植是延长生命并治愈疾病的唯一的治疗方法。有严重并发症的肝硬化患者、或复发性细菌性胆管炎患者、或胆管癌或肝癌患者可能需要肝移植。</p>
+<p>原发性硬化性胆管炎患者还应定期监测胆囊癌、胆管癌和结肠癌的形成、胆管狭窄、骨密度降低和维生素缺乏。</p>
+<h5 id="h18-h220">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>国际胃肠病基金会 (IFFGD)： 可帮助胃肠疾病患者管理自己健康的资源。</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化系统和肾脏疾病研究所 (NIDDK)： 有关消化系统如何运作的综合信息，以及链接至相关主题，例如研究和治疗方案。</p>
+</li>
+</ol>
+<h4 id="h18-h221">晚期 HIV 感染导致胆管狭窄</h4>
+<h5 id="h18-h222">（HIV 相关胆管病变）</h5>
+<p>晚期 HIV
+感染（以前称为艾滋病）患者由于免疫系统变弱而易发异常感染。这类在免疫系统功能低下时乘虚而入的感染，称为“机会性感染”，这些感染可导致胆管变窄（称为“晚期
+HIV 相关胆管病变”）。通常情况下，胆管最终会受炎症侵害并瘢痕化。</p>
+<ul>
+<li>
+<p>通过内镜逆行胰胆管造影 (ERCP) 或超声诊断。</p>
+</li>
+<li>
+<p>治疗包括抗逆转录病毒药物、手术，有时还会使用抗生素。</p>
+</li>
+</ul>
+<p>胆汁是由肝脏产生并帮助消化的一种液体。胆汁通过较小的管道（胆管）运输，胆管经肝脏运送胆汁，并将其从肝脏运送到胆囊以及小肠。（另见胆囊和胆管疾病概述以及图）</p>
+<p>在治疗 HIV 感染的药物（抗逆转录病毒治疗）广泛使用之前，约四分之一的晚期 HIV 感染患者会患上 HIV 相关胆管病变。导致这种疾病的最常见机会性感染是
+<em>小隐孢子虫</em> 感染。</p>
+<p>此病症会导致右上腹部和上中腹部疼痛。如果感染波及小肠，患者会出现腹泻。少数人还会出现发热和黄疸（皮肤和眼白黄染）。</p>
+<p>黄疸</p>
+<p>这张照片显示眼睛和皮肤发黄（黄疸）。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<h5 id="h18-h223">晚期 HIV 感染导致胆管狭窄的诊断</h5>
+<ul>
+<li>
+<p>超声和内镜下逆行胰胆管造影 (ERCP) 或磁共振胰胆管成像 (MRCP)</p>
+</li>
+<li>
+<p>血液化验</p>
+</li>
+</ul>
+<p>超声通常是诊断的第一步。之后通常会进行磁共振胰胆管造影 (MRCP) 或内镜逆行胰胆管造影 (ERCP)，这两种方法都能比超声更准确地观察胆管。MRCP
+是无创的，因此风险比 ERCP 小。内镜逆行胰胆管造影使医生能够采集组织样本并识别导致感染的微生物，必要时可扩大（扩张）狭窄的胆管，从而缓解症状。</p>
+<p>ERCP
+是将一根带手术附件的可视导管（内镜）经口插入，向下经食管、胃送入小肠（参见图）。一根细导管穿过内镜进入胆总管和胰管与小肠之间的一块环形肌肉（奥狄氏括约肌），向上进入胆总管。然后通过导管将
+X 光下可见的不透射线的造影剂注入胆管，在 X 光下成像，以探查异常病灶。</p>
+<p>通常还可行血液检查，以评估肝功能是否正常、有无炎症（肝脏检测）。检查结果将有助于诊断。</p>
+<h5 id="h18-h224">晚期 HIV 感染导致胆管狭窄的治疗</h5>
+<ul>
+<li>
+<p>抗逆转录病毒药物</p>
+</li>
+<li>
+<p>抗生素</p>
+</li>
+<li>
+<p>内镜下手术 (ERCP)</p>
+</li>
+<li>
+<p>有时使用熊去氧胆酸</p>
+</li>
+</ul>
+<p>抗逆转录病毒药物可用于治疗晚期艾滋病，帮助恢复免疫系统的正常功能。这可以使身体抵抗当前的感染（包括导致胆囊狭窄的感染），并预防未来的机会性感染。</p>
+<p>在内镜逆行胰胆管造影 (ERCP)
+过程中，用一种外科手术器械经内镜切开奥狄氏括约肌——该手术称为内镜下括约肌切开术。从而让胆汁流入小肠。此手术有助于缓解疼痛、黄疸和炎症。如果胆管只有一部分狭窄，则暂时插入一根管子（支架）以保持导管畅通。</p>
+<p>如果能确定感染源，也会用抗生素进行治疗。药物熊去氧胆酸（熊二醇）在治疗肝内胆管异常和促进胆汁正常流动方面起一定作用。</p>
+<h5 id="h18-h225">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>国际胃肠病基金会 (IFFGD)： 可帮助胃肠疾病患者管理自己健康的资源。</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化系统和肾脏疾病研究所 (NIDDK)： 有关消化系统如何运作的综合信息，以及链接至相关主题，例如研究和治疗方案。</p>
+</li>
+</ol>
+<h4 id="h18-h226">IgG4 相关硬化性胆管炎</h4>
+<p>IgG4 相关硬化性胆管炎 (IgG4-SC)
+引起的症状与原发性硬化性胆管炎相似：炎症、纤维化和肝内外胆管狭窄，然后最终阻塞和破坏这些胆管。可能会出现肝硬化和肝衰竭。</p>
+<ul>
+<li>
+<p>有时会出现黄疸、体重减轻和腹痛。</p>
+</li>
+<li>
+<p>诊断包括胆管造影（胆道影像学检查）、血液检查和活检。</p>
+</li>
+<li>
+<p>治疗包括使用类固醇或利妥昔单抗。</p>
+</li>
+</ul>
+<p>（也请参见胆囊和胆管疾病概述。）</p>
+<p>IgG4 相关硬化性胆管炎 (IgG4-SC) 与原发性硬化性胆管炎 (PSC) 相似，都是由于免疫系统异常调节（IgG4
+相关疾病）影响肝脏和胆管所致。IgG4-SC 的名称来自 IgG4 抗体，这些抗体漏入肝内外的胆管并引起炎症和纤维化。</p>
+<p>这种罕见疾病主要影响 50 至 60 岁以上的男性。大多数患者也有另一种免疫介导的疾病，称为自身免疫性胰腺炎。</p>
+<h5 id="h18-h227">IgG4-SC 的症状</h5>
+<p>症状可能与原发性硬化性胆管炎或胆管癌相似，包括黄疸、体重减轻和腹痛。</p>
+<h5 id="h18-h228">IgG4-SC 的诊断</h5>
+<ul>
+<li>
+<p>胆管造影</p>
+</li>
+<li>
+<p>抗体检测 (IgG4)</p>
+</li>
+<li>
+<p>活检</p>
+</li>
+</ul>
+<p>对同时患有胰腺炎和胆管病变（胆管损伤）的人，医生会疑诊 IgG4-SC。IgG4-SC 的诊断需要异常的胆管造影（胆道成像研究）、血液中 IgG4
+水平升高（大多数人都存在，但不是所有有这种疾病的人）以及使用显微镜检查组织时细胞特征性外观（活检）。</p>
+<h5 id="h18-h229">IgG4-SC 的治疗</h5>
+<ul>
+<li>
+<p>类固醇，有时也称为糖皮质激素或皮质类固醇</p>
+</li>
+<li>
+<p>有时使用利妥昔单抗或伊奈利珠单抗</p>
+</li>
+</ul>
+<p>类固醇（通常是泼尼松）是 IgG4 相关硬化性胆管炎的首选药物。</p>
+<p>治疗的目标是达到完全缓解，这可以通过类固醇治疗实现。如果类固醇治疗无效，则使用利妥昔单抗。伊奈利珠单抗是一种单克隆抗体，靶向被认为在疾病炎症和纤维化（瘢痕形成）中发挥作用的细胞，在类固醇治疗后使用也能减少疾病复发。</p>
+<h4 id="h18-h230">胆管和胆囊的肿瘤</h4>
+<p>位于胆道或胆囊内的肿瘤（包括非癌性和癌性）比较少见。</p>
+<ul>
+<li>
+<p>超声、磁共振成像 (MRI) 或磁共振胰胆管造影 (MRCP) 通常可以检测出胆管或胆囊肿瘤。</p>
+</li>
+<li>
+<p>这些癌症常常是致命的，但是可以对症治疗。</p>
+</li>
+</ul>
+<p>胆汁是由肝脏产生并帮助消化的一种液体。胆汁通过较小的管道（胆管）运输，胆管经肝脏运送胆汁，并将其从肝脏运送到胆囊以及小肠。胆囊是一个体积较小的、梨形的囊性器官，它位于肝脏的下方，可贮存胆汁，并在需要时（例如人进食时）排出胆汁。（另见胆囊和胆管疾病概述以及图）</p>
+<p><strong>胆管癌</strong>
+（胆管细胞癌）是一种罕见疾病。它可源发于胆管内任何部位，特别是位于肝脏外侧的胆管。患有原发性硬化性胆管炎、肝吸虫病、病毒性肝炎、肝硬化、饮酒或胆管囊肿（总胆管囊肿）都会增加患此癌的风险。</p>
+<p><strong>胆囊癌</strong>
+亦属罕见，几乎所有胆囊癌患者都患有胆囊结石。很多患者在出现胆囊癌之后只能存活数月。这种癌症多发于老年人、女性、胆结石患者、美洲印第安人，以及可能见于有胆囊广泛瘢痕形成的患者（严重的慢性胆囊炎患者可发生）。</p>
+<p><strong>胆囊息肉</strong> 是胆囊内可能出现的非癌性（良性）组织增生。它也很少引起症状，通常不需要治疗。在超声检查中，可见于 5%
+的患者。可能需要手术切除较大的息肉。</p>
+<h5 id="h18-h231">胆管和胆囊肿瘤的症状</h5>
+<p>早期临床表现包含以下症状：</p>
+<ul>
+<li>
+<p>黄疸（皮肤和眼白黄染）加重</p>
+</li>
+<li>
+<p>腹部不适</p>
+</li>
+<li>
+<p>食欲不振（不常见）</p>
+</li>
+<li>
+<p>体重减轻</p>
+</li>
+<li>
+<p>瘙痒</p>
+</li>
+</ul>
+<p>有时候癌组织和非癌性肿瘤会阻塞胆汁流动（尽管大多数阻塞是由胆结石引起的）。癌细胞仍可以从身体某处转移至临近组织或附近淋巴结，引起梗阻，即使这种情况很罕见。</p>
+<p>胆管癌的症状会逐渐恶化。腹部疼痛可能会加剧且更为频发，它通常是由胆管阻塞引起。患者可能出现粪便颜色变浅，并感觉疲倦不适。他们可能会触到腹部有包块。</p>
+<p>胆囊癌的症状（如果有的话）可能包括疼痛、体重减轻、腹部肿块或黄疸。</p>
+<p>而大多数胆囊息肉不会引发症状。</p>
+<p>黄疸</p>
+<p>这张照片显示眼睛和皮肤发黄（黄疸）。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<h5 id="h18-h232">胆管和胆囊肿瘤的诊断</h5>
+<ul>
+<li>
+<p>有时做血液检查</p>
+</li>
+<li>
+<p>超声检查，然后进行磁共振胰胆管造影 (MRCP) 或 CT 胆管造影</p>
+</li>
+<li>
+<p>有时候可行内镜逆行胰胆管造影 (ERCP) 或取组织样本（活检）</p>
+</li>
+</ul>
+<p>若患者胆管梗阻且未查明其他原因，医生会疑诊为胆管癌或胆囊癌。对于原发性硬化性胆管炎 (PSC)
+患者，要尤其考虑胆管癌的可能。这类患者应定期接受血液检查，通过测定肿瘤分泌物质（肿瘤标志物）的水平来检定其是否罹患胆管癌。</p>
+<p>然后通过影像学检查确诊。通常首先进行超声检查。有时进行计算机断层扫描 (CT) 或磁共振成像 (MRI)
+以提供额外信息，尤其是怀疑胆囊癌时。通常下一步需要做磁共振胰胆管造影 (MRCP) 或 CT 胆道造影（将不透射线的造影剂注入静脉后进行胆管 CT 检查）。</p>
+<p>若初步影像学检查结果不明，或者怀疑是胆管癌，可行内镜逆行胰胆管造影
+(ERCP)。这期间会将一根可视导管（内镜）从口腔插入并送入小肠。通过内镜插入一根细管（导管），经导管向胆管内注入在 X
+光下可见的不透射线的造影剂。之后再进行 X 光成像，检查有无任何异常。通过此手术，医生可获得影像及可供在显微镜下检查的组织样本（参见图）。</p>
+<p>若检查显示存在肿瘤，但不能得出定论，医生可将一根细针经皮肤穿刺插入异常部位获取组织样本。可利用超声或计算机断层扫描 (CT) 引导针头。</p>
+<p>为确定癌症的扩散程度，医生可能会使用 CT 扫描，但通常做手术以直接检查相关部位（称为诊断性腹腔镜检查或剖腹探查手术）。</p>
+<h5 id="h18-h233">胆管和胆囊肿瘤的治疗</h5>
+<ul>
+<li>
+<p>有时手术切除肿瘤</p>
+</li>
+<li>
+<p>在阻塞的胆管内插入支架</p>
+</li>
+</ul>
+<p>大多数的胆管癌和胆囊癌都是致命的，但是治疗可以帮助控制症状。</p>
+<p>也可以考虑通过外科手术切除胆管肿瘤，但肿瘤通常不能被完全切除。可以在手术前或手术后进行化疗，用于治疗或缩小未切除的癌变区域。若肿瘤已经全身广泛转移，化疗可减轻部分症状，但是不能显著的提高存活率。</p>
+<p>如果无法通过手术切除胆管肿瘤，可以通过内镜（观察管）置入胆管支架，解除肿瘤部位的胆道梗阻。这些支架可使胆汁流过阻塞部位，改善黄疸，并预防复发性感染。如果胆管癌局限于肝脏底部（肝外胆管与肝内胆管汇合处），肝移植可能是一种治愈该病的治疗方案。</p>
+<p>在因胆囊结石而行胆囊切除术中所发现的非常早期的胆囊癌常常可以通过切除胆囊而治愈。其他胆囊癌的治疗可能涉及胆囊、肝脏和周围淋巴结的手术，以及化疗。</p>
+<p>较大的胆囊息肉可以通过切除胆囊来治疗。</p>
+<h5 id="h18-h234">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>国际胃肠病基金会 (IFFGD)： 可帮助胃肠疾病患者管理自己健康的资源。</p>
+</li>
+<li>
+<p>美国国家糖尿病、消化系统和肾脏疾病研究所 (NIDDK)： 有关消化系统如何运作的综合信息，以及链接至相关主题，例如研究和治疗方案。</p>
+</li>
+</ol>
+<h3 id="h18-h235">肝炎</h3>
+<h4 id="h18-h236">肝炎概述</h4>
+<p>肝炎是肝脏的炎症。</p>
+<p>肝炎通常可以在世界范围内流行。</p>
+<p>肝炎可以为</p>
+<ul>
+<li>
+<p>急性（短期）</p>
+</li>
+<li>
+<p>慢性（持续至少 6 个月）</p>
+</li>
+</ul>
+<p>大多数病毒引起的急性肝炎（急性病毒性肝炎）可自行消退，但有一些可进展为慢性肝炎。</p>
+<p>（也请参见急性病毒性肝炎概述和慢性肝炎概述。）</p>
+<p>您知道吗……</p>
+<ul>
+<li>疫苗接种可以预防大多数病毒性肝炎或者降低其严重性。</li>
+<li>几个简单的，常识性的预防措施，也可帮助预防肝炎。</li>
+</ul>
+<h5 id="h18-h237">肝炎的病因</h5>
+<p>肝炎通常由以下原因引起</p>
+<ul>
+<li>
+<p>病毒，特别是 5 种主要肝炎病毒之一的甲、乙、丙、丁或戊型肝炎病毒</p>
+</li>
+<li>
+<p>过量饮酒</p>
+</li>
+<li>
+<p>异常代谢引起的脂肪肝</p>
+</li>
+<li>
+<p>使用某些药物，如异烟肼（用于治疗肺结核）</p>
+</li>
+</ul>
+<p>代谢是将食物转化为能量的过程；利用食物产生维持机体的分子，如蛋白质、碳水化合物和脂肪；并清除体内的废物。肝细胞代谢异常会导致脂肪积聚和炎症。这被称为代谢功能障碍相关性脂肪变性肝病
+(MASLD)，可导致代谢功能障碍相关脂肪性肝炎 (MASH)。(MASLD 以前称为非酒精性脂肪肝 [NAFLD]，而 MASH
+以前称为非酒精性脂肪性肝炎 [NASH]。）</p>
+<p>较少见的原因是引起肝脏炎症的免疫系统反应（自身免疫性肝炎）、遗传性肝脏疾病和其他病毒感染（如传染性单核细胞增多症、单纯疱疹或巨细胞病毒感染）。SARS-
+CoV-2 感染 (COVID-19) 通常可引起轻微的肝炎。肝脏炎症的严重程度往往与 COVID-19 的严重程度相关，但即使患者没有 COVID-19
+的症状，也可能出现轻度肝脏炎症。</p>
+<p>肝炎病毒</p>
+<p>肝炎病毒</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>肝炎病毒传播方式</th>
+<th>症状与预后</th>
+<th>预防</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>甲型肝炎</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>摄入被感染者粪便污染的东西，通常是因为卫生条件差或卫生条件不足（称为粪口途径）。</td>
+<td>低龄儿童通常无症状</td>
+<td></td>
+</tr>
+<tr>
+<td>通常在年龄较大的儿童和成人中，会出现典型的急性肝炎症状（食欲不振、恶心、呕吐和常见的黄疸）通常会完全恢复不会变为慢性</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>在加工食物时保持良好的卫生习惯，避免水源受到污染为所有儿童和可能感染的成人接种甲型肝炎疫苗如果人们有甲型肝炎病毒暴露史，可以使用甲型肝炎疫苗或标准免疫球蛋白*</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>乙型肝炎</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>比甲型肝炎更容易传播接触血液和其他体液（如精液、阴道液或唾液）——发生在以下行为期间：</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>共用未灭菌针头注射违禁药物</li>
+<li>重复使用未经灭菌的针刺纹身</li>
+<li>性行为</li>
+<li>分娩†</li>
+</ul>
+<p>| 通常而言，比甲肝更严重，且偶可致命
+乙型肝炎患者同时也患有丁型肝炎时会出现更严重的症状除了典型的急性肝炎症状外，还会出现关节痛和皮肤瘙痒性荨麻疹（风团）可能变为慢性，增加罹患肝癌的风险|
+应避免高危行为，如共用针头注射药物和性滥交为所有儿童和可能感染的人接种乙型肝炎疫苗（从出生开始）有乙型肝炎病毒暴露史的人（包括感染乙型肝炎的母亲所生的婴儿），需要接受乙型肝炎免疫球蛋白*及乙型肝炎疫苗接种
+丙型肝炎
+接触血液和其他体液（如精液、阴道液或唾液）——发生在以下行为期间：</p>
+<ul>
+<li>共用未灭菌针头注射违禁药物</li>
+<li>重复使用未经灭菌的针刺纹身</li>
+<li>性行为（不常见）</li>
+<li>分娩†（不常见）</li>
+</ul>
+<p>| 起初，通常症状轻微或没有症状，但有时在轻度和更严重症状之间交替约 75%
+的患者会变为慢性，肝脏严重瘢痕形成（肝硬化），肝癌的风险增加，但通常仅在肝硬化后才出现|
+应避免高危行为，例如共用针头注射药物、纹身和在身体上打孔目前，没有疫苗可预防感染
+丁型肝炎
+接触血液和其他体液（如精液、阴道液或唾液）——发生在以下行为期间：</p>
+<ul>
+<li>共用未灭菌针头注射违禁药物</li>
+<li>重复使用未经灭菌的针刺纹身</li>
+<li>性行为</li>
+</ul>
+<p>| 仅发生在合并乙型肝炎感染时，常使乙型肝炎感染更为严重| 与乙肝相同：</p>
+<ul>
+<li>避免高风险行为</li>
+<li>接种乙型肝炎疫苗</li>
+<li>如果有乙型肝炎病毒暴露史，可以接受疫苗接种同时注射乙型肝炎免疫球蛋白*</li>
+</ul>
+<p>戊型肝炎
+摄入被感染者粪便污染的东西（称为粪口途径），通常是因为卫生条件差或卫生条件不足 偶尔因摄入被感染动物的肉| 可引起严重的症状，尤其对于孕妇通常不会变成慢性|
+接种戊型肝炎疫苗（目前只在中国提供疫苗接种）
+* 标准的免疫球蛋白是一种含有抗体的制剂，从具有正常免疫系统的人的血液（血浆）中获得。用于治疗各种疾病。乙型肝炎免疫球蛋白包含从具有高水平乙型肝炎抗体的人的血液中获得的抗体。它通过注入肌肉或静脉给药。
+† 乙型肝炎或丙型肝炎感染的孕妇在分娩时可将病毒传染给孩子。</p>
+<ul>
+<li>标准的免疫球蛋白是一种含有抗体的制剂，从具有正常免疫系统的人的血液（血浆）中获得。用于治疗各种疾病。乙型肝炎免疫球蛋白包含从具有高水平乙型肝炎抗体的人的血液中获得的抗体。它通过注入肌肉或静脉给药。
+† 乙型肝炎或丙型肝炎感染的孕妇在分娩时可将病毒传染给孩子。</li>
+</ul>
+<h4 id="h18-h238">急性病毒性肝炎概述</h4>
+<p>小知识</p>
+<p>急性病毒性肝炎是指肝脏炎症，通常由 5 种肝炎病毒之一引起。大多数患者起病突然，仅持续数周。</p>
+<ul>
+<li>
+<p>从无症状到极其严重的症状。</p>
+</li>
+<li>
+<p>患者有食欲减退，恶心，呕吐，发热，右上腹痛和黄疸的表现。</p>
+</li>
+<li>
+<p>医生进行血液检查以诊断肝炎并确定其原因。</p>
+</li>
+<li>
+<p>疫苗可预防甲肝、乙肝和戊肝（戊肝疫苗仅在中国提供）。</p>
+</li>
+<li>
+<p>通常不需要特殊治疗。</p>
+</li>
+</ul>
+<p>（也请参见肝炎概述。）</p>
+<p>急性病毒性肝炎通常可以在世界范围内流行。大多数急性病毒性肝炎会自行消退，但有一些会持续存在并进展为慢性肝炎。</p>
+<h5 id="h18-h239">急性病毒性肝炎的病因</h5>
+<p>5 种主要肝炎病毒（参见表）可以导致急性病毒性肝炎：</p>
+<ul>
+<li>
+<p>甲型肝炎</p>
+</li>
+<li>
+<p>乙型肝炎</p>
+</li>
+<li>
+<p>丙型肝炎</p>
+</li>
+<li>
+<p>丁型肝炎</p>
+</li>
+<li>
+<p>戊型肝炎</p>
+</li>
+</ul>
+<p>其中甲型肝炎病毒是急性肝炎最常见的病因，其次是乙型肝炎病毒。</p>
+<p>其他病毒可能也会导致急性病毒性肝炎。这些病毒包括埃-巴二氏病毒 (EBV)，它是导致传染性单核细胞增多症（单核细胞增多症）的病毒。</p>
+<p>纹身或身体打孔、共用针头注射药物或性滥交等行为都会增加患某种病毒性肝炎的风险。</p>
+<h5 id="h18-h240">急性病毒性肝炎的症状</h5>
+<p>急性病毒性肝炎引起的症状差异很大，可以从轻微流感样症状到致命的肝衰竭。有时会没有症状。症状的严重程度和恢复速度有相当大的差异，取决于病毒的类型及患者对感染的反应。甲型肝炎与丙型肝炎常常只引发轻微的症状，甚至完全没有症状，或其症状常常被忽视。而乙型肝炎和戊肝很可能引起严重症状。同时感染乙型肝炎和丁型肝炎（称为合并感染）可使乙型肝炎的症状更严重。</p>
+<p>急性病毒性肝炎的症状通常突然开始。它们包括</p>
+<ul>
+<li>
+<p>食欲不振</p>
+</li>
+<li>
+<p>患病般的感觉（不舒服）</p>
+</li>
+<li>
+<p>恶心和呕吐</p>
+</li>
+<li>
+<p>发热</p>
+</li>
+<li>
+<p>右上腹（肝区）疼痛</p>
+</li>
+</ul>
+<p>对吸烟的患者来说，厌烟是一个典型症状。偶尔，特别是在乙型肝炎患者中，可以出现关节痛和瘙痒的皮肤红色荨麻疹（风疹块或风疹）。</p>
+<p>食欲通常在症状开始后一周左右恢复。</p>
+<p>有时，在 3～10
+天后，尿色会变深，粪便会变白。可能会出现黄疸（皮肤和眼白黄染）。有时伴有瘙痒。这些症状的出现是因为受损的肝脏不能如常从血液中清除胆红素。胆红素是一种黄色色素，当血红蛋白（红细胞携带氧气的部分）分解时，作为回收陈旧或受损红细胞的正常过程的一部分，就会形成胆红素。胆红素随后会在血液中积聚，并沉积在皮肤（使其看起来呈黄色并引起瘙痒）和眼白（使其看起来呈黄色）内。胆红素通常作为胆汁（肝脏产生的黄绿色消化液）的成分被分泌到肠道中，并排出到粪便中，使粪便呈现典型的棕色。在肝炎患者中，大便呈苍白色，因为胆红素无法进入肠道并从粪便排出。而胆红素在尿液中排出，会导致尿色变深。</p>
+<p>肝脏可能增大和有触痛。</p>
+<p>大多数初始症状（食欲不振、恶心、呕吐、发热）一般会在一周内消失，即使黄疸仍在加重，患者也会感觉有所好转。黄疸通常会在1到2周内到达高峰，然后在2到4周内逐渐消退。但有时需要更长时间才能完全消退。</p>
+<p>极少数情况下，会出现<strong>暴发性肝炎</strong>
+。暴发性肝炎是具有肝衰竭体征的严重肝炎。暴发性肝炎可发生于甲型肝炎患者，但更易发生于乙型肝炎患者，尤其是同时患有丁型肝炎的患者。它也可发生于服用对乙酰氨基酚和草药补充剂等可损害肝脏的药物的患者或由长期酗酒者的酒精性肝炎引起。暴发性肝炎可迅速进展，通常在数天或数周内进展。肝脏不能再合成足够的可以帮助凝血的蛋白质，然而，即使血液不能正常凝结，人们也不会更易或无原因地出现瘀伤或出血。肝脏不能正常地清除有毒物质。所以这些有毒物质会在血液中积累并进入大脑，导致大脑认知能力迅速衰退——称为肝性（门体循环）脑病。患者可在数天至数周内陷入昏迷。暴发性肝炎可致命，特别是在成年患者中。有时必须立即进行肝移植以挽救患者生命。</p>
+<p>急性病毒性肝炎患者通常在 4～8 周内康复，即使在未经治疗的情况下。然而，有些乙型肝炎或丙型肝炎感染者会出现慢性感染。</p>
+<h5 id="h18-h241">急性病毒性肝炎的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>医生通常会根据患者的症状，而怀疑为急性病毒性肝炎。在体检时，医生发现肝区有触痛，约一半的急性病毒性肝炎患者肝脏有所增大。</p>
+<p>如果出现下列表现，医生会怀疑<strong>暴发性肝炎</strong></p>
+<ul>
+<li>
+<p>患者病得很重，并且很快出现黄疸。</p>
+</li>
+<li>
+<p>精神功能快速衰退。</p>
+</li>
+<li>
+<p>血液测试，以确定凝血速度（凝血酶原时间或国际标准化比率 [INR]）的异常。</p>
+</li>
+<li>
+<p>患有肝病的人开始迅速恶化。</p>
+</li>
+</ul>
+<p>急性病毒性肝炎的检测通常开始于血液检查，以评估肝功能是否正常、有无损伤（肝脏检测）。肝脏检测用于测定肝脏所产生的肝酶和其他物质的水平。这些检测可以表明肝脏是否有炎症，并通常有助于医生区分炎症是由酒精使用还是病毒引起。</p>
+<p>实验室检测</p>
+<p>肝炎全套检测</p>
+<p>为了诊断暴发性肝炎，医生会进行检测，以确定凝血的速度（因为如果患有暴发性肝炎，血液不会正常凝固）。</p>
+<p>若疑似为急性病毒性肝炎，应尽量确定病因。为确定病因，医生通常采取下列措施：</p>
+<ul>
+<li>
+<p>医生通常会询问患者有无进行可导致罹患病毒性肝炎风险增加的行为（参见表）。</p>
+</li>
+<li>
+<p>血液检查还有助于医生确定是哪一种病毒导致感染。</p>
+</li>
+</ul>
+<p>这些血液检查可以检测到特定病毒的一些成分，或者是机体为抵御病毒所产生的特异性抗体。（抗体为免疫系统帮助机体抵御病毒和其他外来侵入物攻击而产生的蛋白质。）</p>
+<p>为确定是否为非病毒性病因，医生会询问患者有无使用任何可能引发肝炎的药物（如异烟肼，用于治疗结核病）或其他物质，以及患者的饮酒量情况。</p>
+<p>少数情况下，若诊断不明确，可行肝活检。用细针取出一小块肝组织用于检查。</p>
+<h5 id="h18-h242">急性病毒性肝炎的治疗</h5>
+<ul>
+<li>
+<p>支持性治疗</p>
+</li>
+<li>
+<p>急性丙型肝炎的抗病毒药物</p>
+</li>
+</ul>
+<p>对于大多数急性病毒性肝炎患者，不需要特殊治疗。但是，严重急性肝炎患者可能需要住院治疗，以便治疗症状。如果医生怀疑患者发生暴发性肝炎，那患者就需要住院治疗，这样可以监测精神状态，可以进行肝脏检测，医生可以确定是否需要进行肝移植。</p>
+<p>最初几天过后，食欲通常可恢复，患者不再需要卧床休息。不必严格限制饮食和活动，也不需要补充维生素。大多数患者在黄疸消失后即可恢复工作，即使肝脏检测结果尚未完全恢复正常。</p>
+<p>肝炎患者应避免饮酒，直到完全恢复健康。</p>
+<p>感染的肝脏可能无法正常处理（代谢）药物。因此医生应中止或减少某些可在体内积聚从而引起毒性作用的药物（如华法林或茶碱）。肝炎患者应告知医生他们正在使用的所有药物（处方和非处方药，包括中草药）和其他物质，以便必要时调整用药剂量。</p>
+<p>如果发生瘙痒，口服消胆胺通常是有效的。</p>
+<p>如果乙型肝炎导致暴发性肝炎，患者通常需要在重症监护病房接受治疗。抗病毒药物可能有所帮助。但是，肝移植是最有效的治疗方法，且可能是患者的最大生存希望，尤其对成年人而言。</p>
+<p>急性丙型肝炎感染患者应接受抗病毒药物治疗，以降低将感染传染给他人的风险，并降低肝炎变为慢性的风险。</p>
+<h5 id="h18-h243">急性病毒性肝炎的预防</h5>
+<p>由于治疗病毒性肝炎只是部分有效，因此预防病毒性肝炎非常重要。</p>
+<h6 id="h18-h244">疫苗和免疫球蛋白</h6>
+<p>在美国可以使用疫苗来预防甲型肝炎和乙型肝炎。戊型肝炎疫苗目前仅在中国销售。目前尚没有预防丙型肝炎、丁型肝炎的疫苗。然而，接种乙型肝炎疫苗，也可降低丁型肝炎病毒感染的风险。肝炎疫苗通过肌肉注射接种。</p>
+<p>在美国，推荐所有儿童和患肝炎风险高的成人常规接种甲型肝炎疫苗和（参见表肝炎病毒）。</p>
+<p>与大多数疫苗一样，这类疫苗的保护作用需要几周的时间才能达到完全效力，因为人的免疫系统需要逐渐产生抵御病毒的抗体。</p>
+<p>如果没有接种过疫苗的人接触到甲型肝炎病毒，则根据他们的年龄和健康情况给予单剂甲型肝炎疫苗或注射标准免疫球蛋白。标准免疫球蛋白含有的抗体采集自大量具有正常免疫系统的人群的血液。免疫球蛋白可以预防感染或者降低其严重程度。但是，这种保护能力是各不相同的，而且是暂时性的。</p>
+<p>如果没有接种过乙型肝炎病毒的人接触了乙型肝炎病毒，他们可以注射乙型肝炎免疫球蛋白，同时接受乙型肝炎病毒接种。乙型肝炎免疫球蛋白包含从具有高水平乙型肝炎抗体的人的血液中获得的抗体。它通过注入肌肉或静脉给药。这种措施可以帮助机体抵御感染并可以预防或者减轻症状，即使它不太可能预防感染。</p>
+<p>患有乙型肝炎的母亲所生的婴儿会接受乙型肝炎免疫球蛋白（注入肌肉）和乙型肝炎疫苗。</p>
+<h6 id="h18-h245">其他预防措施</h6>
+<p>其他预防肝炎病毒感染的措施还有：</p>
+<ul>
+<li>
+<p>饭前洗手</p>
+</li>
+<li>
+<p>杜绝共用针头注射药物</p>
+</li>
+<li>
+<p>不共用牙刷，剃刀，或其他有可能有血液残留的物品</p>
+</li>
+<li>
+<p>性交时采用保护措施，如使用安全套</p>
+</li>
+<li>
+<p>减少性伴侣</p>
+</li>
+</ul>
+<p>捐献的血液一般不可能受到污染，是因为它们都经过了严格的筛查。然而，医生会帮助减少感染肝炎的机会，所以只有在极其必要的情况下，医生才会建议输血。手术前数周，患者可抽取自身的血液备用，这样就可以避免术中输注他人的血液。</p>
+<h4 id="h18-h246">慢性肝炎概述</h4>
+<p>小知识</p>
+<p>慢性肝炎是持续 6 个月以上的肝脏的炎症。</p>
+<ul>
+<li>
+<p>乙型肝炎、丙型肝炎和某些药物是最常见的原因。</p>
+</li>
+<li>
+<p>很多人并无症状，但有些人可出现不明显的症状，如全身不适、食欲不振和疲劳。</p>
+</li>
+<li>
+<p>慢性肝炎可进展为肝硬化，最终导致肝癌和／或肝功能衰竭。</p>
+</li>
+<li>
+<p>有时进行活检以确诊，但慢性肝炎通常根据血液检查结果确诊。</p>
+</li>
+<li>
+<p>药物，如抗病毒药或皮质类固醇可以使用；对于晚期患者，肝移植是必要的。</p>
+</li>
+</ul>
+<p>（也请参见肝炎概述、慢性乙型肝炎和慢性丙型肝炎。）</p>
+<p>慢性肝炎尽管远比急性病毒性肝炎少见，但可持续长达数年甚至数十年。大多数患者，病情十分轻微，并不引起明显的肝脏损害。但在一些患者中，持续的炎症会缓慢地损害肝脏，最终导致肝硬化（肝脏严重瘢痕形成）、肝衰竭，有时甚至导致肝癌。</p>
+<h5 id="h18-h247">慢性肝炎的病因</h5>
+<p>慢性肝炎最常见的原因是</p>
+<ul>
+<li>
+<p>丙型肝炎病毒</p>
+</li>
+<li>
+<p>乙型肝炎病毒</p>
+</li>
+<li>
+<p>非酒精使用引起的脂肪肝</p>
+</li>
+<li>
+<p>酒精相关性肝病</p>
+</li>
+</ul>
+<p><strong>丙型肝炎病毒</strong> 是约 60%～70% 慢性肝炎的病因；至少 75% 的急性丙型肝炎都会转为慢性。</p>
+<p>大约 5% 到 10% 的成人<strong>乙型肝炎</strong>
+患者会转化为慢性，有时合并丁型肝炎的双重感染。（丁型肝炎本身并不会发作。仅会在与乙型肝炎合并感染时发作。）高达 90% 的感染新生儿以及 25% 至 50%
+的幼儿的急性乙型肝炎会变为慢性。</p>
+<p>在少见情况下，对于免疫系统变弱，如在器官移植后服用抑制免疫系统药物、服用抗癌药物或感染艾滋病病毒 (HIV) 的人，<strong>戊型肝炎病毒</strong> 可引发慢性肝炎。</p>
+<p><strong>甲型肝炎病毒</strong> 不会引发慢性肝炎。</p>
+<p><strong>代谢功能障碍相关脂肪性肝炎 (MASH)</strong> （一种肝脏的慢性炎症，以前称为非酒精性脂肪性肝炎
+[NASH]）通常发生在超重（肥胖）、糖尿病和/或血胆固醇和其他血脂（脂类）水平异常的人中。所有这些疾病使机体合成更多的脂肪或者处理（代谢）和排泄脂肪的速度更缓慢。总之，脂肪在肝细胞内积聚并储存下来（称为脂肪肝）。脂肪肝可导致慢性炎症并最终进展为肝硬化。（由非过量饮酒因素所导致的脂肪肝称为代谢功能障碍相关性脂肪变性肝病
+[MASLD]，以前称为非酒精性脂肪肝 [NAFLD]）。</p>
+<p><strong>酒精</strong>
+先会被消化道吸收，然后通常在肝脏中进行处理（代谢）。酒精代谢期间，会产生有害肝脏的物质。酒精相关性肝病通常发生在长达数月或数年大量喝酒的人中。酒精相关性肝病的特征是脂肪肝和广泛的肝脏炎症，可导致肝细胞死亡。如果人们继续饮酒，肝脏内可形成瘢痕组织，瘢痕组织可最终取代大量正常的肝脏组织，导致肝硬化。</p>
+<p>少数情况下，下列疾病可导致慢性肝炎</p>
+<ul>
+<li>
+<p>自身免疫性肝炎</p>
+</li>
+<li>
+<p>药物</p>
+</li>
+<li>
+<p>α-1 抗胰蛋白酶缺乏症（遗传性疾病）</p>
+</li>
+<li>
+<p>乳糜泻</p>
+</li>
+<li>
+<p>血色沉着病（一种遗传性疾病，导致机体吸收过多的铁）</p>
+</li>
+<li>
+<p>原发性胆汁性胆管炎</p>
+</li>
+<li>
+<p>甲状腺疾病</p>
+</li>
+<li>
+<p>在儿童和年轻的成年人中，肝豆状核变性（一种罕见的遗传性疾病，与肝脏中铜的异常滞留有关）</p>
+</li>
+</ul>
+<p>在<strong>自身免疫性肝炎</strong> 患者中，这些慢性的炎症类似于身体攻击自身组织而产生的炎症（一种自身免疫反应）。自身免疫性肝炎在女性中较男性中更常见。</p>
+<p>某些<strong>药物</strong> 可引起慢性肝炎，特别是长期使用时。它们包括胺碘酮、异烟肼、甲氨蝶呤、甲基多巴、呋喃妥英和他莫昔芬，罕见情况下还有对乙酰氨基酚。</p>
+<p>为什么某一特殊病毒或药物在某些人中可引起慢性肝炎，而对另一些人却不会；为什么引起的疾病严重程度各不相同，原因尚不清楚。</p>
+<p>您知道吗……</p>
+<ul>
+<li>在罹患肝硬化前，人们可能都不会怀疑是慢性肝炎。</li>
+</ul>
+<h5 id="h18-h248">慢性肝炎的症状</h5>
+<p>约三分之二的患者是逐渐进展为慢性肝炎，且在他们患上肝硬化前，往往并无任何肝功能紊乱症状。余下三分之一的患者，是因急性病毒性肝炎持续发作或复发（通常在数周之后）而患上慢性肝炎的。</p>
+<p>慢性肝炎通常会导致一些全身症状，如隐约的不适感（不舒服）、食欲不振和疲劳。有时患者还会出现低热和上腹不适。黄疸（由于过多胆红素沉积引起的皮肤和眼白变黄）很少见，除非出现肝衰竭。很多慢性肝炎患者没有症状。</p>
+<p>通常，当肝病进展并有肝硬化证据时，首先出现特殊症状。症状可能包括</p>
+<ul>
+<li>
+<p>脾脏肿大</p>
+</li>
+<li>
+<p>皮肤上可见小蜘蛛状的血管（称为蜘蛛痣）</p>
+</li>
+<li>
+<p>手掌发红</p>
+</li>
+<li>
+<p>腹部内积聚液体（腹水）</p>
+</li>
+<li>
+<p>出血倾向（凝血障碍）</p>
+</li>
+<li>
+<p>食管静脉曲张引起的消化道出血</p>
+</li>
+<li>
+<p>黄疸</p>
+</li>
+<li>
+<p>大脑功能恶化（肝性脑病）</p>
+</li>
+<li>
+<p>肝癌</p>
+</li>
+</ul>
+<p>脑功能受损，因为严重受损的肝脏不能正常地从血液清除有毒物质。然后这些物质在血液中积聚并进入大脑。正常肝脏可清除血液中的这些有毒物质，将其分解后作为无害副产物排泄至胆汁（帮助消化的黄绿色液体）或血液（参见肝脏的功能）。治疗肝性脑病可预防脑功能永久性恶化。</p>
+<p>血液不能像正常那样凝固，因为受损的肝脏不能再合成足够的帮助血液凝结的蛋白质。</p>
+<p>少数患者会出现黄疸、瘙痒和大便颜色变浅。出现黄疸和瘙痒是因为受损的肝脏不能像正常那样从血液中去除胆红素。胆红素会在血液中积聚并沉积在皮肤上，胆红素是在红细胞正常分解过程中作为废物产生的黄色色素。粪便颜色变浅是因为从肝脏流出的胆汁受阻，粪便中排泄的胆红素变少。胆红素会使粪便呈现其典型的棕色外观。</p>
+<p><strong>自身免疫性肝炎</strong>
+可能引起累及身体其他系统的其他症状。这些症状可包括停经、关节疼痛和肿胀、食欲不振和恶心。患有自身免疫性肝炎的人也可能患有其他自身免疫性疾病，如 1
+型糖尿病、溃疡性结肠炎、乳糜泻，或导致贫血或甲状腺或肾脏炎症的自身免疫性疾病。</p>
+<p>许多慢性肝炎患者患病多年，病程并未进展。而在另外一些患者中，病情会逐渐加重。这在某种程度上取决于是何种病毒感染以及是否接受治疗：</p>
+<ul>
+<li>
+<p>慢性丙型肝炎若不加以治疗，约 20% 至 30% 的患者会发展为肝硬化。但这可能需要数十年的时间。通常仅当存在肝硬化时，患上肝癌风险才会增加。</p>
+</li>
+<li>
+<p>乙型肝炎患者病情可能会恶化，有时病情加重很迅速，但有时数十年才会恶化，进而导致肝硬化。无论是否有肝硬化，慢性乙型肝炎都会增加罹患肝癌的风险。（对于其他疾病引起的肝病，通常只有在出现肝硬化时才存在肝癌风险。） 很少情况下，慢性乙型肝炎会未经治疗自行消退。</p>
+</li>
+<li>
+<p>慢性丙型及丁型肝炎协同感染若不加以治疗，发展为肝硬化的几率高达 70%。</p>
+</li>
+<li>
+<p>大多数自身免疫性肝炎患者可得到有效的治疗，但是仍有一些人会发展为肝硬化。</p>
+</li>
+<li>
+<p>药物所导致的慢性肝炎通常在药物停用后完全恢复正常。</p>
+</li>
+</ul>
+<h5 id="h18-h249">慢性肝炎的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>偶尔进行活组织检查</p>
+</li>
+</ul>
+<p>在下列情况下，医生可能会怀疑慢性肝炎</p>
+<ul>
+<li>
+<p>患者存在典型的症状。</p>
+</li>
+<li>
+<p>血液测试（由于其他原因而进行）发现肝酶升高。</p>
+</li>
+<li>
+<p>患者以前有急性肝炎。</p>
+</li>
+</ul>
+<p>此外，所有 18 岁或以上者，无论是否出现症状，都应接受至少一次丙型肝炎检查。因为丙型肝炎往往不被发现，所以建议进行这项检查。</p>
+<p>慢性肝炎检测通常开始于血液检查，以测量肝酶和肝脏产生的其他物质的水平（肝脏检测）。这些检查可帮助确立或排除肝炎诊断、查明原因，并确定肝损害的严重程度。</p>
+<p>此外，血液检查还有助于医生确定是哪一种肝炎病毒导致了感染。若未查明病毒，则需进行其他血液检查以查明是否为其他病因，如自身免疫性肝炎。</p>
+<p>有时需进行肝活检来确诊。肝活检还使医生能够了解以下几点：</p>
+<ul>
+<li>
+<p>确定炎症有多严重</p>
+</li>
+<li>
+<p>确定是否有瘢痕形成（纤维化）或肝硬化</p>
+</li>
+<li>
+<p>可能有助于揭示肝炎的病因</p>
+</li>
+</ul>
+<p>然而，随着新技术的不断发展，肝活检的频率降低。例如，可以确定肝脏受损程度有多严重并检查其他肝脏问题的检测包括：</p>
+<ul>
+<li>
+<p>专门的成像检查，如超声弹性成像和磁共振弹性成像</p>
+</li>
+<li>
+<p>血液检查能够检测某些物质（称为标志物）的含量来表明是否有纤维化和纤维化的程度</p>
+</li>
+</ul>
+<p>超声弹性成像和磁共振弹性成像是将声波施加于腹部来确定肝组织的硬度。</p>
+<h5 id="h18-h250">肝癌筛查</h5>
+<p>慢性乙型肝炎（或因任何肝脏疾病导致的肝硬化）患者需要进行以下肝癌筛查检测。</p>
+<ul>
+<li>
+<p>每 6 个月进行一次超声检查</p>
+</li>
+<li>
+<p>有时测定血液中的甲胎蛋白水平</p>
+</li>
+</ul>
+<p>甲胎蛋白——一种通常由胎儿不成熟肝细胞所产生的蛋白质——在肝癌患者体内的水平可能会升高。</p>
+<h5 id="h18-h251">慢性肝炎的治疗</h5>
+<ul>
+<li>
+<p>治疗病因（如使用乙肝或丙肝抗病毒药物）</p>
+</li>
+<li>
+<p>治疗并发症</p>
+</li>
+</ul>
+<p>慢性肝炎的治疗主要集中在治疗病因和控制并发症，如肝硬化患者的腹水和肝性脑病。</p>
+<p>如果药物或其他物质是病因，则停止使用。如果是其他原因，需要分别对待。如果病因是酒精相关性肝病，医生建议改变生活方式，主要是戒酒。</p>
+<h6 id="h18-h252">乙型及丙型肝炎</h6>
+<p>如果慢性乙型肝炎正在加重，或者肝酶水平或病毒载量较高，常给予抗病毒药物治疗。乙型肝炎无法治愈。</p>
+<p>一些患者一旦停止药物治疗乙型肝炎就会复发，病情还可能加重，因此这些人需要长期使用抗病毒药物。</p>
+<p>对于慢性丙型肝炎患者，建议所有患者使用抗病毒药物治疗，除非其预期寿命非常短。治疗可持续 8 到 24
+周。治疗丙型肝炎可消除体内病毒，并由此阻止炎症发生，防止形成可导致肝硬化的瘢痕和进一步的进展。</p>
+<h6 id="h18-h253">非酒精性脂肪肝炎</h6>
+<p>MASH 的治疗侧重于管理引起肝炎的疾病。例如，这些治疗可包括</p>
+<ul>
+<li>
+<p>体重减轻</p>
+</li>
+<li>
+<p>吃健康的饮食（可以帮助控制体重、糖尿病和可能的脂质水平）</p>
+</li>
+<li>
+<p>使用药物治疗糖尿病</p>
+</li>
+<li>
+<p>使用药物降低血脂水平</p>
+</li>
+<li>
+<p>不使用可能导致该疾病的药物（如他莫昔芬、皮质类固醇和合成雌激素）</p>
+</li>
+<li>
+<p>避免毒素，如杀虫剂</p>
+</li>
+</ul>
+<p>一种称为 resmetirom 的药物可结合饮食和锻炼一起使用，以治疗患有中度至重度肝病的 MASH 成人患者。</p>
+<h6 id="h18-h254">自身免疫性肝炎</h6>
+<p>自身免疫性肝炎常使用皮质类固醇（如泼尼松或布地奈德）联合硫唑嘌呤治疗，后者可抑制免疫系统。它们可抑制炎症，缓解症状并提高长期存活率。然而，肝脏瘢痕化可能逐渐加重，</p>
+<p>如若停药又会导致炎症的复发，因此，大多数患者必须长期用药。然而，长时间服用皮质类固醇可带来显著的副作用。因此医生通常逐渐降低皮质类固醇的剂量以便患者能停止服用。患者之后无限期地使用硫唑嘌呤或麦考酚酯（抑制免疫系统的其他药物）。</p>
+<h6 id="h18-h255">治疗并发症</h6>
+<p>不管什么病因或类型的慢性肝炎，肝硬化、肝功能衰竭和并发症都需要治疗。</p>
+<h6 id="h18-h256">肝移植</h6>
+<p>严重肝衰竭的患者可考虑进行肝移植。</p>
+<h4 id="h18-h257">甲型肝炎</h4>
+<p>急性甲型肝炎是由甲型肝炎病毒引起的肝脏炎症。</p>
+<ul>
+<li>
+<p>甲型肝炎通常因人们摄入受感染者粪便污染的东西而传播。</p>
+</li>
+<li>
+<p>甲型肝炎会引起年龄较大的儿童和成人病毒性肝炎的典型症状（包括食欲不振、全身不适和黄疸），但可能对幼儿不产生症状。</p>
+</li>
+<li>
+<p>医生根据血液检查结果来诊断甲型肝炎。</p>
+</li>
+<li>
+<p>建议所有儿童和有可能接触到病毒或者有可能出现严重并发症的成人都应接种甲型肝炎疫苗。</p>
+</li>
+<li>
+<p>甲型肝炎没有特异性的治疗方法，但大多数人会完全康复。</p>
+</li>
+</ul>
+<p>（也请参见肝炎概述和急性病毒性肝炎概述。）</p>
+<p>甲型肝炎是急性病毒性肝炎最常见的病因。该病在儿童和年轻成年人中特别常见。甲型肝炎不会变为慢性。也就是说，这种感染不会持续超过六个月。当人们暴露于甲型肝炎病毒时，他们的免疫系统会产生抗体，防止患者再次感染甲型肝炎（他们对病毒有免疫力）。</p>
+<p>在美国，2018 年报告了超过 12,400 例甲型肝炎病例，估计有 24,900 例甲型肝炎病例（许多病例未被确认或未报告）。全世界每年估计有 140
+万例甲型肝炎病例。</p>
+<h5 id="h18-h258">甲型肝炎的传播</h5>
+<p>甲型肝炎通常因人们接触被感染者粪便污染的物体或食用这类食物或饮料，而摄入病毒并传播（称为粪口途径）。通常因不良卫生习惯导致传播，例如感染者不洗手便加工食物。来自未经处理的污水排水道的贝类有时受到污染，生食它们会导致感染。</p>
+<p>甲型肝炎有时会在日托中心传播，看护人员及儿童可能会接触到尿布上被感染的粪便。</p>
+<p>人们可以在病毒出现症状之前就传播病毒，然后才知道他们已经被感染。</p>
+<p>流行病通常与粪便污染水源有关，在缺乏有效水处理和卫生设施的国家尤其常见。</p>
+<p>甲型肝炎不会变为慢性感染。急性肝炎消退后，人们不会再将病毒传播给他人。</p>
+<h5 id="h18-h259">甲型肝炎的症状</h5>
+<p>大多数年龄较大的患有甲型肝炎的儿童和成人有典型的急性肝炎症状。这些症状包括</p>
+<ul>
+<li>
+<p>食欲不振（不常见）</p>
+</li>
+<li>
+<p>患病般的感觉（不舒服）</p>
+</li>
+<li>
+<p>呕吐</p>
+</li>
+<li>
+<p>右上腹（肝区）疼痛</p>
+</li>
+<li>
+<p>深色的尿液</p>
+</li>
+<li>
+<p>大约 70% 的患者会出现黄疸（皮肤和眼白黄染）</p>
+</li>
+<li>
+<p>瘙痒</p>
+</li>
+</ul>
+<p>大约 70% 的 6 岁以下儿童没有症状，而有症状者很少有黄疸。</p>
+<p>可能出现胆汁淤积的症状（胆汁流出减少或停止），如大便颜色变浅和全身瘙痒。</p>
+<p>症状通常在约 2 个月后消失，但可能在长达 6 个月内持续或再次出现。</p>
+<p>甲型肝炎不会导致肝脏严重的瘢痕形成（肝硬化）。甲型肝炎很少变得严重（暴发性）。这种情况比乙型肝炎少见。</p>
+<p>急性甲型肝炎患者通常可以完全康复。</p>
+<h5 id="h18-h260">甲型肝炎的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>对于暴露于甲型肝炎病毒且有典型症状（如黄疸）的患者，医生会怀疑甲型肝炎。</p>
+<p>检测通常开始于血液检查，以评估肝功能是否正常、有无损伤（肝脏检测）。肝脏检测用于测定肝脏所产生的肝酶和其他物质的水平。</p>
+<p>如果检测发现肝脏异常，通常需要进行其他血液检查来检查肝炎病毒感染。这些血液检查可识别特定病毒的部分成分（抗原）及身体产生用于抵抗病毒的特异性抗体。</p>
+<h5 id="h18-h261">甲型肝炎的治疗</h5>
+<ul>
+<li>一般措施</li>
+</ul>
+<p>尚无针对甲型肝炎感染的特异性治疗方法。</p>
+<p>甲型肝炎患者应避免饮酒，因为饮酒会进一步伤害肝脏。没有必要避免某些食物或限制活动。</p>
+<p>如果发生瘙痒，口服消胆胺通常是有效的。</p>
+<p>黄疸消退后，大多数人都可以安全地重新开始工作。</p>
+<h5 id="h18-h262">甲型肝炎的预防</h5>
+<p>在加工食物时保持良好的卫生习惯可以预防甲型肝炎的传播。如厕后、换尿布后和处理食物前，应该用肥皂和水洗手。</p>
+<p>不接触污染的水源同样重要。去卫生措施不完善的地方旅行时，尤其要当心。</p>
+<p>建议所有儿童接种甲型肝炎疫苗。对于成人，以下高危人群也建议接种甲型肝炎疫苗：</p>
+<ul>
+<li>
+<p>到甲型肝炎流行地区旅行的旅游者</p>
+</li>
+<li>
+<p>在实验室或医院工作，需要接触甲型肝炎病毒的人</p>
+</li>
+<li>
+<p>患有慢性肝脏疾病的人群</p>
+</li>
+<li>
+<p>与男性性交的男性</p>
+</li>
+<li>
+<p>使用非法毒品者（这类人常因药物使用之外的原因而感染）</p>
+</li>
+<li>
+<p>没有稳定住房或无家可归的人</p>
+</li>
+<li>
+<p>预期在从甲型肝炎常见地区收养的儿童到达美国后的头 60 天内与其密切接触的人</p>
+</li>
+<li>
+<p>怀孕期间有感染甲型肝炎风险的孕妇</p>
+</li>
+</ul>
+<p>患有慢性肝脏疾病（包括慢性丙型肝炎）的人应该接种甲型肝炎疫苗，因为他们可能因甲型肝炎病毒而增加患上暴发性肝炎和肝功能衰竭的风险。</p>
+<h6 id="h18-h263">接触甲型肝炎患者后的防范措施</h6>
+<p>建议甲型肝炎患者的家人和密切接触者采取预防措施，因为他们已经接触过感染患者（称为暴露后预防）。</p>
+<p>如果没有接种过甲型肝炎疫苗的人接触了甲型肝炎患者，他们应接受以下治疗：</p>
+<ul>
+<li>
+<p>1 至 40 岁的健康人：一剂甲型肝炎疫苗</p>
+</li>
+<li>
+<p>40 岁以上或免疫力低下或慢性肝病患者：标准免疫球蛋白</p>
+</li>
+</ul>
+<p>标准免疫球蛋白是含有从具有正常免疫系统的人的血液中获得的抗体的制剂。这种治疗可预防或减轻感染的严重程度。</p>
+<h5 id="h18-h264">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资源的内容不承担责任。</p>
+<ol>
+<li>美国疾病控制与预防中心: 甲型肝炎：本网站提供了甲型肝炎概述的链接，包括统计、传播、症状、诊断、治疗和预防，以及医疗保健从业者信息的链接。访问日期：2024 年 5 月 10 日。</li>
+</ol>
+<h4 id="h18-h265">急性乙型肝炎</h4>
+<p>急性乙型肝炎是由乙型肝炎病毒引起的、持续数周至 6 个月的肝脏炎症。</p>
+<ul>
+<li>
+<p>乙型肝炎通过接触受感染人群的血液或其他体液传播，例如人们共用未经灭菌的针头注射非法药物。</p>
+</li>
+<li>
+<p>乙型肝炎引起典型的病毒性肝炎症状（包括食欲不振、全身不适和黄疸），并可能引起称为暴发性肝炎的严重肝炎。</p>
+</li>
+<li>
+<p>医生根据血液检查结果来诊断乙型肝炎。</p>
+</li>
+<li>
+<p>尚无针对急性乙型肝炎感染的特异性治疗方法。</p>
+</li>
+<li>
+<p>大多数患者可完全恢复，但少数患者会出现慢性乙型肝炎。</p>
+</li>
+<li>
+<p>如果发生严重（暴发性）肝炎，抗病毒药物可以提供帮助，但生存的最大希望是肝移植。</p>
+</li>
+<li>
+<p>建议所有儿童和有可能接触到病毒的成人，或者可能出现严重并发症的成人接种乙型肝炎疫苗。</p>
+</li>
+</ul>
+<p>（也请参见肝炎概述、急性病毒性肝炎概述和慢性乙型肝炎。）</p>
+<p>乙型肝炎病毒是急性病毒性肝炎的第二大常见原因。在美国，2021 年报告了超过 2,000 例急性乙型肝炎感染病例——比广泛使用乙型肝炎疫苗之前报告的每年
+25,000 例年度病例有所减少。但是，很多病例未被识别或未被报告。所以新感染的实际数量可能会更高。预计在 2018 年约为 21,600 例。</p>
+<p>偶尔, 急性乙型肝炎患者会同时感染丁型肝炎。</p>
+<h5 id="h18-h266">乙型肝炎的传播</h5>
+<p>与甲型肝炎相比，乙型肝炎不易传播。传播通常发生在针头未经事先灭菌而被重复使用时，例如当人们共用注射针头来注射非法药物时，或者当重复使用纹身针头时。</p>
+<p>通过血液传播是可能的，但是目前在美国很少见，因为血液都是经过筛查的。</p>
+<p>乙型肝炎也通过接触唾液、眼泪、母乳、尿液、阴道分泌物和精液传播，但这些传播较血液传播少见。</p>
+<p>传播可以发生在异性恋和同性恋的性伴侣之间。在密切接触的人群中（如监狱和精神卫生机构）被传播的风险升高，因他们更容易接触到另一个人的体液。</p>
+<p>乙型肝炎感染的孕妇在分娩时可将病毒传染给孩子（参见新生儿乙型肝炎病毒 [HBV] 感染）。</p>
+<p>乙型肝炎患者，即使没有症状，也可以传播病毒。</p>
+<p>昆虫叮咬是否能传播乙型肝炎病毒尚不清楚。</p>
+<p>很多乙型肝炎感染病例并不知道其原因。</p>
+<h5 id="h18-h267">慢性乙型肝炎</h5>
+<p>总体而言，大约 5% 至 10% 的乙型肝炎病毒感染者会出现慢性乙型肝炎。</p>
+<p>当急性乙型肝炎发生时，患者的年龄越小，慢性乙型肝炎发生的风险越高：</p>
+<ul>
+<li>
+<p>婴儿：90%</p>
+</li>
+<li>
+<p>1～5 岁的儿童：25 至 50%</p>
+</li>
+<li>
+<p>成人：大约 5%</p>
+</li>
+</ul>
+<p>如果乙型肝炎变为慢性，则可能出现严重的肝脏瘢痕形成（肝硬化），并最终出现肝癌。</p>
+<h5 id="h18-h268">急性乙型肝炎的症状</h5>
+<p>一般而言，乙型肝炎比甲型肝炎更严重，偶尔可致命，特别是老年患者。病情可以很轻微，也可以非常严重（称为暴发性肝炎）。当乙型肝炎患者同时合并感染丁型肝炎时，症状会更严重。</p>
+<p>大多数乙型肝炎患者有典型的病毒性肝炎的临床症状。这些症状包括</p>
+<ul>
+<li>
+<p>食欲不振（不常见）</p>
+</li>
+<li>
+<p>患病般的感觉（不舒服）</p>
+</li>
+<li>
+<p>发热</p>
+</li>
+<li>
+<p>恶心和呕吐</p>
+</li>
+<li>
+<p>黄疸（皮肤和眼白黄染）</p>
+</li>
+</ul>
+<p>关节痛和皮肤瘙痒性荨麻疹更常见于乙型肝炎患者。</p>
+<p>症状持续几周到 6 个月。</p>
+<p>如果出现暴发性肝炎，患者的病情会很快地变得非常严重。正常情况下本可由肝脏代谢去除的有毒物质会在血液中积累，并进入大脑，引发肝性脑病。患者可在数天至数周内陷入昏迷。如果不进行肝移植，暴发性肝炎可致命，特别是在成年患者中。</p>
+<h5 id="h18-h269">急性乙型肝炎的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>医生基于黄疸等典型症状怀疑肝炎。</p>
+<p>检测通常开始于血液检查，以评估肝功能是否正常、有无损伤（肝脏检测）。肝脏检测用于测定肝脏所产生的肝酶和其他物质的水平。</p>
+<p>如果检查发现肝脏异常，需要进行其他血液检查，以检查是否有肝炎病毒感染。这些血液检查可识别特定病毒的部分成分（抗原）、身体产生用于抵抗病毒的特异性抗体，有时也可以识别病毒的基因物质（RNA
+或 DNA）。</p>
+<p>如果乙型肝炎病毒得到确诊并且是严重的（暴发性的），医生还会检测丁型肝炎病毒，这种肝炎病毒存在于高达 50% 的暴发性乙型肝炎患者中。</p>
+<h5 id="h18-h270">急性乙型肝炎的治疗</h5>
+<ul>
+<li>
+<p>一般措施</p>
+</li>
+<li>
+<p>对于严重（暴发性）肝炎，使用抗病毒药物和进行肝移植</p>
+</li>
+</ul>
+<p>尚无针对急性乙型肝炎感染的特异性治疗方法。</p>
+<p>乙型肝炎患者应避免饮酒，因为酒精能够加重肝脏的损害。没有必要避免某些食物或限制活动。</p>
+<p>黄疸消退后，大多数人都可以安全地重新开始工作。</p>
+<p>如果出现瘙痒，口服消胆胺可缓解瘙痒。</p>
+<p>如果发生暴发性肝炎，则使用抗病毒药物，通常为恩替卡韦或替诺福韦。这些药物为口服。它们增加了生存的机会。</p>
+<p><strong>肝移植</strong> 是暴发性乙型肝炎最有效的治疗方法，也是生存的最大希望，特别是对成年人。</p>
+<h5 id="h18-h271">急性乙型肝炎的预防</h5>
+<p>应避免高危行为，如共用针头注射药物和性滥交。</p>
+<p>所有血液捐献者都会进行乙型肝炎检测，以预防乙型肝炎病毒通过输血传播。另外，即使因输血而患上肝炎的几率较小，医生也仅在没有其他治疗选项的情况下才进行输血治疗。这些措施显著降低了因输血而患上肝炎的风险。</p>
+<p>在美国，乙肝疫苗接种推荐用于以下人群</p>
+<ul>
+<li>
+<p>所有 18 岁及以下的人（从出生开始）</p>
+</li>
+<li>
+<p>任何希望具有乙肝免疫力的成年人</p>
+</li>
+<li>
+<p>所有罹患乙肝的风险增加且未接种疫苗的成年人，包括孕妇</p>
+</li>
+<li>
+<p>慢性肝脏疾病患者</p>
+</li>
+</ul>
+<p>如果慢性乙型肝炎患者的家庭成员和密切接触者尚未接种疫苗，他们应接种乙型肝炎病毒疫苗。</p>
+<p>如果孕妇的乙型肝炎病毒水平（病毒载量）高，则在妊娠最后三个月内通常给予抗病毒药物，以防止病毒传播给婴儿。</p>
+<p>尚未接种疫苗且有乙型肝炎病毒暴露史的人，包括感染乙型肝炎的母亲所生的婴儿，需要注射乙型肝炎免疫球蛋白（肌肉注射）及同时进行乙型肝炎疫苗接种。这种联合措施对于慢性乙型肝炎的预防率为
+75%，或者可以降低疾病的严重程度。乙型肝炎免疫球蛋白含有从具有高水平肝炎抗体的人的血液中获得的抗体。如果孕妇的病毒感染水平高，在妊娠晚期使用抗病毒药物替诺福韦治疗可能会降低传染给孩子的风险。</p>
+<p>接触乙型肝炎患者血液的人应注射乙型肝炎免疫球蛋白。如果他们没有接种乙肝疫苗，他们也应接种疫苗。如果他们已经接种疫苗，则进行血液检查以确定他们是否仍然受到保护。如果他们没有受到保护，他们应接种疫苗。</p>
+<h5 id="h18-h272">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资源的内容不承担责任。</p>
+<ol>
+<li>美国疾病控制与预防中心: 乙型肝炎：本网站提供了乙型肝炎概述（包括定义、统计、传播和筛查）和乙型肝炎疫苗、症状、诊断和治疗信息的链接以及医疗保健从业者信息的链接。访问日期：2024 年 5 月 10 日。</li>
+</ol>
+<h4 id="h18-h273">慢性乙型肝炎</h4>
+<p>慢性乙型肝炎是由乙型肝炎病毒引起的、持续 6 个月以上的肝脏炎症。</p>
+<ul>
+<li>
+<p>大多数慢性乙型肝炎患者没有任何症状，但有些人会感觉到全身不适、疲倦和食欲不振。</p>
+</li>
+<li>
+<p>医生根据血液检查结果来诊断乙型肝炎，有时进行肝活检以确定肝脏受损的程度。</p>
+</li>
+<li>
+<p>并非所有的慢性乙型肝炎患者都需要治疗，但如果慢性乙型肝炎损伤肝脏（引起炎症或瘢痕形成），则应开始使用抗病毒药物。</p>
+</li>
+<li>
+<p>用抗病毒药物治疗可以帮助抑制病毒并预防肝脏进一步的炎症和瘢痕形成，可使已受损的部位愈合。然而，并没有治愈方法。</p>
+</li>
+<li>
+<p>慢性乙型肝炎会增加罹患肝癌的风险。</p>
+</li>
+</ul>
+<p>（也请参见肝炎概述、慢性肝炎概述和急性乙型肝炎。）</p>
+<p>美国预计有 862,000 的慢性乙型肝炎患者，而全世界范围内大约有 2.57 亿。</p>
+<p>总体而言，大约 5% 至 10% 的急性乙型肝炎患者会出现慢性乙型肝炎。急性乙型肝炎患者年龄越小，发展为慢性乙型肝炎的风险越高：</p>
+<ul>
+<li>
+<p>婴儿：90%</p>
+</li>
+<li>
+<p>1～5 岁的儿童：25 至 50%</p>
+</li>
+<li>
+<p>成人：大约 5%</p>
+</li>
+</ul>
+<p>如果孕妇的乙型肝炎病毒水平（病毒载量）高，则在妊娠最后三个月内通常给予抗病毒药物，以防止病毒传播给婴儿。</p>
+<p>约有 40% 接受血液透析治疗人群和高达 20% 免疫系统受损人群的急性乙型肝炎会变为慢性。</p>
+<p>乙型肝炎患者病情可能会恶化，有时病情加重很迅速，但有时数十年才会恶化，进而导致肝硬化。慢性乙型肝炎还会增加罹患肝癌的风险。约 20%
+的慢性乙型肝炎患者会发生肝硬化或肝癌，并可能过早死亡。</p>
+<p>许多患有慢性乙型肝炎的人也患有慢性丁型肝炎。如果不治疗，这种合并感染会导致多达 70% 的受影响人群出现肝硬化。</p>
+<h5 id="h18-h274">慢性乙型肝炎的症状</h5>
+<p>慢性乙型肝炎的症状根据肝脏受损的程度而不同。</p>
+<p>许多慢性乙型肝炎患者，特别是儿童，没有症状。有症状的人通常会感到全身不适、疲倦和食欲不振。有些人有低烧，上腹部有隐约的不适感。</p>
+<p>通常，当肝病进展并有肝硬化证据时，才会开始出现特定症状。症状可能包括</p>
+<ul>
+<li>
+<p>脾脏肿大</p>
+</li>
+<li>
+<p>皮肤上可见小蜘蛛状的血管（称为蜘蛛痣）</p>
+</li>
+<li>
+<p>手掌发红</p>
+</li>
+<li>
+<p>腹部内积聚液体（腹水）</p>
+</li>
+<li>
+<p>出血倾向（凝血障碍）</p>
+</li>
+<li>
+<p>食管静脉曲张引起的消化道出血</p>
+</li>
+<li>
+<p>黄疸（皮肤和眼白黄染）</p>
+</li>
+<li>
+<p>由于肝功能不全导致的脑功能恶化（肝性脑病）</p>
+</li>
+</ul>
+<p>脑功能退化是由于有毒物质在血液中积聚并进入大脑。正常肝脏可清除血液中的这些有毒物质，将其分解后作为无害副产物排泄至胆汁或血液。严重受损的肝脏不能将它们清除。</p>
+<p>患者有出血倾向，因为受损的肝脏不能够合成足够的帮助血液凝结的蛋白质。</p>
+<h5 id="h18-h275">慢性乙型肝炎的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>在下列情况下，医生可能会怀疑慢性乙型肝炎</p>
+<ul>
+<li>
+<p>患者存在典型的症状。</p>
+</li>
+<li>
+<p>血液测试（由于其他原因而进行）检测到异常高的肝脏酶。</p>
+</li>
+<li>
+<p>患者以前被诊断患有急性乙型肝炎。</p>
+</li>
+</ul>
+<p>慢性肝炎检测通常开始于血液检查，以评估肝功能是否正常、有无损伤（肝脏检测）。肝脏检测用于测定肝脏所产生的肝酶和其他物质的水平。这些检查可以帮助确定肝损伤的严重程度。</p>
+<p>如果检查提示肝炎，医生会进行其他血液检查，以检查乙型和丙型肝炎病毒。两者均可引起慢性肝炎。这些血液检查可识别特定病毒的部分成分（抗原）、身体产生用于抵抗病毒的特异性抗体，有时也可以识别病毒的基因物质（RNA
+或 DNA）。如果医生高度怀疑只有乙型肝炎，他们可能只对该病毒进行血液检查。</p>
+<p>医生进行血液检查以测量病毒载量，即存在的乙型肝炎病毒基因物质 (DNA) 的量。</p>
+<p>如果慢性乙型肝炎得到确诊，医生往往还会检测丁型肝炎抗体（患者也可能存在丁型肝炎），以及检测 HIV
+感染和丙型肝炎，因为这些感染通常以相同的方式传播（通过接触体液，如血液或精液）。</p>
+<p>有时进行肝活检或其他检测以确定肝脏受损程度有多严重。</p>
+<h6 id="h18-h276">肝癌筛查</h6>
+<p>慢性乙型肝炎患者需进行肝癌筛查：</p>
+<ul>
+<li>
+<p>每 6 个月进行一次超声检查</p>
+</li>
+<li>
+<p>有时进行血液检查以检测甲胎蛋白的水平</p>
+</li>
+</ul>
+<p>甲胎蛋白——一种通常由胎儿不成熟肝细胞所产生的蛋白质——一般在肝癌患者体内的水平会升高。</p>
+<h5 id="h18-h277">慢性乙型肝炎的治疗</h5>
+<ul>
+<li>
+<p>抗病毒药物</p>
+</li>
+<li>
+<p>有时需进行肝移植</p>
+</li>
+</ul>
+<p>在患者有以下一种或多种情况时使用<strong>抗病毒药物</strong> ：</p>
+<ul>
+<li>
+<p>异常升高的肝酶</p>
+</li>
+<li>
+<p>高病毒载量（血液中乙型肝炎病毒 DNA 的量）</p>
+</li>
+<li>
+<p>疾病恶化的症状</p>
+</li>
+<li>
+<p>活检结果表明肝脏损伤仍在继续</p>
+</li>
+</ul>
+<p>乙型肝炎抗病毒药物治疗可以防止进一步损伤肝脏，并可使任何已损伤的部位愈合。大多数接受慢性乙型肝炎治疗的人必须无限期地接受治疗。然而，这些药物不能治愈该疾病。</p>
+<p>过早停止治疗可能导致复发，这可能是严重的。但是，如果血液检查不再检测到任何活跃的乙型肝炎病毒感染，治疗可能会停止。</p>
+<p>通常首先使用以下其中一种抗病毒药物：</p>
+<ul>
+<li>
+<p>恩替卡韦</p>
+</li>
+<li>
+<p>替诺福韦</p>
+</li>
+<li>
+<p>聚乙二醇干扰素 α</p>
+</li>
+</ul>
+<p>这些药物为口服药，非常有效，副作用较少。有些人可能会停用这些药物，但许多人不得不无限期使用。</p>
+<p>有时可使用的其他药物包括阿德福韦、拉米夫定和替比夫定。然而，这些药物已不再首先使用，因为它们会增加副作用的风险，并且可能失去其有效性（称作耐药性）。</p>
+<p>对于严重肝功能损伤，应考虑进行<strong>肝移植</strong> 。移植的肝脏更可能存活，并且如果存在下列情况则乙肝不太可能复发</p>
+<ul>
+<li>
+<p>慢性乙型肝炎患者长期使用抗病毒药物。</p>
+</li>
+<li>
+<p>他们在移植前和移植后（常见）都接受肝炎免疫球蛋白治疗。</p>
+</li>
+</ul>
+<p>乙型肝炎免疫球蛋白是从具有高水平乙型肝炎抗体的人的血液中获得的。它通过注入肌肉或静脉给药。它可以帮助机体抵御感染。</p>
+<h5 id="h18-h278">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资源的内容不承担责任。</p>
+<ol>
+<li>美国疾病控制与预防中心: 乙型肝炎：本网站提供了乙型肝炎概述（包括定义、统计、传播和筛查）和乙型肝炎疫苗、症状、诊断和治疗信息的链接以及医疗保健从业者信息的链接。访问日期：2024 年 5 月 10 日。</li>
+</ol>
+<h4 id="h18-h279">丙型肝炎，急性</h4>
+<p>急性丙型肝炎是由丙型肝炎病毒引起的、持续数周至 6 个月的肝脏炎症。</p>
+<ul>
+<li>
+<p>丙型肝炎通过接触受感染患者的血液或其他体液传播，例如人们共用未经灭菌的针头注射非法药物。</p>
+</li>
+<li>
+<p>通常，急性丙型肝炎无症状</p>
+</li>
+<li>
+<p>医生根据血液检查结果来诊断急性丙型肝炎。</p>
+</li>
+<li>
+<p>目前，没有疫苗可预防感染。</p>
+</li>
+<li>
+<p>通常，对于急性丙型肝炎，无特异性的治疗方法推荐。</p>
+</li>
+</ul>
+<p>（也请参见肝炎概述、急性病毒性肝炎概述和慢性丙型肝炎。）</p>
+<p>在美国，2021 年报告了超过 5,000 例急性丙型肝炎病例。但是，由于许多病例未被确认或未被报告，2019 年新感染的实际数量估计超过 57,500
+例。自 2013 年以来，美国的急性丙型肝炎患者数量一直在增加。</p>
+<p>大约有五分之一的酒精相关性肝病患者伴有丙型肝炎，其原因不明。在这些人中，酒精和丙肝共同加剧肝脏的炎症和瘢痕形成（肝硬化）。</p>
+<h5 id="h18-h280">丙型肝炎的传播</h5>
+<p>丙型肝炎通常通过接触感染者的血液传播。丙型肝炎在人群中的传播途径最常见于共用未经灭菌的针头注射非法药品。通过未经灭菌的针头进行纹身及身体打孔也可传播病毒。</p>
+<p>输血或器官移植途径传播是可能的，但是少见。在 1992 年开始广泛筛查血液制品的丙型肝炎病毒之前，这种传播在美国很普遍。</p>
+<p>性传播及母婴垂直传播途径少见。</p>
+<p>为什么有时候有的人患了丙型肝炎却无法确定。</p>
+<h5 id="h18-h281">急性丙型肝炎的症状</h5>
+<p>急性丙型肝炎发病初期通常病情较轻，常无症状。大多数急性丙型肝炎患者不知道他们已感染。</p>
+<p>一些急性丙型肝炎患者有典型的病毒性肝炎症状。这些症状包括</p>
+<ul>
+<li>
+<p>食欲不振（不常见）</p>
+</li>
+<li>
+<p>患病般的感觉（不舒服）</p>
+</li>
+<li>
+<p>发热</p>
+</li>
+<li>
+<p>恶心和呕吐</p>
+</li>
+<li>
+<p>黄疸（皮肤和眼白黄染）</p>
+</li>
+</ul>
+<p>急性丙型肝炎很少变得严重（暴发性）。</p>
+<p>至少 75% 的丙型肝炎会变成慢性。慢性丙型肝炎通常症状较轻微。然而，随着时间的推移，约 20% 至 30%
+的慢性丙型肝炎患者会出现肝硬化。也可出现肝癌，但通常仅在出现肝硬化后。</p>
+<h5 id="h18-h282">急性丙型肝炎的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>在下列情况下医生会怀疑急性丙型肝炎</p>
+<ul>
+<li>
+<p>患者有急性肝炎的症状。</p>
+</li>
+<li>
+<p>血液检查（肝脏检测）检测肝脏炎症（肝炎）。</p>
+</li>
+<li>
+<p>患者有丙型肝炎的风险因素。</p>
+</li>
+</ul>
+<p>检测通常开始于血液检查，以评估肝功能是否正常、有无损伤（肝脏检测）。肝脏检测用于测定肝脏所产生的肝酶和其他物质的水平。</p>
+<p>如果检查发现肝脏异常，需要进行其他血液检查，以检查是否有肝炎病毒感染。这些血液检查可识别特定病毒的部分成分（抗原）、身体产生用于抵抗病毒的特异性抗体，也可以识别病毒的基因物质（RNA
+或 DNA）。</p>
+<p>进行血液检查用于查找肝炎的其他病因。</p>
+<p>实验室检测</p>
+<p>肝炎全套检测</p>
+<p>丙型肝炎抗体的存在表明患者在其生命中的某一时期感染过丙型肝炎，但不一定仍存在感染。如果发现丙型肝炎抗体，会进行丙型肝炎 RNA
+检测，以确定是目前存在感染，还是过去发生过感染。丙型肝炎抗体不能保护患者免受丙型肝炎的侵袭。（相反，有甲型肝炎和乙型肝炎抗体可防止未来感染这些病毒。）</p>
+<h5 id="h18-h283">急性丙型肝炎的治疗</h5>
+<ul>
+<li>抗病毒药物</li>
+</ul>
+<p>急性丙型肝炎患者在诊断出急性丙型肝炎后，应立即使用治疗慢性丙型肝炎的相同药物治疗。这些药物可能会降低急性丙型肝炎变成慢性的风险。</p>
+<p>丙型肝炎患者应避免饮酒，以免进一步损害肝脏。没有必要避免某些食物或限制活动。患者不应使用可能损害肝脏的药物，如对乙酰氨基酚。</p>
+<p>黄疸消退后，大多数人都可以安全地重新开始工作。</p>
+<h5 id="h18-h284">急性丙型肝炎的预防</h5>
+<p>应该避免高危行为，如共用针头注射非法药物。</p>
+<p>在美国，所有血液捐献者都要接受丙型肝炎检测，以预防丙型肝炎病毒通过输血传播。另外，即使因输血而患上肝炎的几率较小，医生也仅在没有其他治疗选项的情况下才进行输血治疗。这些措施显著降低了因输血而患上肝炎的风险。</p>
+<p>目前，没有疫苗可预防丙型肝炎感染。</p>
+<h5 id="h18-h285">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资源的内容不承担责任。</p>
+<ol>
+<li>美国疾病控制与预防中心: 丙型肝炎：本网站提供了丙型肝炎概述（包括定义和统计）和有关传播、症状、测试、治疗、及丙型肝炎和就业信息的链接，以及医疗保健从业者信息的链接。访问日期：2024 年 5 月 10 日。</li>
+</ol>
+<h4 id="h18-h286">丙型肝炎，慢性</h4>
+<p>慢性丙型肝炎是由丙型肝炎病毒引起的、持续时间超过 6 个月的肝脏炎症。</p>
+<ul>
+<li>
+<p>丙型肝炎通常在它严重损伤肝脏之后才引起症状。</p>
+</li>
+<li>
+<p>医生根据血液检查结果来诊断慢性丙型肝炎。</p>
+</li>
+<li>
+<p>如果慢性丙型肝炎导致肝硬化，应每 6 个月进行一次肝癌筛查。</p>
+</li>
+<li>
+<p>慢性丙型肝炎用抗病毒药物治疗。</p>
+</li>
+</ul>
+<p>（也请参见肝炎概述、慢性肝炎概述和急性丙型肝炎。）</p>
+<p>约 75% 感染患者的急性丙型肝炎会变成慢性。</p>
+<p>从 2013 年至 2016 年，估计美国有 240 万人患有慢性丙型肝炎。据估计，全世界有 7100 万人患有慢性丙型肝炎。</p>
+<p>慢性丙型肝炎若不加以治疗，约 20% 至 30% 的患者会发展为肝硬化。但这可能需要数十年的时间。通常仅当存在肝硬化时，罹患肝癌风险才会增加。</p>
+<p>丙型肝炎病毒有不同的类型（基因型 1 至 6），有时用不同的药物治疗。</p>
+<h5 id="h18-h287">慢性丙型肝炎的症状</h5>
+<p>很多慢性丙型肝炎患者没有症状。有些人感觉全身不适（不舒服）、食欲不振、疲劳和隐约的腹部不适。</p>
+<p>首先出现的特定症状常为肝硬化或肝硬化并发症的症状。这些症状可能包括</p>
+<ul>
+<li>
+<p>脾脏肿大</p>
+</li>
+<li>
+<p>皮肤上可见小蜘蛛状的血管（称为蜘蛛痣）</p>
+</li>
+<li>
+<p>手掌发红</p>
+</li>
+<li>
+<p>腹部内积聚液体（腹水）</p>
+</li>
+<li>
+<p>出血倾向（凝血障碍）</p>
+</li>
+<li>
+<p>食管静脉曲张引起的消化道出血</p>
+</li>
+<li>
+<p>黄疸（皮肤和眼白黄染）</p>
+</li>
+<li>
+<p>由于肝功能不全导致的脑功能恶化（肝性脑病）</p>
+</li>
+</ul>
+<p>脑功能受损，因为严重受损的肝脏不能正常地从血液清除有毒物质。然后这些物质在血液中积聚并进入大脑。正常肝脏可清除血液中的这些有毒物质，将其分解后作为无害副产物排泄至胆汁（帮助消化的黄绿色液体）或血液（参见肝脏的功能）。治疗肝性脑病可预防脑功能永久性恶化。</p>
+<h5 id="h18-h288">慢性丙型肝炎的筛查</h5>
+<p>某些患者应该与他们的医生谈论接受丙型肝炎检测，无论他们是否有提示肝炎的症状。建议对所有 18 岁或以上的人进行一次常规筛查，无论其风险因素如何。</p>
+<p>对于以下特征的 18 岁以下人群，也建议进行一次筛查：</p>
+<ul>
+<li>
+<p>目前正在使用或曾经注射过非法药物，即使只有一次</p>
+</li>
+<li>
+<p>吸入非法毒品</p>
+</li>
+<li>
+<p>与男性性交的男性</p>
+</li>
+<li>
+<p>目前或曾经接受过长期血液透析治疗</p>
+</li>
+<li>
+<p>有不正常的肝脏检测结果或病因不明的慢性肝病</p>
+</li>
+<li>
+<p>在卫生保健或公共安全领域工作，并因为针刺或其他尖锐物体的伤害而发生丙肝患者血液暴露</p>
+</li>
+<li>
+<p>感染 HIV 或在暴露于 HIV 之前开始使用抗逆转录病毒药物</p>
+</li>
+<li>
+<p>曾经被囚禁过</p>
+</li>
+<li>
+<p>丙型肝炎女性患者的子女</p>
+</li>
+</ul>
+<p>这种测试很重要，因为在人们首次感染几年后，直到感染已经广泛损害肝脏后，症状才可能出现。</p>
+<h5 id="h18-h289">慢性丙型肝炎的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>在下列情况下，医生可能会怀疑慢性丙型肝炎</p>
+<ul>
+<li>
+<p>患者存在典型的症状。</p>
+</li>
+<li>
+<p>血液测试（由于其他原因而进行）检测到异常高的肝脏酶。</p>
+</li>
+<li>
+<p>患者以前被诊断患有急性丙型肝炎。</p>
+</li>
+</ul>
+<p>慢性肝炎检测通常开始于血液检查，以评估肝功能是否正常、有无损伤（肝脏检测）。肝脏检测用于测定肝脏所产生的肝酶和其他物质的水平。这些检查可帮助确立或排除丙型肝炎的诊断并确定肝损害的严重程度。</p>
+<p>如果检查提示肝炎，医生会进行其他血液检查，以检查乙型和丙型肝炎病毒。两者均可引起慢性肝炎。这些血液检查可识别特定病毒的部分成分（抗原）、身体产生用于抵抗病毒的特异性抗体，有时也可以识别病毒的基因物质（RNA
+或 DNA）。如果医生强烈怀疑只患有慢性丙型肝炎，他们可能只针对该病毒进行血液检查。</p>
+<p>如果慢性丙型肝炎得到确诊，医生还会检查 HIV 感染和乙型肝炎，因为这些感染通常以相同的方式传播——通过接触血液或精液等体液传播。</p>
+<p>确诊丙型肝炎后，可进行测试以确定肝脏受损程度有多严重，并检查其他肝病原因。测试可能包括</p>
+<ul>
+<li>
+<p>肝活检（少见）</p>
+</li>
+<li>
+<p>专门的成像检查，如超声弹性成像和磁共振弹性成像</p>
+</li>
+<li>
+<p>血液检查能够检测某些物质（称为标志物）的含量来表明是否有纤维化和纤维化的程度</p>
+</li>
+</ul>
+<p>超声弹性成像和磁共振弹性成像是将声波施加于腹部来确定肝组织的硬度。</p>
+<h6 id="h18-h290">肝癌筛查</h6>
+<p>如果患者患有慢性丙型肝炎且肝脏有大量瘢痕形成（纤维化）或肝硬化，则需进行肝癌筛查：</p>
+<ul>
+<li>
+<p>每 6 个月进行一次超声</p>
+</li>
+<li>
+<p>有时进行血液检查以检测甲胎蛋白的水平</p>
+</li>
+</ul>
+<p>甲胎蛋白——一种通常由胎儿不成熟肝细胞所产生的蛋白质——一般在肝癌患者体内的水平会升高。</p>
+<h5 id="h18-h291">慢性丙型肝炎的治疗</h5>
+<ul>
+<li>抗病毒药物</li>
+</ul>
+<p>慢性丙型肝炎使用抗病毒药物（被称为直接作用抗病毒药物）治疗。通常，几种药物可以一起使用。</p>
+<p>慢性丙型肝炎应进行治疗，除非患者患有对治疗无反应并缩短预期寿命的另一种疾病。</p>
+<p>丙型肝炎的治疗因导致感染的丙型肝炎病毒具体类型（基因型）、肝脏损伤的严重程度和既往丙型肝炎的治疗而异。</p>
+<p>许多直接作用抗病毒药物可用于治疗丙型肝炎。这些药物非常有效，且副作用极小，因为它们直接靶向病毒。它们包括索非布韦、艾尔巴韦、格拉瑞韦、维帕他韦、格卡瑞韦、来迪派韦、伏西瑞韦和哌仑他韦片（均口服）。</p>
+<p>治疗可持续 8 到 24 周。治疗丙型肝炎可消除体内病毒，并由此阻止炎症发生，防止瘢痕形成，减少发生肝硬化的风险。</p>
+<p>利巴韦林是一种抗病毒药物，有时会加入治疗方案，以提高抗病毒药物的有效性。</p>
+<p>如慢性丙型肝炎有严重的肝损伤，可进行肝移植。肝移植后，丙型肝炎患者经常接受抗病毒药物治疗，这可以提高治愈的机会。</p>
+<p>治疗完成后，医生会进行血液检查，以确定有多少病毒的基因物质存在。如果在治疗完成后的 12 周内未检测到任何基因物质，患者可能会被治愈。</p>
+<h5 id="h18-h292">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资源的内容不承担责任。</p>
+<ol>
+<li>美国疾病控制与预防中心: 丙型肝炎：本网站提供了丙型肝炎（包括定义和统计）的概述以及有关传播、症状、检测、治疗和丙型肝炎和就业的信息。访问日期：2024 年 5 月 10 日。</li>
+</ol>
+<h4 id="h18-h293">丁型肝炎</h4>
+<p>丁型肝炎病毒是仅在患有乙型肝炎的人中发生的肝脏感染。</p>
+<ul>
+<li>
+<p>丁型肝炎可通过接触血液和其他体液传播。</p>
+</li>
+<li>
+<p>合并感染丁型肝炎通常会使乙型肝炎症状加重。</p>
+</li>
+<li>
+<p>医生根据血液检查结果来诊断慢性丁型肝炎。</p>
+</li>
+<li>
+<p>急性丁型肝炎没有特异性治疗，但慢性丁型肝炎可以用干扰素 α 治疗。</p>
+</li>
+</ul>
+<p>（也请参见肝炎概述、急性病毒性肝炎概述、慢性肝炎概述、急性乙型肝炎和慢性乙型肝炎。）</p>
+<p>丁型肝炎在美国相对少见。它可以是持续时间很短的急性感染或持续 6 个月以上的慢性感染。</p>
+<p>丁型肝炎仅存在于合并感染急性乙型肝炎或慢性乙型肝炎的患者。丁型肝炎病毒是一种不完全的病毒，需要乙型肝炎病毒的帮助才能复制。</p>
+<p>全球约有 1500 至 2000 万人患有慢性乙型肝炎和丁型肝炎合并感染。</p>
+<h5 id="h18-h294">丁型肝炎的传播</h5>
+<p>丁型肝炎可通过接触血液和其他体液传播。丁型肝炎最常发生在共用未经灭菌针头注射非法药品的人群中。它也可以通过性行为传播。</p>
+<h5 id="h18-h295">丁型肝炎的症状</h5>
+<p>与丁型肝炎的合并感染常使乙型肝炎感染更为严重。</p>
+<p>乙型肝炎和丁型肝炎的慢性合并感染若不加以治疗，可导致肝脏严重瘢痕形成（肝硬化）。</p>
+<p>乙型肝炎和丁型肝炎的合并感染可导致暴发性肝炎（一种非常严重的肝炎）。暴发性肝炎病情的进展可能会非常快。正常情况下本可由肝脏代谢去除的有毒物质会在血液中积累并进入大脑，引发肝性（门体循环）脑病。患者可在数天至数周内陷入昏迷。暴发性肝炎可致命，特别是在成年患者中。</p>
+<h5 id="h18-h296">丁型肝炎的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>在下列情况下，医生可能会怀疑丁型肝炎</p>
+<ul>
+<li>
+<p>急性乙型肝炎异常严重（合并感染）。</p>
+</li>
+<li>
+<p>在慢性乙型肝炎感染患者中，慢性乙型肝炎会突然变得更加严重（双重感染）。</p>
+</li>
+<li>
+<p>慢性乙型肝炎比通常情况下进展得更快。</p>
+</li>
+</ul>
+<p>如果怀疑患有丁型肝炎，则应进行血液检测，以检测人体免疫系统产生的对抗丁型肝炎病毒的抗体，以确认诊断。</p>
+<h5 id="h18-h297">丁型肝炎的治疗</h5>
+<ul>
+<li>
+<p>一般措施</p>
+</li>
+<li>
+<p>干扰素 α（一种抗病毒药物）</p>
+</li>
+</ul>
+<p>丁型肝炎患者应避免饮酒，以免进一步损害肝脏。没有必要避免某些食物或限制活动。</p>
+<p>尚无针对急性丁型肝炎病毒感染的特异性治疗方法。</p>
+<p>慢性丁型肝炎可以用干扰素 α 治疗，同时治疗并存的乙型肝炎，通常治疗 1 年。</p>
+<p>如果出现暴发性肝炎，肝移植是最有效的治疗方法，也是生存的最大希望，特别是对于成年人。</p>
+<h5 id="h18-h298">丁型肝炎的预防</h5>
+<p>应避免高危行为（如共用针头注射非法药物和有多个性伴侣），以预防感染乙型肝炎，从而进一步预防丁型肝炎。</p>
+<p>尚无丁型肝炎疫苗。但是，如果人们还没有乙型肝炎，他们可以接种乙型肝炎疫苗，乙型肝炎疫苗可以预防丁型肝炎和乙型肝炎。</p>
+<h4 id="h18-h299">戊型肝炎</h4>
+<p>戊型肝炎是由戊型肝炎病毒引起的肝脏炎症。</p>
+<ul>
+<li>
+<p>戊型肝炎通常因人们摄入被感染者的粪便污染的东西而传播。</p>
+</li>
+<li>
+<p>戊型肝炎引起病毒性肝炎的典型症状，包括食欲不振、全身不适和黄疸。</p>
+</li>
+<li>
+<p>医生根据血液检查结果来诊断戊型肝炎。</p>
+</li>
+<li>
+<p>急性戊型肝炎没有特效治疗，但大多数人会完全康复。</p>
+</li>
+</ul>
+<p>（也请参见肝炎概述、急性病毒性肝炎概述和慢性肝炎概述。）</p>
+<p>戊型肝炎通常不会转化为慢性肝炎，但免疫系统受损的人可能会变成慢性肝炎，比如 HIV 感染者或使用免疫系统抑制药物如癌症化疗药物的肿瘤患者。</p>
+<h5 id="h18-h300">戊型肝炎的传播</h5>
+<p>戊型肝炎主要是人们摄入被感染者的粪便污染的东西而传播（称为粪口途径）。</p>
+<p>戊型肝炎偶尔会引起大面积流行，它通常与粪便污染的水源密切相关。大面积的流行仅出现在中国、印度、墨西哥、秘鲁、俄罗斯、巴基斯坦和中非及北非，美国和西欧没有出现过。在有有效的常规卫生措施的国家，大多数病例是从卫生条件差和安全水源使用受限的国家返回的旅行者。</p>
+<h5 id="h18-h301">戊型肝炎的症状</h5>
+<p>戊型肝炎患者有典型的急性肝炎症状。这些症状包括</p>
+<ul>
+<li>
+<p>食欲不振（不常见）</p>
+</li>
+<li>
+<p>患病般的感觉（不舒服）</p>
+</li>
+<li>
+<p>恶心和呕吐</p>
+</li>
+<li>
+<p>发热</p>
+</li>
+<li>
+<p>腹痛</p>
+</li>
+<li>
+<p>黄疸（皮肤和眼白黄染）</p>
+</li>
+<li>
+<p>瘙痒</p>
+</li>
+</ul>
+<p>黄疸的发生是因为受损的肝脏不能像正常那样从血液中去除胆红素。然后，胆红素会在血液中积聚并沉积在皮肤上，导致瘙痒。胆红素是在红细胞正常分解过程中作为废物产生的黄色色素。</p>
+<p>虽然罕见，但戊丁型肝炎仍可引起严重的症状，尤其对于孕妇。在孕妇中，伴有肝衰竭体征的重度肝炎（暴发性肝炎）和死亡的风险增加。</p>
+<h5 id="h18-h302">戊型肝炎的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>医生基于黄疸等典型症状怀疑肝炎。</p>
+<p>肝炎的检测通常开始于血液检查，以评估肝功能是否正常、有无损伤（肝脏检测）。肝脏检测用于测定肝脏所产生的肝酶和其他物质的水平。这些检查可以帮助确定肝损伤的严重程度。</p>
+<p>如果检查提示肝炎，医生会进行其他血液检查，以检查肝炎病毒。这些血液检查可识别特定病毒的部分成分（抗原）、身体产生用于抵抗病毒的特异性抗体，有时也可以识别病毒的基因物质（RNA
+或 DNA）。</p>
+<p>医生不会对戊型肝炎患者进行常规检测。但是，当存在以下两种情况时，应进行血液检测，以检测人体免疫系统针对戊型肝炎病毒所产生的抗体（如果有的话）：</p>
+<ul>
+<li>
+<p>测试没有检测出甲型肝炎、乙型肝炎和丙型肝炎，但是该患者有病毒性肝炎的典型表现。</p>
+</li>
+<li>
+<p>该患者最近去过一个戊型肝炎很常见的地区。</p>
+</li>
+</ul>
+<h5 id="h18-h303">戊型肝炎的治疗</h5>
+<ul>
+<li>
+<p>一般措施</p>
+</li>
+<li>
+<p>利巴韦林可能用于治疗慢性戊型肝炎</p>
+</li>
+</ul>
+<p>戊型肝炎患者应避免饮酒，以免肝脏进一步受损。没有必要避免某些食物或限制活动。</p>
+<p>尚无针对急性戊型肝炎感染的特异性治疗方法。</p>
+<p>如果出现瘙痒，口服考来烯胺可缓解瘙痒。</p>
+<p>利巴韦林（一种抗病毒药物）用药 12 周，可有效治疗罕见的慢性戊型肝炎病例，但需要进一步的研究。</p>
+<p>黄疸消退后，大多数人都可以安全地重新开始工作。</p>
+<h5 id="h18-h304">戊型肝炎的预防</h5>
+<p>良好的卫生条件和个人卫生习惯可预防戊型肝炎。前往卫生条件不佳的国家的游客应避免饮用未净化的水，以降低感染风险。水的沸腾和氯化可使戊型肝炎病毒失活。</p>
+<p>在中国，戊型肝炎较为常见，目前已有疫苗可用。这种疫苗在美国未上市。</p>
+<h3 id="h18-h305">肝脏肿瘤</h3>
+<h4 id="h18-h306">肝脏肿瘤概述</h4>
+<p>肝脏肿瘤可以是非癌性（良性）的或者是癌性（恶性）的。</p>
+<p><strong>癌性肝肿瘤</strong> 又分为原发性（起源于肝脏）或转移性（由身体其他部位转移而来）。</p>
+<p><strong>良性肝脏肿瘤</strong> 相对常见，而且通常不引起症状。但在罕见病例中，这些肿瘤会导致腹部右上部的不适，或造成肝脏肿大或血液流入腹腔。非癌性肝肿瘤包括</p>
+<ul>
+<li>
+<p>血管瘤</p>
+</li>
+<li>
+<p>肝囊肿</p>
+</li>
+<li>
+<p>肝脏肉芽肿</p>
+</li>
+<li>
+<p>大多数肝细胞腺瘤</p>
+</li>
+</ul>
+<p>大多数非癌性肿瘤病例是仅在患者因不相关原因做影像学检查，如超声、计算机断层扫描 (CT) 或磁共振成像 (MRI)
+时发现。即使良性肿瘤存在，肝脏的功能也可以正常的运转，因此评估肝脏的血液检查结果一般是正常的。患者可能需要治疗，也可能无需治疗。</p>
+<p>您知道吗……</p>
+<ul>
+<li>大部分良性肝脏肿瘤都是当患者因其他原因进行某项影像学检查（例如超声检查）时被偶然发现的。</li>
+</ul>
+<p>实验室检测</p>
+<p>肝功检查</p>
+<h5 id="h18-h307">囊肿</h5>
+<p>肝脏上有时可形成囊肿，大部分不会引发任何症状或健康问题。它们常常偶然被影像学检查所发现。</p>
+<p>偶尔，如果囊肿非常大，可压迫其他器官和／或引起疼痛。在这些情况下，可以通过皮肤（需要或不需要手术切口）引流囊肿。然而，囊肿经常复发。如果囊肿复发并影响生活质量或引起其他重大问题，医生可能会建议肝移植。但这很少见。</p>
+<p>偶尔能见到患者出生时就肝脏上就有多发的囊肿（这种疾病称为叫“多囊肝”）；通常，这些患者在其他器官上也有囊肿，如肾脏（一种称为多囊性肾病的疾病）。肝脏虽然增大，但是通常可以运转正常。</p>
+<h5 id="h18-h308">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国癌症协会</p>
+</li>
+<li>
+<p>美国肝脏基金会</p>
+</li>
+</ol>
+<h4 id="h18-h309">肝血管瘤</h4>
+<p>肝血管瘤是一种由异常的血管团所组成的肝脏的良性肿瘤。</p>
+<p>（也请参见肝脏肿瘤概述。）</p>
+<p>在美国，有多达 20% 的成年人（多为女性）患有无症状的较小的肝血管瘤。这类肿瘤通常只是患者因不相关原因做超声、计算机断层扫描 (CT) 或磁共振成像
+(MRI) 检查时被发现（参见肝脏及胆囊影像学检查）。它并不需要治疗。</p>
+<p>肝血管瘤极少引起症状。大于 4 厘米（1.5
+英寸）左右的肝血管瘤更有可能引发症状。这类肿瘤可导致腹部不适和腹胀，偶见食欲不振、恶心、少量进食后即有饱腹感或疼痛。</p>
+<p>在婴儿中，肝血管瘤通常可以自行消失。然而，肝血管瘤偶尔会很巨大，从而引起症状，如广泛的血栓形成和心力衰竭。这种肿瘤需要治疗，治疗包括药物（如皮质类固醇和其他免疫治疗药物）、阻断血管瘤供血的手术（称为选择性肝动脉栓塞），有时需要手术切除血管瘤，及在极少情况下需要肝移植。</p>
+<h5 id="h18-h310">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>美国肝脏基金会</li>
+</ol>
+<h4 id="h18-h311">肝脏肉芽肿</h4>
+<p>肝肉芽肿是因患特定疾病或使用某些药物在肝脏中形成的小的异常细胞团块。</p>
+<p>（也请参见肝脏肿瘤概述。）</p>
+<p>肉芽肿是机体的免疫细胞聚集在一起，抵御肝脏中的刺激物或外来侵入物质的一种免疫反应，尽管肝脏相关血液检查结果可能异常，但肝功能通常不受影响。在因身体对药物或感染的反应而引发的广泛炎症中，可能会形成肉芽肿。若炎症广泛扩展，肝脏功能可能异常。罕见情况下，炎症会导致瘢痕组织形成和静脉（将血流由肠道运输到肝脏的静脉）压力升高（称为门静脉高压）。</p>
+<p>肉芽肿通常不会引发症状，但是导致其出现的疾病可以引发症状。</p>
+<p>肉芽肿有很多病因。最常见的是</p>
+<ul>
+<li>
+<p>某些药物</p>
+</li>
+<li>
+<p>某些可以影响全身的疾病（通常为感染，如结核病和血吸虫病）</p>
+</li>
+<li>
+<p>药源性肝损害</p>
+</li>
+<li>
+<p>霍奇金淋巴瘤和非霍奇金淋巴瘤</p>
+</li>
+<li>
+<p>炎症性疾病，如结节病</p>
+</li>
+</ul>
+<p>肉芽肿较少见于肝脏疾病患者，但可见于原发性胆汁性胆管炎患者。</p>
+<h5 id="h18-h312">肝脏肉芽肿的症状</h5>
+<p>肝肉芽肿本身常不会引发症状。肝脏可能会轻微增大，出现轻度黄疸（皮肤和眼白黄染）。其他症状，则来自于导致肉芽肿出现的原发疾病。由结节病所导致的肝肉芽肿可自行消失或持续存在多年却不引发明显的临床症状。</p>
+<p><strong>特发性肉芽肿性肝炎</strong> 是一种病因尚不明确的罕见疾病。它会引起肉芽肿、发热、肌肉痛和乏力。这些症状会在多年中会间断出现。</p>
+<h5 id="h18-h313">肝脏肉芽肿的诊断</h5>
+<ul>
+<li>
+<p>肝脏影像学检查</p>
+</li>
+<li>
+<p>有时进行肝活检</p>
+</li>
+</ul>
+<p>医生询问患者治疗性药物和非法药物的使用情况，以及是否患有其他可能引起肉芽肿的疾病。医生也需做评估肝脏的血液检查及影像学检查，如超声、计算机断层扫描 (CT)
+或磁共振成像 (MRI)。不过，检查结果可能不是确诊的依据。可能需要进行肝活检（用穿刺针取一小块肝组织样本在显微镜下检查）以确诊。</p>
+<p>并可能需进行其他检查（如培养）以确定原因。</p>
+<h5 id="h18-h314">肝脏肉芽肿的治疗</h5>
+<ul>
+<li>
+<p>基础疾病的治疗</p>
+</li>
+<li>
+<p>对于结节病，有时使用皮质类固醇</p>
+</li>
+</ul>
+<p>要治疗基础疾病。停止使用可能导致肉芽肿的药物或者治疗诱发肉芽肿的感染，通常会使肉芽肿消失。</p>
+<p>有时可用皮质类固醇来治疗结节病，但它是否能防止疾病的进展尚不确定。</p>
+<h5 id="h18-h315">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>美国肝脏基金会</li>
+</ol>
+<h4 id="h18-h316">肝细胞腺瘤</h4>
+<p>肝细胞腺瘤是一种不常见的非癌性肝脏肿瘤，它可能会被误诊为肝癌，极少数可发生破裂出血或者癌变。</p>
+<p>肝细胞腺瘤主要发生在育龄妇女，特别是使用口服避孕药的女性。</p>
+<p>这类肿瘤通常不引起症状，因此，大多数都未被发现。大的腺瘤会引起右上腹疼痛。较大的肝细胞腺瘤可能会突然破裂出血并流入腹腔，需要急诊手术。极少数情况下，这些肿瘤会发生癌变。</p>
+<p>当影像学检查，如超声检查、计算机断层扫描 (CT) 或磁共振成像 (MRI) 发现异常的时候，通常怀疑腺瘤。有时需进行肝活检来确诊。</p>
+<p>由口服避孕药所引起的肝细胞腺瘤，停药后往往会消失。如果腺瘤较大或者位置接近肝脏表面或在男性身上发现，则建议手术治疗，因为此种情况有出血的风险。</p>
+<p>（也请参见肝脏肿瘤概述。）</p>
+<h5 id="h18-h317">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>美国肝脏基金会</li>
+</ol></div>
+<div class="pager"><a href="section_17.html"><span class="dir">上一节</span>耳鼻喉疾病</a><a href="section_19.html" style="text-align:right"><span class="dir">下一节</span>肺及气道疾病</a></div>
+</div>
+<button class="totop" id="totop" onclick="scrollTo(0,0)" title="回到顶部">↑</button>
+<script>
+(function(){
+  // 跨页锚点：直接定位，不要从顶部缓慢滑下来
+  if(location.hash){
+    var hit=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(hit){
+      var sb=document.documentElement.style.scrollBehavior;
+      document.documentElement.style.scrollBehavior='auto';
+      hit.scrollIntoView();
+      setTimeout(function(){document.documentElement.style.scrollBehavior=sb||'';},0);
+    }
+  }
+  var bar=document.getElementById('bar'),totop=document.getElementById('totop');
+  function onScroll(){
+    var h=document.documentElement;
+    var top=h.scrollTop||document.body.scrollTop;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(top/max*100):0)+'%';
+    totop.classList.toggle('show',top>600);
+    spy();
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // 字号
+  function setFs(d){
+    var cur=parseFloat(getComputedStyle(document.body).fontSize);
+    var n=Math.min(22,Math.max(14,cur+d*0.5));
+    document.body.style.fontSize=n+'px';
+    localStorage.setItem('docfs',n);
+  }
+  window.setFs=setFs;
+  var saved=localStorage.getItem('docfs');
+  if(saved) document.body.style.fontSize=saved+'px';
+
+  // 页码
+  var pgOn=localStorage.getItem('showpg')==='1';
+  function applyPg(){
+    document.body.classList.toggle('hide-pg',!pgOn);
+    document.getElementById('pgBtn').classList.toggle('on',pgOn);
+  }
+  window.togglePg=function(){pgOn=!pgOn;localStorage.setItem('showpg',pgOn?'1':'0');applyPg();};
+  applyPg();
+
+  // 目录筛选
+  var f=document.getElementById('olFilter');
+  f.addEventListener('input',function(){
+    var v=f.value.trim();
+    document.querySelectorAll('#outline details').forEach(function(d){
+      d.classList.toggle('hidden', v && d.textContent.indexOf(v)<0);
+      if(v) d.open=true;
+    });
+    document.querySelectorAll('#outline .leaf').forEach(function(a){
+      a.classList.toggle('hidden', v && a.textContent.indexOf(v)<0);
+    });
+  });
+
+  // 滚动高亮
+  var links={},ids=[];
+  document.querySelectorAll('#outline a[href^="#"]').forEach(function(a){
+    var id=a.getAttribute('href').slice(1); links[id]=a; ids.push(id);
+  });
+  var current=null;
+  function spy(){
+    var best=null;
+    for(var i=0;i<ids.length;i++){
+      var el=document.getElementById(ids[i]);
+      if(!el) continue;
+      if(el.getBoundingClientRect().top<120) best=ids[i]; else break;
+    }
+    if(best===current) return; current=best;
+    document.querySelectorAll('#outline a.active').forEach(function(a){a.classList.remove('active');});
+    if(best&&links[best]){
+      links[best].classList.add('active');
+      var d=links[best].closest('details'); if(d&&!d.open) d.open=true;
+    }
+  }
+
+  // 移动端点目录后关闭
+  document.querySelectorAll('#outline a').forEach(function(a){
+    a.addEventListener('click',function(){document.body.classList.remove('nav-open');});
+  });
+})();
+</script>
+</body></html>

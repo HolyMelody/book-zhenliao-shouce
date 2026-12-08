@@ -1,0 +1,5712 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>默沙东诊疗手册 · 家庭版 · 耳鼻喉疾病</title><style>
+:root{
+  --bg:#f5f6f8; --paper:#ffffff; --ink:#1b1f24; --ink2:#454c54; --muted:#8b929b;
+  --line:#e9ebef; --accent:#0b6b62; --accent-soft:#e9f4f1; --warn:#b42318; --warn-soft:#fff5f4;
+  --shadow:0 1px 2px rgba(16,24,40,.04), 0 10px 30px rgba(16,24,40,.05);
+  --fs:17px; --lh:1.9; --sw:304px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:var(--fs);line-height:var(--lh);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* 顶栏 */
+.topbar{position:fixed;inset:0 0 auto 0;height:56px;z-index:60;display:flex;align-items:center;gap:12px;
+  padding:0 18px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tb-back{font-size:13.5px;color:var(--ink2);white-space:nowrap;padding:6px 10px;border-radius:8px}
+.tb-back:hover{background:#f0f2f5;text-decoration:none}
+.tb-title{font-size:14.5px;font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+.tb-tools{display:flex;align-items:center;gap:4px}
+.tb-btn{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;height:30px;min-width:30px;
+  padding:0 8px;font-size:13px;cursor:pointer;line-height:1}
+.tb-btn:hover{background:#f4f6f8;border-color:#dfe3e8}
+.tb-btn.on{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:transparent}
+.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .1s linear}
+
+/* 侧栏 */
+.sidebar{position:fixed;top:56px;left:0;bottom:0;width:var(--sw);padding:16px 12px 48px;overflow-y:auto;
+  border-right:1px solid var(--line);background:var(--bg);z-index:40}
+.sidebar::-webkit-scrollbar{width:8px}
+.sidebar::-webkit-scrollbar-thumb{background:#d8dce1;border-radius:8px}
+.ol-head{font-size:12px;letter-spacing:.12em;color:var(--muted);margin:4px 0 8px 10px}
+.ol-filter{width:100%;padding:8px 11px;border:1px solid var(--line);border-radius:9px;margin-bottom:12px;
+  font-size:13px;background:#fff;color:var(--ink);outline:none}
+.ol-filter:focus{border-color:#bfe0d8;box-shadow:0 0 0 3px var(--accent-soft)}
+.outline{font-size:13.5px;line-height:1.55}
+.outline details{margin:0}
+.outline summary{list-style:none;cursor:pointer;padding:7px 10px;border-radius:8px;font-weight:600;color:#2b3238;
+  display:flex;gap:7px;align-items:flex-start}
+.outline summary::-webkit-details-marker{display:none}
+.outline summary:before{content:"▸";font-size:10px;color:#aab1b9;line-height:1.9;flex:none;display:inline-block;transition:transform .15s}
+.outline details[open]>summary:before{transform:rotate(90deg)}
+.outline summary:hover{background:#eceff2}
+.outline .leaf{display:block;padding:7px 10px;border-radius:8px;color:var(--ink2);font-weight:600}
+.outline .leaf:hover{background:#eceff2;text-decoration:none}
+.outline .sub{padding:2px 0 8px 0}
+.outline .sub a{display:block;padding:5px 10px 5px 22px;border-radius:8px;color:#3d444c;font-size:13px;
+  line-height:1.5;font-weight:600}
+.outline .sub a.lv4{padding-left:34px;font-size:12.5px;color:#6f777f;font-weight:400}
+.outline .sub a.lv4:hover{color:#2b3238}
+.outline .sub a.lv5,.outline .sub a.lv6{display:none}
+.outline .sub a:hover{background:#eceff2;text-decoration:none}
+.outline a.active{background:var(--accent-soft)!important;color:var(--accent)!important;font-weight:600}
+.outline .hidden{display:none}
+
+/* 正文 */
+.main{margin-left:var(--sw);padding:78px 32px 120px}
+.doc{width:100%;max-width:860px;margin:0 auto;word-wrap:break-word;overflow-wrap:break-word;background:var(--paper);border-radius:16px;padding:56px 64px 88px;box-shadow:var(--shadow)}
+.doc>:first-child{margin-top:0}
+.doc h1{font-size:31px;line-height:1.32;font-weight:700;letter-spacing:-.01em;margin:0 0 10px}
+.doc h2{font-size:23px;line-height:1.45;font-weight:700;margin:2.4em 0 .7em;padding-bottom:.45em;border-bottom:1px solid var(--line)}
+.doc h3{font-size:19.5px;line-height:1.5;font-weight:700;margin:2.1em 0 .5em;scroll-margin-top:72px}
+.doc h4{font-size:17.5px;line-height:1.55;font-weight:600;margin:1.8em 0 .4em;color:#20272e;scroll-margin-top:72px}
+.doc h5{font-size:16px;line-height:1.6;font-weight:600;margin:1.6em 0 .3em;color:#586470}
+.doc p.cap{font-size:15px;line-height:1.85;color:#59636d;margin:1.2em 0 .2em;font-weight:600}
+.doc p.cap+ p{margin-top:.2em}
+.doc h6{font-size:14px;line-height:1.6;font-weight:600;margin:1.4em 0 .2em;color:#7d8791}
+.doc h2:first-of-type{margin-top:1.4em}
+.doc [id]{scroll-margin-top:74px}
+.doc p:has(> a[id]:only-child){margin:0}
+.doc p{margin:0 0 1.05em}
+.doc ul,.doc ol{margin:0 0 1.15em;padding-left:1.45em}
+.doc li{margin:.28em 0}
+.doc li>p{margin:0 0 .3em}
+.doc strong{font-weight:600;color:#101418}
+.doc em{font-style:normal;color:#2a3138;background:#fbf7ea;padding:0 .1em;border-radius:2px}
+.doc blockquote{margin:1.4em 0;padding:14px 18px;background:#f7faf9;border-left:3px solid #9dd0c5;
+  border-radius:0 10px 10px 0;color:var(--ink2);font-size:15.5px;line-height:1.8}
+.doc blockquote p:last-child{margin-bottom:0}
+.doc h1+blockquote{margin:14px 0 30px;padding:14px 18px;background:#fafbfc;border:1px solid var(--line);
+  border-left:3px solid #e2e6ea;border-radius:10px;font-size:13px;line-height:2.05;color:var(--muted)}
+.doc code{background:#f1f3f5;padding:.12em .38em;border-radius:4px;font-size:.9em;font-family:ui-monospace,Consolas,monospace}
+.doc hr{border:none;border-top:1px solid var(--line);margin:2.2em 0}
+.doc img{max-width:100%;height:auto;border-radius:10px}
+.table-wrap{overflow-x:auto;margin:1.4em 0;border:1px solid var(--line);border-radius:10px;-webkit-overflow-scrolling:touch}
+.doc table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.7}
+.doc th,.doc td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.doc th{background:#f7f9fa;font-weight:600;white-space:nowrap}
+.doc tr:last-child td{border-bottom:none}
+
+/* 页码标记 */
+.pgmark{display:flex;align-items:center;gap:14px;margin:26px 0 18px;color:#c2c8cf;
+  font-size:11px;letter-spacing:.14em;user-select:none;font-variant-numeric:tabular-nums}
+.pgmark:before,.pgmark:after{content:"";flex:1;height:1px;background:var(--line)}
+body.hide-pg .pgmark{display:none}
+
+/* 前置页折叠 */
+.front{background:#fafbfc;border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin:18px 0 26px}
+.front summary{cursor:pointer;font-size:13.5px;color:var(--muted);list-style:none}
+.front summary::-webkit-details-marker{display:none}
+.front summary:before{content:"▸ "}
+.front[open] summary:before{content:"▾ "}
+.front .inner{margin-top:14px;font-size:14px;color:var(--muted);line-height:1.8}
+.front .inner h1,.front .inner h2,.front .inner h3{font-size:15px;margin:.8em 0 .3em;border:none;padding:0}
+.front .inner .pgmark{margin:12px 0 10px}
+
+/* 翻页 */
+.pager{max-width:860px;margin:22px auto 0;display:flex;gap:12px;justify-content:space-between}
+.pager a{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 18px;
+  font-size:14px;box-shadow:var(--shadow)}
+.pager a:hover{border-color:#bfe0d8;text-decoration:none}
+.pager .dir{display:block;font-size:12px;color:var(--muted);margin-bottom:2px}
+
+.totop{position:fixed;right:26px;bottom:26px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--ink2);font-size:17px;cursor:pointer;box-shadow:var(--shadow);z-index:50;display:none}
+.totop.show{display:block}
+
+/* 导航首页 */
+.nav{max-width:1080px;margin:0 auto;padding:52px 24px 96px}
+.hero{padding:8px 4px 26px}
+.hero .kicker{font-size:12.5px;letter-spacing:.16em;color:var(--accent);margin-bottom:10px}
+.hero h1{margin:0 0 10px;font-size:34px;line-height:1.3;letter-spacing:-.015em}
+.hero p{margin:0;color:var(--ink2);font-size:15.5px;max-width:640px}
+.searchbox{margin-top:22px;display:flex;gap:10px;max-width:720px}
+.searchbox input{flex:1;padding:15px 18px;border:1px solid var(--line);border-radius:12px;font-size:16px;
+  background:#fff;box-shadow:var(--shadow);outline:none;color:var(--ink)}
+.searchbox input:focus{border-color:#bfe0d8;box-shadow:0 0 0 4px var(--accent-soft)}
+.searchbox button{padding:15px 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer}
+.results{margin-top:14px;max-width:720px}
+.result{display:block;background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 15px;margin:7px 0;font-size:14.5px}
+.result:hover{border-color:#bfe0d8;text-decoration:none}
+.result .meta{color:var(--muted);font-size:12.5px;margin-left:8px}
+
+.danger{background:var(--warn-soft);border:1px solid #f6d5d2;border-radius:14px;padding:18px 22px;margin:8px 0 4px}
+.danger h3{color:var(--warn);margin:0 0 8px;font-size:15.5px}
+.danger ul{margin:0;padding-left:20px;font-size:14.5px;color:#5d3430;line-height:1.85}
+
+.sec{margin-top:44px}
+.sec h2{font-size:19px;margin:0 0 4px;font-weight:700}
+.sec .hint{font-size:13.5px;color:var(--muted);margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;color:var(--ink2);border:1px solid var(--line);border-radius:20px;padding:7px 15px;
+  font-size:13.5px;cursor:pointer}
+.chip:hover{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+.tile h3{margin:0 0 4px;font-size:15.5px;display:flex;align-items:center;gap:8px;font-weight:600}
+.tile h3 .ico{font-size:15px;opacity:.9}
+.tile p{margin:0;font-size:13px;color:var(--muted);line-height:1.65}
+.tile-link{display:block;position:relative;transition:border-color .15s,transform .15s}
+.tile-link:after{content:"→";position:absolute;right:16px;top:14px;color:#c8d0d4;font-size:15px}
+.tile-link:hover:after{color:var(--accent)}
+.tile-link:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px)}
+.tile-link h3{margin-bottom:6px}
+.crow{display:flex;gap:14px;padding:9px 2px;border-bottom:1px solid var(--line);font-size:14px;align-items:baseline}
+.crow:last-child{border-bottom:none}
+.cname{width:112px;flex:none;color:var(--ink);font-weight:600;font-size:13.5px}
+.clinks{display:flex;flex-wrap:wrap;gap:5px 7px}
+.clinks a{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;line-height:1.7;
+  background:#eff2f4;color:#5c656d;transition:background .12s,color .12s}
+.clinks a.l{background:#f6f1ea;color:#7b6a54}
+.clinks a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.catlist{background:#fff;border:1px solid var(--line);border-radius:13px;padding:6px 20px;box-shadow:var(--shadow)}
+.tile .links{display:flex;flex-wrap:wrap;gap:6px 12px}
+.tile .links a{font-size:13px;color:var(--ink2)}
+.tile .links a:hover{color:var(--accent)}
+
+/* 首页核心关注九宫格 */
+.coregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.core{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 16px 14px;
+  position:relative;transition:border-color .15s,transform .15s,box-shadow .15s}
+.core:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px);
+  box-shadow:0 6px 18px rgba(16,24,40,.06)}
+.core .n{display:block;font-size:11px;letter-spacing:.12em;color:#b0b7bf;margin-bottom:7px;
+  font-variant-numeric:tabular-nums}
+.core b{display:block;font-size:15.5px;font-weight:600;color:var(--ink)}
+.core em{display:block;font-style:normal;font-size:13px;color:var(--muted);line-height:1.6;margin-top:4px}
+.core:after{content:"→";position:absolute;right:14px;top:14px;color:#d2d8dd;font-size:13px}
+.core:hover:after{color:var(--accent)}
+.tailnote{margin:14px 0 0;font-size:13px;color:var(--muted);line-height:1.7}
+.tailnote a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+@media (max-width:760px){
+  .coregrid{grid-template-columns:repeat(2,1fr)}
+  .core{padding:13px 14px}
+}
+@media (max-width:470px){
+  .coregrid{grid-template-columns:1fr}
+}
+.bookrow{display:flex;align-items:flex-start;gap:16px;background:#fff;border:1px solid var(--line);
+  border-radius:13px;padding:18px 20px;margin-bottom:10px;box-shadow:var(--shadow)}
+.bookrow .num{font-size:12px;color:var(--muted);letter-spacing:.1em;padding-top:3px;width:26px;flex:none}
+.bookrow h3{margin:0 0 4px;font-size:16px}
+.bookrow p{margin:0 0 8px;font-size:13.5px;color:var(--muted);line-height:1.65}
+.bookrow .tag{color:#9aa2ab!important;font-size:12.5px!important;margin-top:6px!important}
+.bookrow .open{font-size:13.5px;white-space:nowrap;padding-top:2px}
+.steps{counter-reset:s}
+.steps li{margin:.5em 0;font-size:14.5px;color:var(--ink2)}
+.foot{margin-top:52px;font-size:12.5px;color:var(--muted);line-height:1.9;border-top:1px solid var(--line);padding-top:20px}
+.notice{font-size:13px;color:var(--muted);margin-top:8px}
+
+.menu-btn{display:none}
+@media (max-width:1000px){
+  :root{--sw:0px}
+  .sidebar{transform:translateX(-100%);transition:transform .22s ease;width:290px;background:#fff}
+  body.nav-open .sidebar{transform:none;box-shadow:0 10px 40px rgba(0,0,0,.14)}
+  .main{margin-left:0;padding:74px 14px 100px}
+  .doc{padding:30px 22px 56px;border-radius:12px}
+  .doc h1{font-size:25px}.doc h2{font-size:20px}.doc h3{font-size:18px}.doc h4{font-size:16.5px}
+  .tb-title{display:none}
+  .menu-btn{display:inline-block}
+  .nav{padding:34px 16px 80px}
+  .hero h1{font-size:26px}
+  .searchbox{flex-direction:column}
+  .bookrow{flex-direction:column;gap:10px}
+}
+@media print{
+  .topbar,.sidebar,.pager,.totop,.front{display:none}
+  .main{margin:0;padding:0}
+  .doc{box-shadow:none;padding:0;max-width:none}
+  .pgmark{color:#999}
+}
+</style></head><body class="hide-pg">
+<div class="topbar">
+  <button class="tb-btn menu-btn" onclick="document.body.classList.toggle('nav-open')" title="目录">☰</button>
+  <a class="tb-back" href="../index.html">← 首页</a>
+  <div class="tb-title">默沙东诊疗手册 · 家庭版 · 耳鼻喉疾病</div>
+  <div class="tb-tools">
+    <button class="tb-btn" onclick="setFs(-1)" title="缩小字号">A－</button>
+    <button class="tb-btn" onclick="setFs(1)" title="放大字号">A＋</button>
+    <button class="tb-btn" id="pgBtn" onclick="togglePg()" title="显示/隐藏原书页码">页码</button>
+  </div>
+  <div class="progress"><i id="bar"></i></div>
+</div>
+<aside class="sidebar" id="sidebar">
+  <div class="ol-head">本页目录</div>
+  <input id="olFilter" class="ol-filter" placeholder="筛选标题…">
+  <nav class="outline" id="outline"><details open><summary>耳鼻喉疾病</summary><div class="sub"><a class="lv3" href="#h17-h2">耳鼻咽喉的生物学</a><a class="lv4" href="#h17-h3">耳鼻咽喉的生物学特征简介</a><a class="lv4" href="#h17-h4">耳</a><a class="lv4" href="#h17-h10">鼻和鼻窦</a><a class="lv4" href="#h17-h12">喉咙</a><a class="lv4" href="#h17-h13">衰老对耳鼻喉的影响</a><a class="lv3" href="#h17-h14">耳疾病的症状</a><a class="lv4" href="#h17-h15">耳痛</a><a class="lv4" href="#h17-h25">耳溢液</a><a class="lv4" href="#h17-h34">耳鸣或嗡嗡声</a><a class="lv4" href="#h17-h46">头晕和眩晕</a><a class="lv3" href="#h17-h58">鼻和咽部疾病的症状</a><a class="lv4" href="#h17-h59">鼻衄</a><a class="lv4" href="#h17-h75">鼻塞和鼻漏</a><a class="lv4" href="#h17-h88">颈部肿块</a><a class="lv4" href="#h17-h100">喉咙痛</a><a class="lv4" href="#h17-h112">嗅觉和味觉疾病概述</a><a class="lv4" href="#h17-h115">失去嗅觉</a><a class="lv3" href="#h17-h127">听力丧失及耳聋</a><a class="lv4" href="#h17-h128">听力损失</a><a class="lv4" href="#h17-h147">突发性听力损失</a><a class="lv4" href="#h17-h160">听力丧失的管理</a><a class="lv3" href="#h17-h166">内耳疾病</a><a class="lv4" href="#h17-h167">内耳概述</a><a class="lv4" href="#h17-h171">良性阵发性位置性眩晕</a><a class="lv4" href="#h17-h177">由药物引起的耳部疾病</a><a class="lv4" href="#h17-h182">耳带状疱疹</a><a class="lv4" href="#h17-h188">美尼尔氏病</a><a class="lv4" href="#h17-h196">化脓性迷路炎</a><a class="lv4" href="#h17-h201">内耳第三窗综合征</a><a class="lv4" href="#h17-h205">前庭神经元炎</a><a class="lv4" href="#h17-h209">前庭神经鞘瘤</a><a class="lv3" href="#h17-h214">喉部疾病</a><a class="lv4" href="#h17-h215">喉部疾病概述</a><a class="lv4" href="#h17-h216">喉炎</a><a class="lv4" href="#h17-h221">喉含气囊肿</a><a class="lv4" href="#h17-h222">喉气管狭窄</a><a class="lv4" href="#h17-h226">喉肌张力障碍</a><a class="lv4" href="#h17-h228">声带接触性溃疡</a><a class="lv4" href="#h17-h231">声带麻痹</a><a class="lv3" href="#h17-h239">中耳疾病</a><a class="lv4" href="#h17-h240">中耳概述</a><a class="lv4" href="#h17-h241">鼓膜穿孔</a><a class="lv4" href="#h17-h246">气压性中耳炎</a><a class="lv4" href="#h17-h250">耳硬化症</a><a class="lv4" href="#h17-h254">耳部异物</a><a class="lv4" href="#h17-h255">鼓膜炎</a><a class="lv4" href="#h17-h270">乳突炎</a><a class="lv3" href="#h17-h274">口腔和咽喉疾病</a><a class="lv4" href="#h17-h275">腺样体疾病</a><a class="lv4" href="#h17-h280">会厌炎</a><a class="lv4" href="#h17-h286">咽后脓肿</a><a class="lv4" href="#h17-h290">唾液腺疾病</a><a class="lv4" href="#h17-h297">下颌下间隙感染</a><a class="lv4" href="#h17-h302">咽喉感染</a><a class="lv4" href="#h17-h309">扁桃体蜂窝织炎及扁桃体脓肿</a><a class="lv4" href="#h17-h313">Tornwaldt囊肿</a><a class="lv4" href="#h17-h314">腭咽闭合不全</a><a class="lv3" href="#h17-h315">鼻和鼻窦疾病</a><a class="lv4" href="#h17-h316">鼻和鼻窦疾病简介</a><a class="lv4" href="#h17-h317">鼻腔细菌感染</a><a class="lv4" href="#h17-h320">鼻中隔弯曲</a><a class="lv4" href="#h17-h324">鼻息肉</a><a class="lv4" href="#h17-h328">鼻内异物</a><a class="lv4" href="#h17-h329">鼻中隔穿孔</a><a class="lv4" href="#h17-h333">鼻炎</a><a class="lv4" href="#h17-h341">鼻窦炎</a><a class="lv3" href="#h17-h353">外耳疾病</a><a class="lv4" href="#h17-h354">耳堵塞</a><a class="lv4" href="#h17-h367">耳道皮炎</a><a class="lv4" href="#h17-h373">恶性外耳道炎</a><a class="lv4" href="#h17-h378">软骨膜炎</a><a class="lv4" href="#h17-h381">外耳发育异常</a><a class="lv4" href="#h17-h384">耳部肿瘤</a></div></details></nav>
+</aside>
+<div class="main">
+
+<div class="doc" id="doc"><h2 id="h17-h1">耳鼻喉疾病</h2>
+<h3 id="h17-h2">耳鼻咽喉的生物学</h3>
+<h4 id="h17-h3">耳鼻咽喉的生物学特征简介</h4>
+<p>耳鼻咽喉概述</p>
+<p>视频</p>
+<p>耳鼻咽喉彼此距离很近，各有各的功能但彼此相关联。</p>
+<p>耳和鼻是感觉器官，是听觉、平衡觉、嗅觉的必要器官。</p>
+<p>咽喉的主要功能是作为通道，使食物和液体通过它到食管（从咽喉部到胃部的中空管），空气通过它（通过气管）到肺。</p>
+<p>普通医师也经常诊断和处理这些器官的疾病，但是主要由耳鼻喉科医生（也称为耳、鼻、喉科医生或ENT医生）进行专业化的诊治。</p>
+<p>耳、鼻、咽喉</p>
+<h4 id="h17-h4">耳</h4>
+<p>小知识</p>
+<p>耳是司听觉和平衡的器官，由外耳、中耳和内耳三部分组成。</p>
+<p>耳：听觉和平衡器官</p>
+<p>3D 模型</p>
+<p>外耳、中耳、内耳一起将声波转换成神经冲动，传入大脑，感知声音。</p>
+<p>同时内耳有助于维持平衡。</p>
+<p>耳部内视图</p>
+<h5 id="h17-h5">外耳</h5>
+<p>外耳由耳朵的外部（即耳廓）和外耳道（外部的声音通道）组成。</p>
+<p>耳廓由软骨构成支架，外覆皮肤，其形状利于收集声波并通过外耳道传至耳膜（也称鼓膜，是一层将外耳与中耳隔开的薄膜）。</p>
+<h5 id="h17-h6">中耳</h5>
+<p>中耳由鼓膜和一个小的含气的中耳腔构成，中耳腔内有一条由 3
+个小骨头（听骨）组成的链，这条听骨链连接鼓膜和内耳。各听骨以其形状命名。锤骨连接到耳膜。砧骨是锤骨和镫骨中间的骨头，位于卵圆窗中并将其封闭。鼓膜的振动经听骨链机械放大，传至卵圆窗。</p>
+<p>中耳腔内有 2
+条细小的肌肉。鼓膜张肌附着在锤骨上，有助于收缩耳膜，保护耳朵免受身体声音（如咀嚼和叫喊）的影响。镫骨肌附着于镫骨。此肌肉会在听到大声噪音时收缩，使听骨链更为坚硬，这样会传输较小的声音。此反应（称为听觉反射）有助于保护脆弱的内耳免受噪音伤害。</p>
+<p><strong>咽鼓管</strong>
+是连接中耳与鼻后部（鼻咽）气道的小管。此管道可让外部空气进入中耳（耳膜后）。吞咽、咀嚼或打哈欠时咽鼓管开放，使鼓膜内外的压力保持平衡，防止中耳内积液。如果压力不平衡，鼓膜可能凸出（向外推）或凹陷（吸入），可能导致耳部不舒适和听力受损。吞咽或耳部自发的“砰”的一声可以缓解因气压突然变化所致鼓膜内外的压力差，乘坐飞机时经常遇到这种情况。咽鼓管与中耳连接，可以解释为什么上呼吸道感染（如普通感冒）时可导致中耳液体积聚，进而引起感染和疼痛，这是因为上呼吸道感染可引起咽鼓管发炎或阻塞。</p>
+<h5 id="h17-h7">内耳</h5>
+<p>内耳（迷路）是由 2 个主要部分组成的复杂结构：</p>
+<ul>
+<li>
+<p>耳蜗：听觉器官</p>
+</li>
+<li>
+<p>前庭系统：平衡器官</p>
+</li>
+</ul>
+<h6 id="h17-h8">耳蜗</h6>
+<p>耳蜗是一中空的管道，形如蜗牛的壳，充满液体。其内含有的科蒂氏器由 2
+万个特别的细胞（称为毛细胞）构成。这些细胞有细小的毛发状突起（纤毛）伸入液体中。声音振动经中耳听骨链传导至内耳卵圆窗，引起液体移动，从而产生压力波，进而移动纤毛。纤毛运动最终产生神经信号，传送至大脑并被感知为声音。不同频率的声波引起耳蜗不同部位的毛细胞振动，毛细胞将声波转换为神经冲动。如果把耳蜗的线圈“解开”，它就会像钢琴键一样排列，高音调激活靠近圆窗的毛细胞，低音调激活靠近耳蜗顶部的毛细胞。神经冲动会沿着耳蜗神经纤维传输到大脑。圆窗介于充满液体的耳蜗和中耳之间，是一个有膜覆盖的小孔。此窗口有助于抑制由耳蜗中声波引起的压力。</p>
+<p>尽管有听觉反射的保护作用，但强烈的声音仍能损伤和破坏毛细胞。而毛细胞受损伤后不能再生。长期暴露于高强度噪声可引起毛细胞进行性损伤，最终可导致听力下降‭‬，有时候耳内会出现噪声或铃声（‭耳鸣‬）。</p>
+<h6 id="h17-h9">前庭系统</h6>
+<p>前庭系统包括：</p>
+<ul>
+<li>
+<p>两个充满液体的小囊，分别称为球囊和椭圆囊</p>
+</li>
+<li>
+<p>3 根称为半规管的充满液体的管道</p>
+</li>
+</ul>
+<p>这些囊和管道会收集有关头部位置和移动的信息。大脑使用此信息帮助维持平衡。</p>
+<p>球囊和椭圆囊包含的细胞可以感应头部的直线（即前后或上下）移动。</p>
+<p>半规管为 3
+个相互垂直的充满液体的管道，可感觉头部旋转动作。头部运动导致管内液体流动。根据头部运动的方向，液体在一个半规管中的流动性大于其他两个。管道内还包含毛细胞，可以对液体移动做出反应。毛细胞产生的神经冲动将头部运动的方向告诉大脑，这样身体才能作出适当的反应，保持平衡。</p>
+<p>当上呼吸道感染和其他短暂或永久的病变情况下，患者半规管功能可能发生异常，患者有可能失去平衡感觉，或产生运动或旋转的错觉（ 眩晕 ）。</p>
+<h4 id="h17-h10">鼻和鼻窦</h4>
+<p>小知识</p>
+<p>鼻是嗅觉器官，也是空气进出肺部的主要通道，鼻子在空气进入肺部之前将之加温、加湿并清洁。鼻周围的面骨含有空腔称为鼻窦。有 4
+组鼻窦：上颌窦、筛窦、额窦和蝶窦。鼻窦能减轻颅面骨的重量，同时保持骨的强度和形态。充满空气的鼻腔和鼻窦也可增强声音的共鸣。</p>
+<p>鼻窦定位</p>
+<p>外鼻上部的支撑结构由骨质构成，下部由软骨组成。鼻内部是鼻腔，被鼻中隔分为两部分。鼻中隔由骨和软骨组成，从鼻孔向后延伸至鼻咽部。鼻甲的骨质突入鼻腔，使鼻腔形成许多皱褶（鼻甲）。这些鼻甲会大幅增加鼻腔的表面积，从而使热量和水分更有效地交换。在患有哮喘、过敏性疾病、囊性纤维化或者长期服用阿司匹林的患者中，鼻甲之间可能会产生息肉。</p>
+<p>鼻腔的内面有一层血管丰富的黏膜。增加的呼吸面积、丰富的血管能使鼻腔对吸入的空气迅速加温加湿。黏膜细胞产生黏液，带有毛发状突起（纤毛）。黏液能黏附吸入的灰尘颗粒，然后由纤毛向前通过鼻腔或向后通过咽喉排出呼吸道。这种运动有助于清洁进入肺部前的空气。喷嚏是鼻腔受刺激的自主反射，能清洁鼻道，就像咳嗽有助于清洁肺部一样。</p>
+<p>像鼻腔一样，鼻窦内黏膜细胞也能产生黏液和带有纤毛。进入窦腔的灰尘颗粒可被黏液吸附，然后通过纤毛运动经小的鼻窦开口（窦口）排入鼻腔。因为这些开口很小，当发生感冒或过敏的时候，黏膜肿胀，鼻窦引流就容易被阻断。正常鼻窦引流阻塞会导致鼻窦发炎和感染（鼻窦炎）。</p>
+<h5 id="h17-h11">嗅觉</h5>
+<p>鼻最重要的功能之一就是嗅觉。嗅觉感受细胞位于鼻腔上部。这些细胞是具有纤毛的特殊神经细胞。每个细胞的纤毛都对不同的化学物质敏感，受刺激的纤毛产生神经冲动，传到位于鼻上方颅骨内的嗅球的神经细胞。嗅神经再将神经冲动从嗅球直接传向大脑，形成嗅觉。</p>
+<p>嗅觉产生的原理尚不完全清楚，远比味觉复杂。各种气味的种类比味道多很多。进食时的主观味觉（味道）涉及味觉和气味（见图）以及质地和温度。这就是感冒时发生嗅觉下降可能导致不同程度的味觉丧失的原因。由于嗅觉感受器位于鼻腔顶部，所以正常呼吸不会使过多空气通过嗅觉感受器。但当深吸气时可增加到达嗅区的空气，极大增加接触嗅物质的机会。</p>
+<h4 id="h17-h12">喉咙</h4>
+<p>小知识</p>
+<p>喉（咽）位于口腔后方，鼻腔之下，食管气管之上。由上部（鼻咽）、中部（口咽）和下部（喉咽）组成。咽喉是由肌肉构成的管道，食物经过咽喉进入食管，空气经过咽喉进入肺部。与鼻腔、口腔相似，咽喉表面也有黏膜，黏膜内细胞产生黏液也有毛状突起（纤毛）。灰尘颗粒被黏液黏附，通过纤毛排入食管，然后吞入胃内。</p>
+<p><strong>扁桃体</strong>
+是位于口腔后部喉咙（口咽）两侧的小块组织，腺样体位于鼻腔后部（鼻咽）。扁桃体和腺样体由淋巴组织组成，有助于抵抗感染（见图）。它们在儿童期最大，此后，随年龄增长逐渐萎缩。甚至当手术切除扁桃体和腺样体以治疗睡眠呼吸暂停（睡眠中呼吸暂时停止）或防止反复感染（腺样体炎）后，身体仍可抵御感染，因为其余免疫系统仍可抵御感染。</p>
+<p><strong>悬雍垂</strong>
+是咽喉后部两侧扁桃体之间的一个肉眼可见扁平状组织。它的长度不一。作为软颚的一部分，悬雍垂有助于防止食物和液体在吞咽时进入鼻腔，并有助于在说话时形成特定声音。长的悬雍垂可能导致打鼾，偶尔引起阻塞性睡眠呼吸暂停。</p>
+<p>在气管的上方是<strong>声匣</strong>
+（喉腔），含有声带，主要功能是产生声音并通过咳嗽反射防止液体或颗粒进入肺部。当喉部松弛时，声带呈“V”字形，外界空气可自由通过。当声带收缩时，来自肺部的空气通过声带，引起振动，产生声音，再经舌、鼻腔、口腔修饰后形成言语。</p>
+<p><strong>会厌</strong> 是位于喉前上方的软骨，呈扁平状。当吞咽时，会厌封闭喉口，防止食物和液体进入气管。因此，会厌可以保护肺。</p>
+<p>鼻和咽喉内视图</p>
+<p>疾病</p>
+<h4 id="h17-h13">衰老对耳鼻喉的影响</h4>
+<p>衰老对耳鼻喉功能影响程度不一。衰老的影响受许多因素左右，如因过度使用声音产生的磨损、暴露于大的噪声中、感染的累计影响，以及外物（如药物、酒精、烟草等）的影响。一些老年人受影响比其他人大。</p>
+<p>进行性听力损失（老年性聋）常见，特别是对高音调声音的听力损失。听力损伤在老年人群中非常常见，而听力受损的速度会随着年龄增长而增加。超过四分之一的 65
+岁及以上的老人存在听力受损。到 75
+岁，三分之一的人群会有听力受损的迹象。听力受损可以改变一个人理解语言的能力。助听器能够改善很多耳聋患者的听力。当听力非常糟糕以至于助听器无效时，可考虑植入人工耳蜗。人工耳蜗是一种直接刺激听神经对声音做出反应的装置。</p>
+<p>前庭失衡和耳内铃声（耳鸣）在老年人中也更普遍，但并非正常。发生改变的原因是，耳内帮助听力和平衡的结构轻度退化，或者形成肿瘤或疾病。</p>
+<p>嗅觉会随着年龄的增长而降低。嗅觉的下降也会影响味觉，有时使食物味道感觉不一样（也请见随衰老出现的身体变化：口腔和鼻）。</p>
+<p>声音也随着年龄而改变。因为喉部组织变硬，影响声音的质量和音调，导致嘶哑。咽部组织的改变可能导致吞咽时食物或液体漏入气管（误吸）。如果误吸持续存在或很严重，则可以引起肺炎。</p>
+<h3 id="h17-h14">耳疾病的症状</h3>
+<h4 id="h17-h15">耳痛</h4>
+<h5 id="h17-h16">（耳痛；耳痛）</h5>
+<p>耳痛通常只发生在一侧耳。有些人还会出现耳分泌物或者罕见情况下的听力损失。</p>
+<p>耳部内视图</p>
+<h5 id="h17-h17">耳痛的病因</h5>
+<p>耳痛可能是由于耳朵本身的疾病、或附近与耳朵共用脑部神经的某个部位的疾病造成。此类身体部位包括鼻子、鼻窦、喉咙和颞下颌关节(TMJ)。</p>
+<p><strong>急性疼痛</strong> （疼痛持续不到两周）的最常见原因是</p>
+<ul>
+<li>
+<p>中耳感染（中耳炎）</p>
+</li>
+<li>
+<p>外耳感染（外耳炎）</p>
+</li>
+<li>
+<p>突然的压力变化（气压伤）</p>
+</li>
+</ul>
+<p>中耳和外耳感染引起疼痛发炎。中耳感染也会导致耳膜（鼓膜[TM]）后面的压力升高。压力升高不但疼痛，而且会导致鼓膜凸出。鼓膜后面的液体也会导致听力损失，因为鼓膜不能正常振动。耳膜凸起之后，会偶尔破裂，并从耳朵排出少量脓液和/或血液。罕见情况下，中耳感染会扩散到耳后乳突骨（导致乳突炎）。</p>
+<p>糖尿病患者和免疫系统受损（由于 HIV 感染或癌症化疗）的人或慢性肾病患者可能发生特别严重的外耳炎，称为坏死性外耳炎（以前称为恶性外耳炎）。</p>
+<p>飞机飞行和潜水期间的压力变化会引起耳朵疼痛（另见耳部气压伤）。当连接中耳和鼻后部的管（咽鼓管）被阻塞或无法正常发挥功能时，会发生此类耳痛。这种堵塞或功能障碍会导致中耳压力与外界压力失衡。压力差会推动或拉动耳膜，引起疼痛。在极端情况下，压力变化也可能导致鼓膜破裂。</p>
+<p><strong>慢性疼痛</strong> （疼痛持续超过 2 至 3 周）的最常见原因是</p>
+<ul>
+<li>
+<p>颞下颌关节(TMJ)疾病</p>
+</li>
+<li>
+<p>慢性咽鼓管功能不全</p>
+</li>
+<li>
+<p>慢性外耳感染</p>
+</li>
+<li>
+<p>偏头疼</p>
+</li>
+</ul>
+<p>慢性疼痛的一个相对少见原因是影响喉（喉头）或喉（声道）疾病所致的疼痛，如癌症（称为牵涉痛）。</p>
+<p>耳痛</p>
+<p>3D 模型</p>
+<h5 id="h17-h18">耳痛评估</h5>
+<p>下面的信息可以帮助耳痛患者确定何时需要就诊，并帮助他们了解在就诊过程中会发生什么。</p>
+<h6 id="h17-h19">警示体征</h6>
+<p>耳痛的人群在产生以下症状和体征时应当引起关注：</p>
+<ul>
+<li>
+<p>糖尿病、免疫系统受损或慢性肾病</p>
+</li>
+<li>
+<p>耳朵后面红肿</p>
+</li>
+<li>
+<p>耳道开口处严重肿胀</p>
+</li>
+<li>
+<p>从耳朵排出液体</p>
+</li>
+<li>
+<p>发热</p>
+</li>
+<li>
+<p>慢性疼痛，尤其是还有其它头部/颈部症状的人（如声音嘶哑、吞咽困难或鼻塞）</p>
+</li>
+<li>
+<p>患者在睡眠中被痛醒</p>
+</li>
+</ul>
+<h6 id="h17-h20">何时就医</h6>
+<p>出现警示体征或耳溢液的人应尽快去看医生，除非唯一的警示体征是慢性疼痛。而一个星期左右的延迟不会对人体有害。出现急性疼痛的人应该在几天之内去看医生（或如果疼痛严重应更早）。</p>
+<h6 id="h17-h21">医生会怎么做</h6>
+<p>医生首先询问有关患者症状和病史的问题。然后医生重点进行耳、鼻、喉的体检。他们在病史和体格检查时的发现通常会提示耳痛的原因和可能需要进行的检查（见表格）。医生还可能会进行音叉测试以评估听力。</p>
+<p>除了存在警示体征外，一个重要特征是耳朵检查是否正常。中耳和外耳疾病会引起异常，可以通过耳镜或显微镜观察到，当把这些异常与患者的症状和其他病史相结合时，通常会提示某个病因。</p>
+<p>耳朵检查结果正常的人可能因其它原因发生耳朵疼痛，如扁桃体炎。如果耳朵检查过程中未发现异常，但患者存在慢性疼痛，医生会怀疑可能是颞下颌关节 (TMJ)
+疾病或偏头痛导致了耳痛。然而，慢性耳痛患者应进行全面的头颈部检查（包括光纤内窥镜检查），以排除鼻道和咽喉上部（鼻咽部）的癌症或肿瘤。</p>
+<p>一些耳痛的原因和特征</p>
+<p>一些耳痛的原因和特征</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>一些耳痛的原因和特征病因</th>
+<th>一般特征*†</th>
+<th>诊断方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>中耳</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>急性咽鼓管阻塞（例如，由于感冒或过敏）</td>
+<td>轻度到中度不适或胀满感潺潺、噼里啪啦或爆裂的声音，有或无鼻塞，尤其是在打哈欠或吞咽时受影响的耳朵听力下降</td>
+<td></td>
+</tr>
+<tr>
+<td>有时仅需医生进行体格检查有时进行听力图检查</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>气压变化（气压伤）</td>
+<td>严重疼痛最近有气压迅速变化的病史（如空中旅行或潜水）通常鼓膜上面或后面可见出血</td>
+<td>有时，仅进行医生检查听力下降时进行听力图测试</td>
+</tr>
+<tr>
+<td>乳突炎</td>
+<td>最近中耳感染耳后发红、肿胀和压痛常有发热和/或耳溢液</td>
+<td>通常仅进行医生检查有时进行 CT 扫描</td>
+</tr>
+<tr>
+<td>中耳炎（急性或慢性）</td>
+<td>剧烈疼痛，常有感冒症状凸起的耳膜受影响的耳朵听力下降儿童中更常见有时耳溢液</td>
+<td>有时仅需医生进行体格检查有时进行听力图检查</td>
+</tr>
+<tr>
+<td>感染性鼓膜炎（耳膜感染）</td>
+<td>严重疼痛耳膜发炎耳膜表面有小水泡</td>
+<td>仅进行医生检查</td>
+</tr>
+<tr>
+<td>耳带状疱疹</td>
+<td>严重疼痛外耳水疱或脓疱可能伴有听力损失或面肌无力</td>
+<td>仅进行医生检查</td>
+</tr>
+<tr>
+<td>外耳</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>受影响的耳垢或异物</td>
+<td>在医生检查时可见异物进入的情况几乎总是发生在儿童中</td>
+<td>仅进行医生检查</td>
+</tr>
+<tr>
+<td>创伤</td>
+<td>通常发生在试图清理耳朵的人中在医生检查时可见</td>
+<td>仅进行医生检查</td>
+</tr>
+<tr>
+<td>外耳炎（急性或慢性）</td>
+<td>瘙痒和疼痛（慢性外耳道炎更多的是痒，只有轻度不适）经常有游泳史或反复的水接触史有时会流出恶臭的脓液外耳道红肿，充满脓液状物质</td>
+<td></td>
+</tr>
+<tr>
+<td>有时，仅进行医生检查如果怀疑是坏死性外耳炎（感染扩散到颅骨），则进行 CT 扫描</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>头颈部结构引起的病因 ‡</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>咽喉、扁桃体、舌根、喉头（喉）和鼻道和咽喉上部（鼻咽部）的癌症</td>
+<td>慢性不适通常具有很长的吸烟史和/或饮酒史有时伴有颈部淋巴结肿大但无压痛常见于中老年人</td>
+<td></td>
+</tr>
+<tr>
+<td>钆增强型MRI纤维内镜并去除可见病变（活检）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>感染（扁桃体、扁桃体周围脓肿）</td>
+<td>吞咽时疼痛加剧喉咙和/或扁桃体可见红肿因上呼吸道肿胀（“吃烫土豆的声音”）或呼吸困难引起的声音改变</td>
+<td></td>
+</tr>
+<tr>
+<td>有时，仅进行医生检查有时进行培养</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>偏头痛</td>
+<td>反复头痛，进行一般耳镜检查和体格检查 典型偏头痛诱因（如压力、睡眠不足、已知的饮食性偏头痛诱因）可加重症状</td>
+<td></td>
+</tr>
+<tr>
+<td>通常仅需医生仔细询问病史和进行检查有时 MRI</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>神经痛（神经发炎, 例如舌咽神经发炎)</td>
+<td>非常严重、频繁、剧烈的疼痛，持续时间少于1秒</td>
+<td>仅进行医生检查钆增强型 MRI，用于评估血管或其他肿块对神经的压迫</td>
+</tr>
+<tr>
+<td>颞下颌关节 (TMJ) 疾病</td>
+<td>下颌运动时疼痛加剧缺乏流畅的颞下颌关节运动夜间磨牙史或咬牙习惯</td>
+<td>仅进行医生检查偶尔进行 CT 或 MRI</td>
+</tr>
+<tr>
+<td>检查，以评估慢性关节变化</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>* 特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>† 许多中耳和外耳疾病患者的听力会有些减退。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>‡ 共同特征是耳朵检查正常。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>CT=计算机断层扫描；MRI=磁共振成像。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。
+† 许多中耳和外耳疾病患者的听力会有些减退。
+‡ 共同特征是耳朵检查正常。
+CT=计算机断层扫描；MRI=磁共振成像。</li>
+</ul>
+<h6 id="h17-h22">检查</h6>
+<p>大多数情况下，医生的检查便可提供诊断，不需要测试。然而，耳朵检查正常，特别是患有慢性或复发性疼痛的患者，可能需要测试，以查找癌症。此类检查通常包括使用可弯曲的观察镜（内窥镜）、计算机断层
+(CT) 扫描或颅底磁共振成像（MRI），来检查鼻子、喉和声匣（喉）。</p>
+<h5 id="h17-h23">耳痛的治疗</h5>
+<p>治疗耳痛的最好办法是治疗基础疾病。</p>
+<p>患者可以口服止痛药。通常，非甾体类消炎药（NSAID）或对乙酰氨基酚便足够。然而，有些人，尤其是外耳感染严重的患者，需服用几天阿片类药物，如羟考酮或氢可酮。</p>
+<p>对于严重的外耳感染，医生也经常会从耳道吸脓或其它液体，并插入一个小的泡沫芯。泡沫芯可以使用抗生素和/或皮质类固醇滴耳液浸泡。</p>
+<p>含有止痛药的滴耳液一般不是很有效，但可使用几天。鼓膜可能穿孔的人不应使用这些滴耳液（以及任何其他滴耳液，例如可清除耳垢的滴耳液），所以在使用滴耳液之前应咨询医生。</p>
+<p>您知道吗……</p>
+<ul>
+<li>人们应该避免用任何物体掏耳朵，无论物体有多柔软。</li>
+</ul>
+<p>人们应该避免用任何物体掏耳朵（无论物体有多柔软，或自己有多小心）。应避免使用棉签，因为它们仅适用于清洁耳朵最外部的缝隙。此外，人们不应该尝试冲洗自己的耳朵，除非医生指示这样做，并且只能轻轻冲洗。不应在耳朵中使用口腔冲洗液（例如用于清洁牙齿的冲洗液）、自清洁套件或自视频内窥镜套件。</p>
+<h5 id="h17-h24">关键点</h5>
+<ul>
+<li>
+<p>许多耳痛是由中耳或外耳感染引起的，但其他非常常见的诊断（如颞下颌关节疾病和偏头痛）也可导致相同类型的耳痛。</p>
+</li>
+<li>
+<p>诊断时，通常都只需要医生进行检查。</p>
+</li>
+<li>
+<p>如果耳部检查显示正常，医生会寻找耳朵附近结构的疾病。</p>
+</li>
+</ul>
+<h4 id="h17-h25">耳溢液</h4>
+<p>耳溢液（耳漏）是液体从耳朵流出。耳溢液可呈水样、血性，或者是粘稠的、像脓一样的白色液体（化脓性）。根据溢液的原因，患者还可能出现耳痛、发热、瘙痒、眩晕
+、耳内铃声（耳鸣）和/或听力减退。症状存在差异，可突发且严重或缓慢发展且轻微。</p>
+<h5 id="h17-h26">耳溢液的病因</h5>
+<p>耳溢液可能来自耳道、中耳，或较为少见的头骨内部。</p>
+<p>总体来说，耳溢液<strong>最常见的原因</strong> 是</p>
+<ul>
+<li>
+<p>急性（突然且严重的）中耳感染（中耳炎），伴随耳膜穿孔（穿刺）</p>
+</li>
+<li>
+<p>慢性中耳炎（伴随耳膜穿孔、胆脂瘤，或两者都有）</p>
+</li>
+<li>
+<p>外耳感染（外耳炎）</p>
+</li>
+</ul>
+<p>在某些中耳炎患者中（通常是儿童），耳膜破裂，排出积聚在耳膜后的感染物质。耳膜穿孔几乎总是可以治愈，但有时仍然会存在一个小穿孔。耳膜损伤或手术也可能导致穿孔。存在穿孔时，患者可能有慢性中耳感染的风险，它可以导致耳溢液。</p>
+<p>耳溢液<strong>严重但罕见的原因</strong> 包括</p>
+<ul>
+<li>
+<p>耳道癌</p>
+</li>
+<li>
+<p>颅底骨折伴脑脊液 (CSF) 泄漏</p>
+</li>
+<li>
+<p>坏死性外耳炎（以前称为恶性外耳道炎）</p>
+</li>
+<li>
+<p>胆脂瘤（中耳内皮肤物质的非癌性肿物）</p>
+</li>
+</ul>
+<p>耳道穿过颅底骨。如果颅骨骨折（源自重型颅脑损伤）累及颅底骨，则血液和/或脑脊液可能会从耳中漏出。如果没有发生头部损伤，但出现脑脊液从耳朵漏出，医生可能会检查是否有特发性颅内高压，这会导致脑脊液泄漏。</p>
+<p>坏死性外耳炎是外耳感染特别严重的形式，通常只发生在糖尿病患者或免疫系统受损的人（例如，由于 HIV 感染或癌症化疗），或非常年老的人。</p>
+<p>一些慢性中耳炎患者可能会发展为中耳皮肤细胞的非癌性（良性）肿物（胆脂瘤），这可以导致溢液。虽然胆脂瘤是非癌性的，但它可能会显著损害耳朵和附近结构。在严重的情况下，胆脂瘤可能导致耳聋、失去平衡、面部肌肉无力或瘫痪、及脑并发症，例如脓肿和其他感染。</p>
+<h5 id="h17-h27">耳溢液的评估</h5>
+<p>下面的信息可以帮助耳溢液患者确定何时需要就诊，并帮助他们了解在就诊过程中会发生什么。</p>
+<h6 id="h17-h28">警示体征</h6>
+<p>耳溢液患者在出现一些症状和特征时应特别关注，包括：</p>
+<ul>
+<li>
+<p>近期重大颅脑损伤</p>
+</li>
+<li>
+<p>任何神经系统症状（如眩晕和视物、说话、吞咽和/或交谈困难）</p>
+</li>
+<li>
+<p>患耳听力损失</p>
+</li>
+<li>
+<p>发热</p>
+</li>
+<li>
+<p>耳部或周围区域发红和/或肿胀</p>
+</li>
+<li>
+<p>糖尿病或免疫系统受损</p>
+</li>
+</ul>
+<h6 id="h17-h29">何时就医</h6>
+<p>有警示症状者应立即就医。无警示体征的人应尽快去看医生，并在接受评估之前避免耳朵与水接触。</p>
+<h6 id="h17-h30">医生会怎么做</h6>
+<p>对于耳溢液的患者，医生首先询问有关患者症状和病史的问题。医生接下来进行体检。他们在病史和体格检查时的发现通常会提示耳溢液的原因和可能需要进行的检查（见表格）。</p>
+<p>医生会询问以下关于病史的问题：</p>
+<ul>
+<li>
+<p>可以影响耳道或鼓膜的活动（例如，游泳；插入物体，包括棉签；使用滴耳液）</p>
+</li>
+<li>
+<p>是否有反复耳部感染</p>
+</li>
+<li>
+<p>任何重度颅脑外伤</p>
+</li>
+</ul>
+<p>体检中，医生重点检查耳、鼻、喉和神经系统。通过在光线下检查耳道，医生通常可以诊断出鼓膜穿孔、外耳炎、异物和耳溢液的其他常见原因。其他发现会提示诊断。</p>
+<p>耳溢液的一些原因和特点</p>
+<p>耳溢液的一些原因和特点</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>耳溢液的一些原因和特点病因</th>
+<th>临床特征*</th>
+<th>诊断方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>急性耳溢液（持续时间少于6周）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>急性中耳炎，伴随耳膜穿孔</td>
+<td>当开始流出粘稠的白色脓液时，严重的耳痛会显著缓解</td>
+<td>有时，仅进行医生检查有时进行听力图检查有时进行高分辨率 CT 扫描</td>
+</tr>
+<tr>
+<td>慢性中耳炎，伴随耳膜穿孔</td>
+<td>鼓膜穿孔和/或胆脂瘤（皮肤细胞在中耳的非癌性赘生物）、及以往的耳溢液病史医生在检查过程中发现耳膜异常</td>
+<td></td>
+</tr>
+<tr>
+<td>有时，仅进行医生检查有时进行高分辨率颞骨 CT有时 MRI</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>重型颅脑损伤或最近的神经外科手术导致脑脊液泄漏</td>
+<td>近期明显的颅脑损伤或神经外科手术流体颜色从晶莹剔透到血样</td>
+<td>影像学检查，如头颅 CT</td>
+</tr>
+<tr>
+<td>扫描（包括颅底）或钆增强型 MRI</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>外耳炎（感染或过敏）</td>
+<td><em>感染</em> ：通常在游泳或受伤后；剧烈的疼痛，拉动耳朵时疼痛加剧 <em>过敏</em> ：通常在使用滴耳液后；与感染导致的症状相比，更痒、但疼痛较少通常，滴耳液淌出耳道滴在耳垂而出现耳垂皮疹 <em>感染及过敏</em> ：耳道很红、肿胀，并充满碎屑；耳膜显示正常</td>
+<td>仅进行医生检查</td>
+</tr>
+<tr>
+<td>鼓膜切开术后（通气）管置入</td>
+<td>鼓膜造孔置管后接触水后可能会发生</td>
+<td>仅进行医生检查</td>
+</tr>
+<tr>
+<td>慢性耳溢液（持续超过 6 周）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>耳道癌</td>
+<td>经常有血性耳溢液，轻度疼痛有时医生可以看到耳道内有赘生物多见于老年患者</td>
+<td>取出和检查耳部组织（活检） 通常进行 CT 扫描或 MRI</td>
+</tr>
+<tr>
+<td>慢性中耳炎</td>
+<td>耳部感染史，通常是鼓膜穿孔和/或胆脂瘤疼痛比外耳炎轻医生在检查过程中发现耳膜异常</td>
+<td></td>
+</tr>
+<tr>
+<td>有时，仅进行医生检查通常进行耳溢液样本的培养如果怀疑胆脂瘤，进行MRI</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>异物</td>
+<td>通常见于儿童气味难闻，充满脓液（化脓性）检查时经常可见异物，除非被肿胀和/或脓液阻挡视线</td>
+<td>仅进行医生检查</td>
+</tr>
+<tr>
+<td>乳突炎</td>
+<td>常有发热，未经治疗或未缓解的中耳炎病史乳突发红，压痛</td>
+<td>通常仅进行医生检查有时进行 CT 扫描</td>
+</tr>
+<tr>
+<td>坏死性外耳炎</td>
+<td>通常患者有免疫缺陷或糖尿病慢性剧烈疼痛耳朵周围肿胀和压痛，耳道中存在异常组织患侧有时出现面部肌肉无力</td>
+<td>CT 扫描或者 MRI通常进行培养</td>
+</tr>
+<tr>
+<td>* 特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>CT=计算机断层扫描；MRI=磁共振成像。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。
+CT=计算机断层扫描；MRI=磁共振成像。</li>
+</ul>
+<h6 id="h17-h31">检查</h6>
+<p>很多耳溢液的原因在医生检查后都可以明确。可能的检查包括</p>
+<ul>
+<li>
+<p>听力图</p>
+</li>
+<li>
+<p>计算机断层 (CT) 扫描或磁共振成像 (MRI)</p>
+</li>
+</ul>
+<p>如果原因不明确，医生通常会进行规范的听力测试（听力图）和计算机断层 (CT) 扫描或钆增强型磁共振成像
+(MRI)。如果有异常组织存在于耳道中，可提取组织样本（活检）。有时，会使用棉签蘸取脓液进行培养，以确定感染。</p>
+<h5 id="h17-h32">耳溢液的治疗</h5>
+<p>耳溢液的治疗针对病因进行。一些感染可采用口服抗生素治疗。有时，如果耳道极为肿胀（例如，重度外耳炎患者），会放置一块纱布从而让抗生素进入（称为毛细作用）。</p>
+<p>建议耳膜大面积穿孔的患者防止水接触耳朵。患者在淋浴或洗头发时，可以通过用凡士林涂在棉球上并将其放在耳道的开口处，来防止耳朵进水。听力学家还可以把硅胶做成的耳塞放到耳道中。应仔细确定此类耳塞插入物的尺寸和形状，防止其卡在耳道深处而无法取出。</p>
+<p>穿孔较小的患者，例如由通气管引起的穿孔，应询问医生是否应避免耳朵与水接触。</p>
+<p>胆脂瘤通过手术进行治疗。</p>
+<h5 id="h17-h33">关键点</h5>
+<ul>
+<li>
+<p>没有长期耳疾、没有免疫系统受损的人出现的急性耳溢液通常没有危险，通常是由于外耳感染或中耳感染导致的耳膜穿孔引起。</p>
+</li>
+<li>
+<p>慢性耳部疾病或除了耳溢液外还出现其它症状（尤其是任何神经系统症状）的患者应由医生进行评估。</p>
+</li>
+</ul>
+<h4 id="h17-h34">耳鸣或嗡嗡声</h4>
+<h5 id="h17-h35">（耳鸣）</h5>
+<p>耳鸣的噪音来自耳朵而不是环境。它是一种症状，而不是特定的疾病。耳鸣很常见 - 10%至15%的人会出现某种程度的耳鸣。</p>
+<p>耳鸣患者听到的声音可能是嗡嗡声、铃声、吼叫、吹口哨或嘶嘶的声音，经常与听力受损有关。一些人会听到更复杂的声音，每次都不同。这些声音在安静的环境中以及患者没有专注其它事情时会更明显。因此，耳鸣会在患者尝试睡觉时带来最大困扰。然而，耳鸣体验会因人而异。有些人会被这些症状搞得心神不安，而有些人觉得完全可以承受。</p>
+<p><strong>主观性耳鸣</strong>
+是迄今为止最常见的类型。它是由大脑中负责处理声音的部分（听觉皮层）的异常活动引起的，通常是耳部相关疾病的症状。医生尚未完全理解这种不正常的活动是如何发展起来的。</p>
+<p><strong>客观性耳鸣</strong>
+较为少见。它代表耳朵附近结构产生的实际噪音，例如血液流经动脉或静脉产生的噪音。它可能与患者的心跳同步。其他人如果用听诊器仔细听，有时可以听到客观性耳鸣的声音，极少情况下，有时仅用自己的耳朵就能听到。</p>
+<h5 id="h17-h36">耳鸣或嗡嗡声的病因</h5>
+<h6 id="h17-h37">主观性耳鸣</h6>
+<p>很多耳相关疾病都有耳鸣症状，而有听力损失的患者不管病因是什么，经常伴有耳鸣。这些疾病包括</p>
+<ul>
+<li>
+<p>暴露于巨大的噪音或爆炸声（声损伤）</p>
+</li>
+<li>
+<p>衰老（老年性耳聋）</p>
+</li>
+<li>
+<p>某些损伤耳朵的药物（耳毒性药物）</p>
+</li>
+<li>
+<p>美尼尔氏病</p>
+</li>
+<li>
+<p>偏头疼</p>
+</li>
+</ul>
+<p>耳鸣也可能是中耳感染、阻塞耳道疾病（例如外耳感染
+[外耳炎]、过多耳垢或异物）、由于过敏或其他阻塞原因导致的咽鼓管（连接中耳和鼻后部）问题、耳硬化症（中耳中骨骼过度生长的病症）和颞下颌关节疾病患者的症状。一个罕见但严重的原因是前庭神经鞘瘤，这是从内耳出发的部分神经的非癌性（良性）肿瘤。</p>
+<h6 id="h17-h38">客观性耳鸣</h6>
+<p>客观性耳鸣通常涉及来自耳朵附近血管的噪音。在这样的情况下，声音自带每个脉搏（搏动性）的节拍。原因包括</p>
+<ul>
+<li>
+<p>通过颈动脉或颈静脉的湍流</p>
+</li>
+<li>
+<p>某些血管丰富的中耳肿瘤</p>
+</li>
+<li>
+<p>覆盖脑部的薄膜上的畸形血管</p>
+</li>
+<li>
+<p>脑部静脉引流系统变窄或阻塞</p>
+</li>
+<li>
+<p>颅内压升高（特发性颅内高压）</p>
+</li>
+<li>
+<p>上半规管上段骨质缺失</p>
+</li>
+<li>
+<p>耳后一侧静脉上方骨质缺失</p>
+</li>
+<li>
+<p>中耳液放大血流的声音</p>
+</li>
+</ul>
+<p>最常见的噪声是颈部大血管中快速或湍流的血流声音。这种不正常的血液流动可能因为红细胞计数减少（贫血）或动脉阻塞（动脉粥样硬化）而发生，在高血压控制不利（高血压）的人中可能会恶化。中耳的一些小肿瘤称为血管球瘤，含有丰富的血管。虽然这些肿瘤很小，但它们非常接近耳朵的声音接收结构，有时可以听到流经它们的血流（仅有一只耳朵可以听到）。有时候，覆盖脑部的薄膜（硬膜）中会形成涉及动脉和静脉之间连接异常（动静脉畸形）的血管畸形。如果这些畸形在耳朵附近，有时人可以听到流经它们的血液。</p>
+<p>不太常见的原因是，腭肌或中耳小肌肉痉挛会导致滴答声。这些声音没有脉搏节拍。这种痉挛通常没有已知的原因，但可能是由于肿瘤、头部损伤或影响神经覆盖的疾病（例如多发性硬化）。</p>
+<h5 id="h17-h39">耳鸣或嗡嗡声的评估</h5>
+<p>并不是所有的耳鸣都需要医生评估。下面的信息可以帮助人们决定是否需要医生的评估，并帮助他们知道在评估过程中需获取什么信息。</p>
+<h6 id="h17-h40">警示体征</h6>
+<p>某些症状和特征应引起关注。它们包括</p>
+<ul>
+<li>
+<p>仅一只耳朵耳鸣</p>
+</li>
+<li>
+<p>任何神经症状（除听力损失之外），特别是难以保持平衡或行走，而且还眩晕或视物、说话、吞咽和/或聊天困难</p>
+</li>
+</ul>
+<h6 id="h17-h41">何时就医</h6>
+<p>有警示症状者应立即就医。没有警示体征但最近出现耳鸣的人和存在搏动性耳鸣的人都应致电医生。大部分耳鸣和无警示体征的人已有很长时间耳鸣，但如果他们没有问过医生则应该去看一下。</p>
+<h6 id="h17-h42">医生会怎么做</h6>
+<p>对于耳鸣的患者，医生首先询问有关患者症状和病史的问题。医生接下来进行体检。他们会根据病史及体检中的发现来判断耳鸣的原因以及所要做的检测（见）。</p>
+<p>医生会询问以下关于病史的问题：</p>
+<ul>
+<li>
+<p>耳鸣的性质，包括是单耳还是双耳听到，以及是恒定还是搏动性</p>
+</li>
+<li>
+<p>是否有任何神经系统症状</p>
+</li>
+<li>
+<p>是否暴露在噪音中或使用会影响耳朵的药物</p>
+</li>
+</ul>
+<p>在体检中，医生重点检查耳朵（包括听力）和神经系统。他们还会使用听诊器听诊患者耳朵和颈部及其附近区域，寻找客观性耳鸣的声音。医生可能会进行音叉测试以评估听力。</p>
+<p>耳鸣的某些原因和特点</p>
+<p>耳鸣的某些原因和特点</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>耳鸣的某些原因和特点病因</th>
+<th>临床特征*</th>
+<th>诊断方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>主观性耳鸣（通常是持续声音，有时伴有某种程度的听力损失）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>听觉损伤（噪声性耳聋）</td>
+<td>工作或休闲运动时接触噪声史听力损失</td>
+<td>听力图</td>
+</tr>
+<tr>
+<td>衰老（老年性耳聋）</td>
+<td>渐进性听力损失，往往有家族史</td>
+<td>听力图</td>
+</tr>
+<tr>
+<td>气压伤（由于压力突然变化导致的耳损伤）</td>
+<td>过去曾明确暴露于升高的气压或水压</td>
+<td>听力图</td>
+</tr>
+<tr>
+<td>脑瘤（例如前庭神经鞘瘤或脑膜瘤），或是像多发性硬化或中风等疾病</td>
+<td>耳鸣常发生在一只耳朵，伴有听力损失有时会出现其它神经系统异常</td>
+<td>听力图钆增强型MRI</td>
+</tr>
+<tr>
+<td>咽鼓管功能不全</td>
+<td>往往有长期的听力下降和经常感冒，以及搭飞机或其它气压变化导致的耳部问题可能是单耳或双耳（通常一只耳朵比另一只耳朵问题更多）</td>
+<td>鼓室听力图</td>
+</tr>
+<tr>
+<td>感染（如中耳炎、迷路炎、脑膜炎或梅毒）</td>
+<td>此类感染史</td>
+<td>听力图 有时进行其他检查（例如，如果怀疑脑膜炎，进行腰椎穿刺）</td>
+</tr>
+<tr>
+<td>药物（尤其是阿司匹林、氨基糖苷类抗生素、某些利尿剂、某些化疗药物，包括顺铂）</td>
+<td>开始用药后不久双耳开始耳鸣除了阿司匹林外，其他药物还可能导致听力损失使用氨基糖苷类抗生素，可出现头晕和平衡问题</td>
+<td>听力图</td>
+</tr>
+<tr>
+<td>美尼尔氏病</td>
+<td>单耳耳聋、耳鸣和/或肿胀反复发作和重度眩晕</td>
+<td>前庭测试钆增强 MRI，以排除前庭神经鞘瘤听力图</td>
+</tr>
+<tr>
+<td>耳道梗阻（因耳垢、异物或外耳炎）</td>
+<td>仅一只耳朵受影响耳朵检查时可见明显异常，包括外耳炎导致的耳溢液</td>
+<td>仅进行医生检查</td>
+</tr>
+<tr>
+<td>客观性耳鸣（通常为搏动性或间歇性）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>硬脑膜动脉和静脉（动静脉）畸形</td>
+<td>仅一只耳朵出现持续的搏动性耳鸣通常没有其它症状听诊器检查时可能在头骨听到嗡嗡声或搏动性噪音</td>
+<td></td>
+</tr>
+<tr>
+<td>磁共振血管造影（MRA）、CT 血管造影（CTA）或常规血管造影</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>腭或中耳肌肉痉挛</td>
+<td>不规则滴答声或机械性噪音其它可能的神经症状（当痉挛原因是神经系统疾病时，如多发性硬化）出现症状时，腭和/或耳膜可能移动</td>
+<td></td>
+</tr>
+<tr>
+<td>发作期间进行颚相关的体格检查有时 MRI鼓室</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>颈动脉或颈静脉中的湍流血流</td>
+<td>检查期间可能在颈部听到嗡嗡声或搏动性噪音当医生在颈静脉上推压和/或患者将头转向一侧时噪音可能会停止</td>
+<td></td>
+</tr>
+<tr>
+<td>有时，仅进行医生检查有时行CT静脉造影和CT血管造影</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>中耳血管肿瘤（如血管球瘤）</td>
+<td>仅一只耳朵出现持续的搏动性耳鸣检查期间，患耳可能听到搏动性噪声有时医生在借助光线查看耳朵时，能够看到鼓膜后面的肿瘤</td>
+<td>CT</td>
+</tr>
+<tr>
+<td>扫描磁共振成像(MRI)血管造影（通常在术前完成）听力图</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>*其特点包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>CT=计算机断层扫描；MRI=磁共振成像。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>*其特点包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。
+CT=计算机断层扫描；MRI=磁共振成像。</p>
+<h6 id="h17-h43">检查</h6>
+<p>大多数人应该接受医生或听力专家（听觉病矫治专家）进行的正式听力测试（包括听力图）。</p>
+<p>仅单耳耳鸣并且听力损失的患者应接受钆增强型磁共振成像(MRI)检查。有搏动性耳鸣的患者通常需要磁共振血管造影 （MRA）、计算机断层扫描血管造影 （CTA）
+或常规血管造影。</p>
+<p>有时，医生使用标准化问卷来确定耳鸣对患者生活质量的影响。</p>
+<h5 id="h17-h44">耳鸣或嗡嗡声的治疗</h5>
+<p>尝试识别和治疗引起耳鸣的疾病常常并不成功。然而，矫正任何听力损失（例如，使用助听器）的措施可以缓解一半的耳鸣患者。</p>
+<p>治疗可能加剧耳鸣的压力和其他心理健康问题（如抑郁症）可能会有所帮助。如果得知他们的耳鸣不是由严重疾病引起的，那么很多人就会安心些。咖啡因和其他兴奋剂会加重耳鸣，所以人们应该尽量避免这些。</p>
+<p>各种技术可以帮助患者耐受耳鸣，虽然耐受能力因人而异。许多人发现，背景声音有助于掩盖耳鸣并帮助他们入睡。一些人会播放背景音乐。有些人会使用耳鸣屏蔽器，这是一种像助听器的佩戴装置，能够产生恒定的中性声音。一些助听器也含有耳鸣掩蔽器。</p>
+<p>对于全聋患者，耳蜗（听觉器官）植入物大多数时候会减轻耳鸣，但只对严重单耳或双耳听力严重或完全损失的患者使用。</p>
+<p>如果这些标准方法没有帮助，人们可能需要寻求专门从事耳鸣治疗的诊所进行治疗。治疗选择可能包括不同类型的行为和刺激疗法。</p>
+<h5 id="h17-h45">关键点</h5>
+<ul>
+<li>
+<p>大多数耳鸣是非危险性原因所导致的，例如，暴露于很大的噪音中、衰老、美尼尔氏病、偏头痛和服用某些药物。</p>
+</li>
+<li>
+<p>在很多患者中，其病因尚不清楚。</p>
+</li>
+<li>
+<p>会让人担心的症状包括伴有任何神经系统症状的耳鸣以及仅单耳耳鸣（特别是当伴随听力损失、头晕和/或难以保持平衡时）。</p>
+</li>
+<li>
+<p>耳鸣很少可以停止，但某些技术可以帮助人们有效地管理他们的症状。</p>
+</li>
+</ul>
+<h4 id="h17-h46">头晕和眩晕</h4>
+<p>头晕是一个不精确的术语，人们常用来形容各种相关感觉，包括</p>
+<ul>
+<li>
+<p>头晕（感觉快要昏倒）</p>
+</li>
+<li>
+<p>头晕目眩</p>
+</li>
+<li>
+<p>平衡失调（感觉失去平衡或不稳定）</p>
+</li>
+<li>
+<p>模糊的精神恍惚或晕头转向的感觉</p>
+</li>
+<li>
+<p>感觉“头晕”或“摇晃”</p>
+</li>
+<li>
+<p>眩晕（没有实际运动时出现运动错觉）</p>
+</li>
+</ul>
+<p>眩晕是没有实际运动时出现运动错觉的头晕。人们通常会感觉自己、所处的环境或两者都在打转。这种感觉类似于童年时进行旋转游戏后突然停止旋转时产生的感觉，感觉周围都在旋转。有时，人们只是觉得像被拉向一侧。眩晕不是一个诊断。它是一种感觉的描述。</p>
+<p>眩晕的人可能还有恶心、呕吐、平衡困难和/或行走困难的现象。有些人在眩晕发作时眼睛会有节奏地抽动（眼球震颤）。</p>
+<p>不同的人经常以不同的方式使用术语“头晕”和“眩晕”，也许是因为这些感觉难以用言语来形容。同时，人们也会在不同的时间以不同方式描述自己的感受。例如，某次感觉就像头重脚轻，而下次就像眩晕。</p>
+<p>无论怎样描述，这些感觉可能会令人不安，甚至失去劳动能力，尤其是当伴有恶心，呕吐时。症状会导致从事严格或危险任务（例如开车、飞行或操作重型机械）的人出现特定问题。</p>
+<p>在美国为期一年的健康调查中，11% 的成年人报告感到头晕。在另一项研究中，10 年间，头晕占急诊科就诊人数的
+2.5%。它可能发生在任何年龄，但老年人更常见。</p>
+<p>头晕可能是暂时的或慢性的。头晕如果持续一个多月会被视为慢性头晕。慢性眩晕在老年人中更为常见。</p>
+<p>对于仅在站起时发生的头晕，见站起时头晕或头重脚轻。</p>
+<p>您知道吗……</p>
+<ul>
+<li>大多数时间，即使失去劳动能力，头晕也不是源自严重病症。</li>
+<li>在老年人中，头晕往往不具有单一的明显原因。</li>
+</ul>
+<h5 id="h17-h47">头晕和眩晕的病因</h5>
+<p>眩晕通常由维持平衡的耳部和脑部结构的疾病导致：</p>
+<ul>
+<li>
+<p>内耳</p>
+</li>
+<li>
+<p>脑干和小脑</p>
+</li>
+<li>
+<p>连接内耳与脑干和小脑的神经束</p>
+</li>
+</ul>
+<p>内耳包含了使身体感知位置和运动的结构（半规管、球囊和椭圆囊）。来自这些结构的信息通过前庭蜗神经（第八颅神经，这也涉及听觉）发送到脑部。这个信息在脑干（调整姿势）和小脑（协调动作）中进行处理，以提供平衡感。任何这些结构的病症都可引起眩晕。内耳疾病有时还会造成听力损失和/或耳内铃声（耳鸣）。（见图。）</p>
+<p>耳部内视图</p>
+<p>此外，影响大脑一般功能的任何疾病（例如，低血糖、低血压、严重贫血或许多药物）都能让人感觉头晕。虽然症状可能令人不安，甚至致残，但只有较少比例病例源自严重疾病。</p>
+<h6 id="h17-h48">常见原因</h6>
+<p>虽然有一些重叠，但头晕原因可大致分为眩晕性原因和无眩晕性原因。</p>
+<p>** <em>眩晕</em> 性头晕的最常见原因**包括：</p>
+<ul>
+<li>
+<p>良性阵发性位置性眩晕</p>
+</li>
+<li>
+<p>美尼尔氏病</p>
+</li>
+<li>
+<p>前庭神经元炎</p>
+</li>
+<li>
+<p>迷路炎</p>
+</li>
+<li>
+<p>前庭性偏头痛</p>
+</li>
+</ul>
+<p>前庭性偏头痛越来越被视为伴有眩晕的头晕的常见原因。这种类型的偏头痛最常发生于有偏头痛史或家族史的人群。此类患者经常出现伴有头晕或眩晕的头痛。有些人还有其它的类似于偏头痛的症状，例如看见闪烁的灯、有临时的盲点，或者对光线和声音非常敏感。患者还可能出现听力损失，但它不是一种常见的症状。</p>
+<p>** <em>无</em> 眩晕性头晕的最常见原因**包括：</p>
+<ul>
+<li>
+<p>前庭性偏头痛</p>
+</li>
+<li>
+<p>药物，尤其是治疗高血压的药物</p>
+</li>
+<li>
+<p>多因素病因</p>
+</li>
+</ul>
+<p>某些类型的药物可引起头晕。有些药物对耳朵和/或平衡器官神经具有直接的毒性（耳毒性药物）。这些药物会导致头晕和不能集中在可视目标上（视振荡）。其他药物，例如镇静药，会影响整个脑部。在老年人中，头晕往往由多种因素造成，通常是药物的副作用加上与年龄有关的感觉功能下降相结合。</p>
+<p>当脑部的氧气和葡萄糖不足（低血糖）时，可能会出现非眩晕性头晕，这可能与非神经系统疾病（包括心脏和肺部疾病或严重贫血）有关。</p>
+<p>恐慌症、气短、焦虑或抑郁患者比没有这些疾病的患者更常出现头晕。</p>
+<p>很多时候，在没有发现特别原因的情况下，症状无需治疗便消失了。</p>
+<h6 id="h17-h49">不常见原因</h6>
+<p>头晕较少见的原因包括以下：</p>
+<ul>
+<li>
+<p>前庭耳蜗神经肿瘤（前庭神经鞘瘤）</p>
+</li>
+<li>
+<p>其他脑肿瘤</p>
+</li>
+<li>
+<p>卒中或影响脑干的短暂性脑缺血发作 (TIA)</p>
+</li>
+<li>
+<p>耳膜、内耳或颅底损伤</p>
+</li>
+<li>
+<p>多发性硬化症</p>
+</li>
+<li>
+<p>妊娠</p>
+</li>
+</ul>
+<h5 id="h17-h50">头晕和眩晕的评估</h5>
+<p>下面的信息可以帮助头晕的患者决定是否需要医生评估，并帮助他们了解在评估期间会发生什么。</p>
+<h6 id="h17-h51">警示体征</h6>
+<p>在头晕患者中，某些症状和特征需要引起关注。它们包括</p>
+<ul>
+<li>
+<p>新发或严重头痛</p>
+</li>
+<li>
+<p>颈痛</p>
+</li>
+<li>
+<p>行走困难</p>
+</li>
+<li>
+<p>意识丧失（晕倒）</p>
+</li>
+<li>
+<p>其它神经系统症状（如听觉、视觉、说话或吞咽障碍、或难以移动手臂或腿）</p>
+</li>
+</ul>
+<h6 id="h17-h52">何时就医</h6>
+<p>具有警示体征的人、症状严重或已持续一个小时以上的人、以及出现呕吐的人应立即前往医院。其他人也应尽快看医生。发作一次、短暂（不到1分钟）、症状轻微并且没有其它症状的患者可以选择等待，看看是否还会发作。</p>
+<h6 id="h17-h53">医生会怎么做</h6>
+<p>对于头晕的患者，医生首先询问有关患者症状和病史的问题。医生接下来进行体检。医生在询问病史和检查中的发现，经常可以提示出现头晕的病因和应该对患者所做的检查（见）。</p>
+<p>除了警示体征外，医生会询问的其他重要特征，包括症状的严重程度（患者是否摔倒或误工）、出现呕吐和/或耳鸣、症状是否出现后又消失或一直持续，以及症状的潜在触发因素（例如改变头部位置或服用一种新药）。</p>
+<p>在体格检查中， 耳、眼和神经系统检查特别重要。医生会进行听力测试，并检查耳道和耳膜是否异常。检查眼睛是否有异常移动，例如眼球震颤。</p>
+<p><strong>听力损失</strong> 或<strong>耳内铃声</strong> （耳鸣）提示患者可能有内耳疾病。</p>
+<p><strong>眼球震颤</strong>
+表明存在影响内耳或脑干内各种神经连接的疾病。眼球震颤是指眼球反复、快速地向某一个方向运动，然后又慢慢地返回到它们原来的位置。如果患者自己未自发出现眼球震颤，医生会刻意引发此现象，因为眼睛移动方向和眼球震颤持续时间可以帮助医生诊断眩晕的原因。为了触发眼球震颤，医生会首先让患者背部着床躺下，然后轻轻地将患者从一侧滚动到另一侧，同时观察他们的眼睛。专科医生有时会让患者戴上厚厚的单向放大镜（称为
+Frenzel
+镜片）。医生可以很容易地透过镜片看到患者放大的眼睛，但患者只能看到模糊的影像，不能注视任何东西（注视时会更难触发眼球震颤）。为了引起眼球震颤，可以在每只眼睛周围放置电极（粘在皮肤上的传感器）来记录眼睛移动（眼震电图），或用连接到
+Frenzel
+镜片的摄像机记录眼睛的移动（视频眼震电图）。如果在来回滚动的过程中没有出现眼球震颤，医生会尝试其它手法。这些其它手法包括将冰冷的水注入耳道（热量测试），然后迅速改变患者的头部位置（Dix-
+Hallpike 试验）。</p>
+<p>医生还会进行完整的神经系统检查，尤其注意行走、平衡和协调性测试。</p>
+<p>头晕的一些原因和特征</p>
+<p>头晕的一些原因和特征</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>头晕的一些原因和特征病因</th>
+<th>临床特征*</th>
+<th>诊断方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>常见原因</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>良性阵发性位置性眩晕 (BPPV)</td>
+<td>向着特定方向移动头部，特别是当躺下时，引发严重、短暂（持续不到 1 分钟）的旋转感有时恶心和呕吐听力和神经功能正常</td>
+<td></td>
+</tr>
+<tr>
+<td>仅进行医生检查，通常包括 Dix-Hallpike 试验 †</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>美尼尔氏病</td>
+<td>多次彼此独立的眩晕发作，每次持续 20 分钟到 2 小时，伴有耳鸣、听力减退和耳内胀满感/压力感，通常仅累及一只耳</td>
+<td>听力图钆增强型</td>
+</tr>
+<tr>
+<td>MRI，以排除其他原因</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>前庭神经元炎（可能由病毒引起）</td>
+<td>突然的剧烈眩晕，无听力损失及其它发现严重眩晕可能会持续数天，症状逐渐减轻，并可能发展成位置性眩晕</td>
+<td>有时，仅进行医生检查</td>
+</tr>
+<tr>
+<td>†有时进行钆增强型MRI</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>迷路炎（病毒或细菌引起）</td>
+<td>伴严重眩晕的突发性听力损失，常伴随耳鸣</td>
+<td>听力图颞骨 CT扫描（如果医生怀疑有细菌感染）</td>
+</tr>
+<tr>
+<td>针对听力损失和耳鸣患者进行钆增强型MRI以排除肿瘤</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>影响内耳的药物（特别是氨基糖苷类抗生素、氯喹、速尿和奎宁）</td>
+<td>通常双耳听力损失可能最近开始使用的致病药物</td>
+<td>听力图有时进行眼震电图描及转椅测试来看有无提示内耳损伤的异常眼球运动</td>
+</tr>
+<tr>
+<td>影响整个脑部的药物（特别是治疗焦虑、抑郁和癫痫发作的药物，以及普通镇静药）</td>
+<td>与运动和体位无关的症状没有听力损失及其它症状可能最近开始使用的致病药物</td>
+<td>有时仅需医生进行体格检查 †有时，测量某些致病药物的血液浓度有时，停止用药，以观察症状是否停止</td>
+</tr>
+<tr>
+<td>慢性晕动症（常见）</td>
+<td>急性晕动症后持续症状</td>
+<td>仅进行医生检查</td>
+</tr>
+<tr>
+<td>偏头痛</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>多次单独发作的眩晕或慢性头晕发作，有时伴有恶心头痛或其他偏头痛症状，如视觉或其他先兆（头痛之前出现的感觉改变，例如灯光闪烁）以及头晕发作时对光和/或噪声敏感偏头痛的个人或家族史</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>有时，仅进行医生检查 †有时进行 MRI 排除其他原因有时，试用药物来治疗和预防偏头痛</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>不常见原因，通常 <em>伴有</em> 耳部症状（听力损失和/或耳鸣）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>耳带状疱疹</td>
+<td>面部无力和味觉丧失常与同侧听力丧失同时出现可能出现眩晕在耳的外侧（耳廓）有水泡（小泡），且耳道内也有</td>
+<td>仅进行医生检查</td>
+</tr>
+<tr>
+<td>中耳感染（急性或慢性）</td>
+<td>耳痛，有时耳溢液检查期间耳膜外观异常</td>
+<td>听力图有时进行 CT扫描（针对慢性感染患者）</td>
+</tr>
+<tr>
+<td>外伤（如鼓膜破裂、颅骨骨折或脑震荡）</td>
+<td>近期明显外伤根据损伤位置和程度的其它发现</td>
+<td>有时进行听力图检查有时进行 CT 扫描</td>
+</tr>
+<tr>
+<td>前庭神经鞘瘤</td>
+<td>缓慢的进行性单耳听力损失和耳鸣罕见情况下有脸部麻木和/或无力</td>
+<td>听力图钆增强型MRI</td>
+</tr>
+<tr>
+<td>半规管周围的骨缺陷（上半规管裂隙）</td>
+<td>声音或高压引起的头晕（如打喷嚏时）、低音调听力损失</td>
+<td>鼓室导抗听力图CT 扫描 前庭测试</td>
+</tr>
+<tr>
+<td>不常见原因，通常 <em>没有</em> 耳部症状</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>贫血</td>
+<td>苍白或无力或疲劳</td>
+<td>血液化验</td>
+</tr>
+<tr>
+<td>脑干中风</td>
+<td>突然发病，症状持续</td>
+<td>立即进行钆增强型MRI</td>
+</tr>
+<tr>
+<td>小脑出血</td>
+<td>突然发病，伴有持续的症状 行走和协调性测试困难经常头痛症状迅速恶化</td>
+<td>立即进行钆增强型 MRI（或 CT 扫描）</td>
+</tr>
+<tr>
+<td>多发性硬化症</td>
+<td>神经系统症状的多次单独发作，例如影响身体不同部位的不同发作伴无力或麻木</td>
+<td>钆增强型脑部和脊椎 MRI</td>
+</tr>
+<tr>
+<td>低血糖（通常由糖尿病治疗药引起）</td>
+<td>最近增加了剂量有时出汗</td>
+<td>指尖葡萄糖测试（如果可能，在症状出现期间进行检测）</td>
+</tr>
+<tr>
+<td>低血压（例如由心脏疾病、降压药、失血或脱水引起）</td>
+<td>起身时症状出现，但头部移动或平躺时无症状病因症状通常明显（如严重失血或腹泻）</td>
+<td>针对疑似原因进行测试</td>
+</tr>
+<tr>
+<td>持续性姿势‐知觉性头晕 (PPPD)</td>
+<td>慢性非旋转性头晕（一种内在的摆动感）持续超过 3 个月，大多数日子里都会出现</td>
+<td>仅进行医生检查</td>
+</tr>
+<tr>
+<td>妊娠（通常患者自己不知道）</td>
+<td>有时月经期延迟和/或孕吐无耳部症状</td>
+<td>妊娠试验</td>
+</tr>
+<tr>
+<td>精神病（如惊恐发作、换气过度综合征、焦虑、抑郁）</td>
+<td>慢性、短暂、复发性症状与运动或体位无关，但可能发生在应激或不适时耳朵和神经系统检查正常</td>
+<td>仅进行医生检查</td>
+</tr>
+<tr>
+<td>梅毒</td>
+<td>慢性症状，伴有时不时的双耳听力损失和眩晕发作</td>
+<td>听力图梅毒血液检测</td>
+</tr>
+<tr>
+<td>甲状腺疾病</td>
+<td>体重变化不能耐热或耐寒</td>
+<td>血液检测甲状腺功能</td>
+</tr>
+<tr>
+<td>*其特点包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>† 大多数病人应该进行全面的听力测试（听力图）。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>CT=计算机断层扫描；MRI=磁共振成像。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>*其特点包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。
+† 大多数病人应该进行全面的听力测试（听力图）。
+CT=计算机断层扫描；MRI=磁共振成像。</p>
+<h6 id="h17-h54">检查</h6>
+<p>在头晕和眩晕的患者中需要进行什么检查取决于医生在询问病史和进行体格检查时的发现，尤其是是否存在危险信号。</p>
+<p>对于突然头晕发作仍在继续的患者，医生通常采用指尖血氧仪，取指尖血测量血糖含量。一些女性会接受妊娠测试。</p>
+<p>具有警示体征的人需要进行钆增强型磁共振成像 (MRI) 检查，没有警示体征但症状存在很久的人也应接受该检查。</p>
+<p>若干测试可用于评价平衡和步态，例如 Romberg
+测试。另一项平衡测试需要患者沿着直线行走（一只脚在另一只脚后面）。如果医生检查显示可能存在听力损失，患者通常需要转诊接受规范的听力测试（听力图）。</p>
+<p>有时会进行全面的前庭检查。该测试包括视频眼震电图描记（对异常眼球运动的电脑记录和分析）、转椅测试（看坐在转椅上时有无异常眼球运动）和前庭诱发肌源性电位测试。这些测试通常由耳部专科医生（耳鼻喉科）完成。</p>
+<p>可能会进行心电图（ECG）、针对心律异常的动态心电图、超声心动图、运动压力测试来评估心脏功能。对于仅在站起时出现的头晕，可能需要特定测试。</p>
+<h5 id="h17-h55">头晕和眩晕的治疗</h5>
+<p>应尽可能治疗头晕的病因。治疗包括停止或减少任何致病药物的剂量，或转为使用其他药物。</p>
+<p>可以用药物治疗恶心和呕吐，例如美克洛嗪或异丙嗪。</p>
+<p>内耳疾病（例如美尼尔氏病、迷路炎、偏头痛相关眩晕、或前庭神经元炎）导致的眩晕通常可以使用抗组胺药物（如美克洛嗪）或苯二氮卓类药物（如地西泮或劳拉西泮）缓解。</p>
+<p>良性阵发性位置性眩晕患者中的眩晕可由经验丰富的医生或物理治疗师通过 Epley
+手法（一种头部的空翻样动作）治疗。有时，患者会学习如何在家中使用这一手法，以在复发时帮助缓解症状。</p>
+<p>美尼尔氏病最好由接受过此慢性疾病管理的耳鼻喉科医生处理，但初始管理包括低盐饮食和利尿剂（水丸），但这可能并非对所有患此病的患者都有效。</p>
+<p>在同时发生偏头痛的眩晕患者中，治疗偏头痛。</p>
+<p>前庭物理治疗（平衡物理治疗）是慢性头晕患者的主要治疗手段。无论慢性头晕或眩晕的病因是什么，大多数人都能通过前庭物理治疗改善病情。治疗师也可以推荐如下策略：</p>
+<ul>
+<li>
+<p>避免可能引发头晕的动作，例如抬头或弯腰</p>
+</li>
+<li>
+<p>将物品存放在易于接触的地方</p>
+</li>
+<li>
+<p>坐下后或躺下后缓慢起身</p>
+</li>
+<li>
+<p>站立前紧握双手并弯曲双脚</p>
+</li>
+<li>
+<p>学习结合眼睛、头部和身体运动的练习，有助于防止头晕</p>
+</li>
+<li>
+<p>进行物理治疗和锻炼，增强肌肉和尽可能长时间保持独立的步态</p>
+</li>
+<li>
+<p>接受前庭康复治疗（一种专门的物理治疗形式）</p>
+</li>
+</ul>
+<h5 id="h17-h56">老年人须知：头晕和眩晕</h5>
+<p>随着人们年龄的增长，很多因素都会导致头晕和眩晕更加常见。参与平衡的器官，特别是内耳的结构，功能会下降。视力问题也可以导致向大脑提供不一致的信息，从而改变平衡感。控制血压的身体机制响应更慢（例如，站起来）。老年人还更有可能服用可以导致头晕的药物。最后，大脑感知其空间位置（本体感受）和感知足部触觉的能力通常会随着年龄的增长而降低。</p>
+<p>虽然头晕和眩晕在任何年龄都会令人不快，但它们会给老年人带来特殊的问题。体质虚弱的人、年纪较大的人，在头晕时跌倒和受到严重伤害的风险要高得多。即使他们没有跌倒，他们对跌倒的恐惧往往显著影响他们从事日常活动的能力。</p>
+<p>有助于缓解眩晕的药物能使人感到昏昏欲睡。这种作用在老年人中更常见，有时会更加严重。</p>
+<p>患有头晕或眩晕的老年人可以从一般的物理治疗和锻炼中受益，以加强他们的肌肉，帮助他们保持自己的独立性，该效果甚至比年轻人还要好。物理治疗师也可以提供针对老年人或残疾人的重要安全信息，帮助防止跌倒。</p>
+<h5 id="h17-h57">关键点</h5>
+<ul>
+<li>
+<p>头晕和眩晕往往是由影响内耳或参与平衡的脑部的疾病引起的，或因为使用某些处方药而引起的。</p>
+</li>
+<li>
+<p>症状可能包括虚脱、平衡失调、眩晕、难以描述的头重脚轻或晕头转向感，或合并出现。</p>
+</li>
+<li>
+<p>剧烈头痛和脑功能异常的任何迹象（如行走、说话、视物、言语或吞咽困难）都是警示体征，但即使不明确的症状也可能是由严重的疾病引起的。</p>
+</li>
+<li>
+<p>出现警示体征的人应立即去看医生，他们往往需要进行检查。</p>
+</li>
+<li>
+<p>美克洛嗪或地西泮等药物通常有助于缓解眩晕，丙氯拉嗪可以帮助减轻恶心。</p>
+</li>
+</ul>
+<h3 id="h17-h58">鼻和咽部疾病的症状</h3>
+<h4 id="h17-h59">鼻衄</h4>
+<h5 id="h17-h60">（鼻衄）</h5>
+<p>鼻出血的程度可从滴鼻血到大量出血，其后果可以从轻微的烦恼到危及生命的出血。</p>
+<p>一些人经常会流鼻血，其他人几乎不流鼻血。如果人们吞咽掉这些血液，往往会出现呕吐，因为这些血液会刺激胃部。吞咽下去的血液可能通过消化道，然后以黑色柏油便形式出现在粪便里。</p>
+<h5 id="h17-h61">前鼻出血</h5>
+<p>鼻出血通常源发于鼻前部（前鼻出血）。出血来自分隔两个鼻孔的软骨（称为鼻中隔）中的小血管。鼻中隔包含许多血管，该部位若出血可能会导致大量出血。因此，大多数的前鼻流血可能看起来非常可怕，但是并不严重。</p>
+<h5 id="h17-h62">后鼻出血</h5>
+<p>鼻后部血管出血（鼻后部出现血）更加危险而且很难治疗，尽管这种情况不常见。后鼻流血相较于前鼻流血通常会涉及到更大的血管。因为这些血管在鼻腔后部，医生在治疗时很难触及。</p>
+<p>后鼻出血常发生于以下人群</p>
+<ul>
+<li>
+<p>动脉粥样硬化（减少或阻塞动脉血流）患者</p>
+</li>
+<li>
+<p>出血性疾病患者</p>
+</li>
+<li>
+<p>正在服用影响凝血的药物</p>
+</li>
+<li>
+<p>接受过鼻腔或鼻窦手术</p>
+</li>
+</ul>
+<h5 id="h17-h63">鼻出血的病因</h5>
+<p>当湿润的鼻腔内膜受到刺激或者鼻部血管破裂时会流鼻血。鼻出血有很多原因。无论病因如何，服用阿司匹林或者其他影响凝血的药物（抗凝血药）、患有凝血障碍或患有血管硬化（动脉硬化）的人更容易流鼻血。</p>
+<h6 id="h17-h64">常见原因</h6>
+<p>鼻衄最常见的病因是</p>
+<ul>
+<li>
+<p>损伤（例如擤鼻涕和挖鼻孔）</p>
+</li>
+<li>
+<p>鼻内的湿润黏膜干燥（如处于冬季）</p>
+</li>
+</ul>
+<h6 id="h17-h65">不常见原因</h6>
+<p>流鼻血的不常见病因包括</p>
+<ul>
+<li>
+<p>鼻腔感染</p>
+</li>
+<li>
+<p>非法药物使用</p>
+</li>
+<li>
+<p>异物</p>
+</li>
+<li>
+<p>遗传性出血性毛细血管扩张症</p>
+</li>
+<li>
+<p>鼻或鼻窦部肿瘤</p>
+</li>
+<li>
+<p>出血性疾病（凝血病）</p>
+</li>
+<li>
+<p>全身（系统）疾病</p>
+</li>
+</ul>
+<p>血压偏高（高血压）不太可能引起鼻出血，但高血压患者若流鼻血，持续时间可能会比预期更长。</p>
+<p>鼻衄的一些病因和特点</p>
+<p>鼻衄的一些病因和特点</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>鼻衄的一些病因和特点病因*</th>
+<th>一般特征†和检查</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>常见</td>
+<td></td>
+</tr>
+<tr>
+<td>擤鼻子或者挖鼻子 鼻子受到撞击或者其它外伤</td>
+<td>通常在医生评估时明显可见</td>
+</tr>
+<tr>
+<td>鼻内的湿润黏膜干燥，如处于寒冷季节</td>
+<td>检查通常确定是由于干燥</td>
+</tr>
+<tr>
+<td>不常见</td>
+<td></td>
+</tr>
+<tr>
+<td>动脉硬化</td>
+<td>常见于中老年人</td>
+</tr>
+<tr>
+<td>出血性疾病（凝血病）</td>
+<td>有先前鼻出血或其它部位出血病史，如牙龈出血验血，例如全血细胞计数和凝血速度检查</td>
+</tr>
+<tr>
+<td>鼻中异物，主要见于儿童</td>
+<td>一侧鼻孔常出现反复性出血和/或有恶臭的分泌物</td>
+</tr>
+<tr>
+<td>非法药物使用（特别是可卡因），导致鼻中隔（将鼻子内部分为两处）处出现孔洞（穿孔）</td>
+<td>检查时可以看见孔洞有时出现在频繁用鼻吸可卡因的人群中</td>
+</tr>
+<tr>
+<td>鼻腔感染（例如感冒或者鼻窦炎）</td>
+<td>鼻分泌物（有时粘稠或变色）和鼻孔处结痂 鼻内部湿润的黏膜常感到刺激</td>
+</tr>
+<tr>
+<td>遗传性出血性毛细血管扩张症（Osler-Weber-Rendu 综合征）</td>
+<td></td>
+</tr>
+<tr>
+<td>面部、嘴唇、口腔、鼻子内部黏膜和手指脚趾末端小血管扩张（毛细血管扩张）常见于家族成员患有该疾病的人群当中</td>
+<td></td>
+</tr>
+<tr>
+<td>系统性疾病，如严重肝病或晚期 HIV 感染</td>
+<td>在已知患有这些疾病的人中鼻黏膜改变</td>
+</tr>
+<tr>
+<td>鼻或者鼻窦肿瘤（非癌性或癌性）</td>
+<td>有时可以在鼻内部看见的肿物鼻子的一侧隆起有时 CT 检查</td>
+</tr>
+<tr>
+<td>*导致鼻出血的情况更可能导致那些本身患有出血性疾病或者服用影响凝血药物的患者鼻出血。对于这类人，出血情况往往更加严重，并且很难治疗。</td>
+<td></td>
+</tr>
+<tr>
+<td>† 其特点包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。</td>
+<td></td>
+</tr>
+<tr>
+<td>CT=计算机断层扫描。</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>*导致鼻出血的情况更可能导致那些本身患有出血性疾病或者服用影响凝血药物的患者鼻出血。对于这类人，出血情况往往更加严重，并且很难治疗。
+† 其特点包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。
+CT=计算机断层扫描。</p>
+<h5 id="h17-h66">鼻出血的评估</h5>
+<p>下面的信息可以帮助患者决定是否需要医生的评价和帮助他们知道如何期待预期。</p>
+<h6 id="h17-h67">警示体征</h6>
+<p>对于正在流鼻血的人，某些症状和特征需要引起特别注意。它们包括</p>
+<ul>
+<li>
+<p>失血过多迹象（例如，虚弱无力、晕厥或者站立时头晕目眩）</p>
+</li>
+<li>
+<p>服用影响凝血的药物</p>
+</li>
+<li>
+<p>某种出血性疾病或者已知出血性疾病（如血友病）的迹象</p>
+</li>
+<li>
+<p>通过直接压迫等方式不易止住的出血</p>
+</li>
+<li>
+<p>最近几次流鼻血，尤其是没有明显病因时</p>
+</li>
+</ul>
+<p>干扰凝血的最常见的药物包括阿司匹林、氯吡格雷、华法林和口服新型药物（称为新型口服抗凝血药），如利伐沙班和阿哌沙班。</p>
+<p>出血疾病的迹象包括</p>
+<ul>
+<li>
+<p>皮肤上众多小的红色或紫色斑点（瘀点）</p>
+</li>
+<li>
+<p>很多大的淤青</p>
+</li>
+<li>
+<p>牙龈容易出血</p>
+</li>
+<li>
+<p>血样或柏油样便</p>
+</li>
+<li>
+<p>咳血</p>
+</li>
+<li>
+<p>血液，尿液</p>
+</li>
+<li>
+<p>刷牙、接受血液检查或有轻微割伤时出血过多</p>
+</li>
+<li>
+<p>女性月经期出血量大</p>
+</li>
+</ul>
+<h6 id="h17-h68">何时就医</h6>
+<p>人们捏住鼻子仍不能止血的时候，应当立即去医院就医。即使出血已停止，出现警示体征的人也应立刻去医院就诊。没有出现警示体征的人，虽然鼻出血已经停止（经治疗或未经治疗），但如果感觉身体不适，也应就医。他们可能不需要看医生。</p>
+<h6 id="h17-h69">医生会怎么做</h6>
+<p>医生首先询问患者的症状和病史，然后进行体格检查。询问病史和身体检查经常会提示医生流鼻血的原因和可能需要的检查。</p>
+<p>医生会询问以下关于病史的问题：</p>
+<ul>
+<li>
+<p>明显的诱发刺激（例如，打喷嚏、流涕或者挖鼻子、近期上呼吸道感染）</p>
+</li>
+<li>
+<p>之前流鼻血的时间和次数，及鼻血是如何止住的</p>
+</li>
+<li>
+<p>患者（或者家庭成员）是否患有出血性疾病或者其它有时导致凝血障碍的疾病</p>
+</li>
+<li>
+<p>患者是否服用影响凝血的药物</p>
+</li>
+</ul>
+<p>是否患有某种导致凝血出现问题的疾病，包括严重的肝脏疾病（例如肝硬化或者肝炎）和某些癌症。</p>
+<p>体格检查期间，医生首先检查明显高血压或大量失血的迹象（例如心率过快和低血压）。</p>
+<p>之后医生更加关注鼻子，寻找鼻部出血点。同时也会检查患者的皮肤，确定是否患有出血性疾病的迹象，检查包括瘀斑、大面积瘀青，口内和口周围、手指和脚趾末端是否有扩张的小血管。</p>
+<p>医生借助手持式手电和鼻腔撑开器经常很容易就能确定前部出血点。有时，医生会使用头灯或头镜将光线反射到鼻腔中。如果出血严重或反复发生，且医生无法看到出血源，医生可能会使用柔性观察镜（光纤内窥镜）。但是，对于正在剧烈流血的后部出血点，由于血液太多，医生即便借助内窥镜也很难看清。</p>
+<h6 id="h17-h70">检查</h6>
+<p>通常不需要进行化验。有出血性疾病症状和/或显著失血迹象或重度/反复鼻出血的患者应接受血液检查。当怀疑有异物、肿瘤或者鼻窦炎时，应做计算机断层扫描（CT）检查。</p>
+<h5 id="h17-h71">鼻出血的治疗</h5>
+<p>医生初步治疗所有的鼻出血时是当作前鼻出血治疗的。极少人会出现大量出血，患者在这种情况下通过静脉补液（静脉内），极少数是输血。治疗任何已知或者确定的出血性疾病。</p>
+<h6 id="h17-h72">前鼻出血</h6>
+<p>鼻前部血管的出血通常可以在家通过坐立位捏闭鼻孔整整 10
+分钟控制住。不可捏住鼻上部骨性部分。捏紧鼻子10分钟，不能有一下松开，这一点非常重要。其它家用方法效果都不理想，例如冰敷鼻子、卫生纸塞住鼻孔、及头部放在不同位置。</p>
+<p>如果捏紧鼻子止血不成功，再重复一次，时间10分钟。如果第二个10分钟后血仍未止住，应就医。医生通常在出血鼻孔处放数块棉花。棉花上浸满麻醉药（如利多卡因），还有使鼻子血管闭合的药物（如苯福林）。然后再捏紧鼻子10分钟左右，再拿出棉花。对于轻微出血，通常不需要在做其它操作。</p>
+<p>对于更加严重或者反复性出血，有时医生采用化学物质、硝酸银或者电流（电烙）封住出血点（烧灼法）。或者，医生有时会在正在出血的鼻孔中放置一个特殊的发泡海绵（鼻棉塞）。海绵膨胀止血。2～4天后将纱布或海绵取出。如果这些方法都无效，可以用鼻球囊压迫出血点止血，多种鼻球囊市面有售。有些情况下，医生需要用纱布将一侧鼻腔整个填塞住。但是，这一操作可能会引起疼痛。鼻腔填塞物通常3天后取出。</p>
+<h6 id="h17-h73">后鼻出血</h6>
+<p>鼻后部血管出血难以止血，可能危及生命。对这一类型出血，捏紧鼻子并不能止血。捏住鼻子只是会使血顺着喉咙而不是鼻子流下去。对于后鼻出血，医生会在鼻子里放一个特殊形状的球囊，充气以压迫出血点。但是，这种或者其它类型的后鼻填塞都非常不舒服，影响到正常呼吸。医生通常会在插入球囊填塞之前，对患者静脉给予镇静剂。此外，接受填塞治疗的患者被要求住院，给氧和抗生素治疗，以预防鼻窦或者中耳感染。后鼻填塞可维持4～5天。这一操作会导致不适，但可通过治疗缓解此不适。</p>
+<p>如果球囊或填塞无效，医生需要直接封闭出血血管。通常医生会进行外科操作，使用内窥镜先检查鼻窦内部。然后，借助内窥镜，医生可以触及并闭合（通常使用夹子）向出血的血管供血的较大动脉。医生偶尔也会采用
+X光技术，通过血管向出血点传送一个小导管，并向其中注入化学物质阻塞住出血血管（栓塞）。</p>
+<h5 id="h17-h74">关键点</h5>
+<ul>
+<li>
+<p>大部分的鼻出血出现在鼻前部，并且捏住鼻孔很容易止血。</p>
+</li>
+<li>
+<p>应尝试10分钟压紧法以止血。</p>
+</li>
+<li>
+<p>如果捏住鼻孔止血不成功，应就医。</p>
+</li>
+<li>
+<p>患者应确保告诉医生他们自己或其家人患有或曾经患有的任何出血性疾病，以及使用的影响凝血的药物（例如华法林、氯吡格雷、阿司匹林和其他非甾体类抗炎药[NSAID]）。</p>
+</li>
+</ul>
+<h4 id="h17-h75">鼻塞和鼻漏</h4>
+<h5 id="h17-h76">（流鼻涕；鼻溢液）</h5>
+<p>鼻塞和流鼻涕是最常见的鼻部不适症状，一般同时出现，偶尔也单独出现。</p>
+<h5 id="h17-h77">鼻塞和鼻漏的病因</h5>
+<h6 id="h17-h78">常见原因</h6>
+<p>最常见如下</p>
+<ul>
+<li>
+<p>上呼吸道病毒性感染（感冒）</p>
+</li>
+<li>
+<p>过敏反应</p>
+</li>
+</ul>
+<h6 id="h17-h79">不常见原因</h6>
+<p>不太常见的病因包括</p>
+<ul>
+<li>
+<p>鼻窦感染（鼻窦炎）</p>
+</li>
+<li>
+<p>鼻内异物</p>
+</li>
+<li>
+<p>过度使用减充血喷剂</p>
+</li>
+<li>
+<p>血管运动性鼻炎</p>
+</li>
+</ul>
+<p>有时被感染的鼻窦流出液体。</p>
+<p>儿童有时把异物放在自己的鼻子里。如果大人没有看到儿童的这一行为，最初的迹象是鼻涕有恶臭，这是由异物造成的感染和发炎所致。极少数情况是，患有精神障碍的成年人把异物放在自己的鼻子中。</p>
+<p>血管运动性鼻炎患者经常出现水样鼻涕，通常是由于环境温度、压力和湿度变化所致。</p>
+<p>鼻塞和鼻漏的一些病因和特点</p>
+<p>鼻塞和鼻漏的一些病因和特点</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>鼻塞和鼻漏的一些病因和特点病因</th>
+<th>临床特征*</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>急性鼻窦炎（鼻窦感染初期）</td>
+<td>经常从鼻子一侧流出充满粘液和脓液的分泌物有时嘴里有恶臭或金属味，面部局部疼痛或头痛，脸颊或者眉毛以上区域发红或触痛感</td>
+</tr>
+<tr>
+<td>无瘙痒，眼部和咽喉无炎症</td>
+<td></td>
+</tr>
+<tr>
+<td>过敏</td>
+<td>水样分泌物，打喷嚏，流泪伴眼痒检查时发现鼻腔内部黏膜（鼻腔黏膜）苍白、柔软、肿胀经常发生在特定季节或者接触某种刺激物之后的症状</td>
+</tr>
+<tr>
+<td>萎缩性鼻炎</td>
+<td>鼻腔黏膜变薄（萎缩）、变硬，使得鼻腔变宽而且干燥的一种慢性鼻炎在鼻子内部会形成硬皮，并伴有强烈的异味</td>
+</tr>
+<tr>
+<td>减充血剂过度使用</td>
+<td>减充血药药效减退时，再次充血（反弹性充血）苍白且极其肿胀的鼻黏膜无分泌物</td>
+</tr>
+<tr>
+<td>鼻内异物，主要见于儿童</td>
+<td>经常鼻子一侧流出有恶臭、有时带有血色的分泌物</td>
+</tr>
+<tr>
+<td>血管运动性鼻炎</td>
+<td>反复出现水样鼻涕、打喷嚏、鼻黏膜充血肿胀无明确诱因</td>
+</tr>
+<tr>
+<td>病毒性上呼吸道感染</td>
+<td>水样或黏液样鼻涕、咽痛、生病时的普遍感觉（全身乏力）、鼻黏膜颜色鲜红</td>
+</tr>
+<tr>
+<td>* 特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。</li>
+</ul>
+<h5 id="h17-h80">鼻塞和鼻漏的评估</h5>
+<p>不是所有鼻充血和有分泌物的情况都需要医生立即评估。下面的信息可以帮助患者决定是否需要医生的评价和帮助他们知道如何期待预期。</p>
+<h6 id="h17-h81">警示体征</h6>
+<p>出现鼻充血和有分泌物的患者，某些症状和特点应引起注意。它们包括</p>
+<ul>
+<li>
+<p>鼻子一侧有分泌物流出，尤其是有脓液或血时</p>
+</li>
+<li>
+<p>面部疼痛、压痛感，或两者皆有</p>
+</li>
+</ul>
+<h6 id="h17-h82">何时就医</h6>
+<p>如果出现以下任何一种情况，应立即就医：</p>
+<ul>
+<li>
+<p>出现警示体征。</p>
+</li>
+<li>
+<p>患者的看护者认为患者鼻子里可能有东西。</p>
+</li>
+</ul>
+<p>患者有鼻充血和分泌物但没有警示体征时，应电话询问医生。他们可能不需要去看医生，尤其是有典型的感冒症状，其它方面都很健康时。</p>
+<h6 id="h17-h83">医生会怎么做</h6>
+<p>医生首先询问患者的症状和病史，然后进行体格检查。医生在询问病史和体检时获取的信息经常提示医生以及可能需要做哪些检查。</p>
+<p>医生会询问以下关于病史的问题：</p>
+<ul>
+<li>
+<p>分泌物性质（例如，是否为水样、粘液状、充满脓液、或带血），是否大部分时间或一直都是这样（慢性）、或者是反反复复</p>
+</li>
+<li>
+<p>可能病因的症状，包括发热和面部痛（鼻窦炎）；眼睛流泪、发痒，鼻子发痒、打喷嚏（过敏）；嗓子疼、全身不适（难受）、发热、咳嗽（病毒性上呼吸道感染），</p>
+</li>
+<li>
+<p>是否有过敏、糖尿病、或是免疫系统功能低下，是否一直在使用减充血喷剂</p>
+</li>
+</ul>
+<p>如果分泌物反复出现，医生将确定是否与患者居住地、季节或者接触的潜在刺激物（如宠物或灰尘）有关。</p>
+<p>在体格检查过程中，医生探寻以下内容：</p>
+<ul>
+<li>
+<p>脸上的眉毛上方鼻窦（额窦）和颧骨的鼻窦处（上颌窦）是否有充血发红</p>
+</li>
+<li>
+<p>鼻子内部黏膜（鼻黏膜）颜色（红色或者苍白）、肿胀、分泌物的颜色和性质、是否有异物（尤其是儿童）</p>
+</li>
+<li>
+<p>存在息肉，息肉是鼻腔内的肉质生长物，可通过直接检查或使用鼻镜（鼻内窥镜）发现</p>
+</li>
+</ul>
+<p>医生可能还会把手指按在鼻窦区域检查是否有压痛。</p>
+<h6 id="h17-h84">检查</h6>
+<p>鼻部症状通常不需要检查，除非怀疑本身患糖尿病或者免疫系统功能低下的患者或治疗后症状未消退的患者有严重的鼻窦炎时。在这种情况下，通常会进行计算机断层扫描
+(CT) 和活检。对于有慢性或季节性复发性鼻部症状的患者，可进行血液或皮肤过敏试验。</p>
+<h5 id="h17-h85">鼻塞和鼻漏的治疗</h5>
+<p>治疗鼻充血和分泌物的最好的方法是治疗基础疾病。</p>
+<p>由病毒感染引起的鼻塞和分泌物主要通过使用家用加湿器（例如，冷雾蒸发器或加湿器）和鼻盐水喷雾剂进行治疗，然后根据需要使用不会引起许多副作用的抗组胺药（例如，西替利嗪或非索非那定）。有时，使用抗组胺药苯海拉明，但这种药物可导致副作用，包括疲劳、意识模糊、紧张和躁动。</p>
+<p>过敏引起的鼻充血和分泌物可使用抗组胺药治疗。鼻用皮质类固醇喷雾剂（如氟替卡松）也有助于缓解症状。</p>
+<p>慢性鼻-鼻窦炎伴鼻息肉可根据需要使用鼻内皮质类固醇和抗生素治疗。</p>
+<p>患者应避免使用减充血剂，即使它们可以暂时缓解充血。减充血剂可增加血压和心率，并导致反弹性鼻塞（复发时比首次使用药物之前更严重的充血）。患者然后恶性循环继续使用减充血剂，充血加剧。这种情况（药物性鼻炎）可能会持续一段时间，患者会把它误认为是原来问题的延续，而不是治疗的副作用。</p>
+<p>不建议 2 岁以下儿童使用抗组胺药，不建议 6 岁以下儿童使用减充血剂。</p>
+<h6 id="h17-h86">老年人的治疗</h6>
+<p>抗组胺药有镇静和抗胆碱能的作用（如神志不清、视力模糊、膀胱失禁）。这些影响在老年人中更为常见而且更麻烦。老年人应避免或减量使用抗组胺药。</p>
+<h5 id="h17-h87">关键点</h5>
+<ul>
+<li>
+<p>大多数的鼻充血和鼻分泌物是由上呼吸道感染或过敏导致的。</p>
+</li>
+<li>
+<p>对于儿童，医生会考虑其鼻子是否有异物。</p>
+</li>
+<li>
+<p>医生同样考虑那些过度使用减充血喷剂的患者充血反弹的可能行。</p>
+</li>
+</ul>
+<h4 id="h17-h88">颈部肿块</h4>
+<p>人们可能在颈部发现一个异常的块状突起（肿块）。有时是医生在体检时发现颈部肿块。颈部肿块视病因不同有无痛性和疼痛性肿块之别。如果是无痛性肿块，患者往往在就诊前已经发病了一段时间。</p>
+<h5 id="h17-h89">颈部肿块的病因</h5>
+<p>大部分颈部肿块是肿大的淋巴结。有时，肿块是先天性囊肿、肿大的唾液腺、或者肿大的甲状腺。</p>
+<h6 id="h17-h90">感染引起的淋巴结肿大</h6>
+<p>在年轻人中淋巴结肿大的<strong>最常见原因</strong> 包括如下几种：</p>
+<ul>
+<li>
+<p>附近区域感染的反应（如感冒或者咽喉感染）</p>
+</li>
+<li>
+<p>淋巴结直接细菌感染</p>
+</li>
+<li>
+<p>某些全身性（系统性）感染</p>
+</li>
+</ul>
+<p>上呼吸道感染、咽喉感染或者口腔感染经常导致一或多个淋巴结肿大。在这种情况下，淋巴结柔软，一般无压痛。通常在感染消失后不久恢复正常。</p>
+<p>有时细菌可以直接导致淋巴结感染（称为淋巴结炎）。这样的感染包括猫抓病、弓形虫病和放线菌病。在这类感染中，淋巴结摸起来触痛感非常明显。</p>
+<p>某些全身性感染会导致数处淋巴结肿大，其中包括颈部淋巴结。这类感染最常见的是单核细胞增多症、人类免疫缺陷病毒（HIV）和结核病。</p>
+<h6 id="h17-h91">癌性颈部肿块</h6>
+<p>导致淋巴结肿大<strong>的一个少见但是更严重</strong> 的原因是</p>
+<ul>
+<li>癌症</li>
+</ul>
+<p>癌症（恶性肿瘤）颈部肿块在老年人当中更为常见，但是也发生在年轻人中。癌性肿块可能是以下任何一种：</p>
+<ul>
+<li>
+<p>已长到颈部的邻近结构（如口或喉部）的癌症</p>
+</li>
+<li>
+<p>癌性淋巴结，当癌症从邻近结构或身体更远部位扩散（转移）时可能发生</p>
+</li>
+<li>
+<p>源于淋巴系统的癌症（淋巴瘤）。</p>
+</li>
+</ul>
+<p>癌性肿块不疼，摸起来没有触摸痛，通常像石头一样硬。</p>
+<h6 id="h17-h92">其他病因</h6>
+<p>囊肿是空心并充满液体的团块，除非感染，否则其通常是无害的。有些囊肿可能从出生起就在颈部，这是由于胎儿发育过程中的异常因素导致。有时候，皮肤中会发生囊肿（表皮样囊肿），包括颈部皮肤。</p>
+<p>颌下的唾液腺（颌下腺）在有结石阻塞或发生感染，或者其中有癌灶时会变大。</p>
+<p>甲状腺位于胸骨正上方的颈部正中处，会肿大。肿大的最常见类型是甲状腺肿，这是非癌性的（良性）。甲状腺癌和甲状腺发炎（甲状腺炎）不太常见。</p>
+<h5 id="h17-h93">颈部肿块的评估</h5>
+<p>下面的信息可以帮助患者决定是否需要医生的评价和帮助他们知道如何期待预期。</p>
+<h6 id="h17-h94">警示体征</h6>
+<p>有颈部肿块的人在出现某些症状和特点时应引起注意。它们包括</p>
+<ul>
+<li>
+<p>非常坚硬或非常大的肿块</p>
+</li>
+<li>
+<p>口腔溃疡或增生</p>
+</li>
+<li>
+<p>吞咽困难和/或声音嘶哑</p>
+</li>
+<li>
+<p>老年人新长出一个或多个肿块</p>
+</li>
+</ul>
+<p>一般来说，没有痛感的肿块比有痛感的肿块更让人担心。</p>
+<h6 id="h17-h95">何时就医</h6>
+<p>有任何类型肿块且已经发生很多天的人应该去就医，尤其是那些有警示体征的人。有其他症状（如发热）的患者应尽快就医。</p>
+<h6 id="h17-h96">医生会怎么做</h6>
+<p>医生询问患者的症状、病史和进行体格检查。在病史和体格检查中的发现帮助决定需要做什么检查。</p>
+<p>医生会询问以下关于病史的问题：</p>
+<ul>
+<li>
+<p>有感冒（如咽喉痛、打喷嚏和流涕）、咽喉感染（如吞咽时疼痛）和口腔感染（如牙痛）的症状</p>
+</li>
+<li>
+<p>颈部癌症状（如说话或者吞咽困难）和癌症的风险因素，尤其是是否吸烟和饮酒</p>
+</li>
+<li>
+<p>HIV 和肺结核感染的风险因素</p>
+</li>
+</ul>
+<p>体检中，医生重点检查耳朵、鼻子和咽喉部（包括扁桃体、舌底、甲状腺和唾液腺）。医生寻找感染和不正常增生的迹象，包括用镜子或者可弯曲的细内窥镜（喉镜）向下检查咽喉部。医生还会摸颈部肿块以确定肿块是柔软的、胶状的还是硬的，是否有触痛。</p>
+<h6 id="h17-h97">检查</h6>
+<p>如果有明显的感染源（如感冒或者喉咙痛），或者健康年轻人的触痛肿块仅出现几天，则不需要马上做检查。这类人应该密切观察肿块是否在无治疗情况下消失。</p>
+<p>如果肿块没有消失，则需要进行检查，包括进行全血细胞计数 (CBC) 和胸部 X 线检查。医生可能会检查患者的粪便中是否有血液。</p>
+<p>如果年轻人没有患癌的风险因素或提示癌症的检查发现（如口腔赘生物），通常会先进行影像学检查，有时还会进行活检。</p>
+<p>对于老年人，尤其是那些有癌症警示体征或风险因素的，医生通常会进行几项检查来寻找癌症来源，然后切除一小部分肿块（针刺活检）或整个肿块（切除活检）进行检测。检查通常包括血液检查和头和颈部的计算机断层扫描（CT）或磁共振成像（MRI）。</p>
+<p>儿童首选超声检查，以免辐射暴露，并可在医生怀疑甲状腺肿块时用于成人。在儿童中，感染是颈部肿块的最常见原因，因此在进行影像学检查之前，通常会先对儿童使用抗生素，观察肿块是否消失。</p>
+<p>为了寻找身体其他部位肿瘤的起源位置，医生通常会进行上消化道X光检查、甲状腺扫描、及胸部CT扫描。可能需要直接检查喉部（喉镜）、肺部（支气管镜）和食管（食管镜）并并同时进行活检。</p>
+<h5 id="h17-h98">颈部肿块的治疗</h5>
+<p>医生治疗颈部肿物的病因。</p>
+<p>如果肿块是由感染引起的淋巴结肿大，肿块通常会在感染消退后消失。</p>
+<p>当在颈部肿物或肿大的淋巴结中发现癌细胞，且其它任何地方没有癌症迹象时，包含癌细胞的整个肿物或淋巴结应和颈部其它淋巴结以及脂肪组织一起切除。如果瘤体较大，医生也可能切除颈内静脉，同时还有附近的肌肉和神经。经常也需要给予放射治疗。</p>
+<h5 id="h17-h99">关键点</h5>
+<ul>
+<li>
+<p>大部分颈部肿块是肿大的淋巴结。</p>
+</li>
+<li>
+<p>无痛感的肿块在某种程度上比有痛感的肿块更令人担忧。</p>
+</li>
+<li>
+<p>除非医生怀疑是癌症，否则一般不需要其它检测。</p>
+</li>
+<li>
+<p>如果身体其他部位没有患癌迹象，则行手术切除癌性颈部肿块。</p>
+</li>
+</ul>
+<h4 id="h17-h100">喉咙痛</h4>
+<p>喉咙痛是咽喉后面发生疼痛。</p>
+<p>咽喉痛会非常明显，通常吞咽时疼痛感会加重。</p>
+<p>很多患者因此拒绝饮食。有时耳朵也会感觉疼痛，因为喉咙后方的神经非常靠近耳部神经。</p>
+<h5 id="h17-h101">喉咙痛的病因</h5>
+<p>喉咙痛通常因感染导致（见表格）。最常见病因是</p>
+<ul>
+<li>扁桃体咽炎</li>
+</ul>
+<p>导致咽喉痛的不太常见但较严重的病因是</p>
+<ul>
+<li>
+<p>脓肿</p>
+</li>
+<li>
+<p>会厌感染（会厌炎）</p>
+</li>
+<li>
+<p>肿瘤</p>
+</li>
+</ul>
+<p>脓肿、会厌炎和肿瘤应该引起特别注意，应为它们可能会堵塞呼吸道。</p>
+<p>喉部刺激和轻度疼痛也可因干燥、刺激物、过敏性鼻炎或慢性鼻-鼻窦炎引起的后鼻滴涕、胃食管疾病 (GERD) 和声带拉伤（例如因喊叫）导致。</p>
+<h6 id="h17-h102">扁桃体咽炎</h6>
+<p>扁桃体咽炎是扁桃体（喉咙后部的淋巴组织）和喉咙（咽喉）感染。当扁桃体有明显炎症时，医生可能会说“扁桃体炎”，或者当扁桃体发炎不严重或患者没有扁桃体痛但有咽喉痛时，医生会说“咽炎”。</p>
+<p>扁桃体咽炎一般由病毒引起，通常是导致普通感冒的同一病毒。大多数的普通感冒开始喉咙略疼痛。不太常见的病毒性病因是急性单核细胞增多症（EB
+病毒导致），主要见于儿童和青壮年。引起 COVID-19和其他冠状病毒的冠状病毒也可引起咽喉痛。更罕见的是，喉咙痛可能是人免疫缺陷病毒 (HIV)
+感染初期的症状之一或因 HIV 感染患者中的慢性真菌感染导致（如鹅口疮）。</p>
+<p>成年人其中大约 10%（儿童略多一些）喉咙痛是由一型 <em>链球菌属</em> 的细菌（链球菌）感染导致的。这类链球菌感染经常叫做链球菌性咽喉炎。链球菌性咽喉炎在 2
+岁以下儿童中不常见。如果不治疗，链球菌感染可导致严重并发症，如风湿热（目前在发达国家很少见）、肾小球肾炎（一种肾脏疾病）、儿童链球菌感染相关性自身免疫性神经精神障碍
+(PANDAS) 或脓肿。</p>
+<p>罕见的细菌病因包括厌氧菌感染，可能导致 Lemierre 综合征（急性复发性喉咙痛的常见原因）、淋病和白喉（在疫苗接种率低的国家）。</p>
+<p>链球菌咽喉炎</p>
+<p>链球菌咽喉炎（一种细菌性感染）可能会导致喉咙非常红并带有白色斑块，但由病毒引起的喉咙痛就外表来看可能一样。因此，除非患者只是患有感冒，医生通常做相关检查，以诊断链球菌性咽喉炎。</p>
+<p>BIOPHOTO ASSOCIATES/科学图片库</p>
+<h6 id="h17-h103">脓肿</h6>
+<p>脓液可以在一侧扁桃体下面或附近聚集（脓肿）（扁桃体周围脓肿）。常见原因是链球菌感染已从扁桃体扩散到更深的组织。在儿童中，可在喉咙后部组织形成脓肿（咽后脓肿）。</p>
+<h6 id="h17-h104">会厌炎</h6>
+<p>会厌是吞咽时关闭声带和气管的小型挡板状组织。会厌可能被某些细菌感染（会厌炎）。感染导致严重的疼痛和肿胀。肿胀会封闭气管，尤其是婴儿和儿童。会厌炎过去主要发生在儿童中，通常是由B型
+<em>流感嗜血细菌</em> （HiB）引起。现在，在大多数儿童接种抗HiB疫苗的地区，儿童中很少见会厌炎，但HiB在成年人和未接种疫苗的儿童中仍是一个致病原因。</p>
+<h5 id="h17-h105">喉咙痛的评估</h5>
+<p>不是所有的喉咙痛都需要医生立即评估。下面的信息可以帮助患者决定是否需要医生的评价和帮助他们知道如何期待预期。</p>
+<h6 id="h17-h106">警示体征</h6>
+<p>对于有喉咙痛的人，某些症状和特点应引起注意。它们包括</p>
+<ul>
+<li>
+<p>吸气时有鸣叫声（喘鸣）</p>
+</li>
+<li>
+<p>任何呼吸困难迹象（特别是当儿童坐直、身体前倾，颈部向后倾斜、下颌向前伸，可以帮助他们更好地呼吸时）</p>
+</li>
+<li>
+<p>流涎</p>
+</li>
+<li>
+<p>闷声，声音含混不清（好像嘴里含着热东西说话）</p>
+</li>
+<li>
+<p>喉咙后部可看见肿物</p>
+</li>
+</ul>
+<h6 id="h17-h107">何时就医</h6>
+<p>出现警示体征的患者应立刻去医院就诊。</p>
+<p>喉咙痛但没有警示体征的患者应打电话询问医生。有典型感冒症状并伴有轻度至中度不适的患者，可能被建议待在家中，服用非处方药
+(OTC)治疗其症状。有严重疼痛和/或其它症状（例如发烧、极度疲乏或者排痰性咳嗽）通常应立刻就医。</p>
+<h6 id="h17-h108">医生会怎么做</h6>
+<p>医生首先询问患者的症状和病史，然后进行体格检查。医生在询问病史和体格检查中的发现可帮助决定应该进行哪些检查（见表格）。</p>
+<p>医生会询问以下关于病史的问题：</p>
+<ul>
+<li>
+<p>流鼻涕、咳嗽、及吞咽、说话或呼吸困难症状</p>
+</li>
+<li>
+<p>在喉咙痛之前是否有严重疲劳的任何一般感觉（提示单核细胞增多症）</p>
+</li>
+<li>
+<p>患者先前是否患有单核细胞增多症（罕见患病两次）</p>
+</li>
+<li>
+<p>是否有淋病（例如近期口腔-生殖器性接触）或者 HIV 感染（例如无保护性行为、多名性伴侣、或者静脉注射吸毒）风险因素</p>
+</li>
+</ul>
+<p>体检中，医生重点观察鼻子和咽喉。但是，如果医生怀疑儿童患有会厌炎（因为有警示体征，但没有感冒表现），则医生不能在诊所检查喉咙，因为插入压舌板可能会导致痉挛，从而使气道完全阻塞。</p>
+<p>如果排除会厌炎，医生会进行如下检查：</p>
+<ul>
+<li>
+<p>检查口腔，以确定喉咙和/或扁桃体颜色是否发红、肿大/肿胀，扁桃体上是否有白斑（分泌物），是否有提示脓肿的肿物</p>
+</li>
+<li>
+<p>检查颈部有无肿大的、触痛的淋巴结</p>
+</li>
+<li>
+<p>感觉腹部脾脏肿大，这可能发生在单核细胞增多症患者中</p>
+</li>
+</ul>
+<p>喉咙痛的一些感染性病因和特点</p>
+<p>喉咙痛的一些感染性病因和特点</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>喉咙痛的一些感染性病因和特点病因</th>
+<th>临床特征*</th>
+<th>诊断方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>病毒性扁桃体咽炎（病毒引起的扁桃体和喉咙感染）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>通常会出现轻度至中度喉咙痛，及轻微或无发烧通常伴有流涕和/或咳嗽扁桃体和咽喉颜色稍红，表面可能覆有白色分泌物或粘液有时伴有颈部一个或两个淋巴结肿大</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>仅需医生进行体格检查</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>脓毒性咽喉炎</td>
+<td>经常伴有严重的咽喉疼痛和发烧罕见情况下流鼻涕</td>
+<td></td>
+</tr>
+<tr>
+<td>通常不引起咳嗽经常表现为咽喉红肿严重，扁桃体表面覆有白色分泌物或脓液通常伴有颈部一个或两个淋巴结肿大，有触痛感</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>通过用棉签从喉部取样本进行检测对成人有时进行喉部样本培养</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>单核细胞增多症（Epstein-Barr 病毒导致）</td>
+<td>经常会出现中度至重度咽喉疼痛、高热、持续性疲劳感，但没有感冒症状</td>
+<td></td>
+</tr>
+<tr>
+<td>通常出现在从未患有单核细胞增多症的青少年或青壮年中经常表现为咽喉非常红，扁桃体肿大，表面覆有白色分泌物或脓液通常表现为颈部两侧多处淋巴结肿大，有时在体检时发现脾脏肿大</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>EB 病毒抗体血液测试</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>脓肿†</td>
+<td>咽喉疼痛严重，经常发烧，未有感冒症状有时声音变得低沉，像是嘴里有个热的东西一样（声音含糊不清）喉咙和扁桃体颜色可能略红到非常红 通常会在检查中发现咽喉一侧明显肿大</td>
+<td>通常用针去除脓液（以进行诊断和治疗）有时进行颈部 CT</td>
+</tr>
+<tr>
+<td>会厌炎†（会厌感染——会厌即覆盖在声盒或喉开口处的小瓣状组织）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>突然出现的严重的咽喉疼痛和吞咽困难儿童经常会出现流口水和严重疾病的迹象（例如很少或没有眼神交流，即目光呆滞，不能认出父母和焦躁不安）有时（多发于儿童）伴有呼吸道症状，包括有</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>呼吸急促（呼吸增快）</li>
+<li>喘气时有异响（喘鸣）</li>
+<li>身体坐直前倾，伴有颈部向后倾斜，下颌部向前伸（试图增加吸入肺的空气量）</li>
+</ul>
+<p>喉镜检查过程中，喉咙通常看起来正常（但是，喉镜可能会造成危险，且结果未必有价值）|
+对于大多数儿童和病情严重的成年人，需要在手术室做柔性光纤喉镜（咽喉处插入一个可弯曲的细内窥镜，以便直接观察会厌）检查有时对那些没有所有会厌炎症状和病情不严重的患者进行颈部
+X光检查
+* 特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。
+† 这些病因很罕见。
+CT=计算机断层扫描。</p>
+<ul>
+<li>特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。
+† 这些病因很罕见。
+CT=计算机断层扫描。</li>
+</ul>
+<h6 id="h17-h109">检查</h6>
+<p>需要进行什么检查取决于医生在询问病史和进行体格检查时的发现，尤其是是否存在警示征象。</p>
+<p>可能的检查包括</p>
+<ul>
+<li>
+<p>链球菌的快速筛查（儿童）</p>
+</li>
+<li>
+<p>咽拭子培养（成人）</p>
+</li>
+<li>
+<p>柔性光纤喉镜检查</p>
+</li>
+<li>
+<p>颈部 X光片</p>
+</li>
+</ul>
+<p>医生首先关注的是哪类人会得会厌炎。喘鸣和流口水都是警示体征，尤其是那些生病或者呼吸困难的人。这种情况下，不能接受
+X光检查。相反地，医生通过从鼻腔插入一个可弯曲的细内窥镜来查看咽喉情况（柔性光纤喉镜）。因为儿童在检查咽喉部的时候更易出现气道突然完全阻塞，所以为了减少风险，检查只在手术室进行，手术室可以提供高级的呼吸设备和人员。病情不严重和没有呼吸道症状的成年人可能接受
+X光检查，以确定会厌是否肿大，或者在急诊室或者专科医生诊所做柔性光纤喉镜检查。</p>
+<p>医生很难仅根据外观来区分链球菌性咽喉炎和病毒引起的喉咙痛。通常，链球菌性咽喉炎不会引起咳嗽。两者都会导致咽喉颜色很红，并覆有白色分泌物。因此，除非患者只是患有感冒，医生通常做相关检查，以诊断链球菌性咽喉炎。有两种检查，即快速链球菌抗原实验和咽拭子培养。这两种检查都需要用棉签从喉咙后部取样本。快速链球菌抗原检查可以在医生诊所在约
+20分钟内完成。通常只是儿童做快速检查。如果结果呈阳性，可用抗生素为儿童治疗链球菌性咽喉炎。如果结果呈阴性，可将另一个样本送到实验室进行培养（在一种特殊凝胶上培养微生物，以便有足够的数量用以识别）。如果成年人需要做链球菌性咽喉炎检查，通常只做咽拭子培养，因为成年人可能有其它细菌感染，其它细菌感染不能通过快速链球菌抗原实验来确定。</p>
+<p>检查中经常会发现脓肿。医生可以通过在向咽喉部喷完麻醉药后，向肿胀区插入一枚小针同时完成诊断和治疗。如果脓液流出来，可以确诊为脓肿，医生尽量除尽脓液。如果脓肿的位置和范围都不能确定，需要对颈部进行计算机断层扫描
+(CT) 扫描。</p>
+<p>只有当医生怀疑患者患有单核细胞增多症或者HIV时，才做这两项血液检查。</p>
+<h5 id="h17-h110">喉咙痛的治疗</h5>
+<p>医生会治疗任何导致咽喉痛的特定原因。例如，链球菌性咽喉炎或者其它细菌感染都予以抗生素治疗。</p>
+<p>缓解咽喉疼痛很重要，这样才可以吃饭和饮水。布洛芬和对乙酰氨基酚帮助减轻疼痛和发烧。剧烈疼痛的患者可能需要短期使用阿片类药物（例如羟考酮和氢可酮）。温盐水含漱液和润喉片或咽喉喷雾剂（如含苯佐卡因、利多卡因的药物）可能暂时有助于缓解疼痛，但应仅按照处方量使用。在儿童胃口恢复之前，提供液体或半固体食物（例如汤、苹果酱）是让孩子在吞咽疼痛时补充水分和营养的好方法。</p>
+<p>皮质类固醇（如地塞米松）可以减轻炎症和喉咙痛，例如，对于可能导致气道阻塞的扁桃体咽炎。</p>
+<h5 id="h17-h111">关键点</h5>
+<ul>
+<li>
+<p>大多数咽喉疼痛是由病毒性扁桃体炎导致，无需治疗慢慢恢复。</p>
+</li>
+<li>
+<p>有时候，咽喉疼痛是由某种细菌引起（尤其是链球菌），并导致链球菌性咽喉炎。</p>
+</li>
+<li>
+<p>如果不经过其它检测，医生很难区分病毒和细菌引起的扁桃体咽炎。</p>
+</li>
+<li>
+<p>脓肿和会厌炎作为咽喉痛的病因虽不常见但相对严重。</p>
+</li>
+</ul>
+<h4 id="h17-h112">嗅觉和味觉疾病概述</h4>
+<p>嗅觉和味觉障碍很少会危及生命，因此它们可能不会受到密切的医疗关注。然而，这些障碍可能令人沮丧，因为患者不能享受食物和饮品，不能闻到宜人的香气。这也会干扰识别潜在危险化学物质和气体，进而可能导致严重后果。有时某种严重的疾病（例如肿瘤）会导致嗅觉和味觉损害。</p>
+<p>嗅觉和味觉密切相关。舌头上的味蕾辨别味道，鼻子里的神经识别气味。两种感觉一起传递到大脑，大脑整合信息，从而识别和感受味道。某些味道可以不需要嗅觉就可以确定，例如咸、苦、甜和酸。但是，更复杂的味道（如树莓）需要味觉和嗅觉两种感觉的配合才能识别确定。</p>
+<p>嗅觉的部分丧失（嗅觉减退）和完全丧失（嗅觉丧失症）是嗅觉和味觉的最常见疾病。因为主要是依靠嗅觉来区分各种味道，所以人们经常先是发现他们嗅觉能力下降，食物变得无味。</p>
+<p>人是如何感觉味道</p>
+<p>为了区分大多数的味道，大脑需要同时从嗅觉和味觉获取信息。这些感觉从鼻子和嘴传递至脑部。脑部中的不同区域整合这些信息，进而人们可识别和体验味道。鼻子内部黏膜的一小块区域（嗅觉上皮）包含了功能化的神经细胞，即嗅觉受体。这些受体有毛状突起（纤毛）来探测气味。空气中的分子进入鼻腔刺激纤毛，引发附近的神经纤维产生神经冲动。这些纤维向上延伸穿过鼻腔顶部骨头（筛板），连接到起放大作用的神经细胞（嗅球）。这些嗅球构成嗅觉颅神经（嗅觉神经）。冲动穿过嗅球，沿着嗅觉神经到达脑部。脑部将这个冲动解读为一个独特的气味。脑部记忆气味的区域（嗅觉和味觉中枢在颞叶的中间部分）也被激发。这些记忆帮助人们区分和辨别一生中接触过的不同气味。舌头表面大面积覆盖有成千上万的微小味蕾。味蕾包含了几种带有纤毛的味觉受体。每种类型的受体检测五种基本味道之一，分别是甜、咸、酸、苦或者鲜香（也叫做鲜味，味精的味道）。舌头的任何位置都可以检测出这些味道，但某些区域可能会对某种味道略微敏感：舌尖更能感受甜味，舌头前侧更能感受咸味，舌头两侧更能感受酸味，而舌后三分之一更能感受苦味。口中的食物会刺激纤毛，引发附近神经纤维产生神经冲动，而这些神经纤维连接至味觉颅神经（面部神经和舌咽神经）。这些冲动沿着脑神经到达脑部，脑部将来自不同类型的味觉感受器的冲动整合，解读成一个独特的味道。当食物进入口中被咀嚼时，嗅觉和味觉感受器获得的食物的气味、味道、质地和温度这类感觉信息就被脑部处理，产生独特的口味感受。</p>
+<h5 id="h17-h113">嗅觉</h5>
+<p>鼻子的变化、从鼻子通向脑部的神经变化、或者脑部的变化都会影响嗅觉能力。例如，如果感冒导致鼻塞，嗅觉能力就会下降，因为气体无法传至嗅觉感受器（鼻黏膜上专门的神经细胞）。因为嗅觉会影响味道，所以感冒的人经常感觉食物味道不对。嗅觉感受器会受到流行性感冒（流感）病毒的暂时影响。一些人在流感数天甚至数周后闻不出来或尝不出来味道，但极少会出现永久性的嗅觉或味觉丧失。突然失去嗅觉也可能是
+COVID-19（一种严重的急性呼吸系统疾病）的早期症状。COVID-19 是由一种称为 SARS-CoV-2 的冠状病毒引起的疾病。（请参见嗅觉丧失。）</p>
+<p>您知道吗？</p>
+<ul>
+<li>嗅觉和味觉障碍偶尔是由于某些严重的疾病（比如癌症）导致。</li>
+<li>因为随着人们年龄的增长，老年人的味觉和嗅觉功能减退，所以可能会出现食物摄入减少，进而营养不良。</li>
+</ul>
+<p>聚焦老龄化</p>
+<p>50
+岁之后，人的嗅觉和味觉逐渐减退。鼻腔内部黏膜变薄、变干，与嗅觉相关的神经功能下降。老年人仍可以感知到浓烈的气味，但是对于细微的气味却很难感知。随着年龄的增长，味蕾的数量也会减少，并且敏感度降低。这些改变的后果就是，相较于感知酸和苦的能力下降，感知甜和咸的能力下降得较严重。因此，一些食物开始尝起来会变得苦涩。因为随着人们年龄增长，味觉和嗅觉的减退导致许多食物可能吃起来味道平平。而且经常出现口干，这进一步降低了味觉。而且，许多老年人患有某些疾病或者由于服用某种药物也会导致口干。由于这些变化，老年人可能会吃得更少。然后，他们就得不到自身需要的营养；而且，如果他们本身患有某种疾病，可能会出现状况恶化。</p>
+<p>对气味过度敏感（嗅觉过敏）比嗅觉丧失更少见。孕妇往往变得嗅觉过度敏感。嗅觉过敏也可能是心身症状。患有由精神压力引起的嗅觉过敏的人本身没有明显的身体不适。表演型人格（特点是借助夸张的戏剧化行为寻求关注）的人更易患有由精神压力引起的嗅觉过敏。</p>
+<p>一些疾病会使嗅觉失真，使无害的气体闻起来不愉快（这种情况叫做嗅觉障碍）。这些疾病包括如下：</p>
+<ul>
+<li>
+<p>鼻窦感染</p>
+</li>
+<li>
+<p>嗅觉神经的局部损伤</p>
+</li>
+<li>
+<p>口腔卫生不佳</p>
+</li>
+<li>
+<p>口腔感染</p>
+</li>
+<li>
+<p>抑郁症</p>
+</li>
+<li>
+<p>病毒性肝炎可能导致嗅觉障碍，嗅觉障碍会导致无刺激性的气体也会引起恶心</p>
+</li>
+<li>
+<p>营养缺乏</p>
+</li>
+</ul>
+<p>源自脑部嗅觉记忆部分（颞叶中间部分）的癫痫发作会导致患者短暂、错误地嗅到清晰的、不愉快的气味（幻嗅）。这些气味属于癫痫即将发作前的强烈感觉（称作先兆），并非表示患者患有嗅觉障碍。疱疹病毒导致的脑部感染（疱疹性脑炎）也会产生幻嗅。</p>
+<h5 id="h17-h114">味觉</h5>
+<p>味觉能力降低（味觉减退）或味觉丧失（味觉丧失症）通常是由影响舌头的病况导致，这些病况往往引起严重口干而导致味觉问题。这些病况包括 Sjögren
+综合症、大量吸烟（尤其是烟斗吸烟）、头颈部的放射治疗、脱水和使用某些药物（包括抗组胺药和抗抑郁药阿米替林）。</p>
+<p>营养缺乏，如锌、铜和镍水平降低，会是嗅觉和味觉改变。突然丧失味觉可能是 COVID-19 的早期症状。</p>
+<p>在贝尔氏麻痹（半侧脸瘫痪的一种疾病）中，一侧舌头（受麻痹影响一侧）的前三分之二部分味觉受损。但是这种损失可能不会引起注意，因为味觉是正常的或者在舌头其它部分味觉增强。</p>
+<p>舌头烫伤会暂时破坏味蕾。神经系统疾病，包括抑郁症和癫痫，会损害味觉。</p>
+<p>味觉失真（味觉障碍）可能由牙龈炎症（牙龈炎）或同样会导致味觉或嗅觉减退的许多疾病（包括抑郁症和癫痫）导致。一些药物会使味觉失真，如下列举：</p>
+<ul>
+<li>
+<p>抗生素</p>
+</li>
+<li>
+<p>抗惊厥药</p>
+</li>
+<li>
+<p>抗抑郁药</p>
+</li>
+<li>
+<p>某些化疗药物</p>
+</li>
+<li>
+<p>利尿剂</p>
+</li>
+<li>
+<p>治疗关节炎的药物</p>
+</li>
+<li>
+<p>甲状腺药物</p>
+</li>
+</ul>
+<p>味觉可以通过使用某些食物或者药物进行测试，例如，甜味（糖）、酸味（柠檬汁）、咸味（盐）和苦味（阿司匹林、奎宁或者芦荟）。</p>
+<h4 id="h17-h115">失去嗅觉</h4>
+<h5 id="h17-h116">（嗅觉丧失）</h5>
+<p>嗅觉丧失是指嗅觉的完全丧失。嗅觉减退是指嗅觉的部分丧失。大部分失嗅症患者可正常地品尝咸、甜、酸、苦的物质，但是不能辨别特定味道之间的差异。区分不同味道之间的区别主要是靠嗅觉，而不是舌头上的味觉感受器。因此，失嗅症患者常抱怨丧失了味觉以及不能享受食物。</p>
+<p>因衰老导致的嗅觉受体丢失导致老年人的嗅觉能力减退。人们通常会在60岁时注意到嗅觉的变化。70岁以后变得显著。</p>
+<h5 id="h17-h117">失嗅症的病因</h5>
+<p>当鼻腔通道有肿胀或另一种堵塞阻碍气味到达嗅觉区、或者嗅觉区部分区域或其连着脑部部分被破坏时，会出现非衰老导致的失嗅症（见表格）。嗅觉区是感知气味的地方，位于鼻子较高的位置（见）。</p>
+<h6 id="h17-h118">常见原因</h6>
+<p>最常见的病因包括</p>
+<ul>
+<li>
+<p>头部损伤（青壮年）</p>
+</li>
+<li>
+<p>病毒感染</p>
+</li>
+<li>
+<p>阿尔茨海默病（老年人）</p>
+</li>
+</ul>
+<p>嗅觉永久丧失的一个常见原因是头部外伤，比如车祸中可能出现。头部外伤可能损坏或者彻底破坏嗅觉神经纤维（一对连接嗅觉受体和脑部的脑神经），嗅觉神经穿过鼻腔顶部。有时损伤会导致将鼻腔和脑部隔开的骨骼（筛板）断裂。感染（如脓肿）或者筛板附近肿瘤也会导致嗅觉神经受损害。</p>
+<p>另一个常见诱因是上呼吸道感染，尤其是流行性感冒（流感）。流感可能是四分之一患有嗅觉减退或者嗅觉缺失的人的病因。阿尔茨海默病和一些其他脑退行性疾病（如多发性硬化症）会损伤嗅觉神经，常会导致嗅觉损失。</p>
+<h6 id="h17-h119">不常见原因</h6>
+<p>易感人群中，药物会导致嗅觉丧失。息肉、肿瘤、鼻部其他感染、及季节性过敏（过敏性鼻炎）可能会影响到嗅觉。有时，鼻窦的严重感染或者癌症的放射治疗导致持续数月甚至永久性的嗅觉丧失。这些情况会伤害或者彻底毁坏嗅觉感受器。烟草的作用不确定。</p>
+<p>极少数人天生没有嗅觉。</p>
+<p>失嗅症或嗅觉减退可能是 COVID-19（一种严重的急性呼吸系统疾病）的早期症状。COVID-19 是由一种称为 SARS-CoV2 的冠状病毒引起的疾病。</p>
+<h5 id="h17-h120">失嗅症的评估</h5>
+<p>下面的信息可以帮助人们决定是否需要医生的评估，并帮助他们知道在评估过程中需获取什么信息。</p>
+<h6 id="h17-h121">警示体征</h6>
+<p>以下的检查结果应引起特别注意：</p>
+<ul>
+<li>
+<p>近期有头部外伤</p>
+</li>
+<li>
+<p>神经系统功能障碍症状，如乏力、难以保持平衡、或者视物、说话或吞咽困难</p>
+</li>
+<li>
+<p>症状突然出现</p>
+</li>
+<li>
+<p>已知有 COVID-19 暴露或未接种疫苗</p>
+</li>
+</ul>
+<h6 id="h17-h122">何时就医</h6>
+<p>有警示特征的人应该立即去看医生。其他人应尽量去看医生。</p>
+<h6 id="h17-h123">医生会怎么做</h6>
+<p>医生首先询问患者的症状和病史，然后进行体格检查。医生在病史采集和体格检查中的发现往往提示病因以及接下来可能需要做的检查（见）。</p>
+<p>医生会询问嗅觉丧失从何时开始、如何开始，以及持续了多长时间。他们还会询问是在感冒、流感或头部损伤之前还是之后不久开始。医生会注意其它症状，如流涕或鼻塞，鼻腔分泌物是否为水样、有血、粘浊或者有恶臭。医生会检查是否有任何神经系统症状，尤其是那些精神状态变化（如短时记忆困难）或者颅神经相关的变化（如重影、或难以说话或吞咽）。</p>
+<p>询问患者病史的问题涉及鼻窦疾病、头部外伤或手术、过敏、用过的治疗药物和违禁药物、接触过的化学物质或气体。</p>
+<p>体检过程中，医生检查鼻腔是否有肿胀、炎症、分泌物和息肉。医生还会做一个特别侧重于精神状态和颅神经的完整的神经系统检查。</p>
+<p>失嗅症的一些病因和特点</p>
+<p>失嗅症的一些病因和特点</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>失嗅症的一些病因和特点病因</th>
+<th>临床特征*</th>
+<th>诊断方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>鼻内阻塞</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>过敏性鼻炎</td>
+<td>发生在表现为慢性过敏性症状（比如鼻塞、流清鼻涕）的患者中不痛经常发生在某些特殊季节之后，或者是接触某种特殊物质以后出现的症状</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>过敏检测（皮肤或血液检测）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>鼻息肉</td>
+<td>检查时通常可见息肉</td>
+<td>仅需医生进行体格检查</td>
+</tr>
+<tr>
+<td>嗅觉感受器损伤†</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>萎缩性鼻炎</td>
+<td>黏膜薄、硬、干燥鼻道扩张鼻内结痂鼻中有恶臭气味</td>
+<td>有时仅需医生进行体格检查有时进行活组织检查</td>
+</tr>
+<tr>
+<td>慢性鼻窦炎</td>
+<td>大部分时间或整个疾病过程中都有浓稠且难闻的鼻分泌物之前有鼻窦感染</td>
+<td>有时仅需医生进行体格检查通常进行 CT 检查</td>
+</tr>
+<tr>
+<td>COVID-19</td>
+<td>嗅觉丧失及常出现的感染症状（如，发烧或咳嗽）</td>
+<td>可以时进行病毒检测</td>
+</tr>
+<tr>
+<td>治疗药物和违禁药物（如安非他命、依那普利、雌激素、萘甲唑林、吩塞秦类和利血平，或减充血剂长时间使用）</td>
+<td>常见于服用这类药物的人群中</td>
+<td>仅需医生进行体格检查</td>
+</tr>
+<tr>
+<td>部分病毒性上呼吸道感染（例如流感）</td>
+<td>感染后嗅觉丧失</td>
+<td>仅需医生进行体格检查</td>
+</tr>
+<tr>
+<td>毒素类（如镉、锰）</td>
+<td>常见于接触这类毒素的人群中</td>
+<td>仅需医生进行体格检查</td>
+</tr>
+<tr>
+<td>肿瘤（罕见病因）</td>
+<td>可能视力障碍或仅嗅觉丧失</td>
+<td>CT 或 MRI 检查</td>
+</tr>
+<tr>
+<td>脑部嗅觉神经通路损坏</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>阿尔茨海默病</td>
+<td>进行性意识模糊和近期记忆丧失</td>
+<td>磁共振成像(MRI)神经心理学检查‡</td>
+</tr>
+<tr>
+<td>脑部手术或脑感染</td>
+<td>曾经接受过脑部手术或者有脑部感染的人</td>
+<td>CT 或 MRI 检查</td>
+</tr>
+<tr>
+<td>脑肿瘤（嗅觉丧失的罕见原因）</td>
+<td>有时，头痛和/或神经系统功能障碍，比如无力、麻木、或难以说话、看东西或吞咽</td>
+<td>CT 或 MRI 检查</td>
+</tr>
+<tr>
+<td>神经系统退行性疾病（如多发性硬化症）</td>
+<td>神经系统功能障碍症状的间歇性发作，比如无力、麻木、或难以说话、看东西或吞咽</td>
+<td>磁共振成像(MRI)有时脊椎抽液</td>
+</tr>
+<tr>
+<td>颅脑外伤</td>
+<td>过去曾经头部受伤的人群</td>
+<td>CT 或 MRI 检查</td>
+</tr>
+<tr>
+<td>*其特点包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>† 嗅觉感受器被破坏尚未被确认是失嗅症的机制。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>‡ 神经心理测试是涵盖精神功能主要方面（包括记忆和情绪）的详细测试。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>CT = 计算机断层扫描；COVID-19 = 新型冠状病毒病；MRI = 磁共振成像。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>*其特点包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。
+† 嗅觉感受器被破坏尚未被确认是失嗅症的机制。
+‡ 神经心理测试是涵盖精神功能主要方面（包括记忆和情绪）的详细测试。
+CT = 计算机断层扫描；COVID-19 = 新型冠状病毒病；MRI = 磁共振成像。</p>
+<h6 id="h17-h124">检查</h6>
+<p>在检查嗅觉时，医生拿着常见的有香味的物质（如肥皂、香草豆、咖啡和丁香）放在患者鼻子下方，一次一个鼻孔。患者被要求辨别气味。可以用买来的专业嗅觉检测试剂盒来检查嗅觉。要求患者划开一个试剂盒，并嗅闻多个不同的气体样品，然后辨别这些样品。另一种试剂盒包含有臭味的化学物质的稀释样品。然后医生不断稀释样本，直到患者不再闻到化学物质的气味。</p>
+<p>如果怀疑患有COVID-19，应进行病毒检测，根据本地方案（包括隔离指南）管理患者。</p>
+<p>如果没有明确的失嗅症原因，需对头（包括鼻窦）进行计算机断层扫描 (CT) 或磁共振成像 (MRI) 等影像学检查看有无结构异常（如肿瘤、脓肿或骨折）。</p>
+<h5 id="h17-h125">失嗅症的治疗</h5>
+<p>医生治疗嗅觉丧失的病因。例如，有鼻窦感染和鼻窦炎症的患者，可以用蒸气吸入、鼻腔喷雾剂、抗生素和有时候手术治疗。然而，在成功治疗鼻窦炎之后，嗅觉并不总是能恢复正常。肿瘤可以采用手术切除或者放射治疗，但是这类治疗通常不能使嗅觉恢复。鼻子内的息肉在切除后，有时能使嗅觉恢复。抽烟的患者应戒烟。</p>
+<p>嗅觉丧失本身没有治疗方法。保留一部分嗅觉的患者发现，向食物中添加浓的调味料会提高他们吃饭的乐趣。烟雾报警器对所有家庭非常重要，对于患有嗅觉丧失的人更加重要，因为他们闻不到烟味。医生建议失嗅症患者在吃存放过一段时间的食物，或者用天然气做饭或加热前，应更加谨慎，因为他们难以检测食物变质和气体泄漏。</p>
+<h5 id="h17-h126">关键点</h5>
+<ul>
+<li>
+<p>失去嗅觉可能是正常衰老的一部分。</p>
+</li>
+<li>
+<p>常见病因包括上呼吸道感染、鼻窦炎和头部损伤。</p>
+</li>
+<li>
+<p>除非医生认为病因非常明确，否则通常需要做影像检查，如CT或 MRI。</p>
+</li>
+</ul>
+<h3 id="h17-h127">听力丧失及耳聋</h3>
+<h4 id="h17-h128">听力损失</h4>
+<p>小知识</p>
+<p>大约 15% 的 18 岁及以上美国成人（3750 万）反映存在一些听力障碍。发病率随年龄增长而增加。在美国，每 1,000 名儿童中约有 2 至 3
+名在出生时单耳或双耳可检出听力丧失。大约 5% 的 45 至 54 岁的成人患有致残性听力丧失。55 至 64 岁的成人发病率增至 10%。大约 22% 的
+65 至 74 岁人群和 55% 的 75 岁及以上人群有致残性听力丧失。</p>
+<p>大多数的听力丧失随时间发展较为缓慢。然而，在美国，每年每5000到10000人中大约有1人会发生突发性听力丧失。</p>
+<p>（另见耳的生物学特征。）</p>
+<h5 id="h17-h129">听力丧失的原因</h5>
+<p>听力丧失有很多原因（见表）。听觉通路的不同部位会受到影响，根据受影响的是通路的哪一部分，可将听力损失分类为传导性、感音神经性或混合性。</p>
+<p><strong>传导性听力损失</strong> 是因为声音到达内耳感音结构的通路受阻。问题可能涉及外耳道、鼓膜（TM），或者中耳。</p>
+<p><strong>感音神经性听力丧失</strong>
+发生时，声音可以传到内耳，但声音不能转化为神经冲动（感音性损失）或神经冲动不能传递到脑部（神经性损失）。区分损失是感音性还是神经性的十分重要，因为感音性听力丧失有时是可逆的，并且很少危及生命。通常神经性听力丧失很少消失，可能源于潜在的危及生命的脑肿瘤——通常是小脑桥脑角肿瘤（常称为前庭神经鞘瘤）。另一种类型的感音神经性损失被称为听神经病谱系障碍，即可感测声音但信号未被正确传递到脑部。</p>
+<p><strong>混合性听力丧失</strong> 同时含有传导性和感音神经性损失。它可能是由重型颅脑损伤、慢性感染、或者某一个罕见的遗传性疾病造成的。</p>
+<h6 id="h17-h130">听力丧失的常见原因</h6>
+<p>总体上看，<strong>最常见的产生原因</strong> 是</p>
+<ul>
+<li>
+<p>耳垢（耵聍）的堆积</p>
+</li>
+<li>
+<p>噪音</p>
+</li>
+<li>
+<p>衰老</p>
+</li>
+<li>
+<p>耳部感染（特别是儿童和青年）</p>
+</li>
+</ul>
+<p><strong>耳垢堆积</strong> 是产生可治疗性听力丧失最常见的原因，尤其是老年人。</p>
+<p><strong>噪声</strong>
+会导致突然性或者渐进性感音神经性听力丧失。暴露于一个单一的、极端的噪音声中（如附近的枪声或爆炸声），会产生突然性的听力丧失，被称为“声创伤”。一些声创伤患者也在耳中产生铃声或者嗡嗡作响（耳鸣）。听觉创伤造成的听力丧失通常会在一天之内消失（除非对鼓膜或中耳也有爆炸性损害），但是内耳可能会受到细微的损伤，这可能会在几年后加速与年龄相关的听力丧失。但是，长期暴露于噪声是产生大部分噪声性听力损害的原因。如果暴露于噪声中的时间过长，大于85分贝（dB）的噪音可能会导致听力的损失。尽管人们对噪音引起的听力丧失敏感性不同，但是如果长时间暴露在足够强的噪音中，几乎所有人都会造成一定程度的听力丧失。</p>
+<p><strong>衰老</strong> , 连同噪音暴露和遗传因素，是听力丧失的常见风险因素。与年龄有关的听力丧失（老年性耳聋）限制人听高频的能力比低频更明显。</p>
+<p><strong>耳部感染</strong>
+是造成短暂性轻度至中度听力丧失的常见原因（主要发生在儿童）。大部分儿童在耳部感染消退3～4周后可以恢复正常听力，但也有少数儿童的听力丧失会持续下来。持久听力丧失多发生于那些有复发性耳部感染的儿童中。</p>
+<h6 id="h17-h131">不常见原因</h6>
+<p>较少见的原因包括以下内容：</p>
+<ul>
+<li>
+<p>系统性风湿和其他自身免疫性疾病</p>
+</li>
+<li>
+<p>先天性疾病</p>
+</li>
+<li>
+<p>损伤耳朵的药物（耳毒性药物）</p>
+</li>
+<li>
+<p>损伤</p>
+</li>
+<li>
+<p>肿瘤</p>
+</li>
+</ul>
+<p>听力损失的一些病因和特征</p>
+<p>听力损失的一些病因和特征</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>听力损失的一些病因和特征病因*</th>
+<th>共同特征†</th>
+<th>诊断方法‡</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>外耳（传递性损失）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>堵塞（例如由耳垢、异物、外耳感染引起，偶尔由肿瘤引起）</td>
+<td>在医生检查时可见</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>中耳（传导性损失）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>中耳感染（急性或慢性）</td>
+<td>通常鼓膜看起来异常（医生检查时看到）有时头晕，耳朵疼痛、耳朵肿胀、或耳溢液通常曾多次发生耳部感染</td>
+<td></td>
+</tr>
+<tr>
+<td>鼓室声导抗测试（在耳内放入一个装置来检测声音通过耳部时情况怎样）严重或反复感染的影像检查</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>耳外伤§</td>
+<td>通常可见鼓膜穿孔、耳道内或鼓膜后有血，或两者都有发生在最近明显受伤的人</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>耳硬化症</td>
+<td>通常家庭成员具有相似的听力丧失 缓慢加重的听力丧失听力丧失通常在20多岁和30多岁时开始</td>
+<td>鼓室</td>
+</tr>
+<tr>
+<td>肿瘤（癌性或非癌性）</td>
+<td>经常是医生检查时看到肿瘤只有一只耳朵产生听力损失</td>
+<td>使用造影剂（钆）进行CT或MRI检查</td>
+</tr>
+<tr>
+<td>内耳（感音性损失）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>基因疾病</td>
+<td>通常家庭成员具有相似的听力丧失 常伴有其他器官系统疾病</td>
+<td>基因检测对内耳使用造影剂（钆）进行CT和/或MRI检查</td>
+</tr>
+<tr>
+<td>噪声暴露</td>
+<td>通常病史明显暂时性或永久性听力丧失，取决于噪音的强弱以及暴露的时间</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>老年性耳聋</td>
+<td>年龄较大（男性大于 55 岁、女性大于 65 岁）双耳听力逐渐丧失神经系统检查正常</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>可能损伤耳朵的药物（耳毒性药物），例如</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>阿司匹林</li>
+<li>氨基糖苷类（例如庆大霉素和妥布霉素）</li>
+<li>万古霉素</li>
+<li>顺铂</li>
+<li>呋塞米</li>
+<li>依他尼酸</li>
+<li>奎宁</li>
+</ul>
+<p>| 最近使用致病性药物的人群双耳听力丧失有时头晕失去平衡感| 医生的检查有时测定血液中的药物水平
+感染，如</p>
+<ul>
+<li>脑膜炎</li>
+<li>内耳感染产生脓</li>
+</ul>
+<p>| 明显感染史感染期间或感染后很快发生听力丧失| 医生的检查
+系统性风湿和其他自身免疫性疾病，如</p>
+<ul>
+<li>类风湿性关节炎</li>
+<li>系统性红斑狼疮（狼疮）</li>
+</ul>
+<p>| 有些情况下，关节炎和皮疹常发生在有已知疾病的人中| 血液化验
+自身免疫性内耳疾病| 双耳听力丧失，可反复出现，并可能随时间恶化| 通过血检查找其他自身免疫性疾病
+美尼尔综合征（包括美尼尔病）| 低频听力丧失发作（通常只有一只耳朵）耳内胀满感有时耳朵产生振铃或嗡嗡声（耳鸣）和/或旋转或移动的错觉（眩晕）|
+使用造影剂（钆）进行MRI检查排除肿瘤
+压力变化（气压伤，可能在潜水期间发生）| 一侧或双侧耳朵耳聋在致病行为下（例如潜水、飞机迅速下降）或耳朵受到重击后突然发病
+有时伴随耳部疼痛、爆震声、头晕或者耳鸣| 鼓室 眼震电图描记术（一个用来记录眼部不自主运动 [称为眼震问题]
+的测试）检测平衡使用造影剂（钆）进行CT或MRI检查
+头部损伤（常伴有颅底骨折）§| 发生于近期有明显严重损伤的人群中可能出现头晕或面部肌肉下垂有时受伤耳产生液体（血性、带血、或者清亮）或鼓膜后有血|
+使用造影剂（钆）进行CT或MRI检查
+听神经病| 声音感知好，但词语理解差| 专门的听力检测使用造影剂（钆）进行 MRI检查
+神经系统（神经损失）
+肿瘤，如</p>
+<ul>
+<li>前庭神经鞘瘤（一种听神经肿瘤）</li>
+<li>脑膜瘤（脑或脊髓内衬的肿瘤）</li>
+</ul>
+<p>| 单耳听力丧失，常伴有耳鸣经常伴有头晕或者晕眩，平衡有问题有时面部肌肉下垂和/或面部麻木以及味觉异常| 使用造影剂（钆）进行 MRI检查
+脱髓鞘疾病，例如多发性硬化症| 只有一只耳朵产生听力损失有时身体的不同部位会反复有无力感或麻木感| 使用造影剂（钆）对脑部和脊髓进行
+MRI检查有时进行脊椎穿刺（腰穿）
+*每组中的病因按频率的大致顺序列出。
+† 特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。
+‡ 尽管医生总会通过听觉测试进行检查，但只有诊断可以仅靠医生检查和听觉测试而不需做任何其他检查时，才在此列中提及。换而言之，可能不需要其他检查。
+§可能存在混合型传导性和感音神经性听力丧失。
+CT=计算机断层扫描；MRI=磁共振成像。</p>
+<p>*每组中的病因按频率的大致顺序列出。
+† 特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。
+‡ 尽管医生总会通过听觉测试进行检查，但只有诊断可以仅靠医生检查和听觉测试而不需做任何其他检查时，才在此列中提及。换而言之，可能不需要其他检查。
+§可能存在混合型传导性和感音神经性听力丧失。
+CT=计算机断层扫描；MRI=磁共振成像。</p>
+<h5 id="h17-h132">听力丧失的评估</h5>
+<p>以下的信息可以帮助人们决定何时去看医生，以及了解在评估的过程中会发生什么。</p>
+<h6 id="h17-h133">警示体征</h6>
+<p>听力丧失的人群在发生某些症状和体征时应当引起注意。它们包括</p>
+<ul>
+<li>
+<p>只有一只耳朵产生听力损失</p>
+</li>
+<li>
+<p>神经系统产生任何异常（如咀嚼困难或说话困难，面部麻痹、头晕或失去平衡）</p>
+</li>
+</ul>
+<h6 id="h17-h134">何时就医</h6>
+<p>有警示症状者应立即就医。听力损伤且无警示体征的人应尽快看医生。</p>
+<p>因为人们可能很难注意到渐进性听力丧失，因而医生建议对儿童和老年人进行常规听力测试的筛查。对于儿童，筛查要在出生后即进行，以便在儿童言语功能发展受到影响前，就可以发现并治疗听力缺陷。医生们一般常规通过询问关于在某些场合下听觉能力的特定问题来筛查年长患者。这种筛查固然重要，但应进行正式的听力学检测，因为许多可能受益于治疗的年长患者没有意识到或甚至否认自己有听力问题。</p>
+<h6 id="h17-h135">医生会怎么做</h6>
+<p>医生首先询问有关患者症状和病史的问题。医生接下来进行体检。通过病史和体检的结果可能得出患者产生听力丧失的原因，以及需要进行的检查，包括听力图，如果需要的话，可以做耳部的影像学检查（如计算机断层扫描
+[CT] 或磁共振成像 [MRI]）。</p>
+<p>医生问诊病人发现产生听力丧失有多久了，是一侧耳朵还是双侧，听力丧失的发生是否产生于突然事件之后（例如，脑部损伤、突然的气压改变、或者开始使用一种药物）。对于他们来说是否有下列症状也很重要：</p>
+<ul>
+<li>
+<p>耳部症状，如疼痛、胀满感、耳内铃声或嗡嗡声 (耳鸣)或耳溢液</p>
+</li>
+<li>
+<p>平衡症状，如在黑暗中定向障碍，或旋转或移动错觉（晕眩）</p>
+</li>
+<li>
+<p>神经症状，如头痛、面部无力或者味觉异常</p>
+</li>
+</ul>
+<p>在儿童中，重要的伴随症状包括言语和语言发育迟缓，以及运动发育迟缓。</p>
+<p>医生通过病史探究可能导致病人产生听力丧失的原因，包括耳部重复感染、长期暴露于极大的噪音下、头部损伤以及系统性风湿性疾病（如类风湿性关节炎和系统性红斑狼疮）。医生关注患者是否有听力丧失的家族史。医生会同时询问患者是否在服用有损听力的药物（耳毒性药物）。对于幼童，医生会检查出生史，以确定是否有任何出生并发症或出生前感染。</p>
+<p>体检主要集中于对耳部听力和神经系统的检查。医生检查婴儿出生时外耳是否堵塞、感染、畸形（先天性）以及其他可见的异常。检查鼓膜，看是否有撕裂（穿孔）、液性排出物、急性或慢性感染的迹象。医生常用音叉进行多次测试来区分传导性和感音神经性听力损失。</p>
+<p>音量的测量</p>
+<p>响度用对数值表示。即每增加10分贝(dB)，声音强度就会增加 10
+倍，所感受到的声音响度增加一倍。也就是说，20分贝声强是0分贝的100倍，而响度是4倍；30分贝声强是0分贝的1000倍，响度则是8倍。
+<strong>分贝</strong>| <strong>例子</strong>
+0%| 人耳所能感受的最小声音
+| 耳语、安静的图书馆
+| 正常交流、缝纫机、打字机声
+90%| 剪草机、车间工具或卡车（90分贝无保护下最多一天8小时*）
+| 链锯、气钻、履带式雪上汽车（无保护下最多一天2小时）
+| 喷砂、很大声的音乐会、汽车鸣笛（无保护下最多一天 15分钟）
+| 枪响、喷气发动机（无保护耳噪声可致疼痛甚至极短时间内引起损伤，甚至有保护也可引起损伤）
+| 火箭发射
+* 联邦强制标准，但建议在 85 分贝以上就采取保护措施。</p>
+<h6 id="h17-h136">检查</h6>
+<p>测试包括</p>
+<ul>
+<li>
+<p>听力学测试</p>
+</li>
+<li>
+<p>有时进行MRI或CT检查</p>
+</li>
+</ul>
+<p>医生对所有患有听力丧失的人进行听力学测试。听力测试可以帮助医生了解患者听力丧失的类型，并确定可能还需要进行哪些其他的测试。</p>
+<p><strong>听力测试</strong>
+是听力检查的第一步。测试中，患者戴上耳机，不同频率（音高）和强度的声音会对着某只耳朵播放。在听到声调时，人们通常会通过抬高相应的手来发出信号。对于每个音高，该测试会识别人们每只耳朵能听到的最低的音调。然后将测试结果与视为正常听力的结果对比。因为过大的测试音可以被非测试耳听到，这时就需要给非测试耳一种不同于测试音的声音（通常是噪声）进行掩蔽。</p>
+<p>有时在人们首次接受医生评估时进行<strong>音叉检测</strong>
+，但有更准确听力评估方法的专科医生或听力学家很少做。音叉测试有助于区分传导性和感音神经性听力丧失。Rinne 测试和 Weber 测试是 2 类音叉测试：</p>
+<ul>
+<li>
+<p><strong>林纳测试</strong> 比较人们听到空气传导的声音的程度与听到头骨传导的声音的程度。在测试空气传导的听力时，音叉会放置在耳朵附近。在测试骨导听力时，把振动的音叉底部紧贴头表面，声波就绕过中耳而直接传至内耳的神经细胞。如果气导听力降低而骨导听力正常，则为传导性听力丧失。如果气导和骨导听力均降低，则为感音神经性或混合性听力丧失。感音神经性听力丧失患者需要进一步检査寻找病因，如美尼尔氏病、脑肿瘤等。</p>
+</li>
+<li>
+<p>在<strong>韦伯试验</strong> 中，医生们会把振动音叉的柄放在受试验者头上方的中央。受试者指示哪边耳朵听到的音调比较大。如果是一侧传导性听力丧失，存在听力丧失的耳朵会感觉声音更大。如果是一侧感音神经性听力丧失，正常耳朵会感觉声音更大，因为音叉同样刺激了两边的内耳，所以患者会用不受影响的耳朵听见声音。</p>
+</li>
+</ul>
+<p><strong>言语接受阈值测定</strong>
+是检查患者对多大声音强度的言语能理解。用不同声音大小给予一系列双音节、重音相同的（扬扬格）英文词，如railroad（铁路）、stairway（楼梯）、baseball（棒球）。记录测试者可以正确重复一半词汇的音量（扬扬格阈值）。</p>
+<p><strong>言语辨别</strong>
+通过提供一对相似的单音节词，测量区分发音相似的词汇的能力。能正确重复的百分比即为言语辨别分数。传导性听力丧失的患者通常有正常的言语辨别分数，但需较高的声音。感音神经性听力丧失患者可能在所有音量下的言语辨别分数都异常。医生有时候会检查人们辨识一个句子中单词的能力。通过这个检查，医生可以确定哪些佩戴助听器但检查结果不好的人需要佩戴植入式装置。</p>
+<p><strong>鼓室声导抗</strong>
+测试是测试声音通过鼓膜和中耳的情况。这种测定方法不需要患者主动配合，常适用于儿童。在耳道内放置一个包括麦克风和发声源的装置，当这个装置改变外耳道压力时，声波也随鼓膜振动而改变。异常的鼓室声导抗测试结果提示传导性听力丧失。</p>
+<p><strong>听性脑干反应</strong>
+是测试经耳给声后脑干的神经反应。这些神经反应的信息可以判断中枢通过耳接收到声音信号的种类。一些类型感音神经性听力丧失或多种类型脑病患者中的检测结果异常。听性脑干反应测听常用于婴儿，也可监测昏迷或脑手术过程中患者的脑部功能情况。</p>
+<p><strong>耳蜗电图</strong>
+通过将电极放置在鼓膜表面或穿过鼓膜来检测耳蜗、听神经的电活动。此测试和听性脑干反应可用于衡量无法或不会自愿对声音产生反应的患者的听力。例如，这些测试可用于确定婴幼儿是否有严重听力丧失（耳聋）。</p>
+<p><strong>耳声发射</strong>
+检查用声音刺激内耳（耳蜗）。内耳会产生一种和刺激声匹配的非常低强度的声音。这些耳蜗发出的声音被精密的装置记录，在很多托儿所被常规用于筛查新生儿先天听力丧失，和用于监测正在使用耳毒性药物者的听力。这一检查还可用于成人听力丧失的病因诊断。</p>
+<p><strong>其他检查</strong>
+在于测试患者解释和理解被干扰的言语的能力；当一耳给予竞争信号，患者理解另一耳所给信号的能力；或将双耳不完整的信号融会为有意义信号的能力；当双耳同时给声音时，对声源的判定能力。</p>
+<p>神经系统检查异常或听力测试后有特定发现的患者还需要进行钆增强型头部MRI。此类型MRI可帮助医生检测内耳的某些疾病、耳朵附近脑瘤或耳内神经肿瘤。</p>
+<p>许多导致耳聋的遗传原因也会导致其他器官系统的问题。因此，不明原因听力丧失的儿童也应该进行额外的检查，例如眼科检查，心电图（ECG）寻找长 QT
+综合征，或其他器官特异性检测，以及基因检测。</p>
+<h5 id="h17-h137">预防听力丧失</h5>
+<p>控制暴露于噪音的程度可以帮助预防听力丧失。还应对噪声的持续时间和强度进行限制。经常暴露在噪音中的人群必须戴护耳器（如在耳道中放入塑料塞或对耳朵使用甘油填充耳罩）。美国劳动部的职业安全和健康署（OSHA）以及其他国家中很多类似机构对于人们耐受的噪音时间长度标准都有规定。噪音是声音越大，可允许接受的时间越短。假如预料会短暂暴露在非常大的噪音下，如在音乐会上，也可考虑使用耳塞或其他护耳器。</p>
+<h5 id="h17-h138">听力损失的治疗</h5>
+<p>任何原因引起的听力丧失都需要治疗。例如，医生会切除良性或癌性赘生物。如可能，停止使用耳毒性药物（除非继续用药的重要性胜过进一步听力丧失的风险）。</p>
+<p>很多听力丧失的病因无法治愈，治疗包括助听器补偿听力和多种辅助性策略和技术。</p>
+<h6 id="h17-h139">辅助策略和技术</h6>
+<p>有显著听力丧失者，还可选用其他类型辅助装罝。使用光警报可以让听力丧失的人们知道门铃响了、烟雾探测器响起或者婴儿哭了。特殊的音响系统发射红外线或FM广播信号，可以帮助人们在剧院、教堂或其他存在噪音的地方听见声音。很多电视节目使用隐藏式字幕。电话通讯设备也可以使用。</p>
+<p>唇读和其他听力丧失解决方法有时由听力专家按计划教授，称作听觉康复。除训练唇读外，还会教听力丧失者如何预判困难的交流情况，然后改变或回避困难，从而掌控他们周围的听力环境。</p>
+<p>患有严重听力丧失的人们往往使用手语进行沟通。美国聋哑人手势语（ASL）是美国的最常见版本。其他利用视觉信号的语言形式包括手势英语、精确手势英语和提示性手语。在全世界，估计有超过300种不同的手语，不同的国家、文化和村庄有它们自己的特殊形式手语。</p>
+<h6 id="h17-h140">单侧聋</h6>
+<p>单耳听力丧失的人（单侧聋[SDD]）通常在一对一沟通时不受限。但是，对于噪音背景或复杂声音环境（例如教室、聚会和会议），SSD者不能有效地听和交流。此外，只有单耳能听到的人不能确定声音来源（声音定位）。对于很多人，SSD会改变生活，在工作和社交环境中导致显著残疾。</p>
+<p>SSD的治疗包括对侧信号路线(CROS)助听器或骨锚听力植入物，通过这些器械从聋耳收集声音并传输到听耳。尽管这些技术改善了嘈杂环境中的听力，但它们不能定位。人工耳蜗植入正越来越多地成功用于SSD患者，尤其是当SSD伴有严重耳鸣（耳内铃声或嗡嗡声）的时候。植入装置还已证实可提供声音定位。</p>
+<p>耳蜗植入</p>
+<p>耳朵中耳蜗植入的图示，显示声音如何传到脑。声音发射器戴在耳后（此处显示为耳朵旁，绿色），与放置在头皮下的发射天线（灰色）相连，天线将声音传输至放置在皮肤下的接收器以及内耳道中卷起的电极阵列（耳蜗内）。声音被传输到听觉神经和脑。在一些较新的植入物中，处理器和发射器都是单个装置，并且位于发射器正常位于头皮上的位置（未示出）。</p>
+<p>JACOPIN/BSIP/科学图片库</p>
+<h5 id="h17-h141">儿童的治疗</h5>
+<p>除了针对病因进行治疗以及提供助听器以外，有听力丧失的儿童还需要通过适当治疗接受语言发育支持。因为儿童必须能听到语言才能自发地学习它，大部分耳聋的儿童只能通过特殊的训练达到语言发展。理想情况下，这种培训要在确定为听力丧失后尽快开始。例外情况是，耳聋的儿童和可以流利使用手语的耳聋父母一起成长时。聋哑儿在学习说话之前还需要一种沟通方法。例如，如果婴幼儿无法使用人工耳蜗，则为婴儿量身定制的手语可以为以后的口语发展奠定基础。然而，对于儿童来说，没有其他方法可以代替通过接触语言的声音（音素）来产生对声音和语言的精细和精妙的理解。</p>
+<p>人工耳蜗可能适用于双耳严重失聪且无法通过助听器听到声音的婴儿。越早将植入物放置在聋儿童中，其听力改善越好。尽管人工耳蜗植入可以帮助很多无论先天性还是后天性耳聋的儿童获得听力，但是人工耳蜗对于已经发展语言能力的儿童更加有效。有时，患脑膜炎后失聪的儿童的内耳会硬化成骨（僵化）。对于这样的例子，应尽早采用人工耳蜗植入以提高有效性。肿瘤破坏听神经的儿童可以通过在脑底（脑干）植入电极得到帮助。进行人工耳蜗植入的儿童与未植入人工耳蜗的儿童或者已植入人工耳蜗的成人相比，患有脑膜炎的风险稍大一些。</p>
+<p>只有一只耳朵失聪的儿童应被允许在教室内使用特殊系统，例如FM听觉训练器。借助于这类系统，老师通过对麦克风说话来传送信号到儿童正常耳内的听力助听器。这个过程有助于大大改善儿童在嘈杂背景下受损的听力能力。此外，对于仅一只耳朵聋的儿童，聋耳中植入耳蜗可能有益。</p>
+<h5 id="h17-h142">老年人须知：听力损失</h5>
+<p>老年人的听力通常逐渐降低，称为老年性耳聋。大约 5% 的 45 至 54 岁的成人患有致残性听力丧失。55 至 64 岁的成人发病率增至 10%。大约
+22% 的 65 至 74 岁人群和 55% 的 75
+岁及以上人群有致残性听力丧失。尽管如此，医生也应该对老年人产生听力丧失的原因进行评估，因为年龄可能不是造成耳聋的原因。有些人听力下降可能是因为患有肿瘤、神经系统或者系统性风湿性疾病，或是一个很容易纠正的因素。</p>
+<p>即使是轻度听力丧失，也会造成言语理解困难，导致老年人听力丧失表现出某些共同的行为。一个具有轻度听力丧失的老年人可能会避免交谈。如果有背景噪声或多于一个人正在讲话，如在餐厅或在家庭聚会时，言语的理解可能更加困难。不断要求其他人大声说话，这可能会让说话者和听话者双方都产生挫败感。产生听力丧失的人可能会对问题产生误解，然后给出一个明显离奇的答案，让其他人认为他们产生了困惑。他们可能对自己说话的音量产生错误的判断，因而会大喊，令与他们对话的其他人产生气馁感。因此，听力丧失可能会导致产生社会隔离、不参与活动、失去社会支持以及抑郁。对于痴呆症患者，听力丧失会使沟通更加困难。对于老年痴呆症的患者，纠正听力丧失可以使老年痴呆症更容易治疗。矫正听力丧失对身体和心理健康具有明显的好处。</p>
+<h6 id="h17-h143">老年性耳聋</h6>
+<p>老年性耳聋是与年龄相关的听力丧失。它可能是由于年龄相关性退化、终生噪音暴露及基因联合作用产生的结果。</p>
+<p>听力丧失通常先影响到对高频声音的听力，通常在 55 到 65
+岁（有时更早）产生。高频听力的损失导致语音较难理解，即使讲话的总体响度听起来似乎正常。这主要是由于某些辅音（如C\D\K\P\S\T）是高频率声音。这些辅音在语音中的识别最为重要。例如，当说“shoe”、“blue”、“true”、“too”或者“new”这些单词的发音时，很多老年性耳聋的患者可以听到“oo”这个音，但是他们无法识别说的是哪个单词，因为他们不能分辨那些辅音。受影响的人通常会认为说话者在喃喃自语。说话者试图大声说话时，通常会重读元音（低频），这对提高语音识别基本没有作用。过于嘈杂的声音背景会让语言更难理解。</p>
+<h6 id="h17-h144">筛查</h6>
+<p>对老年人进行听力丧失的筛查十分重要，因为他们很多人自身并没有注意到。家庭成员或医生可以使用筛查工具询问患者一系列问题，例如，可使用老年人听力障碍量表-
+筛查版，该版询问的问题包括：</p>
+<ul>
+<li>
+<p>当你遇到人的时候，听力问题是否让你觉得尴尬？</p>
+</li>
+<li>
+<p>当你与家庭成员进行交谈的时候，听力问题是否让你感到沮丧？</p>
+</li>
+<li>
+<p>当别人耳语的时候，你是否有听力困难？</p>
+</li>
+<li>
+<p>听力问题是否让你感觉身体有缺陷？</p>
+</li>
+<li>
+<p>当你拜访朋友、亲人或者邻居时，听力问题是否给你带来困难？</p>
+</li>
+<li>
+<p>听力问题是否影响你参加宗教服务，参加的次数是否比你预想的要少？</p>
+</li>
+<li>
+<p>听力问题是否导致你与家庭成员产生争论？</p>
+</li>
+<li>
+<p>当你看电视或收听收音机时，听力问题是否为你带来困难？</p>
+</li>
+<li>
+<p>你觉得你的听力困难是否阻碍你的个人生活和社会生活？</p>
+</li>
+<li>
+<p>当你在饭店和亲人或者朋友一起时，听力问题是否给你带来了困难？</p>
+</li>
+</ul>
+<p>每个问题，回答“不”=0分，“有时”=2分，“是”=4分。总分大于10分以上表明严重听力丧失，建议向听力专家进行咨询。</p>
+<h5 id="h17-h145">关键点</h5>
+<ul>
+<li>
+<p>耵聍、感染、衰老、噪声暴露是听力丧失最常见的原因。</p>
+</li>
+<li>
+<p>所有有听力丧失的人都应进行听力学检测。</p>
+</li>
+<li>
+<p>有神经系统症状（如头晕或晕眩）的人应当接受影像学检查。</p>
+</li>
+<li>
+<p>治疗包括纠正可预防的病因（如噪音或药物）、手术（如切除良性或癌性赘生物）、助听器、植入人工耳蜗和各种辅助技术。</p>
+</li>
+</ul>
+<h5 id="h17-h146">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国国家耳聋与其他交流障碍性疾病研究所：有关听力丧失和其他交流障碍性疾病的信息，涵盖听觉、平衡、味觉、嗅觉、语音、言语和语言功能</p>
+</li>
+<li>
+<p>美国国家职业安全与健康研究所（NIOSH） — 预防噪音和听力丧失：审查职业法规和标准，噪声控制策略和听力保护装置，以及听力丧失预防项目，风险因素以及特定行业和职业的信息</p>
+</li>
+<li>
+<p>职业安全与健康管理局（OSHA）：职业噪音暴露：有关工作场所噪音暴露对听力损害的信息，包括下载可测量声音水平并提供噪音暴露参数以帮助减少职业噪音引起的听力丧失的工具的链接。</p>
+</li>
+</ol>
+<h4 id="h17-h147">突发性听力损失</h4>
+<p>小知识</p>
+<p>突发性听力丧失是在约 72 个小时内发生或在睡醒时发现的中重度听力丧失。</p>
+<p>通常情况下，这类听力丧失仅一侧耳受损（除非是药物引起的）。根据突发性听力丧失产生的原因，人们可能产生其他症状，例如耳部铃声（耳鸣）、头晕、或产生旋转或移动的错觉（眩晕）。每年大约每5000到10000人中就有一人发生突发性听力丧失。渐进式发展的听力丧失，见听力丧失。</p>
+<h5 id="h17-h148">突发性听力丧失的原因</h5>
+<p>突发性听力丧失产生的原因大致分为 3 类：</p>
+<ul>
+<li>
+<p>不明原因</p>
+</li>
+<li>
+<p>一个明显能解释的事件（例如脑部感染或者头部受伤）</p>
+</li>
+<li>
+<p>基础疾病</p>
+</li>
+</ul>
+<h6 id="h17-h149">不明原因</h6>
+<p>对于大部分人来说，找不出突发性听力丧失发生的原因。然而，医生对此有几种理论。可能的原因包括病毒感染（特别是单纯疱疹病毒引发的感染）、人体免疫系统对内耳或其神经产生的攻击（自身免疫反应）及内耳小血管或其神经的血管阻塞。也许不同原因影响不同的人群。</p>
+<h6 id="h17-h150">明显事件</h6>
+<p>在很多其他人群中，突发性听力丧失的原因显而易见。这些原因包括</p>
+<ul>
+<li>
+<p>头颅外伤</p>
+</li>
+<li>
+<p>剧烈的气压变化</p>
+</li>
+<li>
+<p>损害内耳的药物（耳毒性药物）</p>
+</li>
+<li>
+<p>感染</p>
+</li>
+</ul>
+<p><strong>头颅损伤</strong> （例如颅骨颞骨破裂，或有时严重脑震荡、但无骨折）会损坏内耳而引起突发性耳聋。</p>
+<p><strong>剧烈的气压变化</strong>
+（例如可能发生于跳水的时候，或较少情况也发生在举重承压情况下）能在中耳和内耳之间产生孔（瘘管）。有时，这种瘘管出生时就有，并能自发地引起突发性耳聋，或使人在受到头部受伤或气压变化后更容易产生听力丧失。</p>
+<p><strong>耳毒性药物</strong>
+是对耳部有破坏性副作用的药物。一些药物可迅速导致听力丧失，有时在一天内（尤其是当剂量太高时）。少数人患一种罕见的遗传性疾病，使他们更容易受到被称为氨基糖苷类的抗生素影响，而发生听力丧失。所有使用此类抗生素的人都应在用药期间进行血液检查，以筛查可能导致听力丧失的毒性水平。</p>
+<p>一些<strong>感染</strong>
+在急性疾病期间或者之后会引起突发性听力丧失。这些感染包括细菌性脑膜炎、Lyme病以及许多病毒感染。在发达国家，最常见的病毒原因为腮腺炎病毒和单纯疱疹病毒脑部感染。麻疹是一种非常罕见的原因，因为大多数人都接种过预防此感染的疫苗。</p>
+<h6 id="h17-h151">基础疾病</h6>
+<p>在罕见情况下，突发性听力丧失可作为某些疾病的首发症状，这些疾病通常有其他的首发症状。这些疾病包括听觉神经的肿瘤（称为前庭神经鞘瘤）、多发性硬化症、美尼尔氏病或支配脑部平衡中心（小脑）的动脉分支阻塞导致的小中风。有时，HIV
+感染患者的梅毒感染会被重新激活。此重新激活可导致突发性听力丧失。</p>
+<p>更加罕见的疾病包括 Cogan
+综合征，该疾病通过自身免疫反应攻击内耳（以及眼部表面）；其他还涉及血管炎症（血管炎）的疾病；以及血液疾病，例如巨球蛋白血症、镰状细胞病和某些形式的白血病。</p>
+<h5 id="h17-h152">突发性听力丧失评估</h5>
+<p>下面的信息可以帮助患者决定何时就诊并且从医生那里了解到评估过程中的预期。</p>
+<h6 id="h17-h153">警示体征</h6>
+<p>突发性听力丧失本身就是一个警告信号。</p>
+<h6 id="h17-h154">何时就医</h6>
+<p>突发性听力丧失的人应该立刻就医，因为有些致病因素必须迅速治疗。如果出现听力丧失以外的神经系统功能障碍症状，则听力丧失可能是神经或脑部功能障碍的症状。</p>
+<h6 id="h17-h155">医生会怎么做</h6>
+<p>医生首先询问有关患者症状和病史的问题。医生接下来进行体检。在病史和体格检查中发现的结果可能会提示产生突发性听力丧失的原因和可能需要做的检查。</p>
+<p>医生会注意听力丧失是影响单侧还是双侧耳朵，是否发生了特定事件例如头部外伤、跳水损伤或发生感染性疾病。医生询问与耳部（例如耳鸣或者耳溢液）、平衡中枢（如黑暗中表现定向障碍或晕眩）、脑部其他部分和神经系统（如头痛、乏力的症状，或味觉异常感）相关的伴随症状。他们会尝试确定患者目前（或近期）是否服用任何耳毒性药物。</p>
+<p>身体检查主要对耳部体检以及神经系统的检查。</p>
+<p>突发性听力损失的一些病因和特征</p>
+<p>突发性听力损失的一些病因和特征</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>突发性听力损失的一些病因和特征病因</th>
+<th>临床特征*</th>
+<th>诊断方法†</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>未知</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>—</td>
+<td>仅有一侧耳朵耳聋无其他症状</td>
+<td>使用造影剂（钆）进行 MRI检查</td>
+</tr>
+<tr>
+<td>明显原因</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>急性感染（例如细菌性脑膜炎、莱姆病、腮腺炎或单纯性疱疹）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>一侧或双侧耳朵耳聋发生在患有严重、急性疾病的人群经常头痛和意识模糊患莱姆病时，在出现典型皮疹和流感样症状后出现耳聋患腮腺炎时，吞咽时脸颊部疼痛</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>如未进行血检和脊椎穿刺（腰穿），则需要进行这些检查</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>头颅外伤</td>
+<td>耳聋一般仅限于一侧耳有时受伤耳部产生（血性、带血、或者澄清）的液体</td>
+<td>CT和/或MRI</td>
+</tr>
+<tr>
+<td>气压变化（可能发生在潜水过程中）</td>
+<td>一侧或双侧耳朵耳聋在致病行为下（例如潜水、飞机迅速下降）或耳朵受到重击后突然发病</td>
+<td></td>
+</tr>
+<tr>
+<td>有时伴随耳部疼痛、爆震声、头晕或者耳鸣</td>
+<td>鼓室声导抗测试（在耳内放入一个装置来检测声音通过耳部时情况怎样）眼震电图描记术（一个用来记录眼部不自主运动</td>
+<td></td>
+</tr>
+<tr>
+<td>[称为眼震问题] 的测试）检测平衡CT 或 MRI 检查</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>可能损伤耳朵的药物（耳毒性药物），包括</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>阿司匹林</li>
+<li>氨基糖苷类（例如庆大霉素和妥布霉素）</li>
+<li>万古霉素</li>
+<li>顺铂</li>
+<li>呋塞米</li>
+<li>依他尼酸</li>
+<li>奎宁</li>
+</ul>
+<p>| 双侧耳聋有时头晕失去平衡感在最近开始服用或近期曾服用耳毒性药物的人群中| 医生的检查有时，血液中的药物水平
+基础疾病‡
+前庭神经鞘瘤，一种听神经肿瘤| 仅有一侧耳朵耳聋经常头晕或有旋转或移动的错觉（眩晕）和失去平衡有时面部肌肉下垂和/或面部麻木以及味觉异常|
+使用造影剂（钆）进行 MRI检查
+自身免疫性内耳疾病| 双耳听力丧失，可反复出现，并可能随时间恶化| 血液化验
+系统性风湿性疾病和其他自身免疫性疾病，如某些血液疾病、引起血管炎的疾病和Cogan 综合征| 一侧或双侧耳朵耳聋有时关节痛或皮疹| 血液化验
+美尼尔综合征（包括美尼尔病）| 多数患者仅单耳耳聋有时头晕和/或耳鸣| 使用造影剂（钆）进行 MRI检查
+多发性硬化症| 仅有一侧耳朵耳聋有时身体的不同部位会产生时好时坏的无力感或麻木感 | 使用造影剂（钆）进行 MRI检查有时脊椎抽液
+中风（影响小脑）| 仅有一侧耳朵耳聋有时平衡能力或协调能力出现问题| 使用造影剂（钆）进行 MRI检查
+HIV感染患者梅毒再激活| 一侧或双侧耳朵耳聋有时有性传播感染的风险因素（例如不安全的性行为、多名性伴侣）| 血液化验有时进行脊椎穿刺（腰穿）
+* 特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。不同原因之间的特点可重叠。
+† 尽管医生总应进行听力图检测，但只有诊断有时可以仅靠医生听力图检测而不需做任何其他检查时，才在此列中提及。换而言之，可能不需要其他检查。
+‡
+罕见情况下，突发性听力丧失会作为疾病的首发症状，这些疾病通常有其他的首发症状。这些疾病的典型症状可能根本不表现出来。然而，有些人会忽视那些可能通过医生仔细询问和检查可以发现的轻微症状。
+CT=计算机断层扫描；MRI=磁共振成像。</p>
+<ul>
+<li>特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。不同原因之间的特点可重叠。
+† 尽管医生总应进行听力图检测，但只有诊断有时可以仅靠医生听力图检测而不需做任何其他检查时，才在此列中提及。换而言之，可能不需要其他检查。
+‡
+罕见情况下，突发性听力丧失会作为疾病的首发症状，这些疾病通常有其他的首发症状。这些疾病的典型症状可能根本不表现出来。然而，有些人会忽视那些可能通过医生仔细询问和检查可以发现的轻微症状。
+CT=计算机断层扫描；MRI=磁共振成像。</li>
+</ul>
+<h6 id="h17-h156">检查</h6>
+<p>通常，人们要进行听力图测试（一项听力测试）。除非医生认为问题是由于明确急性感染或药物毒性产生的，否则他们通常还会做钆增强磁共振成像（MRI）或计算机断层扫描（CT）检查，尤其当一只耳朵的听力丧失更严重时。其他测试基于可能的原因进行。例如，有头部损伤的人应进行MRI检查。有性传播感染风险的人应该验血检查HIV感染和梅毒。</p>
+<h5 id="h17-h157">突发性听力丧失的治疗</h5>
+<p>治疗针对引起突发性听力丧失的任何已知病因进行。当病因不明时，大多数医生会给予皮质类固醇试一试。此外，即使没有充分的证据表明抗病毒药物是有益的，医生也可能开具对单纯疱疹有效的抗病毒药物（例如伐昔洛韦或泛昔洛韦）。</p>
+<p>当病因未知时，约有一半患者可以重新恢复正常听力，另一半可恢复部分听力。如果症状可改善，则通常在10到14天之内出现改善。使用耳毒性药物的患者恢复听力的差异性很大，取决于药物种类以及用量。使用某些药物（例如阿司匹林和利尿剂），在
+24 小时以内可恢复听力。然而，如果抗生素及化疗药物的用量超过安全剂量时，常常造成永久性听力丧失。</p>
+<h5 id="h17-h158">关键点</h5>
+<ul>
+<li>
+<p>为什么突发性听力丧失的原因常常未知。</p>
+</li>
+<li>
+<p>少数人有明显诱因（例如严重头部损伤、感染或使用可损害听力的药物）。</p>
+</li>
+<li>
+<p>在极少数人中，突发性听力丧失是某种基础疾病的首发症状。</p>
+</li>
+<li>
+<p>医生会进行听力测试、CT 和/或 MRI 以及针对可疑病因的其他检查。</p>
+</li>
+<li>
+<p>治疗主要针对引起突发性听力丧失的已知病因进行。</p>
+</li>
+</ul>
+<h5 id="h17-h159">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资源的内容不承担责任。</p>
+<ol>
+<li>美国国家耳聋与其他交流障碍性疾病研究所：有关听力丧失和其他交流障碍性疾病的信息，涵盖听觉、平衡、味觉、嗅觉、语音、言语和语言功能</li>
+</ol>
+<h4 id="h17-h160">听力丧失的管理</h4>
+<p>小知识</p>
+<p>很多原因造成的听力损失并无治愈方法。在这些情况下，治疗包括尽量弥补听力丧失。大多数中度至重度听力丧失的人会佩戴助听器。重度至极重度听力丧失的人群植入人工耳蜗受益更大。</p>
+<h5 id="h17-h161">助听器</h5>
+<p>使用助听器将声音放大，能帮助传导性或感音神经性听力丧失的患者。遗憾的是助听器无法将听力恢复到正常范围。但可以很大程度上提高交流和接受声音的能力。</p>
+<p>许多人由于成本、舒适问题不愿意佩戴助听器，一些人则是因为担心他人的歧视。医师应该和患者探讨这种情况，鼓励他们和听力师会面，以评估各种助听器的设计。还可在非处方药
+(OTC) 售卖区购买助听器，花费相对较少。但是，OTC
+助听器仅适用于轻度至中度听力丧失的患者，听力学专业人员无法根据患者的听力丧失模式和耳道进行定制。一些年老人或患有关节炎、神经疾病的患者难以操作体积最小的助听器，他们可以用大一些的助听器。</p>
+<p>助听器：放大声音</p>
+<p>耳背式助听器功率很强大，但外观不好看。耳内式助听器是严重听力丧失者最好的选择。它易于调节，但使用电话时有一定困难。耳道式助听器用于轻到中度听力丧失。这种助听器相对不显眼。完全耳道式助听器用于轻到中度听力丧失。外面几乎看不到，并且效果较好，也能使用电话。拉动小环即可将其移除。但价格最昂贵并且不易调节。</p>
+<p>所有类型助听器都有接收声音的麦克风，对声音的电子放大系统和将声音传输给使用者的结构。多数助听器是通过置于耳道内的小扬声器传输声音。也有的助听器不采用扬声器，而通过手术植入，直接将声音传递给中耳听小骨或颅骨。</p>
+<p>助听器的不同之处在于组成部件的大小和放置的位置。通常认为，助听器的声音输出品质越高，可能越显眼，但更容易调节，并提供听力优势。体积大的助听器往往拥有小助听器不具有的助听功能。</p>
+<p>助听器有不同的电子特性，以适应患者不同类型的听力丧失。比如，高频听力丧失患者无法受益于简单的信号放大助听器，这类助听器只会使他们听到的含糊不清的声音变大。选择性髙频放大助听器能显著提高言语识别能力。有些助听器的耳模上留有通气孔，这使高频声波更易进入耳内。</p>
+<p>很多助听器已使用数字多频道声音处理，从而使放大系统能更精确地匹配患者的听力丧失。对于过大声音敏感的患者，使用特殊电子线路，可以将最大音量控制在可接受的水平。</p>
+<p>佩戴助听器的患者使用电话时可能遇到困难。佩戴传统的助听器，当靠近电话听筒时会产生啸叫。有些助听器有电话档。轻按开关（或较新的型号为自动连接）将麦克风关掉的同时，电话档线圈通过电磁感应直接与电话听筒磁体相连，设备设置为远程通信连接。通过使用蓝牙和其他方式，与电话和其他设备的连接不断改善。复杂的助听器虽然价格最昂贵，但能更好适应听力丧失的需要。</p>
+<h5 id="h17-h162">耳蜗植入</h5>
+<p>大部分严重到全聋的甚至佩戴助听器也不能听见声音或理解话语的人可通过人工耳蜗获益。人工耳蜗通过植入耳蜗（内耳与听神经相连的结构）内的多个电极，直接给予听神经电刺激信号。</p>
+<p>当有助听器的人听不懂句子中一半以上的单词时，人工耳蜗会很有帮助。外置麦克风和言语处理器接受声音信号后转换成电刺激。电刺激通过外感应线圈，以电磁传输方式穿过皮肤，再传导给与植入电极相连的内感应线圈。电极会刺激听神经。</p>
+<p>耳蜗植入</p>
+<p>耳朵中耳蜗植入的图示，显示声音如何传到脑。声音发射器戴在耳后（此处显示为耳朵旁，绿色），与放置在头皮下的发射天线（灰色）相连，天线将声音传输至放置在皮肤下的接收器以及内耳道中卷起的电极阵列（耳蜗内）。声音被传输到听觉神经和脑。在一些较新的植入物中，处理器和发射器都是单个装置，并且位于发射器正常位于头皮上的位置（未示出）。</p>
+<p>JACOPIN/BSIP/科学图片库</p>
+<p>人工耳蜗不能像正常的耳蜗一样传递声音，但是可以为听力丧失的患者提供实质性的益处。至少，它可以帮助人们阅读嘴唇。大多数有植入物的人可以在不读嘴唇的情况下分辨单词，也可以使用电话。</p>
+<p>人工耳蜗也能使耳聋患者听到并辨别环境和警告信号，如门铃、电话声及警报。它帮助耳聋者调整自己的发音，以使人们更易理解。对于最近才出现听力丧失或以前使用助听器较好的患者，应用人工耳蜗的效果会更理想。</p>
+<h5 id="h17-h163">脑干植入物</h5>
+<p>对于听神经遭到破坏的人群，例如双侧的颅底骨折（颞骨）、神经纤维瘤病、以及出生时就没有听神经的儿童，不能受益于佩戴助听器和人工耳蜗植入。然而，他们可以通过向脑部负责听觉的部分（脑干）植入电极，以恢复一些听力。这类电极被连接到声音检测和声音处理设备，类似于那些用于人工耳蜗植入的设备。</p>
+<h5 id="h17-h164">其他解决听力丧失的方法</h5>
+<p>有明显听力丧失者，可以选择若干<strong>辅助性装置</strong> ，包括：</p>
+<ul>
+<li>
+<p>光报警系统，可使这些人知道门铃响或婴儿哭。</p>
+</li>
+<li>
+<p>一些帮助人们在剧院、教堂或其他嘈杂的地方听清声音的特殊声学装置。</p>
+</li>
+<li>
+<p>很多电视节目的对话都配有字幕，以可视文本显示对话。</p>
+</li>
+<li>
+<p>电话交流设备，提供对话的书面版本。</p>
+</li>
+</ul>
+<p><strong>唇读（视话）</strong>
+对于听力丧失者是一种重要的技巧。唇读对能听到声音但难以辨别声音的人尤其重要，比如与年龄相关的听力丧失。观察说话者的口型能分辨辅音的发音。因高频听力丧失者无法听清辅音发音，唇读能有效提高其对言语的理解。</p>
+<p>唇读和其他听力丧失解决方法有时由听力学专家按计划教授，称作听觉康复。除训练唇读外，还会教听力丧失者如何预判困难的交流情况，然后改变或回避困难，从而<strong>掌控他们周围的听力环境</strong>
+。例如，人们可以在电话交谈开始时说明自己是听力受损者。在直接对话中，他们可要求说话者面对他们。在餐馆吃饭的听力丧失者可能希望</p>
+<ul>
+<li>
+<p>在非高峰时间到访，此时环境更安静。</p>
+</li>
+<li>
+<p>要求包间，以阻止一些无关的声音。</p>
+</li>
+<li>
+<p>要求提供书面版的每日特别餐点，而不是口头告知。</p>
+</li>
+</ul>
+<p>重度听力丧失者常用<strong>手语</strong>
+。美国聋哑人手势语(ASL)是在美国应用最广泛的形式。其他利用视觉信号的语言形式包括手势英语、精确手势英语和提示性手语。在全世界，估计有超过300种不同的手语，不同的国家、文化和村庄有它们自己的特殊形式手语。</p>
+<h5 id="h17-h165">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资源的内容不承担责任。</p>
+<ol>
+<li>美国国家耳聋与其他交流障碍性疾病研究所：有关听力丧失和其他交流障碍性疾病的信息，涵盖听觉、平衡、味觉、嗅觉、语音、言语和语言功能</li>
+</ol>
+<h3 id="h17-h166">内耳疾病</h3>
+<h4 id="h17-h167">内耳概述</h4>
+<p>充满液体的内耳（迷路）是由两个主要部分组成的复杂结构：</p>
+<ul>
+<li>
+<p>听觉器官（耳蜗）</p>
+</li>
+<li>
+<p>维持平衡和姿态的器官（前庭系统）</p>
+</li>
+</ul>
+<p>耳蜗和前庭系统通过第 8 颅神经（前庭耳蜗神经）连接到脑部。这个神经的一个分支，即听觉神经，向脑部传递声音信号，另一分支传递平衡信号。</p>
+<p>声波进入耳部，引起鼓膜振动。这些振动传递到中耳的三块小骨（即镫骨、砧骨和锤骨，也称为听小骨），然后通过卵圆窗进入内耳的耳蜗部分。</p>
+<p>耳部内视图</p>
+<h5 id="h17-h168">耳蜗</h5>
+<p>耳蜗是一中空的管道，形如蜗牛的壳，充满液体。耳蜗内有柯蒂氏器，其包含大约2万个特别的细胞（称为毛细胞）。这些细胞有细小的毛发状突起（纤毛）伸入液体中。声音振动引起耳蜗中的液体和纤毛振动。纤毛振动使毛细胞通过神经发送信号到脑。脑将这些神经信号解读为声音。</p>
+<p>为防止毛细胞受损，中耳的肌肉收缩以减少噪音引起的听小骨运动，这种对噪音的反应称为声反射。然而，尽管有这一起保护作用的反射，高强度噪声仍会损伤和破坏毛细胞。而毛细胞受损伤后不能再生。长期暴露于高强度噪声会损伤越来越多的毛细胞，最终可导致听力下降，耳内经常会出现噪声或铃声（耳鸣）。</p>
+<h5 id="h17-h169">前庭系统</h5>
+<p>前庭系统包含两个充满液体的囊（称为球囊和椭圆囊）和 3
+个充满液体的管道（称为半规管）。这些囊和管道会收集有关头部位置和移动的信息。大脑使用此信息帮助维持平衡。</p>
+<p>位于前庭的<strong>球囊</strong> 和<strong>椭圆囊</strong> 包含的细胞可以感应头部从一侧向另一侧（水平）运动，感觉加速度；或向上向下（垂直）运动，感觉重力。</p>
+<p><strong>半规管</strong> 为 3
+个相互垂直的充满液体的管道，可感觉头部的角度旋转动作。头部运动导致管内液体流动。根据头部运动的方向，液体在其中一个半规管中的流动性会大于其他两个。管道内包含的毛细胞，可以对液体移动做出反应。毛细胞产生的神经冲动将头部运动的方向告诉大脑，这样身体才能作出适当的反应，保持平衡。</p>
+<p>当上呼吸道感染和其他短暂或永久的病变情况下，患者半规管功能可能发生异常，患者有可能失去平衡感觉，或产生运动或旋转的错觉（眩晕）。</p>
+<h5 id="h17-h170">内耳疾病</h5>
+<p>内耳疾病可影响</p>
+<ul>
+<li>
+<p>听力</p>
+</li>
+<li>
+<p>平衡</p>
+</li>
+<li>
+<p>听觉和平衡两者</p>
+</li>
+</ul>
+<p>内耳疾病包括</p>
+<ul>
+<li>
+<p>良性阵发性位置性眩晕</p>
+</li>
+<li>
+<p>由药物引起的耳部疾病</p>
+</li>
+<li>
+<p>耳带状疱疹</p>
+</li>
+<li>
+<p>美尼尔氏病</p>
+</li>
+<li>
+<p>化脓性迷路炎</p>
+</li>
+<li>
+<p>内耳第三窗综合征</p>
+</li>
+<li>
+<p>前庭神经元炎</p>
+</li>
+<li>
+<p>前庭神经鞘瘤</p>
+</li>
+</ul>
+<p>一些中耳疾病可能会影响内耳，反之亦然。</p>
+<h4 id="h17-h171">良性阵发性位置性眩晕</h4>
+<h5 id="h17-h172">（良性位置性眩晕；良性体位性眩晕；BPPV）</h5>
+<p>小知识</p>
+<p>良性阵发性位置性眩晕（BPPV），是导致短暂眩晕（移动或旋转的虚假感觉）发作的常见疾病，当头部位置变化刺激内耳后半规管时发生。BPPV 不会伴随听力损失。</p>
+<ul>
+<li>
+<p>当患者移动头部时，会短暂感觉他们自己或周围环境仿佛正在移动或旋转（通常不超过1分钟）。</p>
+</li>
+<li>
+<p>患者还可能会感到恶心并呕吐，眼睛可能会异常移动。</p>
+</li>
+<li>
+<p>医生根据症状及其出现的情况，以及体格检查的结果做出诊断。</p>
+</li>
+<li>
+<p>进行一次或两次Epley手法，可以解除大多数人的症状。</p>
+</li>
+</ul>
+<p>眩晕患者会有一种错觉，感觉他们自己、周围环境或自己和周围环境都在移动或旋转。大部分人将这一不适感觉描述为“头晕”，但人们也常使用“晕”一词用于其他感觉，如头重脚轻。“体位性”眩晕表示人们改变位置时发生眩晕，如躺到床上时和转头时。“良性”表示此病并不危险。</p>
+<p>BPPV 随着年龄增长而增多，并可能严重影响老年人的平衡，这可能导致跌倒和受伤。有时BPPV发生在头部创伤后。</p>
+<h5 id="h17-h173">良性阵发性位置性眩晕的病因</h5>
+<p>BPPV发作的大多数情况是因为头部位置的变化，特别是早晨醒来后在枕头上转动头部，或者为了够到很高的架子而向后仰起头部时。当正常情况下嵌入内耳一个部位（椭圆囊和球囊）的钙颗粒（耳石或耳石碎片）位置移动并进入内耳的其他部位（最常见的是后半规管）时，会发生
+BPPV。</p>
+<p>内耳包含 3 个半规管，它们负责帮助平衡。在这 3
+个半规管中，后半规管所处的位置最利于在夜间通过重力接受大多数脱落的耳石。耳石进入其他两个半规管的情况较为少见。随着耳石积聚，它们会形成白垩色泥状物，当头部改变位置时会加大流体在耳道中的移动。这导致后半规管神经受体（毛细胞）被过度刺激，形成移动或旋转的错觉。</p>
+<p>耳部内视图</p>
+<p>随着年龄的增长，颗粒可能会从椭圆囊和球囊中移位。移位也可能由以下任何原因引起：</p>
+<ul>
+<li>
+<p>耳部感染</p>
+</li>
+<li>
+<p>头或耳外伤</p>
+</li>
+<li>
+<p>长期卧床（例如麻醉期间和卧床休息期间）</p>
+</li>
+<li>
+<p>耳部手术</p>
+</li>
+<li>
+<p>巨细胞动脉炎</p>
+</li>
+<li>
+<p>骨质疏松症</p>
+</li>
+<li>
+<p>高血压、糖尿病和高脂血症</p>
+</li>
+</ul>
+<p>一些有 BPPV 症状的患者还患有其他疾病，包括其他内耳疾病（如美尼尔氏病）、内耳动脉阻塞和中枢神经系统肿瘤。</p>
+<h5 id="h17-h174">良性阵发性位置性眩晕的症状</h5>
+<p>BPPV 的症状如下：</p>
+<ul>
+<li>
+<p>眩晕症的短期发作，人们感觉好像他们或周围环境在移动或旋转</p>
+</li>
+<li>
+<p>恶心和/或呕吐（没有听力损失或耳鸣）</p>
+</li>
+</ul>
+<p>BPPV 虽令人恐惧且不适，但通常无害，可能在数周甚至数月内反复发作，且常会自行消退或通过简单手法缓解。</p>
+<p>当患者移动头部时，会触发眩晕（例如在床上滚动或弯腰捡东西时）。眩晕的每次发作都仅持续几秒钟到几分钟。在几天或几周的时间内，患者可能会多次发作，之后发作自行逐渐消退。眩晕可能伴有恶心、呕吐和特定类型的眼部运动，即眼睛沿一个方向快速颤动着移动，然后更加缓慢地回到原始位置，如此交替往复（称为眼震）。耳朵不会出现听力损失或出现嗡嗡声（耳鸣）。</p>
+<p>尽管这些症状并不危险，但如果某人在驾驶汽车等可能不安全的情况下发作，则可能导致跌倒或其他事故。</p>
+<h5 id="h17-h175">良性阵发性位置性眩晕的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>Dix-Hallpike试验</p>
+</li>
+<li>
+<p>有时需要影像学检查</p>
+</li>
+</ul>
+<p>BPPV的诊断基于症状描述及其出现的场景进行诊断。</p>
+<p>通常使用Dix-Hallpike试验来检测。在进行Dix-Hallpike试验时</p>
+<ul>
+<li>
+<p>患者坐在检查床上，头部向右侧转动45度。</p>
+</li>
+<li>
+<p>在协助下，患者迅速仰卧，使头部向下倾斜45度并向右侧转动45度。</p>
+</li>
+<li>
+<p>片刻之后，患者被扶正，然后重复整个过程，但这次将头转向左侧。</p>
+</li>
+<li>
+<p>出现眩晕和眼球震颤之前会有大约5到10秒的延迟（称为潜伏期），但延迟也可能会长达30秒。</p>
+</li>
+<li>
+<p>症状持续10到30秒，然后减弱并消失（称为疲劳）。</p>
+</li>
+<li>
+<p>将视线保持在一个位置（视线固定）可以缩短甚至消除眼球震颤时间，所以该试验最好在患者戴Frenzel镜片（如有，该镜片可让患者无法注视任何东西）的情况下进行。</p>
+</li>
+</ul>
+<p>如果试验重复几次，BPPV患者的眩晕和眼球震颤强度会减弱（称为习惯性或疲劳性适应）。然而，在因更严重的脑部疾病（例如中风或多发性硬化）而眩晕的患者中，Dix-
+Hallpike试验能够立即触发症状，且只要患者的头部一直保持相同的位置，眩晕就会一直持续，并且在重复此动作时不会出现习惯性适应。</p>
+<p>在医生不确定眩晕是否由另一种可能危险的疾病引起时，有时需要进行影像学检查（如钆增强磁共振成像）。</p>
+<h5 id="h17-h176">良性阵发性位置性眩晕的治疗</h5>
+<ul>
+<li>使半规管内耳石颗粒归位的头部手法</li>
+</ul>
+<p>一般而言，BPPV易于治疗。通常不推荐使用药物。药物很少能提供帮助，除非是那些对复位治疗无效的严重病例。</p>
+<p>较常见的做法是让移位的耳石从后半规管中移动到不会引起症状的其他耳朵部位。这样做需要头进行筋斗状运动，被称为耳石复位手法，比如
+Epley手法。对大多数患者来说，该手法可以立即减轻眩晕。重复此手法可能有助于另外一些人。</p>
+<p>Epley 手法：常见眩晕原因的简单治疗方法</p>
+<p>在该Epley手法中，患者身体和头部移动到几个不同的位置，一个位置接一个位置。每个位置保持大约30秒钟，以允许耳石颗粒通过重力移动到耳道的不同部分。若要检查该动作是否有效，患者应以之前导致眩晕的相同方式移动头部。如果没有出现眩晕，表明该动作有效。完成该手法后，患者应保持直立或半直立1〜2天。</p>
+<p>但有些患者会复发。如果复发，可重复该复位手法。医生可以向患者示范如何在复发时在家中进行该动作。</p>
+<p>另一种有效的手法，称为Brandt-
+Daroff训练，可以教患者在家中进行。患者坐直，然后侧卧，头部转至45度角。患者保持此姿势约30秒或直到眩晕消退，然后再次坐直。在对侧重复相同的动作。</p>
+<p>在Semont手法中，患者先在检查台上保持直立坐姿。将头转向未受影响的耳部并保持该姿势。随后，受试者侧卧于患耳一侧，鼻尖朝上，保持该姿势至少30秒。接着迅速将其转为直立姿势，再翻身侧卧于对侧，鼻尖朝下保持至少30秒。最后缓慢恢复直立姿势，将头部转回正常位置。</p>
+<p>虽然后半规管最常受 BPPV 影响，但水平半规管偶尔也会受到影响，患者可以像原木那样滚动来缓解症状。</p>
+<p>如果手法复位不起作用，医生通常会寻找是否有其他更严重的疾病可能引起该症状并需要其他治疗。</p>
+<p>极少情况下，需要手术。</p>
+<h4 id="h17-h177">由药物引起的耳部疾病</h4>
+<h5 id="h17-h178">（耳毒性）</h5>
+<p>许多药物，包括治疗性药物，都会损伤耳朵。这些药物被称为耳毒性药物。其包括抗生素类的链霉素、妥布霉素、庆大霉素、新霉素和万古霉素，以及某些化疗药物（例如顺铂），呋塞米和阿司匹林。</p>
+<p>患者是否发生耳毒性取决于许多因素，其中包括</p>
+<ul>
+<li>
+<p>患者服用了多少药物（剂量）</p>
+</li>
+<li>
+<p>患者服药的时间长短</p>
+</li>
+<li>
+<p>患者是否有肾功能下降，使得体内清除药物更困难</p>
+</li>
+<li>
+<p>患者是否有药物引起耳部疾病的家族史</p>
+</li>
+<li>
+<p>患者的基因组成是否使其对耳毒性药物的作用更敏感</p>
+</li>
+<li>
+<p>这个人是否同时服用多种耳毒性药物</p>
+</li>
+</ul>
+<p>除了负责听力外，内耳还负责平衡（也请参见内耳概述）。</p>
+<h5 id="h17-h179">药物相关性耳部疾病的症状</h5>
+<p>当人们出现药物引起的耳病时，其症状包括以下一种或多种：</p>
+<ul>
+<li>
+<p>听力损失</p>
+</li>
+<li>
+<p>耳鸣（耳中异响或铃声）</p>
+</li>
+<li>
+<p>行走和平衡有问题</p>
+</li>
+</ul>
+<p>可能短暂发生眩晕 （运动或旋转错觉）。其他症状可能是暂时的，但有时也可以是永久性的。</p>
+<h5 id="h17-h180">药物相关性耳部疾病的治疗</h5>
+<p>当医生发现耳毒性后，会停止给药（除非被治疗的疾病是威胁生命的，并且没有其他替代药物）。没有特定的治疗可以逆转耳毒性，但是有时听力或平衡损失会部分自行恢复。</p>
+<h5 id="h17-h181">药物相关性耳部疾病的预防</h5>
+<p>医生通常会开具最低有效剂量的耳毒性药物（可能损害听力的药物），并密切监测耳毒性反应的可能性（例如在可行时检测血液中的药物浓度，尤其针对已使用耳毒性药物且患有肾脏疾病的患者）。如果可能，在使用耳毒性药物治疗前，患者应测量听力，然后在治疗过程中监测听力，因为症状是该药物已导致伤害的迟发警示标志。</p>
+<p>为了避免伤害胎儿，孕妇应避免服用耳毒性抗生素。</p>
+<p>老年人和先前存在听力损失的人不应使用耳毒性药物治疗（如果有其他有效药物可用）。</p>
+<h4 id="h17-h182">耳带状疱疹</h4>
+<h5 id="h17-h183">（膝状神经节疱疹病毒感染；Ramsay Hunt 综合征；病毒性神经炎）</h5>
+<p>耳带状疱疹是指带状疱疹病毒感染了神经细胞簇（神经节），神经节控制负责听觉和平衡（第 8 脑神经）和脸部运动（第 7 脑神经）的神经。</p>
+<p>带状疱疹（蛇盘疮）是由水痘-
+带状疱疹病毒再活化引起的感染，这种病毒还可引起水痘。在水痘发作后，病毒在神经根休眠，并且可以被重新激活，顺着神经纤维向下到达皮肤上，在那里它会导致疼痛的溃疡。大多数情况下，再激活原因不明，但有时会在免疫系统受损时发生，例如由癌症、晚期
+HIV 感染或某些药物导致。</p>
+<p>当带状疱疹病毒在第 7（面神经）和第 8（听觉或前庭耳蜗）颅神经中再次被激活时就会出现耳带状疱疹。第 7 对颅神经控制面部某些肌肉。第 8
+对颅神经掌管听觉和平衡。</p>
+<h5 id="h17-h184">耳带状疱疹的症状</h5>
+<p>耳带状疱疹的症状包括以下几点：</p>
+<ul>
+<li>
+<p>严重的耳部疼痛</p>
+</li>
+<li>
+<p>在耳的外侧（耳廓）有水泡（小泡），且耳道内也有</p>
+</li>
+<li>
+<p>单侧暂时性或永久性面瘫（类似于贝尔麻痹)</p>
+</li>
+<li>
+<p>持续数天到数周的眩晕（运动或旋转错觉）</p>
+</li>
+<li>
+<p>听力损失, 可能是永久性的，或者可能部分或完全恢复</p>
+</li>
+<li>
+<p>少见的症状有头痛、精神错乱或颈部僵硬</p>
+</li>
+</ul>
+<p>有时会影响其他脑神经。</p>
+<h5 id="h17-h185">耳带状疱疹的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>有时对水泡内液体进行实验室检测</p>
+</li>
+<li>
+<p>有时进行磁共振成像（MRI）检查</p>
+</li>
+</ul>
+<p>医生通常在门诊评估后即可诊断出耳带状疱疹。有时候医生会从水疱刮样进行显微镜下检查和培养。还可能进行 MRI 检查以确保症状不是其他疾病导致的。</p>
+<h5 id="h17-h186">耳带状疱疹的治疗</h5>
+<ul>
+<li>
+<p>有时使用类固醇（也称为皮质类固醇或糖皮质激素），如泼尼松，以减少炎症</p>
+</li>
+<li>
+<p>有时使用抗病毒药物治疗感染</p>
+</li>
+<li>
+<p>有时使用阿片类药物镇痛</p>
+</li>
+<li>
+<p>罕见情况下用手术来缓解面神经的压力</p>
+</li>
+</ul>
+<p>医生可能会给患者药物以减轻其症状并治疗耳部带状疱疹。然而，目前仍不确定这些药物的有效性。可使用类固醇（如泼尼松）减轻炎症。抗病毒药物（如阿昔洛韦或伐昔洛韦）可能有助于缩短感染持续时间，常规向免疫系统削弱或受损的人给予此药。服用地西泮可减轻眩晕。口服阿片类药物可缓解重度疼痛。</p>
+<p>对于有长期残余疼痛（称为带状疱疹后神经痛）的患者，可进行其他治疗。这些治疗方法包括药用皮肤贴片、抗癫痫药以及三环类抗抑郁药或其他用于治疗神经病理性疼痛的药物。</p>
+<p>面部完全瘫痪的患者可能需要进行手术来减轻面部神经压力。</p>
+<h5 id="h17-h187">带状疱疹的预防</h5>
+<p>接种疫苗是预防耳带状疱疹的首要推荐方法，尤其适用于 50 岁及以上的成年人。重组带状疱疹疫苗 (RZV)
+对预防带状疱疹（包括耳带状疱疹）具有高度有效性。（更多信息请参见带状疱疹疫苗。）</p>
+<h4 id="h17-h188">美尼尔氏病</h4>
+<h5 id="h17-h189">（美尼尔氏病病；内淋巴积水）</h5>
+<p>小知识</p>
+<p>美尼尔氏病是一种以失能性眩晕反复发作（移动或旋转错觉）、恶心、波动性听力损失（较低频率）、耳部胀满或压迫感,以及耳中噪声（耳鸣）为特征的疾病。</p>
+<ul>
+<li>
+<p>症状包括突发性无明显诱因的严重失能性眩晕、恶心和呕吐，通常伴有耳内胀满感及听力损失。</p>
+</li>
+<li>
+<p>进行的检查包括听力测试，在一些情况下，会进行磁共振成像检查。</p>
+</li>
+<li>
+<p>低盐饮食和利尿剂可能降低发作的严重程度和频率。</p>
+</li>
+<li>
+<p>氯苯甲嗪和劳拉西泮等药物可能有助于缓解眩晕症状，但不能防止发作。</p>
+</li>
+</ul>
+<p>认为美尼尔氏病的致病原因是通常存在于内耳的流体量过多（另见内耳概述）。耳朵中的液体保持在称为内淋巴囊的袋状结构中。该流体被不断地分泌和再吸收，保持恒定的量。无论是内耳中的液体产量增加，还是再吸收量下降，都会导致流体过多。目前尚不清楚这两种情况为何会发生，但美尼尔氏病与某些风险因素有关，例如家族病史、自身免疫性疾病、过敏、头部或耳部外伤，以及罕见的甲状腺功能减退和梅毒。（美尼尔氏
+<em>病</em> 无法追溯至已知病因，而美尼尔氏 <em>综合征</em> 则总与已知病因相关。） 美尼尔氏病通常发生在 40 至 60 岁的人群中，在美国每 10
+万名成年人中约有 190 人患病；女性发病率更高。</p>
+<h5 id="h17-h190">美尼尔氏病的症状</h5>
+<p>美尼尔氏病的症状包括突发性（急性）、无明显诱因的严重失能性眩晕、（通常情况下）恶心和呕吐。眩晕患者会有一种错觉，感觉他们、周围环境或两者都在移动或旋转。大部分人将这一不适感觉描述为“头晕”，但人们也常使用“晕”一词用于其他感觉，如头重脚轻。</p>
+<p>这些症状通常持续20分钟至12小时。极少数情况下，可能持续24小时之久。在发作之前和期间，患者可能会感觉患耳中饱胀或有压力。有时，听到的声音似乎异常响亮或失真。</p>
+<p>眩晕发作后，受累耳朵的听力可能会受损。较低的声音频率（元音的频率）更难听到。听力会趋于出现波动，但会在数年间逐步恶化。</p>
+<p>耳鸣被某些人描述为“耳内铃声”，可以是恒定的或间歇性的，可能会在眩晕发作之前、之中或之后加重。</p>
+<p>通常，仅单耳受到影响。</p>
+<p>起初，非发作期间症状可能会消失。无症状期可持续1年。然而，随着疾病进展，听力障碍会逐渐恶化，耳鸣可能会持续。</p>
+<p>在美尼尔氏病的一种发病形式中，听力损失和耳鸣会在首次眩晕发作之前存在数月或几年。眩晕开始发作后，听力可能会有所改善。</p>
+<h5 id="h17-h191">美尼尔氏病的诊断</h5>
+<ul>
+<li>
+<p>听力检查</p>
+</li>
+<li>
+<p>钆增强型磁共振成像 (MRI)</p>
+</li>
+</ul>
+<p>对于患者伴有一只耳朵听力损失和耳鸣的典型眩晕症状，医生会怀疑是美尼尔氏病。同时，眩晕并非由体位变化引起，不同于良性阵发性位置性眩晕患者。</p>
+<p>医生也会使用某些技术来检查是否有提示美尼尔氏病的症状。例如，医生会要求患者将视线固定于某目标的同时将头部旋转到一侧，然后再旋转到另一侧，在此过程中，观察患者的眼球运动。</p>
+<p>医生通常会进行听力测试，有时进行钆增强型 MRI，以寻找症状的其他原因。</p>
+<h5 id="h17-h192">美尼尔氏病的治疗</h5>
+<ul>
+<li>
+<p>通过限制盐/酒精和咖啡因以及服用利尿剂（水丸）来预防发作</p>
+</li>
+<li>
+<p>缓解眩晕突然发作的氯苯甲嗪和劳拉西泮等药物</p>
+</li>
+<li>
+<p>缓解呕吐的丙氯拉嗪等药物</p>
+</li>
+<li>
+<p>有时用药物或手术来降低流体压力或破坏内耳结构</p>
+</li>
+</ul>
+<h6 id="h17-h193">美尼尔氏病的无创治疗</h6>
+<p>遵循低盐饮食，避免饮酒和咖啡因，并服用利尿剂（诸如氢氯噻嗪或乙酰唑胺等可增加尿液排泄的药物）均可降低大多数美尼尔氏病患者的眩晕发作频率。然而，治疗可能无法阻止听力逐渐损失。如果需要长期治疗，医生可能会开具倍他司汀，可单独使用或联合利尿剂使用。</p>
+<p>发作时，可以口服氯苯甲嗪或劳拉西泮等药物暂时缓解眩晕。恶心和呕吐可以使用含有丙氯拉嗪的药片或栓剂缓解。这些药物不会防止发作，因此不应定期服用，而只是在眩晕和呕吐急性发作时服用。为了缓解症状，一些医生还会为患者使用口服泼尼松，或有时在鼓膜后面注射地塞米松。某些用于预防偏头痛的药物（如某些抗抑郁药）对部分美尼尔氏病患者有效。</p>
+<h6 id="h17-h194">美尼尔氏病的有创治疗</h6>
+<p>对于使用了无创治疗但眩晕仍频繁发作的患者，可考虑一些手术方案。手术的目的在于减少内耳的流体压力或破坏内耳负责维持平衡的结构。这些手术中破坏性最小的被称为内淋巴囊减压。（内淋巴囊的功能是容纳内耳毛细胞周围的液体。）
+在该手术中，外科医生会在耳后切开一个切口，去除内淋巴囊上的骨，以打开视野。然后使用刀片或激光在囊中制作孔，使液体排出。外科医生可能会在孔中放置一个细的柔性塑料引流管，以使孔保持开放。该手术不会影响患者的平衡，很少伤害听力。</p>
+<p>如果内淋巴囊减压无效，医生可能需要通过鼓膜将庆大霉素溶液注射到中耳来破坏产生症状的内耳结构。庆大霉素在影响听力前会选择性地破坏平衡功能，但听力损失仍然是一个风险。如果医生只注射一次庆大霉素，并在有必要重复注射时先等待
+4 周，可以降低听力损失的风险。</p>
+<p>对于尽管接受了这些治疗、但仍然频繁出现严重发作的患者，可能需要进行创伤更大的外科手术。切断前庭神经（前庭神经切除术）永久破坏内耳影响平衡的能力，通常可保留听力，并可在大约
+95% 的人中成功缓解眩晕。该手术通常为治疗接受内淋巴囊减压治疗后症状没有减轻或不希望再体验眩晕发作的患者。</p>
+<p>如果眩晕导致失能，患耳听力已经恶化，可以使用称为迷路切除术的手术将半规管切除。这些病例有时可能通过人工耳蜗恢复听力。</p>
+<p>用来治疗眩晕的手术都无法治疗通常伴随美尼尔氏病出现的听力损失。</p>
+<h5 id="h17-h195">美尼尔氏病的预后</h5>
+<p>没有已证明的方法可以阻止美尼尔氏病引起的听力损失。大多数人在10至15年内会出现中度至重度的患耳听力损失。</p>
+<h4 id="h17-h196">化脓性迷路炎</h4>
+<h5 id="h17-h197">（化脓性迷路炎）</h5>
+<p>化脓性迷路炎是经常引起耳聋和失去平衡的内耳细菌感染。</p>
+<p>迷路是包含内耳的一个骨性腔隙。内耳包含听觉器官（耳蜗）和平衡器官（另见内耳概述）。</p>
+<p>化脓性迷路炎通常在中耳严重感染（急性中耳炎）、某些类型的脑膜炎发病期间或头颅颞骨骨折后细菌进入内耳时发生。如果患者的鼓膜长期穿孔，也可能发生该疾病（如可能在中耳炎反复发作的患者中发生），而穿孔的鼓膜中如有胆脂瘤（皮肤样物质的集合）的情况更甚。胆脂瘤不是癌性的，但可破坏骨质。病毒也可引发非化脓性迷路炎，即感染部位未出现赋予该病名称的浓稠脓样液体。</p>
+<h5 id="h17-h198">化脓性迷路炎的症状</h5>
+<p>化脓性迷路炎的症状包括以下几个方面：</p>
+<ul>
+<li>
+<p>严重的眩晕（一种运动或旋转的错觉）和眼震（眼睛沿一个方向快速颤动，然后缓慢地回到原始位置，如此交替进行）</p>
+</li>
+<li>
+<p>恶心和呕吐</p>
+</li>
+<li>
+<p>耳鸣（耳内异响或铃声）</p>
+</li>
+<li>
+<p>不同程度的听力损失</p>
+</li>
+</ul>
+<p>患者通常还会疼痛和发烧。</p>
+<h5 id="h17-h199">化脓性迷路炎的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>计算机断层扫描（CT）和/或磁共振成像（MRI）</p>
+</li>
+<li>
+<p>有时脊椎抽液</p>
+</li>
+<li>
+<p>听力评估</p>
+</li>
+</ul>
+<p>如果患者在急性中耳炎发作时有眩晕、眼球震颤、听力损失、或所有这些症状，则医生会怀疑化脓性迷路炎。中耳慢性感染或胆脂瘤会增加化脓性迷路炎的患病风险。</p>
+<p>医生进行颅骨CT扫描，以寻找颞骨（包含内耳和中耳以及耳后骨）是否存在异常。医生还可能进行MRI检查看感染是否已扩展到脑内。</p>
+<p>如果患者存在脑膜炎症状，如神志不清、颈部僵硬或高烧，医生会进行腰椎穿刺（脊椎穿刺）并将得到的样品送到实验室进行培养。</p>
+<h5 id="h17-h200">化脓性迷路炎的治疗</h5>
+<ul>
+<li>
+<p>静脉注射抗生素</p>
+</li>
+<li>
+<p>从中耳引流液体</p>
+</li>
+</ul>
+<p>可以静脉注射（静脉内）抗生素治疗化脓性迷路炎。医生还会进行鼓膜切开术。在该手术中，通过鼓膜形成开口，以允许流体从中耳排出（见鼓膜切开术：治疗复发性耳部感染）。有时，可能进行鼓膜造孔术。在该手术中，通过鼓膜上的切口放置导管，以便液体从中耳排出。有些人可能需要范围更大的外科手术移除耳朵后面的所有或部分骨头（乳突切除术）。</p>
+<h4 id="h17-h201">内耳第三窗综合征</h4>
+<p>内耳第三窗综合征是一组由内耳异常结构引发症状的疾病。症状包括感知自身声音及其他身体发出的声音过响或在耳中回响，耳内有压迫感或因声音引发的头晕，以及混合型听力损失。</p>
+<p>内耳第三窗综合征指由内耳骨迷路中存在异常的第三活动窗所引发的一系列症状。这个额外窗孔的存在扰乱了内耳正常的生物力学机制，因为内耳通常仅有两个活动窗：卵圆窗和圆窗。内耳第三窗综合征最常见于影响内耳上方的骨质结构异常，这些骨质结构直接位于内耳内部结构之上。（见。）</p>
+<h5 id="h17-h202">内耳第三窗综合征的症状</h5>
+<p>内耳第三窗综合征的症状包括听力下降、自听症（即听觉中自身声音、脚步声或其他身体声音——包括眼球运动或血流声——的响度增强）、压力或声音诱发的头晕，以及注意力难以集中。</p>
+<h5 id="h17-h203">内耳第三窗综合征的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>听力评估</p>
+</li>
+<li>
+<p>有时进行影像学检查（CT 扫描）</p>
+</li>
+<li>
+<p>有时进行更专业的检测</p>
+</li>
+</ul>
+<p>要诊断内耳第三窗综合征，医生首先会观察特定检查中是否存在异常反应，例如当使用专用耳镜（用于检查内耳的手持工具）向耳道吹入气流时，是否出现压力诱发性眼震（快速、不受控制的眼球运动）。音叉测试（如韦伯试验和林内试验）可帮助医生区分不同类型的听力损失。</p>
+<p>听力图（正式听力测试结果的图表）通常会显示混合型听力损失，其听力水平优于正常听力。</p>
+<p>内耳第三窗综合征的诊断需通过高分辨率 CT 扫描或一项名为前庭诱发肌电位的专项检测来确诊，该检测可测量内耳前庭肌肉对声音刺激产生的电活动反应。</p>
+<h5 id="h17-h204">内耳第三窗综合征的治疗</h5>
+<ul>
+<li>
+<p>症状治疗</p>
+</li>
+<li>
+<p>有时手术修复</p>
+</li>
+</ul>
+<p>内耳第三窗综合征的治疗根据患者的症状进行定制。医生对轻微症状采取保守治疗，通常包括监测症状严重程度，并在必要时进行针对性治疗。任何并存或恶化的病症也将得到治疗。</p>
+<p>对于症状较严重的人群，手术修复缺损可取得良好效果。</p>
+<h4 id="h17-h205">前庭神经元炎</h4>
+<p>前庭神经元炎是一种以眩晕（运动或旋转错觉）突然剧烈发作为特征的疾病，由前庭神经发炎所致，前庭神经是第 8 脑神经的分支，负责协助控制平衡。</p>
+<p>前庭是内耳的一部分。它包含控制平衡的器官（另见内耳概述)。它通过前庭神经连接到脑。前庭神经炎通常由病毒引起，这种病毒往往会影响单侧耳朵的前庭神经。</p>
+<h5 id="h17-h206">前庭神经元炎的症状</h5>
+<p>前庭神经元炎可能是一次性的、单独的严重眩晕，持续 7 到 10
+天，但很多人在此后若干周会有更多较轻的眩晕发作。眩晕的第一次发作通常最严重。眩晕患者会有一种错觉，感觉他们、周围环境或两者都在移动或旋转。大多数人将这种不适感描述为头晕。</p>
+<p>眩晕发作伴有恶心、呕吐和眼震（眼睛沿一个方向快速颤动，然后缓慢地回到原始位置，如此交替）。起初眩晕严重，并且在几天内逐渐消退，残余的不平衡持续达数月。人们没有耳鸣（耳内铃声），听力通常不受影响。</p>
+<h5 id="h17-h207">前庭神经元炎的诊断</h5>
+<ul>
+<li>
+<p>听力检查</p>
+</li>
+<li>
+<p>眼震检查</p>
+</li>
+<li>
+<p>钆增强型磁共振成像 (MRI)</p>
+</li>
+</ul>
+<p>前庭神经炎的诊断涉及听力测试和眼震测试，这些可以帮助医生诊断眩晕症的病因。</p>
+<p>应该进行头颅钆增强型 MRI，以确保症状不是由另一种病症引起，例如肿瘤。</p>
+<h5 id="h17-h208">前庭神经元炎的治疗</h5>
+<ul>
+<li>
+<p>氯苯甲嗪和劳拉西泮等缓解眩晕的药物</p>
+</li>
+<li>
+<p>缓解呕吐的丙氯拉嗪等药物</p>
+</li>
+<li>
+<p>有时静脉注射类固醇（也称为糖皮质激素或皮质类固醇）</p>
+</li>
+<li>
+<p>如果呕吐持续需静脉补液</p>
+</li>
+<li>
+<p>物理疗法</p>
+</li>
+</ul>
+<p>对于患有前庭神经炎的患者，眩晕的治疗通常仅限于缓解其引发的症状，主要采用美克洛嗪或劳拉西泮等药物进行治疗。恶心和呕吐可以使用缓解恶心的药物（如丙氯拉嗪）缓解。这些药物应仅在短时间内使用，因为长时间使用可能会延长症状的持续时间，对老年人来说尤是如此。此外，可短暂使用类固醇。如果呕吐持续了很长一段时间，患者可能需要通过静脉（静脉内）给予液体和电解质。</p>
+<p>虽然一般来说眩晕消退相对较快（数天），但头晕的感觉可能持续长达数周至数月。在此期间，医生鼓励患者保持活动。一种称为前庭治疗的专门物理治疗形式可能有帮助。</p>
+<h4 id="h17-h209">前庭神经鞘瘤</h4>
+<h5 id="h17-h210">（听神经瘤；听神经瘤；第八神经肿瘤）</h5>
+<p>前庭神经鞘瘤（又称听神经瘤）是非癌性（良性）肿瘤，始发于包裹前庭神经的细胞（施万细胞）。</p>
+<p>前庭神经鞘瘤起于前庭耳蜗神经的前庭支（第 8
+脑神经），该分支有助于维持平衡。另一分支是前庭耳蜗神经的耳蜗（听）神经，将声音信号传送到大脑。随着肿瘤生长，逐渐压迫听神经，导致一只耳朵听力损失，这通常进展缓慢。</p>
+<h5 id="h17-h211">前庭神经鞘瘤的症状</h5>
+<p>前庭神经鞘瘤的早期症状包括</p>
+<ul>
+<li>
+<p>单耳缓慢的进行性听力损失</p>
+</li>
+<li>
+<p>耳内异响或铃声（耳鸣）</p>
+</li>
+<li>
+<p>头痛</p>
+</li>
+<li>
+<p>感觉耳内压力或胀满感</p>
+</li>
+<li>
+<p>耳痛</p>
+</li>
+<li>
+<p>快速旋转时不平衡或不稳定</p>
+</li>
+</ul>
+<p>有时听力损失会突然发生。听力损失的严重程度各不相同。</p>
+<p>如果肿瘤变大，并压迫脑部的其他部位，例如面神经（第 7 颅神经）或三叉神经（第 5 颅神经），可能导致面部无力（面部下垂）、疼痛和麻木。</p>
+<h5 id="h17-h212">前庭神经鞘瘤的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>听力评估</p>
+</li>
+<li>
+<p>磁共振成像 (MRI)</p>
+</li>
+</ul>
+<p>前庭神经鞘瘤诊断的第一步通常是进行听力图检查（听力测试）。如果仅单耳听力丧失，则进行 MRI，首选钆增强 MRI。</p>
+<p>听力测试包括鼓室导抗测试（测试声音穿过耳膜和中耳的效果）以及听觉脑干反应测试（测量由耳中的声音信号引起的脑干中的神经冲动）。</p>
+<p>任何 30 岁以下患有单侧神经鞘瘤的患者，以及患有双侧神经鞘瘤的患者，均应接受基因检测以排除神经纤维瘤病的可能性。</p>
+<h5 id="h17-h213">前庭神经鞘瘤的治疗</h5>
+<ul>
+<li>有时进行手术或放疗</li>
+</ul>
+<p>体积小且目前未在生长、未导致症状的肿瘤不需要治疗。良性生长或导致症状的肿瘤应手术切除或使用放疗控制。手术可以在显微镜下进行（显微手术），以避免损坏面神经，有时可挽救听力。放射疗法可以使用非常精确的技术进行（称为立体定向放射），以便只影响肿瘤。采用手术还是立体定向放射治疗取决于一系列因素，包括患者年龄、健康情况、听力损失程度和肿瘤大小。有时，患者需要康复治疗来帮助恢复，尤其当他们出现双耳听力损失或持续性头晕和平衡障碍时。</p>
+<h3 id="h17-h214">喉部疾病</h3>
+<h4 id="h17-h215">喉部疾病概述</h4>
+<p>声带（医生有时称其为声腔）位于音匣（喉部）。喉部疾病可能是由声带过度劳累或损伤或由病毒感染引起的。</p>
+<p>这里讨论的具体疾病包括</p>
+<ul>
+<li>
+<p>喉炎</p>
+</li>
+<li>
+<p>喉含气囊肿</p>
+</li>
+<li>
+<p>喉气管狭窄</p>
+</li>
+<li>
+<p>喉癌</p>
+</li>
+<li>
+<p>喉肌张力障碍（特征为声带痉挛）</p>
+</li>
+<li>
+<p>声带接触性溃疡</p>
+</li>
+<li>
+<p>声带麻痹</p>
+</li>
+<li>
+<p>声带息肉、结节、肉芽肿和乳头状瘤</p>
+</li>
+</ul>
+<p>偶有良性肿瘤累及喉部。</p>
+<p>医生要诊断喉和声带疾病需先做检查，检查包括喉和咽喉的窥镜检查或镜检。也可能需要其它检查，包括影像学检查、活检或内窥镜检查。</p>
+<p>对影响喉部和声带的疾病的治疗因诊断而异。声休也许是唯一需要的治疗方法。可能需要手术来治疗息肉、结节、肉芽肿和良性肿瘤，或诊断和治疗癌症。</p>
+<p>喉部解剖标志</p>
+<p>3D 模型</p>
+<h4 id="h17-h216">喉炎</h4>
+<p>小知识</p>
+<p>喉炎是喉腔的炎症性疾病。</p>
+<ul>
+<li>
+<p>通常是病毒引起炎症。病毒性疾病后继发的细菌感染较为罕见。</p>
+</li>
+<li>
+<p>急性喉炎持续时间为 1 至 3 周。长期（慢性）喉炎持续时间超过 3 周。</p>
+</li>
+<li>
+<p>典型症状是声嘶或失声。</p>
+</li>
+<li>
+<p>诊断依靠症状和声音改变。</p>
+</li>
+<li>
+<p>通常声休和防止刺激就足够了。</p>
+</li>
+</ul>
+<h5 id="h17-h217">喉炎的病因</h5>
+<p>短暂喉炎（急性，持续时间少于 3 周）的<strong>最常见原因</strong> 是</p>
+<ul>
+<li>上呼吸道病毒感染，如普通感冒</li>
+</ul>
+<p>喉炎也可以伴有支气管炎或上呼吸道的其它炎症和感染。用声过度、过敏、吸入某些药物或诸如香烟烟雾之类的刺激物会导致急性或持续性（慢性）喉炎。细菌感染性喉炎很少见。</p>
+<p>症状持续时间超过 3 周的慢性喉炎可由胃食管反流引起，或者，较少由迁延的支气管炎引起。经常呕吐的暴食症患者可能会产生喉炎。</p>
+<h5 id="h17-h218">喉炎的症状</h5>
+<p>喉炎症状是声音持续改变，例如在数小时或一天内发生的声嘶或声音降低或甚至失声。喉部有瘙痒或疼痛，患者不停清嗓子。</p>
+<p>症状因炎症严重程度而异。严重感染时，可能会发烧、全身不适（不舒服）、吞咽困难和喉咙痛。</p>
+<h5 id="h17-h219">喉炎的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>有时用镜子或观察管对喉进行检查</p>
+</li>
+<li>
+<p>有时评估癌症</p>
+</li>
+</ul>
+<p>喉炎的诊断通常基于典型症状和声音的变化。</p>
+<p>在慢性喉炎时，医生需要使用镜子或可弯曲的细内窥镜向下观察喉部，喉部会显示内膜有些发红，有时有些肿胀。</p>
+<p>因为喉癌也可引起声嘶，若患者症状持续几周，应评估有无喉癌。如果医生发现黏膜表面覆盖着一层薄薄的坏死组织，则可怀疑为白喉。</p>
+<h5 id="h17-h220">喉炎的治疗</h5>
+<ul>
+<li>
+<p>减少发声，镇咳药，多摄入液体和雾化</p>
+</li>
+<li>
+<p>病因治疗</p>
+</li>
+</ul>
+<p>病毒性喉炎的治疗取决于症状。可采用禁声休息、多饮水、蒸气吸入有助于减轻症状，促进愈合。然而，低声说话可能对喉的激惹更严重。停止吸烟和治疗支气管炎（如果存在）可以缓解喉炎。</p>
+<p>抗生素治疗仅用于有细菌感染的患者。</p>
+<p>如有特殊原因（如胃食管反流或药物性喉炎），特殊的治疗措施可能有所帮助。</p>
+<h4 id="h17-h221">喉含气囊肿</h4>
+<p>喉含气囊肿是音匣（喉部）一部分的黏膜向外突出而形成的囊肿。</p>
+<p>喉含气囊肿是音匣（喉部）一部分向内突出的囊状结构。喉含气囊肿可向内突起，发生声嘶，阻塞呼吸道；或向外突起在颈部形成包块。喉含气囊肿内含空气，当患者闭口捏鼻用力向外呼气时，囊肿扩大。这种囊肿常见于吹管弦乐器的演奏家。囊肿可继发感染或充满黏液样液体，通常通过手术引流或摘除。</p>
+<p>症状包括声音嘶哑、咳嗽以及喉咙有异物感。</p>
+<p>喉内窥镜检查（喉镜检查）可用于诊断喉囊肿。计算机断层扫描(CT)检查可见囊肿光滑，呈鸡蛋形。</p>
+<h4 id="h17-h222">喉气管狭窄</h4>
+<p>喉气管狭窄指的是影响喉部（音匣）和气管（呼吸道）的气道变窄现象。这种病症可能先天存在，但也可能由特定疾病引发，或因医疗操作导致，甚至可能毫无明确诱因。</p>
+<p>喉气管狭窄指上呼吸道部分区域的狭窄。其可能由系统性疾病引起，例如肉芽肿性多血管炎、复发性多软骨炎或淀粉样变性。它也可能由医生或医疗操作（例如长期插管）无意中造成，或在气道直接受损后发生。某些人群（主要是白人女性）可能在没有明确病因的情况下出现喉气管狭窄。</p>
+<h5 id="h17-h223">喉气管狭窄的症状</h5>
+<p>喉气管狭窄的症状取决于狭窄程度，包括呼吸困难（呼吸急促）、通过狭窄气道呼吸时发出的尖锐声音（喘鸣）以及咳嗽。</p>
+<p>声音可能听起来微弱、沙哑或存在其他异常。吞咽疼痛可能影响口腔、咽喉或食道。气道轻度狭窄者可能完全没有任何症状。</p>
+<h5 id="h17-h224">喉气管狭窄的诊断</h5>
+<ul>
+<li>
+<p>医生的评估（特别是对喉部和气管的评估）</p>
+</li>
+<li>
+<p>有时做血液检查</p>
+</li>
+<li>
+<p>有时进行肺功能检查</p>
+</li>
+<li>
+<p>有时进行 CT 影像学检查</p>
+</li>
+</ul>
+<p>医生评估患者的痛苦程度，包括喘鸣声的严重程度，这可反映气道狭窄的程度。出现严重痛苦症状的患者可能需要紧急治疗，包括一种称为气管切开术的操作，该操作通过在气管上开一个孔来帮助患者更轻松地呼吸。</p>
+<p><strong>实验室检查</strong> 旨在确定喉气管狭窄是否由全身性疾病引起，尤其是自身免疫性疾病。</p>
+<p><strong>肺功能检查</strong> 有助于评估狭窄程度并监测其进展情况。喉气管狭窄常被漏诊或误诊为哮喘，但存在少数关键例外情况：</p>
+<ul>
+<li>
+<p>症状通常会随着时间推移而加重。</p>
+</li>
+<li>
+<p>症状对支气管扩张剂无反应，而支气管扩张剂是用于治疗哮喘的药物。</p>
+</li>
+<li>
+<p>然而，用于控制哮喘的类固醇药物（有时也称为皮质类固醇或糖皮质激素）可能带来一定缓解，同时也会使诊断复杂化。</p>
+</li>
+</ul>
+<p><strong>内镜检查</strong>
+是诊断和监测喉气管狭窄的最佳方法。该操作可在门诊使用柔性支气管镜完成，也可在手术室通过直接喉镜检查和支气管镜检查实施。这种方法还允许进行组织活检，这有助于医生识别任何全身性病因。</p>
+<p><strong>CT 成像</strong> 对于评估狭窄程度以及确定受累组织和结构具有重要价值。通常在任何外科重建手术前进行。</p>
+<h5 id="h17-h225">喉气管狭窄的治疗</h5>
+<ul>
+<li>
+<p>医学管理</p>
+</li>
+<li>
+<p>门诊手术（内镜监测）</p>
+</li>
+<li>
+<p>内镜干预</p>
+</li>
+<li>
+<p>开放气道手术</p>
+</li>
+</ul>
+<p>当狭窄由全身性疾病引起时，医生<strong>对基础疾病的治疗也可能改善狭窄情况</strong>
+。在其他情况下，医生会开具药物以减轻炎症或瘢痕形成。根据病因不同，治疗方案可能包括反流药物、吸入或口服类固醇、抗生素以及雾化生理盐水治疗。手术过程中可使用其他药物以改善临床疗效。</p>
+<p><strong>门诊手术</strong> 依赖于一种称为内镜检查的操作，该技术通过柔性光纤内窥镜对喉气管狭窄患者的病变进行可视化观察与监测。<strong>内镜干预</strong>
+措施可能包括使用硬性扩张器和球囊扩张器扩张狭窄气道，采用激光及冷冻疗法（通过精准低温作用去除病变组织），有时还会进行组织移植以重建受损部位。在手术过程中可注射药物以降低再狭窄发生率。这些治疗通常在全身麻醉下进行。</p>
+<p><strong>手术</strong> （包括狭窄部位的重建）常被用于治疗气道狭窄。在某些情况下，可能需要进行<strong>气管切开术</strong>
+，以绕过狭窄部位并促进呼吸。气管切开术是临时性（在患者接受其他治疗期间保留，之后移除）还是永久性，取决于气道狭窄的程度及其他因素。</p>
+<h4 id="h17-h226">喉肌张力障碍</h4>
+<h5 id="h17-h227">（声带痉挛；痉挛性构音障碍）</h5>
+<p>喉肌张力障碍（原称痉挛性构音障碍）是指控制声带的音匣（喉部）肌肉不自主收紧，导致声音异常。</p>
+<p>在喉肌张力障碍中，人们可能无法说话或声音听起来紧张、颤抖、嘶哑、低声、急促而不连贯、带喉音、断续、或含混不清，难以理解。医生尚不清楚喉肌张力障碍的病因，该病平均发病年龄为
+51
+岁，且女性患者更为常见。医生认为这可能是肌张力障碍（一种涉及身体各种肌肉不自主收缩的运动障碍类型）的一种形式。家族中存在此类运动障碍病史、近期感染病毒性疾病以及过度使用嗓音，均被视为风险因素。</p>
+<p>喉肌张力障碍分为 3 种类型：</p>
+<ul>
+<li>
+<p>内收型喉肌张力障碍</p>
+</li>
+<li>
+<p>外展型喉肌张力障碍</p>
+</li>
+<li>
+<p>混合型喉肌张力障碍</p>
+</li>
+</ul>
+<p>在<strong>内收型喉肌张力障碍</strong> 中，喉部肌肉痉挛且声带并拢，通常是在单词开头形成元音时发出挤压或拉紧的声音。在大多数人中，喉肌内注射肉毒杆菌毒素可提供长达 3
+个月的改善。由于注射的作用是暂时的，因此必须重复注射以维持改善。在某些情况下，手术也是一种治疗选择。</p>
+<p>在<strong>外展型喉肌张力障碍</strong>
+中，痉挛会导致声带张开太大，使声音听起来微弱而气声。在特定喉肌中注射肉毒杆菌毒素可提供暂时的改善。在某些情况下，手术也是一种治疗选择。</p>
+<p>在<strong>混合型喉肌张力障碍</strong> 中，患者可能在不同时间出现不同程度的内收型和外展型喉肌张力障碍的症状。</p>
+<h4 id="h17-h228">声带接触性溃疡</h4>
+<p>接触性溃疡是声带附着处软骨表面的黏膜溃烂。</p>
+<p>接触性溃疡常因滥用声音、大声讲话所致，尤其是刚学会说话者。常见于歌唱者、教师、牧师、售货员、律师等职业要求大量说话者。声带接触性溃疡可发展为肉芽肿（由炎症引起的免疫细胞聚集）。</p>
+<p>胃酸反流（胃食管反流[GERD]）亦可致或加重声带接触性溃疡。</p>
+<p>过大的气管插管（如在全身麻醉时通过嘴或鼻子将塑料呼吸管插入气管）可能会导致声带接触性溃疡。</p>
+<p>您知道吗……</p>
+<ul>
+<li>胃酸的胃食管反流可导致声带上形成溃疡。</li>
+</ul>
+<p>症状包括在讲话或吞咽时的轻度疼痛，并有不同程度的嘶哑。</p>
+<h5 id="h17-h229">声带接触性溃疡的诊断</h5>
+<ul>
+<li>
+<p>用观察管检查</p>
+</li>
+<li>
+<p>偶尔进行活组织检查</p>
+</li>
+</ul>
+<p>医生通过一项名为喉镜检查的诊断程序，使用细长的柔性观察管（喉镜）观察声带，从而诊断出声带接触性溃疡。</p>
+<p>偶尔，会切除小块组织样本并在显微镜下检查（活检），以确保溃疡不是癌性（恶性）和不是由肺结核引起。</p>
+<h5 id="h17-h230">声带接触性溃疡的治疗</h5>
+<ul>
+<li>
+<p>减少发声</p>
+</li>
+<li>
+<p>声音疗法</p>
+</li>
+<li>
+<p>对于胃食管反流，服用抗酸药，不要在临睡前进食，并抬高床头</p>
+</li>
+<li>
+<p>有时用抗生素</p>
+</li>
+</ul>
+<p>声带接触性溃疡的治疗需要尽量少说话，使发声器官休息至少6周，以利溃疡愈合。耳语可能导致进一步的伤害，也必须避免。</p>
+<p>对于胃食管反流引起的声带接触性溃疡患者，治疗反流有助于溃疡愈合。采取的措施通常包括服用抗酸药，晚上睡觉前2小时内不要进食，并在睡觉时抬高床头。</p>
+<p>抗生素可以在溃疡愈合过程中防止细菌感染。肉毒杆菌毒素注射也可能有效。</p>
+<p>为了避免复发，出现接触性溃疡的患者需要接受声音治疗，以了解如何正确使用声音。语言治疗师可以提供此类指导。</p>
+<h4 id="h17-h231">声带麻痹</h4>
+<p>声带麻痹是控制声带运动的肌肉麻痹性疾病。</p>
+<ul>
+<li>
+<p>声带麻痹可由肿瘤、外伤或神经损伤引起。</p>
+</li>
+<li>
+<p>典型症状包括发声改变和呼吸困难。</p>
+</li>
+<li>
+<p>诊断基于音匣（喉部）、气管或食管的检查。</p>
+</li>
+<li>
+<p>几种方法可以防止呼吸道关闭。</p>
+</li>
+</ul>
+<p>声带麻痹可能是单侧或双侧的。女性多于男性。</p>
+<p><strong>单侧声带麻痹</strong>
+可因脑部疾病，如脑肿瘤、中风、脱髓鞘疾病（如多发性硬化），或通向声匣（喉）的神经受损引起。神经损伤可能由非癌性（良性）和癌性（恶性）肿瘤；颈部受伤；涉及颈部或胸部的许多类型的手术，例如甲状腺切除手术、脊柱手术或心脏手术；神经的病毒感染；莱姆病;
+神经毒素（毒害或破坏神经组织的物质），例如铅、汞和砷；或白喉中产生的毒素引起。对于一些患者而言，病因未知。</p>
+<p><strong>两侧声带麻痹</strong>
+是一种危及生命的疾病，因为声带无法充分打开以使空气正常通过。这种麻痹可能是由通过颈前部的脊柱手术、甲状腺切除手术、呼吸管插入气管（气管插管）或影响神经和肌肉的疾病（例如重症肌无力）引起的。</p>
+<p>声带麻痹</p>
+<p>声带麻痹可能会影响一个（单侧）或两个声带（双侧 - 未显示）。</p>
+<h5 id="h17-h232">声带麻痹的症状</h5>
+<p>声带麻痹可影响说话、呼吸和吞咽。</p>
+<p>如果仅有<strong>一侧声带</strong> 麻痹，则声音嘶哑和带呼吸声。通常，呼吸道不会堵塞，因为另一侧的正常声带会充分打开。</p>
+<p><strong>双侧声带麻痹</strong>
+时声音强度下降但其他方面正常。然而声门裂狭窄，呼吸道不足，以至于轻度的活动即发生呼吸急促、呼吸困难、及呼吸时产生刺耳的高音调喉鸣。麻痹可致食物误吸入气管和肺部。</p>
+<h5 id="h17-h233">声带麻痹的诊断</h5>
+<ul>
+<li>
+<p>喉镜检查</p>
+</li>
+<li>
+<p>影像学检查</p>
+</li>
+</ul>
+<p>医生会对患者进行评估，找出声带麻痹的原因。他们询问所有可能的病因，包括长期接触重金属（砷、铅和汞）、使用苯妥英和长春新碱等药物、系统性风湿性疾病史（如类风湿性关节炎或系统性红斑狼疮）、莱姆病、结节病、糖尿病以及酒精使用障碍。</p>
+<p>除了询问患者病史的问题外，医生还会根据喉镜检查进行诊断。喉镜检查是通过一根细长的柔性观察管（喉镜）对喉部进行检查。</p>
+<p>也可能包括以下其他检查：</p>
+<ul>
+<li>
+<p>头部、颈部和胸部的磁共振成象(MRI)或计算机断层扫描(CT）</p>
+</li>
+<li>
+<p>甲状腺扫描</p>
+</li>
+<li>
+<p>食道的X线（钡餐）</p>
+</li>
+</ul>
+<h5 id="h17-h234">声带麻痹的治疗</h5>
+<ul>
+<li>手术</li>
+</ul>
+<p>如果只有<strong>一侧声带麻痹</strong>
+，可行手术把麻痹的声带移到对于更正常发声的最佳位置。手术可能涉及将可调整垫片插入麻痹声带附近，或将物质注入麻痹声带，以让声带彼此更靠近、改善声音并防止误吸。</p>
+<p>在<strong>两侧声带均麻痹</strong>
+时，保持呼吸道充分开放非常困难。可能需要气管切开术（通过切开颈部正面在气管中造口的手术）。气管造口可能是永久性的，也可能仅在患者因气道阻塞导致上呼吸道感染时使用。有时，神经再支配手术（修复声带神经）有助于说话、呼吸和吞咽。</p>
+<p>在称为杓状软骨切除术的另一种手术中，声带会永久分离，从而可以加宽呼吸道。但此手术可能会损坏声音质量。</p>
+<p>激光行一侧或双侧声带部分切除术比杓状软骨切除术更好，并且可以增宽气道。如果手术得当，激光切除可以保留满意的发声质量，并且不需要进行气管切开术。</p>
+<h4 id="h17-h235">声带息肉，结节，肉芽肿，乳头状瘤</h4>
+<p>声带结节，息肉，肉芽肿和乳头状瘤是非癌性（良性）生长，会引起声音嘶哑和气声。</p>
+<p><strong>声带息肉</strong>
+通常是急性损伤（如在足球赛中大声喊叫）的结果，通常出现在声门的一侧。息肉可能会有若干其他原因，包括胃食管反流、甲状腺功能减退或长期吸入刺激物（例如工业烟尘或香烟烟雾）。由于这些原因引起的息肉往往会累及双侧声带。息肉往往比结节更大和突出。息肉在成年人中常见。</p>
+<p><strong>声带小结</strong> 出现在声门两侧，主要由对声带造成的长期创伤（习惯性大声说话、唱歌、喊叫、或非自然的低频发声）引起。小结也可发生于儿童。</p>
+<p><strong>声带肉芽肿</strong>
+（炎症引起的免疫细胞聚集）通常是由于不受控制的胃食管反流(GERD)或气管插管（将塑料呼吸管通过口插入气道[气管]）过程中的损伤导致声带受损的结果。肉芽肿在成年人中常见。</p>
+<p><strong>声带乳头状瘤</strong>
+（另见复发性呼吸道乳头状瘤)是由某些人乳头瘤病毒(HPV)引起的非癌性疣状生长。该病毒可能在分娩时获得，尽管通常可以在任何时候发生，但增生最常发生在1至4岁之间。声音嘶哑或微弱的哭声是早期征象，但增生有时会阻塞气道并干扰呼吸。</p>
+<p>声带问题</p>
+<p>声带在放松时，通常会呈 V
+字型开口，以使空气自由通过气管。声带会在空气被吸入肺部（吸气）时打开，在吞咽或讲话时关闭。将一小镜置于病人口腔后侧，经过特殊培训的医生通常可以看到声带，并检查有无异常，如接触性溃疡、肉芽肿、息肉、小结、麻痹和癌症。所有这些问题均会影响声音。声带麻痹可能会影响一个（单侧）或两个声带（双侧
+- 未显示）。</p>
+<h5 id="h17-h236">声带赘生物的症状</h5>
+<p>声带小结、息肉和肉芽肿的症状包括慢性声音嘶哑和气息声，一般经数天到数周出现。</p>
+<h5 id="h17-h237">声带赘生物的诊断</h5>
+<ul>
+<li>
+<p>用镜子或观察管检查</p>
+</li>
+<li>
+<p>有时进行活检</p>
+</li>
+</ul>
+<p>医生通过使用镜子或细的柔性观察管（喉镜）检查声带，可诊断声带结节、息肉、肉芽肿和乳头状瘤。</p>
+<p>有时医生会取出一小块组织进行显微镜检查（活检），以诊断乳头状瘤并确保该增生不是癌性（恶性）的。</p>
+<h5 id="h17-h238">声带赘生物的治疗</h5>
+<ul>
+<li>
+<p>减少发声</p>
+</li>
+<li>
+<p>有时给予支持性治疗（发声疗法、反流治疗、疫苗接种）</p>
+</li>
+<li>
+<p>有时需要进行手术</p>
+</li>
+</ul>
+<p>声带结节和肉芽肿的治疗旨在避免任何刺激音匣（喉部）的因素，并让声带充分休息。如果由声带创伤引起，可能需要语言治疗师进行声音治疗，以教导患者如何讲话或唱歌，而不会损坏声带。语言治疗师可以使用基于计算机的培训计划来帮助患者避免声音过度响亮或紧张。对于职业上需使用声音的人，还会增加一些措施确保身体水分充足并调整饮食。</p>
+<p>通过使用此治疗方法，大部分结节和肉芽肿都会消失。可以手术切除无法消退的肉芽肿，但比较容易复发。</p>
+<p>大多数息肉必须通过手术切除，以恢复患者的正常声音。手术后，患者可能会接受言语康复治疗，以学会避免不良的发声习惯（尖叫、大喊大叫或讲话时间过长）。</p>
+<p>手术或激光治疗用于声带乳头状瘤。对于严重的病例，医生有时会给予抗病毒药物。女性接种 HPV
+疫苗可预防女性感染，降低分娩期间传播病毒的发病率，从而预防儿童发生声带乳头状瘤。</p>
+<h3 id="h17-h239">中耳疾病</h3>
+<h4 id="h17-h240">中耳概述</h4>
+<p>中耳由耳膜（鼓膜）以及含有一连串 3 块骨头（听骨）的充气空腔组成，听骨链连接耳膜和内耳（见
+内耳）。中耳放大声音，而内耳将声波的机械能转换为电信号，再通过听觉神经（前庭耳蜗或听神经）传入大脑。</p>
+<p>中耳和内耳疾病可产生许多相同的症状，中耳疾病可导致内耳疾病，反之亦然。</p>
+<p>中耳疾病的发生可能是因为</p>
+<ul>
+<li>
+<p>感染（如急性中耳炎、慢性化脓性中耳炎、鼓膜炎、或乳突炎)</p>
+</li>
+<li>
+<p>（连接中耳和鼻后部的）咽鼓管阻塞</p>
+</li>
+<li>
+<p>外伤（如鼓膜穿孔、气压伤、或耳内异物)</p>
+</li>
+</ul>
+<p>医生通常根据患者的症状和体检结果得出诊断。医生用耳镜（用于观察耳道和鼓膜的手持灯）检查耳道和鼓膜，通常还会进行听力测试。医生还检查鼻子和喉咙上部与中部，看有无感染、过敏和肿瘤。</p>
+<p>耳镜</p>
+<p>CAIA 图像/科学照片库</p>
+<p>耳部内视图</p>
+<h4 id="h17-h241">鼓膜穿孔</h4>
+<p>小知识</p>
+<p>耳膜穿孔是耳膜上出现一个洞。</p>
+<ul>
+<li>
+<p>鼓膜穿孔的原因是中耳感染和外伤。</p>
+</li>
+<li>
+<p>穿孔可导致耳痛，有时有出血、听力下降或耳鸣。</p>
+</li>
+<li>
+<p>医师可通过耳镜观察到穿孔。</p>
+</li>
+<li>
+<p>穿孔可以自愈，有时需要手术修补。</p>
+</li>
+</ul>
+<h5 id="h17-h242">病因</h5>
+<p>伸入耳道内的物体（如棉签）或意外进入耳道的物体（如低垂的小树枝或扔出的铅笔）会穿破（刺穿）鼓膜。刺入鼓膜的物体会造成听骨（连接鼓膜与内耳）链的脱位或骨折。破裂的听骨碎片或物体本身可能会刺入内耳。连接中耳和鼻后部的咽鼓管阻塞可能导致鼓膜穿孔，因为鼓膜两侧的气压差异很大（气压伤）。</p>
+<p>鼓膜外压力突然变化也可导致穿孔：</p>
+<ul>
+<li>
+<p>压力增加，例如由爆炸、扇巴掌或潜水所引起的压力增加</p>
+</li>
+<li>
+<p>压力下降，例如空中飞行时或耳道时受到强吸力作用时</p>
+</li>
+</ul>
+<p>当医生冲洗耳道或移除异物时候可能会发生穿孔。</p>
+<p>严重的头部外伤可能导致穿孔，特别是耳附近的颅底骨折时。</p>
+<p>中耳感染（中耳炎）是鼓膜穿孔最常见的与外伤无关的原因。</p>
+<p>正常鼓膜</p>
+<p>此图显示正常的鼓膜。</p>
+<p>CLINICA CLAROS/科学图片库</p>
+<p>鼓膜穿孔</p>
+<p>此图显示鼓膜上有一个大洞（穿孔）。</p>
+<p>供图：Piet van Hasselt, MD.</p>
+<h5 id="h17-h243">鼓膜穿孔的症状</h5>
+<p>由于感染液体（脓液）的积聚，中耳感染（中耳炎）严重到导致鼓膜穿孔通常是相当痛苦的。但是，当鼓膜穿孔时，脓液会从耳内流出，缓解耳内压力和疼痛。</p>
+<p>创伤导致鼓膜穿孔后可产生突然的剧烈疼痛，有时之后有耳道流血、听力损失（传导性听力损失或感音神经性听力损失）和耳内声响（耳鸣）。传导性听力损失发生时，声音无法到达内耳的感觉结构（例如，听骨破裂）。感音神经性听力损失发生时，声音可以传到内耳，但声音不能转化为神经冲动（例如，由于内耳损伤）或神经冲动不能传递到脑部。若听骨链中断或内耳受损，则听力损失更严重。</p>
+<p>内耳损伤也可导致眩晕（移动或旋转的错觉）。24～48 小时后可能会有脓液从耳朵流出，尤其是有水和其他异物进入中耳时更易发生。</p>
+<h5 id="h17-h244">鼓膜穿孔的诊断</h5>
+<ul>
+<li>医师的评估</li>
+</ul>
+<p>鼓膜穿孔可通过耳镜（手持灯）检查鼓膜做出诊断。如果可能的话，在治疗前后进行正式的听力测试。</p>
+<p>如果听力损失或眩晕严重或如果耳膜穿孔较大，则应由耳鼻喉科医生（耳鼻喉疾病专家）尽快对患者进行评估。</p>
+<h5 id="h17-h245">鼓膜穿孔的治疗</h5>
+<ul>
+<li>
+<p>必要时使用抗生素</p>
+</li>
+<li>
+<p>有时需要进行手术</p>
+</li>
+</ul>
+<p>应保持耳部干燥。嘱咐患者在沐浴或淋浴时，将一个经凡士林润滑的棉球放在耳内，以防止水进入耳内。应避免游泳。</p>
+<p>鼓膜穿孔一般不需要特殊处理，除非损伤是由脏物体引起或者污染物可能已通过穿孔深入。在这种情况下，医生会给予抗生素滴耳剂。如果耳朵被感染也可能使用抗生素。</p>
+<p>通常，鼓膜会愈合，无需进一步治疗。但若 2
+个月内没有愈合，则需要通过手术来修补鼓膜（鼓室成形术）。有严重外伤，特别是伴有明显的听力下降、眩晕或两者皆有时，需要立即手术。若不修补穿孔，患者可能会发生隐袭型中耳感染—慢性化脓性中耳炎。</p>
+<p>鼓膜穿孔后发生的持续性传导性听力损失提示听骨受到破坏或不能活动，可手术修复。若受伤后有感音神经性听力损失或眩晕持续数小时以上，提示有东西损伤或穿透内耳。</p>
+<h4 id="h17-h246">气压性中耳炎</h4>
+<h5 id="h17-h247">（气压损伤性中耳炎；航空性中耳炎）</h5>
+<p>气压伤是由于环境压力的快速变化引起的一种损伤，如在坐飞机或潜水时发生。气压伤会导致耳部疼痛或损伤鼓膜。</p>
+<p>鼓膜分隔外耳和中耳。当外耳道的气压与中耳腔气压迅速变化或不相等时，鼓膜就可能会受损伤。在正常情况下，咽鼓管（连接中耳和鼻后部的管道）能让外界空气进入中耳腔，以保持鼓膜内外的压力平衡。当环境压力突然变化，如飞机起降或潜入深水，这时空气必须通过咽鼓管进入中耳，以平衡中耳气压。（另见气压伤。)</p>
+<p>若损伤、肿瘤、感染、普通感冒、或过敏引起咽鼓管部分或完全阻塞，空气就不能进出中耳。形成的压差导致疼痛，并常有听力损失，还可能导致鼓膜瘀伤，或导致撕裂（破裂）和出血。若压力差很大，卵圆窗（中耳到内耳的入口）亦可破裂，导致内耳液体进入中耳。这类破裂称为外淋巴瘘。在深海潜水时若在下潜过程中发生听力损失或眩晕，尤其是在有眩晕的情况下，提示可能发生淋巴液漏入中耳。</p>
+<p>咽鼓管：保持气压平衡</p>
+<p>外界空气通过咽鼓管进入中耳，以维持耳膜两侧的气压平衡。如果咽鼓管阻塞，空气不能进入中耳，中耳压力降低。中耳压力低于外耳道压力时，耳膜内陷。压差可能引起疼痛、鼓膜血肿或破裂。</p>
+<h5 id="h17-h248">耳气压伤的治疗</h5>
+<ul>
+<li>一些技巧可以缓解压力</li>
+</ul>
+<p>当外界气压突然发生改变，产生耳胀满感或疼痛时，可使用一些技巧使中耳腔内压力保持平衡，缓解不适。外界气压下降（如飞机起飞）时，应张口呼吸、打哈欠、咀嚼口香糖或做吞咽动作。任何此类措施都可以打开咽鼓管，并让空气从中耳排出。如果外部压力增加，例如飞机降落或潜水员进入更深的水中时，应捏住鼻子、保持嘴巴紧闭，并尝试轻轻从鼻子出气。这一动作会迫使空气从堵塞的咽鼓管通过。</p>
+<p>偶尔，如果患者出现听力损失和剧烈疼痛，鼓膜切开术可能会有所帮助。在该手术中，通过鼓膜形成开口，以让流体从中耳排出（见图）</p>
+<p>如果患者有外淋巴瘘，可能需要手术关闭瘘口并防止淋巴液泄漏。</p>
+<h5 id="h17-h249">耳气压伤的预防</h5>
+<p>有鼻部和喉部感染或过敏反应的患者在乘坐飞机或潜水时常有耳部不适感。应当避免此类活动，直至感染或过敏反应已被控制。但是，若必须从事这些活动，可在起降前 30
+至 60 分钟使用减充血剂（如去氧肾上腺素或羟甲唑啉滴鼻剂或鼻喷剂）减轻充血，帮助咽鼓管开放，以平衡鼓膜内外压力。</p>
+<h4 id="h17-h250">耳硬化症</h4>
+<p>耳硬化会导致异常骨骼在耳骨中形成并积聚。异常骨骼会干扰声音从中耳传递到内耳。</p>
+<p>在耳硬化中，最常受影响的区域是镫骨（连接鼓膜和内耳的三块骨之一）。因此，镫骨无法轻易移动，导致进行性听力损失。</p>
+<p>耳硬化往往在家族中发病，半数病例是遗传性的。如果父母一方患耳硬化，则孩子患耳硬化的概率为 25%，如果父母双方都患耳硬化，则孩子患耳硬化的概率为 50%。</p>
+<h5 id="h17-h251">耳硬化的症状</h5>
+<p>只有约 10% 的耳硬化患者会出现听力损失。听力损失通常在青春期后期或成年早期变得明显。罕见情况下，7 岁或 8 岁时会出现听力损失。</p>
+<p>通常，耳硬化发生于一侧耳朵，但一半以上的人会出现双耳症状。听力损失是最常见的症状。损失可能是渐进的。在许多患者中，耳硬化的首发症状是听到低音调的声音或低语。一些耳硬化患者也会出现耳鸣（耳内有铃声或嗡嗡声），极少数患者会头晕。</p>
+<h5 id="h17-h252">耳硬化的诊断</h5>
+<p>耳硬化通常由听力障碍专科医生诊断。听力学测试（如鼓室声导抗测试）可以帮助医生确定患者听力损失的病因，并确定可能还需要进行哪些其他测试。有时需要行计算机断层扫描
+(CT) 检查。</p>
+<h5 id="h17-h253">耳硬化的治疗</h5>
+<p>助听器通常可改善听力，但有些患者可能更愿意手术。可以进行镫骨切除术，切除部分或全部镫骨，代之以人造部分（假体）。然而，通过这种手术，可能发生听力损失和平衡问题恶化。</p>
+<h4 id="h17-h254">耳部异物</h4>
+<p>耳内异物可用无菌水或盐水冲洗，也可借助吸引器、镊子、或其它工具取出。如果异物不容易取出，可能需要转诊给耳鼻喉科医生。不得将异物推向耳道深处，因为这么做可能导致严重损伤。在取出昆虫等异物时，医师向耳内注入麻醉剂或矿物油，在杀灭昆虫的同时，便于异物取出。麻醉剂也可缓解疼痛。若患儿年龄过小或是患儿感到十分害怕，则操作过程中往往需要镇静剂或是全身麻醉剂。</p>
+<p>铅笔等尖锐的异物，有可能穿破（刺穿）鼓膜（见鼓膜穿孔）。穿孔需要耳科专科医生评估，但一般大多数可逐渐自行愈合，不会损伤听力。</p>
+<h4 id="h17-h255">鼓膜炎</h4>
+<h5 id="h17-h256">（大疱性鼓膜炎）</h5>
+<p>鼓膜炎是鼓膜的细菌或病毒感染。</p>
+<p>鼓膜炎是一种急性中耳炎，由多种病毒和细菌引起。细菌 <em>肺炎链球菌</em> 和 <em>支原体</em> 是常见原因。</p>
+<p>鼓膜会发炎、变小，并在表面上形成充满液体的水泡（囊泡）。中耳炎中也可能存在水疱，但鼓膜炎不会导致中耳出现脓液或液体。鼓膜炎的疼痛开始得突然，可持续
+24～48 小时。鼓膜炎患者可能会有一些听力损失和发热。</p>
+<p>医生通过耳镜（用于观察耳道和鼓膜的手持灯）观察鼓膜来诊断鼓膜炎。</p>
+<p>由于很难区别究竟是细菌还是病毒感染，会让大多数患者使用抗生素及止痛药（镇痛药）来治疗。止痛药可以通过口服或滴耳给药。医师可使用小尖刀片刺破水疱来缓解患者的疼痛。</p>
+<h4 id="h17-h257">（急性）中耳炎</h4>
+<p>小知识</p>
+<p>急性中耳炎是中耳因细菌或病毒感染所致的炎症性疾病。</p>
+<ul>
+<li>
+<p>急性中耳炎常发生于感冒或过敏的人群中。</p>
+</li>
+<li>
+<p>感染侧耳部有疼痛。</p>
+</li>
+<li>
+<p>医生通过鼓膜检查作出诊断。</p>
+</li>
+<li>
+<p>某些常规的儿童期接种疫苗可以降低患急性中耳炎的风险。</p>
+</li>
+<li>
+<p>有时用抗生素治疗感染。</p>
+</li>
+</ul>
+<p>急性中耳炎是细菌或病毒感染所导致的，常是普通感冒或过敏反应的并发症。尽管任何年龄都可发生急性中耳炎，但最常见于3个月到3岁之间。急性中耳炎常在此年龄段发生，因为中耳的结构（如咽鼓管）尚不成熟且功能不如成人。成人和大龄儿童的症状和治疗相似。</p>
+<p>增加中耳炎风险的情况（风险因素）包括</p>
+<ul>
+<li>
+<p>生活在成员吸烟的家庭中</p>
+</li>
+<li>
+<p>有许多亲属患有中耳炎</p>
+</li>
+<li>
+<p>生活在空气污染严重的地区</p>
+</li>
+<li>
+<p>奶瓶喂养，而不是母乳喂养</p>
+</li>
+<li>
+<p>住在日托中心</p>
+</li>
+</ul>
+<p>罕见情况下，细菌性中耳炎播散到临近结构，如耳后的乳突骨（乳突炎）或内耳。扩散到大脑是非常罕见的，但一些患者会发展成脑膜炎或在大脑里或周边有脓液的积聚（脓肿）。</p>
+<p>急性中耳炎</p>
+<p>3D 模型</p>
+<h5 id="h17-h258">急性中耳炎的症状</h5>
+<p>在急性中耳炎患者中，被感染耳疼痛（见耳痛），且鼓膜发红隆起。很多人有听力下降。婴儿可能只有烦躁不安和睡眠障碍表现。低龄儿童常会发热、恶心、呕吐和腹泻。隆起的鼓膜有时破裂，导致脓液从耳内流出，有时可缓解耳痛。</p>
+<p>正常鼓膜</p>
+<p>此图显示正常的鼓膜。</p>
+<p>CLINICA CLAROS/科学图片库</p>
+<p>急性中耳炎</p>
+<p>此图显示急性中耳炎的膨出和发红的鼓膜。</p>
+<p>© Springer Science+Business Media</p>
+<p>如果感染扩散，患者可能会有严重的头痛、意识模糊或脑功能受损。</p>
+<h5 id="h17-h259">急性中耳炎的诊断</h5>
+<ul>
+<li>医师的评估</li>
+</ul>
+<p>医生使用耳镜（手持灯）检查耳道和鼓膜。如果存在中耳炎，可能会在鼓膜后面的中耳看到脓液。</p>
+<h5 id="h17-h260">急性中耳炎的治疗</h5>
+<ul>
+<li>
+<p>止痛药</p>
+</li>
+<li>
+<p>必要时使用抗生素</p>
+</li>
+</ul>
+<p>多数急性中耳炎患者不需治疗可自行好转。但由于很难预计谁不会好转，美国的一些医生会对所有的病人使用抗生素，如阿莫西林。其他医生可能仅在以下情况给予抗生素：</p>
+<ul>
+<li>
+<p>儿童年龄较小（例如，小于 6 月龄）。</p>
+</li>
+<li>
+<p>症状严重。</p>
+</li>
+<li>
+<p>72 小时后症状没有减轻。</p>
+</li>
+<li>
+<p>中耳炎经常复发。</p>
+</li>
+</ul>
+<p>一些专家说，仅单耳患有急性中耳炎且不严重的 6 至 23
+月龄的儿童或大龄儿童可使用或不使用抗生素进行治疗。如果一开始没有用抗生素，会在儿童病情恶化或自症状开始后 48 至 72 小时后仍未好转时给予抗生素。</p>
+<p>缓解疼痛非常重要。对乙酰氨基酚或非甾体抗炎药（NSAIDs，如布洛芬）可缓解疼痛。可给予成人含羟甲唑啉等药物的减充血剂鼻喷雾，或口服减充血剂（如伪麻黄碱）。抗组胺药对过敏患者有帮助，但对感冒患者没有帮助。减充血剂和抗组胺药对儿童没有帮助，且可导致麻烦和可能危险的副作用，尤其在年龄小于2岁的儿童中。</p>
+<p>如果患者有重度或持续性疼痛和发热，且鼓膜膨出，可进行鼓膜切开术。在该手术中，通过鼓膜形成开口，以让液体从中耳排出。鼓膜切口不会影响听力，可自行愈合。中耳炎反复发作的患者可能需在他们的鼓膜中放引流管（鼓膜置管）（见图）。</p>
+<p>鼓膜切开术：治疗复发性耳部感染</p>
+<p>在鼓膜切开术中，医生在鼓膜上切一小口，以将液体从中耳排出。然后在鼓膜中通过切口放置一个微小的中空塑料管或金属管（鼓膜造孔插管或通气管）。这些管用于平衡环境与中耳内的压力。在一些患有复发性耳部感染（急性中耳炎）或中耳内反复或持续积聚液体（慢性浆液性中耳炎）的儿童中，医生推荐使用通气管。通气管的放置是一种常规手术操作，可在医院或医生诊所完成。通常需要全身麻醉或镇静。操作完成后，儿童通常在数小时内即可回家。有时在操作完成后给予约一周的抗生素滴耳剂。通气管通常在约
+6 至 12
+个月后自行移出，但有些类型的管会置留较长时间。不自行移出的管由医生取出，有时要在全身麻醉或镇静下进行。如果切口未自行闭合，可能需要手术闭合。已放置通气管的儿童可以洗头和游泳，但一些医生建议儿童不要在未用耳塞的情况下将头部浸入深水中。如果有分泌物流出，则提示感染，应通知医生。</p>
+<h5 id="h17-h261">急性中耳炎的预防</h5>
+<p>通过针对肺炎球菌（肺炎球菌结合疫苗）、B 型流 <em>感嗜血杆菌</em> (HiB)
+和流感（流感疫苗）进行常规儿童疫苗接种，可降低急性中耳炎的风险。婴儿不应该含着奶瓶睡觉，因为奶瓶容易使液体通过咽鼓管进入中耳。二手烟可能增加此风险，所以人们不应该吸烟，特别是在房子里或儿童周围。</p>
+<p>复发性急性中耳炎可通过插入引流管（鼓膜置管）来预防。</p>
+<h4 id="h17-h262">中耳炎（浆液性）</h4>
+<h5 id="h17-h263">（分泌性中耳炎；中耳炎伴积液）</h5>
+<p>小知识</p>
+<p>分泌性中耳炎是中耳腔内积液所造成的疾病。</p>
+<ul>
+<li>
+<p>分泌性中耳炎是因为急性中耳炎未完全消除或过敏导致咽鼓管阻塞时的一种疾病。</p>
+</li>
+<li>
+<p>患耳会有胀满感和暂时的听力下降。</p>
+</li>
+<li>
+<p>医师可通过耳部检查和鼓室压测定来诊断该病。</p>
+</li>
+<li>
+<p>医师可能需要在鼓膜上开口，以引流积液。</p>
+</li>
+</ul>
+<p>浆液性中耳炎是因为急性中耳炎未痊愈或咽鼓管（连接中耳和鼻后）阻塞引起的一种疾病。过敏和腺体增大是咽鼓管阻塞的常见原因。肿瘤是阻塞的罕见原因。浆液性中耳炎可在任何年龄发生，但通常发生于儿童急性中耳炎之后（见儿童分泌性中耳炎），可能持续数周至数月。</p>
+<p>通常咽鼓管在吞咽过程中每分钟开放3或4次，使中耳内的压力平衡。当咽鼓管阻塞时，随着氧气从中耳吸收入血，中耳腔内压力呈下降趋势。随着压力降低，液体可能会在中耳内堆积，这会减少鼓膜移动的能力。</p>
+<h5 id="h17-h264">浆液性中耳炎的症状</h5>
+<p>正常鼓膜</p>
+<p>此图显示正常的鼓膜。</p>
+<p>CLINICA CLAROS/科学图片库</p>
+<p>分泌性中耳炎</p>
+<p>分泌性中耳炎的某些病例包含鼓膜上的气泡和白色、粉状区域。</p>
+<p>喉科耳科研究所的TONY WRIGHT教授/科学图片库</p>
+<p>中耳积聚的液体经常含有一些细菌，但是活动性感染的症状（如红肿、疼痛、积脓）很少见。耳痛很少见。患者通常会感觉受影响的耳朵胀，并在吞食时听到爆音或噼啪声。通常也会出现听力损失。</p>
+<h5 id="h17-h265">浆液性中耳炎的诊断</h5>
+<ul>
+<li>医师的评估</li>
+</ul>
+<p>医生会检查耳朵，以进行诊断。医生使用耳镜（手持灯）和配套器械，利用空气来移动鼓膜。如果中耳有液体或鼓膜有孔，则鼓膜不能正常移动。</p>
+<p>鼓室测压法有助于判断中耳内是否有液体。医生会检查成人和青少年的鼻腔和咽喉上部是否存在肿瘤。</p>
+<h5 id="h17-h266">浆液性中耳炎的治疗</h5>
+<ul>
+<li>
+<p>观察等待</p>
+</li>
+<li>
+<p>增加耳内压力的技巧</p>
+</li>
+<li>
+<p>有时需要耳内引流管</p>
+</li>
+</ul>
+<p>多数分泌性中耳炎患者无需治疗可自行好转。减充血剂和抗生素没有帮助。</p>
+<p>对于过敏导致充血的患者，可给予口服抗组胺药物和/或皮质类固醇鼻喷雾。</p>
+<p>通过迫使空气通过咽鼓管中的堵塞物，可暂时增加中耳内的低压。可使用以下方法：</p>
+<ul>
+<li>
+<p>指导患者尽力呼气的同时保持嘴巴闭合并捏住鼻孔（称为 Valsalva 动作）。</p>
+</li>
+<li>
+<p>指导患者轻轻捏住鼻子并吞咽。这一动作可以将空气送入中耳，全天可重复多次。</p>
+</li>
+<li>
+<p>或者，医生可以使用一个特殊的注射器（中耳吹张器）把气吹到患者的一个鼻孔中，然后在患者吞咽时堵住另一个鼻孔。这一技术（称为中耳吹张法）可强迫气体进入咽鼓管和中耳。</p>
+</li>
+</ul>
+<p>如果症状变为慢性（持续超过 1 至 3
+个月），医生可能会进行鼓膜切开术。在该手术中，通过鼓膜形成开口，以让液体从中耳排出。亦可在鼓膜切口放置一小引流管（鼓膜置管—见图），让液体流出、空气进入中耳。儿童可能还需要切除腺样体（腺样体切除术）。因长期分泌性中耳炎导致长期听力损失的年幼儿童可能需要接受适当治疗，以确保他们的语言能力正常发育。</p>
+<p>鼓膜切开术：治疗分泌性中耳炎</p>
+<p>在鼓膜切开术中，医生在鼓膜上切一小口，以将液体从中耳排出。然后在鼓膜中通过切口放置一个微小的中空塑料管或金属管（鼓膜造孔插管或通气管）。这些管用于平衡环境与中耳内的压力。在一些患有复发性耳部感染或中耳内反复或持续积聚液体（慢性浆液性中耳炎）的儿童中，医生推荐使用通气管。通气管的放置是一种常规手术操作，可在医院或医生诊所完成。通常需要全身麻醉或镇静。操作完成后，儿童通常在数小时内即可回家。有时在操作完成后给予约一周的抗生素滴耳剂。通气管通常在约
+6 至 12
+个月后自行移出，但有些类型的管会置留较长时间。不自行移出的管由医生取出，有时要在全身麻醉或镇静下进行。如果切口未自行闭合，可能需要手术闭合。已放置通气管的儿童可以洗头和游泳，但一些医生建议儿童不要在未用耳塞的情况下将头部浸入深水中。如果有分泌物流出，则提示感染，应通知医生。</p>
+<p>有过敏症的人应尝试从其环境中清除已知的过敏原。医生可能会建议进行过敏原免疫治疗，尝试教导患者的免疫系统不要对过敏原做出反应。</p>
+<p>分泌性中耳炎患者应避免或延迟水肺潜水和飞机旅行，因为环境压力变化可导致耳部疼痛和损伤（气压伤）。如果不能避免飞机旅行，咀嚼食物或喝水（比如用瓶子）可能对患有该病的儿童有帮助。在较大儿童和成人中，通常可使用若干技巧使中耳内压力与外界平衡，缓解不适。外界气压下降（如飞机起飞）时，应张口呼吸、打哈欠、咀嚼口香糖或做吞咽动作。如果外部压力增加，例如飞机降落或潜水员进入更深的水中时，应捏住鼻子、保持嘴巴紧闭，并尝试轻轻从鼻子出气（称为
+Valsalva 动作）。这一动作会迫使空气从堵塞的咽鼓管通过。</p>
+<h4 id="h17-h267">中耳炎（慢性化脓性）</h4>
+<p>小知识</p>
+<p>慢性化脓性中耳炎是耳膜（鼓膜）长期、持续性穿孔并有渗液。</p>
+<ul>
+<li>
+<p>慢性化脓性中耳炎的病因包括急性中耳炎和咽鼓管阻塞。</p>
+</li>
+<li>
+<p>感冒后、耳部感染后或有水进入中耳会导致慢性中耳炎急性发作。</p>
+</li>
+<li>
+<p>患者通常出现听力受损和持续性耳部渗液。</p>
+</li>
+<li>
+<p>医师需要清理外耳道并给予滴耳液。</p>
+</li>
+<li>
+<p>严重的情况下可以使用抗生素和手术。</p>
+</li>
+</ul>
+<p>慢性化脓性中耳炎的病因通常有急性中耳炎、咽鼓管（连接中耳和鼻腔后部）阻塞、耳部外伤、化学烧伤或爆炸伤。</p>
+<p>慢性化脓性中耳炎可在鼻部或喉部感染（如普通感冒）后、或是洗澡或游泳时水经鼓膜上的孔洞（穿孔）进入中耳后，急性发作。通常，急性发作会导致脓液从耳中排出，无痛，但脓液有时有强烈臭味。持续性炎症导致凸起的赘生物形成（称为息肉），并从中耳通过鼓膜穿孔处进入外耳道。持续感染会破坏部分听骨（中耳中的小骨，负责连接鼓膜和内耳，并将声音从外耳传导入内耳），从而造成传导性听力损失
+（因声音传导到内耳的感音器官受阻而引起的听力损失）。通常，慢性化脓性中耳炎不会引起疼痛。</p>
+<p>正常鼓膜</p>
+<p>此图显示正常的鼓膜。</p>
+<p>CLINICA CLAROS/科学图片库</p>
+<p>胆脂瘤</p>
+<p>此图片显示一个大的胆脂瘤（箭头），它引起耳膜（鼓膜）孔洞（穿孔）。</p>
+<p>TONY WRIGHT教授，喉科耳科研究所/科学图片库</p>
+<p>一些慢性化脓性中耳炎患者可在中耳形成胆脂瘤。胆脂瘤是指白色皮肤样物质的非癌性（良性）增生。胆脂瘤患者可能出现发热、眩晕和/或耳痛。胆脂瘤可破坏骨质，使产生其他严重并发症（比如内耳感染、面瘫和脑脓肿）的可能性大大增加。</p>
+<h5 id="h17-h268">慢性化脓性中耳炎的诊断</h5>
+<ul>
+<li>医师的评估</li>
+</ul>
+<p>当医生看见脓液或皮肤样物质堆积在鼓膜穿孔处或内陷袋，且这些物质经常流出时，可诊断为慢性化脓性中耳炎。为了识别引起感染的细菌，医生会从耳部取分泌物标本。</p>
+<p>如果医生怀疑患者有胆脂瘤，可能会行计算机断层扫描（CT）或磁共振成像（MRI）检查。在有持续性或复发性肉芽组织（在正愈合鼓膜表面上生长的新组织）的患者中，医生可能会进行活检来检查肿瘤。</p>
+<h5 id="h17-h269">慢性化脓性中耳炎的治疗</h5>
+<ul>
+<li>
+<p>抗生素滴耳液</p>
+</li>
+<li>
+<p>有时口服抗生素</p>
+</li>
+</ul>
+<p>当慢性化脓性中耳炎急性发作时，医生会开抗生素滴耳液。患者急性发作严重时也会口服抗生素。除处方滴耳剂外，出现穿孔时必须保持耳朵干燥。嘱咐患者在沐浴或淋浴时，将一个经凡士林润滑的棉球放在耳内，以防止水进入耳内。应避免游泳。</p>
+<p>通常，可通过鼓室成形术修复鼓膜穿孔。如果听骨有损伤，可以同时修复。</p>
+<p>胆脂瘤必须手术切除，中耳结构必须重建。否则可能发生严重并发症，如息肉、听骨和其他骨骼损伤以及感染播散。因为胆脂瘤可能会复发，所以在重建开始前进行第二次手术以检查其是否复发</p>
+<h4 id="h17-h270">乳突炎</h4>
+<p>乳突炎是乳突的细菌感染，乳突是耳后突出的骨头。</p>
+<p>当未经治疗或治疗不充分的急性中耳炎从中耳扩散到周围骨——乳突（颞骨的一部分——包含部分耳道、中耳和内耳的颅骨）时，通常会发生乳突炎。大多数乳突感染是肺炎球菌导致的。肺炎球菌结合疫苗显著减少了肺炎球菌的感染，因而乳突炎并不常见。若治疗不完全，乳突炎可引起耳聋、血中毒（败血症）、脑膜覆盖组织感染（脑膜炎）、脑脓肿、或死亡。</p>
+<h5 id="h17-h271">乳突炎的症状</h5>
+<p>常在急性中耳炎发病后几天或几周内发生乳突炎症状，这是因为扩散的感染破坏了乳突的内部。可在乳突骨质内形成脓肿。覆盖乳突的皮肤可能会变红、肿胀和触痛，而外耳会被挤向两侧和下方。其他症状有发烧、耳内和耳边疼痛，而耳朵也会排出很多乳脂样分泌物。疼痛往往会持续和搏动。听力损失可能逐渐恶化。</p>
+<h5 id="h17-h272">乳突炎的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>计算机断层扫描</p>
+</li>
+</ul>
+<p>医生通常根据患者症状进行诊断。医生常进行计算机断层扫描 (CT)
+来明确诊断。为了识别引起感染的细菌，医生从耳部分泌物取出样品，以便分泌物中的细菌可以在实验室中生长（细菌培养）。如果患者没有分泌物，医生会使用针头或在耳膜上切开一个切口，从中耳抽取液体样本。</p>
+<h5 id="h17-h273">乳突炎的治疗</h5>
+<ul>
+<li>
+<p>静脉注射或口服抗生素</p>
+</li>
+<li>
+<p>有时进行手术</p>
+</li>
+</ul>
+<p>大部分乳突炎患者会立即经静脉给予抗生素（如头孢曲松或万古霉素）。对于病情不严重的患者可给予氟喹诺酮类抗生素（比如环丙沙星）口服。在初始治疗后，医生使用实验室培养结果来确定应使用的最佳抗生素。症状好转后可改为口服抗生素，继续使用至少两周。</p>
+<p>如果骨内已形成脓肿，或如果感染和炎症变为慢性，则需要手术切除骨骼被感染的部分（乳突切除术），并进行矫正手术。如果脓肿没有排出，则放置鼓膜造口管，以便感染液体从中耳排出。然后，患者用氟喹诺酮类抗生素滴耳剂治疗
+2 至 3 周。还会嘱咐患者在沐浴或淋浴时，将一个经凡士林润滑的棉球放在耳内，以防止水进入耳内。应避免游泳。</p>
+<h3 id="h17-h274">口腔和咽喉疾病</h3>
+<h4 id="h17-h275">腺样体疾病</h4>
+<p>腺样体肿大和发炎常见于儿童，会引起呼吸困难、睡眠障碍和耳部反复感染，有时还伴有听力损失。</p>
+<ul>
+<li>
+<p>儿童腺样体增大可能是因为感染。</p>
+</li>
+<li>
+<p>增大通常不会引起任何症状，但偶尔会导致呼吸困难或吞咽困难，有时会反复出现鼻窦或耳部感染（有时还伴有听力损失）或阻塞性睡眠呼吸暂停。</p>
+</li>
+<li>
+<p>诊断基于鼻咽镜检查。</p>
+</li>
+<li>
+<p>如果存在细菌感染，可以使用抗生素；有时，如果感染反复发生，则可切除腺样体。</p>
+</li>
+</ul>
+<p>腺样体是淋巴组织的集合，鼻通道在此处与咽喉部相连。它们通过捕获通过咽喉侵入的细菌和病毒并产生抗体来帮助保护人体免受感染。腺样体在 2 至 6
+岁的儿童中最大。</p>
+<p>腺样体定位</p>
+<p>腺样体是位于上颚后面的淋巴样组织，鼻通道在此与咽喉相连。通过口腔看不到腺样体。</p>
+<p>口、鼻和喉</p>
+<p>3D 模型</p>
+<h5 id="h17-h276">腺样体疾病的病因</h5>
+<p>一些学龄前儿童及青少年在无任何原因下会出现相对的腺样体增大。但是，腺样体会因感染病毒或细菌引起咽喉感染（咽喉痛）而增大。持续接触细菌或病毒感染的儿童（如经常待在托儿所的儿童）会增加感染风险。此外，过敏（例如季节性过敏或全年过敏）、刺激物以及有时候胃食管反流也会导致腺样体增大。极罕见的情况下，癌症也会导致腺样体增大。</p>
+<p>增大后，腺样体可能会阻塞鼻子或将咽喉后部连接到耳朵的咽鼓管。通常，一旦问题原因解决，腺样体就会恢复正常大小。有时则一直维持增大状态，尤其是在频发感染或有慢性感染的儿童中。</p>
+<h5 id="h17-h277">腺样体疾病的症状</h5>
+<p>大部分增大的腺样体不会引起症状。但是，增大的腺样体可以使声音具有鼻塞音（儿童听起来像是在感冒）。腺样体增大的儿童，腭形和牙齿位置可能异常。儿童可能还会倾向于通过嘴呼吸，也可能患有慢性耳部感染伴听力损失、流鼻血、口臭和咳嗽。</p>
+<h5 id="h17-h278">腺样体疾病的诊断</h5>
+<ul>
+<li>鼻咽镜检查</li>
+</ul>
+<p>在有特征性症状，慢性耳部感染或反复出现的鼻窦感染时，医生会怀疑儿童和青少年有腺样体增大。通常，为查看鼻喉后部，医生会经鼻插入柔性显像管（称为鼻咽镜）。</p>
+<h5 id="h17-h279">腺样体疾病的治疗</h5>
+<ul>
+<li>
+<p>病因治疗</p>
+</li>
+<li>
+<p>有时进行腺样体切除术</p>
+</li>
+</ul>
+<p>如果医生认为腺样体增大的原因是过敏，则给予患者皮质类固醇鼻喷剂或其他药物治疗，如抗组胺药（口服）。如果原因是细菌感染，则给予抗生素治疗。</p>
+<p>如果儿童持续存在耳部感染，医生可能建议手术切除腺样体（称为腺样体切除术）。</p>
+<p>医生可能建议有以下情况的幼龄儿童进行腺样体切除术：</p>
+<ul>
+<li>
+<p>频发耳部感染及中耳内持续积液</p>
+</li>
+<li>
+<p>反复鼻出血或阻塞，导致声音改变或睡眠障碍</p>
+</li>
+<li>
+<p>鼻窦感染</p>
+</li>
+</ul>
+<p>腺样体切除后并不会减少感冒及咳嗽发生的频率和严重程度。</p>
+<p>尽管需要全身麻醉，但腺样体切除术通常可以在门诊进行。儿童通常在 2 至 3 天内从腺样体切除术中恢复。</p>
+<h4 id="h17-h280">会厌炎</h4>
+<h5 id="h17-h281">（声门上炎）</h5>
+<p>小知识</p>
+<p>会厌炎是指会厌部的细菌感染性疾病。</p>
+<ul>
+<li>
+<p>会厌炎可能阻塞呼吸道而致命。</p>
+</li>
+<li>
+<p>主要症状是严重的喉痛、流口水、喉鸣和呼吸困难。</p>
+</li>
+<li>
+<p>医生通常在手术室内，用一根细长的柔性观察管观察会厌，做出诊断。</p>
+</li>
+<li>
+<p>B 型 <em>流感嗜血杆菌</em> 疫苗可以预防由这些细菌感染引起的会厌炎。</p>
+</li>
+<li>
+<p>抗生素可以清除感染，气管内插管可以防止封喉。</p>
+</li>
+</ul>
+<p>会厌是位于喉入口处，当吞咽时它会遮盖声门。</p>
+<p>耳、鼻、咽喉</p>
+<h5 id="h17-h282">会厌炎的病因</h5>
+<p>有时会厌感染细菌。</p>
+<p>由 B 型流感嗜血杆菌引起的会厌炎在儿童中最常见，但常规接种 <em>嗜血杆菌</em>
+疫苗几乎在儿童中消灭了此感染。现在更多的会厌炎发生在成年人中。然而，儿童可能通过感染其他细菌患上会厌炎，而成年人和没有注射疫苗的儿童仍可能感染 B型
+<em>流感嗜血杆菌</em> 。</p>
+<p>会厌的炎性肿胀会堵塞呼吸道，导致呼吸困难甚至死亡。由于儿童呼吸道较小，所以比成人更加危险，但会厌炎对成人也是致命的。</p>
+<p>患有会厌炎的儿童通常在血流中存在细菌（菌血症），有时细菌会传播到肺部、关节、覆盖脑部的组织（脑膜）、心脏周围的包膜或皮下组织。</p>
+<h5 id="h17-h283">会厌炎的症状</h5>
+<p>在会厌炎<strong>儿童</strong> 中，症状会突然出现，而且在症状开始几小时内就可能出现致命的喉头狭窄。症状包括</p>
+<ul>
+<li>
+<p>严重咽喉疼痛</p>
+</li>
+<li>
+<p>吞咽困难</p>
+</li>
+<li>
+<p>吞咽疼痛</p>
+</li>
+<li>
+<p>发热</p>
+</li>
+<li>
+<p>流涎</p>
+</li>
+<li>
+<p>发音含糊</p>
+</li>
+</ul>
+<p>因感染位于会厌，咽喉后部常无感染表现。当肿胀的会厌阻碍呼吸道，儿童患者开始表现吸气（喘鸣）时发出锐音或喘息声，然后逐渐加重为呼吸困难。这些情况发展迅速。</p>
+<p>在会厌炎<strong>成年人</strong> 中，症状与儿童相似，包括咽喉肿痛、发烧、吞咽困难和流口水，但症状通常需要 24
+小时以上才会形成。由于成年人呼吸道较大，所以呼吸道堵塞不太常见，也不会突然发生。但是，气道仍可能被阻塞，如果诊断和治疗延迟，成人可能死亡。</p>
+<p>通常，<strong>儿童和成人</strong> 的咽喉没有明显的炎症。因此，在患者喉部非常疼痛、但喉部外观正常时，医生可能会怀疑是会厌炎。</p>
+<h5 id="h17-h284">会厌炎的诊断</h5>
+<ul>
+<li>
+<p>直接检查（通常在手术室）</p>
+</li>
+<li>
+<p>有时行 X 光检查</p>
+</li>
+</ul>
+<p>如果患者有重度咽喉痛和喘鸣或其他会厌炎症状，且咽喉外观正常，那么医生会怀疑会厌炎。如果医生怀疑会厌炎，患者需住院治疗。</p>
+<p>医生通过观察会厌，使用一根细长的柔性观察管（喉镜）来诊断会厌炎，通常在手术室进行。</p>
+<p>当症状轻微且会厌炎的可能性较小时，可进行 X 线检查。</p>
+<p>可对会厌周围的血液或组织样本进行培养（送至实验室培养细菌），以识别引起感染的细菌。</p>
+<h5 id="h17-h285">会厌炎的预防与治疗</h5>
+<ul>
+<li>
+<p>呼吸管</p>
+</li>
+<li>
+<p>抗生素</p>
+</li>
+</ul>
+<p>B型 <em>流感嗜血杆菌</em> 导致的会厌炎可通过 B型流感嗜血杆菌 (Hib) 疫苗进行有效预防。</p>
+<p>在治疗会厌炎患者时，医生会确保患者的气道畅通。儿童会被送入手术室，并将塑料呼吸管通过口腔插入气管（经口气管插管）。导管会避免气道肿胀堵塞。医生也会在呼吸困难的成年人中放置呼吸管，尤其是呼吸道严重阻塞的成年人。但没有呼吸困难的成年人可能不需要呼吸管，可以在重症监护室中密切观察。呼吸管通常需要放置
+60 小时或更短时间。</p>
+<p>如果不能插入呼吸管，医生可能进行临时气管切开，在气管上创建一个洞使人能够呼吸。</p>
+<p>患有会厌炎的所有成年人和儿童会服用抗生素（例如头孢曲松）。可根据培养结果更换抗生素。</p>
+<p>气管切开</p>
+<p>隐藏详情</p>
+<p>气管切开是在气管（气道）中通过手术创造一个开口。将用于呼吸和清除肺内分泌物的管插入到开口中。</p>
+<p>MEDICAL RF.COM/科学图片库</p>
+<h4 id="h17-h286">咽后脓肿</h4>
+<p>咽后脓肿是喉后部的脓包。</p>
+<ul>
+<li>
+<p>咽后脓肿由细菌感染引起。</p>
+</li>
+<li>
+<p>症状包括在吞咽时出现困难和疼痛、发烧、颈部僵硬和呼吸杂音。</p>
+</li>
+<li>
+<p>诊断基于症状和X线或颈部计算机断层成像。</p>
+</li>
+<li>
+<p>及时得到医治的儿童也会非常健康。</p>
+</li>
+<li>
+<p>通过手术排出脓液，并服用抗生素以消除感染。</p>
+</li>
+</ul>
+<p>当咽喉后部的淋巴结感染、被破坏和化脓时形成咽后脓肿。由于这些淋巴结在4至5岁时开始消失，因此咽后脓肿主要发生在 1至8岁的儿童中，在成年人中很少见。</p>
+<p>咽后脓肿通常由细菌感染引起，并会从扁桃体、咽喉、鼻窦、腺样体或鼻扩散。很多感染由多种细菌引起。HIV
+感染和肺结核在成年人和儿童中正变为更为常见的病因。锋利物体（例如鱼骨）导致的喉咙后部损伤偶尔会引起咽后脓肿。</p>
+<p>口、鼻和喉</p>
+<p>3D 模型</p>
+<p>耳、鼻、咽喉</p>
+<h5 id="h17-h287">咽后脓肿的症状</h5>
+<p>咽后脓肿的主要症状是吞咽困难和疼痛、发烧和颈部淋巴结肿大。声音低沉，儿童可能会流口水。儿童在吸气时可能会发出声响或喘息声（喘鸣）。颈部可能会僵硬，儿童可能会将头保持在某个角度。</p>
+<p>脓肿会阻塞气道，导致呼吸困难。儿童身体可以前倾，头部和颈部向后倾斜，下颌向前移动，使呼吸更容易。成年人可能有严重的颈部疼痛，但并不总是有喘鸣。</p>
+<p>音频</p>
+<p>咽后脓肿的<strong>并发症</strong>
+包括气道阻塞、脓肿周围流血、脓肿破溃进入呼吸道（可堵塞呼吸道）和肺炎。喉头可能会发生痉挛，并进一步干扰呼吸。颈静脉可能会形成血栓。感染可能会向下蔓延到胸部。有时会发生广泛炎症和血流感染，可导致器官功能失常（称为感染性休克）。</p>
+<h5 id="h17-h288">咽后脓肿的诊断</h5>
+<ul>
+<li>X 光或 CT 检查</li>
+</ul>
+<p>医生会怀疑有严重、原因不明的咽喉痛和颈部僵硬的儿童患有咽后脓肿，特别是那些患有喘鸣的儿童。</p>
+<p>对颈部进行X线检查或计算机断层成像（CT）扫描可以确诊。</p>
+<h5 id="h17-h289">咽后脓肿的治疗</h5>
+<ul>
+<li>
+<p>抗生素</p>
+</li>
+<li>
+<p>在插入呼吸管后进行手术以引流脓肿</p>
+</li>
+</ul>
+<p>大部分咽后脓肿的患者通过及时治疗恢复良好。</p>
+<p>首先，医生会开具抗生素，例如静脉注射头孢曲松或克林霉素。</p>
+<p>对于儿童和成年人，医生会将塑料呼吸管通过口腔插入气管，以使呼吸道畅通。然后，医生会切开脓肿，以让脓液排出。</p>
+<h4 id="h17-h290">唾液腺疾病</h4>
+<p>唾液腺产生唾液，可湿润食物，使其容易吞咽，并含有酶（蛋白质）来帮助分解食物，从而使其更容易消化。</p>
+<ul>
+<li>
+<p>唾液腺可能出现功能障碍、感染或被其导管内形成的结石阻塞。</p>
+</li>
+<li>
+<p>功能障碍的唾液腺会产生较少唾液，导致口干和龋齿。</p>
+</li>
+<li>
+<p>感染或阻塞的唾液腺引起疼痛。</p>
+</li>
+<li>
+<p>可以测量唾液流量，或医生可以对唾液腺组织进行活检。</p>
+</li>
+<li>
+<p>有时，可以清除引自唾液腺的导管内堵塞物，但一些患者需要使用唾液替代品。</p>
+</li>
+</ul>
+<p>（另见口干。）</p>
+<p>主要唾液腺</p>
+<p>3D 模型</p>
+<p>口中有 3 对主要唾液腺：</p>
+<ul>
+<li>
+<p>最大一对唾液腺称为<strong>腮腺</strong> ，紧邻下颌后，耳朵下前方。</p>
+</li>
+<li>
+<p><strong>舌下腺</strong> 位于舌头侧面的下方。</p>
+</li>
+<li>
+<p><strong>下颌下腺</strong> 位于下颌骨侧面的下方。</p>
+</li>
+</ul>
+<p>除了这些主要腺体外，还有为数众多的小唾液腺遍布口腔。所有唾液腺均会产生唾液，有助于分解食物（作为消化过程的一部分）。</p>
+<p>主要唾液腺的位置</p>
+<p>几种类型的疾病会影响唾液腺：</p>
+<ul>
+<li>
+<p>唾液腺功能障碍</p>
+</li>
+<li>
+<p>唾液腺结石</p>
+</li>
+<li>
+<p>唾液腺感染</p>
+</li>
+<li>
+<p>唾液腺肿大</p>
+</li>
+</ul>
+<h5 id="h17-h291">唾液腺功能障碍</h5>
+<p>唾液腺功能障碍在成年人中更为常见，并且唾液通常会减少。在唾液流量不足，或几乎没有唾液时，会有口干的感觉。这种情况称为口腔干燥症（口干）。</p>
+<p>某些疾病会降低唾液分泌：</p>
+<ul>
+<li>
+<p>疾病，如干燥综合征、类风湿性关节炎和狼疮（系统性红斑狼疮）</p>
+</li>
+<li>
+<p>感染，如人类免疫缺陷病毒 (HIV) 感染</p>
+</li>
+<li>
+<p>药物，如某些抗抑郁药、抗组胺药、抗精神病药、抗帕金森药、镇静剂、甲基多巴、利尿剂和甲基苯丙胺</p>
+</li>
+<li>
+<p>用于治疗癌症的化疗或头部和颈部放射治疗，或治疗甲状腺癌的放射性碘</p>
+</li>
+</ul>
+<p>由放射导致的口腔干燥是永久性伤害，特别是放射剂量特别高时。因化疗导致的口腔干燥通常是暂时性。</p>
+<p>但并非所有口腔干燥均由唾液腺功能障碍造成。例如，可能会导致口干的情况有</p>
+<ul>
+<li>
+<p>液体摄入太少</p>
+</li>
+<li>
+<p>用口呼吸</p>
+</li>
+<li>
+<p>焦虑或压力</p>
+</li>
+</ul>
+<p>口腔也可能会随着年龄增长而变干燥，但在此情况下，干燥更常是因为服用可使口腔干燥的药物，而不是自身衰老过程。</p>
+<p>由于唾液为防止龋齿提供极大的天然保护，唾液量不足可导致更多龋齿——尤其在牙根。如果情况严重，口腔干燥也会导致讲话和吞咽困难。</p>
+<p>在罕见情况下，唾液腺会分泌过多唾液。唾液分泌增加通常非常快速，并在食用特殊食物（例如酸味食物）时发生。有时，甚至在想吃这些食物时，也会增加唾液分泌。</p>
+<h5 id="h17-h292">唾液腺结石</h5>
+<p>唾液中的盐分可导致结石。在患者脱水或服用减少唾液分泌的药物时，通常极有可能形成结石。痛风患者也更可能形成结石。唾液腺结石在成年人中最常见。许多唾液腺结石患者有不止一种结石。</p>
+<p>如果唾液腺结石阻塞将唾液从唾液腺输送到口腔的管道（导管），会造成健康问题。堵塞会使唾液在导管内堆积，导致唾液腺疼痛肿胀。堵塞的导管和充满大量唾液的唾液腺可能会被细菌感染。</p>
+<p>堵塞唾液腺导管的典型症状是受影响的唾液腺肿胀和疼痛。吃饭后，特别是在食用会刺激唾液流出的食物（例如泡菜或柠檬汁）时，疼痛和肿胀会加剧，因为管道堵塞时，唾液无处可去，且唾液腺会肿胀。肿胀可能会在几小时后消退，而导管可能会释放大量唾液。一些结石不会有任何症状。</p>
+<h5 id="h17-h293">唾液腺感染</h5>
+<p>唾液腺感染也称为涎腺炎。大多数唾液腺感染出现在唾液流出受阻（例如结石）或唾液流出非常缓慢的患者身上。腮腺感染最常见，通常发生以下人群中</p>
+<ul>
+<li>
+<p>五、六十岁的人</p>
+</li>
+<li>
+<p>有慢性病和口干</p>
+</li>
+<li>
+<p>有干燥综合征</p>
+</li>
+<li>
+<p>患有厌食症的青少年或年轻成人</p>
+</li>
+<li>
+<p>年龄 1 至 18 岁，患有反复发作且原因不明的腮腺感染</p>
+</li>
+<li>
+<p>曾对口腔部位进行过放射治疗或对甲状腺癌进行放射性碘治疗</p>
+</li>
+</ul>
+<p>腮腺炎是一种病毒感染，可引起唾液腺（通常是腮腺）疼痛性肿大，也可影响身体的其他部分。腮腺炎主要发生在未曾接受过腮腺炎疫苗的人群中。</p>
+<p>在患有厌食症的青少年和年轻成人中，常见的感染性微生物是 <em>金黄色葡萄球菌</em> 。</p>
+<p>一些唾液腺感染是由 HIV 感染或猫抓病引起的。</p>
+<p>有唾液腺细菌感染的患者通常会出现发烧、寒战，和受感染腺体侧的面部疼痛和肿胀。感染腺体表面的皮肤会变红和肿胀。有时腺体中会形成脓包（脓肿），少量的脓液会从腺体的导管流出。</p>
+<h5 id="h17-h294">唾液腺肿大</h5>
+<p>儿童腮腺炎、某些细菌感染（例如扁桃体或牙齿感染）和其它在成人中更常见的疾病（例如艾滋病、干燥综合征、糖尿病、结节病和暴食症）通常会导致主要唾液腺肿胀。</p>
+<p>唾液腺癌性（恶性）或非癌（良性）肿瘤也会引起肿胀。肿瘤引起的肿胀通常比感染引起的肿胀更坚硬。如果是恶性肿瘤，唾液腺通常像石头一样坚硬，并与周围组织牢牢结合（见口腔癌的类型）。大多数良性肿瘤可以切除。</p>
+<p>下唇受伤（例如意外咬伤）可能损害此处的小唾液腺，并堵塞唾液流出。因此，受影响的唾液腺可能肿胀，并形成蓝色的柔软小肿块（囊肿）。肿块通常会在几周到几个月内自行消失。</p>
+<p>老年化专题：口干</p>
+<p>很多老年人也会口腔干燥。衰老本身仅轻微影响口腔中的水分。然而，这种影响使人们更容易出现口干。此外，老年人更可能服用使口腔干燥的药物。对于大多数人而言，口腔干燥仅是偶尔烦恼。对于其他患者，则是长期存在的问题，它涉及味觉、咀嚼、吞咽、讲话和戴假牙。持续性口腔干燥会增加龋齿和牙周病风险。持续性口腔干燥通常是疾病的症状或药物副作用。</p>
+<h5 id="h17-h295">唾液腺疾病的诊断</h5>
+<ul>
+<li>
+<p>活检</p>
+</li>
+<li>
+<p>内镜检查</p>
+</li>
+<li>
+<p>影像学检查</p>
+</li>
+<li>
+<p>对于感染，将取自唾液腺管道的脓液进行培养</p>
+</li>
+</ul>
+<p>没有测量唾液分泌的好的检验方法。但有时可以挤压唾液腺（类似挤牛奶），还可以观察导管，以了解唾液流出的情况。</p>
+<p>疼痛如与进食或喝水刺激唾液流动有关，会被诊断为唾液腺导管阻塞引起的肿胀。此外，患者可能会被给予触发唾液流出的东西，如柠檬汁或硬糖。如果在这个方法下症状有所减轻，则表明可能存在结石。要诊断其它引起肿胀的原因，牙医或医生可以进行活检以获得唾液腺组织的样品，并在显微镜下进行检查。一些较新的技术则使用非常小的观察管（内窥镜）插入到唾液腺导管中，确定堵塞的其他原因。</p>
+<p>如果医生无法在身体检查时做出诊断，可能需要进行某些成像检查，例如计算机断层扫描 (CT) 或超声。</p>
+<p>如果怀疑感染，医生会在影像学检查（如 CT、超声或磁共振成像
+(MRI)）中寻找炎症。如果医生可以从受累及腺体的导管中挤出脓液，则需要将其进行培养（送往实验室以培养细菌）。</p>
+<h5 id="h17-h296">唾液腺疾病的治疗</h5>
+<ul>
+<li>
+<p>对于口干，保持良好的口腔卫生，有时使用药物</p>
+</li>
+<li>
+<p>对于结石，止痛药、补液、物理措施，或有时切除</p>
+</li>
+<li>
+<p>对于感染，抗生素和物理措施</p>
+</li>
+<li>
+<p>对于肿胀，各种治疗，可能包括手术</p>
+</li>
+</ul>
+<p>对于 <strong>口干,</strong> 人们应该</p>
+<ul>
+<li>
+<p>避免服用降低唾液分泌的药物</p>
+</li>
+<li>
+<p>全天小口摄入液体</p>
+</li>
+<li>
+<p>定期刷牙和使用牙线</p>
+</li>
+<li>
+<p>使用氟化物冲漱口</p>
+</li>
+<li>
+<p>每3到4个月去牙医处检查和清洁牙齿</p>
+</li>
+<li>
+<p>有时使用含羧甲基纤维素的唾液替代物作为漱口水</p>
+</li>
+<li>
+<p>有时嚼无糖口香糖或吮吸木糖醇锭剂</p>
+</li>
+</ul>
+<p>一些牙医让人们在晚上戴装有氟化物凝胶的塑料牙套，以防止由于口干而导致龋齿。有时，增加唾液分泌的药物（例如西维美林或匹鲁卡品）有助于缓解症状。但如果唾液腺被放射线破坏，此类药物可能不起作用。</p>
+<p>对于<strong>唾液腺结石</strong>
+，患者可以接受止痛药（镇痛药）、喝更多液体、按摩唾液腺、进行热敷、并使用柠檬汁或榨汁、酸糖果或两者结合，来刺激唾液流出。如果结石未自行排出，牙医可能有时会通过按压导管两侧将结石推出。如果这一方法失败，可使用细线状仪器将结石拉出。作为最后的方法，可以通过手术或内镜去除结石。</p>
+<p><strong>唾液腺感染</strong> 用抗生素治疗，并要求患者按摩腺体并热敷。唾液腺脓肿需要切开并引流。保持水分，使用柠檬汁或硬糖触发唾液分泌以及保持良好的口腔卫生也很重要。</p>
+<p><strong>唾液腺肿胀</strong> 的治疗方法因病因而异。如果黏液囊肿不能自行消退，可以通过外科手术将其切除。同样，良性和恶性唾液腺肿瘤通常也可以通过手术切除。</p>
+<h4 id="h17-h297">下颌下间隙感染</h4>
+<h5 id="h17-h298">（路德维希氏咽峡炎；卢德维咽峡炎）</h5>
+<p>颌下间隙感染是口腔下组织的细菌感染。</p>
+<ul>
+<li>
+<p>颌下间隙感染可引起舌下和/或颌下疼痛和压痛，以及可能阻塞气道的肿胀</p>
+</li>
+<li>
+<p>医生通常可以通过检查口腔来诊断下颌间隙感染，但有时需要进行计算机断层扫描。</p>
+</li>
+<li>
+<p>医生插入一根呼吸管以保持气道开放，并给予抗生素。</p>
+</li>
+</ul>
+<p>细菌可以从感染的下齿转移到舌头下方及周围的组织。牙齿卫生状况不佳的患者、曾经拔过牙或颌骨骨折的患者是高风险人群。感染引起的肿胀会堵塞呼吸道，从而会造成呼吸困难，甚至导致死亡。</p>
+<p>Ludwig 心绞痛</p>
+<p>Ludwig 心绞痛可导致舌下肿胀，从而阻塞气道。</p>
+<p>供图：Clarence T. Sasaki医学博士。</p>
+<h5 id="h17-h299">下颌下间隙感染的症状</h5>
+<p>下颌下间隙感染患者在舌下和/或下颌下出现疼痛和压痛。在开口或吞咽时，疼痛会加剧。</p>
+<p>发烧和发冷是常见现象。</p>
+<p>之后，肿胀加重，可能会导致流口水，患者在吸气时，可能会发出声音，例如异响或喘气（称为喘鸣）。发生肿胀后，呼吸道堵塞，并可能在数小时内死亡。</p>
+<h5 id="h17-h300">下颌下间隙感染的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>有时使用计算机断层扫描</p>
+</li>
+</ul>
+<p>医生通常可以通过检查口腔诊断下颌下间隙感染。</p>
+<p>如果检查结果不明，需要进行计算机断层扫描 (CT)。然而，如果气道阻塞似乎正在发展或可能很快发生，则应迅速开始治疗，并推迟 CT 检查。</p>
+<h5 id="h17-h301">下颌下间隙感染的治疗</h5>
+<ul>
+<li>
+<p>在插入呼吸管后进行手术以对感染区域进行引流</p>
+</li>
+<li>
+<p>抗生素</p>
+</li>
+</ul>
+<p>必须立即针对下颌下间隙感染进行治疗，以免堵塞呼吸道。</p>
+<p>医生通常会将患者送入手术室，并使用一根细长的柔性观察（光纤）管，帮助引导塑料呼吸管从鼻子进入气管，从而保持呼吸道畅通。然后，医生通过手术打开受感染的区域，让感染物流出。</p>
+<p>如果无法放置呼吸管，则进行气管切开术。</p>
+<p>需要静脉注射抗生素（如头孢曲松和克林霉素）。</p>
+<h4 id="h17-h302">咽喉感染</h4>
+<h5 id="h17-h303">（咽炎；扁桃体炎；扁桃体咽炎）</h5>
+<p>小知识</p>
+<p>咽喉和/或扁桃体感染是常见的，尤其在儿童。</p>
+<ul>
+<li>
+<p>咽喉感染通常是由病毒引起的，但也可能是由链球菌等细菌引起的。</p>
+</li>
+<li>
+<p>症状包含吞咽时非常疼痛，并伴有扁桃体红肿。</p>
+</li>
+<li>
+<p>诊断依靠喉部检查。</p>
+</li>
+<li>
+<p>如果不治疗，由细菌引起的咽喉感染可能会引起扁桃体脓肿。</p>
+</li>
+<li>
+<p>使用镇痛药缓解疼痛；使用抗生素治疗链球菌感染。</p>
+</li>
+<li>
+<p>有时，必须通过手术切除扁桃体。</p>
+</li>
+</ul>
+<p>扁桃体包含的淋巴样组织是人体免疫防御系统的一部分。扁桃体会拦截进入鼻和咽喉的感染性微生物，有时会引起扁桃体和附近咽喉组织的感染。</p>
+<p>扁桃体已经切除的人仍可能咽喉感染。</p>
+<h5 id="h17-h304">咽喉感染的病因</h5>
+<p>咽喉感染通常由病毒引起。多数情况下，它是造成普通感冒的病毒之一，例如鼻病毒、腺病毒、流感病毒或呼吸道合胞病毒。比较不常见的是，会涉及其他病毒，例如Epstein-
+Barr 病毒（造成单核细胞增多症）或人免疫缺陷病毒（HIV）。</p>
+<p>在大约三分之一的人中，咽喉感染是由细菌引起。A 组链球菌是引起链球菌性咽喉炎的最常见细菌；链球菌性咽喉炎通常发生于 5 至 15
+岁的儿童。链球菌性咽喉炎较少发生在 3 岁以下儿童中和老年人中。</p>
+<p>即使不使用抗生素，链球菌性咽喉炎通常也会在 7
+天内消退。然而，未接受治疗的链球菌性咽喉炎有时会引起并发症。并发症可包括扁桃体蜂窝织炎或脓肿、风湿热和肾炎（肾小球肾炎）。</p>
+<p>罕见情况下，细菌感染（如淋病和白喉）会引起咽喉感染。</p>
+<h5 id="h17-h305">咽喉感染的症状</h5>
+<p>咽喉感染的患者在吞咽和讲话时非常疼痛。耳朵有时会有痛感。一些患者可能发烧、头疼和腹部不适。扁桃体红肿，有时会有白斑。颈部淋巴结会肿胀，有压痛。</p>
+<p>在经常扁桃体感染的患者中，扁桃体中的正常小凹坑有时会填充类似于小石头的白色硬化分泌物。这些结石不仅会吸引产生异味的细菌，导致慢性口臭，而且使人更容易发生扁桃体炎。</p>
+<p>扁桃体炎</p>
+<p>此照片显示了带有白色斑点和红肿的急性扁桃体炎。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>普通感冒患者通常会流鼻涕、鼻塞和咳嗽。单核细胞增多症患者常感到极度疲倦，多处淋巴结肿大，扁桃体可能肿大得很厉害，呼吸时会开始阻塞空气，导致呼吸杂音。</p>
+<h5 id="h17-h306">咽喉感染的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>有时进行检查看有无链球菌性咽喉炎</p>
+</li>
+</ul>
+<p>医生通过查看咽喉识别咽喉感染。但是，由于病毒感染和细菌感染时咽喉看起来通常相同，因此仅通过观察咽喉，医生很难了解病因是病毒感染还是细菌感染。但流鼻涕和咳嗽的患者很有可能是因为病毒感染。</p>
+<p>因为链球菌性咽喉炎需要抗生素治疗，所以必须鉴别诊断。为了进行检测，医生对患者的咽喉采集拭子，并进行检测以识别链球菌。通常情况下，医生会对大多数儿童进行检查，但只有在符合某些标准，如扁桃体上有白色斑块（扁桃体渗出物）、颈部有肿胀和压痛淋巴结、发烧和无咳嗽的情况下才检测成人。但是，并非所有专家都就何时应该进行测试，甚至什么时候应该给予抗生素达成一致。</p>
+<h5 id="h17-h307">咽喉感染的治疗</h5>
+<ul>
+<li>
+<p>镇痛药（止痛药）</p>
+</li>
+<li>
+<p>对于链球菌性咽喉炎，抗生素</p>
+</li>
+<li>
+<p>有时扁桃体手术切除</p>
+</li>
+</ul>
+<p>建议多饮水和休息。通常推荐用热盐水漱口，但尚未证明会有所帮助。</p>
+<p>口服止痛药，例如对乙酰氨基酚或非甾体类抗炎药(NSAID)通常有助于减轻咽喉感染患者的疼痛。如果症状严重，一些医生还会给予单剂量地塞米松（皮质类固醇),口服或注射给药。地塞米松可缩短症状持续时间，缓解疼痛，改善进食情况。它还可能有助于减轻炎症引起的气道阻塞。然而，有些医生不使用地塞米松或任何皮质类固醇，因为皮质类固醇可能带来有害的副作用。</p>
+<p>含有苯佐卡因、苯酚或利多卡因等成分的锭剂和喷雾剂可减轻疼痛，但必须重复使用，而使用过多会产生有害作用。此外，它们通常会影响味觉。</p>
+<p>为链球菌感染患者开抗生素，通常是盘尼西林或阿莫西林。</p>
+<h6 id="h17-h308">扁桃体切除术</h6>
+<p>扁桃体反复出现链球菌感染的患者可能需要切除扁桃体（扁桃体切除术）。</p>
+<p>通常，<strong>儿童</strong> 需要接受扁桃体切除术。如果孩子有以下任何一种情况，医生会考虑进行扁桃体切除术：</p>
+<ul>
+<li>
+<p>反复链球菌感染（1 年 6 次、2 年每年 4 次以上，或 3 年每年 3 次以上）</p>
+</li>
+<li>
+<p>尽管接受了抗生素治疗，还是有严重且持续的急性感染</p>
+</li>
+<li>
+<p>严重阻塞（可能在阻塞性睡眠呼吸暂停中发生）</p>
+</li>
+<li>
+<p>复发性扁桃体周围脓肿</p>
+</li>
+</ul>
+<p>如果医生怀疑癌症，也会进行扁桃体切除术。</p>
+<p>在对<strong>成人</strong> 进行扁桃体切除术时医生不会使用这些具体标准。但医生可能会对因扁桃体结石而严重口臭的成年人进行扁桃体切除术。</p>
+<p>对于<strong>儿童和成人</strong> ，医生根据个体差异（例如患者的年龄、总体健康状况以及从既往感染中恢复的难易程度）决定是否建议行扁桃体切除术。</p>
+<p>对于扁桃体切除术，有很多有效技术。目的是完全或部分去除扁桃体。医生可以用手术刀和电灼器，或使用无线电波摧毁扁桃体。这些技术几乎不会引起出血。偶尔会使用钢丝和圈套技术。通过这种技术，外科医生将扁桃体套住并用锋利的钢丝将其切掉。所有这些技术均能有效缓解导致打鼾和睡眠中断的气道阻塞以及复发性扁桃体炎。扁桃体通常不会重新生长。</p>
+<p>手术后，可能会出现并发症。</p>
+<p>只有少数人（成人多于儿童）在扁桃体切除术后发生出血并发症。流血通常在手术后 24 小时内或大约 7 天后发生。在扁桃体切除术后流血的患者应立即就医。</p>
+<p>气道可能会阻塞，最常见于 2
+岁以下、患有重度阻塞性睡眠呼吸暂停的儿童以及病态肥胖或神经障碍或术前患有严重阻塞性睡眠呼吸暂停的人群。并发症在幼儿中通常更常见且更严重。</p>
+<h4 id="h17-h309">扁桃体蜂窝织炎及扁桃体脓肿</h4>
+<p>小知识</p>
+<p><strong>扁桃体周围蜂窝织炎</strong> 是指扁桃体周围组织的细菌感染；扁桃体脓肿是指扁桃体周围区域的积脓。<strong>扁桃体周围蜂窝织炎</strong> 是扁桃体后的脓包。</p>
+<ul>
+<li>
+<p>有时喉部的细菌感染可以向周围扩散。</p>
+</li>
+<li>
+<p>典型症状包括喉痛、吞咽时疼痛、发烧、肿胀和发红。</p>
+</li>
+<li>
+<p>诊断依靠喉部检查，有时依靠喉部影像学检查。</p>
+</li>
+<li>
+<p>抗生素有利于清除感染。</p>
+</li>
+<li>
+<p>脓肿可以用穿刺或切开引流。</p>
+</li>
+</ul>
+<p>（对于扁桃体炎，请参阅咽喉感染）</p>
+<p>咽喉部细菌（尤其是链球菌和葡萄球菌的感染）能扩散至深层组织。这种情况称为蜂窝织炎。</p>
+<p>如果细菌不受控地生长，可能会形成脓包（脓肿）。脓肿会在扁桃体周围或咽旁形成。通常，扁桃体周围脓肿会突入喉内，而咽旁脓肿可能突入颈内。咽旁脓肿比扁桃体周围脓肿更广泛、更危险。</p>
+<p>扁桃体蜂窝织炎和扁桃体脓肿最常见于青少年和年轻成年人。</p>
+<h5 id="h17-h310">扁桃体周围蜂窝织炎及脓肿的症状</h5>
+<p>扁桃体蜂窝织炎或周围脓肿在吞咽时有严重疼痛，常放射到耳部。患者有严重的喉痛，感觉明显不适、发烧，头常偏向脓肿侧，以减轻疼痛。咀嚼肌痉挛会使开口非常困难（牙关紧闭）。</p>
+<p>蜂窝组织炎会导致扁桃体和软腭上出现普遍红肿。</p>
+<p>扁桃体周围脓肿</p>
+<p>在这个患有扁桃体周围脓肿者中，照片左侧的扁桃体出现肿胀并将悬雍垂推向脓肿的对侧。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>扁桃体周围脓肿和一些咽旁脓肿会前推扁桃体。悬雍垂（悬挂在喉部后面的小而柔软的突出物）会肿胀，并被推向脓肿的相反一侧。其他常见症状包括声音含混不清（好像嘴里含着热东西说话）、流口水、扁桃体发红、白斑（分泌液）、颈部淋巴结肿胀和重度口臭。</p>
+<h5 id="h17-h311">扁桃体周围蜂窝织炎及脓肿的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>有时，需要进行计算机断层扫描或超声检查。</p>
+</li>
+<li>
+<p>有时需要针刺来检查脓肿</p>
+</li>
+</ul>
+<p>重度咽喉痛加以下任何一种情况均可诊断为扁桃体周围脓肿（通常为蜂窝织炎）：</p>
+<ul>
+<li>
+<p>张口困难（牙关紧闭）</p>
+</li>
+<li>
+<p>发出吃烫土豆的声音</p>
+</li>
+<li>
+<p>悬雍垂被推至一侧（特别是脓肿患者）</p>
+</li>
+</ul>
+<p>如果怀疑扁桃体周围脓肿，可进行超声以确定脓肿。医生可能会将针头插入该区域，并尝试清除感染物质或脓液。</p>
+<p>对感染物质或脓液样本进行培养（送至实验室培养细菌），以识别引起感染的细菌。</p>
+<p>通常不需要进行其他检测，但如果不确定咽旁脓肿是否存在，则需要使用计算机断层扫描 (CT) 或超声进行识别。</p>
+<h5 id="h17-h312">扁桃体周围蜂窝织炎及脓肿的治疗</h5>
+<ul>
+<li>
+<p>抗生素</p>
+</li>
+<li>
+<p>引流脓液</p>
+</li>
+<li>
+<p>有时行扁桃体切除术</p>
+</li>
+</ul>
+<p>扁桃体蜂窝织炎或扁桃体脓肿可通过静脉或经口给予液体和抗生素治疗，如青霉素或克林霉素。可根据培养结果更换抗生素。然后，抗生素应持续使用 10 天。</p>
+<p><strong>如无脓肿，</strong> 抗生素常在48小时内开始清除感染。</p>
+<p><strong>如果有扁桃体周围脓肿，</strong>
+医生必须插入针或切开以引流脓液。首先用麻醉喷雾或注射液麻醉该区域。超声可以帮助定位脓肿，从而确定插入针的位置。继续通过口服或静脉使用抗生素治疗。虽然大多数患者可以在门诊进行治疗，但有些患者需要短时间住院，通过静脉给予抗生素并监测呼吸。</p>
+<p>扁桃体脓肿有可能复发。通过切除扁桃体（扁桃体切除术）可以防止复发，通常在感染消失后4-6周执行，或者如果使用抗生素未能控制感染，则更早进行。罕见情况下，立即进行扁桃体切除术——例如，如果患者年轻且经常患有扁桃体炎或阻塞性睡眠呼吸暂停。</p>
+<p><strong>如果有咽旁脓肿存在</strong> , 通常进行手术以排出脓液。</p>
+<h4 id="h17-h313">Tornwaldt囊肿</h4>
+<p>Tornwaldt 囊肿是位于鼻咽中部罕见的、非癌性（良性）囊肿，可能会发生感染。</p>
+<p>Tornwaldt
+囊肿在鼻咽中形成，鼻咽包括从鼻道后部到软腭上方的区域，也就是鼻道与咽喉连接的地方。囊肿可能会感染，引起有恶臭和异味的脓液，咽鼓管（连接中耳和鼻道的管）阻塞以及咽喉痛。</p>
+<p>鼻咽的位置</p>
+<p>口、鼻和喉</p>
+<p>3D 模型</p>
+<p>为诊断Tornwaldt囊肿，医生通过鼻子插入一根柔性可视导管（称为鼻咽镜）。医生通过影像学检查（例如计算机断层扫描(CT)扫描或磁共振成像(MRI)）来确认
+Tornwaldt囊肿的诊断。</p>
+<p>可以切除囊肿，或进行造袋术。造袋术类似于将囊肿从内向外翻转。医生在囊肿内做一个小切口，将囊肿的切缘对折后缝合，在囊肿内创建一个永久性开口。因此，囊肿可以根据需要引流。这项操作需在手术室进行。有时需行全身麻醉。</p>
+<h4 id="h17-h314">腭咽闭合不全</h4>
+<p>腭咽闭合不全是口腔和鼻腔之间的腭咽括约肌不完全闭合，导致鼻音过高。</p>
+<p>腭咽括约肌（包括软腭、以及咽喉的侧壁和后壁）在吞咽和讲话时将口腔和鼻腔分开。正常情况下，括约肌在人讲话时完全闭合，因此空气通过口腔而不是鼻子。在腭咽闭合不全患者中，括约肌不能完全闭合。结果，空气通过鼻腔漏出，导致发出鼻音（称为高鼻鸣音）。</p>
+<p>腭咽闭合不全可发生在出生时口腔顶部裂开（腭裂）或上颚过短的人中。有时在扁桃体或腺样体手术后或患有神经系统疾病（例如脑瘫、卒中或脑瘤）的人肌肉无力的情况下可能会发生。其他原因包括腭肿瘤。</p>
+<p>腭咽闭合不全的症状包括鼻腔过度发音，无法正确形成语音。严重的腭咽闭合不全可导致固体食物和液体通过鼻子反流。</p>
+<p>医生会怀疑有典型言语异常的人患有腭咽闭合不全。为了确诊，医生用光纤鼻内窥镜（一根通过鼻子的柔性管）或在患者吞咽不同食物的同时拍摄 X
+线片（视频荧光窥镜）来检查腭咽括约肌。在这项检查中，食物中混合有钡剂，钡剂在 X 线图像上呈白色，勾勒出消化道的轮廓。</p>
+<p>治疗是通过言语疗法，有时是在口腔中佩戴特殊器械（称为腭提升假体）或在外科手术中进行的。</p>
+<h3 id="h17-h315">鼻和鼻窦疾病</h3>
+<h4 id="h17-h316">鼻和鼻窦疾病简介</h4>
+<p>鼻子上部主要由骨头构成。鼻子下部由软骨支撑。鼻内部为空腔，由骨头和软骨构成的一层薄薄的鼻中隔分为两个通气道。颅面骨含有鼻旁窦，鼻旁窦为含气空腔，开口于鼻腔（见鼻和鼻窦）。</p>
+<p>由于其位置突出，鼻部易于受伤，包括骨折。鼻细菌感染、流鼻血、鼻内插入异物和息肉也可影响鼻子。鼻腔黏膜可发炎（鼻炎）。并可蔓延至鼻窦内膜（鼻炎鼻窦炎）。</p>
+<p>鼻和咽喉内视图</p>
+<h4 id="h17-h317">鼻腔细菌感染</h4>
+<p>细菌可能会在每个鼻孔开口内部（鼻前庭）形成丘疹和疖子（疖）。</p>
+<h5 id="h17-h318">鼻前庭炎</h5>
+<p>鼻子开口处的轻微感染，称为鼻前庭炎，会在鼻毛基部形成丘疹（毛囊炎），有时也会在鼻孔周围形成痂。原因通常是细菌 <em>葡萄球菌</em>
+。感染可能由抠鼻子或过度擤鼻涕引起，并会形成令人烦恼的鼻痂，鼻痂脱落时还会出血。它还可能导致鼻子发红、肿胀和疼痛。用于治疗癌症的某些药物也会导致鼻前庭炎。</p>
+<p>莫匹罗星软膏通常可以治愈鼻前庭炎。药膏可能需要使用两周。</p>
+<h5 id="h17-h319">鼻疖</h5>
+<p>较严重的感染会在鼻前庭形成疖。鼻疖可发展成鼻尖皮肤下的播散性感染（蜂窝织炎）。这些感染通常是由一种名为 <em>金黄色葡萄球菌</em>
+的细菌引起的。这个部位的感染需要高度重视，因为此处有静脉通向颅内。如果细菌通过这些静脉播散到大脑，则有可能发展为被称作海绵窦血栓形成的疾病，可危及生命。</p>
+<p>鼻疖患者通常需要口服抗生素，并在患处涂抹莫匹罗星软膏。他们还可以用湿热毛巾敷脸，每天 3 次，每次约 15 至 20
+分钟。对于大疖或对抗生素治疗没有反应的疖，医生可能需要通过手术排干其中的液体。</p>
+<h4 id="h17-h320">鼻中隔弯曲</h4>
+<p>鼻中隔偏曲是鼻中隔弯曲或偏离中心，导致其中一个鼻孔比另一个鼻孔小的疾病。</p>
+<p>鼻内部是鼻腔，被鼻中隔分为两部分。鼻中隔由骨和软骨组成，从鼻孔向后延伸至鼻咽部。鼻中隔在两个鼻孔中央，常较直。偶尔会由于先天缺陷或外伤使鼻中隔偏曲，使两侧鼻腔大小不一致。大多数人都有轻微的鼻中隔偏曲，所以一侧鼻腔较另一侧紧些。</p>
+<h5 id="h17-h321">鼻中隔偏曲的症状</h5>
+<p>轻度偏曲通常不引起症状。但若偏曲严重，可能阻塞一侧的鼻子，导致鼻塞，使人易于发生鼻窦炎症（鼻窦炎）, 尤其是偏曲的鼻中隔阻止鼻窦向鼻腔引流时。</p>
+<p>偏曲的鼻中隔因气流使偏曲部分干燥，容易引起鼻出血。其他症状包括面部疼痛、头痛及睡眠时较重的呼吸音。</p>
+<h5 id="h17-h322">鼻中隔偏曲的诊断</h5>
+<ul>
+<li>医师的评估</li>
+</ul>
+<p>医生通常可以在检查面部和鼻子时看到偏曲。</p>
+<h5 id="h17-h323">鼻中隔偏曲的治疗</h5>
+<ul>
+<li>
+<p>通常不需治疗</p>
+</li>
+<li>
+<p>手术</p>
+</li>
+</ul>
+<p>轻度偏曲通常不需要治疗。引起呼吸问题或导致恼人症状的鼻中隔偏曲可用手术修复。这通常需要一种称为鼻中隔成形术（鼻中隔重建）的常见操作，最常在全麻下在门诊完成。有症状的睡眠呼吸暂停患者可能会发现，鼻中隔成形术有助于他们夜间呼吸。</p>
+<h4 id="h17-h324">鼻息肉</h4>
+<p>小知识</p>
+<p>鼻息肉是鼻腔黏膜水肿性突起组织。</p>
+<ul>
+<li>
+<p>由于鼻腔和鼻窦长期发炎，过敏或哮喘患者更容易患鼻息肉。</p>
+</li>
+<li>
+<p>鼻息肉引起的症状有鼻阻塞和充血。</p>
+</li>
+<li>
+<p>诊断鼻息肉通常靠鼻息肉的独特外观。</p>
+</li>
+<li>
+<p>类固醇（有时也称为糖皮质激素或皮质类固醇）可以缩小或消除息肉，但有时必须通过手术切除息肉。</p>
+</li>
+</ul>
+<p>鼻息肉是一种常见的水滴形肉赘，形成于鼻窦口周围和鼻腔内。成熟息肉与剥皮无籽葡萄相似。与肠道和膀胱息肉不同的是，鼻息肉不是肿瘤，没有癌变的风险。只是对于炎症的反应，尽管也可能有家族史的影响。</p>
+<p>鼻息肉</p>
+<p>成熟鼻息肉与剥皮无籽葡萄相似。</p>
+<p>供图：Bechara Ghorayeb, MD。</p>
+<p>鼻息肉可能是在鼻或鼻窦感染期间产生的，也可能会在感染缓解后消失，或者它们可能慢慢形成且一直存在。鼻息肉同样可以在鼻子中有异物的时候形成。某些对阿司匹林和其他非甾体类消炎药（NSAID）过敏的人可能伴发哮喘、慢性鼻炎和鼻窦阻塞以及鼻息肉。如果息肉阻塞的了鼻窦引流，则鼻息肉患者可能会发生鼻窦感染。罕见情况下，人们会发生鼻孢子菌病（以出血性息肉为特征的一种鼻内真菌感染），该病可导致慢性鼻炎。</p>
+<h5 id="h17-h325">鼻息肉的症状</h5>
+<p>许多人并不知道他们有鼻息肉，尽管他们有以下症状：</p>
+<ul>
+<li>
+<p>打喷嚏</p>
+</li>
+<li>
+<p>鼻充血</p>
+</li>
+<li>
+<p>梗阻</p>
+</li>
+<li>
+<p>液体向下流向喉咙（鼻后滴流）</p>
+</li>
+<li>
+<p>颜面部疼痛</p>
+</li>
+<li>
+<p>鼻内大量分泌物</p>
+</li>
+<li>
+<p>失去嗅觉（嗅觉丧失）</p>
+</li>
+<li>
+<p>嗅觉能力降低（嗅觉减退）</p>
+</li>
+<li>
+<p>眼周瘙痒</p>
+</li>
+<li>
+<p>慢性鼻窦感染</p>
+</li>
+</ul>
+<h5 id="h17-h326">鼻息肉的诊断</h5>
+<ul>
+<li>
+<p>医生的评估</p>
+</li>
+<li>
+<p>有时进行计算机断层扫描 (CT) 或磁共振成像 (MRI)</p>
+</li>
+<li>
+<p>有时进行活检</p>
+</li>
+</ul>
+<p>医生通常通过直接检查或使用鼻内窥镜，根据鼻息肉的外观特征来诊断鼻息肉。</p>
+<p>医生也可能通过取活检来排除癌症。</p>
+<h5 id="h17-h327">鼻息肉的治疗</h5>
+<ul>
+<li>
+<p>类固醇</p>
+</li>
+<li>
+<p>有时使用生物疗法</p>
+</li>
+<li>
+<p>有时需要进行手术</p>
+</li>
+</ul>
+<p>鼻喷雾剂（包括专门的给药装置）或口服片剂形式的类固醇可缩小或消除息肉。如果息肉阻塞呼吸道或导致频繁的鼻窦感染，或者掩盖了潜在的肿瘤，就需要进行手术切除。</p>
+<p>除非潜在的炎症、过敏或感染得到控制，否则息肉往往会重新生长。使用类固醇鼻喷雾剂可减缓复发。医生可能需要定期使用鼻内窥镜检查（使用小的刚性或柔性观测镜来查看鼻腔），评估和治疗持续性或反复出现问题的患者。因复发性息肉引起严重症状的患者可能需要切除或矫正部分鼻窦。大部分外科手术可以使用内窥镜（一根柔性观察管）完成。</p>
+<p>如果息肉导致鼻窦炎反复发作，生物制剂（如度普利尤单抗，一种单克隆抗体 [在实验室中用活细胞制备的抗体]）可以减少鼻窦炎的发作。生物制剂可帮助缩小息肉。</p>
+<h4 id="h17-h328">鼻内异物</h4>
+<p>儿童、智力障碍患者和精神疾病患者偶尔会将许多物品放入鼻子中，比如棉、纸、鹅卵石、珠子、种子、坚果、昆虫、按钮电池和豆子。人们也会将类似的异物放到耳朵中（见耳堵塞）。</p>
+<p>卡在鼻子中的异物特别令人担忧，因为它们可阻塞气道、导致感染而且难以取出。儿童通常不敢承认将异物放入了鼻中。很多家长只有在孩子持续性流鼻、一直流鼻涕、或者是流出的鼻涕有恶臭味、或者是儿童的一侧鼻腔呼吸道呼吸困难的时候才发现问题。</p>
+<p>医生会根据其他人看见异物被放入鼻内，或使用扩大鼻孔的小型仪器（鼻窥器）进行检查，来进行诊断。</p>
+<p>医生会对患者进行局部麻醉，然后试图用张口器和钳子将异物从鼻中取出。如果这些治疗措施无效，医生可能需要为患者使用镇静剂，或全身麻醉以取出异物。</p>
+<h4 id="h17-h329">鼻中隔穿孔</h4>
+<p>鼻内部是鼻腔，被鼻中隔分为两部分。鼻中隔由骨和软骨组成，从鼻孔向后延伸至鼻咽部。</p>
+<p>以下原因可导致鼻中隔溃疡（疱疹）和孔（穿孔）</p>
+<ul>
+<li>
+<p>鼻部手术</p>
+</li>
+<li>
+<p>反复损伤（例如反复挖鼻子）</p>
+</li>
+<li>
+<p>美容性穿孔</p>
+</li>
+<li>
+<p>暴露于毒素（例如酸类、铬、磷和铜蒸气）</p>
+</li>
+<li>
+<p>长期使用鼻喷雾剂（包括类固醇 [有时也称为糖皮质激素或皮质类固醇] 和非处方去氧肾上腺素或羟甲唑啉喷雾剂）</p>
+</li>
+<li>
+<p>通过鼻子吸入纯氧，例如通过鼻塞或鼻罩输氧</p>
+</li>
+<li>
+<p>自身免疫性疾病或感染，例如结核病、麻风病、肉芽肿性多血管炎和梅毒</p>
+</li>
+<li>
+<p>经常通过鼻子吸入可卡因（因为它会降低血液流动）</p>
+</li>
+</ul>
+<h5 id="h17-h330">鼻中隔穿孔的症状</h5>
+<p>症状可包括溃疡或穿孔周围结痂和反复鼻出血。中隔有小穿孔的人呼吸时可能有哨音。</p>
+<h5 id="h17-h331">鼻中隔穿孔的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>有时进行实验室检查和/或活检</p>
+</li>
+</ul>
+<p>医生会检查鼻子前部，并将内窥镜（一根柔性观察管）插入鼻子查看鼻中隔穿孔。如果医生怀疑穿孔是由感染或自身免疫性疾病引起的，可能会进行感染培养、其他血液检查和活检。</p>
+<h5 id="h17-h332">鼻中隔穿孔的治疗</h5>
+<ul>
+<li>
+<p>用药膏或盐水鼻腔喷雾剂治疗溃疡</p>
+</li>
+<li>
+<p>穿孔很少手术</p>
+</li>
+<li>
+<p>有时使用药物治疗感染或自身免疫性疾病</p>
+</li>
+</ul>
+<p>对于鼻中隔溃疡，莫匹罗星软膏可以减少结痂，盐水喷雾也可起到同样效果。</p>
+<p>医生有时候使用来自患者鼻子另一部分的自身组织或者柔软易弯曲塑料制成的人造膜来手术修补鼻中隔穿孔。除非发生严重出血和结痂，否则大多数穿孔不需要修补。</p>
+<p>如果穿孔是由感染或自身免疫性疾病引起的，则给予药物治疗。</p>
+<h4 id="h17-h333">鼻炎</h4>
+<p>小知识</p>
+<p>鼻炎是鼻腔黏膜的炎症和肿胀，以流涕和鼻塞为特征，通常由普通感冒或季节性过敏导致。</p>
+<ul>
+<li>
+<p>感冒和过敏是鼻炎的最常见致病原因。</p>
+</li>
+<li>
+<p>鼻炎的症状包括流鼻涕和鼻塞，还可能包括打喷嚏。</p>
+</li>
+<li>
+<p>通常，根据症状进行诊断。</p>
+</li>
+<li>
+<p>不同类型的鼻炎治疗方法不同，如抗生素、抗组胺药、手术、过敏脱敏注射（有时称为过敏针或免疫疗法）以及避免刺激物。</p>
+</li>
+</ul>
+<p>鼻炎分为过敏性和非过敏性。尽管非过敏性鼻炎可以由刺激物引起，但病因通常是病毒感染。鼻腔是上呼吸道最易遭受感染的部位。</p>
+<p>鼻炎可分为急性和慢性。急性鼻炎常由于病毒感染所致，但也可能是过敏、细菌或其他因素。慢性鼻炎常伴发慢性鼻窦炎（慢性鼻炎鼻窦炎）。</p>
+<h5 id="h17-h334">过敏性鼻炎</h5>
+<p>过敏性鼻炎是机体免疫系统对环境触发因素产生的反应导致的。最常见的致敏原为灰尘、真菌、花粉、草、树和动物。季节性过敏和常年过敏均可导致过敏性鼻炎。</p>
+<p>过敏性鼻炎的症状包括发痒、喷嚏、流清涕、鼻塞、鼻痒和易流泪。患者可能会头疼和眼睑浮肿，也可出现咳嗽和喘息。</p>
+<p>医生可能会根据患者的症状史，来诊断过敏性鼻炎。通常，患者有过敏家族史。更多详细信息可以从血液检测或皮肤检测获取。</p>
+<p>以下的治疗手段可以避免或者治疗过敏性鼻炎的症状：</p>
+<ul>
+<li>
+<p><strong>避免</strong> 接触过敏原可减轻症状，但不太容易做到。</p>
+</li>
+<li>
+<p><strong>鼻用类固醇喷雾剂</strong> （有时也称为糖皮质激素或皮质类固醇喷雾剂）可减少多种来源的鼻腔炎症，长期使用相对安全。</p>
+</li>
+<li>
+<p><strong>抗组胺药</strong> 有助于防止过敏反应，也就会防止症状出现。较早期的抗组胺药会使鼻子黏膜干燥，但其中许多药物还会引起嗜睡和其他问题，尤其在老年人中。一些较新的产品没有这么多的副作用，但需要开处方拿药。</p>
+</li>
+<li>
+<p>使用挤瓶或球形注射器用<strong>盐水溶液</strong> 冲洗鼻子（鼻腔冲洗）或根据需要使用盐水喷雾，也可以帮助缓解这些症状。</p>
+</li>
+<li>
+<p>含少量触发过敏的物质的<strong>脱敏注射</strong> （称为脱敏注射或免疫治疗，有时也称为过敏注射）有助于建立对特定环境触发因素的长期耐受，但可能需要数月甚至数年的时间才能完全起效。舌下免疫疗法（有时也称为过敏滴剂）是专为舌下给药而设计的配方。</p>
+</li>
+</ul>
+<p>抗生素对本病无效。</p>
+<h5 id="h17-h335">非过敏性鼻炎</h5>
+<h5 id="h17-h336">急性病毒性鼻炎</h5>
+<p>急性病毒性鼻炎可能由多种病毒引起，通常是 普通感冒。</p>
+<p>流清涕、打喷嚏、鼻充血、鼻后滴流、咳嗽和低热是常见的症状。</p>
+<p>通过服用减充血剂（例如喷鼻剂羟甲唑啉或去氧肾上腺素或口服伪麻黄碱），可以减轻充血。这些药物是非处方药，可以使鼻腔黏膜血管变窄（收缩）。鼻腔喷剂应仅使用3天，因为在药效消失后，黏膜肿胀通常会比以前更严重。此现象称为反弹性鼻充血。</p>
+<p>口服抗组胺药或其作为鼻用喷剂有时可以帮助控制流鼻涕，但一些会导致嗜睡，大部分导致其他问题，尤其是在老年人中（见衰老和药物）。其他药物，如肥大细胞稳定剂（其中一些也作为抗组胺药），可以控制过敏性鼻炎的症状。</p>
+<p>抗生素对急性病毒性鼻炎无效。</p>
+<h5 id="h17-h337">慢性鼻炎</h5>
+<p>慢性鼻炎通常是炎症或病毒性感染的扩散。然而，它也可能伴随某些疾病出现（罕见）。这些疾病包含梅毒、结核、鼻硬结（一种皮肤病，主要特点为鼻部首发坚硬而扁平的组织）、鼻孢子菌病（以息肉出血为特征的鼻感染）、利什曼病、芽生菌病、组织胞浆菌病和麻风病—这些疾病都是以形成炎症病变（肉芽肿）和破坏软组织、软骨和骨为特征。低湿度和空气中的刺激物也可以导致慢性鼻炎。</p>
+<p>慢性鼻炎会导致鼻塞，严重时会出现结痂，经常出血，鼻子排出粘稠的恶臭脓液。有时，部分愈合的组织会导致鼻内组织变硬和变形。</p>
+<p>减充血剂可能会缓解症状。任何潜在感染都需要做培养（检查从粘液样本中生长出的微生物，从而确定感染源是细菌还是真菌）以及适当的治疗。如果症状持续，可能需要进行活检（切除一块组织样本来在显微镜下观察）以排除癌症。</p>
+<h5 id="h17-h338">萎缩性鼻炎</h5>
+<p>萎缩性鼻炎是鼻腔黏膜变薄（萎缩）、变硬，使得鼻腔变宽而且干燥的一种慢性鼻炎。通常发生在老年人中。肉芽肿性多血管炎患者也有萎缩性鼻炎的风险。正常情况下，鼻腔黏膜纤毛上皮细胞具有分泌黏液和清除功能，但发生此病时，它会变成鳞状上皮细胞（皮肤细胞）。该疾病也可发生于鼻窦手术期间鼻内大量结构和黏膜被切除的患者身上。长期的鼻内细菌感染也是发病因素之一。</p>
+<p>在鼻子内部会形成硬皮，并会形成非常强烈的异味。患者可能会反复严重流鼻血，并会失去嗅觉（嗅觉缺失症）。</p>
+<p>治疗主要是减轻结痂和恶臭，减少感染。抗生素，如鼻内使用的莫匹罗星软膏，可杀死细菌。雌激素（喷入鼻腔或口服）和口服维生素A、D可通过促进黏膜分泌而减少结痂。有时可能需要通过手术来降低鼻腔的通畅性。</p>
+<h5 id="h17-h339">血管运动性鼻炎</h5>
+<p>血管运动性鼻炎是慢性鼻炎的一种形式。在没有过敏的情况下，会发生鼻塞和流鼻涕等常见过敏症状。可能会出现打喷嚏和鼻痒，但与其他鼻部症状相比并不常见。有些患者对刺激性物体（例如灰尘和花粉）、香水、空气污染或辛辣食物反应剧烈。症状时好时坏，干燥和寒冷的空气会加重症状。肿胀的黏膜的颜色可从鲜红色到紫色不等。有时，患者也会有鼻窦轻微炎症。但不会有充满脓的分泌物或结痂。</p>
+<p>血管运动性鼻炎的治疗需要反复试验，效果不一定理想。鼻窦炎不严重时，治疗主要是缓解症状。不吸烟和避免接触刺激物、使用加湿的中央供暖系统或蒸汽加湿，常有益于治疗。鼻用类固醇、抗胆碱能和抗组胺喷剂有时会有所帮助。不应使用鼻减充血剂喷雾剂。</p>
+<h5 id="h17-h340">药物性鼻炎</h5>
+<p>药物性鼻炎也称为反弹性鼻充血，是过度使用（通常连续使用 3
+天）鼻减轻充血喷雾和滴剂（非类固醇喷雾）而导致的严重鼻充血。相应的治疗方法是停用导致此问题的药物，并使用盐水鼻喷雾。必要时还可以使用类固醇鼻喷雾剂。</p>
+<h4 id="h17-h341">鼻窦炎</h4>
+<p>小知识</p>
+<p>鼻窦炎是鼻窦的炎症，通常由于病毒或细菌感染或过敏所致。</p>
+<ul>
+<li>
+<p>鼻窦炎最常见的症状是疼痛、压痛、鼻充血和头痛。</p>
+</li>
+<li>
+<p>鼻窦炎往往与鼻炎同时发生</p>
+</li>
+<li>
+<p>鼻窦炎的诊断依靠症状，但有时也需要计算机断层扫描和其他影像学检查。</p>
+</li>
+<li>
+<p>抗生素可以消除潜在的细菌感染。</p>
+</li>
+</ul>
+<p>鼻窦炎是最常见的疾病之一。额窦、上颌窦、筛窦和蝶窦，四组鼻窦均可发生鼻窦炎。鼻窦炎几乎总是与鼻道炎症（鼻炎）同时发生，一些医生称其为鼻炎鼻窦炎。鼻窦炎分为急性和慢性。</p>
+<p>鼻窦炎</p>
+<p>3D 模型</p>
+<h5 id="h17-h342">急性鼻窦炎</h5>
+<p>在不到 4
+周内完全消失的鼻窦炎就被界定为急性鼻窦炎。在免疫系统功能正常的患者中，急性鼻窦炎通常由病毒感染引起。由细菌引起的急性鼻窦炎并不常见。如果症状在最初出现后持续
+10 天，就应该怀疑是细菌引起的。</p>
+<p>感染通常是在堵塞鼻窦开口后引起的。此类堵塞通常由上呼吸道病毒感染引起，例如普通感冒。感冒时，肿胀的鼻腔黏膜可能将鼻窦口阻塞。鼻窦中的空气被吸入到血流，而鼻窦内部压力会降低，不仅会造成疼痛，而且会使液体进入鼻窦。这种液体是细菌滋生的温床。白血球和更多的液体就进入鼻窦内对抗细菌。此流入会增加面部压力感，导致更多疼痛。</p>
+<p>过敏也使黏膜肿胀，阻塞窦口。另外，鼻中隔偏曲患者更易发生鼻窦口阻塞。</p>
+<p>鼻窦定位</p>
+<p>鼻窦是鼻周附近骨头内的空腔。两个额窦就位于眉毛上方。两个上颌窦位于颧骨中。两组筛窦位于鼻腔两侧。两个蝶窦（未显示）位于筛窦后侧。</p>
+<h5 id="h17-h343">慢性鼻窦炎</h5>
+<p>鼻窦炎病程超过 12 周时，即为慢性鼻窦炎。全球人口中每年约有 9%
+受到慢性鼻窦炎的影响。医生不太了解慢性鼻窦炎的确切成因，但它涉及造成慢性炎症的因素。这些因素包含慢性过敏、鼻息肉和暴露在环境刺激物中（例如空气中的污染物和烟草烟雾）。常有家族史，基因易患性是因素之一。如果有细菌或真菌感染，则炎症更严重。偶尔，上牙脓肿进入上方的鼻窦腔可致上颌窦炎。</p>
+<p>鼻窦炎也可能是<strong>亚急性</strong> （持续30至90天）或 <strong>复发性</strong> （每年4次或更多次的急性鼻窦炎发作）的。</p>
+<h5 id="h17-h344">鼻窦炎的症状</h5>
+<p>急性和慢性鼻窦炎引起的症状相似，包括：</p>
+<ul>
+<li>
+<p>从鼻子中排出黄色或绿色脓液</p>
+</li>
+<li>
+<p>头痛</p>
+</li>
+<li>
+<p>面部的压力和疼痛感</p>
+</li>
+<li>
+<p>鼻充血和鼻塞</p>
+</li>
+<li>
+<p>受影响的鼻窦触痛（触摸时疼痛）和肿胀</p>
+</li>
+<li>
+<p>嗅觉能力降低（嗅觉减退）</p>
+</li>
+<li>
+<p>口气（口臭）</p>
+</li>
+<li>
+<p>排痰性咳嗽（特别是在夜间）</p>
+</li>
+</ul>
+<p>有些症状会表明哪个鼻窦被感染：</p>
+<ul>
+<li>
+<p><strong>上颌窦炎</strong> 引起紧邻眼睛下方的脸颊疼痛、牙疼和头疼。</p>
+</li>
+<li>
+<p><strong>额窦炎</strong> 会在前额上方引起头疼。</p>
+</li>
+<li>
+<p><strong>筛窦炎</strong> 引起眼睛后方和两眼之间的区域疼痛、流泪和前额上方头痛（通常描述为撕裂感）。</p>
+</li>
+<li>
+<p><strong>蝶窦炎</strong> 的疼痛位置不固定，可能位于前额或枕后。</p>
+</li>
+</ul>
+<p>患者可能感觉不适。也会出现发烧和发冷，但这样的症状可能表明感染已散播到鼻窦之外的地方。通常在急性鼻窦炎中疼痛更严重。有时，躺下或前倾时头痛和面部疼痛会加重。</p>
+<h6 id="h17-h345">鼻窦炎并发症</h6>
+<p>主要的鼻窦炎并发症是细菌感染的扩散。感染可以扩散到眼周围组织（见眼眶疾病简介）并造成视力改变或者眼周肿胀。</p>
+<p>不太常见的是，感染会扩散到眼睛，造成眼睛疼痛并影响视力。</p>
+<p>在少数情况下，感染会扩散到大脑组织（脑膜炎）并造成严重的头痛和意识模糊。患有鼻窦炎的患者如果出现了这些症状，应该立即让医生诊断。</p>
+<h5 id="h17-h346">鼻窦炎的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>有时需要行计算机断层扫描 (CT)</p>
+</li>
+<li>
+<p>有时进行鼻内窥镜和鼻窦内窥镜检查</p>
+</li>
+<li>
+<p>有时做血液检查</p>
+</li>
+</ul>
+<p>医生根据典型的症状进行诊断。CT
+可以确定鼻窦炎的范围和严重程度，但主要在人们出现并发症症状（如眼充血突出）或有慢性鼻窦炎时进行。如果患者患有上颌窦炎，可能使用X光检查牙齿，看有无牙齿脓肿。有时需要在局麻下行细的鼻内镜检查，以了解鼻窦口情况，并取分泌物做培养。此过程只需要局部麻醉，可在医生诊室完成。鼻窦炎反复发作的人应该接受血液或皮肤测试，检查是否对环境因素（如花粉、动物皮屑、尘螨）过敏，以确定是否是过敏导致了鼻窦炎。如果抗生素治疗后鼻窦炎依然存在，医生可能会通过检测特定抗体来检查患者的免疫系统，以排除免疫缺陷的可能性。可能还需要进行其他检查，以排除原发性睫状肌运动障碍或囊性纤维化等其他疾病。</p>
+<p>有时，出于其他原因（例如，对于头痛或轻度头部损伤到急诊室就诊的患者）进行头部CT检查时偶然发现慢性鼻窦炎。</p>
+<p>如果儿童鼻分泌物中有脓性物持续超过 10天并伴有极度疲劳（疲乏）和咳嗽，就应怀疑<strong>儿童鼻窦炎</strong>
+。可能出现面部疼痛不适。发烧不常见。在检查鼻子时，医生会查看流脓排出物。可以使用 CT
+扫描确认诊断，但因为担心辐射照射，通常仅对患有慢性鼻窦炎（抗生素治疗无效或出现并发症迹象）的儿童实施。</p>
+<h5 id="h17-h347">鼻窦炎的治疗</h5>
+<ul>
+<li>
+<p>改善鼻窦引流的治疗</p>
+</li>
+<li>
+<p>加药鼻喷剂</p>
+</li>
+<li>
+<p>有时使用抗生素</p>
+</li>
+<li>
+<p>当抗生素无效时，进行手术</p>
+</li>
+</ul>
+<p>急性鼻窦炎的治疗目的在于通畅引流和控制炎症。蒸气吸入；热的湿毛巾敷受累的鼻窦处；热饮有助于缓解黏膜肿胀，并促进引流。用盐水溶液冲洗鼻腔（鼻腔冲洗）或使用盐水喷雾，也可以帮助缓解这些症状。</p>
+<p>去氧肾上腺素或羟甲唑啉等喷鼻剂可缓解黏膜肿胀，可短期应用。使用时间超过 3
+天，会加重鼻塞。类似药物还有口服伪麻黄碱等，疗效可能不如前者，应避免使用。类固醇鼻用喷雾同样可以帮助缓解症状，但至少 15 天才会起效。</p>
+<p>某些类型的抗组胺药，如非索非那定、西替利嗪和氯雷他定，可能有助于缓解症状。</p>
+<h6 id="h17-h348">抗生素</h6>
+<p>对于严重（3天或更长时间的症状，如102.2℉[39℃]或以上的发烧和剧烈疼痛）或持续性（10天或更长时间）的急性鼻窦炎，给予抗生素，如阿莫西林/克拉维酸或多西环素。由于细菌对这些抗生素耐药，因此不再推荐使用阿奇霉素、头孢菌素或甲氧苄啶/磺胺甲噁唑。</p>
+<p>慢性鼻窦炎患者使用抗生素需更长时间，一般为 4 到 6 周。成人首选多西环素，而儿童首选阿莫西林/克拉维酸。</p>
+<p>如果抗生素不见效，外科手术可以冲洗鼻窦并获得分泌物做细菌培养，也可以改善引流，消除炎症。影响引流的鼻塞也可能需要手术。</p>
+<h5 id="h17-h349">真菌性鼻窦感染</h5>
+<p>在自然环境中存在的多种真菌在健康人的鼻及鼻窦都能找到。在特定的条件下真菌可以引起鼻及鼻窦严重的炎症反应。</p>
+<h6 id="h17-h350">真菌球</h6>
+<p>真菌球是 <em>曲霉</em> 菌在其他方面都健康的人体中过度生长的结果。</p>
+<p>症状包括鼻窦疼痛、鼻胀、鼻充血、流涕。</p>
+<p>需要手术打开被感染的鼻窦并去除真菌球。</p>
+<h6 id="h17-h351">侵袭性真菌性鼻窦炎</h6>
+<p>侵袭性真菌性鼻窦炎是一种非常严重的疾病，可能会迅速扩散到身体的其他部位。其通常在免疫系统被化疗或控制不好的糖尿病、白血病、淋巴瘤、多发性骨髓瘤或艾滋病等疾病破坏的人群中出现。接受类固醇和化疗等免疫抑制治疗的患者是这种疾病的高危人群。</p>
+<p>症状包括疼痛、发热、脓涕。真菌可能扩散到眼眶，使受累眼的眼球突出（突眼）及失明。</p>
+<p>诊断依靠活检结果（切取组织在显微镜下鉴别）。</p>
+<p>治疗包括手术和通过静脉给予抗真菌和抗生素药物。医生还必须治疗基础疾病，刺激低下的免疫系统，因为这种侵袭性鼻窦感染可能是致命性的。</p>
+<h6 id="h17-h352">过敏性真菌性鼻窦炎</h6>
+<p>过敏性真菌性鼻窦炎是一种慢性鼻窦炎，在此病中，真菌导致过敏反应，其特征包括显著的鼻充血以及形成鼻和鼻窦息肉。</p>
+<p>息肉会阻塞鼻腔和鼻窦开口形成慢性炎症。</p>
+<p>通常需要手术打开鼻窦并去除真菌性团块。长期治疗还需要使用类固醇（有时也称为糖皮质激素或皮质类固醇）、抗生素，有时还需要直接涂抹或口服抗真菌药物。这些药物减轻炎性反应并清除真菌。然而，即使通过长期治疗后，疾病也较易反复。</p>
+<h3 id="h17-h353">外耳疾病</h3>
+<h4 id="h17-h354">耳堵塞</h4>
+<p>小知识</p>
+<p>外耳道可能会被耳垢（耵聍）、瘢痕、肿瘤、异物或昆虫堵塞。</p>
+<p>异物是常见原因，尤其是儿童，他们通常会将异物（尤其是珠子、橡皮擦和豆类）放入耳道。</p>
+<p>Cross-Section of the Ear</p>
+<h5 id="h17-h355">耳堵塞的症状</h5>
+<p>耳堵塞可能会导致</p>
+<ul>
+<li>
+<p>瘙痒</p>
+</li>
+<li>
+<p>疼痛</p>
+</li>
+<li>
+<p>耳朵内胀满感</p>
+</li>
+<li>
+<p>暂时性听力损失</p>
+</li>
+</ul>
+<p>耳垢过多的症状可包括从瘙痒到耳内胀满感再到听力损失。但即使大量耳垢通常也不会引起任何症状。</p>
+<p>异物可能会一直被忽视，直到引起疼痛、瘙痒、感染或恶臭的脓液流出。</p>
+<h5 id="h17-h356">耳堵塞的诊断</h5>
+<ul>
+<li>医生的检查</li>
+</ul>
+<p>医生通常根据症状和体格检查的结果识别堵塞。</p>
+<p>Foreign Object in the Ear (Tick)</p>
+<p>This photo shows a tick in the external auditory canal next to the eardrum
+(tympanic membrane).</p>
+<p>CLINICA CLAROS/SCIENCE PHOTO LIBRARY</p>
+<h5 id="h17-h357">耳堵塞的治疗</h5>
+<ul>
+<li>消除耳堵塞的方法</li>
+</ul>
+<p>医生通常可根据症状和体格检查识别堵塞。</p>
+<p>在尝试清除耳垢、异物或昆虫前后，医生可能会进行听力测试，特别是如果患者还表示听力损失。如果在清除堵塞物后，患者听力没有恢复，表明堵塞物（或之前想要去除堵塞物的操作）已损坏中耳或内耳。如果患者在取出堵塞物后听力损失加重，可能是因为取出过程导致了伤害。在以小心安全的方式通过充足照明和适当器械取出耳垢或异物时，永久性的耳道或鼓膜损伤、疼痛和听力损伤是很罕见的。</p>
+<h6 id="h17-h358">去除耳垢</h6>
+<p>为了去除耳垢，医生可以使用：</p>
+<ul>
+<li>
+<p>耳垢刮匙 —一个末端带圈的器械</p>
+</li>
+<li>
+<p>吸引装置</p>
+</li>
+</ul>
+<p>这些方法比使用水冲出耳垢（灌洗）更快速和安全。有时会进行灌洗并可能联用软化耳垢的药物。如果患者患有或曾经患有鼓膜穿孔（鼓膜上有洞），绝对不能使用灌洗法，因为水会进入中耳（鼓膜另一侧的含气腔隙）并使中耳感染。同样，如果耳中存在任何排出物，请勿使用冲洗法，因为排出物可能会来自穿孔鼓膜。对于患有耳部感染、糖尿病、任何损害人体免疫系统的疾病、曾有头颈部放疗、某些耳道畸形和使用抗凝药物的人，也不应进行冲洗。使用小型吸引装置和显微镜取出耳中排出物是最安全的方式。</p>
+<p>在医生尝试取出前，某些溶剂（例如液体多库酯钠、过氧化氢、甘油或矿物油）有助于软化耳垢。但这些溶剂不得长期使用，因为可能会刺激皮肤或引起耳道内的过敏反应。人们不应该在家里试着用棉签、发夹、铅笔、耳烛或任何其它工具清除耳垢。此类尝试通常仅会导致耳垢处于更深的耳道位置，并会损伤鼓膜。在耳道内放置点燃的耳蜡清除耳垢既不有效也不安全。非常不建议这样做。</p>
+<p>一些人需要医生定期清理，因为他们的耳道狭窄，耳垢粘稠，或他们有慢性耳道皮肤病。</p>
+<p>您知道吗……</p>
+<ul>
+<li>人们不应该在家里试着用棉棒、发夹、铅笔、耳烛或其他工具清除耳垢。此类尝试通常仅会导致耳垢处于更深的耳道位置，并会损伤鼓膜。</li>
+</ul>
+<h6 id="h17-h359">去除异物</h6>
+<p>耳道内的异物应由医疗保健专业人员和（某些情况下）耳鼻喉科医师（耳、鼻和喉咙医生）取出。医生使用显微镜和特殊工具小心地取出异物。对于某些异物，医生使用小钝钩子或小型真空装置。使用小镊子可以取出带有边缘的物体（例如纸）。深入耳道的物体更难以取出，因为在这个过程中可能损伤耳膜。</p>
+<p>对很多儿童而言，通常在手术室里取出异物最为安全。在手术室中，可对儿童进行镇静或给予麻醉，以减轻疼痛并帮助他们保持不动，从而防止耳朵的额外损伤。</p>
+<p>昆虫（特别是蟑螂）可能堵塞耳道。为了杀死昆虫，医生会向耳道内注入浓稠的利多卡因（一种能够立即缓解疼痛的麻醉剂）或酒精（如果鼓膜完好无损）。几分钟后，昆虫死亡，医生就可以将其移除。</p>
+<h4 id="h17-h360">耳道感染（游泳耳）</h4>
+<h5 id="h17-h361">（急性外耳道炎）</h5>
+<p>小知识</p>
+<p>细菌可引起耳道皮肤急性感染，有时真菌也会。</p>
+<ul>
+<li>
+<p>耳道感染是由细菌（或不常见情况下由真菌）引起的。</p>
+</li>
+<li>
+<p>典型症状是疼痛和有分泌物。</p>
+</li>
+<li>
+<p>医师通过耳镜可观察到外耳道红肿、有脓液。</p>
+</li>
+<li>
+<p>医生会清除耳内残屑，开具抗生素滴耳液，嘱咐患者不要用水和棉签清理耳朵，并推荐或开具止痛药。</p>
+</li>
+</ul>
+<p>Ear Canal Infection</p>
+<p>This photo shows swelling, redness, and dried discharge resulting from an ear
+canal infection.</p>
+<p>Image courtesy of Karen McKoy, MD.</p>
+<p>感染可能累及整个耳道，如广泛性或急性外耳炎，也可能仅累及一个小区域，如脓液积聚在疖（涌）或丘疹中。恶性外耳道炎是一种罕见的非常严重的外耳感染，此感染已播散到头颅的颞骨，导致骨骼感染（骨髓炎）。</p>
+<p>外耳道炎</p>
+<p>3D 模型</p>
+<h5 id="h17-h362">耳道感染的病因</h5>
+<p>各种细菌，例如 <em>绿脓杆菌</em> 或 <em>金黄色葡萄球菌</em> <em>，</em> 可感染耳道。通常由 <em>黑曲霉</em> 或 <em>白色念珠菌</em>
+引起的真菌性耳道感染（耳霉菌症）较少见。通常，脓疱由 <em>金黄色葡萄球菌</em> 引起。</p>
+<p>某些有过敏史、牛皮癣、湿疹或脂溢性皮炎的人更易患急性外耳炎。</p>
+<p>耳道感染的<strong>常见风险因素</strong> 包括：</p>
+<ul>
+<li>
+<p>使用棉签</p>
+</li>
+<li>
+<p>清洁时损伤耳道</p>
+</li>
+<li>
+<p>耳朵里进水，尤其是游泳（称作游泳耳)时</p>
+</li>
+<li>
+<p>使用耳塞或助听器（尤其是如果未充分清洁这些器械或贴合不当）</p>
+</li>
+<li>
+<p>刺激物（例如喷发剂或染发剂）进入耳朵</p>
+</li>
+</ul>
+<p>使用棉签清洁耳朵是耳道感染的一个非常常见的风险因素。不应把棉签放到耳道里。</p>
+<h5 id="h17-h363">耳道感染的症状</h5>
+<p>急性外耳炎的症状包括疼痛、发红和分泌物。分泌物有难闻的气味，是耳内白色或黄色排出物。耳道可能不会肿胀，或只是轻微肿胀。如果肿胀严重，可能导致耳道完全闭合。若外耳道肿胀或者充满了脓液和残屑时，则有听力下降。通常，如果拉或拽外耳（耳廓）或耳道前面皮肤的皱褶和软骨（耳珠）承受压力时，耳道会感觉疼痛并受伤。</p>
+<p>如果耳道感染为真菌感染，比起疼痛，患者更容易出现剧烈瘙痒。耳内也有胀满感。由 <em>黑曲霉</em>
+引起的真菌感染通常会在耳道内形成灰黑色或黄色小点，周围环绕着棉状物质。 <em>白色念珠菌</em>
+引起的真菌感染不会导致任何可见的真菌形成，但通常会出现粘稠的乳样白色分泌物。</p>
+<p>外耳道疖可引起剧痛。当疖破溃时，耳道内有少量脓血性分泌物。</p>
+<h5 id="h17-h364">耳道感染的诊断</h5>
+<ul>
+<li>
+<p>医生检查外耳道</p>
+</li>
+<li>
+<p>有时从耳道取样培养</p>
+</li>
+</ul>
+<p>医生根据症状和对耳道的检查来诊断耳道感染。医生通过耳镜（观察耳道和鼓膜的设备）检查耳道，耳道皮肤会变红和肿胀，并有少许脓液和残屑。此外，医生会根据检查或培养（在实验室中培养脓液和残屑，以识别微生物）结果诊断真菌引起的感染。有时可以在耳道中看到真菌孢子。</p>
+<h5 id="h17-h365">耳道感染的治疗</h5>
+<ul>
+<li>
+<p>清除外耳道受感染的残屑及保持耳部干燥的预防措施</p>
+</li>
+<li>
+<p>含白醋和/或类固醇（有时也称为糖皮质激素或皮质类固醇）的滴耳液</p>
+</li>
+<li>
+<p>有时含有抗生素的滴耳液</p>
+</li>
+<li>
+<p>罕见情况下使用口服抗生素</p>
+</li>
+</ul>
+<p>在治疗各种原因引起的外耳道感染时，医生首先会使用吸引器或干棉签清除外耳道中感染的残屑。清理耳道后，听力通常会恢复到正常水平。</p>
+<p>通常，轻度耳道感染患者会使用含有白醋和类固醇（例如氢化可的松或地塞米松）的滴耳液，每天多次使用，疗程最多一周。白醋（醋酸）是有帮助的，因为细菌在酸性环境中生长不良。</p>
+<p>中度至重度感染需要抗生素滴耳液。如果外耳道肿胀严重，医生可以将小纱条塞入耳道，以使抗生素/类固醇滴耳液渗透。将纱条放置 24 至 72
+小时。这段时间过后，肿胀会减轻，使得滴耳液可以直接滴入耳道。</p>
+<p>患有严重急性外耳炎（感染扩散到耳道以外）的患者可能需要口服抗生素（例如环丙沙星）。</p>
+<p>止痛药（如对乙酰氨基酚或布洛芬）可能有助于缓解起初24～48小时内的疼痛，直到炎症消退。</p>
+<p>为了治疗真菌性耳道感染，医生需要彻底清洁耳道并滴入抗真菌滴耳液。可能需要重复清洁和治疗。一些医生认为外用酒精和白醋组合对真菌性耳道感染特别有效。外用酒精使外耳道干燥，白醋可以建立一个不允许真菌生长的酸性环境。</p>
+<p>对于细菌和真菌感染，患者应通过练习干耳预防措施（例如戴上浴帽、避免游泳）保持耳朵干燥，直到感染消除。低设置的吹风机也可用于减少耳道中的湿度和湿气。</p>
+<p>对于脓疱，可短时间敷用加热垫，并给予止痛剂以帮助止痛。热敷可加速愈合。口服抗生素。将冒头的脓疱切开，以排出脓液。</p>
+<h5 id="h17-h366">耳道感染的预防</h5>
+<p>游泳后，只要在耳内滴入含有一半外用酒精和一半白醋（醋酸）的溶液，即可防止<strong>游泳耳</strong>
+。只有当鼓膜完整（即，鼓膜内没有孔洞）时，才应进行这种治疗。酒精有利于水蒸发，醋改变了耳道的酸度。</p>
+<p>强烈建议不用棉签或其它物体清洁外耳道，因为这样会干扰外耳道正常的自洁功能，且容易将上皮残屑和耵聍推入外耳道深处。此外，这种行为可能会对外耳道的娇嫩皮肤造成轻微损伤，导致细菌感染。</p>
+<h4 id="h17-h367">耳道皮炎</h4>
+<h5 id="h17-h368">（慢性外耳道炎）</h5>
+<p>小知识</p>
+<p>耳道皮炎可导致耳道及耳道口皮肤瘙痒、结痂、脱屑和肿胀。</p>
+<p>耳道皮炎有 2 种类型：</p>
+<ul>
+<li>
+<p>接触性皮炎</p>
+</li>
+<li>
+<p>湿疹（耳湿疹样皮炎）</p>
+</li>
+</ul>
+<p>Inflamed Ear</p>
+<p>This photo shows inflammation of the outer ear and ear canal in a person with
+external otitis (swimmer's ear).</p>
+<p>DR P. MARAZZI/SCIENCE PHOTO LIBRARY</p>
+<h5 id="h17-h369">耳道皮炎的病因</h5>
+<p>耳道<strong>接触性皮炎</strong> 是对含镍耳环和众多美容产品（例如发胶、化妆水和染发剂）等触发物的过敏反应。将一些物质放入耳朵（如水或棉签）可能会使病情恶化。</p>
+<p>具有某些皮炎样疾病（例如脂溢性皮炎和银屑病）的人群可能自发产生耳道的<strong>耳部湿疹样皮炎</strong> 。</p>
+<p>由皮炎引起的皮肤刺激和皲裂可能使细菌性或真菌性耳道感染（急性外耳炎）进展。</p>
+<h5 id="h17-h370">耳道皮炎的症状</h5>
+<p>这两种类型的皮炎都会引起皮肤瘙痒、红肿、流清水或潮湿、及皮肤的脱皮、色沉和疼痛裂纹。相反，细菌感染的第一症状通常是严重的耳痛。真菌性耳道感染引起的瘙痒比疼痛更严重。</p>
+<h5 id="h17-h371">耳道皮炎的诊断</h5>
+<ul>
+<li>医生的检查</li>
+</ul>
+<p>医生通常根据症状和体格检查的结果诊断耳道皮炎。</p>
+<h5 id="h17-h372">耳道皮炎的治疗</h5>
+<ul>
+<li>
+<p>外用（严重病例可口服）类固醇（有时也称为糖皮质激素或皮质类固醇）</p>
+</li>
+<li>
+<p>对于接触性皮炎，去除过敏源</p>
+</li>
+<li>
+<p>对于耳部湿疹样皮炎，可使用醋酸铝溶液（伯罗氏溶液）</p>
+</li>
+</ul>
+<p>治疗<strong>接触性皮炎</strong>
+，患者应消除过敏诱因，尤其是含镍耳环、发胶、甚至可能是发霉的助听器。可能需要反复试验来确定过敏触发物质。医生会给患者开具含有类固醇（如氢化可的松或倍他米松）的乳膏，以减轻肿胀和瘙痒。对于更严重的耳部炎症，医生可能会开具口服类固醇（如泼尼松）。</p>
+<p>要治疗<strong>耳部湿疹样皮炎</strong> ，医生会为患者开稀醋酸铝溶液（Burow
+溶液），患者需要时就可滴入耳朵以获得舒适感。使用含有类固醇（如倍他米松）的乳膏可以减轻瘙痒和肿胀。同样的，避免所有耳道刺激，如棉签和水，也是此病治疗的一个重要部分。</p>
+<p>无论患有哪种皮炎，患者应避免将棉签、水和可能刺激耳朵的其它物体放入耳中。</p>
+<h4 id="h17-h373">恶性外耳道炎</h4>
+<h5 id="h17-h374">（颅底骨髓炎；坏死性外耳道炎）</h5>
+<p>小知识</p>
+<p>恶性外耳道炎是外耳的危险感染，其已扩散到颞骨（含有耳道的颅骨）、中耳和内耳。</p>
+<p>恶性外耳炎主要发生在免疫系统功能低下或患糖尿病的老年人中。由 <em>假单胞菌</em> 引起的外耳感染波及颞骨，可导致严重的危及生命的感染。耐甲氧西林
+<em>金黄色葡萄球菌</em> (MRSA) 也可引起这种感染。</p>
+<p>虽然名称中带有“恶性”两字，但感染不是癌性（恶性）。</p>
+<p>Cross-Section of the Ear</p>
+<h5 id="h17-h375">恶性外耳道炎的症状</h5>
+<p>患有恶性外耳炎的人会出现严重的耳痛（通常在夜间更为严重），耳部会流出恶臭的分泌物，耳道内有脓液和残屑，并且听力通常会下降。在严重的病例，随着感染沿着颅骨底部扩散，面部和头部的神经可能会麻痹。</p>
+<h5 id="h17-h376">恶性外耳道炎的诊断</h5>
+<ul>
+<li>
+<p>计算机断层扫描 (CT)</p>
+</li>
+<li>
+<p>分泌物培养</p>
+</li>
+<li>
+<p>活检</p>
+</li>
+</ul>
+<p>恶性外耳炎的诊断基于计算机断层扫描（CT）的结果。医生也会进行培养（在实验室中培养排出物样本），以识别引起感染的微生物。医师经常需要从外耳道取一小块组织在显微镜下检查（活检）以确定症状不是由癌症引起的。</p>
+<h5 id="h17-h377">恶性外耳道炎的治疗</h5>
+<ul>
+<li>
+<p>抗生素，通常通过静脉（静脉内）给药</p>
+</li>
+<li>
+<p>将类固醇（有时也称为糖皮质激素或皮质类固醇）涂抹于外耳</p>
+</li>
+<li>
+<p>有时可行高压氧治疗</p>
+</li>
+<li>
+<p>控制糖尿病或其他削弱免疫系统的疾病</p>
+</li>
+<li>
+<p>在医生诊室反复进行耳道清洁</p>
+</li>
+</ul>
+<p>恶性外耳道炎的治疗需要6周的抗生素静脉给药。但轻度感染的患者可使用高剂量抗生素进行治疗，例如口服环丙沙星。广泛骨感染的患者可能需要进行更长时间的抗生素治疗。含有环丙沙星（一种抗生素）和地塞米松（一种类固醇）的滴耳液或敷料也用于治疗恶性耳炎。</p>
+<p>一些患者可在高压氧仓中治疗（高压氧治疗）。</p>
+<p>严格控制糖尿病至关重要。如果可能，医生会停止使用任何抑制免疫系统的药物。</p>
+<p>尽管通常无需手术，但在感染消失之前，必须在诊室反复清洁并清除死皮和耳道内的炎症组织（清创术）。</p>
+<h4 id="h17-h378">软骨膜炎</h4>
+<p>小知识</p>
+<p>软骨膜炎是覆盖外耳（耳廓）软骨的组织感染或出现炎症。</p>
+<p>软骨膜炎可能由以下原因引起：</p>
+<ul>
+<li>
+<p>损伤</p>
+</li>
+<li>
+<p>烧伤</p>
+</li>
+<li>
+<p>昆虫叮咬</p>
+</li>
+<li>
+<p>耳洞饰物穿过软骨</p>
+</li>
+<li>
+<p>耳部手术</p>
+</li>
+<li>
+<p>耳部有脓疱</p>
+</li>
+<li>
+<p>耳廓表面感染扩散</p>
+</li>
+</ul>
+<p>这种感染也容易发生在有炎症性疾病（如肉芽肿伴多发性血管炎）和免疫系统受损的人群中或患有糖尿病的人群中。</p>
+<p>软骨膜炎</p>
+<p>严重软骨膜炎患者的耳廓上形成脓肿（脓包）。感染是由打耳洞引起的。</p>
+<p>照片由Bechara Ghorayeb医学博士提供。</p>
+<h5 id="h17-h379">软骨膜炎的症状</h5>
+<p>首发症状是耳廓发红、疼痛和肿胀。患者可能发烧。脓液聚集于软骨与周围结缔组织（软骨膜）之间。有时感染阻断软骨的血液供应，使软骨坏死，最终导致耳廓畸形（称作菜花耳）。软骨膜炎可以是破坏性、复发性的，且持续很久。</p>
+<h5 id="h17-h380">软骨膜炎的治疗</h5>
+<ul>
+<li>
+<p>抗生素和类固醇（有时也称为糖皮质激素或皮质类固醇）</p>
+</li>
+<li>
+<p>清除异物，尤其是耳廓软骨部位的耳洞饰物</p>
+</li>
+<li>
+<p>脓肿的热敷、切开和引流</p>
+</li>
+<li>
+<p>止痛药</p>
+</li>
+</ul>
+<p>医生会使用抗生素（例如氟喹诺酮类药物——例如环丙沙星）治疗软骨膜炎，通常还会口服类固醇。轻度感染可口服抗生素，重度感染应静脉给予抗生素，抗生素的选择取决于感染的程度和细菌的种类。</p>
+<p>医生会取出任何异物，例如耳环或碎片。</p>
+<p>如果患者有脓肿（脓包），医生会通过切口将脓液排出，从而让血液重新到达软骨，并放置小引流条 24 至 72
+小时。抗生素为口服。热敷也会起到帮助作用。医生会缝上（缝合）软骨膜与软骨，以确保正确愈合，从而避免外耳畸形。</p>
+<p>也给予止痛药。</p>
+<h4 id="h17-h381">外耳发育异常</h4>
+<p>小知识</p>
+<p>发育异常是出生时就存在的或在出生后不久发现的。外耳发育异常包括小耳症（又称小耳朵）和听（耳）道闭锁（耳道无法张开）。小耳症常伴有耳道闭锁。</p>
+<h5 id="h17-h382">小耳症</h5>
+<p>小耳症是一种发育畸形，即耳朵外部（外耳或耳廓）未充分发育。根据耳廓的发育程度，小耳症有各种不同程度。发育程度可以从一个拥有所有正常软骨的小耳朵（I
+级）到几乎没有软骨、仅由一团皮肤和软组织组成的小耳朵（III 级）。出生时没有耳廓（称为无耳畸形）的情况较为罕见。</p>
+<p>小耳症</p>
+<p>这张照片显示小且畸形的外耳（小耳症）。小耳症是一种出生缺陷。</p>
+<p>© Springer Science+Business Media</p>
+<p>擅长小耳症修复的整形外科医生通常会使用假体、患者的肋软骨或由多孔塑料材料制成的植入物重建耳廓，使其看起来正常。</p>
+<h5 id="h17-h383">耳道闭锁</h5>
+<p>耳道闭锁是仅形成部分耳道或完全未形成耳道。耳道缺失通常伴有耳膜（鼓膜）缺失及中耳与中耳骨（锤骨、砧骨和镫骨）发育不全。耳道闭锁儿童有听力损失是因为声音无法有效传入（导入）中耳和内耳。通常，这些儿童的内耳（耳蜗）是健康且发育正常的。</p>
+<p>对于一些儿童，可以进行手术打开耳道，再造鼓膜，恢复耳道和中耳到正常内耳的天然声音传导通路。尽管手术矫正耳道闭锁（称为耳道成形术）可改善听力，但很少能让患者获得可以听到所有音高（频率）的正常听力。</p>
+<p><strong>骨传导助听器</strong>
+也可用于治疗耳道闭锁。这些装置通过振动颅骨将声音传到内耳。这些助听器被连接到一块紧紧围在头周的硬金属或软带上。骨传导助听器对于双耳耳道闭锁儿童话语和语言的正常发育非常重要。</p>
+<p>特殊<strong>可植入骨锚装置</strong>
+作为装在软或硬带子上的骨传导助听器的替代品越来越受到欢迎。这些装置连在钛柱或磁性板上，这些钛柱或磁性板通过外科手术固定在颅骨中（因此称为骨锚式听力装置）。</p>
+<p>这些装置的关键特征是它们必须与颅骨骨骼紧密接触以有效地将声音传导至内耳。</p>
+<p>Cross-Section of the Ear</p>
+<h4 id="h17-h384">耳部肿瘤</h4>
+<p>小知识</p>
+<p>耳部肿瘤分癌性（恶性）和非癌性（良性）两类。大部分耳部肿瘤是因为患者看到了，或者患者发现听力下降而在就诊时被医生发现。</p>
+<h5 id="h17-h385">非癌性耳肿瘤</h5>
+<p>非癌性肿瘤可发生于外耳道并阻塞外耳道，妨碍耵聍排出，使听力下降。这类肿瘤包括</p>
+<ul>
+<li>
+<p>表皮囊肿 （有时称为皮脂腺囊肿）：充满皮肤分泌物的小囊</p>
+</li>
+<li>
+<p>骨瘤和外生骨疣：非癌性骨增生物</p>
+</li>
+<li>
+<p>瘢痕疙瘩：耳部受伤或穿耳洞后瘢痕组织的过度生长</p>
+</li>
+</ul>
+<p>常在冷水中游泳的人可能会患有外生骨疣，如潜水员和冲浪者。“冲浪耳”是耳道外生骨疣的俗语。</p>
+<p>大多数骨瘤和外生骨疣都很小，不需要治疗。对于阻塞耳道、积水和/或导致感染或听力丧失的大骨瘤和外生骨疣，最有效的治疗方法是手术切除。治疗后，听力通常会恢复到正常水平。</p>
+<p>瘢痕疙瘩可以反复注射类固醇（有时也称为糖皮质激素或皮质类固醇，例如曲安奈德），也可以通过手术切除。手术切除后，患者可能需要再次注射类固醇，甚至接受放射治疗。</p>
+<h5 id="h17-h386">癌性耳肿瘤</h5>
+<p>基底细胞癌和鳞状细胞癌是常见的皮肤癌，在重复和长时间日光照射后可能发生于耳廓。慢性耳部感染患者产生鳞状细胞癌的风险可能增高。在这些癌症第一次出现时，可以通过手术切除或放射治疗成功治疗。更为严重的癌症可能需要手术切除大部分外耳。黑色素瘤是另一种皮肤癌，扩散快速，也可在外耳道皮肤发生，必须手术切除。</p>
+<p>外耳皮肤癌示例</p>
+<p>鳞状细胞癌（耳垂）</p>
+<p>鳞状细胞癌可能呈现多种外观。这张照片显示的皮肤区域有鳞屑、结痂，且颜色比周围肤色深。经活检后诊断为鳞状细胞癌。</p>
+<p>鳞状细胞癌可能呈现多种外观。这张照片显示的皮肤区域有鳞屑、结痂，且颜色比周围肤色深。经活检后诊断为鳞状细胞癌。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>Basal Cell Carcinoma (Ear)</p>
+<p>This photo shows basal cell carcinoma, a skin cancer, on the skin of the outer
+ear.</p>
+<p>This photo shows basal cell carcinoma, a skin cancer, on the skin of the outer
+ear.</p>
+<p>SCIENCE PHOTO LIBRARY</p>
+<p>Malignant Melanoma (Earlobe)</p>
+<p>This photo shows malignant melanoma, a skin cancer, on the earlobe.</p>
+<p>This photo shows malignant melanoma, a skin cancer, on the earlobe.</p>
+<p>DR P. MARAZZI/SCIENCE PHOTO LIBRARY</p>
+<p>鳞状细胞癌（耳垂）</p>
+<p>鳞状细胞癌可能呈现多种外观。这张照片显示的皮肤区域有鳞屑、结痂，且颜色比周围肤色深。经活检后诊断为鳞状细胞癌。</p>
+<p>鳞状细胞癌可能呈现多种外观。这张照片显示的皮肤区域有鳞屑、结痂，且颜色比周围肤色深。经活检后诊断为鳞状细胞癌。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>Basal Cell Carcinoma (Ear)</p>
+<p>This photo shows basal cell carcinoma, a skin cancer, on the skin of the outer
+ear.</p>
+<p>This photo shows basal cell carcinoma, a skin cancer, on the skin of the outer
+ear.</p>
+<p>SCIENCE PHOTO LIBRARY</p>
+<p>Malignant Melanoma (Earlobe)</p>
+<p>This photo shows malignant melanoma, a skin cancer, on the earlobe.</p>
+<p>This photo shows malignant melanoma, a skin cancer, on the earlobe.</p>
+<p>DR P. MARAZZI/SCIENCE PHOTO LIBRARY</p>
+<p>耵聍腺瘤（产生耳垢的细胞癌）会在耳道的外三分之一处形成。这些肿瘤虽然不会扩散（转移）到其它区域，但可能会破坏耳道。耵聍腺瘤与耳垢堆积无关。治疗包含手术切除癌症和周边组织。</p></div>
+<div class="pager"><a href="section_16.html"><span class="dir">上一节</span>老年人健康</a><a href="section_18.html" style="text-align:right"><span class="dir">下一节</span>肝脏及胆囊疾病</a></div>
+</div>
+<button class="totop" id="totop" onclick="scrollTo(0,0)" title="回到顶部">↑</button>
+<script>
+(function(){
+  // 跨页锚点：直接定位，不要从顶部缓慢滑下来
+  if(location.hash){
+    var hit=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(hit){
+      var sb=document.documentElement.style.scrollBehavior;
+      document.documentElement.style.scrollBehavior='auto';
+      hit.scrollIntoView();
+      setTimeout(function(){document.documentElement.style.scrollBehavior=sb||'';},0);
+    }
+  }
+  var bar=document.getElementById('bar'),totop=document.getElementById('totop');
+  function onScroll(){
+    var h=document.documentElement;
+    var top=h.scrollTop||document.body.scrollTop;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(top/max*100):0)+'%';
+    totop.classList.toggle('show',top>600);
+    spy();
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // 字号
+  function setFs(d){
+    var cur=parseFloat(getComputedStyle(document.body).fontSize);
+    var n=Math.min(22,Math.max(14,cur+d*0.5));
+    document.body.style.fontSize=n+'px';
+    localStorage.setItem('docfs',n);
+  }
+  window.setFs=setFs;
+  var saved=localStorage.getItem('docfs');
+  if(saved) document.body.style.fontSize=saved+'px';
+
+  // 页码
+  var pgOn=localStorage.getItem('showpg')==='1';
+  function applyPg(){
+    document.body.classList.toggle('hide-pg',!pgOn);
+    document.getElementById('pgBtn').classList.toggle('on',pgOn);
+  }
+  window.togglePg=function(){pgOn=!pgOn;localStorage.setItem('showpg',pgOn?'1':'0');applyPg();};
+  applyPg();
+
+  // 目录筛选
+  var f=document.getElementById('olFilter');
+  f.addEventListener('input',function(){
+    var v=f.value.trim();
+    document.querySelectorAll('#outline details').forEach(function(d){
+      d.classList.toggle('hidden', v && d.textContent.indexOf(v)<0);
+      if(v) d.open=true;
+    });
+    document.querySelectorAll('#outline .leaf').forEach(function(a){
+      a.classList.toggle('hidden', v && a.textContent.indexOf(v)<0);
+    });
+  });
+
+  // 滚动高亮
+  var links={},ids=[];
+  document.querySelectorAll('#outline a[href^="#"]').forEach(function(a){
+    var id=a.getAttribute('href').slice(1); links[id]=a; ids.push(id);
+  });
+  var current=null;
+  function spy(){
+    var best=null;
+    for(var i=0;i<ids.length;i++){
+      var el=document.getElementById(ids[i]);
+      if(!el) continue;
+      if(el.getBoundingClientRect().top<120) best=ids[i]; else break;
+    }
+    if(best===current) return; current=best;
+    document.querySelectorAll('#outline a.active').forEach(function(a){a.classList.remove('active');});
+    if(best&&links[best]){
+      links[best].classList.add('active');
+      var d=links[best].closest('details'); if(d&&!d.open) d.open=true;
+    }
+  }
+
+  // 移动端点目录后关闭
+  document.querySelectorAll('#outline a').forEach(function(a){
+    a.addEventListener('click',function(){document.body.classList.remove('nav-open');});
+  });
+})();
+</script>
+</body></html>

@@ -1,0 +1,6334 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>默沙东诊疗手册 · 家庭版 · 眼疾</title><style>
+:root{
+  --bg:#f5f6f8; --paper:#ffffff; --ink:#1b1f24; --ink2:#454c54; --muted:#8b929b;
+  --line:#e9ebef; --accent:#0b6b62; --accent-soft:#e9f4f1; --warn:#b42318; --warn-soft:#fff5f4;
+  --shadow:0 1px 2px rgba(16,24,40,.04), 0 10px 30px rgba(16,24,40,.05);
+  --fs:17px; --lh:1.9; --sw:304px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:var(--fs);line-height:var(--lh);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* 顶栏 */
+.topbar{position:fixed;inset:0 0 auto 0;height:56px;z-index:60;display:flex;align-items:center;gap:12px;
+  padding:0 18px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tb-back{font-size:13.5px;color:var(--ink2);white-space:nowrap;padding:6px 10px;border-radius:8px}
+.tb-back:hover{background:#f0f2f5;text-decoration:none}
+.tb-title{font-size:14.5px;font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+.tb-tools{display:flex;align-items:center;gap:4px}
+.tb-btn{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;height:30px;min-width:30px;
+  padding:0 8px;font-size:13px;cursor:pointer;line-height:1}
+.tb-btn:hover{background:#f4f6f8;border-color:#dfe3e8}
+.tb-btn.on{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:transparent}
+.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .1s linear}
+
+/* 侧栏 */
+.sidebar{position:fixed;top:56px;left:0;bottom:0;width:var(--sw);padding:16px 12px 48px;overflow-y:auto;
+  border-right:1px solid var(--line);background:var(--bg);z-index:40}
+.sidebar::-webkit-scrollbar{width:8px}
+.sidebar::-webkit-scrollbar-thumb{background:#d8dce1;border-radius:8px}
+.ol-head{font-size:12px;letter-spacing:.12em;color:var(--muted);margin:4px 0 8px 10px}
+.ol-filter{width:100%;padding:8px 11px;border:1px solid var(--line);border-radius:9px;margin-bottom:12px;
+  font-size:13px;background:#fff;color:var(--ink);outline:none}
+.ol-filter:focus{border-color:#bfe0d8;box-shadow:0 0 0 3px var(--accent-soft)}
+.outline{font-size:13.5px;line-height:1.55}
+.outline details{margin:0}
+.outline summary{list-style:none;cursor:pointer;padding:7px 10px;border-radius:8px;font-weight:600;color:#2b3238;
+  display:flex;gap:7px;align-items:flex-start}
+.outline summary::-webkit-details-marker{display:none}
+.outline summary:before{content:"▸";font-size:10px;color:#aab1b9;line-height:1.9;flex:none;display:inline-block;transition:transform .15s}
+.outline details[open]>summary:before{transform:rotate(90deg)}
+.outline summary:hover{background:#eceff2}
+.outline .leaf{display:block;padding:7px 10px;border-radius:8px;color:var(--ink2);font-weight:600}
+.outline .leaf:hover{background:#eceff2;text-decoration:none}
+.outline .sub{padding:2px 0 8px 0}
+.outline .sub a{display:block;padding:5px 10px 5px 22px;border-radius:8px;color:#3d444c;font-size:13px;
+  line-height:1.5;font-weight:600}
+.outline .sub a.lv4{padding-left:34px;font-size:12.5px;color:#6f777f;font-weight:400}
+.outline .sub a.lv4:hover{color:#2b3238}
+.outline .sub a.lv5,.outline .sub a.lv6{display:none}
+.outline .sub a:hover{background:#eceff2;text-decoration:none}
+.outline a.active{background:var(--accent-soft)!important;color:var(--accent)!important;font-weight:600}
+.outline .hidden{display:none}
+
+/* 正文 */
+.main{margin-left:var(--sw);padding:78px 32px 120px}
+.doc{width:100%;max-width:860px;margin:0 auto;word-wrap:break-word;overflow-wrap:break-word;background:var(--paper);border-radius:16px;padding:56px 64px 88px;box-shadow:var(--shadow)}
+.doc>:first-child{margin-top:0}
+.doc h1{font-size:31px;line-height:1.32;font-weight:700;letter-spacing:-.01em;margin:0 0 10px}
+.doc h2{font-size:23px;line-height:1.45;font-weight:700;margin:2.4em 0 .7em;padding-bottom:.45em;border-bottom:1px solid var(--line)}
+.doc h3{font-size:19.5px;line-height:1.5;font-weight:700;margin:2.1em 0 .5em;scroll-margin-top:72px}
+.doc h4{font-size:17.5px;line-height:1.55;font-weight:600;margin:1.8em 0 .4em;color:#20272e;scroll-margin-top:72px}
+.doc h5{font-size:16px;line-height:1.6;font-weight:600;margin:1.6em 0 .3em;color:#586470}
+.doc p.cap{font-size:15px;line-height:1.85;color:#59636d;margin:1.2em 0 .2em;font-weight:600}
+.doc p.cap+ p{margin-top:.2em}
+.doc h6{font-size:14px;line-height:1.6;font-weight:600;margin:1.4em 0 .2em;color:#7d8791}
+.doc h2:first-of-type{margin-top:1.4em}
+.doc [id]{scroll-margin-top:74px}
+.doc p:has(> a[id]:only-child){margin:0}
+.doc p{margin:0 0 1.05em}
+.doc ul,.doc ol{margin:0 0 1.15em;padding-left:1.45em}
+.doc li{margin:.28em 0}
+.doc li>p{margin:0 0 .3em}
+.doc strong{font-weight:600;color:#101418}
+.doc em{font-style:normal;color:#2a3138;background:#fbf7ea;padding:0 .1em;border-radius:2px}
+.doc blockquote{margin:1.4em 0;padding:14px 18px;background:#f7faf9;border-left:3px solid #9dd0c5;
+  border-radius:0 10px 10px 0;color:var(--ink2);font-size:15.5px;line-height:1.8}
+.doc blockquote p:last-child{margin-bottom:0}
+.doc h1+blockquote{margin:14px 0 30px;padding:14px 18px;background:#fafbfc;border:1px solid var(--line);
+  border-left:3px solid #e2e6ea;border-radius:10px;font-size:13px;line-height:2.05;color:var(--muted)}
+.doc code{background:#f1f3f5;padding:.12em .38em;border-radius:4px;font-size:.9em;font-family:ui-monospace,Consolas,monospace}
+.doc hr{border:none;border-top:1px solid var(--line);margin:2.2em 0}
+.doc img{max-width:100%;height:auto;border-radius:10px}
+.table-wrap{overflow-x:auto;margin:1.4em 0;border:1px solid var(--line);border-radius:10px;-webkit-overflow-scrolling:touch}
+.doc table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.7}
+.doc th,.doc td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.doc th{background:#f7f9fa;font-weight:600;white-space:nowrap}
+.doc tr:last-child td{border-bottom:none}
+
+/* 页码标记 */
+.pgmark{display:flex;align-items:center;gap:14px;margin:26px 0 18px;color:#c2c8cf;
+  font-size:11px;letter-spacing:.14em;user-select:none;font-variant-numeric:tabular-nums}
+.pgmark:before,.pgmark:after{content:"";flex:1;height:1px;background:var(--line)}
+body.hide-pg .pgmark{display:none}
+
+/* 前置页折叠 */
+.front{background:#fafbfc;border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin:18px 0 26px}
+.front summary{cursor:pointer;font-size:13.5px;color:var(--muted);list-style:none}
+.front summary::-webkit-details-marker{display:none}
+.front summary:before{content:"▸ "}
+.front[open] summary:before{content:"▾ "}
+.front .inner{margin-top:14px;font-size:14px;color:var(--muted);line-height:1.8}
+.front .inner h1,.front .inner h2,.front .inner h3{font-size:15px;margin:.8em 0 .3em;border:none;padding:0}
+.front .inner .pgmark{margin:12px 0 10px}
+
+/* 翻页 */
+.pager{max-width:860px;margin:22px auto 0;display:flex;gap:12px;justify-content:space-between}
+.pager a{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 18px;
+  font-size:14px;box-shadow:var(--shadow)}
+.pager a:hover{border-color:#bfe0d8;text-decoration:none}
+.pager .dir{display:block;font-size:12px;color:var(--muted);margin-bottom:2px}
+
+.totop{position:fixed;right:26px;bottom:26px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--ink2);font-size:17px;cursor:pointer;box-shadow:var(--shadow);z-index:50;display:none}
+.totop.show{display:block}
+
+/* 导航首页 */
+.nav{max-width:1080px;margin:0 auto;padding:52px 24px 96px}
+.hero{padding:8px 4px 26px}
+.hero .kicker{font-size:12.5px;letter-spacing:.16em;color:var(--accent);margin-bottom:10px}
+.hero h1{margin:0 0 10px;font-size:34px;line-height:1.3;letter-spacing:-.015em}
+.hero p{margin:0;color:var(--ink2);font-size:15.5px;max-width:640px}
+.searchbox{margin-top:22px;display:flex;gap:10px;max-width:720px}
+.searchbox input{flex:1;padding:15px 18px;border:1px solid var(--line);border-radius:12px;font-size:16px;
+  background:#fff;box-shadow:var(--shadow);outline:none;color:var(--ink)}
+.searchbox input:focus{border-color:#bfe0d8;box-shadow:0 0 0 4px var(--accent-soft)}
+.searchbox button{padding:15px 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer}
+.results{margin-top:14px;max-width:720px}
+.result{display:block;background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 15px;margin:7px 0;font-size:14.5px}
+.result:hover{border-color:#bfe0d8;text-decoration:none}
+.result .meta{color:var(--muted);font-size:12.5px;margin-left:8px}
+
+.danger{background:var(--warn-soft);border:1px solid #f6d5d2;border-radius:14px;padding:18px 22px;margin:8px 0 4px}
+.danger h3{color:var(--warn);margin:0 0 8px;font-size:15.5px}
+.danger ul{margin:0;padding-left:20px;font-size:14.5px;color:#5d3430;line-height:1.85}
+
+.sec{margin-top:44px}
+.sec h2{font-size:19px;margin:0 0 4px;font-weight:700}
+.sec .hint{font-size:13.5px;color:var(--muted);margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;color:var(--ink2);border:1px solid var(--line);border-radius:20px;padding:7px 15px;
+  font-size:13.5px;cursor:pointer}
+.chip:hover{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+.tile h3{margin:0 0 4px;font-size:15.5px;display:flex;align-items:center;gap:8px;font-weight:600}
+.tile h3 .ico{font-size:15px;opacity:.9}
+.tile p{margin:0;font-size:13px;color:var(--muted);line-height:1.65}
+.tile-link{display:block;position:relative;transition:border-color .15s,transform .15s}
+.tile-link:after{content:"→";position:absolute;right:16px;top:14px;color:#c8d0d4;font-size:15px}
+.tile-link:hover:after{color:var(--accent)}
+.tile-link:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px)}
+.tile-link h3{margin-bottom:6px}
+.crow{display:flex;gap:14px;padding:9px 2px;border-bottom:1px solid var(--line);font-size:14px;align-items:baseline}
+.crow:last-child{border-bottom:none}
+.cname{width:112px;flex:none;color:var(--ink);font-weight:600;font-size:13.5px}
+.clinks{display:flex;flex-wrap:wrap;gap:5px 7px}
+.clinks a{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;line-height:1.7;
+  background:#eff2f4;color:#5c656d;transition:background .12s,color .12s}
+.clinks a.l{background:#f6f1ea;color:#7b6a54}
+.clinks a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.catlist{background:#fff;border:1px solid var(--line);border-radius:13px;padding:6px 20px;box-shadow:var(--shadow)}
+.tile .links{display:flex;flex-wrap:wrap;gap:6px 12px}
+.tile .links a{font-size:13px;color:var(--ink2)}
+.tile .links a:hover{color:var(--accent)}
+
+/* 首页核心关注九宫格 */
+.coregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.core{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 16px 14px;
+  position:relative;transition:border-color .15s,transform .15s,box-shadow .15s}
+.core:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px);
+  box-shadow:0 6px 18px rgba(16,24,40,.06)}
+.core .n{display:block;font-size:11px;letter-spacing:.12em;color:#b0b7bf;margin-bottom:7px;
+  font-variant-numeric:tabular-nums}
+.core b{display:block;font-size:15.5px;font-weight:600;color:var(--ink)}
+.core em{display:block;font-style:normal;font-size:13px;color:var(--muted);line-height:1.6;margin-top:4px}
+.core:after{content:"→";position:absolute;right:14px;top:14px;color:#d2d8dd;font-size:13px}
+.core:hover:after{color:var(--accent)}
+.tailnote{margin:14px 0 0;font-size:13px;color:var(--muted);line-height:1.7}
+.tailnote a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+@media (max-width:760px){
+  .coregrid{grid-template-columns:repeat(2,1fr)}
+  .core{padding:13px 14px}
+}
+@media (max-width:470px){
+  .coregrid{grid-template-columns:1fr}
+}
+.bookrow{display:flex;align-items:flex-start;gap:16px;background:#fff;border:1px solid var(--line);
+  border-radius:13px;padding:18px 20px;margin-bottom:10px;box-shadow:var(--shadow)}
+.bookrow .num{font-size:12px;color:var(--muted);letter-spacing:.1em;padding-top:3px;width:26px;flex:none}
+.bookrow h3{margin:0 0 4px;font-size:16px}
+.bookrow p{margin:0 0 8px;font-size:13.5px;color:var(--muted);line-height:1.65}
+.bookrow .tag{color:#9aa2ab!important;font-size:12.5px!important;margin-top:6px!important}
+.bookrow .open{font-size:13.5px;white-space:nowrap;padding-top:2px}
+.steps{counter-reset:s}
+.steps li{margin:.5em 0;font-size:14.5px;color:var(--ink2)}
+.foot{margin-top:52px;font-size:12.5px;color:var(--muted);line-height:1.9;border-top:1px solid var(--line);padding-top:20px}
+.notice{font-size:13px;color:var(--muted);margin-top:8px}
+
+.menu-btn{display:none}
+@media (max-width:1000px){
+  :root{--sw:0px}
+  .sidebar{transform:translateX(-100%);transition:transform .22s ease;width:290px;background:#fff}
+  body.nav-open .sidebar{transform:none;box-shadow:0 10px 40px rgba(0,0,0,.14)}
+  .main{margin-left:0;padding:74px 14px 100px}
+  .doc{padding:30px 22px 56px;border-radius:12px}
+  .doc h1{font-size:25px}.doc h2{font-size:20px}.doc h3{font-size:18px}.doc h4{font-size:16.5px}
+  .tb-title{display:none}
+  .menu-btn{display:inline-block}
+  .nav{padding:34px 16px 80px}
+  .hero h1{font-size:26px}
+  .searchbox{flex-direction:column}
+  .bookrow{flex-direction:column;gap:10px}
+}
+@media print{
+  .topbar,.sidebar,.pager,.totop,.front{display:none}
+  .main{margin:0;padding:0}
+  .doc{box-shadow:none;padding:0;max-width:none}
+  .pgmark{color:#999}
+}
+</style></head><body class="hide-pg">
+<div class="topbar">
+  <button class="tb-btn menu-btn" onclick="document.body.classList.toggle('nav-open')" title="目录">☰</button>
+  <a class="tb-back" href="../index.html">← 首页</a>
+  <div class="tb-title">默沙东诊疗手册 · 家庭版 · 眼疾</div>
+  <div class="tb-tools">
+    <button class="tb-btn" onclick="setFs(-1)" title="缩小字号">A－</button>
+    <button class="tb-btn" onclick="setFs(1)" title="放大字号">A＋</button>
+    <button class="tb-btn" id="pgBtn" onclick="togglePg()" title="显示/隐藏原书页码">页码</button>
+  </div>
+  <div class="progress"><i id="bar"></i></div>
+</div>
+<aside class="sidebar" id="sidebar">
+  <div class="ol-head">本页目录</div>
+  <input id="olFilter" class="ol-filter" placeholder="筛选标题…">
+  <nav class="outline" id="outline"><details open><summary>眼疾</summary><div class="sub"><a class="lv3" href="#h15-h2">眼的生物学</a><a class="lv4" href="#h15-h3">结构和功能</a><a class="lv4" href="#h15-h5">眼睛的保护性功能</a><a class="lv4" href="#h15-h6">年龄对眼的影响</a><a class="lv3" href="#h15-h7">眼部疾病的症状</a><a class="lv4" href="#h15-h8">视力模糊</a><a class="lv4" href="#h15-h20">眼睛凸出</a><a class="lv4" href="#h15-h30">复视</a><a class="lv4" href="#h15-h40">眼睛闪光和飞蚊症</a><a class="lv4" href="#h15-h49">眼痛</a><a class="lv4" href="#h15-h59">眼睛发红</a><a class="lv4" href="#h15-h68">眼睑肿胀</a><a class="lv4" href="#h15-h79">突发视力损失</a><a class="lv4" href="#h15-h89">瞳孔不等</a><a class="lv4" href="#h15-h99">泪眼</a><a class="lv4" href="#h15-h110">其他眼科症状</a><a class="lv3" href="#h15-h119">眼部疾病的诊断</a><a class="lv4" href="#h15-h120">眼睛检查</a><a class="lv4" href="#h15-h127">眼部疾病的检查</a><a class="lv3" href="#h15-h134">白内障</a><a class="lv4" href="#h15-h135">白内障</a><a class="lv3" href="#h15-h143">结膜和巩膜疾病</a><a class="lv4" href="#h15-h144">结膜和巩膜疾病概述</a><a class="lv4" href="#h15-h145">过敏性结膜炎</a><a class="lv4" href="#h15-h150">巩膜外层炎</a><a class="lv4" href="#h15-h152">感染性结膜炎</a><a class="lv4" href="#h15-h164">眼粘膜类天疱疮</a><a class="lv4" href="#h15-h169">睑裂斑和翼状胬肉</a><a class="lv4" href="#h15-h172">巩膜炎</a><a class="lv4" href="#h15-h177">结膜下出血</a><a class="lv4" href="#h15-h178">沙眼</a><a class="lv3" href="#h15-h184">角膜疾病</a><a class="lv4" href="#h15-h185">角膜疾病简介</a><a class="lv4" href="#h15-h186">大泡性角膜病</a><a class="lv4" href="#h15-h190">Cogan 综合征</a><a class="lv4" href="#h15-h195">角膜移植</a><a class="lv4" href="#h15-h200">角膜溃疡</a><a class="lv4" href="#h15-h206">单纯疱疹性角膜炎</a><a class="lv4" href="#h15-h211">眼部带状疱疹</a><a class="lv4" href="#h15-h217">间质性角膜炎</a><a class="lv4" href="#h15-h222">干燥性角膜结膜炎</a><a class="lv4" href="#h15-h228">圆锥形角膜</a><a class="lv4" href="#h15-h230">角膜软化症</a><a class="lv4" href="#h15-h235">周边溃疡性角膜炎</a><a class="lv4" href="#h15-h241">水疱性角膜结膜炎</a><a class="lv4" href="#h15-h246">浅层点状角膜炎</a><a class="lv3" href="#h15-h250">眼睑和泪器疾病</a><a class="lv4" href="#h15-h251">眼睑和泪器概述</a><a class="lv4" href="#h15-h252">睑缘炎</a><a class="lv4" href="#h15-h257">眼睑痉挛</a><a class="lv4" href="#h15-h258">泪小管炎</a><a class="lv4" href="#h15-h269">泪囊炎</a><a class="lv4" href="#h15-h273">泪管狭窄</a><a class="lv4" href="#h15-h276">睑内翻和睑外翻</a><a class="lv4" href="#h15-h280">眼睑肿物</a><a class="lv4" href="#h15-h284">倒睫</a><a class="lv3" href="#h15-h288">眼眶疾病</a><a class="lv4" href="#h15-h289">眼眶疾病简介</a><a class="lv4" href="#h15-h290">海绵窦血栓</a><a class="lv4" href="#h15-h296">眼眶炎症</a><a class="lv4" href="#h15-h301">眶蜂窝织炎</a><a class="lv4" href="#h15-h305">眶隔前蜂窝织炎</a><a class="lv4" href="#h15-h310">眼眶肿瘤</a><a class="lv3" href="#h15-h311">青光眼</a><a class="lv4" href="#h15-h312">青光眼</a><a class="lv3" href="#h15-h324">视神经疾病</a><a class="lv4" href="#h15-h325">视神经疾病概述</a><a class="lv4" href="#h15-h326">压迫性视神经病变</a><a class="lv4" href="#h15-h331">遗传性视神经疾病</a><a class="lv4" href="#h15-h337">缺血性视神经病变</a><a class="lv4" href="#h15-h343">营养性和中毒性视神经病变</a><a class="lv4" href="#h15-h350">视神经炎</a><a class="lv4" href="#h15-h355">视神经乳头水肿</a><a class="lv3" href="#h15-h360">屈光不正</a><a class="lv4" href="#h15-h361">屈光不正概述</a><a class="lv4" href="#h15-h367">矫正镜片</a><a class="lv4" href="#h15-h374">屈光手术</a><a class="lv3" href="#h15-h383">视网膜疾病</a><a class="lv4" href="#h15-h384">视网膜疾病概述</a><a class="lv4" href="#h15-h398">视网膜中央动脉及分支视网膜动漫闭塞</a><a class="lv4" href="#h15-h405">视网膜中央静脉及分支视网膜静脉阻塞</a><a class="lv4" href="#h15-h412">视网膜肿瘤</a><a class="lv4" href="#h15-h422">视网膜脱离</a><a class="lv4" href="#h15-h429">糖尿病视网膜病变</a><a class="lv4" href="#h15-h437">黄斑前膜</a><a class="lv4" href="#h15-h443">高血压视网膜病变</a><a class="lv4" href="#h15-h447">视网膜色素病变</a><a class="lv3" href="#h15-h452">葡萄膜炎及相关疾病</a><a class="lv4" href="#h15-h453">葡萄膜炎</a><a class="lv4" href="#h15-h458">眼内炎</a><a class="lv4" href="#h15-h463">交感性眼炎</a></div></details></nav>
+</aside>
+<div class="main">
+
+<div class="doc" id="doc"><h2 id="h15-h1">眼疾</h2>
+<h3 id="h15-h2">眼的生物学</h3>
+<h4 id="h15-h3">结构和功能</h4>
+<p>眼睛的结构与功能十分复杂。眼睛需要不断地调节进入眼内的光线量，对远近不同的物体进行聚焦，并迅速将视觉信号传输至大脑以持续产生视觉图像。</p>
+<p><strong>眼眶</strong> 是容纳眼球、肌肉、神经和血管以及产生和排出泪液的结构的骨腔。眼眶呈梨形，由若干块骨头构成。</p>
+<p>眼球内部结构</p>
+<p>眼球的外层由一个相对坚韧的白层组成，称之为<strong>巩膜</strong> （或眼白）。</p>
+<p>在眼睛前部旁受眼睑保护的区域中，巩膜被一层透明薄膜（<strong>结膜</strong> ）所覆盖，这层透明薄膜延伸至角膜边缘。结膜也覆盖眼睑的湿润内侧面和眼球。</p>
+<p>光线穿过<strong>角膜</strong>
+，进入眼睛，角膜是虹膜和瞳孔前的透明弯曲层。角膜除了作为保护性屏障覆盖在眼球前部外，同时也是将光线聚焦在眼球后部视网膜上的重要屈光介质。</p>
+<p>光线穿过角膜后，再经过<strong>瞳孔</strong> （眼睛中心的黑点）。</p>
+<p><strong>虹膜</strong>
+即眼睛中环绕瞳孔的环形彩色区域，可控制进入眼睛的光线量。当环境昏暗时，虹膜让更多光线进入眼睛（通过放大瞳孔），而当环境明亮时，则只允许较少光线进入眼睛（瞳孔收缩）。因此，瞳孔就像摄像机镜头一样根据周围环境中光线量的变化而放大和收缩。瞳孔大小由虹膜中的瞳孔括约肌和开大肌控制。</p>
+<p>虹膜的后方即是<strong>晶状体</strong> 。晶状体通过改变形状将光线聚焦在视网膜上。晶状体形状的改变是通过肌肉（称为睫状肌）的活动来实现的。</p>
+<p><strong>视网膜</strong> 上存在着对光线敏感的细胞（光感受器细胞）以及为这些细胞提供营养的血管。视网膜上最敏感的部位是一块很小的区域，称为<strong>黄斑</strong>
+，此区域充满了数百万紧密堆积的光感受器细胞（这种类型称为视锥细胞）。如同高分辨率的底片含有更密集的银粒一样，黄斑区高度密集排列的光感受器细胞也使人眼能敏锐地捕捉到细微的视觉形象。</p>
+<p>眼部概述</p>
+<p>视频</p>
+<p>每个光感受器都与神经纤维相联。源自各光感受器细胞的神经纤维汇集成束便形成了<strong>视神经</strong> 。视盘即是视神经的起始部，在眼球的后部。</p>
+<p>视网膜中的<strong>光感受器细胞</strong> 将图像转化为电信号，由视神经传递到大脑。人眼存在两种不同类型的光感受器细胞：</p>
+<p><strong>视锥细胞</strong> 负责清晰、具体的中心视力，以及色觉，主要集中在黄斑区。</p>
+<p><strong>视杆细胞</strong>
+负责夜间和周边（侧）视力。视杆细胞数量明显多于视锥细胞，对光线较为敏感，但不能感知颜色，也无法像视锥细胞那样看清中心视力范围内的细节。视杆细胞主要集中在视网膜周边部。</p>
+<p>眼球本身可分为前、后两个节段，都充满了液体。眼球内的液体形成了眼内压，有助于维持眼球的形状。</p>
+<p>眼前节（<strong>前节段</strong> ）从角膜内侧至晶状体前表面。其内填充的液体称为<strong>房水</strong>
+，为其内部各结构提供营养。眼前节分为两个房室。前房—自角膜到虹膜。后房—自虹膜到晶状体。通常，房水自后房产生，通过瞳孔缓缓流向前房，而后从位于虹膜与角膜接触部的前房角内的引流通道流出眼球。</p>
+<p>眼后节（<strong>后节段</strong> ）从晶状体后表面至视网膜。其内填充的胶状液体称为<strong>玻璃体</strong> 。</p>
+<p>追踪视路</p>
+<p>左右眼的神经信号分别沿相应的视神经纤维传导，在视交叉处汇合，而后由视路传导到大脑，形成视觉图像。两个视神经在视交叉处汇合，视交叉处位于眼球后方、垂体前方、脑前部（大脑）下方。双眼的视神经在此处分叉，其中每侧均有一半的神经纤维交叉至另一侧，并继续延伸至大脑后部。因此，右脑接受双侧视神经传导过来的左侧视野视觉信息，而左脑接受双侧视神经传导过来的右侧视野的视觉信息。左右两侧视野的中央存在重合区域，双眼都可以看到（称为双眼视）。左右眼观看同一物体时的角度稍有不同，因此大脑从左右眼接收到的信息也不同，但会有重叠信息。大脑整合信息以产生完整图像。</p>
+<h4 id="h15-h4">眼睛的肌肉、神经和血管</h4>
+<p>正是由于眼球具备各向运动的功能，从而人眼在一定范围内能从多个不同的方位看物体，而不需频繁转头（见）。每一条眼肌都由特定的颅神经支配。</p>
+<p><strong>视神经</strong> （也是颅神经的一种）将视网膜的神经冲动传导到大脑，其他颅神经将冲动传导到每一条眼肌，这些神经都经过眼眶（环绕眼球的骨腔）。</p>
+<p>每只眼由<strong>眼动脉</strong> 和<strong>视网膜中央动脉</strong> （眼动脉的分支动脉）供血。</p>
+<p>同样，由<strong>眼静脉</strong> （涡静脉）和<strong>视网膜中央静脉</strong> 将血液引流出。这些血管都通过眼球后部进出眼球。</p>
+<h4 id="h15-h5">眼睛的保护性功能</h4>
+<p>眼眶、睫毛、眼睑、结膜和泪腺都有助于保护眼睛。</p>
+<p>眼保护器</p>
+<p><strong>眼眶</strong>
+的骨性结构（眼眶是一骨性腔隙，眶内容纳有眼球、肌肉、神经、血管及分泌和排出泪液的泪器）从眼睛表面突出。当眼球以宽阔的弧度自由活动时，这些骨性结构可保护眼睛。</p>
+<p><strong>睫毛</strong>
+是长在眼睑边缘的一排短而硬的毛发。上睫毛比下睫毛长，且向上翻转。下睫毛向下翻转。睫毛如同栅栏一样，是眼睛的一道物理屏障，能防止飞虫、异物等对眼球的侵袭，轻微的刺激就能使眼睑反应性地眨眼，对眼球起到保护作用。</p>
+<p>上下<strong>眼睑</strong>
+为一薄层皮肤和肌肉，可以覆盖眼睛。受到异物、风、灰尘、昆虫强光等的刺激时，上下眼睑能反射性地迅速闭合（即眨眼），形成机械屏障，保护眼球免受伤害。看到物体逐渐接近，眼球表面接触到异物或睫毛暴露于风沙、灰尘中时，就可以触发眼睑的闭合。</p>
+<p>在眼睑的潮湿内面，<strong>结膜</strong> 自后折返向前覆盖眼球的前表面，止于角膜边缘。结膜对其下的敏感组织起着保护作用。</p>
+<p>眨眼时，眼睑将泪液涂布在眼球表面。<strong>泪液</strong>
+的成分是盐性液体，能不停地冲刷眼球表面以保持眼表的湿润，同时，也能为角膜提供氧气和营养物质，而角膜并无血管可以提供氧气和营养物质。而在闭眼时，眼睑还有助于保持眼球表面的湿润。上下眼睑的边缘都存在着一些小的腺体，能分泌油脂性物质构成泪膜的最外层，以防止泪液的蒸发，保持着眼表的湿润。泪液保持着眼表的湿润。如果缺乏泪液的滋润，透明的角膜会变得干燥、脆弱、易感染并且易混浊。泪液也可冲洗掉进入眼表面的小异物。并且，泪液中含丰富的抗体，能抵御外界的感染。因此，眼睑和泪液都是维持眼睛屈光介质清晰的重要保护性结构。</p>
+<p>泪液包含三层：水、粘液和油。<strong>泪腺</strong> 生成水层。泪腺位于眼睛的上外缘（见图
+眼泪从何而来）和结膜内，生成泪液的水性部分（水性），泪液经<strong>泪腺排泄管道</strong> 流到眼睛表面。结膜的<strong>粘液腺</strong> 生成粘液，睑缘的<strong>油脂（脂）腺</strong>
+生成油。粘液和油与泪液的水性部分混合形成更具保护性的泪膜。</p>
+<p>泪液从每只眼睛流出，流入眼睑内侧靠近鼻子的一个开口，称为<strong>泪点</strong> 。然后，泪液通过称为泪小管的微小通道排出，然后通过<strong>鼻泪管</strong> 进入鼻子。</p>
+<p>疾病</p>
+<h4 id="h15-h6">年龄对眼的影响</h4>
+<p>人到中年，眼睛晶状体的弹性降低，不易变厚，使得看近距离物体时聚焦功能下降，此种情况称为老花眼。阅读时戴眼镜或双光眼镜有助于改善老花眼症状。关于年龄对眼睛影响的更多信息，参见随衰老出现的身体变化：眼。</p>
+<p>在老年人中，眼睛的变化可能包括以下方面：</p>
+<ul>
+<li>
+<p>因多年暴露于紫外线，晶体变为黄色或褐色（白内障）</p>
+</li>
+<li>
+<p>结膜变薄</p>
+</li>
+<li>
+<p>因巩膜透明度增加而造成的蓝色调</p>
+</li>
+</ul>
+<p>随着年龄的增长，结膜中分泌黏液的细胞数量也在不断减少，泪液的分泌量也会逐渐减少。泪液的分泌量也会随年龄增长而逐渐减少，因此用于保持眼球表面湿润的泪液变少。这两种变化解释了为什么老年人更有可能出现干眼症。但是，即使眼睛正常情况下通常是干燥的，但在受刺激时也可能会产生大量眼泪，如切洋葱或有物体接触眼睛时。</p>
+<p>角膜老年环（钙和胆固醇盐的沉积）表现为角膜周边的一段或一圈灰白线条。在 60 岁以上的老年人中更常见。角膜老年环不影响视力。</p>
+<p>有些视网膜疾病更有可能发生于老年人，如黄斑变性、糖尿病视网膜病变（如患者有糖尿病）和视网膜脱离等。其他眼病，如白内障，也会变得常见。</p>
+<p>随着年龄的增长，眼轮匝肌的力量也会逐渐下降。肌力下降、重力作用，再加上年龄相关性眼睑松弛，可导致下睑下垂离开眼球表面，称为下睑外翻。这种情况称为睑外翻。有时，由于年龄相关性松弛会影响眼睑的不同部分，下眼睑向内翻，导致睫毛与眼球摩擦。这种情况称为睑内翻。当上眼睑受累时，眼睑会下垂，此病称为上睑下垂。</p>
+<p>部分老年人还会因眼眶脂肪的萎缩出现眼球向眶内凹陷。这种情况称为眼球内陷。老年人眼睑组织变得松弛，眼眶脂肪可下垂进入眼睑，使眼睑呈肿胀外观。</p>
+<p>调节瞳孔大小的肌肉的力量也会随着年龄的增长而逐渐减弱。老年人瞳孔较年轻时小，对光反射较为迟缓，在暗室下瞳孔变大也比较缓慢。因此，60岁以上的老年人走到室外或夜间遇见迎面过来的车时，常常感觉以前很刺眼的光线不那么明亮；从明处走进暗处也不易适应，常感觉视物困难。与白内障的影响相结合时，这些变化尤其令人困扰。</p>
+<p>眼部功能的其他变化也会随年龄增长而出现。即使配戴最好的眼镜，视觉敏锐度（视敏度）也会下降，尤其是在存在白内障、黄斑变性或晚期青光眼的患者中（见表格一些主要累及老年人的疾病）。由于投射到眼底视网膜的光线量减少，老年人往往需要增加照明光的亮度并提高物体与背景之间的对比度来达到较为清晰的视觉效果。老年人可能还会看到越来越多的漂浮小黑点（飞蚊症）。飞蚊症通常不会对视力造成严重干扰。</p>
+<h3 id="h15-h7">眼部疾病的症状</h3>
+<h4 id="h15-h8">视力模糊</h4>
+<p>小知识</p>
+<p>视力模糊是最普遍的视力症状。当医生谈及视力模糊时，他们通常指锐度下降或逐渐显现的清晰。单眼或双眼突发性视力完全丧失（失明）被认为是不同的情况。</p>
+<h5 id="h15-h9">视力模糊的病因</h5>
+<p>视力模糊有 4 种常见原因：</p>
+<ul>
+<li>
+<p>影响视网膜——眼睛后部的感光结构的疾病</p>
+</li>
+<li>
+<p>正常情况下透明的眼睛结构浑浊（角膜、晶状体和玻璃体——充满眼球的胶状物质），光线必须通过这些结构到达视网膜</p>
+</li>
+<li>
+<p>影响将来自眼的视觉信号带至大脑的神经通路的疾病（如视神经）</p>
+</li>
+<li>
+<p>光线在视网膜上聚焦不佳（屈光不正）</p>
+</li>
+</ul>
+<p>眼球内部结构</p>
+<p>特定的疾病可能有不止一个原因。例如，屈光（聚焦能力）会被早期白内障或控制不佳的糖尿病导致的可逆晶状体肿胀所损伤。</p>
+<p>有些导致视力模糊的疾病更有可能引起其他症状，进而促使人们就医，如眼痛和眼睛发红（例如，急性角膜疾病如擦伤、溃疡、单纯疱疹性角膜炎或眼部带状疱疹）。</p>
+<h6 id="h15-h10">常见原因</h6>
+<p>视力模糊的最常见病因包括：</p>
+<ul>
+<li>
+<p>总体来说，屈光不正（如近视眼、远视眼或散光）是最常见的病因</p>
+</li>
+<li>
+<p>年龄相关性黄斑变性</p>
+</li>
+<li>
+<p>白内障</p>
+</li>
+<li>
+<p>糖尿病引起的视网膜损伤（糖尿病视网膜病变）</p>
+</li>
+<li>
+<p>青光眼</p>
+</li>
+</ul>
+<p>何为散光?</p>
+<p>散光是指角膜或晶状体的曲率不规则。即，角膜或晶状体朝不同方向弯曲。从而导致不同平面的光线不能聚焦于同一焦点。例如，垂直方向聚焦时水平方向却不能正确聚焦（反之亦然）。曲率不规则可出现于各个平面，双眼之间也可能不一样。散光的患者（两只眼可分别进行检查）可能看某一方向的线条比其他方向的线条更为清晰。散光可通过框架眼镜或接触镜进行校正。散光常合并有近视或远视。下图是检查散光的标准图（单眼测试）：</p>
+<h6 id="h15-h11">不常见原因</h6>
+<p>可以导致视力模糊的罕见疾病包括：</p>
+<ul>
+<li>
+<p>影响视神经的遗传性疾病，被称为遗传性视神经疾病（例如，显性视神经萎缩和Leber遗传性视神经病）</p>
+</li>
+<li>
+<p>维生素 A 缺乏引起的角膜瘢痕形成（在高收入国家/地区较为罕见）</p>
+</li>
+</ul>
+<p>视力模糊的一些病因和特征</p>
+<p>视力模糊的一些病因和特征</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>视力模糊的一些病因和特征病因</th>
+<th>临床特征*</th>
+<th>诊断方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>正常透明眼睛结构的浑浊</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>白内障</td>
+<td>逐渐开始症状区别光明和黑暗的能力丧失（对比度丧失）和眩光（光周围看到光晕和眼冒金星）常见于有风险因素（如老年人或使用类固醇 [有时也称为糖皮质激素或皮质类固醇]）的人</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>外伤或感染后角膜瘢痕</td>
+<td>通常在之前有外伤或感染的人中</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>影响视网膜的疾病</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>年龄相关性黄斑变性</td>
+<td>通常症状会逐渐开始出现，但发作可能是突然性的 中心视觉（人直接看内容）比周边视觉（眼角外看到的内容）丧失更多</td>
+<td></td>
+</tr>
+<tr>
+<td>医生的检查有时会进行眼睛成像检查，例如光学相干断层扫描（眼睛后部的专门成像检查）或荧光素血管造影术（使用荧光染料拍摄眼睛后部的图像）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>视网膜感染（可能由巨细胞病毒或弓形虫寄生虫导致）</td>
+<td>通常在有 HIV 感染或其他削弱免疫系统疾病的人中经常眼睛发红或疼痛</td>
+<td>检查疑似造成感染的有机体</td>
+</tr>
+<tr>
+<td>视网膜色素病变（遗传性视网膜逐步退化）</td>
+<td>逐渐开始症状主要是夜盲症</td>
+<td>专门检查（如在不同条件下测量视网膜对光的反应），由眼科医生进行</td>
+</tr>
+<tr>
+<td>和高血压（见高血压性视网膜病变）、系统性红斑狼疮（狼疮）、糖尿病（见糖尿病视网膜病变）、瓦尔登斯特伦巨球蛋白血症、多发性骨髓瘤或能导致血液变稠（高粘滞综合征）的其他疾病等系统性疾病相关的视网膜病变（视网膜损伤）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>通常在已知有这些疾病的人中 除了视力丧失通常有其他症状</td>
+<td>医生的检查检查导致视网膜病变的疑似疾病</td>
+<td></td>
+</tr>
+<tr>
+<td>黄斑前膜</td>
+<td>风险因素（如糖尿病性视网膜病变、葡萄膜炎、视网膜脱离或眼外伤） 视物模糊或变形（如直线呈波浪状）</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>黄斑裂孔</td>
+<td>起初直视时视力模糊</td>
+<td>光学相干断层扫描</td>
+</tr>
+<tr>
+<td>视网膜静脉阻塞</td>
+<td>风险因素（例如高血压、年龄、青光眼） 无痛性视力丧失（通常突然发生）有时出现视力模糊</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>有时行荧光素血管造影术有时进行光学相干断层扫描（眼睛后部的专门成像）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>影响视神经或大脑内联接的疾病</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>开角型青光眼</td>
+<td>踩错楼梯，看不到部分手写或打印的字</td>
+<td>眼睛内部压力测量（眼压测量法），检查角膜和虹膜等眼部结构之间的角度（前房角镜检查），和视神经检查，由眼科医生进行</td>
+</tr>
+<tr>
+<td>视神经炎（视神经发炎），可能与多发性硬化相关</td>
+<td>当单眼（经常）或双眼运动时通常轻微的疼痛加剧视力部分或全部丧失 症状可能在几小时或几天内加剧对眼睑和角膜无影响</td>
+<td>通常行脑部和眼眶 MRI（使用造影剂）</td>
+</tr>
+<tr>
+<td>影响聚焦的疾病</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>屈光不正（如近视眼、远视眼和散光）</td>
+<td>视觉锐度（视敏度）随物体距离变化锐度降低可使用眼镜或针孔装置矫正</td>
+<td>验光师或眼科医生进行屈光检查</td>
+</tr>
+<tr>
+<td>* 特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。HIV=人免疫缺陷病毒；MRI=磁共振成像。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。HIV=人免疫缺陷病毒；MRI=磁共振成像。</li>
+</ul>
+<h5 id="h15-h12">视力模糊的评估</h5>
+<p>下面的信息可以帮助患者决定何时就诊并且从医生那里了解到评估过程中的预期。</p>
+<h6 id="h15-h13">警示体征</h6>
+<p>在视力模糊者中，特定的症状和特点应引起注意。它们包括：</p>
+<ul>
+<li>
+<p>视力突然变化</p>
+</li>
+<li>
+<p>严重的视力减退，尤其是仅在单眼，即使症状逐渐开始</p>
+</li>
+<li>
+<p>眼痛（眼睛运动或不运动时）</p>
+</li>
+<li>
+<p>视野特定区域丧失（被称为视野缺损）</p>
+</li>
+<li>
+<p>影响免疫系统的疾病（例如，使用化疗或其他免疫抑制剂）</p>
+</li>
+</ul>
+<h6 id="h15-h14">何时就医</h6>
+<p>有警示症状者通常应立即前往急诊科。有些情况下，全身（系统性）疾病（如糖尿病、高血压或镰状细胞病）会导致视网膜损伤，此类患者应尽快（通常在几天内）看眼科医生。但是，如果视力数月或数年来逐渐恶化，但无严重损伤，而且无警示症状，等待一周或更久通常无害。</p>
+<p>应由眼科医生或验光师进行眼睛检查。眼科医生是专门对所有类型眼睛疾病进行评估和治疗（外科和非外科）的医生。验光师是专门进行屈光不正（通过佩戴眼镜或隐形眼镜治疗）诊断和治疗的医务人员。但是，验光师通常可以诊断特定的其他眼睛疾病，然后将人们转诊给眼科医生进行治疗。如果有警示症状，患者通常去看眼科医生。</p>
+<h6 id="h15-h15">医生会怎么做</h6>
+<p>医生首先询问有关患者症状和病史的问题。医生接下来进行体检。他们在病史和体格检查中的发现，通常提示视物模糊的原因和可能需要进行的检查（参见表）。</p>
+<p>医生就患者的症状提出很多问题，因为准确了解患者所说的视力模糊很重要。例如，实际上视野部分视力丧失（视野缺损）的人可能只将这一感觉描述为视力模糊。其他眼睛症状的出现，如眼睛发红、对光敏感、眼前漂浮物、看着像闪电、斑点或星星的突然闪光感（闪光幻觉）及静止或眼睛运动时疼痛，可帮助医生确定病因。医生也询问黑暗（夜间视觉）和强光（例如，导致模糊、眼冒金星或光晕）的影响，以及患者是否佩戴矫正视力的镜片。</p>
+<p>医生也询问可能病因的症状，和是否存在已知是眼睛疾病风险因素的疾病（例如高血压、糖尿病、晚期 HIV 感染、镰状细胞病）。</p>
+<p>全部需要的可能是眼睛检查。</p>
+<p>检查<strong>视敏度</strong> （视觉锐度）是第一步。理想情况下，人站立在距离张贴或投影在墙上的标准视力表（斯内伦视力表）约 20 英尺（6
+米）处检查视敏度。如果不能进行这项检查，使用距离眼睛约 14 英寸（36
+厘米）的近视力表测量近视敏度。每只眼单独测量，另一只眼闭上。如果患者佩戴眼镜，则用患者自己的眼镜测量视敏度。有时医生让人看一个有针孔的设备。此设备通常能几乎完全校正屈光不正，但不能校正其他原因造成的视力模糊。</p>
+<p><strong>眼睛检查</strong>
+也很重要。医生使用检眼镜（一个带有放大镜的灯，光照射进眼睛后部）、裂隙灯（一个可让医生在高倍放大下检查眼睛的仪器）或同时使用检眼镜和裂隙灯仔细检查整只眼睛。检眼镜检查中通常使用眼药水散瞳。测量眼睛内部压力（眼内压）（称为眼压测量法）。</p>
+<p>症状和眼睛检查中的发现通常帮助表明病因。例如，如果使用矫正镜片或针孔眼镜时视敏度恢复且其余眼科检查结果正常，则视物模糊的病因通常是单纯的屈光不正。</p>
+<p>先前未被诊断的远视是住院患者视力模糊的常见原因。</p>
+<h6 id="h15-h16">检查</h6>
+<p>检查取决于视物模糊的疑似病因（参见表）。有全身（系统性）疾病症状者应进行适当的检查。例如，检查可能包括血压监测以及针对糖尿病、系统性红斑狼疮或 HIV
+感染的血液检查。</p>
+<h5 id="h15-h17">视力模糊的治疗</h5>
+<p>治疗潜在的疾病。矫正镜片或手术可用来改善视敏度，有时甚至当病因不仅是屈光不正时（例如，早期白内障）。</p>
+<h5 id="h15-h18">老年人须知：视力模糊</h5>
+<p>尽管视敏度通常随年龄的增长而下降，但在没有眼病的情况下，即使在老年人中，也应用眼镜或隐形眼镜将视敏度矫正至 20/20。</p>
+<h5 id="h15-h19">关键点</h5>
+<ul>
+<li>
+<p>屈光不正是视力模糊的最常见病因。</p>
+</li>
+<li>
+<p>如果问题是屈光不正，矫正透镜或手术（尤其当白内障是屈光不正变化的病因时）可通常纠正模糊强度。</p>
+</li>
+<li>
+<p>医生检查视敏度，确定是否眼镜或针孔设备可以解决该问题，如果不能，使用滴剂扩张眼部，充分检查视网膜。</p>
+</li>
+<li>
+<p>出现警示体征的患者应尽快就医。</p>
+</li>
+<li>
+<p>由于青光眼是常见的，通常需要测定眼内压。</p>
+</li>
+</ul>
+<h4 id="h15-h20">眼睛凸出</h4>
+<h5 id="h15-h21">（眼球突出；突眼）</h5>
+<p>单眼或双眼凸出或隆起被称为眼球突出。当描述由格雷夫斯病（即一种导致甲状腺过度活跃的疾病，甲状腺功能亢进症）造成的眼睛凸出时，通常使用突眼症一词。眼睛凸出和眼睛隆凸不同。有些疾病可能会改变面部和眼睛外观，但不会导致真正的眼睛凸出，这包括库欣病和重度肥胖。</p>
+<p>突眼（眼球突出）</p>
+<p>成人中眼睛凸出最常见的病因是 Graves 病，常表现为双眼凸出。</p>
+<p>© Springer Science+Business Media</p>
+<p>凸出有时导致其他症状。因为凸出可能阻止眼睑恰当地闭合，眼睛可能干燥和刺激（导致流泪）。而且，人们可能眨眼更少或出现盯视。取决于凸出的病因，人们可能有其他症状，如复视或聚焦困难。如果凸出延长，视神经被拉伸，可能损害视力。如果导致凸出的疾病也压迫视神经，视力也会受损。</p>
+<h5 id="h15-h22">眼睛凸出的病因</h5>
+<p>成年人中<strong>最常见的病因</strong> 是格雷夫斯病，导致眼睛后部和周围的组织肿胀，从而将眼球向前推。在儿童中，最常见原因是感染。</p>
+<p>其他病因不常见。这些病因包括肿瘤、出血、感染（在成年人中），较罕见是未受感染眼眶内的结构发炎（称为眼眶假瘤）。出生时就有青光眼（原发性婴幼儿型青光眼）会导致眼睛扩大，可能看上去和眼球被向前推相似。</p>
+<p>眼睛凸出的一些病因和特征</p>
+<p>眼睛凸出的一些病因和特征</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>眼睛凸出的一些病因和特征病因</th>
+<th>临床特征*</th>
+<th>检查</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Graves 病</td>
+<td><em>眼睛症状</em> ：疼痛、流泪、干燥、刺激、对光敏感、复视和视力丧失通常影响双眼 <em>一般症状</em></td>
+<td></td>
+</tr>
+<tr>
+<td>：悸动、焦虑、食欲增大、体重减轻、腹泻、不能忍受热、出汗增加和失眠</td>
+<td>血液检查以评估甲状腺功能 有时行眼眶 CT 或 MRI</td>
+<td></td>
+</tr>
+<tr>
+<td>眼眶蜂窝织炎（眼眶内组织感染）</td>
+<td>仅影响单眼眼睛发红、眼睛深处疼痛、运动眼睛时疼痛、眼睛内部和周围疼痛</td>
+<td></td>
+</tr>
+<tr>
+<td>眼睑发红和肿胀无法向所有方向完全运动眼睛视觉损伤或丧失视力发热有时先于窦炎症状</td>
+<td>脑部和眼眶 CT 或 MRI</td>
+<td></td>
+</tr>
+<tr>
+<td>眼眶中有块状物，比如肿瘤（癌性或非癌性）或血管畸形</td>
+<td>视力丧失或减退、单眼疼痛有时复视或头痛</td>
+<td>眼眶 MRI 或 CT</td>
+</tr>
+<tr>
+<td>眼球后出血（眼眶内出血）</td>
+<td>通常只影响单眼 症状突然开始视力丧失、复视和眼痛在最近有眼睛手术或眼外伤、或有出血疾病的人中</td>
+<td>眼眶 CT 或立即进行治疗</td>
+</tr>
+<tr>
+<td>* 特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>CT=计算机断层扫描；MRI=磁共振成像。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。
+CT=计算机断层扫描；MRI=磁共振成像。</li>
+</ul>
+<h5 id="h15-h23">眼睛凸出的评估</h5>
+<p>下面的信息可以帮助患者决定何时就诊并且从医生那里了解到评估过程中的预期。</p>
+<h6 id="h15-h24">警示体征</h6>
+<p>在眼睛凸出者中，特定的症状和特点需要引起注意。这些物质包括：</p>
+<ul>
+<li>
+<p>视力丧失或下降</p>
+</li>
+<li>
+<p>复视</p>
+</li>
+<li>
+<p>眼痛或发红</p>
+</li>
+<li>
+<p>头痛</p>
+</li>
+<li>
+<p>发热</p>
+</li>
+<li>
+<p>突起眼睛的脉动</p>
+</li>
+<li>
+<p>新生儿或儿童中出现的眼睛凸出</p>
+</li>
+</ul>
+<h6 id="h15-h25">何时就医</h6>
+<p>有警示症状的人们和凸出已有几天或更少时间的人们都应尽快就医。无警示症状的人们应在可能时就医，但延迟一周左右可能无害。</p>
+<h6 id="h15-h26">医生会怎么做</h6>
+<p>医生首先询问有关患者症状和病史的问题。医生接下来进行体检。他们在病史和体格检查中的发现，通常提示眼睛凸出的原因和可能需要进行的检查（见表）。</p>
+<p>医生询问：</p>
+<ul>
+<li>
+<p>凸出已经出现多久了</p>
+</li>
+<li>
+<p>是否双眼都凸出</p>
+</li>
+<li>
+<p>凸出是否正在恶化</p>
+</li>
+<li>
+<p>患者是否有其他眼睛症状，如干燥、眼泪形成增加、复试、视力丧失、刺激或疼痛</p>
+</li>
+<li>
+<p>患者是否有甲状腺功能亢进的症状，如无法忍受热、出汗增加、无意识的颤抖动作（颤动）、焦虑、食欲增加、腹泻、心悸和体重减轻</p>
+</li>
+</ul>
+<p>发展迅速的凸出（在几天中）表明不同于凸出的病因已经发展了几年。仅单眼快速凸出表明眼眶出血，可能发生在手术或外伤后，或眼眶感染或发炎。缓慢形成的凸出提示格雷夫斯病（当它累及双眼时）或眼眶内肿瘤（当它累及单眼时）。</p>
+<p>体格检查集中于眼睛。医生使用裂隙灯（一种让医生能在高倍放大下检查眼睛的仪器）检查眼睛发红、溃疡和刺激。医生检查当患者向下看时，眼睑是否和眼球运动得一样快，并检查凝视。眼睑运动慢和凝视可能表明
+Graves 病。</p>
+<p>医生也可检查可能表明甲状腺功能亢进的其他信号，如心率或血压增加、颤动和颈部甲状腺肿大或柔软。</p>
+<h6 id="h15-h27">检查</h6>
+<p>医生（通常是眼科医生）有时用一个仪器测量凸出的程度（眼球突出测量法）。当凸出仅影响单眼时，经常进行磁共振成像（MRI）或计算机断层扫描（CT）。当怀疑Graves病时，进行血液检查，以检查甲状腺是否正常。</p>
+<h5 id="h15-h28">眼睛凸出的治疗</h5>
+<p>当凸出导致严重干眼时，需要用人工泪液润滑以保护角膜（虹膜和瞳孔前的透明层）。有时如果润滑不足，或需手术以给眼睛表面提供更好的覆盖或减少凸出。</p>
+<p>其他治疗取决于凸出的病因。例如，感染使用抗生素。归因于 Graves
+病的凸出不受甲状腺疾病治疗影响，但可能随时间减轻。皮质类固醇（例如强的松）或可帮助控制格雷夫斯病或眼眶假瘤造成的肿胀。肿瘤必须手术移除。</p>
+<h5 id="h15-h29">关键点</h5>
+<ul>
+<li>
+<p>格雷夫斯病是成人中眼睛凸出的最常见病因。</p>
+</li>
+<li>
+<p>头痛、发热、眼痛或视力变化者应迅速就医。</p>
+</li>
+<li>
+<p>单眼凸出比双眼凸出更应引起关注。</p>
+</li>
+</ul>
+<h4 id="h15-h30">复视</h4>
+<h5 id="h15-h31">（复视）</h5>
+<p>复视是看到一个物体的 2
+个影像。当仅单眼睁开（单眼复视）或更常见的，双眼睁开（双眼复视）时，发生复视。当任一眼闭上时，双眼复视消失。其他症状，如眼痛、眼睛凸出或肌无力，依复视的病因，可能出现。</p>
+<h5 id="h15-h32">复视的病因</h5>
+<p>当某物扭曲通过眼镜到视网膜（眼镜后部的感光结构）的光传播时，会发生<strong>单眼复视</strong> 。可能有超过 2
+个影像。其中一个影像是正常质量（例如，亮度、对比和清晰）。另一个或几个影像质量低。</p>
+<p><strong>单眼复视</strong> 的最常见病因是：</p>
+<ul>
+<li>
+<p>眼睛的晶状体浑浊（白内障）</p>
+</li>
+<li>
+<p>角膜形状异常（例如，圆锥形角膜，即角膜从正常的圆形变为圆锥形）</p>
+</li>
+<li>
+<p>未矫正的屈光不正，通常为散光</p>
+</li>
+</ul>
+<p>屈光不正是光线在视网膜上聚焦有缺陷。散光是角膜（虹膜和瞳孔前的透明层）异常弯曲导致的屈光不正。</p>
+<p>单眼复视的其他病因包括角膜瘢痕和晶状体脱位。</p>
+<p><strong>双眼复视</strong>
+表明双眼不能对准同一物体。尽管每只眼接收各自单独的物体影像，但人们通常将物体看作一个影像。为了感知单一影像，双眼必须对齐，这样两点同时对准相同物体（被称为共轭对齐）。当双眼不能适当地对齐时，人们会看到两个质量相同的影像。有时仅仅当人们向一个特定方向极度运动眼睛时（例如，向极右、极左、极上或极下），双眼复视才变得明显。</p>
+<p><strong>双眼复视</strong> 有很多可能的病因。最常见的是：</p>
+<ul>
+<li>
+<p>控制眼睛运动的肌肉的其中一个神经麻痹（被称为第三、第四和第六颅神经）</p>
+</li>
+<li>
+<p>重症肌无力</p>
+</li>
+<li>
+<p>眼睛运动机械性阻塞</p>
+</li>
+</ul>
+<p>最常见的是，疾病影响了支配眼睛运动的肌肉（称之为眼外肌）的颅神经，于是双眼焦距无法重合。麻痹可能是单独出现的，病因可能未知。已知的病因包括通常干扰神经控制肌肉能力的疾病。例如，肌无力、肉毒中毒和影响全身肌肉（包括使眼运动的肌肉）的格林-
+巴利综合症。</p>
+<p>机械地干扰眼运动的任何事都能阻止眼睛适当对齐且造成复视。示例包括眼眶骨折时眼肌陷入以及眼眶内异常组织沉积，可能以称为格雷夫斯病的甲状腺机能亢进形式发生。</p>
+<p>双眼睁开时复视的一些病因</p>
+<p>双眼睁开时复视的一些病因</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>双眼睁开时复视的一些病因病因</th>
+<th>临床特征*</th>
+<th>诊断方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>通过神经系统影响眼肌控制的疾病†</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>某些卒中或短暂性脑缺血发作</td>
+<td>常见于老年人和有这些疾病风险因素的人（如高血压、动脉粥样硬化和糖尿病）有时言语不清、无力和/或步行困难</td>
+<td></td>
+</tr>
+<tr>
+<td>医生的检查脑的磁共振成像或计算机断层扫描</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>块状物压迫神经，如动脉中的膨胀（脑动脉瘤）或肿瘤</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>经常疼痛（如果由动脉瘤导致，则疼痛突然）并且经常神经系统功能障碍的其他症状（如肌无力、协调障碍和皮肤感觉异常）</td>
+<td>脑的磁共振成像或计算机断层扫描</td>
+<td></td>
+</tr>
+<tr>
+<td>眼睛或周围结构发炎或感染（例如，脓肿、窦炎，罕见地，颅底海绵窦血块）</td>
+<td>持续的疼痛有时发热、寒冷、疲乏、面部知觉丧失和/或眼睛凸出</td>
+<td>眼眶（有时是脑部）CT</td>
+</tr>
+<tr>
+<td>或 MRI</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>多发性硬化症</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>通常相对健康和恶化的症状相间日复一日无力，来来往往感觉异常如麻刺感、麻木、疼痛、灼热和瘙痒笨拙一条腿或一只手丧失力气或灵巧，可能变僵硬随着疾病发展，颤抖、部分或完全麻痹和无意识的肌肉收缩（痉挛状态），有时导致疼痛的抽筋缓慢、含糊不清的言语排尿和/或肠功能问题</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>脑和脊髓的 MRI</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>重症肌无力</td>
+<td>复视时隐时现 说话或吞咽困难肌无力反复使用肌肉时肌肉无力</td>
+<td>医生的检查 抗体检测、肌肉电检或两者均进行</td>
+</tr>
+<tr>
+<td>Wernicke 综合征</td>
+<td>长期酒精滥用史笨拙、协调性差和混乱</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>巨细胞动脉炎</td>
+<td>太阳穴的搏动性头痛或触痛</td>
+<td>进行血液检查以检测某些类型的炎症</td>
+</tr>
+<tr>
+<td>阻碍眼运动的疾病</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>格雷夫斯病（眼周围的肌肉和组织变厚—称为浸润性眼病—最常见于还出现甲状腺功能亢进的患者中，很少出现在甲状腺正常的人群中）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>眼睛凸出，经常眼痛或刺激，眼睛含泪，对光敏感，甲状腺肿大（甲状腺肿），胫骨皮肤变厚</td>
+<td>血液检查评估甲状腺功能</td>
+<td></td>
+</tr>
+<tr>
+<td>外伤，如眼眶骨折或血液聚集（血肿）</td>
+<td>疼痛（在明显有近期眼外伤的人中）</td>
+<td>眼眶 CT 或 MRI</td>
+</tr>
+<tr>
+<td>肿瘤（颅底附近、鼻窦或眼眶，称为眼眶肿瘤）</td>
+<td>与眼运动无关联的经常性疼痛，单眼凸出，有时神经系统功能障碍的其他症状</td>
+<td>眼眶（有时是脑部）MRI 或 CT</td>
+</tr>
+<tr>
+<td>* 特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。† 疼痛是否出现依病因而异。CT=计算机断层扫描；ECG=心电图；MRI=磁共振成像。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。† 疼痛是否出现依病因而异。CT=计算机断层扫描；ECG=心电图；MRI=磁共振成像。</li>
+</ul>
+<h5 id="h15-h33">复视的评估</h5>
+<p>很多复视病因可能非常严重。以下信息帮助人们了解何时就医及评估中的预期。</p>
+<h6 id="h15-h34">警示体征</h6>
+<p>在复视患者中，特定的症状和特点应引起注意。它们包括：</p>
+<ul>
+<li>
+<p>除复视以外的能代表神经系统功能障碍的任何症状（例如，无力或麻痹，麻木，言语或语言问题，吞咽或步行困难，眩晕，头痛，失禁或笨拙）</p>
+</li>
+<li>
+<p>眼痛</p>
+</li>
+<li>
+<p>眼睛凸出（眼球突出）</p>
+</li>
+<li>
+<p>近期眼或头外伤</p>
+</li>
+<li>
+<p>双眼复视</p>
+</li>
+</ul>
+<h6 id="h15-h35">何时就医</h6>
+<p>复视都应由医生评估，即使是暂时的。有警示症状的人应立即就医，通常去急诊科。所有复视患者，即使已经解决，也应在方便时就医，通常是几天内。</p>
+<h6 id="h15-h36">医生会怎么做</h6>
+<p>医生首先询问有关患者症状和病史的问题。医生接下来进行体检。他们在病史和体格检查中的发现，有助于提示复视的原因和可能需要进行的检查（参见表）。</p>
+<p>医生想知道复视是单眼还是双眼，是持续的还是时隐时现。他们也询问影像是并排还是一个在另一个之上，是否只有当患者向一个特定方向凝视时才出现复视。医生询问任何疼痛、前额或脸颊麻木、面神经无力、眩晕和吞咽或言语问题，因为这些症状可能表明颅神经问题。医生也询问其他神经系统问题的症状和其他疾病的症状。</p>
+<p>体格检查最重要的部分是眼睛检查。医生检查患者的视力。他们也仔细寻找单或双眼凸出、眼睑下垂，并检查瞳孔对光的反应。通过让患者随医生手指向上、下、极右、极左动眼，检查眼睛运动。医生随后使用裂隙灯（一种让医生能在高倍放大下检查眼睛的仪器）和检眼镜检查法检查眼睛的内部结构。</p>
+<p>症状和检查发现能为最可能的病因提供有用信息。例如，如果复视时隐时现并且有可能的神经系统功能障碍的其他症状，可能的病因是重症肌无力和多发性硬化。如果眼睛不指向相同方向，发生复视的凝视方向有时表明哪个颅神经功能失调。</p>
+<h6 id="h15-h37">检查</h6>
+<p>单眼复视患者通常被转诊到眼科医生（专门评估和治疗——外科和非外科——眼睛疾病的医生）。患者被转诊前无需检查。眼科医生仔细检查患者眼睛的疾病。</p>
+<p>在复视影响双眼的患者中，经常需要更多检查，因为很多疾病会导致双眼复视。检查取决于医生在病史和体格检查中的发现。</p>
+<p>大多数人需要磁共振成像（MRI）或计算机断层扫描（CT）来检测眼眶、头骨、大脑或脊髓异常。如果医生认为复视的病因是感染、动脉瘤或卒中，可能需要立即进行成像检查。</p>
+<p>在有 Graves 病症状（如眼睛凸出、眼痛、眼睛含泪和甲状腺肿大）的患者中，进行甲状腺检查（血清甲状腺素 [T4] 和促甲状腺激素 [TSH]
+水平）。可能需要检查重症肌无力和多发性硬化，尤其当复视时隐时现时。</p>
+<p>并非所有人都需要检查。有些复视无治疗便好转。如果症状和检查发现表明无严重病因，医生可建议患者定期检查眼睛几周，看医生建议任何检查之前，视觉是否好转。</p>
+<h5 id="h15-h38">复视的治疗</h5>
+<p>治疗复视最好的方法是治疗潜在的疾病。</p>
+<h5 id="h15-h39">关键点</h5>
+<ul>
+<li>
+<p>复视患者附加突然或严重疼痛、外伤或神经系统功能障碍，通常应去急诊科。</p>
+</li>
+<li>
+<p>复视可能自行消失，但患者仍需就医。</p>
+</li>
+<li>
+<p>检查最重要的部分是眼睛检查，但通常需要成像。</p>
+</li>
+</ul>
+<h4 id="h15-h40">眼睛闪光和飞蚊症</h4>
+<p>眼睛闪光是指某人对强光闪烁、闪光或不对应外部来源的光条纹的感知。眼前漂浮物是在人的视野内移动的斑点或线条，但不对应于外部物体。闪光和飞蚊症很常见。</p>
+<h5 id="h15-h41">眼前闪光和漂浮物的病因</h5>
+<p>当环境中光以外的东西刺激视网膜（眼睛后部的感光结构）时，会产生眼睛闪光感。这种刺激导致视网膜向大脑发送信号。大脑可能将信号理解为一个简单的、忽然的闪光，可能看着像闪电、斑点或星星（闪光幻觉）。闪光幻觉可能在揉眼睛时出现。</p>
+<p>当眼球内物体投影在视网膜上时即可见眼前漂浮物，视网膜是眼睛后部的感光结构。这通常被解释为在外部视野中浮动的明显物体。患者可能认为他们看到一群苍蝇、蚊虫或斑点，但随后意识到它们实际上并不存在。</p>
+<p>眼球内部结构</p>
+<p>眼前漂浮物的最常见病因是</p>
+<ul>
+<li>填充眼球的胶状物质（玻璃体）萎缩</li>
+</ul>
+<p>在年轻时，患者可能会注意到单眼或双眼视觉中偶尔出现漂浮丝条，与玻璃体的收缩有关。这些类型的飞蚊症（称为收缩或特发性玻璃体漂浮物）几乎无害。但在大概
+50~75
+岁之间，玻璃体持续萎缩，不时牵引视网膜。这些牵引可能会刺激视网膜，从而产生光的错觉，像眼前漂浮物。久而久之，作为衰老的正常进程，玻璃体通常完全脱离视网膜（玻璃体脱离）。</p>
+<p>较为少见，但较严重的病因包括</p>
+<ul>
+<li>
+<p>视网膜脱离：</p>
+</li>
+<li>
+<p>视网膜裂孔</p>
+</li>
+<li>
+<p>玻璃体出血</p>
+</li>
+<li>
+<p>玻璃体发炎</p>
+</li>
+</ul>
+<p>有时偏头痛会导致视觉症状。这些视觉症状可能是首先出现在视野中间的白色、锯齿状的闪烁线条，然后在整个视野中扩散（不是像眼前漂浮物一样的简单物体）。它们通常约20分钟后散去，视野外围的首先消失，最后视野中心的消失。它们存在时，人们可能无头痛。这些症状被称为眼性或视觉偏头痛。人们也可能有类似的症状，或一只眼部分视力丧失
+10~60 分钟，通常在偏头痛开始（被称为先兆偏头痛）之前。在这些病例中，症状由大脑中而非视网膜的一个现象导致。</p>
+<p>闪光感也可见于后脑勺受撞击时（俗称“眼冒金星”），可能是大脑视觉中枢受到刺激所致。</p>
+<p>眼部肿瘤（例如淋巴瘤）和玻璃体炎（玻璃体炎症）是飞蚊症的罕见病因。眼中有异物可能导致飞蚊症，但通常还会引起其他症状，如视力丧失、眼痛或眼发红，这些比飞蚊症更麻烦。</p>
+<p>眼前闪光和漂浮物的一些病因和特征</p>
+<p>眼前闪光和漂浮物的一些病因和特征</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>眼前闪光和漂浮物的一些病因和特征病因</th>
+<th>临床特征*</th>
+<th>诊断方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>不令人担心的眼睛疾病</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>玻璃体收缩眼前漂浮物（由于胶状物如充满眼球后部的物质，即玻璃体，收缩导致的眼前漂浮物）</td>
+<td>一些小的、半透明块或线</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>偶尔进入视野</li>
+<li>随眼移动</li>
+<li>在特定光（如明亮的阳光下）更明显</li>
+<li>可能发生在双眼，尽管不同时</li>
+</ul>
+<p>眼前漂浮物数量或类型无近期变化对视力无影响| 眼科医生检查
+玻璃体从视网膜脱离| 眼前漂浮物突然增加，通常发生于老年人中 眼前漂浮物像蜘蛛网一个大的眼前漂浮物在视野内外移动 时隐时现的闪光幻觉（闪光）| 眼科医生检查
+严重的眼睛疾病
+视网膜脱离|
+简单、突然的闪光，可能像闪电、斑点或星星（闪光幻觉），重复或不断出现视力丧失影响一个区域，通常看到的内容超过眼角（周边视觉）视力丧失在视野中扩散，像幕有时发生在有视网膜脱落风险因素（如近期眼外伤、眼睛手术或严重近视）的人中|
+眼科医生检查
+视网膜裂孔| 闪光幻觉 有时仅周边视觉中有症状| 眼科医生检查
+玻璃体出血（出血进入玻璃体）| 在有此病的危险因素（如糖尿病、视网膜裂孔、镰状细胞疾病或眼外伤）的人中 通常整个视野丧失（不仅一个或更多点）|
+由医生（通常是眼科医生）进行检查有时行视网膜超声
+玻璃体炎症（可能在 <em>弓形虫</em> 寄生虫、真菌或罕见的巨细胞病毒感染眼睛时发生或由自身免疫病导致）| 疼痛影响整个视野的视力丧失可能影响双眼在有这些感染风险因素（如晚期 HIV 感染、注射毒品，以及其他削弱免疫系统的疾病）的人中 | 眼科医生检查有时检测疑似引发感染的微生物
+和眼无关的疾病
+眼性偏头痛（导致视力症状的偏头痛）| 首先出现在视野中央的锯齿状的线，然后向外扩散，约 20 分钟后消失 有时中央视觉模糊有时视觉干扰后头痛
+有时出现在已知患偏头痛的人中| 医生的检查
+* 特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。特征只出现在单眼，除非特别指出。</p>
+<ul>
+<li>特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。特征只出现在单眼，除非特别指出。</li>
+</ul>
+<h5 id="h15-h42">眼前闪光和漂浮物的评估</h5>
+<p>Dr. Garg Talks About Floaters ...</p>
+<p>视频</p>
+<p>并非每个眼睛闪光或飞蚊症的情况都需要医生立刻评估。下面的信息可以帮助患者决定何时就诊并且从医生那里了解到评估过程中的预期。</p>
+<h5 id="h15-h43">警示体征</h5>
+<p>对于有闪光感或飞蚊症的患者，某些症状和特点应引起注意。它们包括</p>
+<ul>
+<li>
+<p>眼前漂浮物突然增加</p>
+</li>
+<li>
+<p>重复的、经常闪电般的闪光</p>
+</li>
+<li>
+<p>完全或部分视力丧失（通常感觉像部分视觉被阴影或幕所遮盖）</p>
+</li>
+<li>
+<p>近期眼睛手术或眼外伤</p>
+</li>
+<li>
+<p>眼痛</p>
+</li>
+</ul>
+<h5 id="h15-h44">何时就医</h5>
+<p>尽管通常来说闪光和飞蚊症不严重，不过有警示体征者应尽快看眼科医生。他们可能有严重的玻璃体或视网膜疾病，等待几天、有时甚至几小时，就会导致永久性失明。已经注意到少量闪光和漂浮物的无警示体征者如有可能也应就医，尽管推迟几天或更长时间可能无害。之前已出现过几次闪光或漂浮物但无其他症状的患者应找时间进行眼科检查，但什么时候并不特别重要。</p>
+<h5 id="h15-h45">医生会怎么做</h5>
+<p>医生首先询问有关患者症状和病史的问题。医生接下来进行体检。他们在病史和体格检查中的发现，通常提示闪光或飞蚊症的病因和可能需要进行的检查（参见表）。</p>
+<p>医生让患者描述闪光和眼前漂浮物，然后询问：</p>
+<ul>
+<li>
+<p>患者是什么时候注意到这些症状的</p>
+</li>
+<li>
+<p>眼前闪光和漂浮物有什么特点（例如形状、移动情况或是否复发）</p>
+</li>
+<li>
+<p>眼前漂浮物出现在单眼还是双眼</p>
+</li>
+<li>
+<p>是否看见闪光、是否丧失部分视觉或似乎被幕遮住</p>
+</li>
+<li>
+<p>是否之前有眼外伤或眼睛手术</p>
+</li>
+<li>
+<p>是否出现其他症状（如视力模糊、眼睛发红、眼痛或头痛）</p>
+</li>
+<li>
+<p>是否近视</p>
+</li>
+<li>
+<p>是否患可能影响视力的疾病，如糖尿病或免疫系统疾病</p>
+</li>
+</ul>
+<p>眼睛检查是体格检查最重要的部分。医生检查视晰度、眼球运动和瞳孔对光的反应。他们也检查眼睛发红和视力丧失区域的视野。</p>
+<p>检眼镜检查是眼睛检查最重要的部分。医生首先使用眼药水散瞳。然后他们使用检眼镜（一个带放大镜的灯，光可照射进眼睛后部）检查眼睛内部，包括尽可能多的视网膜。如果可能存在导致闪光或飞蚊症的某个严重病因，眼科医生的评估非常重要。眼科医生是专门进行眼部疾病评估和治疗（手术或非手术治疗）的医生。</p>
+<p>之后眼中滴入一滴麻醉剂以测量眼内压力（眼内压）。</p>
+<p>医生将一滴荧光染色滴入眼中，然后使用裂隙灯（一个可让医生在高倍放大下检查眼睛的仪器）检查整只眼。</p>
+<h5 id="h15-h46">检查</h5>
+<p>医生通常可以在检查过程中发现不太严重的飞蚊症病因，但如果可能存在严重疾病，医生应将患者转诊给眼科医生进行诊断。眼科医生进行更多细致的检眼镜检查，可能安排检查。例如，感染引起的玻璃体发炎，或需检查以确定造成感染的可能的生物体。</p>
+<h5 id="h15-h47">眼前闪光和漂浮物的治疗</h5>
+<p>许多闪光也是因玻璃体物质收缩所致，不需要治疗。一个例子是玻璃体收缩眼前漂浮物（由于胶状物如充满眼球后部的物质，即玻璃体，收缩导致的眼前漂浮物）。</p>
+<p>有时如果一个人有很多干扰视觉的眼前漂浮物，医生或用一个空心针从眼睛移除玻璃体，用盐水替换。此手术被称为玻璃体切除术。不过，很多医生认为眼前漂浮物不应进行玻璃体切除术，因为手术可能造成视网膜脱落或白内障，有时，眼前漂浮物后来依然存在。</p>
+<p>其他造成症状的疾病需要治疗。例如，手术修复脱落的视网膜。使用抗菌药治疗玻璃体发炎造成的感染。</p>
+<h5 id="h15-h48">关键点</h5>
+<ul>
+<li>
+<p>有闪光或眼前漂浮物但无警示体征者一般没有严重疾病。</p>
+</li>
+<li>
+<p>有闪光或眼前漂浮物和警示体征者可能需要转诊至一位眼科医生处。</p>
+</li>
+</ul>
+<h4 id="h15-h49">眼痛</h4>
+<p>小知识</p>
+<p>眼痛可能严重，似乎尖锐、酸痛或搏动性，或者人们可能只感到眼睛表面温和的刺激，或眼中有异物的感觉。眼痛的很多病因也会导致眼睛发红。根据眼痛的病因，可能出现其他症状。例如，患者可能出现视物模糊、眼睛突出或强光导致疼痛加剧。</p>
+<p>角膜（虹膜和瞳孔前的透明层）对疼痛非常敏感。很多影响角膜的疾病也影响前房（虹膜和角膜内部之间充满液体的空间），并导致控制虹膜的肌肉（睫状肌）的痉挛。当出现此类痉挛时，强光会导致肌肉收缩，疼痛加剧。</p>
+<p>眼球内部结构</p>
+<h5 id="h15-h50">眼痛的病因</h5>
+<p>导致眼痛的病因可能分为主要影响角膜的疾病、眼睛其他部位疾病和身体其他部位的、导致眼痛的疾病。</p>
+<h6 id="h15-h51">常见原因</h6>
+<p>总体上，角膜疾病是眼睛疼痛最常见的病因，尤其是：</p>
+<ul>
+<li>
+<p>角膜刮伤（角膜擦伤）</p>
+</li>
+<li>
+<p>异物</p>
+</li>
+</ul>
+<p>不过，大多数角膜疾病会造成眼痛。</p>
+<p>刮伤感或异物感可能由结膜（连结眼睑、遮盖眼前部的薄膜）或角膜的疾病造成。</p>
+<p>眼痛的一些病因和特征</p>
+<p>眼痛的一些病因和特征</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>眼痛的一些病因和特征病因</th>
+<th>临床特征*</th>
+<th>诊断方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>主要影响角膜的疾病</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>接触镜角膜炎（角膜—虹膜和瞳孔前的透明层—的炎症，因长时间佩戴接触镜所致）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>通常影响双眼眼痛且眼中有砂砾感眼睛发红、流泪，对光敏感在长时间佩戴隐形眼镜的人中</td>
+<td>医生的检查</td>
+<td></td>
+</tr>
+<tr>
+<td>角膜刮伤（擦伤） 异物（物体）</td>
+<td>眼外伤或高风险活动（例如磨削金属）后开始出现的症状，在婴幼儿中可能观察不到眨眼时受影响的眼疼痛、有异物感眼睛发红、流泪，通常对光敏感</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>角膜溃疡</td>
+<td>通常角膜上有浅灰色斑点，之后变成开放性的、疼痛的溃疡眼痛和异物感眼睛发红、流泪，对光敏感有时在有过眼外伤或戴隐形眼镜睡觉的人中</td>
+<td></td>
+</tr>
+<tr>
+<td>医生的检查溃疡样本培养，由眼科医生进行</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>流行性角膜结膜炎（红眼病——因腺病毒所致的结膜（衬于眼睑和覆盖眼睛前部的一层膜）和角膜发炎）</td>
+<td>常发生在双眼眼痛且眼中有砂砾感</td>
+<td></td>
+</tr>
+<tr>
+<td>眼睛发红、流泪，通常对光敏感通常眼睑肿胀，耳前淋巴结柔软罕见暂时的、严重的视力模糊</td>
+<td>医生的检查</td>
+<td></td>
+</tr>
+<tr>
+<td>单纯疱疹性角膜炎（由单纯疱疹病毒造成的角膜感染）</td>
+<td>通常只影响单眼 <em>早期</em> ：结膜炎后开始症状 眼睑上有水疱，有时结硬皮 <em>晚期或复发</em></td>
+<td></td>
+</tr>
+<tr>
+<td>：眼睛发红且流泪，眼痛，视觉损伤且对光敏感</td>
+<td>通常只进行医生检查 有时会对从角膜表面或眼周水疱获得的刮屑进行病毒检测</td>
+<td></td>
+</tr>
+<tr>
+<td>眼部带状疱疹（带状疱疹是由水痘-带状疱疹病毒引起的，累及面部和眼睛）</td>
+<td>通常只影响单眼 <em>早期</em> ：一侧脸、眼周围、额头带水疱和/或硬皮的疹，有时在鼻尖</td>
+<td></td>
+</tr>
+<tr>
+<td><em>晚期</em> ：眼睛发红、流泪，通常对光敏感，眼睑肿胀</td>
+<td>通常只进行医生检查有时会对从眼周水疱获得的刮屑进行病毒检测</td>
+<td></td>
+</tr>
+<tr>
+<td>Welder（紫外线）角膜炎（由于过度暴露于紫外线造成的角膜发炎）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>通常影响双眼过度暴露于紫外线（产生于电弧焊、太阳灯、雪反射太阳光，尤其是高海拔地区）几小时后症状开始眼痛且眼中有砂砾感眼睛发红、流泪，对光敏感</td>
+<td>医生的检查</td>
+<td></td>
+</tr>
+<tr>
+<td>其他眼睛疾病</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>闭角型青光眼</td>
+<td>严重眼痛和发红头痛、恶心、呕吐，暴露于光时疼痛视觉干扰如光周围光晕和/或视力降低</td>
+<td></td>
+</tr>
+<tr>
+<td>眼压测量法（测量眼内压）†用一个特殊透镜（前房角镜检查）检查眼睛排水通道，眼科医生进行</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>前葡萄膜炎（前房——虹膜和角膜之间充满液体的空腔——发炎）</td>
+<td>眼痛和对光敏感眼睛发红（尤其是角膜周围） 模糊或视力丧失经常在患自身免疫疾病或近期有眼外伤的人中</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>眼内炎（眼睛内部感染）‡</td>
+<td>仅影响单眼眼痛、严重的眼睛发红、对光敏感且视力严重下降 通常出现在最近进行过眼部手术、发生过严重眼外伤或血流感染的患者中</td>
+<td></td>
+</tr>
+<tr>
+<td>医生的检查眼睛内部液体培养，眼科医生进行</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>视神经炎（视神经发炎），可能与多发性硬化相关‡</td>
+<td>通常眼睛运动时轻度疼痛会加剧视力部分或全部丧失眼睑和角膜正常</td>
+<td>医生的检查通常行脑部和眼眶</td>
+</tr>
+<tr>
+<td>MRI（使用造影剂）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>眼眶蜂窝织炎（眼窝或眼眶内组织感染）‡</td>
+<td>仅影响单眼眼睛凸出，眼睛发红，眼睛深处疼痛，眼睛内和周围疼痛眼睑发红和肿胀无法向所有方向完全运动眼睛</td>
+<td></td>
+</tr>
+<tr>
+<td>视觉损伤或丧失视力发热有时先于窦炎症状（见下文）</td>
+<td>医生的检查通常行眼眶 CT 或 MRI</td>
+<td></td>
+</tr>
+<tr>
+<td>眼眶假瘤（炎症性和纤维性组织在眼眶中的非癌性积聚）‡</td>
+<td>眼内和周围疼痛，可能非常严重经常眼睛凸出经常不能向所有方向完全运动眼睛 眼周围肿胀</td>
+<td></td>
+</tr>
+<tr>
+<td>医生的检查通常行眼眶 CT 或 MRI有时进行活检</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>巩膜炎（称为巩膜的眼白的炎症）</td>
+<td>非常严重的疼痛，常被描述为厌光和对光敏感 眼睛流泪眼白上红或紫色斑点通常在有自身免疫疾病的人中</td>
+<td></td>
+</tr>
+<tr>
+<td>医生的检查有时行眼眶超声或 CT 检查偶尔活检</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>其他导致眼痛的疾病</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>丛集性头痛或偏头痛</td>
+<td>在之前有严重头痛发作的人中丛集性头痛: 头疼</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>一连串发作</li>
+<li>在每天同一时间出现</li>
+<li>造成严重、刺穿、刀割般疼痛，流鼻涕，眼睛含泪</li>
+</ul>
+<p>偏头痛：头疼</p>
+<ul>
+<li>可能是知觉、平衡、协调、言语或视力（如看见闪光或有盲点）的暂时干扰，被称为前兆</li>
+<li>通常造成脉动的或悸动的疼痛</li>
+<li>伴随恶心、呕吐和对声音、光和气味敏感</li>
+</ul>
+<p>| 医生的检查 有时行脑部 MRI 或 CT
+鼻窦炎| 有时眼周围肿胀但无其他眼睛症状黄色或绿色的浊涕（有时出血），头痛，头痛，或随头的位置变化的眼或面部疼痛发热，面部柔软，有时夜间排痰性咳嗽和口臭|
+医生的检查 有时行鼻窦 CT
+* 特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。疾病通常只影响单眼，除非特别指出。† 医生几乎总是使用荧光染色进行裂隙灯检查，以及测量眼内压（被称为眼压测量法）。‡ 这些病因不常见。CT=计算机断层扫描；MRI=磁共振成像。</p>
+<ul>
+<li>特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。疾病通常只影响单眼，除非特别指出。† 医生几乎总是使用荧光染色进行裂隙灯检查，以及测量眼内压（被称为眼压测量法）。‡ 这些病因不常见。CT=计算机断层扫描；MRI=磁共振成像。</li>
+</ul>
+<h5 id="h15-h52">眼痛的评估</h5>
+<p>轻度的眼睛刺激或异物感很常见，通常不严重。但是，眼中的真实疼痛可能是严重、影响视力的疾病标志。以下信息能帮助人们决定何时就医，并帮助他们了解评估中的期待。</p>
+<h6 id="h15-h53">警示体征</h6>
+<p>在眼痛者中，特定的症状和特点需要引起注意。它们包括：</p>
+<ul>
+<li>
+<p>呕吐</p>
+</li>
+<li>
+<p>看灯光时周围有光晕</p>
+</li>
+<li>
+<p>发热、发冷、疲劳或肌肉疼</p>
+</li>
+<li>
+<p>视觉锐度（视敏度）下降</p>
+</li>
+<li>
+<p>单眼或双眼凸出（眼球突出）</p>
+</li>
+<li>
+<p>无法向所有方向运动眼睛（如右、左、上和下）</p>
+</li>
+</ul>
+<h6 id="h15-h54">何时就医</h6>
+<p>有严重眼痛、眼睛发红或警示症状者应立即就医。轻度疼痛且眼睛不发红或无警示症状者，如果不适自行消失，可以等待一或两天。</p>
+<h6 id="h15-h55">医生会怎么做</h6>
+<p>医生首先询问有关患者症状和病史的问题。医生接下来进行体检。他们在病史和体格检查中的发现，通常提示眼痛的病因和可能需要进行的检查（参见表）。</p>
+<p>医生让患者描述疼痛，包括何时开始、有多严重及看向不同方向或眨眼时是否疼痛。他们询问患者是否有过眼痛，是否对光敏感，视力模糊，或是否感觉眼中好像有异物。</p>
+<p>在体格检查中，医生检查发热或流鼻涕。他们检查面部的压痛。</p>
+<p>最重要的是眼部检查，包括整只眼、眼睑和眼周围区域。医生检查：</p>
+<ul>
+<li>
+<p>眼睛是否发红</p>
+</li>
+<li>
+<p>使用标准视力表患者能看得多清晰（视敏度）</p>
+</li>
+<li>
+<p>患者能否看到视野的每一部分（视野检查）</p>
+</li>
+<li>
+<p>瞳孔对光的反应</p>
+</li>
+<li>
+<p>当受影响的眼闭上时，光照未受影响的眼是否导致受影响的眼疼痛（被称为真正畏光）</p>
+</li>
+</ul>
+<p>如果医生怀疑异物但并未看见异物，翻开眼睑寻找隐藏的异物。</p>
+<p>医生通常做裂隙灯检查。医生可在角膜上滴一滴荧光染色剂，以显示刮伤或特定种类的感染，包括溃疡。医生使用眼压测量法测量眼内压力（眼内压）。他们使用裂隙灯和/或检眼镜来检查晶状体，并使用检眼镜检查玻璃体（充满眼球的胶状物质）、视网膜（眼睛后部的感光结构）、视神经、视网膜静脉和动脉。</p>
+<p>有时发现对诊断有帮助。特别的发现或组合可能意味着特定的疾病。</p>
+<p>发现也能帮助表明或排除特定种类的疾病。</p>
+<ul>
+<li>
+<p>角膜疾病易于导致眼睛发红、流泪和疼痛。如果没有这些症状，不太可能是角膜疾病。</p>
+</li>
+<li>
+<p>眼睛表面疼痛、异物感和眨眼时疼痛表明有异物。</p>
+</li>
+<li>
+<p>带隐形眼镜者可能有角膜刮伤、角膜溃疡或隐形眼镜角膜炎。</p>
+</li>
+<li>
+<p>测眼压时，医生将一滴麻醉剂滴入眼中。如果疼痛消失，疼痛的病因可能是角膜疾病。</p>
+</li>
+<li>
+<p>深的、酸痛、搏动性疼痛通常表明可能存在严重疾病，如急性闭角型青光眼、前葡萄膜炎、巩膜炎、眼内炎、眼眶蜂窝织炎或眼眶炎性假瘤。如果此外还有眼睛肿胀、眼睛凸出或无法向所有方向运动眼睛，最可能的疾病是眼眶炎性假瘤、眼眶蜂窝织炎，或可能是严重的眼内炎。</p>
+</li>
+<li>
+<p>发热、寒战和压痛提示眼眶蜂窝织炎或鼻窦炎等感染。</p>
+</li>
+</ul>
+<h6 id="h15-h56">检查</h6>
+<p>检查需要取决于医生在病史和体格检查中的发现。通常不需要检查。但是，如果医生发现眼内压升高（可能提示青光眼），可能将患者转给眼科医生（专门进行眼睛疾病评估和治疗（外科和非外科）的医生）做前房角镜检。前房角镜是一种特殊的透镜，医生可通过前房角镜检查眼睛的引流通道，有助于确定青光眼是开角型还是闭角型。</p>
+<p>眼睛凸出以及不移动头眼睛就无法全方位移动提示眼眶蜂窝织炎或眼眶假瘤。然后进行计算机断层扫描（CT）或磁共振成像（MRI）检查这些疾病。如果怀疑窦炎但诊断不明确，或者怀疑并发症，也可以做计算机断层扫描。如果怀疑视神经炎，可进行使用染料的
+MRI 检查。</p>
+<p>如果可能是眼内炎，医生将眼内液体样本（玻璃体或房水）送往实验室。如果看起来像单纯疱疹性角膜炎或眼部带状疱疹但诊断不明确，他们可能将角膜或水疱样本送往实验室。在实验室，技术员尝试让细菌或病毒生长（培养），以确认感染、确定造成感染的生物体。</p>
+<h5 id="h15-h57">治疗眼痛</h5>
+<p>治疗眼痛的最佳方式是治疗疼痛的病因。患者可能还需要使用止痛药（如对乙酰氨基酚或非甾体类抗炎药
+[NSAID]），直到疼痛停止。有时由前葡萄膜炎或角膜疾病导致疼痛的患者也需要使用滴眼液散瞳，预防睫状肌痉挛，从而减轻光暴露时的眼痛。例如，可使用环戊酮。</p>
+<h5 id="h15-h58">关键点</h5>
+<ul>
+<li>
+<p>通常医生能在检查中确定眼痛的病因。</p>
+</li>
+<li>
+<p>有严重疼痛、眼睛发红或警示症状（呕吐、光晕、发热、视觉清晰度降低、眼睛凸出及不能向所有方向运动眼睛）的人应立即就医。</p>
+</li>
+</ul>
+<h4 id="h15-h59">眼睛发红</h4>
+<p>小知识</p>
+<p>眼睛发红指通常的眼白部分出现红色。眼睛红色或充血是因为眼睛表面的血管扩张（膨胀），将过多血液带入眼睛。红眼病通常指由某种病毒感染引起的眼睛发红。</p>
+<p>导致血管扩张的原因有：</p>
+<ul>
+<li>
+<p>感染</p>
+</li>
+<li>
+<p>过敏</p>
+</li>
+<li>
+<p>非感染引起的炎症</p>
+</li>
+<li>
+<p>突发的闭角型青光眼——眼前房内液体压力增大造成的眼内压升高。</p>
+</li>
+</ul>
+<p>可能影响眼的一些部分，最普遍的是结膜（连结眼睑和覆盖眼睛前部的薄膜），但也影响虹膜（眼睛的有色部分）、巩膜（覆盖眼睛的坚韧白色纤维层）和巩膜外层（巩膜和结膜之间的结缔组织层）。</p>
+<p>眼球内部结构</p>
+<p>罕见地，眼睛发红是唯一的眼睛症状。患者可能流泪、瘙痒、眼中有异物的感觉、对光敏感、疼痛甚至视力变化。有时人们有影响人体其他部位的症状，如流鼻涕或咳嗽，或恶心和呕吐。</p>
+<h5 id="h15-h60">眼睛发红的病因</h5>
+<p>很多疾病能导致眼睛发红。有些是急症，但有些很温和，无需治疗就消失。发红的程度不代表疾病的严重程度。出现眼痛或视力问题更可能表明严重的病因。</p>
+<p>眼睛发红的<strong>最常见病因</strong> 包括：</p>
+<ul>
+<li>
+<p>感染导致的结膜发炎（传染性结膜炎，或红眼病）</p>
+</li>
+<li>
+<p>过敏反应导致的结膜炎症（过敏性结膜炎）</p>
+</li>
+</ul>
+<p>角膜（虹膜和瞳孔前方的透明层）刮伤和眼中异物也是眼睛发红的常见病因。在这些情况中，患者更可能考虑的问题是眼外伤、眼痛或二者。角膜刮伤可能由隐形眼镜、异物或落入眼睑下的微粒所致。偶然地，非常干燥的空气会造成眼睛发红和刺激。</p>
+<p>眼睛发红的严重病因较不常见。包括角膜溃疡、单纯疱疹性角膜炎（角膜内疱疹感染）、眼部带状疱疹（眼内或眼周带状疱疹）、急性闭角型青光眼、前葡萄膜炎和巩膜炎。</p>
+<p>眼睛发红的一些病因和特征</p>
+<p>眼睛发红的一些病因和特征</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>眼睛发红的一些病因和特征病因</th>
+<th>临床特征*</th>
+<th>诊断方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>结膜疾病和巩膜外层炎†</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>过敏性或季节性结膜炎（结膜——即衬于眼睑和覆盖眼睛前部的一层膜——发炎）</td>
+<td>影响双眼</td>
+<td></td>
+</tr>
+<tr>
+<td>瘙痒或刮伤感和流泪在已知过敏或其他过敏特征（如特定季节反复流鼻涕）者中有时在使用眼药水（尤其是新霉素）的人中</td>
+<td>医生的检查</td>
+<td></td>
+</tr>
+<tr>
+<td>化学性（刺激性）结膜炎</td>
+<td>瘙痒或刮伤感和流泪暴露于可能的刺激物（如灰尘、烟、氨或氯）</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>巩膜外层炎（巩膜（即眼白）和其上覆盖的结膜之间的组织发炎）</td>
+<td>仅影响单眼 眼白上一个发红的斑点眼睛轻微的刺激</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>传染性结膜炎（红眼病）</td>
+<td>瘙痒或刮伤感，流泪，对光敏感有时眼睛分泌物和眼睑肿胀有时耳朵前部淋巴结肿大</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>结膜下出血（结膜下方出血）</td>
+<td>仅影响单眼</td>
+<td></td>
+</tr>
+<tr>
+<td>一个红色斑片或大面积发红（看起来像血液或番茄酱）无流泪、刺激、瘙痒、视力变化、疼痛及眼睛分泌物有时在有眼外伤者中，猛烈地打喷嚏者，或不让空气逸出地呼气的人中，可能发生在排便或举起重物时（被称为瓦氏动作）通常发生在已知使用抗凝血药物（如阿司匹林或华法林）的人中</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>医生的检查</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>角膜疾病‡</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>隐形眼镜角膜炎（角膜（即虹膜）和瞳孔前的透明层发炎）</td>
+<td>佩戴隐形眼镜太久的人出现眼睛疼痛、发红、流泪和对光敏感</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>角膜刮伤（擦伤）或异物（物体）</td>
+<td>眼外伤（在婴儿和幼儿中可能不被注意到）后开始症状眨眼时疼痛及异物感</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>角膜溃疡</td>
+<td>有时角膜上浅灰色斑点，随后变为开放性、疼痛的溃疡有时在有眼外伤或佩戴隐形眼镜睡觉的人中</td>
+<td>医生的检查溃疡样本培养（由眼科医生进行）</td>
+</tr>
+<tr>
+<td>流行性角膜结膜炎（红眼病——因腺病毒所致的结膜（衬于眼睑和覆盖眼睛前部的一层膜）和角膜发炎）</td>
+<td>水样分泌物眼睑肿胀、淋巴结肿大和结膜突出有时会暂时丧失视力</td>
+<td></td>
+</tr>
+<tr>
+<td>医生的检查</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>单纯疱疹性角膜炎（由单纯疱疹病毒造成的角膜感染）</td>
+<td>仅影响单眼 <em>早期</em> ：眼睑上水疱和/或结痂 <em>晚期或复发</em></td>
+<td></td>
+</tr>
+<tr>
+<td>：眼睛发红和流泪、眼痛、视觉损伤及对光敏感</td>
+<td>医生的检查有时会对从角膜表面或眼周水疱获得的刮屑进行病毒检测</td>
+<td></td>
+</tr>
+<tr>
+<td>眼部带状疱疹（带状疱疹是由水痘-带状疱疹病毒引起的，累及面部和眼睛）</td>
+<td>仅影响单眼 <em>早期</em> ：皮疹联合充满液体的水疱和/或面部一侧、眼睛周围、额头上和/或鼻尖上结痂，有时疼痛眼睛发红、流泪和眼睑肿胀 <em>晚期</em> ：眼睛发红，通常对光敏感，和通常严重疼痛</td>
+<td>医生的检查有时会对从眼周水疱获得的刮屑进行病毒检测</td>
+</tr>
+<tr>
+<td>其他疾病</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>闭角型青光眼</td>
+<td>严重眼痛和发红头痛、恶心、呕吐，暴露于光时疼痛视觉干扰如看见光晕和/或视力减退</td>
+<td></td>
+</tr>
+<tr>
+<td>测量眼睛内部压力（眼压测量）和用一种特殊透镜检查眼睛排水通道（前房角镜检查法），由眼科医生进行</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>前葡萄膜炎（前房——虹膜和角膜之间充满液体的空腔——发炎）</td>
+<td>眼痛和对光敏感 眼睛发红（尤其是角膜周围）模糊或视力丧失经常在患自身免疫疾病或近期有眼外伤的人中</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>巩膜炎（称为巩膜的眼白的炎症）</td>
+<td>疼痛，通常被描述为钻孔般，严重到足以让人从良好的睡眠中醒来对光敏感流泪眼白上红或紫色斑点通常在有自身免疫疾病的人中</td>
+<td></td>
+</tr>
+<tr>
+<td>医生的检查有时行眼眶超声或 CT 检查偶尔活检</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>* 特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。† 结膜疾病通常会导致瘙痒或发痒感、流泪、大面积眼睛发红和经常对光敏感。它们通常不导致疼痛和视力变化。‡ 角膜疾病通常会导致疼痛（尤其当眼睛暴露于光线时）、流泪和偶尔视力受损。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。† 结膜疾病通常会导致瘙痒或发痒感、流泪、大面积眼睛发红和经常对光敏感。它们通常不导致疼痛和视力变化。‡ 角膜疾病通常会导致疼痛（尤其当眼睛暴露于光线时）、流泪和偶尔视力受损。</li>
+</ul>
+<h5 id="h15-h61">眼睛发红的评估</h5>
+<p>并非每个眼睛发红病例都需要医生评估。以下信息能帮助人们决定何时就医，并了解检查中的预期。在大多数病例中，眼睛发红者可由一般的医务人员评估，而非眼科医生（专门进行眼睛评估和治疗——外科和非外科——的医生）。</p>
+<h6 id="h15-h62">警示体征</h6>
+<p>在眼睛发红者中，特定的症状和特点要引起注意。它们包括：</p>
+<ul>
+<li>
+<p>突然的、严重疼痛和呕吐</p>
+</li>
+<li>
+<p>面部皮疹尤其是眼睛周围和鼻尖</p>
+</li>
+<li>
+<p>视觉锐度（视敏度）下降</p>
+</li>
+<li>
+<p>角膜上开放性溃疡</p>
+</li>
+</ul>
+<h6 id="h15-h63">何时就医</h6>
+<p>深部眼痛应与刺激相区别。有警示症状，尤其是深层疼痛或视力改变者应立即就医。如果没有警示症状，可等待几天，但患者可能想要迅速就诊，以便可以快速开始治疗。</p>
+<h6 id="h15-h64">医生会怎么做</h6>
+<p>医生首先询问患者的症状和病史，然后进行体格检查。他们在病史和体格检查中的发现，通常提示眼睛发红的病因和可能需要进行的检查（参见表）。</p>
+<p>医生询问：</p>
+<ul>
+<li>
+<p>发红已经出现多久了</p>
+</li>
+<li>
+<p>以前是否出现过发红</p>
+</li>
+<li>
+<p>是否疼痛或瘙痒</p>
+</li>
+<li>
+<p>是否有分泌物或眼睛是否正在流泪</p>
+</li>
+<li>
+<p>视力是否有变化</p>
+</li>
+<li>
+<p>是否有过眼外伤</p>
+</li>
+<li>
+<p>患者是否佩戴隐形眼镜及是否过度佩戴</p>
+</li>
+<li>
+<p>患者是否暴露于可能刺激眼睛的物质（如灰尘或眼药水）</p>
+</li>
+<li>
+<p>是否有其他症状（如头痛、光晕、流鼻涕、咳嗽或咽喉痛）</p>
+</li>
+<li>
+<p>患者是否有过敏</p>
+</li>
+</ul>
+<p>疼痛伴随恶心、呕吐或光晕可能是严重的症状组合。这些症状常出现于急性闭角型青光眼中。见光疼痛和敏感可能表明角膜疾病，如刮伤或异物。出现疼痛和对光敏感可能表明结膜疾病。</p>
+<p>体格检查中医生就可能导致眼睛发红的疾病迹象检查头和颈部，如可能表明上呼吸道感染或过敏的流鼻涕和咳嗽，或可能表明带状疱疹的皮疹（带状疱疹感染）。</p>
+<p>眼睛检查是体格检查最重要的部分。医生检查人眼和周围区域是否有外伤或肿胀。他们检查人的视力（戴眼镜或隐形眼镜，如果患者佩戴它们）、瞳孔大小和对光的反应、眼睛运动。</p>
+<p>医生使用裂隙灯（一种高倍放大的仪器）检查眼睛。医生向眼中滴入一滴麻醉剂，然后滴一滴荧光染色剂，以诊断角膜疾病。当眼睛被麻醉时，通常会测量眼睛内部压力（眼内压）（称为眼压测量法）。</p>
+<p>如果在光线射入未受累眼中时，受累眼产生疼痛（尤其当眼睛闭合时），可能是前葡萄膜炎或角膜疾病。麻醉剂的使用使得检查更容易，人对麻醉剂的反应可能是诊断的一条线索。麻醉剂眼药水不缓解青光眼、葡萄膜炎或巩膜炎导致的疼痛。</p>
+<h6 id="h15-h65">检查</h6>
+<p>检查通常是不必要的。</p>
+<p>如果医生怀疑病毒感染（单纯疱疹病毒或水痘带状疱疹病毒），他们或将分泌物或水疱液样本送往实验室。样本置于培养基（一种允许细菌或病毒生长的物质）中。当患者有角膜溃疡时也将用于培养的样本送往实验室，让医生能使用可能最有效的抗生素。有青光眼的人进行前房角镜检查（使用一种特殊透镜检查眼中的排水通道）。有时葡萄膜炎患者会接受自身免疫性疾病检查，尤其是无明显葡萄膜炎病因（如外伤）时。</p>
+<p>巩膜炎患者通常被转给眼科医生，以进行更多检查。</p>
+<h5 id="h15-h66">眼睛发红的治疗</h5>
+<p>治疗病因。眼睛发红本身不需要治疗。随着病因退去（例如，传染性结膜炎经过几天或结膜下出血经过几周），眼睛发红通常自己好转。如果瘙痒特别麻烦，可使用凉毛巾或人工泪液。不推荐旨在消除发红的眼药水（非处方药有售）。</p>
+<h5 id="h15-h67">关键点</h5>
+<ul>
+<li>
+<p>通常，眼睛发红由结膜炎导致。</p>
+</li>
+<li>
+<p>疼痛、眼或鼻子周围的皮疹及视力变化表明可能的严重病因。</p>
+</li>
+</ul>
+<h4 id="h15-h68">眼睑肿胀</h4>
+<p>人或患单或双眼睑肿胀。肿胀可能无痛，或伴随瘙痒或疼痛。眼睑肿胀和眼睛凸出不同，尽管一些疾病能同时引发这两种状况。</p>
+<h5 id="h15-h69">眼睑肿胀的病因</h5>
+<p>眼睑肿胀有很多原因（参见表）。通常由眼睑疾病引起，但也可能由眼眶内或周围疾病引起，也可能由导致身体广泛肿胀的其他疾病引起。</p>
+<h6 id="h15-h70">常见原因</h6>
+<p>眼睑肿胀的最常见原因是过敏，包括：</p>
+<ul>
+<li>
+<p>局部过敏（接触敏感）</p>
+</li>
+<li>
+<p>更为普遍的过敏反应（例如血管性水肿或过敏性鼻炎）</p>
+</li>
+</ul>
+<p>一只眼睑有一个部位肿胀较为常见，最常由脂腺阻塞（睑板腺囊肿）或毛囊细菌感染（麦粒肿或睑腺炎）所致。</p>
+<h6 id="h15-h71">不常见原因</h6>
+<p>眼睑肿胀较不常见的原因包括：</p>
+<ul>
+<li>
+<p>导致全身肿胀的疾病，尤其是一种称为肾病综合征的肾病</p>
+</li>
+<li>
+<p>眼睑和眼睛周围的皮肤受细菌感染（眶隔前蜂窝组织炎或眶周蜂窝组织炎）</p>
+</li>
+<li>
+<p>眼睑边缘有慢性炎症（睑缘炎）</p>
+</li>
+<li>
+<p>甲状腺功能低下（甲低）</p>
+</li>
+<li>
+<p>甲状腺过度活跃（甲状腺功能亢进症）</p>
+</li>
+</ul>
+<p><strong>眼睑肿胀罕见但危险的病因</strong> 包括眼眶内、眼周围和后部感染（眼眶蜂窝织炎）及受感染的血块造成大脑底部静脉阻塞（海绵窦血栓形成）。</p>
+<p>眼睑肿胀的一些病因和特征</p>
+<p>眼睑肿胀的一些病因和特征</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>眼睑肿胀的一些病因和特征病因</th>
+<th>临床特征*</th>
+<th>诊断方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>眼睑疾病</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>仅影响眼部的过敏反应</td>
+<td>瘙痒但无疼痛苍白、浮肿的单或双眼睑，以及有时苍白、浮肿的结膜（连结眼睑和覆盖眼睛前部的薄膜）先前发病的患者暴露于过敏原，或二者皆有影响单或双眼睑</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>睑缘炎（眼睑边缘发炎）</td>
+<td>睫毛上黄色硬皮眼瘙痒、灼热、发红、溃疡或联合反应有时伴随脂溢性皮炎（以头皮和面部油腻为特征的皮肤炎症）通常影响两个眼睑</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>单纯疱疹病毒引发的睑缘炎</td>
+<td>变红的皮肤上充满液体的水泡聚集，开放性溃疡和明显的疼痛通常只影响单眼（在儿童中可能影响双眼）</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>睑板腺囊肿（眼睑深部脂腺增大）</td>
+<td>有一个区域发红并且仅一个眼睑疼痛最终发展为远离眼睑边缘的圆形、无痛的肿胀</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>感染性结膜炎（由细菌或病毒引起的红眼病或结膜发炎）</td>
+<td>眼白发红，分泌物，有时起床时睫毛有硬皮影响单或双眼</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>带状疱疹</td>
+<td>变红的皮肤上充满液体的水泡聚集，开放性溃疡和明显的疼痛通常只影响单眼，伴邻近皮肤皮疹</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>麦粒肿（睑腺炎）</td>
+<td>发红和疼痛影响单眼睑最终出现眼睑边缘肿胀，有时伴有凸起的小脓包肿块</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>昆虫叮咬</td>
+<td>瘙痒，发红，有时有一个小的、凸起的疙瘩</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>眼眶内和周围疾病</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>海绵窦血栓形成（受感染的血栓造成大脑底部静脉阻塞）†</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>头痛，眼睛凸出，眼肌无力伴随复视，眼睑下垂，视力丧失，发热通常首先影响单个眼睑，然后影响另一个鼻窦炎症状（眼后或面部疼痛，当移动头部和流鼻涕时加重，有时出血）或其他面部感染，如眼窝或前蜂窝织炎</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>立即进行脑部和眼眶 CT 或 MRI</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>眼眶蜂窝织炎（眼窝或眼眶内和周围组织感染）†</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>眼睛凸出，眼发红，眼睛深处疼痛红色、浮肿的眼睑有时复视，眼睛不能向特定方向运动，眼睛运动时疼痛，或视力丧失通常只影响单眼 发热有时先于窦炎症状</td>
+<td>眼眶 CT</td>
+<td></td>
+</tr>
+<tr>
+<td>或 MRI</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>眶前（眶周）蜂窝织炎（眼睑、眼睛前部周围的皮肤和组织感染）</td>
+<td>眼周围肿胀和发红但眼睛不凸出有时疼痛（通常眼周围）和发热通常只影响单眼</td>
+<td></td>
+</tr>
+<tr>
+<td>视力和眼睛运动正常有时先于眼附近的皮肤感染</td>
+<td>医生的检查有时行眼眶 CT 或 MRI</td>
+<td></td>
+</tr>
+<tr>
+<td>影响全身的疾病‡</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>过敏反应</td>
+<td>瘙痒有时包含其他部位的过敏症状（如荨麻疹、哮喘或流鼻涕）有时在之前过敏、曾暴露于过敏原、有多种过敏倾向或占几种情况的人中</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>导致全身肿胀的疾病（如慢性肾病、心力衰竭、肝衰竭和妊娠期女性的子痫前期）</td>
+<td>两个眼睑且有时额头肿胀无瘙痒、疼痛、发红或其他影响眼睛的症状通常脚肿胀</td>
+<td></td>
+</tr>
+<tr>
+<td>检查心脏、肝或肾脏疾病，取决于疑似患哪种疾病</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>甲状腺机能减退‬（甲状腺活动不足）</td>
+<td>面部浮肿但不疼痛干燥、皮肤甲错且毛发粗糙不能忍受寒冷</td>
+<td>血液检查以评估甲状腺功能</td>
+</tr>
+<tr>
+<td>* 特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。† 这些疾病很罕见。‡ 这些疾病会导致双眼睑肿胀，通常不会导致发红。CT=计算机断层扫描；MRI=磁共振成像。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。† 这些疾病很罕见。‡ 这些疾病会导致双眼睑肿胀，通常不会导致发红。CT=计算机断层扫描；MRI=磁共振成像。</li>
+</ul>
+<h5 id="h15-h72">眼睑肿胀的评估</h5>
+<p>下面的信息可以帮助人们决定是否需要医生的评估，并帮助他们知道在评估过程中需获取什么信息。</p>
+<h6 id="h15-h73">警示体征</h6>
+<p>在眼睑肿胀者中，特定的症状和特点是值得关注的病因。它们包括：</p>
+<ul>
+<li>
+<p>发热</p>
+</li>
+<li>
+<p>视力丧失</p>
+</li>
+<li>
+<p>复视</p>
+</li>
+<li>
+<p>单眼或双眼异常凸出（眼球突出）</p>
+</li>
+</ul>
+<h6 id="h15-h74">何时就医</h6>
+<p>有警示症状者应立即就医。如果出现疼痛，人们通常想在一或两天内就医，以便能感觉良好。</p>
+<h6 id="h15-h75">医生会怎么做</h6>
+<p>医生首先询问有关患者症状和病史的问题。医生接下来进行体检。他们在病史和体格检查中的发现，通常提示眼睑肿胀的原因和可能需要进行的检查（参见表）。</p>
+<p>医生问诊</p>
+<ul>
+<li>
+<p>肿胀已经出现多久了？</p>
+</li>
+<li>
+<p>肿胀是否影响单或双眼的上和/或下眼睑？</p>
+</li>
+<li>
+<p>是否有任何损伤（包括昆虫叮咬）或眼睛手术？</p>
+</li>
+<li>
+<p>是否出现瘙痒、疼痛、头疼、视力变化、发热或眼睛分泌物？</p>
+</li>
+<li>
+<p>是否也出现影响身体其他部位的症状？</p>
+</li>
+<li>
+<p>患者是否有疾病（例如，心脏、肾或肝病），或者正在使用已知会造成肿胀的药物（例如，血管紧张素转换酶抑制剂）或对冷/热耐受性的改变（可能表明甲状腺疾病）</p>
+</li>
+<li>
+<p>患者是否正在眼内或周围使用任何药物</p>
+</li>
+<li>
+<p>面部或眼周围使用的非处方药品是否有任何变化（例如，新的化妆品、面霜、洁面或新的清洗床上用品或毛巾的洗涤剂）</p>
+</li>
+</ul>
+<p>格检查中，医生寻找可能影响身体其他部位的迹象或疾病，但主要关注眼睛。他们寻找流鼻涕和其他过敏迹象；牙痛或头痛可能表明牙或鼻窦感染；发热；以及眼睛附近皮肤变化。</p>
+<p>眼睑或眼睛疼痛均使用裂隙灯（一种让医生能在高倍放大下检查眼睛的仪器）进行评估。医生检查肿胀的位置和颜色，以及眼睑是否柔软或温暖，视力是否受影响，眼肌是否正常活动，以及是否出现任何分泌物。</p>
+<h6 id="h15-h76">检查</h6>
+<p>在大多数情况下，医生可根据症状和体格检查时的发现确定眼睑肿胀的病因，不需要检查。但是，如果医生怀疑眼眶蜂窝织炎或海绵窦血栓形成，应立刻进行计算机断层扫描
+(CT) 或磁共振成像 (MRI) 检查。如果怀疑心脏、肝、肾或甲状腺疾病，医生开具实验室检查，有时做不同的影像学检查。</p>
+<h5 id="h15-h77">眼睑肿胀的治疗</h5>
+<p>治疗眼睑肿胀的最佳方法是治疗导致肿胀的疾病。肿胀没有特效疗法。</p>
+<h5 id="h15-h78">关键点</h5>
+<ul>
+<li>
+<p>眼睑肿胀可能由眼或眼睑疾病造成，或由身体其他部位的疾病造成。</p>
+</li>
+<li>
+<p>忽然复视或视力下降者应立即就医。</p>
+</li>
+<li>
+<p>如有可能，发热或眼睛突出者应在几小时内就医。</p>
+</li>
+</ul>
+<h4 id="h15-h79">突发视力损失</h4>
+<p>小知识</p>
+<p>如果视力丧失在几分钟到几天内发展，则被认为是突发的。它可能影响单或双眼、全部或部分视野。视野仅一小部分丧失（例如，由于小部分视网膜脱离）可能看起来像视物模糊。还可能有其他症状，例如眼痛，取决于视力丧失的病因。</p>
+<p>眼球内部结构</p>
+<h5 id="h15-h80">突发性视力丧失的病因</h5>
+<p>突发性视力丧失有 3 个一般病因：</p>
+<ul>
+<li>
+<p>正常透明眼睛结构的浑浊</p>
+</li>
+<li>
+<p>视网膜（眼睛后部的感光结构）异常</p>
+</li>
+<li>
+<p>将视觉信号从眼传递至大脑的神经异常（视神经和视觉通路）</p>
+</li>
+</ul>
+<p>光在被视网膜感觉到之前，必须经过几个透明结构。首先，光穿过角膜（虹膜和瞳孔前的透明层），然后是晶状体，然后是玻璃体（充满眼球的胶状物质）。阻碍光线穿过这些结构的任何情况，例如角膜溃疡或出血入玻璃体，或中断眼睛后部至脑部的神经冲动传播的任何情况都会造成视力下降。</p>
+<p>大部分疾病，当它们影响整个眼睛时，造成完全视力丧失，也可能仅影响部分眼睛，造成部分视力丧失。</p>
+<p>当视觉通路受损时</p>
+<p>左右眼的神经信号分别沿相应的视神经纤维传导。2
+个视神经在视交叉处汇合。来自一眼的视神经纤维一半交叉到对侧，一半在同侧向大脑延伸。由于这种排列，大脑通过左视野和右视野的视神经接收信息。眼部或视路受损的部位不同，视野缺损的类型也各有差异。</p>
+<h6 id="h15-h81">常见原因</h6>
+<p>突发性无痛视力丧失的最常见病因是：</p>
+<ul>
+<li>
+<p>视网膜主要动脉阻塞（视网膜中央动脉阻塞）</p>
+</li>
+<li>
+<p>通向视神经的动脉阻塞（缺血性视神经病变）</p>
+</li>
+<li>
+<p>视网膜主要静脉阻塞（视网膜中央静脉阻塞）</p>
+</li>
+<li>
+<p>眼睛后部附近胶状玻璃体内出血（玻璃体出血）</p>
+</li>
+</ul>
+<p>突然视网膜动脉阻塞可能是由血凝块或小块动脉粥样硬化物质脱离或进入动脉引起的。通向视神经的动脉可能以同样的方式被阻塞，也可能被炎症（如可能和巨细胞 [颞部]
+动脉炎一起发生）阻塞。血栓可在视网膜静脉内形成并将其阻塞，尤其在有高血压或糖尿病的老年人中。糖尿病患者也有玻璃体出血风险。</p>
+<p>有时仿佛是症状的突然开始或许被突然识别。例如，单眼长期视力低下（可能由稠密的白内障导致）者在未受影响眼被遮盖后，可能突然意识到受影响眼的视力低下。</p>
+<h6 id="h15-h82">不常见原因</h6>
+<p>突发性视力丧失的不常见病因（参见表）包括卒中或短暂性脑缺血发作
+(TIA)、急性青光眼、视网膜脱离、眼睛前部角膜和晶状体之间的结构发炎（前葡萄膜炎，有时被称为虹膜炎）、视网膜某些感染，以及作为年龄相关性黄斑变性并发症的视网膜内出血。</p>
+<p>失明形成的原理和原因</p>
+<p>任何堵塞环境中的光进入眼球后部的物体或者干扰神经冲动从眼球后部到大脑传输的物体，都会干扰视力。在美国，法定盲定义为即使在通过框架眼镜或隐形眼镜矫正后，较好眼的视敏度仍为
+20/200 或更差，或其视野局限在低于
+20°。许多被视为法定盲的人可区分形状和阴影，但无法分辨正常细节。在下列情况下，可出现失明：<strong>光线不能到达视网膜。</strong></p>
+<ul>
+<li>感染导致的角膜损坏，如疱疹角结膜炎，或长时间佩戴接触镜所引起的感染，导致角膜瘢痕混浊</li>
+<li>维生素 A缺乏导致的角膜损伤（角膜软化症）会引发干眼，并出现角膜瘢痕混浊（发达地区罕见）</li>
+<li>严重外伤破坏角膜导致角膜混浊瘢痕形成</li>
+<li>白内障导致晶体透明度降低</li>
+</ul>
+<p><strong>光线不能正确聚焦在视网膜上。</strong></p>
+<ul>
+<li>严重的屈光不正，框架眼镜或接触镜不能矫正者</li>
+</ul>
+<p><strong>视网膜不能正常感知光线。</strong></p>
+<ul>
+<li>视网膜脱离</li>
+<li>糖尿病</li>
+<li>黄斑变性</li>
+<li>视网膜色素病变</li>
+<li>视网膜血液供应不足，如视网膜动脉或静脉阻塞，可因视网膜血管壁的炎症（如颞动脉炎）所致，或因来自身体其他部位的栓子阻塞视网膜血管所致（如颈动脉栓子）</li>
+<li>视网膜感染（如来自 <em>弓形虫</em> 或真菌）</li>
+</ul>
+<p><strong>视网膜所产生的神经冲动不能正常传导到大脑。</strong></p>
+<ul>
+<li>影响视神经或视路的疾病，如颅内肿瘤、脑卒中、感染、多发性硬化等</li>
+<li>青光眼</li>
+<li>视神经发炎（视神经炎）</li>
+</ul>
+<p><strong>大脑不能正确整理由眼睛感知的信息。</strong></p>
+<ul>
+<li>影响大脑处理视觉信号部位（视觉中枢）的疾病如脑卒中、肿瘤</li>
+</ul>
+<p>突发性视力丧失的一些病因和特征</p>
+<p>突发性视力丧失的一些病因和特征</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>突发性视力丧失的一些病因和特征病因</th>
+<th>临床特征*</th>
+<th>诊断方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>无眼痛的突发性视力丧失</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>因短暂性脑缺血发作（称为一时性黑蒙）导致的单眼突发性暂时视力丧失</td>
+<td>单眼失明时间持续数分钟至数小时 有时进行正常的眼科检查</td>
+<td>医生的检查颈动脉和脑部的</td>
+</tr>
+<tr>
+<td>MRI 或 CT 血管造影颈动脉超声超声心动图（心脏超声）ECG连续监测心率</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>视网膜中央动脉阻塞（将血液运至视网膜的动脉）</td>
+<td>单眼几乎瞬间、完全的视力丧失在有动脉粥样硬化危险因素的人中（如高血压、血脂异常或吸烟）</td>
+<td>医生的检查测量</td>
+</tr>
+<tr>
+<td>ESR（血液化验）、C 反应蛋白和血小板有时行脑部 MRI 或 CT颈动脉超声超声心动图（心脏超声）ECG连续监测心率（Holter 监测）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>视网膜中央静脉阻塞（将血液运离视网膜的静脉）</td>
+<td>在有该疾病风险因素的人中（如糖尿病、高血压、血液过度凝结倾向或镰状细胞病）</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>玻璃体出血（玻璃体——充满眼球后部的胶状物质出血）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>在视野中有斑点、线条或蜘蛛网（眼前漂浮物）或有玻璃体出血风险因素（如糖尿病、视网膜裂孔、镰状细胞病或眼外伤）的人中通常整个视野丧失（不仅一个或更多点）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>眼科医生检查有时行视网膜超声</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>巨细胞（颞部）动脉炎（头、颈和上身大动脉发炎），会阻碍血液流向视神经</td>
+<td>有时头痛，梳头时疼痛，或咀嚼时下巴或舌头疼痛</td>
+<td></td>
+</tr>
+<tr>
+<td>有时手臂或腿的大肌肉疼痛和僵硬（风湿性多肌痛）</td>
+<td>测量 ESR、C 反应蛋白和血小板颞动脉活检</td>
+<td></td>
+</tr>
+<tr>
+<td>缺血性视神经病变（视神经血液供给阻塞造成的自身损伤）</td>
+<td>在有该病风险因素的人中（如糖尿病或高血压）或在曾有极低血压发作的人中，有时导致晕倒</td>
+<td>医生的检查测量</td>
+</tr>
+<tr>
+<td>ESR、C 反应蛋白和血小板有时行颞动脉活检有时行颈动脉多普勒（颈静脉超声）和超声心动图（心脏超声）检查</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>年龄相关性黄斑变性导致的黄斑出血（黄斑（视网膜最敏感的部分）出血）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>通常在已知有年龄相关性黄斑变性的人中，或在有血管疾病（如高血压、吸烟或血脂异常）风险因素的人中</td>
+<td>眼科医生检查</td>
+<td></td>
+</tr>
+<tr>
+<td>眼性偏头痛（影响视觉的偏头痛）</td>
+<td>单眼视野中缓慢飘过 10 至 20 分钟的闪烁、不规则的斑点有时中央视觉（人直接看到的内容）模糊有时视觉干扰后头痛</td>
+<td></td>
+</tr>
+<tr>
+<td>经常在年轻人或已知患偏头痛的人中</td>
+<td>医生的检查</td>
+<td></td>
+</tr>
+<tr>
+<td>视网膜脱离</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>突然、自发的闪光，像闪电、斑点或星星（闪光幻觉）重复出现视力丧失影响一个区域，通常看到的内容超过眼角（周边视觉）视力丧失在视野中扩散，像幕有时在已知有视网膜脱离风险因素的人中（如近期眼外伤、近期眼手术或严重近视眼）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>眼科医生检查 有时行眼部超声检查</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>卒中或短暂性脑缺血发作</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>通常双眼丧失相同部分的视野在有这些疾病（如高血压、动脉粥样硬化、糖尿病、血脂异常和吸烟）风险因素的人中有时言语不清、眼运动受损、肌无力和/或步行困难</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>医生的检查脑的磁共振成像或计算机断层扫描ECG颈动脉超声超声心动图（心脏超声）连续监测心率</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>突发性视力丧失和眼痛</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>闭角型青光眼</td>
+<td>严重眼痛和发红头痛、恶心、呕吐和对光敏感视觉干扰如看见光晕</td>
+<td></td>
+</tr>
+<tr>
+<td>眼睛内部压力测量（眼压测量）用特殊透镜检查眼睛排水通道（前房角镜检查），由眼科医生进行</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>角膜溃疡（通常由细菌或病毒感染引起）</td>
+<td>通常角膜上有浅灰色斑点，之后变成开放性的、疼痛的溃疡 眼痛或异物感眼睛发红和含泪对光敏感</td>
+<td></td>
+</tr>
+<tr>
+<td>有时在眼外伤后或戴隐形眼镜睡觉后感染的人中出现</td>
+<td>医生的检查溃疡样本培养，由眼科医生进行</td>
+<td></td>
+</tr>
+<tr>
+<td>眼内炎</td>
+<td>重度眼痛和发红 对光敏感 飞蚊症眼睑肿胀有时出现在接受眼部手术、发生近期眼部受伤、眼内有异物（例如锤击金属后）或眼部表面真菌或细菌感染后</td>
+<td></td>
+</tr>
+<tr>
+<td>由眼科医生立即进行检查 由眼科医生对眼睛流出的液体进行培养</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>视神经炎（视神经发炎），可能与多发性硬化相关</td>
+<td>通常轻微疼痛，当眼运动时可能加重视力部分或全部丧失眼睑和角膜正常</td>
+<td>医生的检查通常行 MRI</td>
+</tr>
+<tr>
+<td>* 特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。CT=计算机断层扫描；ECG=心电图；ESR=红细胞沉降率；MRI=磁共振成像。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。CT=计算机断层扫描；ECG=心电图；ESR=红细胞沉降率；MRI=磁共振成像。</li>
+</ul>
+<h5 id="h15-h83">突发性视力丧失的评估</h5>
+<p>突发性视力丧失是急症。大多数病因都很严重。</p>
+<h6 id="h15-h84">何时就医</h6>
+<p>所有经历突发性视力丧失的人应立即去看眼科医生（专门进行眼睛疾病评估和治疗——外科和非外科——的医生）或急诊科。</p>
+<h6 id="h15-h85">医生会怎么做</h6>
+<p>医生首先询问有关患者症状和病史的问题。医生接下来进行体检。他们在病史和体格检查中的发现，通常提示病因和可能需要进行的检查（参见表）。</p>
+<p>医生让患者描述视力丧失何时发生、已经出现多久以及是否有所发展。医生询问患者视力丧失影响单眼还是双眼、视力完全丧失还是仅影响视野特定部分。医生也询问其他视觉症状如眼前漂浮物、闪光、光晕、扭曲的色觉、锯齿状或马赛克图案、眼痛。医生询问和眼睛无关的症状、可能造成眼睛问题疾病的风险因素。</p>
+<p>体格检查主要集中在眼部，但医生也可进行一般体格检查 。</p>
+<p>眼睛检查，医生首先仔细检查视觉锐度（视敏度），通常让人看视力表上的字母，先遮盖单眼然后双眼。医生检查瞳孔对光如何收缩、眼睛跟随移动物体的能力有多好。可能进行色觉检查。医生使用裂隙灯（一种让医生能在高倍放大下检查眼睛的仪器）检查眼镜和眼睑，并测量眼睛内部压力。徐徐滴入散瞳的眼药水后，眼科医生用裂隙灯或头灯透过手持工具的灯光充分检查视网膜。</p>
+<h6 id="h15-h86">检查</h6>
+<p>有无疼痛可大大缩小突发性视力丧失可能病因的范围（参见表）。如果视力自行迅速恢复，可能的病因是短暂性脑缺血发作和眼性偏头痛。</p>
+<p>通常，眼睛检查中的发现为医生诊断视力丧失的病因提供足够信息。但是有时，所需的检查取决于所怀疑的疾病。以下检查尤为重要：</p>
+<ul>
+<li>
+<p>在检眼镜检查过程中，如果视网膜不清晰可见，则进行超声检查。</p>
+</li>
+<li>
+<p>对于存在眼痛、某些其他症状以及在眼睛检查期间视神经肿胀明显的人员，需进行眼眶和/或脑部钆增强 MRI。</p>
+</li>
+<li>
+<p>检测红细胞沉降率 (ESR) 和 C 反应蛋白水平（间接测量人体炎症的血液检查），偶尔检测血液中血小板的数量（血小板计数），尤其是针对 50 岁以上有头痛的患者。</p>
+</li>
+<li>
+<p>当怀疑血管缺血（器官血流不足）时，进行 MRI 或 CT 扫描。</p>
+</li>
+</ul>
+<h5 id="h15-h87">突发性视力丧失的治疗</h5>
+<p>尽可能快地治疗导致视力丧失的疾病，尽管治疗可能无法挽救或恢复视力。但是，迅速的治疗可能降低另一只眼发生同一过程的风险。</p>
+<p>老年化专题：老年人视力丧失</p>
+<p>最常见的是，老年人视力丧失是因为眼睛晶状体浑浊（白内障）或视神经（如青光眼）或视网膜（如年龄相关性黄斑变性和糖尿病视网膜病变）损伤。视力丧失较少见的原因是对眼部的血液供应阻塞。眼睑疾病多影响患眼外观并可导致不舒服症状，但多不影响视力。严重眼睑下垂也可能影响视力。无论何种原因，视力丧失都会影响老年人的生活质量，并间接影响健康。如，视力差可能引起车祸或容易摔倒。视力丧失对于患有其他疾病的老年人则是灾难性的，如合并有平衡功能差、听力差等。上述这些患者的视力丧失可影响患者的日常活动能力，导致严重外伤。</p>
+<h5 id="h15-h88">关键点</h5>
+<ul>
+<li>
+<p>突发性视力丧失很紧急，所以人们应直接去医院。</p>
+</li>
+<li>
+<p>有无眼痛帮助表明最可能的病因。</p>
+</li>
+<li>
+<p>如果视力自行迅速恢复，可能的病因是短暂性脑缺血发作和眼性偏头痛。</p>
+</li>
+</ul>
+<h4 id="h15-h89">瞳孔不等</h4>
+<h5 id="h15-h90">（瞳孔大小不等）</h5>
+<p>瞳孔是眼睛的黑色中心。瞳孔在暗光中变大（扩张），在强光中变小（收缩）。通常两个瞳孔约有同样大小，并对光反应相同。不同的瞳孔大小被称为瞳孔大小不等。</p>
+<p>瞳孔大小不等（瞳孔不等）</p>
+<p>瞳孔大小不等可由神经系统疾病、葡萄膜炎、药物和虹膜结构异常引起。</p>
+<p>© Springer Science+Business Media</p>
+<p>如果瞳孔大小非常不等，人可能注意到差异。更常见的是，只在医生检查时注意到不等的瞳孔。不等的瞳孔本身通常不造成症状，但是，偶尔，人可能聚焦附近物体时有困难。而且，潜在的疾病有时导致其他症状如眼痛和发红、视力丧失、眼睑下垂、复视或头痛。这些更明显的症状而非瞳孔不等通常是人们寻求医疗处理的原因。</p>
+<h5 id="h15-h91">瞳孔不等的病因</h5>
+<p>瞳孔不等<strong>最常见的病因</strong> 是：</p>
+<ul>
+<li>生理性瞳孔不等</li>
+</ul>
+<p>生理性瞳孔不等是瞳孔天生大小不同。无疾病出现。约 20% 的人拥有此终生症状，这属于正常变化。在这些人中，两个瞳孔对光和黑暗反应正常且无症状。</p>
+<p>较少见的情况下，有的人瞳孔不等是因为：</p>
+<ul>
+<li>
+<p>眼部疾病</p>
+</li>
+<li>
+<p>神经系统病变</p>
+</li>
+</ul>
+<p>根据病因，较大或较小的瞳孔都可能是不正常的那一个。通常，较大的瞳孔不能正常地收缩。但是，有时在霍纳综合征中，较小的瞳孔无法变宽。如果较大的瞳孔不正常，强光中瞳孔之间大小的差别更明显。如果较小的瞳孔不正常，黑暗中差别更明显。</p>
+<p>导致瞳孔不等的<strong>眼睛疾病</strong>
+包括出生缺陷和眼外伤。进入眼中的特定药物也可能影响瞳孔。这样的药物可能是旨在治疗眼睛疾病的滴剂（例如，用于特定疾病或外伤的后马托品，或用于青光眼的毛果芸香碱）或药物或意外进入眼中的其他物质（例如，用作晕动病的贴剂东莨菪碱，植物如曼陀罗，或特定的杀虫药）。虹膜发炎（虹膜炎）和特定的青光眼类型造成不等的瞳孔，但此发现通常被严重的眼痛所掩盖。</p>
+<p>造成瞳孔不等的<strong>神经系统疾病</strong>
+是那些累及第三颅神经，或交感或副交感神经系统（自主神经系统）某些部分的疾病。这些神经系统路径携带神经冲动至瞳孔和控制眼睛和眼睑的肌肉。因此，患影响瞳孔的神经系统疾病的人，通常也有眼睑下垂、复视和/或明显的方向偏离的眼睛。能影响这些路径的大脑疾病包括卒中、脑出血（自发的或由于头部损伤），以及不常见的，特定的肿瘤或感染。影响交感神经系统的大脑外的疾病包括肿瘤和涉及颈或胸上部的损伤。霍纳综合征是指瞳孔收缩、眼睑下垂、患眼周围不出汗的综合状况。霍纳综合征是因出于任何病因引起交感神经至眼部的通路中断所致。</p>
+<p>瞳孔不等的一些病因和特征</p>
+<p>瞳孔不等的一些病因和特征</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>瞳孔不等的一些病因和特征病因</th>
+<th>临床特征*</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Adie（强直性）瞳孔（一个瞳孔对光不能正常收缩）</td>
+<td>一个或两个瞳孔太宽，对光不能完全收缩，见光收缩后缓慢散大无其他症状</td>
+</tr>
+<tr>
+<td>阿罗瞳孔</td>
+<td>调节反射（当医生的手指移向眼睛时）优于光反射的瞳孔 梅毒病史</td>
+</tr>
+<tr>
+<td>虹膜出生缺陷</td>
+<td>终生出现的特征 通常其他出生缺陷</td>
+</tr>
+<tr>
+<td>化学制品和药物（包括东莨菪碱贴片、可卡因、毛果芸香碱、动物灭蚤颈圈或喷雾剂中的药物、哮喘或慢性阻塞性肺病 (COPD)</td>
+<td></td>
+</tr>
+<tr>
+<td>特定气雾剂如异丙托铵或噻托溴铵，及有机磷杀虫剂）接触眼睛或某些滴眼液时</td>
+<td>在使用或暴露于这些物质的人中有时聚焦困难，尤其是对近处的物体</td>
+</tr>
+<tr>
+<td>霍纳综合征（连结眼和大脑的特定神经纤维受损）</td>
+<td>在面部一侧，眼睑下垂，面对黑暗增宽缓慢的小瞳孔，出汗减少 如果霍纳综合征的病因是一种疾病（如偏头痛或肺肿瘤）或外伤，其他症状</td>
+</tr>
+<tr>
+<td>眼外伤或眼睛手术</td>
+<td>在有眼外伤或眼睛手术的人中有时暴露于强光时疼痛和/或眼睛发红</td>
+</tr>
+<tr>
+<td>生理性瞳孔不等（瞳孔通常大小不同）</td>
+<td>出现时间长检查中未发现症状或异常瞳孔大小差别少于 1/16 英寸（约 1 毫米）且瞳孔见光收缩正常</td>
+</tr>
+<tr>
+<td>第三脑神经麻痹</td>
+<td>复视和眼睑下垂有时出现在曾有过头部损伤或大脑供血动脉膨胀（动脉瘤）、脑出血、患有累及血管的糖尿病或高血压或患有脑肿瘤的人中</td>
+</tr>
+<tr>
+<td>* 特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。</td>
+<td></td>
+</tr>
+<tr>
+<td>COPD=慢性阻塞性肺疾病。</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。
+COPD=慢性阻塞性肺疾病。</li>
+</ul>
+<h5 id="h15-h92">瞳孔不等的评估</h5>
+<p>医生的首要目标是确定瞳孔是否总是不等，或者是否有其他病因，如药物、化学制品或疾病。之后，目标是确定有问题的是较大还是较小的瞳孔。下面的信息可以帮助患者决定何时就诊并且从医生那里了解到评估过程中的预期。</p>
+<h6 id="h15-h93">警示体征</h6>
+<p>在瞳孔不等者中，特定的症状和特点需要引起注意。它们包括：</p>
+<ul>
+<li>
+<p>眼睑下垂（上睑下垂）</p>
+</li>
+<li>
+<p>复视</p>
+</li>
+<li>
+<p>视力丧失</p>
+</li>
+<li>
+<p>头痛或颈痛</p>
+</li>
+<li>
+<p>眼痛</p>
+</li>
+<li>
+<p>近期出现头部外伤或眼部外伤</p>
+</li>
+</ul>
+<h6 id="h15-h94">何时就医</h6>
+<p>有警示症状者应立即就医。无警示症状但有任何其他症状者，应给医生打电话。根据他们的症状，医生能决定他们需要多快就医。仅仅碰巧发现瞳孔不等且感觉良好的人，通常等一至两周去就医。</p>
+<h6 id="h15-h95">医生会怎么做</h6>
+<p>医生首先询问患者的症状和病史，包括关于吸烟的问题。医生接下来进行体检。他们在病史和体格检查中的发现，通常提示瞳孔不等的原因和可能需要进行的检查（参见表）。</p>
+<p>医生询问患者何时注意到瞳孔不等的，明亮和黑暗中是否视力模糊，患者是否有任何其他症状。涉及眼的其他重要症状包括眼睑下垂、复视、强光时疼痛、视力丧失和眼痛。不涉及眼的其他重要症状包括头痛、眩晕或平衡缺失、咳嗽、胸痛或呼吸短促。医生询问患者最近是否有头或眼外伤，是否使用眼药水以及什么类型，是否曾经有过眼睛疾病或眼睛手术。</p>
+<p>体格检查集中在头和眼睛。医生在光亮和暗室中检查患者的瞳孔。当患者随着医生的手指上、下、左、右和接近眼运动时，医生检查患者的眼睛是否正常运动。医生通常使用裂隙灯（一个让医生在高倍放大下检查眼睛的仪器）检查整只眼。评估的其他眼睛症状是需要的。医生可使用眼药水检查瞳孔对使瞳孔收缩或扩大的药物的反应。</p>
+<p>有时医生检查患者的旧照片或驾照上的照片，看是否之前就有瞳孔不等或眼睑下垂。</p>
+<p>通常地，有眼睛症状如疼痛、发红、视力模糊或对光敏感的人，有眼睛疾病。眼睑下垂、复视、头痛或平衡困难者有霍纳综合征，或第三脑神经麻痹（可能为大脑疾病所致）。唯一症状是最近视力模糊的人，尤其是看近处物体时，瞳孔可能因药物而变大。无其他症状或异常者，通常有慢性疾病如生理性瞳孔不等、虹膜出生缺陷或
+Adie（强直性）瞳孔（参见表）。</p>
+<h6 id="h15-h96">检查</h6>
+<p>检查通常是不需要的，除非患者有其他症状。霍纳综合征或第三颅神经麻痹患者通常需要接受磁共振成像 (MRI) 或计算机断层扫描
+(CT)。霍纳综合征患者还需要进行胸部 CT 检查。有时进行性传播感染检测。</p>
+<h5 id="h15-h97">瞳孔不等的治疗</h5>
+<p>瞳孔不等本身没有必要进行治疗。但是，可能需要治疗潜在的疾病。</p>
+<h5 id="h15-h98">关键点</h5>
+<ul>
+<li>
+<p>瞳孔不等非常普遍，经常只是一个正常变异。</p>
+</li>
+<li>
+<p>医生在光和暗室中检查瞳孔，帮助确定病因。</p>
+</li>
+<li>
+<p>他们还可能会检查老照片或患者的驾照，并进行其他诊断性检查。</p>
+</li>
+<li>
+<p>有眼睑下垂或复视者可能有严重疾病。</p>
+</li>
+</ul>
+<h4 id="h15-h99">泪眼</h4>
+<h5 id="h15-h100">（过度流泪）</h5>
+<p>过度流泪可能导致泪眼感觉或造成眼泪顺着脸颊流下。其他症状，如眼刺激或疼痛，根据病因可能出现。</p>
+<p>大部分眼泪由位于上眼睑外部以上的泪腺生成。眼泪在眼中流动，并通过靠近鼻侧的眼睑内角处小开口（上下泪小点）流入短通道（泪小管）。然后它们进入泪囊，通过鼻泪管进入鼻子。眼泪排出路径的任意位置阻塞会导致泪眼。阻塞也会诱发泪囊感染（泪囊炎）。此类感染有时会传播至眼周围的组织（眶周峰窝织炎）。</p>
+<p>眼泪从何而来</p>
+<h5 id="h15-h101">泪眼的病因</h5>
+<p>泪眼可能由眼泪生成增加或眼泪排出受阻（参见表）导致。</p>
+<p>泪眼的<strong>常见病因</strong> 是</p>
+<ul>
+<li>
+<p>上呼吸道感染</p>
+</li>
+<li>
+<p>累及鼻子（过敏性鼻炎）、眼（过敏性结膜炎）或二者皆有的过敏</p>
+</li>
+</ul>
+<p><strong>其他病因</strong> 包括</p>
+<ul>
+<li>
+<p>干眼（眼睛表面干燥受到刺激，泪腺“反射性地”分泌泪液，因此，干眼意外造成泪眼）</p>
+</li>
+<li>
+<p>眼睑（睑内翻）或睫毛向内翻转并摩擦眼球（倒睫）</p>
+</li>
+<li>
+<p>眼睑向外翻（睑外翻），将泪小点从其紧靠眼球的正常位置移走，从而使其不能引流眼泪</p>
+</li>
+<li>
+<p>年龄相关的泪腺变窄，称为获得性泪管狭窄</p>
+</li>
+<li>
+<p>泪囊慢性感染，称为泪囊炎</p>
+</li>
+</ul>
+<p>刺激角膜（虹膜和瞳孔前的透明层）的任何疾病能增加眼泪产生。但是，大多数导致泪眼的角膜疾病（如角膜划伤或溃疡、眼中有异物或角膜发炎）患者有明显疼痛、眼睛发红和/或对光敏感，这些通常是他们寻求治疗的原因。</p>
+<p>泪眼的一些病因和特征</p>
+<p>泪眼的一些病因和特征</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>泪眼的一些病因和特征病因</th>
+<th>临床特征*</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>导致过多眼泪产生的疾病</td>
+<td></td>
+</tr>
+<tr>
+<td>干眼症</td>
+<td>当眼睛暴露于寒冷或有风天气、香烟烟雾或干热时加重流泪眼中有异物的感觉（异物感），时隐时现，尤其是一天结束时</td>
+</tr>
+<tr>
+<td>引起眼睛表面刺激的疾病</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>过敏、化学药品或感染导致的结膜炎（衬于眼睑后部和覆盖眼睛前方的一层膜发炎）</li>
+<li>睑缘炎（眼睑边缘发炎）</li>
+<li>睑内翻（眼睑向内翻）和倒睫（睫毛向内翻）</li>
+<li>角膜划伤和异物（累及眼睛前表面的透明穹形外膜表面的划伤或异物）</li>
+</ul>
+<p>| 眼睛发红在过敏性结膜炎患者中，瘙痒在眼睑和睫毛内翻的患者中，眼睛通常会有砂砾感在角膜划伤或眼中有异物患者中，疼痛、光敏感和砂砾感或眼中异物感
+过敏或上呼吸道感染导致的鼻刺激| 流鼻涕，打喷嚏和鼻塞
+阻塞眼泪排泄的疾病
+先天性泪管狭窄（出生时出现泪道阻塞）| 出生后几周症状开始
+获得性泪管狭窄（年龄相关泪道狭窄）| 随着年龄增长，泪眼逐渐加重
+睑内翻（眼睑向内翻）| 通常在检查中被发现
+泪囊炎（泪囊感染）| 眼角附近和鼻子侧面疼痛或不适 同一区域经常肿胀、发红、压痛及温热
+睑外翻（眼睑向外翻）| 通常在检查中被发现
+肿瘤| 常见于老年人有时泪囊附近有硬块
+其他病因（如外伤或药物）| 通常在知道自己有此类病因的人中
+* 特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。</p>
+<ul>
+<li>特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。</li>
+</ul>
+<h5 id="h15-h102">泪眼的评估</h5>
+<p>并非每个泪眼病例都需要医生评估。下面的信息可以帮助患者决定何时就诊并且从医生那里了解到评估过程中的预期。</p>
+<h6 id="h15-h103">警示体征</h6>
+<p>在泪眼患者中，特定的症状和特点需要引起关注。它们包括</p>
+<ul>
+<li>
+<p>反复的、无法解释的红色泪眼发作</p>
+</li>
+<li>
+<p>泪腺内或附近硬块</p>
+</li>
+</ul>
+<h6 id="h15-h104">何时就医</h6>
+<p>有警示症状者应在一周左右内就医。其他被泪眼困扰的人应在方便的时候就医，但通常延迟几周无害。</p>
+<h6 id="h15-h105">医生会怎么做</h6>
+<p>医生首先询问有关患者症状和病史的问题。医生接下来进行体检。他们在病史和体格检查中的发现，通常提示泪眼的原因和可能需要进行的检查（参见表）。</p>
+<p>医生询问患者是否有：</p>
+<ul>
+<li>
+<p>瘙痒、流鼻涕或打喷嚏（尤其是在暴露于一种可能的过敏原之后）</p>
+</li>
+<li>
+<p>眼刺激、发红或疼痛</p>
+</li>
+<li>
+<p>疼痛或肿胀或眼内角附近发红伴随不适</p>
+</li>
+<li>
+<p>其他症状（例如头痛、咳嗽、发热或皮疹）</p>
+</li>
+<li>
+<p>有过外伤、感染、烧伤、放射治疗或涉及眼睛、鼻子或鼻窦的外科手术</p>
+</li>
+<li>
+<p>服用可导致泪眼的药物（如化疗药物或含有乙膦硫胆碱、肾上腺素或毛果芸香碱的滴眼剂）</p>
+</li>
+</ul>
+<p>医生接下来进行体检。体格检查集中于面部，尤其是眼睛和鼻子。医生发现眼泪顺着脸颊流下，这表明眼泪排出路径阻塞。但是，可能不存在针对特定病因的体征。医生检查眼睑、泪小点和眼睛内角处的区域。他们也使用裂隙灯，通过在高倍放大下检查眼睛表面来检查眼睛。医生检查鼻子是否有充血、阻塞、脓、分泌物和出血。</p>
+<h6 id="h15-h106">检查</h6>
+<p>医生通常可基于病史和体格检查结果判断病因。检查经常是不必要的。如果需要检查，患者通常去找眼科医生（专门进行眼睛疾病评估和治疗——外科和非外科——的医生）。</p>
+<p>一些检查在眼科医生的门诊进行。医生可能将一个小的探针插入斑点，有时插入小管，以探测阻塞。他们也可能温柔地用液体冲洗小管，以观察液体是否像其应该的那样排入鼻子。</p>
+<p>有时进行成像检查和程序（例如，泪管成像 [如泪囊闪烁照相或泪囊造影]、面部和眼眶计算机断层扫描 [CT] 或用一根柔性显像管检查鼻内侧 [鼻内镜检查]）。</p>
+<h5 id="h15-h107">泪眼的治疗</h5>
+<p>治疗潜在的疾病。例如，如果过敏性鼻炎是病因，医生可能会给予鼻类固醇（有时也称为糖皮质激素或皮质类固醇）。</p>
+<p>当干眼症或眼表面刺激是病因时，医生有时建议使用人工泪液以减少泪眼。</p>
+<p>对于泪管阻塞的婴儿，随着婴儿成长，阻塞往往未接受治疗便消退。到婴儿约1岁时，医生常建议父母每天用手挤压泪囊4或5次，帮助减轻阻塞。如果婴儿约1岁时，阻塞未消退，医生可能手术将泪腺打通。婴儿被给予全身麻醉，医生将一根小的探针插入泪腺，打通阻塞。</p>
+<p>在泪腺阻塞的儿童中，医生可首先尝试探查泪腺。如果阻塞持续，医生可能需要将一个小的塑料管插入泪腺几个月，以保持排水通道打开。</p>
+<p>在泪腺阻塞的成人中，医生首先尝试用不同方法治疗潜在的疾病。如果这些方法无效，医生可能必须手术，为成人做新的排水通道。</p>
+<h5 id="h15-h108">老年人须知：泪眼</h5>
+<p>随着人的衰老，泪管大多会变窄（获得性泪管狭窄）。这样的变窄是老年人中无法解释的泪眼的普遍病因。但是，泪腺完全阻塞也是可能的。罕见地，泪囊肿瘤是病因。</p>
+<h5 id="h15-h109">关键点</h5>
+<ul>
+<li>
+<p>流泪的常见病因包括过敏、干眼症、眼睑向内或向外翻，以及眼泪排出路径感染、狭窄或阻塞。</p>
+</li>
+<li>
+<p>检查，如果需要，常可在眼科医生门诊进行。</p>
+</li>
+<li>
+<p>当门诊内检查不显示病因或医生怀疑肿瘤时，需要进行其他检查，如泪囊闪烁照相或泪囊造影（泪管成像检查）或计算机断层扫描 (CT)。</p>
+</li>
+</ul>
+<h4 id="h15-h110">其他眼科症状</h4>
+<p>许多其他症状和异常也可能影响眼睛，包括眼睛外观的改变、色盲、干眼、眩光和光晕、深度感觉受损、眼睛发痒、光敏感和夜盲。</p>
+<h5 id="h15-h111">深度感异常</h5>
+<p>深度感是指判断物体在空间内的相对位置的能力。深度感异常的患者可能难以分辨 2 个物体哪个更近。</p>
+<p>视网膜是眼睛后部的感光结构。视网膜就像照相机的底片一样，是一个 2 维的平面，仅能产生 2 维图像。大脑将双眼的 2 维图像进行整合后即产生了 3
+位空间感，即立体视。立体视使人们可以直观地观察深度。眼睛无法适当对齐的疾病（如斜视）会干扰立体视。</p>
+<p>但是，立体视只有在近距离时才有效，如在一臂之内。在物体的距离超过 9 英尺（3
+米）的情况下，仅从一只眼睛获得的深度感信息（例如，物体的表观尺寸）相比立体视觉能够提供更多的相对位置信息。因此，只有一只眼睛能看见的人在倒茶时有困难，但在停车时困难较小。</p>
+<h5 id="h15-h112">眩光或光晕</h5>
+<p>有些患者常自述看明灯时眼前有眩光（星放射状亮光）或光晕，尤其是夜间开车时症状尤为明显。此类症状在老年人、接受过特定类型的屈光手术或患有特定类型的白内障的患者中较为常见。眩光和光晕也可发生在瞳孔充分散大（例如，滴眼药水以便检查）的患者中。此外，对于瞳孔充分散大后（如点散瞳药后）的患者，因光线可以通过晶状体的周边部进入眼内，与自晶状体中央进入眼内的光线屈光方向不尽一致，因此也可出现眩光的症状。</p>
+<p>进行眼睛检查。有时症状可以通过治疗病因（例如白内障）得到缓解。否则，人们应该采取预防措施，如减少夜间行车，或接受滴眼剂进行检查，开车时避免直视迎面而来的车灯。</p>
+<h5 id="h15-h113">夜盲症</h5>
+<p>老年人常感觉在暗光下视物较困难，有时甚至表现为夜盲。这种情况有时称为夜盲。尽管夜盲症是某些视网膜变性疾病的一个特征表现，如色素性视网膜炎，但其最常由白内障引起。老年人因在暗光下瞳孔扩大的过程缓慢，暗适应时间较年轻人会有所延长。眼睛检查应该集中于白内障检查，并且应该包括检眼镜检查。治疗病因。在治疗方面，首先要注重治疗原发病，同时增加室内的光照亮度，尤其是厨房、台阶等容易受外伤地方的照明度，以提高安全度。</p>
+<h5 id="h15-h114">色盲</h5>
+<p>色盲（色觉障碍）是指不能正确分辨某些颜色，或患者所看见的某种颜色强度与正常人不同。例如，最常见的红绿色盲患者往往不能分辨深绿色或红色，或红绿色皆不能分辨。过红绿灯时，红绿色盲患者可由交通灯颜色外的其他提示引导。</p>
+<p>通常情况下色觉障碍的症状并不明显，很多人并不知晓自己的病情。</p>
+<p>色盲通常为先天性疾病，几乎全部由 X-染色体隐性基因引起的，这意味着几乎所有受累者均为男性。女性常为基因携带者，自身较少发病，但可将致病基因遗传给子女。</p>
+<p>大部分色盲病例是由于其中一种类型的感光视网膜细胞（感光细胞）相对缺乏或异常。最常见的红绿色盲便是一个例子。然而，蓝黄色盲可由视神经疾病引起，且多为获得性色盲而非先天性疾病所致。有的色盲可因大脑不能将颜色信号进行整合所致（而非眼部异常）。</p>
+<p>如果已知家庭成员有异常，患者可检查自己是否为色盲。有色觉异常家庭成员、配色困难者、有些人可能一直意识不到自己有色盲。直到有一天他们因工作或执照的原因，需要区分颜色而做该项检查时才发现色盲的存在。</p>
+<p>对于色盲，目前尚没有有效的治疗方法。</p>
+<h5 id="h15-h115">光敏感</h5>
+<p>暴露于强光下或从暗处进入明处时，人眼会出现怕光的症状。点散瞳的眼药水（散瞳药）后也会引起此类光敏感。然而，强光导致的疼痛（畏光）可能是偏头痛或一些眼病的症状，如涉及眼睛前部的炎症或感染（葡萄膜炎）的疾病、角膜疾病（如角膜炎）或眼外伤。此外，它还可能因脑膜炎导致（通常同时伴有严重的头痛和颈部僵硬）。</p>
+<p>通过患者的主诉症状及眼部检查，医生首先会分辨患者的症状是对光敏感还是畏光。一般通过患者的主诉症状及眼部检查判断光敏感或畏光。裂隙灯检查尤其可用于检测导致畏光的疾病。避光（如戴墨镜）是减轻光敏感或畏光症状的有效手段。若畏光由眼内炎症所致，散瞳眼药水常有助于缓解眼痛。</p>
+<h5 id="h15-h116">眼睛发痒</h5>
+<p>眼痒常由过敏引起，且常伴有流泪的症状。眼睑发炎（睑缘炎）和干眼也可导致眼睛发痒。偶尔也可见到因虱虫叮咬或其他寄生虫感染或侵扰所致的眼痒。通常，导致眼睛发痒的异常情况通过裂隙灯检查就可诊断出。治疗方面，在解除导致眼痒的原发病后，用冷毛巾敷眼在一定程度上能缓解眼痒症状。</p>
+<h5 id="h15-h117">干眼症</h5>
+<p>眼睛有干涩感可由多种情况引起，如泪液分泌不足、泪液蒸发过快等，较少见的还有屈光手术后、维生素 A
+缺乏（在发达国家/地区罕见）或干燥综合症等。年老也是干眼症的一个重要因素。（另见干燥性角膜结膜炎。）</p>
+<p>Medical Myths: Dry Eye</p>
+<p>视频</p>
+<p>眼干的患者，尤其是怀疑 Sjogren
+综合征者，需要检查其泪液分泌功能。医生还可尝试确定泪液是否蒸发过快。有时，医生还可能会放一点黄色染料（即荧光素）在眼表，测量泪液蒸发的时间，观察是否存在泪液蒸发过强的因素。白天，患者可点用人工泪液来替代自身的泪液以缓解症状。夜间睡前可点用药膏以缓解晨起时的干涩症状。</p>
+<h5 id="h15-h118">眼睛外观的改变</h5>
+<p>有些人虹膜或结膜上可见黑色（色素）斑点。可与生俱来，也可后天发生。虽然一般无关紧要，但如果黑点不断增长，应由眼科医生（专门进行眼睛疾病评估和治疗（外科和非外科）的医生）进行评估，以确保不是癌症。</p>
+<p>黄疸患者的巩膜和皮肤会变黄。</p>
+<p>眼睑可能会下垂（上睑下垂）。上睑下垂可见于有重症肌无力和导致神经损伤疾病的患者。</p>
+<p>有时眼睛异常睁大和突出，这通常是由于眼睛被向前推所致（眼球突出）。格雷夫斯病患者可能有眼球突出。</p>
+<p>具有这些症状的患者需要进行眼睛检查和全面医学检查。治疗针对病因进行。</p>
+<h3 id="h15-h119">眼部疾病的诊断</h3>
+<h4 id="h15-h120">眼睛检查</h4>
+<p>出现眼部症状的患者应由医生进行检查。但有些眼部疾病在早期很少有或根本没有症状。因此，应由眼科医生或验光师定期进行眼部检查（每 1~2
+年检查一次，或当有眼部疾病时，检查应更为频繁）。<strong>眼科医生</strong> 是专门进行眼部疾病评估和治疗（手术或非手术治疗）的医生。<strong>验光师</strong>
+是专门进行视力或屈光问题（屈光不正）诊断和治疗的医务人员。</p>
+<p>眼球内部结构</p>
+<p>眼部疾病的诊断最初基于患者当时的症状、眼睛的外观和检查结果。</p>
+<p>存在眼睛或视力异常的患者在描述病情时，要详细叙述症状的部位以及症状持续的时间，医生会对眼部及眼周进行详细检查，也可能需要酌情检查身体的其他部位。眼部检查通常包括屈光度、视野、检眼镜、裂隙灯及眼压测量。通过要求患者看向各个方向，检查医生可以确定供给使眼球运动的肌肉（称为眼外肌）的颅神经是否功能正常。</p>
+<h5 id="h15-h121">验光</h5>
+<p>验光是检查医生用来评估眼睛聚焦问题的一个程序。因屈光不正所致的视力（视觉敏锐程度）问题如近视、远视、散光及老花眼都能通过验光诊断出。视力检查时，常将受检者的视力与视力正常者在
+20 英尺（约6 米）的视力进行对比。视力检查时，常将受检者的视力与视力极佳者在 20 英尺处的视力进行对比，如受检者在 20
+英尺远处能同视力极佳者一样看清视表，则视力为 20/20，而若受检者视力为 20/200，则表明他在 20 英尺远处能看到的视标，视力极佳者在约 200
+英尺远处就能看清。</p>
+<p>一项重要的视力检查是使用<strong>斯内伦视力表</strong>
+（视力表），斯内伦视力表是一张大卡片或灯箱，上面显示多行字母，这些字母的大小依次递减。应站在标准距离处看该视力表。视敏度由受检者可以看清的字母行的大小决定。对于不认字的人，可使用由大写字母“E”代替的视力表，其中E随机旋转。将要求受检者描述“E”面向哪个方向。如果受检者无法看清视力表上的任何字母，检查医生可以询问受检者是否能够看见检查医生举了几根手指，或者检查医生的手是否移动。检查医生也可以请受检者在大约
+14 英寸（35 厘米）的距离处阅读标准卡片或报纸，以测试近视力。</p>
+<p>使用设备进行<strong>自动验光</strong>
+，该设备通过测量光线进入眼睛后的变化来确定眼睛的屈光不正问题。受检者坐在综合验光仪前，设备射出一束光，然后测量眼睛的反应。该机器利用此信息计算矫正受检者屈光不正所需的镜片度数。该测量仅需几秒钟时间。</p>
+<p><strong>综合验光仪</strong>
+是常用的验光仪器，与斯内伦视力表结合使用，能为准备配戴框架眼镜或接触镜的患者确定最佳的矫正度数。综合验光仪集合了整套矫正透镜，可以让患者试戴，比较不同镜片矫正后的视觉效果。医师在开验光处方之前，可先用电脑验光，然后再用综合验光仪对所得信息进行修正，以获得最佳矫正效果。</p>
+<h5 id="h15-h122">视野检查</h5>
+<p>视野是指单眼固视前方时所能看到的全部空间范围，相对于中心视力而言，视野包括了周边视力。视野检查是常规眼科检查的重要部分。若患者出现了特定视力异常，如总是撞到身体某一侧的物体，则需要接受详细的视野检查。</p>
+<p>最简单的周边视野检查方法是医生与患者面对面而坐，医生自上下左右四个方向向中央缓慢移动手指，患者发现手指的时候告知医生。患者第一次发现移动的手指或目标时告知医生。患者的视线要在医生的脸上而不是寻找医生的手指。双眼应分别检查，检查一眼时，另一眼遮盖或闭眼。</p>
+<p>更详细的视野检查可通过<strong>正切暗点计屏</strong> 或 <strong>Goldmann</strong>
+视野计来进行。检查过程中，患者要注视黑屏或白色半球形装置中心像小卫星接收盘样的固视点。物体或光线自许多不同方向从边缘向视野中央缓慢移动。患者第一次从眼角看见光线时告诉医生。在屏幕或视野计上做记号，表示患者可以看见的部分，从而识别盲点。此外，还可以通过计算机自动视野计进行视野检查。此外，还可以通过计算机自动视野计进行视野检查，受检者注视中央的一个大浅盘，当看见灯光闪动时按动按钮。</p>
+<p><strong>Amsler 方格表</strong> 可用于检查中心视力。Amsler
+方格表为方形黑色背景上均匀描绘的白色正方格线条，中心为白色固视点。受检者单眼注视中央白点，观察方格线条是否存在变形。检查时应将方格表放置在阅读距离，若平常阅读时习惯戴眼镜，则检查时也要戴上。若看不见某处的方格，表明存在着异常暗点。正常人眼在视神经离开眼睛的位置存在着一个生理盲点，但位于
+Amsler
+方格表的范围之外，人们觉察不到。但是，人们察觉不到该生理盲点。波浪线或缺少的区域（除生理盲点外）表示黄斑（负责中央视觉的视网膜区域）可能出现问题。该检查简单易行，可在家中进行用于监测黄斑变性情况。</p>
+<h5 id="h15-h123">色觉检查</h5>
+<p>可通过不同检查来检测感知某些颜色的能力是否下降（色盲）。<strong>石原氏色板</strong>
+是最常使用的，即在白色的背景上布满多个密集的彩色小圆点组成一个大的圆环。彩色数字或符号隐藏在彩色圆环中。圆环通常以独特方式排列，色觉正常者可以看到特定的数字。而色盲患者会看到另一个数字，或者看不到数字，主要取决于色盲的类型。</p>
+<h5 id="h15-h124">检眼镜检查</h5>
+<p>直接检眼镜是一个手持式的像手电筒一样的装置，内装有放大镜。医生使用检眼镜将光线射入受检者眼内，便可到检查受检眼的角膜、晶状体、玻璃体（充满于眼后部的胶状物质）、视网膜、视神经以及视网膜动静脉（参见眼部结构和功能）。检查时，嘱受检者直视前方以使检眼镜的光线完全进入眼内。通常滴入眼药水，以使瞳孔扩张，使医生能够更好的进行检查。</p>
+<p>直接检眼镜检查不会引起疼痛，但因为点用了散瞳药物，随后的几个小时会有视物模糊、怕光等症状。</p>
+<p>何为检眼镜?</p>
+<p>检眼镜是医生用于检查患者眼睛内部的一种工具。检眼镜有一个折射镜，多个不同度数的透镜和一个光源。医生利用检眼镜可看到视网膜、视神经、视网膜静脉及动脉以及可能影响玻璃体的各种异常。</p>
+<p>检眼镜检查是每次眼部检查的常规项目。检眼镜检查不仅用于检查因眼部疾病导致的视网膜变化，也可用于发现全身疾病引起的眼部改变。例如，它用于</p>
+<ul>
+<li>
+<p>检测高血压、动脉硬化及糖尿病患者的视网膜血管变化。</p>
+</li>
+<li>
+<p>若颅内压升高，导致正常凹陷的视神经盘水肿（突出）（视神经乳头水肿），可为其提供线索。</p>
+</li>
+</ul>
+<p>视网膜上的肿瘤可以通过检眼镜检查看到。黄斑变性也可以通过检眼镜检查进行诊断。</p>
+<p>眼科医生和验光师还会使用一种称为间接检眼镜的仪器。在进行<strong>间接检眼镜检查</strong>
+期间，医生头戴一个双目检查装置，将一只手持透镜置于患者眼前使眼内图像聚焦。间接检眼镜显示的是三维立体图像，可以更好地显示有深度的物体，如脱落的视网膜。间接检眼镜还允许使用更强的光源，这样在眼内浑浊（例如，白内障）时就显得很重要。与直接检眼镜相比较，间接检眼镜的观察范围更大，医生能更为全面地观察眼底。</p>
+<h5 id="h15-h125">裂隙灯检查</h5>
+<p>何为裂隙灯?</p>
+<p>裂隙灯是一种眼科检查仪器，能让医生在高放大倍数及长景深下检查整个眼睛。裂隙灯能将亮光线聚焦在眼内。</p>
+<p>裂隙灯将光源投射到眼内，医生便可以在高放大倍数下观察整个眼睛。与直接检眼镜相比，裂隙灯的光学效果更清晰，能提供不同放大倍率的三维立体图像，也可用于组织深度的测量。裂隙灯是检查以下结构的最佳仪器：</p>
+<ul>
+<li>
+<p>眼睑</p>
+</li>
+<li>
+<p>眼周组织和皮肤</p>
+</li>
+<li>
+<p>虹膜</p>
+</li>
+<li>
+<p>眼表面（包括角膜和结膜）</p>
+</li>
+<li>
+<p>房水（角膜和虹膜之间眼前部的液体）</p>
+</li>
+</ul>
+<p>通常情况下，点用散瞳药使瞳孔散大后，医生能观察到更多的眼内结构，包括晶体、玻璃体、视网膜及视神经。有时，对于患有或可能患有青光眼的患者，还需要将另一个透镜置于患者眼前，以检查虹膜和眼前部（角膜内表面）之间的夹角。此项检查称为房角镜检查。</p>
+<h5 id="h15-h126">眼压测量法</h5>
+<p>通过眼压测量，可以测量眼睛内部的压力。眼睛内部的正常压力是 8 至 21 毫米汞柱(mm Hg)。判断青光眼的类型和监测青光眼的治疗效果需测量眼压。</p>
+<p>非接触式气压眼压计可用于筛查眼压升高。该设备不是非常精确，但可用于识别需要进一步检查的患者。检查时，会有一小股气流冲向角膜，这会引起眨眼但没有不适感觉。检查时，会有一小股气流冲向角膜，这会引起眨眼但没有不适感觉，气流将角膜压平，仪器会记录角膜被压平所需要的时间（约为几千分之一秒）。气流造成压平角膜所需的时间越长，眼压越高，因此，眼压正常者角膜被压平所需的时间比高眼压者要短。</p>
+<p>压平式眼压计是更为精确的眼压测量方法。压平式眼压计是更为精确的眼压测量方法，常安装在裂隙灯显微镜上。用眼药将眼表面麻醉后，医生将仪器轻轻向前推使测压头接触角膜，然后在裂隙灯观察下将角膜压平到一定程度。压平角膜所需的压力和眼内压有关。</p>
+<p>便携手持式压平眼压计也常用于眼压的测量。测量前需点眼药进行表面麻醉，而后将眼压计轻轻置于角膜表面，读数即为眼压值。便携式压平眼压计可用于急诊室或医生的诊室，以快速检测眼压升高。手持回弹式眼压计可用于测量眼内压力，而无需使用眼药水使眼麻醉。它在儿童中有用，并在急诊科由非眼科医生广泛使用。</p>
+<h4 id="h15-h127">眼部疾病的检查</h4>
+<p>可进行各种检查以确定眼部问题或确定眼部疾病的严重程度。每只眼单独检查。</p>
+<p>眼球内部结构</p>
+<h5 id="h15-h128">血管造影术</h5>
+<p>一般而言，血管造影需要在血管中注入造影剂，使血管在影像学检查中更加明显。但是，眼部血管造影使用造影剂，以使血管在医生直接检查或进行拍摄时更加明显。</p>
+<p>通过<strong>荧光血管造影</strong>
+，医生可以清楚看到眼睛后部的血管。将在蓝光下可见的荧光造影剂注射到患者手臂的静脉中。造影剂在患者血液中循环，包括视网膜的血管。在注射造影剂后不久，对视网膜、脉络膜、视盘、虹膜或所有结构进行快速连续的拍摄。血管内的造影剂发出荧光，使血管明显可见。</p>
+<p>荧光血管造影在诊断黄斑变性、视网膜血管阻塞和糖尿病性视网膜病变方面尤其有用。此类血管造影也用于评估可能需要对视网膜进行激光手术的患者。</p>
+<p>通过<strong>吲哚菁绿血管造影</strong>
+，医生可以看到视网膜和脉络膜的血管。与荧光血管造影一样，在静脉内注射荧光造影剂。与荧光血管造影相比，此类造影剂可使医生更加仔细地看到脉络膜的血管。吲哚菁绿血管造影用于显示黄斑变性，检测眼部新血管的发展。</p>
+<h5 id="h15-h129">视网膜电图描记术</h5>
+<p>视网膜电图检查即通过检测视网膜对闪光刺激的反应，了解视网膜光感受器细胞的功能。检查前需点眼药进行表面麻醉，并散大瞳孔。检查前需点眼药进行表面麻醉，并散大瞳孔，将角膜接触镜记录电极置于角膜表面，另一电极置于面部附近的皮肤上。然后，双眼保持睁大状态。房间变暗，受检者注视闪光光源。在暗室中，受检者双眼保持睁大状态，固视闪光光源，电极将会记录下视网膜接受闪光刺激后所产生的电活动。</p>
+<p>视网膜电图描记术对评估视网膜色素病变等累及光感受器的疾病尤其有用。</p>
+<h5 id="h15-h130">超声检查</h5>
+<p>可通过超声对眼睛进行检查。检查时，受检者闭眼，将超声探头轻轻放置在闭合的眼睑表面，超声波遇到眼球后会返回，显示眼球内部的二维图像，对眼睛没有任何伤害。反射的声波形成眼球内部的二维图像。</p>
+<p>当眼睛内部混浊，或者是一些原因阻碍了光线，检眼镜或裂隙灯无法看到视网膜时，超声检查有效。超声可用于确定异常结构的性质，如肿瘤或视网膜脱落。超声还可用于检查供应眼睛的血管（多普勒超声）及确定角膜厚度（角膜厚度测量）。</p>
+<h5 id="h15-h131">角膜厚度测量</h5>
+<p>角膜厚度测量（测量角膜的厚度）在屈光手术如准分子激光原位角膜磨镶术 (LASIK) 中很重要。</p>
+<p>常用超声测量角膜的厚度。测量之前需点眼药水进行表面麻醉，将超声探头轻轻置于角膜表面进行测量。相比之下，也有用光学原理进行角膜测厚的方法，不需要接触眼球，因而不需进行表面麻醉。</p>
+<h5 id="h15-h132">光学相干断层扫描</h5>
+<p>对于眼后部的结构，如视神经、视网膜、脉络膜和玻璃体，光学相干断层扫描 (OCT) 可提供高分辨率图像。光学相干断层成像扫描可用于识别视网膜肿胀。OCT
+与超声类似，但使用光，而非声波。</p>
+<p>医生使用 OCT 检查视网膜疾病，包括黄斑变性、可导致眼睛内出现新血管的疾病和青光眼。</p>
+<h5 id="h15-h133">计算机断层扫描(CT)与磁共振成像(MRI)</h5>
+<p>计算机断层扫描和磁共振成像可用于提供关于眼内结构和眼周骨性结构（眼眶）的详细信息。这些技术用于评估眼部损伤，例如当怀疑眼睛内有异物、眼眶和视神经肿瘤以及视神经炎时。</p>
+<h3 id="h15-h134">白内障</h3>
+<h4 id="h15-h135">白内障</h4>
+<p>小知识</p>
+<p>晶状体混浊并导致进行性无痛性视力下降称为白内障。</p>
+<ul>
+<li>
+<p>视物模糊、对比度下降、眼前光晕。</p>
+</li>
+<li>
+<p>通过检眼镜或裂隙灯检查眼睛，医生可观察到白内障。</p>
+</li>
+<li>
+<p>多数白内障可手术摘除并植入人工晶体。</p>
+</li>
+</ul>
+<p>（关于发育或先天性白内障，参见先天性白内障。）</p>
+<p>白内障是世界范围内致盲的首要原因。白内障在美国十分常见，多发生于老年人。在世界范围内，超过一半 60
+岁以上的人患有白内障。幸运的是，美国的民众在白内障致盲前多已得到了治疗。</p>
+<p>白内障通常随年龄增加而出现，或者形成时没有任何明显病因。但是，其他风险因素包括：</p>
+<ul>
+<li>
+<p>眼外伤</p>
+</li>
+<li>
+<p>长期使用某些药物（如类固醇 [有时也称为糖皮质激素或皮质类固醇]）</p>
+</li>
+<li>
+<p>长期暴露于 X 射线中（如眼部放射治疗）</p>
+</li>
+<li>
+<p>炎性和感染性眼病（如葡萄膜炎）</p>
+</li>
+<li>
+<p>糖尿病等疾病</p>
+</li>
+<li>
+<p>营养不良</p>
+</li>
+<li>
+<p>吸烟</p>
+</li>
+<li>
+<p>长期暴露于阳光直晒下</p>
+</li>
+<li>
+<p>酒精使用</p>
+</li>
+<li>
+<p>红外线加热</p>
+</li>
+</ul>
+<p>一眼患有白内障的患者，另一眼日后发生白内障的可能性较大。有时双眼可同时发生白内障。婴儿可能出生时就患有白内障（先天性白内障），儿童也可发生白内障，但多因外伤或疾病引起。</p>
+<p>您知道吗……</p>
+<ul>
+<li>白内障是世界范围内致盲的首要原因。</li>
+</ul>
+<p>白内障</p>
+<p>3D 模型</p>
+<h5 id="h15-h136">白内障的症状</h5>
+<p>白内障通常经多年缓慢发生。由于晶状体是光线入眼的必经通路，白内障（晶状体浑浊）会阻挡光线的进入，或使入眼的光线散射，影响视力。早期症状可能包括：</p>
+<ul>
+<li>
+<p>看见光周围有光晕和星芒（眩光）。</p>
+</li>
+<li>
+<p>因对纸上印刷字母明暗之间的分辨力下降，患者常感觉阅读困难。</p>
+</li>
+<li>
+<p>需要更多的光线才能看清楚</p>
+</li>
+<li>
+<p>区分深蓝色和黑色时有问题</p>
+</li>
+<li>
+<p>视力模糊</p>
+</li>
+<li>
+<p>视物颜色偏黄且不够鲜亮。</p>
+</li>
+<li>
+<p>轻度复视（也称为重影），但这种情况较少见。</p>
+</li>
+</ul>
+<p>尽管白内障几乎从不导致疼痛，但偶尔可有肿胀和眼压升高（青光眼），从而出现眼痛症状。</p>
+<p>白内障如何影响视力</p>
+<p>左图显示正常眼接收光线并将光线聚焦在视网膜上。右图显示白内障阻碍光线达到晶状体，并使光线扭曲从而无法在视网膜上聚焦。</p>
+<p>白内障患者视力下降的严重程度取决于晶状体混浊的部位及进入眼内的光线量。</p>
+<p>白内障</p>
+<p>隐藏详情</p>
+<p>此图显示右眼（屏幕左侧）有大的白内障。白内障是颜色较深的虹膜后面的浅蓝色不透明物质。</p>
+<p>西部眼科医院/科学图片库</p>
+<p>对于晶状体中心（内部）白内障（核性白内障），以下症状最为常见：</p>
+<ul>
+<li>
+<p>远视力变糟</p>
+</li>
+<li>
+<p>最初可表现为近视力的提高，其原因是白内障充当了聚焦能力更强的晶状体，使光线再聚焦。</p>
+</li>
+</ul>
+<p>从 45 岁左右起需要戴老花镜的人可能发现，不戴眼镜也可以近距离视物了，此种现象常称为“视力第二春”。这种效果是暂时的，随着白内障变得更加浑浊而消失。</p>
+<p>对于晶状体后部附近发生的白内障（后囊下白内障），以下症状最为常见：</p>
+<ul>
+<li>
+<p>瞳孔收缩时（例如在强光下或阅读时）视物模糊（视敏度下降）</p>
+</li>
+<li>
+<p>失去对比度</p>
+</li>
+<li>
+<p>来自强光或夜间开车时车头灯的光晕和星芒（眩光）</p>
+</li>
+</ul>
+<p>使用缩瞳剂（例如某些青光眼滴眼液）的患者也可能出现更多视力损失。</p>
+<p>您知道吗……</p>
+<ul>
+<li>有些白内障患者因混浊位于晶状体的特殊部位，可出现短时间内近视力提高的症状，患者又能近距离阅读而不需戴眼镜。</li>
+</ul>
+<h5 id="h15-h137">白内障的诊断</h5>
+<ul>
+<li>
+<p>医生通过检眼镜检查</p>
+</li>
+<li>
+<p>裂隙灯检查</p>
+</li>
+</ul>
+<p>医生在使用检眼镜（一个能照射到眼睛后部且带放大镜的手持灯）检查眼睛时通常可以检测到白内障。</p>
+<p>医生通过使用裂隙灯（一种让医生能在高倍放大下检查眼睛的仪器）可以识别白内障的确切位置，以及阻碍光线的程度。医生通过检眼镜就可以发现白内障，而通过裂隙灯检查，则可以更细致地了解晶状体混浊的位置及程度，同时还能观察其他眼部结构。</p>
+<h5 id="h15-h138">白内障的治疗</h5>
+<ul>
+<li>
+<p>佩戴框架眼镜和隐形眼镜改善视力</p>
+</li>
+<li>
+<p>手术去除白内障并放置人工晶状体</p>
+</li>
+</ul>
+<p>在白内障严重损害视力之前，框架眼镜和隐形眼镜可提高患者的视力。在强光下戴太阳镜、利用反射型灯光替代直射光线可以减少眩光，提高视力。在极少数情况下，对于白内障面积小且位于晶状体体中央的患者，长时间保持瞳孔扩大的滴眼液可能有助于提高视力。</p>
+<h6 id="h15-h139">手术</h6>
+<p>目前尚无能去除白内障的眼药水或其他药物，因而白内障的唯一治疗方法就是手术。尚无能去除白内障的滴眼液或药物。白内障手术适用于任何年龄的患者，较安全，即使有全身系统性疾病如心脏病、糖尿病的患者也可行此手术。</p>
+<p>在大多数情况下，只有当白内障所致的视力受损比较严重让患者失去安全感、感到不适或无法进行日常工作时，患者才应进行手术。过早手术并无明确优点。在极罕见情况下，白内障会导致眼内炎症或眼内压增高（青光眼）等变化，这会使医生建议迅速摘除白内障。</p>
+<p>多数白内障手术都在局部麻醉下进行，只需眼表点眼药水进行表面麻醉或球周注射麻醉即可。人们通常也会接受镇静剂。小孩或术中眼球不能固视的成人才需要进行全身麻醉。</p>
+<p>在手术中，医生通常会在眼球上做一个小切口，利用超声将白内障打碎后从晶状体囊内吸出（晶状体乳化法）。有时，在白内障手术的某些阶段，如做切口然后进入并软化白内障，以便于使用超声摘除，医生使用激光（称为飞秒激光）。当晶状体乳化法不可用时，医生可单纯在术中摘除晶状体，而不使用超声来分解白内障。此技术称为传统白内障囊外摘除术。</p>
+<p>当所有白内障碎片均已摘除后，外科医生通常会在晶状体囊内植入塑料或硅胶晶体（人工晶体）。然而，不是所有的白内障患眼都能安全地植入人工晶体。然而，不是所有的白内障患眼都能安全地植入人工晶体，若未能植入人工晶体，患者就需要在术后戴较厚的框架眼镜或接触镜来矫正视力。</p>
+<h6 id="h15-h140">恢复</h6>
+<p>整个手术过程大约需要30分钟，术后即可回家不用住院，切口很小，能自行闭合，因而无需缝合。切口很小，能自行闭合，因而无需缝合。</p>
+<p>因术后数天内活动可能会受到一定的限制（如不可以弯腰、不可举重物），因此术前应预先做好相应的安排以在家中获得更多帮助。视力改变，如视物模糊和对强光不适，可能会在术后短时间内发生。</p>
+<p>手术后几周内，使用类固醇滴眼液、非甾体抗炎药 (NSAID)
+和抗生素眼药水来减轻炎症、预防感染和促进愈合。有时在手术结束时将抗生素、类固醇和/或非甾体抗炎药注射到眼睛中，这一步骤可减少术后使用眼药水的需要。为预防外伤，术后睡觉时可戴眼镜或塑料眼罩数周，直到伤口完全愈合。避免在白内障手术后揉眼睛、提重物和过度向前弯腰。手术后第二天或第三天应由医生进行检查，而后在术后大约
+1 周、1 月复诊。对于双眼白内障的患者，一些医生会主张先行一眼手术，间隔数月后再行第二眼手术。</p>
+<p>许多患者注意到在白内障手术后几周内，远视力改善。几乎所有患者在阅读时都需要佩戴眼镜，一些患者还将需要配戴眼镜来获得尽可能最好的远视力。</p>
+<p>有了具有多聚焦功能的更新的眼内晶状体（多焦点晶状体），患者能在不戴眼镜的情况下同时具有良好的近视力和远视力，不过，有些植入这些晶状体的患者夜间可能会丧失对比敏感度，出现眩光和光晕。手术前，医生会根据检查结果计算所需的人工晶状体的屈光度。因此，术前配戴高度数眼镜的患者可能术后只需配戴较低度数的眼镜。一些植入更新的多焦点晶状体的患者不再需要眼镜，或者只有在做某些事情的时候需要，如夜间开车，在昏暗灯光下阅读，或者为了获得中距离视力时，如看计算机显示器。其他一些人工晶状体可矫正眼睛散光，还可降低术后对眼镜的需求。</p>
+<h6 id="h15-h141">并发症</h6>
+<p>白内障手术后的严重并发症很少。适当到医生处随访可及早发现和治疗并发症。并发症包括：</p>
+<ul>
+<li>
+<p>可能出现眼内感染（眼内炎）或严重的眼内出血，可造成视力损失。</p>
+</li>
+<li>
+<p>眼压可能过高，如不接受治疗，可能导致青光眼，或植入物易位。</p>
+</li>
+<li>
+<p>眼球后方（视网膜）可能出现水肿或脱离。</p>
+</li>
+<li>
+<p>罕见情况下，视网膜疾病（如糖尿病性视网膜病变）患者可能发现术后视力变得更差。</p>
+</li>
+</ul>
+<p>有的患者在摘除原有晶体后一段时间内，故意保留在眼球后方的透明薄膜层（囊膜）可出现混浊，损伤视力。这种情况称为继发性白内障（或后囊膜混浊），约 1/4
+接受白内障手术的患者在植入人工晶体数月至数年内发生继发性白内障。通常，继发性白内障可用激光进行治疗，将混浊的后囊膜切开一个小孔，以便于光线通过。</p>
+<h5 id="h15-h142">白内障的预防</h5>
+<p>人们可以通过几个方面帮助预防白内障，包括：</p>
+<ul>
+<li>
+<p>坚持佩戴带有可滤过紫外 (UV) 线涂层的眼镜或太阳镜。</p>
+</li>
+<li>
+<p>不吸烟</p>
+</li>
+<li>
+<p>少饮酒</p>
+</li>
+<li>
+<p>糖尿病患者将血糖控制在良好水平</p>
+</li>
+<li>
+<p>多摄入富含维生素 C、维生素 A 和类胡萝卜素（深绿色叶类蔬菜，如菠菜和羽衣甘蓝中含有）；然而，服用这些维生素的补充剂是否有助于预防白内障尚不太清楚。</p>
+</li>
+</ul>
+<p>绝经期妇女使用雌激素可能有一定的保护作用，但不能单纯为了此目的而使用雌激素。最后，长期使用类固醇的患者可以与医生讨论能否使用不同药物。</p>
+<h3 id="h15-h143">结膜和巩膜疾病</h3>
+<h4 id="h15-h144">结膜和巩膜疾病概述</h4>
+<p><strong>结膜</strong>
+是衬于眼睑并折返向前覆盖巩膜（覆盖在眼球上的坚韧白色纤维层）表面直达角膜（虹膜和瞳孔前的透明层——见眼睛的结构和功能）缘的一层膜。结膜能防止外来异物和致感染微生物的侵袭，并参与泪膜的形成。</p>
+<p><strong>巩膜</strong> 是眼球坚韧的白色外层。巩膜为眼球提供结构强度，并保护眼球避免渗透和破裂。</p>
+<p><strong>巩膜外层</strong> 是覆盖巩膜的一薄组织层 巩膜外层包含为巩膜提供营养的微小血管。</p>
+<p>眼球内部结构</p>
+<p><strong>最常见的结膜病</strong> 是结膜发炎（结膜炎）。在极少数情况下，巩膜会发炎（巩膜炎）。有时，巩膜外层会发炎（巩膜外层炎）。</p>
+<p>炎症有很多原因，包括</p>
+<ul>
+<li>
+<p>细菌和病毒引起的感染（参见传染性结膜炎）</p>
+</li>
+<li>
+<p>过敏反应（见过敏性结膜炎）</p>
+</li>
+<li>
+<p>刺激（参见结膜黄斑和翼状胬肉）</p>
+</li>
+<li>
+<p>化学物质、烟雾或异物进入眼睛</p>
+</li>
+<li>
+<p>过度暴露于阳光</p>
+</li>
+</ul>
+<p>损伤可能导致血液积聚在结膜下（参见结膜下出血）。</p>
+<p>结膜炎一般病程较短，但偶尔也有持续长达数月或数年者。长期的结膜炎常因眼部慢性过敏、慢性感染（参见沙眼）和慢性刺激所致，慢性刺激通常因眼睑外翻（睑外翻）或内翻（睑内翻）、某些眼药水或慢性干眼症等所致发生。无论何种原因，结膜炎患者的症状通常相似，如眼红和分泌物。有些类型的结膜炎还会导致瘙痒或刺激。</p>
+<h4 id="h15-h145">过敏性结膜炎</h4>
+<h5 id="h15-h146">（特应性结膜炎；特应性角膜结膜炎；枯草热性结膜炎；常年过敏性结膜炎；季节性过敏性结膜炎；春季角膜结膜炎）</h5>
+<p>小知识</p>
+<p>过敏性结膜炎是由于对空气中的过敏原产生过敏反应而引起的结膜炎症。</p>
+<ul>
+<li>
+<p>空气传播的过敏原引起的过敏反应可导致结膜发炎。</p>
+</li>
+<li>
+<p>常见眼红、瘙痒、肿胀、流泪和丝状分泌物。</p>
+</li>
+<li>
+<p>医生根据患者的症状及眼睛检查结果作出诊断。</p>
+</li>
+<li>
+<p>多种滴眼液都能帮助减轻症状和炎症。</p>
+</li>
+</ul>
+<p>结膜（位于眼睑内壁并覆盖眼白的膜）含有大量免疫系统细胞，称为肥大细胞。肥大细胞会针对各种过敏原（如花粉、霉菌孢子或尘螨）释放称为介质的化学物质。这些介质可导致眼部组织的炎症，病程可长可短。</p>
+<p>眼球内部结构</p>
+<p><strong>季节性过敏性结膜炎</strong> （枯草热结膜炎）和<strong>全年或常年过敏性结膜炎</strong>
+（特应性结膜炎，过敏性角膜结膜炎）是眼部过敏反应的最常见类型。季节性过敏性结膜炎常由草丛或树木的花粉所致，多见于春季和早夏季节，临床表现往往比较典型。杂草的花粉可导致夏季及早秋季节的过敏性结膜炎。（另见季节性过敏。）
+常年过敏性结膜炎一年四季都会发生，最常由尘螨或动物皮屑所致。（另见常年过敏。）</p>
+<p><strong>春季角结膜炎</strong> 是过敏性结膜炎较为严重的一种类型，其过敏原并不总是明确。该病多见于男性儿童，尤其是 5 至 20
+岁之间伴有湿疹、哮喘或季节性过敏的儿童。春季结膜炎的典型表现是每逢春季复发，秋冬季消退。许多患儿的症状在成年后自然缓解。</p>
+<p>由病毒或细菌而不是过敏反应引起的结膜炎症称为传染性结膜炎。</p>
+<h5 id="h15-h147">过敏性结膜炎的症状</h5>
+<p>所有类型的过敏性结膜炎患者均会出现双眼强烈瘙痒和烧灼。尽管双眼受影响症状通常相同，但罕见情况下也有一只眼比另一只眼更为严重。结膜发红，有时肿胀，使眼球表面呈现浮肿状态。眼睑可能会剧烈瘙痒。揉擦导致眼睑皮肤发红、肿胀和多褶皱。</p>
+<p>过敏性结膜炎</p>
+<p>这张照片显示过敏性结膜炎患儿的双眼肿胀和发红。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>若患上季节性过敏性结膜炎和常年过敏性结膜炎，常会出现大量稀薄的水状分泌物。有时分泌物十分粘稠。视力几乎不受影响。许多人会鼻子发痒和流鼻涕。</p>
+<p>若患上春季角膜结膜炎，眼睛分泌物粘稠，可拉丝，像粘液一样。与其他类型的过敏性结膜炎不同，春季角膜结膜炎常累及角膜（虹膜和瞳孔前方的透明层），在有些患者中会出现小的开放性疼痛溃疡（角膜溃疡）。这些溃疡导致遇强光时眼睛深部疼痛（畏光），在极少数情况下会导致永久性视力下降。</p>
+<h5 id="h15-h148">过敏性结膜炎的诊断</h5>
+<ul>
+<li>医生对眼睛症状和外观进行评估</li>
+</ul>
+<p>根据过敏性结膜炎的典型表现，可作出诊断。很少需要做检测，检测一般也没有用。</p>
+<h5 id="h15-h149">过敏性结膜炎的治疗</h5>
+<ul>
+<li>
+<p>眼药水</p>
+</li>
+<li>
+<p>避免已知的过敏原（如花粉、灰尘和皮屑）</p>
+</li>
+</ul>
+<p>过敏性结膜炎治疗包括抗过敏滴眼液。使用冰凉的眼泪补充剂和冷敷以及避免已知的过敏原可以帮助减轻症状。</p>
+<p>对于轻型患者，含有抗组胺剂的眼药水（如酮替芬）已经足够。此药物无需处方即可买到。如果酮替芬效果不足，抗组胺处方滴眼液（如奥洛他定或西替利嗪）或肥大细胞稳定剂（如奈多罗米）可能有效。治疗慢性症状的另一个选择是环孢素滴眼液。</p>
+<p>非甾体类抗炎药滴眼液（如酮咯酸）有助于缓解疼痛。皮质类固醇滴眼液有更强的抗炎作用。但是，在无眼科医生（专门评估和[使用手术和非手术方式]治疗眼病的医生）密切监测情况下，这些滴眼液只能使用数周，因为它们可能导致眼压增高（青光眼）、白内障和眼睛感染风险增高。</p>
+<p>口服抗组胺药，如非索非那定、西替利嗪或羟嗪，也可能很有帮助，尤其在身体其他部位（如耳、鼻或喉）也受过敏影响时。</p>
+<h4 id="h15-h150">巩膜外层炎</h4>
+<p>小知识</p>
+<p>巩膜外层炎是位于巩膜（覆盖眼睛的坚韧白色纤维层）和结膜（衬于眼睑并覆盖眼白的膜）之间的组织发炎。</p>
+<ul>
+<li>
+<p>巩膜外层炎的病因通常不明。</p>
+</li>
+<li>
+<p>症状包括眼睛发红、肿胀和刺激。</p>
+</li>
+<li>
+<p>医生根据患者的症状及眼睛检查结果作出诊断。</p>
+</li>
+<li>
+<p>巩膜外层炎会自行消失，但皮质类固醇滴眼液可能会使症状更快消失。</p>
+</li>
+</ul>
+<p>眼球内部结构</p>
+<p>巩膜外层炎常见于年轻人，女性较男性多见。巩膜外层炎多仅累及眼球局部片状区域，导致局部充血，可呈黄色轻度隆起外观。这种疾病通常不是任何其他疾病的征兆，但有时发生在患有系统性风湿性疾病（如狼疮或类风湿性关节炎）的人中。</p>
+<p>巩膜外层炎</p>
+<p>隐藏详情</p>
+<p>这张照片显示眼球上一处红色隆起区域。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>其他症状还包括眼部压痛和刺激感，伴有眼睛流泪轻度增加以及强光敏感轻度加重。此病往往会自行消失但可能会复发。</p>
+<p>根据症状和眼部体征，可作出诊断。</p>
+<h5 id="h15-h151">巩膜外层炎的治疗</h5>
+<ul>
+<li>有时候使用皮质类固醇滴眼液或口服非甾体类消炎药（NSAID）</li>
+</ul>
+<p>巩膜外层炎通常不需治疗。收缩眼睛血管的滴眼液（如四氢唑啉）可暂时减轻发红症状。但是，这些滴眼液仅应短时间使用，因为长期使用会导致发红现象更严重（称为反跳作用）。</p>
+<p>要治疗发作，可使用皮质类固醇滴眼液或口服 NSAID 使症状更快消失。</p>
+<h4 id="h15-h152">感染性结膜炎</h4>
+<h5 id="h15-h153">（红眼病；红眼病）</h5>
+<p>小知识</p>
+<p>感染性结膜炎是由病毒或细菌感染所致的结膜炎症。</p>
+<ul>
+<li>
+<p>细菌和病毒均可造成结膜感染。</p>
+</li>
+<li>
+<p>发红和流泪或分泌物是常见症状，有些人对光线敏感。</p>
+</li>
+<li>
+<p>通常根据患者的症状和眼部外观可作出诊断。</p>
+</li>
+<li>
+<p>通常对细菌性结膜炎给予抗生素滴眼液。</p>
+</li>
+<li>
+<p>良好的卫生习惯有利于减少感染传播至另一只眼或其他人的眼睛。</p>
+</li>
+</ul>
+<p>许多微生物可感染结膜（衬于眼睑内侧、覆盖眼白的薄膜）并导致结膜发炎。最常见的生物是病毒，尤其是腺病毒科的病毒。细菌也可引起感染。</p>
+<p>病毒性和细菌性结膜炎都具有传染性，易传染给他人，也易从某一人的感染眼传播给未感染眼。</p>
+<p>由过敏反应而不是病毒或细菌引起的结膜发炎（结膜炎）称为过敏性结膜炎。</p>
+<p>有时，严重的结膜感染可传播至角膜（虹膜和瞳孔前方的透明层）。</p>
+<p>眼球内部结构</p>
+<h5 id="h15-h154">传染性结膜炎的病因</h5>
+<h6 id="h15-h155">病毒</h6>
+<p>一些导致全身症状的病毒也会导致眼睛发红和刺激。此类病毒感染包括麻疹、腮腺炎、风疹、水痘、寨卡病毒和一些导致感冒和流感症状的病毒。SARS-CoV2（导致
+COVID-19 的病毒）可引起结膜炎。</p>
+<h6 id="h15-h156">细菌</h6>
+<p>新生儿结膜炎由 <em>沙眼衣原体</em> 或 <em>淋病奈瑟氏菌</em> 引起。新生儿在待产和分娩过程中会在产道暴露于这些细菌。</p>
+<p><strong>包涵体性结膜炎</strong> 是由 <em>沙眼衣原体</em>
+特定菌株感染所致的一种慢性结膜炎。包涵体性结膜炎主要通过与生殖器衣原体感染患者的性接触而传播。罕见情况下，包涵体性结膜炎是由受污染的、氯化不完全的游泳池水引起。</p>
+<p>沙眼是另一种因 <em>沙眼衣原体</em> 导致的结膜炎。但是，它不会通过与生殖器衣原体感染者发生性接触而传播。</p>
+<p><strong>淋球菌性结膜炎</strong> 是由 <em>淋病奈瑟菌</em> （淋病）导致的结膜炎，淋病是一种性传播感染，也能通过接触有生殖器淋球菌感染者的生殖器分泌物而传播到眼睛。</p>
+<h6 id="h15-h157">其他病因</h6>
+<p>真菌感染较为少见，主要发生于长期使用皮质类固醇激素性眼药水的患者或有植物性硬物外伤史的患者。</p>
+<h5 id="h15-h158">传染性结膜炎的症状</h5>
+<p>当被任何微生物感染时，结膜都会因血管扩张而变成粉红色，并且眼内会出现分泌物。结膜充血呈鲜红色，常伴有异常分泌物，可黏睫毛导致睁眼困难，尤其是晨起时。分泌物增多也可遮挡视野导致视物模糊，擦去后视力将完全恢复。擦去分泌物后视力将完全恢复。而因感染波及角膜所致的视物模糊，即使冲洗净分泌物，视力也不会立即好转。有时眼睛感觉受到刺激，强光可能会导致不适。极少数情况下，严重感染会导致结膜瘢痕，从而导致泪膜异常、长期视力障碍或两者皆有。</p>
+<p>病毒性结膜炎与细菌性结膜炎的临床表现存在以下不同：</p>
+<ul>
+<li>
+<p>病毒性结膜炎的眼部分泌物往往呈水样，而细菌性结膜炎的分泌物较黏稠，呈白、绿或黄色。</p>
+</li>
+<li>
+<p>伴有上呼吸道感染者多为病毒感染所致。</p>
+</li>
+<li>
+<p>病毒感染所致者常有耳前淋巴结肿大、疼痛，而细菌性结膜炎患者常没有上述表现。</p>
+</li>
+</ul>
+<p>但是，在实际工作中，患者症状多不典型，病毒性和细菌性结膜炎的鉴别并不容易，需酌情考虑。</p>
+<p>感染性结膜炎（病毒性）</p>
+<p>隐藏详情</p>
+<p>这张照片显示由病毒性结膜炎引起的双眼发红。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>包涵体性结膜炎或淋球菌所致的结膜炎患者也常伴有生殖系统感染的症状，如阴茎或阴道分泌物和排尿时烧灼痛等。</p>
+<p>新生儿结膜炎</p>
+<p>新生儿结膜炎特征是严重的眼睑和眼白炎症及脓液分泌物。</p>
+<p>经美国眼科医学会许可再版， <em>眼部创伤与急症：幻灯片项目</em> ，1985年。</p>
+<p>新生儿结膜炎可导致眼睑炎症及双眼脓液分泌物。</p>
+<h5 id="h15-h159">传染性结膜炎的诊断</h5>
+<ul>
+<li>
+<p>医生对眼睛症状和外观进行评估</p>
+</li>
+<li>
+<p>有时候进行分泌物培养</p>
+</li>
+</ul>
+<p>感染性结膜炎常可基于症状和眼部表现作出诊断。通常使用裂隙灯（一种让医生能在高倍放大下检查眼睛的仪器）仔细检查眼睛。感染的分泌物的样本可送去实验室培养，以鉴定病原微生物。但是，医生通常只在一些情况下将样本送去实验室：</p>
+<ul>
+<li>
+<p>当症状严重或复发时</p>
+</li>
+<li>
+<p>当医生不确定是否存在细菌感染时</p>
+</li>
+<li>
+<p>当认为 <em>沙眼衣原体</em> 或 <em>淋病奈瑟菌</em> 是病因时</p>
+</li>
+<li>
+<p>当患者有免疫系统缺陷时，如晚期 HIV 感染（也称为艾滋病）</p>
+</li>
+<li>
+<p>当患者有眼睛问题，例如角膜移植或 Graves 病导致的眼睛凸出时</p>
+</li>
+</ul>
+<p>什么是红眼？</p>
+<p>虽然大多数眼部炎症都可使眼睛发红（由结膜血管扩张引起），但医生通常用“红眼病”一词表示由细菌或病毒感染所致的结膜炎。最严重的一种红眼病是因多种特定腺病毒所致的感染。这种感染被称为流行性角结膜炎（参见表眼痛的一些病因和特征），传染性极强，常导致社区或学校内大规模爆发。感染通过接触受感染的分泌物传播。此类接触可发生在人与人之间，或者通过受污染的物品，可能包括医生消毒不当的器械。流行性角结膜炎的很多症状与其他类型的病毒性结膜炎症状相似，如眼红和水样稀薄分泌物以及较少见的刺激和光敏感。但是，一些流行性角结膜炎患者感觉眼睛里有砂砾或沙子，当眼睛暴露于强光时，会引起疼痛。在角膜周围，结膜肿胀并凸出。许多患者患侧耳朵前方的淋巴结肿胀。这些症状常持续1-3周。部分患者可出现视物模糊，持续数周或数月后恢复。流行性角结膜炎可自行恢复，无需特殊治疗。对有视物模糊或严重怕光症状的患者，可使用皮质类固醇滴眼液进行治疗。需要注意个人卫生，尤其是使用消毒洗手液或用肥皂和水彻底洗手，对于最大限度地减少感染的传播是必要的。家中将毛巾、浴巾、床等物品分开可减少感染在家庭成员中的传播。急性期患者最好呆在家中数天或数周，远离工作场所和学校，严重患者可能需在家中隔离数周。结膜炎患者应避免在游泳池中游泳。</p>
+<h5 id="h15-h160">传染性结膜炎的治疗</h5>
+<ul>
+<li>
+<p>对于细菌性结膜炎的分泌物，可进行温热湿敷</p>
+</li>
+<li>
+<p>对于细菌性结膜炎感染的治疗，使用抗生素滴眼剂或软膏</p>
+</li>
+<li>
+<p>对于重度病毒性结膜炎，有时可使用皮质类固醇滴眼液</p>
+</li>
+<li>
+<p>为了减轻病毒性结膜炎的症状（肿胀和不适），进行冷敷</p>
+</li>
+<li>
+<p>经常使用消毒洗手液和其他预防措施以避免传播感染</p>
+</li>
+</ul>
+<p>因传染性（细菌或病毒）结膜炎具有很强的传染性，患者在洗眼或给眼用药前后均应使用消毒洗手液或彻底清洗双手。触摸了患眼的手不能再去触摸另一眼。患眼使用过的毛巾应与其他用具分开放置。</p>
+<p>急性期患者最好待在家中几天，远离工作场所、学校等人员密集的地方。有些严重的病毒感染患者可能需要在家中隔离数周。结膜炎患者应避免在游泳池中游泳。</p>
+<h6 id="h15-h161">由细菌引起的结膜炎</h6>
+<p>若分泌物堆积在眼睑上，患者可以用温热自来水和干净毛巾轻轻擦洗眼睑（闭上眼）。</p>
+<p>抗生素只对细菌性结膜炎有效。但是，由于细菌和病毒性感染有时很难区分，有些医生会给所有的结膜炎患者开抗生素。抗生素眼药水或眼膏如环丙沙星、甲氧苄啶-
+多粘菌素等连续使用7～10天，对多数细菌感染所致的结膜炎均有效。眼药水通常有效，但如果眼睛流泪很多，有时会使用眼膏，因为眼膏持续时间更久。有些人可能不想使用眼膏，因为在使用眼膏后可能会出现长达
+20 分钟的视力模糊。</p>
+<p><strong>包涵体性结膜炎成人患者</strong> 常用阿奇霉素、多西环素或红霉素等口服进行治疗。这些药物也可治愈生殖器感染。患者的性伴侣也应接受治疗。</p>
+<p><strong>淋球菌性结膜炎</strong> 可通过单次注射头孢曲松和单剂口服阿奇霉素（或多西环素一周）进行治疗。</p>
+<p>通过向所有刚出生的婴儿给予硝酸银滴眼液（在美国不可用）或红霉素软膏可预防<strong>新生儿结膜炎</strong>
+。如果给予这些治疗后仍发生感染，则根据导致感染的细菌向新生儿给予药物。通过静脉（经静脉）或肌肉注射头孢曲松或使用单剂头孢噻肟治疗 <em>淋病奈瑟菌</em>
+导致的感染。 <em>沙眼衣原体</em> 导致的感染用红霉素或阿奇霉素治疗。父母也需要治疗。</p>
+<h6 id="h15-h162">由病毒导致的结膜炎</h6>
+<p>冷敷有时候可舒缓病毒性结膜炎引起的刺激感。</p>
+<p>大部分病毒性结膜炎患者在一周到三周后好转，不需要任何特定治疗。但是，对于某些在接触强光时出现严重眼痛或视力受损以及患有流行性角结膜炎（参见什么是红眼病？）的人，尤其是出现视物模糊和眩目（光周围有星芒或光晕）而影响重要活动的患者，可能需要使用皮质类固醇滴眼液。</p>
+<p>抗病毒滴眼液对病毒引起的结膜炎无效（抗病毒滴眼液 __用于由病毒引起的一些角膜感染——参见 单纯疱疹性角膜炎)。</p>
+<p>在严重的情况下，医生可能会切除内层眼睑的发炎膜，以减少结膜瘢痕的机会。</p>
+<h5 id="h15-h163">传染性结膜炎的预后</h5>
+<p>大部分感染性结膜炎可自行好转。但也有部分尤其是细菌感染所致的结膜炎者，如未得到及时治疗，病程可迁延。</p>
+<p><strong>包涵体性结膜炎</strong> 若不进行治疗，病程将持续长达数月。</p>
+<p><strong>新生儿结膜炎</strong> 如果不治疗，可能会导致失明。</p>
+<h4 id="h15-h164">眼粘膜类天疱疮</h4>
+<h5 id="h15-h165">（瘢痕性类天疱疮；眼部瘢痕性类天庖疮；良性粘膜类天疱疮）</h5>
+<p>眼粘膜类天疱疮是一种自身免疫性疾病，会导致结膜瘢痕并导致角膜变得浑浊。</p>
+<ul>
+<li>
+<p>当免疫系统攻击眼睛中的粘膜时，就会发生眼粘膜类天疱疮。</p>
+</li>
+<li>
+<p>眼睛变红，然后结膜结疤，睫毛内卷，并且角膜变浑浊，阻碍视力。</p>
+</li>
+<li>
+<p>诊断可根据症状和眼部检查结果，但通常需要通过结膜活检确认。</p>
+</li>
+<li>
+<p>可使用人工泪液，可去除内卷的睫毛，有些人需要药物（如氨苯砜或其他药物）抑制免疫系统。</p>
+</li>
+</ul>
+<p>（另见结膜和巩膜疾病以及粘膜类天疱疮概述。）</p>
+<p>眼粘膜类天疱疮是一种自身免疫病（机体免疫系统功能异常导致机体攻击自身组织）。它导致炎症从结膜（衬在眼睑上并覆盖眼白的膜）开始出现。此病还累及身体的其他粘膜。</p>
+<p>眼球内部结构</p>
+<h5 id="h15-h166">眼粘膜类天疱疮的症状</h5>
+<p>在眼粘膜类天疱疮患者中，双眼均受累，最开始是眼睛变红。随后，结膜收缩，使得上下眼睑难以与眼睛分离。过一段时间后，眼睛变干。</p>
+<p>角膜（虹膜和瞳孔前的透明层）可能会变浑浊，阻止光线到达视网膜，从而使视力下降。</p>
+<p>结膜可能结疤和萎缩，造成睫毛内卷（见倒睫），进一步损伤角膜。</p>
+<h5 id="h15-h167">眼粘膜类天疱疮的诊断</h5>
+<ul>
+<li>
+<p>医生评估症状</p>
+</li>
+<li>
+<p>眼科检查</p>
+</li>
+<li>
+<p>结膜活检</p>
+</li>
+</ul>
+<p>医生通常根据患者的症状和眼部检查结果，包括用裂隙灯（一种让医生在高倍放大下检查眼睛的仪器）进行检查，而疑诊该病。</p>
+<p>通常通过结膜活检来确认此诊断。在此类型活检中，取下一块结膜样本并在显微镜下检查。</p>
+<h5 id="h15-h168">眼粘膜类天疱疮的治疗</h5>
+<ul>
+<li>
+<p>人工泪液</p>
+</li>
+<li>
+<p>去除睫毛</p>
+</li>
+<li>
+<p>有时使用药物</p>
+</li>
+</ul>
+<p>眼粘膜类天疱疮患者可使用人工泪液治疗干涩。</p>
+<p>医生可以去除内卷睫毛（例如，通过拔、冷冻或用电烧）以帮助缓解症状，避免一些并发症。</p>
+<p>如果疾病进展，需要使用氨苯砜或其他能抑制免疫系统的药物，如甲氨蝶呤、吗替麦考酚酯或环磷酰胺。</p>
+<h4 id="h15-h169">睑裂斑和翼状胬肉</h4>
+<p>小知识</p>
+<p>结膜黄斑和翼状胬肉是结膜（衬于眼睑和覆盖整个眼白的膜）上的非癌性（良性）肉质赘生物，可能因长期暴露在阳光下而引起。</p>
+<p>眼球内部结构</p>
+<h5 id="h15-h170">结膜黄斑</h5>
+<p>结膜黄斑是隆起的、黄白色的赘生物，发生在角膜（虹膜和瞳孔前的透明层）旁，而不是角膜上。它是非癌性的（良性），不会影响视力。</p>
+<p>这种赘生物通常不会引起症状，但可能影响美观。结膜黄斑一般不会导致严重问题，不需要手术切除。</p>
+<p>如果切除，通常不会重新生长。</p>
+<p>结膜黄斑</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<h5 id="h15-h171">翼状胬肉</h5>
+<p>翼状胬肉为结膜的肉质赘生物，可在角膜旁边生长并扩散到角膜上。这种赘生物是良性的。</p>
+<p>大多数翼状胬肉不会导致任何症状，但有时会导致眼睛里有东西的感觉或使角膜变形，从而可能导致视力下降（由阻塞或诱发散光引起）。它们也可能成为一个美观问题。</p>
+<p>为了缓解翼状胬肉导致的症状，医生可开具人工泪液或短期用皮质类固醇滴眼液或眼膏治疗。</p>
+<p>可以通过戴帽子保护眼睛免受紫外线 (UV) 照射以及戴具有防紫外线涂层的眼镜或太阳镜来减缓翼状胬肉的生长。</p>
+<p>如果症状未减轻，尤其是如果视力受到影响或翼状胬肉经常反复，可手术切除。翼状胬肉切除后，有时会进行一种称为结膜自体移植的手术。在此手术中，需要将患者自身眼睛上的一块健康结膜固定在翼状胬肉切除的区域上，以替换被切除的组织。</p>
+<p>翼状胬肉</p>
+<p>Paul Whitten/科学图片库</p>
+<h4 id="h15-h172">巩膜炎</h4>
+<p>小知识</p>
+<p>巩膜炎是巩膜（覆盖眼睛的坚韧白色纤维层）上发生的严重破坏性炎症，可能会威胁到视力。</p>
+<ul>
+<li>
+<p>巩膜炎有时会发生在患有全身炎性疾病的患者中。</p>
+</li>
+<li>
+<p>主要症状是眼睛深部疼痛。</p>
+</li>
+<li>
+<p>诊断基于症状和眼部检查。</p>
+</li>
+<li>
+<p>通常从给予皮质类固醇开始治疗。</p>
+</li>
+</ul>
+<p>本病好发于30～50岁女性，</p>
+<p>患有系统性风湿病（如类风湿性关节炎、系统性红斑狼疮、肉芽肿性多血管炎、结节性多动脉炎或复发性多软骨炎）或其他自身免疫性疾病（人体免疫系统功能障碍导致身体攻击自身组织）的人也可能患上巩膜炎。</p>
+<p>在少数患者中，巩膜炎是由感染引起的。大约一半的巩膜炎病因未知。</p>
+<p>眼球内部结构</p>
+<h5 id="h15-h173">巩膜炎的症状</h5>
+<p>巩膜炎症状通常包括眼部深部疼痛，往往会持续出现且严重到可影响睡眠和降低食欲。其他症状包括眼部压痛、流泪、畏光。局部或全眼呈紫红色。</p>
+<p>Scleritis</p>
+<p>This photo shows a close-up of the eye of a person with scleritis, which is
+inflammation of the sclera (the tough, white, fiber layer covering the eye).</p>
+<p>RICHARD USATINE MD / SCIENCE PHOTO LIBRARY</p>
+<p>偶尔，炎症会严重到可导致眼球形成一个孔（穿孔）甚至失去一只眼。这种严重炎症称为坏死性巩膜炎。坏死性巩膜炎患者通常患有系统性风湿性疾病。</p>
+<h5 id="h15-h174">巩膜炎的诊断</h5>
+<ul>
+<li>
+<p>医生对眼睛症状和外观进行评估</p>
+</li>
+<li>
+<p>有时需要影像学检查</p>
+</li>
+</ul>
+<p>医生根据患者的症状和裂隙灯检查时眼睛的外观诊断巩膜炎。</p>
+<p>极少数情况下，如果怀疑患者有感染，医生会从眼睛中取样并进行检测。</p>
+<p>有时炎症区域位于眼球后方（后巩膜炎），需要通过超声或计算机断层扫描 (CT) 确认后巩膜炎的诊断。</p>
+<h5 id="h15-h175">巩膜炎的治疗</h5>
+<ul>
+<li>
+<p>皮质类固醇</p>
+</li>
+<li>
+<p>有时使用其他免疫抑制剂</p>
+</li>
+<li>
+<p>有时手术修复</p>
+</li>
+</ul>
+<p>为了治疗巩膜炎，医生通常会给予低剂量的口服皮质类固醇（如泼尼松）。在极少数情况下，对于轻度患者，口服非甾体抗炎药 (NSAID)
+足已治疗。如果炎症复发，医生可能会给患者使用皮质类固醇较长时间。</p>
+<p>如果低剂量的皮质类固醇不足以治疗患者，或患者有坏死性巩膜炎和系统性风湿性疾病，医生会给予抑制免疫系统的药物（免疫抑制剂），如甲氨蝶呤、环磷酰胺或利妥昔单抗。</p>
+<p>有穿孔危险的人可能需要手术修复。</p>
+<h5 id="h15-h176">巩膜炎的预后</h5>
+<p>一些巩膜炎患者的视锐度会有所降低。</p>
+<h4 id="h15-h177">结膜下出血</h4>
+<p>小知识</p>
+<p>结膜下出血是结膜（衬于眼睑和覆盖眼睛前方的薄膜）下出现少量血液积聚。有时候整只眼睛都呈红色，有时仅部分呈红色。。</p>
+<p>血液来自眼睛表面的小血管，而不是来自眼睛内部。由于血液不会累及角膜（虹膜和瞳孔前的透明层）及眼内部，因此视力不受影响。</p>
+<p>眼球内部结构</p>
+<p>结膜下出血通常源于眼部轻伤、负重、举升、推动、弯腰、呕吐、打喷嚏、咳嗽、或揉眼睛（轻柔或粗暴）。它们自然发生的情况很罕见。</p>
+<p>结膜下出血可能会令人恐惧，但几乎总是无害的。</p>
+<p>结膜下出血</p>
+<p>这张照片显示结膜（作为眼睑内衬并覆盖眼前部的一层膜）下的积血。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>结膜下出血通常可在 1 至 3 周内自行消失。治疗无帮助也不需要。</p>
+<h4 id="h15-h178">沙眼</h4>
+<h5 id="h15-h179">（埃及眼炎；颗粒性结膜炎）</h5>
+<p>小知识</p>
+<p>沙眼是由细菌沙眼衣原体引起的一种长期 <em>结膜</em> 感染。</p>
+<ul>
+<li>
+<p>沙眼是由 <em>沙眼衣原体</em> 非性传播亚型感染所致。</p>
+</li>
+<li>
+<p>眼干、溢泪、刺激或者如果情况严重，可形成瘢痕并丧失视力。</p>
+</li>
+<li>
+<p>根据眼部外观和症状持续时间，可作出诊断。</p>
+</li>
+<li>
+<p>需使用抗生素治疗感染。</p>
+</li>
+</ul>
+<p>沙眼是全世界首位可预防的致盲性眼病。</p>
+<p>沙眼常见于北非、中东、印度次大陆、澳大利亚和东南亚等资源有限且干燥炎热的国家。</p>
+<p>在美国则很少见，仅在美洲印第安人和来自沙眼流行国家的移民中偶可见到。</p>
+<p>眼球内部结构</p>
+<p>感染主要发生在儿童中，尤其是 10 岁以下的儿童。年龄稍大的儿童和成人因免疫力增强且个人卫生及卫生习惯更好，发生率相对较少。</p>
+<p>沙眼在早期阶段具有很强的传染性。引起沙眼的细菌在人与人之间通过直接接触眼睛、鼻子或喉咙的感染分泌物、眼睛与手的接触、以及共用毛巾、衣服和化妆品等被污染的物体传播。感染也可由接触感染者眼睛或鼻子分泌物的苍蝇传播。</p>
+<h5 id="h15-h180">沙眼的症状</h5>
+<p>沙眼通常累及双眼。</p>
+<p>结膜（衬于眼睑内侧、覆盖眼白的薄膜）发炎、发红、受到刺激，眼睛溢泪。眼睑肿胀。对强光敏感。</p>
+<p>在后期，血管可能逐渐在角膜上生长（称为新血管形成），从而妨碍视力。在部分患者中，结膜结痂，导致睫毛向内翻（倒睫）。眨眼时，睫毛与角膜摩擦，引起感染，常造成永久伤害。约
+13% 的倒睫患者会出现视力受损，约 8% 的倒睫患者会出现失明。</p>
+<p>沙眼</p>
+<p>隐藏详情</p>
+<p>沙眼会导致结膜瘢痕形成、睫毛内翻和角膜瘢痕形成，进而导致失明，就像这张照片中的患者一样。</p>
+<p>© Springer Science+Business Media</p>
+<h5 id="h15-h181">沙眼的诊断</h5>
+<ul>
+<li>医生对眼睛症状和外观进行评估</li>
+</ul>
+<p>根据眼部表现和症状持续的时间，可拟诊沙眼。</p>
+<p>医生通过用拭子擦拭眼睛并将样本送到 <em>沙眼衣原体</em> 细菌鉴定实验室来进行确诊。但是，这种检测通常没有必要或无法进行。</p>
+<p>您知道吗……</p>
+<ul>
+<li>沙眼是全世界首位可预防的致盲性眼病。</li>
+</ul>
+<h5 id="h15-h182">沙眼的治疗</h5>
+<ul>
+<li>口服抗生素或使用抗生素软膏</li>
+</ul>
+<p>沙眼治疗包括口服抗生素（如阿奇霉素、多西环素或红霉素）。或者，可涂抹抗生素四环素软膏。</p>
+<p>如果某个社区有许多人患沙眼，则医生通常会为整个社区开抗生素。</p>
+<p>若倒睫造成了眼睑、结膜或角膜的损伤，可能还需行手术治疗。</p>
+<h5 id="h15-h183">沙眼的预防</h5>
+<p>由于沙眼会传染，因此再感染的情况较常见。为减少感染传播，人们可以采取以下措施：</p>
+<ul>
+<li>
+<p>饮用适合饮用（饮用水）和洗澡的水。</p>
+</li>
+<li>
+<p>经常洗脸和洗手。</p>
+</li>
+<li>
+<p>不要共用毛巾、浴巾、床上用品和眼妆产品。</p>
+</li>
+<li>
+<p>控制或消除苍蝇滋生的地方。</p>
+</li>
+</ul>
+<h3 id="h15-h184">角膜疾病</h3>
+<h4 id="h15-h185">角膜疾病简介</h4>
+<p>角膜是虹膜和瞳孔前的透明圆顶状层。角膜保护虹膜和晶状体，帮助光线在视网膜上聚焦。角膜由细胞、蛋白质和水组成。看起来比较脆弱但实际上十分坚韧，与指甲韧度相似，感觉非常灵敏。但是感觉非常灵敏。</p>
+<p>眼球内部结构</p>
+<p>角膜疾病包括：</p>
+<ul>
+<li>
+<p>大泡性角膜病</p>
+</li>
+<li>
+<p>Cogan 综合征</p>
+</li>
+<li>
+<p>角膜溃疡</p>
+</li>
+<li>
+<p>疱疹性角膜炎</p>
+</li>
+<li>
+<p>眼部带状疱疹</p>
+</li>
+<li>
+<p>间质性角膜炎</p>
+</li>
+<li>
+<p>干燥性角膜结膜炎</p>
+</li>
+<li>
+<p>圆锥形角膜</p>
+</li>
+<li>
+<p>角膜软化症</p>
+</li>
+<li>
+<p>周边溃疡性角膜炎</p>
+</li>
+<li>
+<p>水疱性角膜结膜炎</p>
+</li>
+<li>
+<p>浅层点状角膜炎</p>
+</li>
+</ul>
+<p>角膜病或角膜损伤可引起眼痛、流泪和视力障碍。</p>
+<p>裂隙灯（一个让医生在高倍放大下检查眼睛的仪器）常用于检查角膜。在检查期间，医生可能会使用含一种黄绿色素染料（称为荧光素）的滴眼液。荧光素暂时将角膜中的损伤区域染色，使医生可以看到本来看不见的损伤区域。</p>
+<h4 id="h15-h186">大泡性角膜病</h4>
+<p>大泡性角膜病是一种角膜（虹膜和瞳孔前的透明层）出现水泡样肿胀的眼部疾病。</p>
+<ul>
+<li>
+<p>症状包括强光敏感、视物模糊和间歇性眼内异物感。</p>
+</li>
+<li>
+<p>医生根据角膜外观诊断为大泡性角膜病。</p>
+</li>
+<li>
+<p>治疗可能包括吸出角膜内多余液体的滴眼液、降低眼压的药物和角膜移植。</p>
+</li>
+</ul>
+<p>大泡性角膜病多见于老年人。它可能是发生在个人身上的，也可能是家族性的，偶尔也可发生于眼部手术后的，如白内障摘除术后。</p>
+<h5 id="h15-h187">大泡性角膜病的症状</h5>
+<p>肿胀导致角膜表面形成充满液体的水疱。可能导致看强光时敏感和显著的视物模糊。水泡可能破裂，导致剧烈疼痛，通常伴有眼内异物感，可能进一步影响视力。</p>
+<p>醒来时症状通常会加重，因为闭眼时水分会积聚。随着一天过去，患眼中的水分蒸发，眼睛变得干燥，症状消退。</p>
+<p>大泡性角膜病</p>
+<p>隐藏详情</p>
+<p>这张照片显示角膜表面的水疱（箭头）（大疱性角膜病变）。</p>
+<p>© Springer Science+Business Media</p>
+<h5 id="h15-h188">大泡性角膜病的诊断</h5>
+<ul>
+<li>医师的评估</li>
+</ul>
+<p>根据典型的角膜水肿、浑浊外观伴角膜表面出现水泡，可诊断为大泡性角膜病。裂隙灯（一个让医生在高倍放大下检查眼睛的仪器）用于检查角膜。在检查期间，医生可能会使用含一种黄绿色素染料（称为荧光素）的滴眼液。荧光素暂时将角膜中的损伤区域染色，使医生可以看到本来看不见的损伤区域。</p>
+<h5 id="h15-h189">大泡性角膜病的治疗</h5>
+<ul>
+<li>
+<p>含盐滴眼液</p>
+</li>
+<li>
+<p>降低眼压的药物</p>
+</li>
+<li>
+<p>有时软性隐形眼镜</p>
+</li>
+<li>
+<p>有时角膜移植</p>
+</li>
+</ul>
+<p>大泡性角膜病变由眼科医生（专门进行眼睛疾病评估和治疗—手术和非手术—的医生）治疗。</p>
+<p>可用含盐的滴眼液（高渗盐水）和含盐药膏（高渗氯化钠）将角膜内多余的水分除去。</p>
+<p>有时给予可降低眼内压力的药物。</p>
+<p>偶尔可短期使用软性隐形眼镜作为角膜的绷带来减轻不适症状。</p>
+<p>若视力下降或不适症状明显，持续较长时间仍不消退，常行角膜移植术。</p>
+<h4 id="h15-h190">Cogan 综合征</h4>
+<h5 id="h15-h191">（Cogan 综合征）</h5>
+<p>Cogan 综合征是一种可能影响角膜的罕见自身免疫病。</p>
+<ul>
+<li>
+<p>眼痛、视力下降、强光敏感增加和眼睛发红是常见症状。</p>
+</li>
+<li>
+<p>通过医生评估和血液检查排除其他疾病进行诊断。</p>
+</li>
+<li>
+<p>使用皮质类固醇滴眼液和皮质类固醇药片治疗。</p>
+</li>
+</ul>
+<p>Cogan 综合征是一种自身免疫病，可导致眼、耳和有时血管（血管炎）发炎。自身免疫病是机体免疫系统功能异常导致机体攻击自身组织的疾病。当 Cogan
+综合征累及血管时，它可引发一种危及生命的疾病，即主动脉炎。</p>
+<p>Cogan
+综合征可累及眼睛的不同部分，包括角膜。角膜是虹膜和瞳孔前的透明层。角膜保护虹膜和晶状体，帮助光线在视网膜上聚焦。角膜由细胞、蛋白质和水组成。看起来比较脆弱但实际上十分坚韧，与指甲韧度相似，感觉非常灵敏。但是感觉非常灵敏。</p>
+<p>眼球内部结构</p>
+<h5 id="h15-h192">Cogan 综合征的症状</h5>
+<p>患者可能发生眼痛、视力下降、强光敏感增加和眼睛发红。如果耳朵受累，患者可发生听力损失、耳鸣、眩晕，以及耳内有压迫感或胀满感。如果血管受累，患者可能出现心脏杂音和跛行（身体活动期间四肢疼痛）。</p>
+<h5 id="h15-h193">Cogan 综合征的诊断</h5>
+<ul>
+<li>眼科检查</li>
+</ul>
+<p>当患者出现无已知病因的角膜发炎症状时，会怀疑为 Cogan 综合征。裂隙灯（一个让医生在高倍放大下检查眼睛的仪器）常用于检查角膜。</p>
+<p>进行梅毒、莱姆病和 EB 病毒血液检查来排除这些疾病，它们的症状可能与 Cogan 综合征的相似。</p>
+<p>可进行计算机断层扫描 (CT) 或磁共振成像 (MRI) 检查。</p>
+<h5 id="h15-h194">Cogan 综合征的治疗</h5>
+<ul>
+<li>
+<p>皮质类固醇滴眼液</p>
+</li>
+<li>
+<p>有时口服皮质类固醇</p>
+</li>
+</ul>
+<p>给予皮质类固醇滴眼液以减轻角膜的炎症。如果没有改善，炎症很深，耳朵受累，或发现血管炎症（血管炎或主动脉炎），则给予口服皮质类固醇。有时通过其他药物治疗患者，如环磷酰胺、甲氨蝶呤、环孢素、利妥昔单抗或英夫利昔单抗。</p>
+<h4 id="h15-h195">角膜移植</h4>
+<h5 id="h15-h196">（角膜移植术；穿透性角膜移植术；角膜内皮移植术）</h5>
+<p>角膜移植（角膜移植术）是一种常见的、成功率非常高的移植手术。一个有瘢痕、剧烈疼痛、穿孔、畸形或浑浊的角膜（虹膜和瞳孔前的透明层）可用一个透明健康的角膜所替代。</p>
+<p>眼球内部结构</p>
+<p>捐赠的角膜来自新近死亡的人。组织配型并不是常规必行的检查，因为排斥反应相对罕见，且排斥反应通常可予以治疗。</p>
+<p>移植针对大泡性角膜病变、圆锥形角膜和某些角膜瘢痕等疾病进行时最容易成功。当角膜被化学制品或辐射损害时，移植最不成功。</p>
+<h5 id="h15-h197">角膜移植手术</h5>
+<p>有 2 种类型的手术：</p>
+<ul>
+<li>
+<p>穿透性角膜成形术</p>
+</li>
+<li>
+<p>后弹力层剥离内皮角膜成形术或后弹力膜内皮角膜成形术</p>
+</li>
+</ul>
+<p>对于这两种手术，医生均使用手术显微镜进行，用时约 1 到 2 小时。使用全麻（让患者入眠）或局麻（麻醉眼睛）以及静脉注射让患者非常困倦（称为镇静）的药物。</p>
+<p>在穿透性角膜成形术中，捐赠的角膜被切割至适当大小，摘除整个损坏的角膜，将整个捐赠角膜缝到合适的位置。</p>
+<p>有些角膜疾病只影响内层。对于这些疾病，医生通过称为后弹力层剥离内皮角膜成形术 (DSEK) 或后弹力膜内皮角膜成形术 (DMEK)
+的手术进行局部移植。他们仅切除并替换角膜的内层，而非整个角膜。与替换整个角膜相比，切口更小，需要的缝合更少，愈合更快，视力改善更快。但是，手术技术比穿透性角膜成形术更困难，可能需要在术前进行激光治疗并进行额外的诊所手术以获得最好的结果。</p>
+<p>有些角膜疾病只影响外层和中层。对于这类疾病，医生可能在有些情况下会实施一种称为深层前板层角膜移植术 (DALK)
+的手术，替换角膜的中层和外层。比起其他角膜移植方法，该术式需要更长时间，在技术上也更为困难。对于患有特定类型遗传性大泡性角膜病变的患者，可对其实施一种称为单纯后弹力层剥除术
+(DSO) 的手术。DSO 不需要使用他人的组织。</p>
+<p>在所有这些类型的角膜移植中，受者通常当日回家。移植后，人们必须使用几周抗生素眼药水、几个月皮质类固醇眼药水。必须戴眼罩、眼镜或太阳镜。在穿透性角膜成形术后大约
+18 个月内和在局部移植后 2 到 6 个月内，视力尚不能完全改善。</p>
+<h5 id="h15-h198">角膜移植的并发症</h5>
+<p>部分角膜移植并发症包括</p>
+<ul>
+<li>
+<p>移植物排斥</p>
+</li>
+<li>
+<p>感染</p>
+</li>
+<li>
+<p>切口问题</p>
+</li>
+<li>
+<p>青光眼</p>
+</li>
+<li>
+<p>移植失败</p>
+</li>
+</ul>
+<p>轻度排斥较常见，在大多数患者中使用皮质类固醇滴眼液很容易成功治疗。严重不可逆排斥（称为移植物衰竭）较罕见。在各种类型角膜移植中，DMEK
+的排斥率最低，穿透性角膜成形术的排斥率最高。DSO 不会有排异风险，因为不存在可排斥的异物。</p>
+<p>移植的角膜通常不会被不可逆的排斥，因为角膜没有也不需要血供。它从附近的组织和液体接收氧气和其他营养素。免疫系统的组成，在应对血液中的外来物质——特定的白细胞和抗体时开始排斥。因此，这些细胞和抗体不会达到移植角膜处，不会遇到此处的外来组织，也不会引发严重排斥。但是，在异常血管深入而广泛地长入患者角膜的罕见情况下，移植的角膜被严重排斥，失败率增高。</p>
+<p>有时移植物可能失败并且不能很好地起作用（也就是说，它可能变得浑浊而不清晰）。角膜移植可以重复多次。</p>
+<p>对于曾有过若干次移植失败的患者，可给予人造角膜（人工角膜）。</p>
+<h5 id="h15-h199">角膜缘干细胞移植</h5>
+<p>眼睛像其他活组织一样，依靠新细胞的不断生成来替代旧细胞。生成新细胞的一个位置是角膜和结膜的连接处（被称为角膜缘）。特定的损伤种类（例如，严重化学烧伤或非常严重的化学烧伤、长时间过度佩戴隐形眼镜）严重损害这些角膜缘干细胞，以至于它们不再能生成足够的新细胞以覆盖角膜。随后感染和瘢痕会影响角膜。角膜移植不能替代角膜缘干细胞，因此无益处。</p>
+<p>干细胞可移植自本人健康眼的角膜缘或刚刚去世的人，有时能治愈或缓解此问题。在移植已故捐赠者的干细胞后，患者需要使用免疫抑制剂，以防止身体排斥移植物。</p>
+<h4 id="h15-h200">角膜溃疡</h4>
+<p>小知识</p>
+<p>角膜溃疡是指角膜（虹膜和瞳孔前的透明层）上的开放性伤口溃疡，通常由眼部感染引起。</p>
+<ul>
+<li>
+<p>隐形眼镜、外伤、疾病、药物及营养缺乏等也可导致角膜上形成开放性伤口（溃疡）。</p>
+</li>
+<li>
+<p>疼痛、异物感（疼痛和异物感可能较严重）、发红、流泪和光敏感是常见症状。</p>
+</li>
+<li>
+<p>医生根据患者角膜的外观诊断为溃疡。</p>
+</li>
+<li>
+<p>发现角膜溃疡应尽快使用抗生素、抗病毒及抗真菌类药物。</p>
+</li>
+</ul>
+<p>（另见单纯疱疹性角膜炎。）</p>
+<h5 id="h15-h201">角膜溃疡的病因</h5>
+<p>细菌性角膜溃疡</p>
+<p>隐藏详情</p>
+<p>上图显示细菌性角膜溃疡（角膜混浊；通常角膜呈灰白色，但在这张照片中，角膜发黄，因其被荧光素染色 -
+黑色箭头）和结膜变红。一层脓液（蓝色箭头）位于眼睛内部，虹膜最底部。下图显示抗生素眼药水治疗1周后的改善情况。</p>
+<p>Sadeer Hannush医学博士供图。</p>
+<p>角膜溃疡可能因细菌、真菌、病毒或寄生虫如 <em>棘阿米巴原虫</em>
+（生活在被污染的水中）感染引起。在异物划伤、穿透或留在眼内的情况下，或更常见的是，隐形眼镜刺激眼睛，特别是戴隐形眼镜睡觉或消毒不充分时，溃疡可从角膜损伤开始，例如严重干眼的情况（见护理和并发症）。病毒性角膜溃疡（常因疱疹病毒所致）可因身体压力导致复发或自行复发。维生素
+A 缺乏和蛋白质缺乏也可导致角膜溃疡的形成。不过，此种角膜溃疡在美国极为少见。</p>
+<p>当眼睑闭合不全时，角膜可因干燥而不易耐受外界刺激，因而容易受到外伤，继发角膜溃疡。此类刺激可导致受伤，继发角膜溃疡。睫毛内生（倒睫）、眼睑内翻（睑内翻）或眼睑炎症（睑缘炎）也可导致角膜溃疡的发生。</p>
+<h5 id="h15-h202">角膜溃疡的症状</h5>
+<p>角膜溃疡常表现为疼痛、异物感、畏光、流泪。溃疡面在角膜上表现为一白色脓斑。有时溃疡可累及整个角膜，并向角膜深层发展。角膜后可出现积脓，有时在角膜下方形成一个白色的液平面。结膜通常布满血丝。溃疡越深，眼部症状和并发症也越重。</p>
+<h6 id="h15-h203">角膜溃疡的并发症</h6>
+<p>经过治疗，角膜溃疡可愈合。</p>
+<p>其他并发症还有眼球深部感染、角膜穿孔、虹膜易位、部分甚至全眼球感染。</p>
+<h5 id="h15-h204">角膜溃疡的诊断</h5>
+<ul>
+<li>
+<p>眼科检查</p>
+</li>
+<li>
+<p>有时做培养</p>
+</li>
+</ul>
+<p>医生使用裂隙灯（一个让医生在高倍放大下检查眼睛的仪器）评估溃疡。为清楚地看到溃疡，医生可能会使用含黄绿色染料（称为荧光素）的眼药水。荧光素染料暂时将角膜中的损伤染色，使医生可以看到平常看不见的角膜损伤区域。</p>
+<p>在某些情况下，医生会刮擦大面积溃疡的表面取样。样本之后在实验室生长（培养），以鉴定导致此感染的细菌、真菌、病毒或原虫。一旦确定微生物，医生选择最佳药物对抗感染。</p>
+<h5 id="h15-h205">角膜溃疡的治疗</h5>
+<ul>
+<li>
+<p>抗生素、抗病毒或抗真菌滴眼液</p>
+</li>
+<li>
+<p>扩张眼睛的滴眼液</p>
+</li>
+<li>
+<p>有时进行角膜移植</p>
+</li>
+</ul>
+<p><em>角膜溃疡为一种眼科急症，需立即进行治疗。</em></p>
+<p>常需要立即使用抗生素、抗病毒或抗真菌滴眼液水，必须经常给药，有时每小时一次连续若干天。</p>
+<p>散瞳药物，如阿托品或东莨菪碱，可缓解疼痛，减少并发症发生的几率。</p>
+<p>有时需要角膜移植（角膜成形术）。</p>
+<h4 id="h15-h206">单纯疱疹性角膜炎</h4>
+<h5 id="h15-h207">（单纯疱疹性角膜结膜炎）</h5>
+<p>单纯疱疹性角膜炎是累及角膜（虹膜和瞳孔前的透明层）的眼部感染，是由单纯疱疹病毒造成的。感染通常会复发，并可能导致角膜知觉减退或瘢痕形成。在某些情况下，会导致视力受损。</p>
+<ul>
+<li>
+<p>眼痛、流泪、发红、眼内感觉有异物（异物感）及强光敏感是常见症状。</p>
+</li>
+<li>
+<p>医生基于对患者角膜的检查和有时对眼睛进行拭子采样鉴定病毒来诊断为单纯疱疹性角膜炎。</p>
+</li>
+<li>
+<p>治疗方法是使用抗病毒药物。</p>
+</li>
+</ul>
+<p>眼球内部结构</p>
+<p>单纯疱疹病毒（导致唇疱疹）在初次（原发）感染后并不会离开人体。相反，病毒以休眠（非活性）状态留在神经内。有时候，此病毒会重新激活并导致复发和更多症状。</p>
+<p>原发性单纯疱疹性眼部感染通常发生在儿童中，可引起轻度角膜结膜炎，即角膜和结膜（衬于眼睑并覆盖眼白的薄膜）发炎。</p>
+<p>原发性感染无需治疗即可消退，失活病毒会隐藏在神经根内。有几种类型的应激可能会重新激活病毒：</p>
+<ul>
+<li>
+<p>暴露在强光下（阳光或眼部手术中使用的激光）</p>
+</li>
+<li>
+<p>发热</p>
+</li>
+<li>
+<p>月经</p>
+</li>
+<li>
+<p>重大身体应激（例如，烧伤或骨折）</p>
+</li>
+<li>
+<p>免疫抑制</p>
+</li>
+<li>
+<p>使用皮质类固醇（与免疫系统协同作用以缓解炎症的激素或药物）</p>
+</li>
+</ul>
+<p>如果感染重新激活，可能会对角膜产生更严重的影响，并可导致暂时或永久性的视力损失。</p>
+<p>单纯疱疹性角膜炎是全世界失明的主要原因。</p>
+<h5 id="h15-h208">单纯疱疹性角膜炎的症状</h5>
+<p><strong>原发性</strong> （首次）单纯疱疹眼部感染的症状通常类似于普通结膜炎，因此不能作出单纯疱疹感染的诊断。</p>
+<p><strong>再激活</strong>
+的症状包括流泪、发红、感觉眼内有异物（异物感）及强光敏感。有时因病情严重，可因角膜水肿导致视物模糊。感染复发的次数越多，对角膜表面的损伤也越重。若干次复发可导致形成角膜深层溃疡、永久性瘢痕、血管长到角膜上以及眼表麻木。</p>
+<p>多次复发时，单纯疱疹病毒可导致严重视力损伤，可能是永久性的。</p>
+<h5 id="h15-h209">单纯疱疹性角膜炎的诊断</h5>
+<ul>
+<li>
+<p>眼科检查</p>
+</li>
+<li>
+<p>有时进行培养或其他实验室检查</p>
+</li>
+</ul>
+<p>诊断单纯疱疹感染需要医生使用裂隙灯（一个让医生在高倍放大下检查眼睛的仪器）检查眼睛。在检查期间，医生可能会在眼中点滴含黄绿色染料（荧光素）的滴眼液。荧光素暂时将角膜中的损伤区域染成鲜绿色，使医生可以看到本来看不见的损伤区域。</p>
+<p>单纯疱疹性角膜炎</p>
+<p>隐藏详情</p>
+<p>为寻找角膜的损伤，医生可以将荧光素滴眼液滴入眼中。如图所示，损伤类似于树枝（箭头）。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>有时，医生可能会就感染部位采集拭子，通过病毒培养或核酸扩增试验 (NAAT)
+来鉴定病毒。病毒培养是指，让从感染部位采集的血液、体液或其他物质样本中的微生物在实验室中生长，从而进行鉴定。NAAT 用于寻找微生物独特的遗传物质，DNA
+或 RNA（它们都是核酸）。NAAT 使用一个增加细菌的 DNA 或 RNA 数量的程序，以便更容易识别。</p>
+<h5 id="h15-h210">单纯疱疹性角膜炎的治疗</h5>
+<ul>
+<li>
+<p>抗病毒滴眼液</p>
+</li>
+<li>
+<p>口服或静脉给予抗病毒药物</p>
+</li>
+<li>
+<p>皮质类固醇滴眼液和扩瞳的滴眼液</p>
+</li>
+<li>
+<p>有时需要清除感染和损伤的眼细胞</p>
+</li>
+</ul>
+<p>单纯疱疹性角膜炎应尽快开始治疗。</p>
+<p>医生可开具抗病毒药物处方，如曲氟尿苷滴眼液或更昔洛韦眼凝胶。</p>
+<p>可口服或静脉（静脉内）注射另一种抗病毒药物，阿昔洛韦。也可口服抗病毒药物伐昔洛韦。有时，为了预防感染频繁发生（称为抑制性治疗）以及发作严重到足以威胁患者视力，医生会开具阿昔洛韦或伐昔洛韦。医生可能需要调整肾脏疾病患者的抗病毒药物剂量。</p>
+<p>引起大量炎症的深部感染可能需要使用皮质类固醇滴眼液。</p>
+<p>散瞳的滴眼液，如环喷托酯、阿托品或东莨菪碱，有助于缓解症状。</p>
+<p>有时为了加快愈合，眼科医生（专门评估和治疗——手术和非手术——眼部疾病的医生）可用软棉头取样器轻轻擦去角膜已受到感染和损伤的细胞。</p>
+<h4 id="h15-h211">眼部带状疱疹</h4>
+<h5 id="h15-h212">（眼部带状疱疹病毒；眼部带状疱疹；眼部水痘-带状疱疹病毒）</h5>
+<p>眼部带状疱疹因水痘-带状疱疹病毒引起的眼部再激活感染，该病毒可导致水痘和带状疱疹。</p>
+<ul>
+<li>
+<p>症状包括前额疼痛和刺痛、前额和鼻水泡、眼痛和发红、光敏感和眼睑肿胀。</p>
+</li>
+<li>
+<p>医生根据带状疱疹皮疹和累及眼睛的证据诊断眼部带状疱疹。</p>
+</li>
+<li>
+<p>带状疱疹疫苗可能有助于预防水痘-带状疱疹病毒再活化。</p>
+</li>
+<li>
+<p>使用抗病毒药物治疗眼部带状疱疹患者。</p>
+</li>
+</ul>
+<p>水痘-
+带状疱疹病毒是导致水痘的病毒。一旦感染人体，病毒将以休眠状态停留在神经根内。在某些患者中，由于其免疫力随年龄增长而逐渐减弱，病毒可再激活并扩散到皮肤，引起皮肤带状疱疹，也称为蛇盘疮。若此病毒累及前额或鼻部，约半数人的感染皮肤同侧的眼部也可被感染。</p>
+<p>带状疱疹（三叉神经V1分布）</p>
+<p>带状疱疹皮疹通常出现在所涉及的神经路径上。在这张照片中，三叉神经分支的路径清晰地将皮疹与周围的正常皮肤区分开来，也就是说，就是区分出了出现水疱（小肿块）的地方和没有水疱的地方。鼻尖出现水泡表明严重眼部病变的风险增加。</p>
+<p>© Springer Science+Business Media</p>
+<h5 id="h15-h213">眼部带状疱疹的症状</h5>
+<p>前额疼痛或刺痛可能发生在任何其他症状之前（称为前驱症状）。</p>
+<p>前额、鼻尖皮肤常为小而红的水泡覆盖，疼痛剧烈。</p>
+<p>眼睛感染可导致疼痛、发红、光敏感及眼睑水肿。角膜（虹膜和瞳孔前的透明层）可被感染和发炎。数月或数年后可出现角膜水肿，角膜遭到严重破坏，可形成瘢痕。角膜后方的结构可能会发炎（葡萄膜炎），眼内压力升高（青光眼），角膜变得麻木而易于损伤。皮疹消退后，患者可能会出现疼痛，称为带状疱疹后神经痛。</p>
+<p>眼球内部结构</p>
+<h5 id="h15-h214">眼部带状疱疹的诊断</h5>
+<ul>
+<li>医师的评估</li>
+</ul>
+<p>出现活动性带状疱疹、典型皮疹史，或既往带状疱疹皮疹留下的陈旧疤痕可帮助医生作出带状疱疹的诊断。</p>
+<h5 id="h15-h215">眼部带状疱疹的治疗</h5>
+<ul>
+<li>
+<p>口服抗病毒药物</p>
+</li>
+<li>
+<p>皮质类固醇滴眼液</p>
+</li>
+<li>
+<p>保持瞳孔扩张的滴眼液</p>
+</li>
+</ul>
+<p>带状疱疹发生在身体的任何部位，都应尽早治疗以缓解疱疹所致疼痛的时间，治疗可使用抗病毒药物如阿昔洛韦、伐昔洛韦或泛昔洛韦（可口服）。如带状疱疹发生在面部并危害到眼睛时，可使用抗病毒药物减轻眼部并发症的危险。</p>
+<p>若眼部炎症较重，可使用皮质类固醇激素眼药水。</p>
+<p>使用例如环喷托酯或阿托品滴眼液保持瞳孔扩张，以帮助预防严重的青光眼和减轻疼痛。</p>
+<h5 id="h15-h216">眼部带状疱疹的预防</h5>
+<p>推荐年满 50 岁或以上的健康人群接种重组带状疱疹疫苗，无论他们是否患过水痘或带状疱疹，或是否曾接种过旧式带状疱疹疫苗。重组疫苗在超过 90%
+的人中有效，但旧式疫苗只在 50% 人中有效。</p>
+<h4 id="h15-h217">间质性角膜炎</h4>
+<h5 id="h15-h218">（角膜实质炎）</h5>
+<p>间质性角膜炎是一种涉及角膜（虹膜和瞳孔前的透明层）中层发炎的严重眼病。它通常发生在曾有眼部感染的人中。</p>
+<ul>
+<li>
+<p>症状包括单眼或双眼流泪、眼痛、视物模糊和强光敏感增加。</p>
+</li>
+<li>
+<p>通过医生评估和血液检查排除其他疾病进行诊断。</p>
+</li>
+<li>
+<p>医生治疗基础感染。</p>
+</li>
+</ul>
+<p>眼球内部结构</p>
+<p>间质性角膜炎在美国较为罕见。大部分病例以先天性梅毒并发症的形式发生在儿童或青少年中。间质性角膜炎的其他病因包括 Cogan 综合征、莱姆病、Epstein-
+Barr 病毒、获得性梅毒、单纯疱疹、水痘-带状疱疹病毒和结核病。</p>
+<h5 id="h15-h219">间质性角膜炎的症状</h5>
+<p>间质性角膜炎可影响单眼或双眼。患者会出现流泪、眼痛、视物模糊和强光敏感增加。有时候出现梅毒导致的间质性角膜炎时，角膜变得浑浊，并可导致永久性视力损失。</p>
+<h5 id="h15-h220">间质性角膜炎的诊断</h5>
+<ul>
+<li>
+<p>眼科检查</p>
+</li>
+<li>
+<p>血液化验</p>
+</li>
+</ul>
+<p>当在有梅毒感染史患者中观察到角膜受累时，医生会怀疑间质性角膜炎。为了检查角膜，他们通常使用裂隙灯（一个让医生在高倍放大下检查眼睛的仪器）。</p>
+<p>还会针对梅毒、莱姆病和 Epstein-Barr 病毒进行血液检查和其他检查。应评估患有间质性角膜炎且血液检查结果正常的患者是否有 Cogan 综合征。</p>
+<h5 id="h15-h221">间质性角膜炎的治疗</h5>
+<ul>
+<li>皮质类固醇滴眼液</li>
+</ul>
+<p>间质性角膜炎可通过治疗基础感染而消退。有时候，患者接受皮质类固醇滴眼液治疗以减轻角膜的炎症。</p>
+<h4 id="h15-h222">干燥性角膜结膜炎</h4>
+<h5 id="h15-h223">（干眼症；干燥性角膜炎）</h5>
+<p>干燥性角膜结膜炎是结膜（衬于眼睑和覆盖眼白的薄膜）与角膜（虹膜和瞳孔前的透明层）干燥。</p>
+<ul>
+<li>
+<p>泪液分泌不足或泪液蒸发过快。</p>
+</li>
+<li>
+<p>眼部刺激症状、畏光、烧灼感及痒感。</p>
+</li>
+<li>
+<p>将试纸放置在睑缘可测量泪液分泌量。</p>
+</li>
+<li>
+<p>人工泪液，有时是泪点塞（插入眼睑内角处靠近鼻子的小开口）有助于缓解症状。</p>
+</li>
+</ul>
+<h5 id="h15-h224">干燥性角膜结膜炎的病因</h5>
+<p>有 2 种主要类型（尽管许多患者兼有两种类型）：</p>
+<ul>
+<li>
+<p>泪液生成不足型干眼</p>
+</li>
+<li>
+<p>蒸发过强型干眼</p>
+</li>
+</ul>
+<p>干眼可由泪液产生不足（<strong>泪液生成不足型干眼</strong>
+）引起。此类干眼是因是泪腺产生的泪液不足，不能形成正常的泪膜覆盖在角膜和结膜表面所致，常见于绝经后的妇女，也常见于Sjögren综合征（见）的患者。（另见图保护眼睛的结构。）
+这是绝经后的妇女中最常见的类型。干眼症常见于干燥综合征患者。罕见情况下，泪液生成不足型干眼可能会是类风湿性关节炎或系统性红斑狼疮（狼疮）等疾病的一个症状表现。某些药物可能会引起泪液生成不足型干眼症。这些药物包括利尿剂、抗胆碱能药、抗抑郁药、β受体阻滞剂、抗组胺药和减充血剂。</p>
+<p>干眼也可能是由于眼泪成分的异常，导致眼泪快速蒸发（<strong>蒸发过强型干眼</strong>
+）。此型患者尽管产生的泪液足量，但在进行某些活动或特定的环境中泪液蒸发过快，也不足以形成完整的泪膜。异维 A
+酸和抗雄激素药物（抑制雄性激素的药物）只是可能导致这类干眼症的其中一部分药物。</p>
+<p>干眼也可能是由于夜间一段时间眼睛部分张开（夜兔眼）或眨眼率不足（可发生于帕金森病中）。一些抗精神病药、肾上腺素能受体激动剂（某些抗高血压药）和肉毒杆菌毒素注射液均可加重由夜间眼睑闭合不全导致的干眼症。</p>
+<p>眼保护器</p>
+<h5 id="h15-h225">干燥性角膜结膜炎的症状</h5>
+<p>干眼症状包括眼部刺激、烧灼感、牵拉感、眼后压迫感、砂砾感或感觉眼内好像有东西（异物感）。有时还会出现反复的视物模糊。眼睛表面的损伤可增加不适感和畏光感。下列因素可导致症状恶化</p>
+<ul>
+<li>
+<p>使瞬目运动减少的活动，尤其是长时间用眼如阅读、用电脑、开车、看电视等</p>
+</li>
+<li>
+<p>生活在通风过强、烟尘过重、多风或干燥的环境中，如机场、大型购物中心、湿度过低的地区，或在空调（尤其是车内空调）、电扇或暖气开放的环境中</p>
+</li>
+<li>
+<p>有些药物的使用，如异维 A 酸和某些镇静剂、利尿剂、抗高血压药、口服避孕药、抗阻胺药以及其他有抗胆碱能作用的药物</p>
+</li>
+</ul>
+<p>在寒冷、雨雾天气或在潮湿的地方（如淋浴室）干眼症的症状可得到改善。</p>
+<p>眨眼会将更多的泪液散布在眼睛表面，从而减少或预防眼干及相关症状。频繁眨眼通常是为了缓解眼干。</p>
+<p>干眼症，尽管部分患者症状非常严重，极少导致失明。然而，干眼症患者有时会在用眼过程中感觉到视物模糊，或因眼部刺激症状较重、发病频繁或持续时间较长而不愿用眼。在部分严重干眼症患者中，角膜表面增厚，或者形成溃疡和瘢痕。有时，血管在角膜上生长。瘢痕形成和血管增生可损害视力。</p>
+<h5 id="h15-h226">干燥性角膜结膜炎的诊断</h5>
+<ul>
+<li>Schirmer 检查和泪膜破裂时间检查</li>
+</ul>
+<p>医生根据眼睛的症状和外观和做一些检查来诊断干眼症。这两种检查均在滴用任何类型的滴眼液之前进行。</p>
+<p>医生使用裂隙灯（一个让医生在高倍放大下检查眼睛的仪器）检查眼睛，来确定眼睛是否受损。在检查期间，医生可能会使用含一种黄绿色素染料（称为荧光素）的滴眼液。荧光素暂时将角膜中的损伤区域染色，使医生可以看到本来看不见的损伤区域。</p>
+<p>Schirmer 检查，即用一张滤纸条置于眼睑边缘，测量接下来 5 分钟产生的泪液量。</p>
+<p>泪点塞</p>
+<p>将塞子（箭头）插入泪小点（眼睑内角处靠近鼻子的小开口）通过阻止眼泪从眼表流出，有助于防止眼泪离开眼睛。</p>
+<p>© Springer Science+Business Media</p>
+<p>还可以测量患者凝视时眼睛变干所需的时间（称为泪膜破裂时间）。</p>
+<h5 id="h15-h227">干燥性角膜结膜炎的治疗</h5>
+<ul>
+<li>
+<p>人工泪液</p>
+</li>
+<li>
+<p>环孢素滴眼液</p>
+</li>
+<li>
+<p>泪点塞</p>
+</li>
+</ul>
+<p>人工泪液每隔数小时点眼一次可缓解症状。人工泪液是模拟真实的眼泪成分制成的一种泪液替代品，能覆盖在眼表维持角膜及结膜的湿润。润滑性眼药膏在睡前使用能预防晨起时的干眼症状，药效持续时间较人工泪液长。但因润滑性眼药膏可导致视物模糊，白天常不方便使用。有些医生会推荐使用
+Ω-3 脂肪酸膳食补充剂来改善眼睛的油膜，但大多数证据表明这并无帮助。</p>
+<p>使用含环孢霉素的眼药水能降低干眼症相关的炎症。这些眼药水刺痛，需要数月时间才能达到效果。虽然眼药水仅对小部分人有用，但可显著减少炎症。避免干燥、通风过强及烟雾环境、使用加湿器有助于缓解症状。</p>
+<p>眼科医生（专门评估和治疗——外科和非外科——眼睛疾病的医生）可在诊室内进行一项小手术，帮助患者缓解干眼症。手术期间，眼科医生将塞子插入泪小点（眼睑内角处靠近鼻子的小开口），阻止泪液从眼睛表面流出、通过泪管和进入鼻腔，从而使泪液不离开眼睛。通常这种方式，更多眼泪可更长时间湿润眼睛。对严重干眼患者，也可做上下眼睑部分缝合，以减少泪液蒸发。在严重的情况下，可以封闭泪管。</p>
+<p>也可使用特殊的鼻喷雾剂每日两次以刺激泪液分泌。</p>
+<p>如果一个人有睑缘炎，可通过热敷、按摩和加热装置、眼睑清洁湿巾和有时使用抗生素等措施治疗。</p>
+<h4 id="h15-h228">圆锥形角膜</h4>
+<p>圆锥形角膜是角膜（虹膜和瞳孔前的透明层）形状逐渐变化成不规则圆锥形外观导致视力下降的眼病。</p>
+<p>眼球内部结构</p>
+<p>圆锥形角膜常起病于 10～25 岁之间。总是双眼发病，在很多人中导致视力显著变化，需频繁更换框架眼镜或隐形眼镜处方。病因不明，但有下列情况者更容易患病：</p>
+<ul>
+<li>
+<p>其他家庭成员患圆锥形角膜</p>
+</li>
+<li>
+<p>有多种过敏的倾向（有时被称为特应性）</p>
+</li>
+<li>
+<p>倾向于用力揉眼</p>
+</li>
+<li>
+<p>眼睑松弛</p>
+</li>
+<li>
+<p>某些结缔组织疾病（例如埃勒斯－当洛斯综合征、马凡综合征和成骨不全）</p>
+</li>
+<li>
+<p>唐氏综合症</p>
+</li>
+<li>
+<p>出生时就很明显且造成视力不良的疾病（例如雷伯氏先天性黑内障、早产儿视网膜病变和眼睛虹膜缺失）</p>
+</li>
+<li>
+<p>阻塞性睡眠呼吸暂停</p>
+</li>
+</ul>
+<p>圆锥形角膜</p>
+<p>3D 模型</p>
+<h5 id="h15-h229">圆锥形角膜的治疗</h5>
+<ul>
+<li>
+<p>隐形眼镜</p>
+</li>
+<li>
+<p>紫外线治疗</p>
+</li>
+<li>
+<p>角膜环</p>
+</li>
+<li>
+<p>角膜移植</p>
+</li>
+</ul>
+<p>隐形眼镜通常能比框架眼镜更好地矫正视力问题。隐形眼镜有多种不同的设计（例如，透气性硬性隐形眼镜、混合式隐形眼镜、巩膜镜），可根据角膜的异常形状尝试不同的类型。有些人可能耐受良好，视力较佳。但有时角膜形状的改变过于严重，以至于不能佩戴隐形眼镜，或即使戴了也不能校正视力。</p>
+<p>使角膜硬化（称为胶原交联）的紫外线治疗有助于预防早期圆锥形角膜进一步进展。</p>
+<p>角膜环（改变角膜形状以帮助校正折射）植入可改善视力，让人们更好地佩戴接触镜。角膜环使一些人避免进行角膜移植。</p>
+<p>严重情况下，可能需要角膜移植来恢复视力。</p>
+<h4 id="h15-h230">角膜软化症</h4>
+<h5 id="h15-h231">（干燥性角膜炎；干眼症）</h5>
+<p>角膜软化症是一种在营养不良者中发生的因维生素 A 缺乏导致的眼病，涉及到角膜（虹膜和瞳孔前的透明层）干燥和浑浊。</p>
+<ul>
+<li>
+<p>维生素 A 缺乏可导致角膜溃疡和细菌感染。</p>
+</li>
+<li>
+<p>维生素 A 缺乏可导致夜盲（黑暗中视力差）。</p>
+</li>
+<li>
+<p>医生根据患者角膜外观诊断为角膜软化症。</p>
+</li>
+<li>
+<p>治疗包括通过改善饮食或补充剂纠正维生素 A 缺乏和使用抗生素滴眼液或眼膏治疗任何感染。</p>
+</li>
+</ul>
+<p>眼球内部结构</p>
+<h5 id="h15-h232">角膜软化症的症状</h5>
+<p>结膜（衬于眼睑和覆盖眼白的薄膜）和角膜表面干燥，有时可导致角膜溃疡和细菌感染。泪腺也可受累，导致泪液分泌不足即干眼。极度干眼症患者可能在结膜上产生泡沫状的斑（比脱斑）。因视网膜维生素A缺乏，患者可出现夜盲（及暗光下视力明显减退）。</p>
+<h5 id="h15-h233">角膜软化症的诊断</h5>
+<ul>
+<li>医师的评估</li>
+</ul>
+<p>营养不良者若出现角膜干燥或溃疡形成，即可诊断角膜软化症。</p>
+<h5 id="h15-h234">角膜软化症的治疗</h5>
+<ul>
+<li>
+<p>抗生素滴眼液或眼膏</p>
+</li>
+<li>
+<p>治疗维生素 A 缺乏症和改善饮食</p>
+</li>
+</ul>
+<p>抗生素眼药水或眼膏有助于控制感染，同时还需及时补充维生素A、加强营养。</p>
+<h4 id="h15-h235">周边溃疡性角膜炎</h4>
+<h5 id="h15-h236">（边缘角质松解症；周边类风湿性溃疡）</h5>
+<p>周边性溃疡性角膜炎是一种涉及角膜（虹膜和瞳孔前的透明层）发炎和溃疡的严重眼病，常发生于患有系统性风湿病如类风湿性关节炎的患者。</p>
+<ul>
+<li>
+<p>症状包括视物模糊、强光敏感增加、眼内异物感等。</p>
+</li>
+<li>
+<p>医生基于系统性风湿病患者的角膜外观诊断周边性溃疡性角膜炎。</p>
+</li>
+<li>
+<p>医生治疗受损角膜，并给予药物抑制免疫系统。</p>
+</li>
+</ul>
+<p>眼球内部结构</p>
+<p>周边性溃疡性角膜炎很可能是自身免疫反应导致的。系统性风湿病发生时，自身产生的抗体或细胞会攻击自身组织。多数此类疾病影响许多器官的结缔组织。结缔组织是关节、肌腱、韧带和血管的基础。与周边性溃疡性角膜炎伴随发生的系统性风湿病包括类风湿性关节炎、肉芽肿伴多血管炎和复发性多软骨炎。</p>
+<p>周边性溃疡性角膜炎也可能是感染导致的。</p>
+<h5 id="h15-h237">周边溃疡性角膜炎的症状</h5>
+<p>患者可出现视物模糊、畏光、异物感等症状。溃疡位于周边角膜，常呈椭圆形外观。</p>
+<h5 id="h15-h238">周边溃疡性角膜炎的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>有时进行培养</p>
+</li>
+</ul>
+<p>医生在还患有严重和/或长期系统性风湿病的患者中观察到角膜受累时，会怀疑是周围性溃疡性角膜炎。</p>
+<p>如果医生怀疑是细菌、真菌或单纯疱疹病毒感染是周围性溃疡性角膜炎的病因，他们会刮取溃疡和眼睑边缘以获取样本。然后样品在实验室中生长（培养）以鉴定生物体。</p>
+<h5 id="h15-h239">周边溃疡性角膜炎的治疗</h5>
+<ul>
+<li>抑制免疫系统的药物</li>
+</ul>
+<p>为了治疗周围性溃疡性角膜炎，医生给予抑制免疫系统的药物，例如口服或静脉（静脉内）给予甲氨蝶呤、环磷酰胺、利妥昔单抗或依那西普。</p>
+<p>医生也可以用特殊材料（称为组织粘合剂）填充溃疡，然后用特殊隐形眼镜覆盖该区域以控制炎症。或者，医生可以通过部分厚度角膜移植修复角膜。</p>
+<h5 id="h15-h240">周边溃疡性角膜炎的预后</h5>
+<p>如不进行治疗，约 40% 有系统性风湿病和周围性溃疡性角膜炎的患者会在出现周围性溃疡性角膜炎后 10 年内死亡（多死于心脏病发作）。通过治疗，约 8% 人在
+10 年内死亡。眼部疾病本身不是死因，而是基础系统性风湿病对全身产生的影响。</p>
+<h4 id="h15-h241">水疱性角膜结膜炎</h4>
+<h5 id="h15-h242">（水疱性结膜炎；小水疱病）</h5>
+<p>水疱性角膜结膜炎是一种眼部疾病，涉及角膜（虹膜和瞳孔前的透明层）和结膜（衬于眼睑并覆盖眼白的膜）对细菌的免疫反应。</p>
+<ul>
+<li>
+<p>在眼睛上形成小的灰黄色隆起肿块。</p>
+</li>
+<li>
+<p>常见症状是眼睛发红、视物模糊、强光敏感、眼内异物感、有时眼睑边缘有可见的死皮屑。</p>
+</li>
+<li>
+<p>医生基于眼部外观诊断为水疱性角膜结膜炎。</p>
+</li>
+<li>
+<p>通过滴眼液或眼睑清洁湿巾治疗。</p>
+</li>
+</ul>
+<p>眼球内部结构</p>
+<p>水疱性角膜结膜炎不是感染。它是对眼睛上或周围细菌的免疫反应。引发此病的部分细菌包括葡萄球菌，罕见情况下还包括结核和 <em>衣原体</em> 。该病在儿童中更常见。</p>
+<h5 id="h15-h243">水疱性角膜结膜炎的症状</h5>
+<p>在角膜缘（结膜与角膜连接的部位）、角膜或结膜上出现小的灰黄色隆起肿块（称为小水疱）。肿块持续若干天到 2
+周。在结膜上，这些肿块会变成开放性伤口（溃疡），但无疤痕愈合。当角膜受累时，大量流泪、畏光（光线照射到眼睛时疼痛）、视物模糊、疼痛和感觉眼内有异物（异物感）可能会很明显。许多患者还有眼睛发红、视力模糊、对明亮光敏感、异物感觉沉积在眼内，有时可见眼睑边缘的死皮片（脂溢性睑缘炎）。</p>
+<p>频繁复发的人可能会出现角膜浑浊，角膜上可能生长出微小的血管。视力可能受损。</p>
+<h5 id="h15-h244">水疱性角膜结膜炎的诊断</h5>
+<ul>
+<li>医生评估症状</li>
+</ul>
+<p>水疱性角膜结膜炎可根据眼睛的典型临床表现进行诊断。</p>
+<p>医生可能会对某些人进行结核病检查。</p>
+<h5 id="h15-h245">水疱性角膜结膜炎的治疗</h5>
+<ul>
+<li>
+<p>皮质类固醇/抗生素滴眼液</p>
+</li>
+<li>
+<p>对于脂溢性睑缘炎，眼睑清洁湿巾</p>
+</li>
+</ul>
+<p>向没有结核的患者给予含有皮质类固醇和抗生素的滴眼液。</p>
+<p>患有皮肤病脂溢性皮炎引起睑缘炎（脂溢性睑缘炎）的患者可轻轻擦洗眼睑边缘以防止疾病复发（见治疗睑炎）。</p>
+<h4 id="h15-h246">浅层点状角膜炎</h4>
+<p>小知识</p>
+<p>浅层点状角膜炎为角膜（虹膜和瞳孔前的透明层）表层少量细胞死亡所致的眼病。</p>
+<ul>
+<li>
+<p>眼睛发红、溢泪、畏光，视力可能有所下降。</p>
+</li>
+<li>
+<p>医生基于个人症状和眼部检查结果诊断为浅层点状角膜炎。</p>
+</li>
+<li>
+<p>大多患者可以完全康复。</p>
+</li>
+<li>
+<p>通常可通过滴眼液或眼膏缓解症状。</p>
+</li>
+</ul>
+<p>眼球内部结构</p>
+<p>浅层点状角膜炎的病因可能如下：</p>
+<ul>
+<li>
+<p>一种病毒感染</p>
+</li>
+<li>
+<p>睑缘炎（眼睑发炎）</p>
+</li>
+<li>
+<p>干眼症</p>
+</li>
+<li>
+<p>细菌感染（包括沙眼）</p>
+</li>
+<li>
+<p>化学试剂入眼</p>
+</li>
+<li>
+<p>暴露于紫外线中（阳光、太阳灯或电焊弧）</p>
+</li>
+<li>
+<p>长时间佩戴接触镜</p>
+</li>
+<li>
+<p>口服（经口）或静脉（静脉内）药物的副作用</p>
+</li>
+<li>
+<p>对眼药水过敏</p>
+</li>
+<li>
+<p>贝尔麻痹</p>
+</li>
+</ul>
+<h5 id="h15-h247">浅层点状角膜炎的症状</h5>
+<p>在浅层点状角膜炎中，眼睛通常疼痛、溢泪、畏强光、充血，视力可能略微模糊。经常会出现烧灼感、砂砾感、或者感觉好像有异物进入眼睛。</p>
+<p>若为紫外线所致，症状往往在接触紫外线数小时后才出现，并持续1～2天。</p>
+<p>若为病毒感染所致，患侧耳前淋巴结常可触及肿大和压痛。</p>
+<h5 id="h15-h248">浅层点状角膜炎的诊断</h5>
+<ul>
+<li>医师的评估</li>
+</ul>
+<p>根据患者的症状、有无任何已知原因暴露，以及裂隙灯（一种能让医生在高倍放大下检查眼睛的仪器）检查结果作出浅层点状角膜炎的诊断。在检查期间，医生可能会使用含一种黄绿色素染料（称为荧光素）的滴眼液。荧光素暂时将角膜中的损伤区域染色，使医生可以看到本来看不见的损伤区域。</p>
+<h5 id="h15-h249">浅层点状角膜炎的治疗</h5>
+<ul>
+<li>治疗取决于病因</li>
+</ul>
+<p>几乎所有浅层点状角膜炎都可完全恢复。</p>
+<p>如为病毒感染所致（单纯疱疹眼部感染或眼带状疱疹[蛇盘疮]除外），不需治疗，病情可在 3 周内痊愈。患者必须采取措施防止感染传播给他人。</p>
+<p>若为细菌感染或接触镜长时间佩戴所致者，可用抗生素进行治疗，暂时停戴接触镜。</p>
+<p>若因干眼症所致，给予眼膏或人工泪液多可奏效。人工泪液是一种成分类似眼泪的眼药水，使用后能给予眼表泪液滋润。</p>
+<p>若因暴露于紫外线所致，可给予抗生素眼膏和散瞳眼药水以缓解症状。</p>
+<p>若为药物副作用或对眼药水过敏，则应停用相关药物或眼药水。</p>
+<h3 id="h15-h250">眼睑和泪器疾病</h3>
+<h4 id="h15-h251">眼睑和泪器概述</h4>
+<p>眼睑对于眼球的保护十分重要。眼睑在眼睛闭上时可以扫除废弃物，并通过将泪液布满睁眼时整个表面的方式，帮助湿润眼球。另外，眼睑的反射性闭合可防止眼睛受到外伤，起着机械性屏障的作用。</p>
+<p>眼泪从何而来</p>
+<p>泪液由主要和附属泪腺产生，并在每只眼睛内侧角的管道中积聚。它们会从那里排入鼻子。主要泪腺负责反射性流泪，例如，当眼睛因异物或切洋葱而受刺激时。附属泪腺负责使眼睛始终充分润滑、舒适且无尘，所有这些都有助于保持视力清晰。</p>
+<p>泪腺的异常可导致泪液分泌不足或泪液成分的改变。如果泪液分泌不足或泪液成分改变，可导致眼睛干涩，更容易受到蒸汽和空气中灰尘的刺激，不能正常抵抗感染。泪液分泌异常可能因泪腺和泪管出现异常，或因累及泪腺的全身（系统性）疾病，如干燥综合症所致。</p>
+<p>泪液引流系统（泪小管、泪囊或鼻泪管）异常会干扰引流，并引起过度流泪或导致炎症和感染。</p>
+<h4 id="h15-h252">睑缘炎</h4>
+<p>睑缘炎即睑缘的炎症，可表现为睑缘鳞屑增多、痂皮、浅表溃疡、红肿以及睑缘水肿。</p>
+<ul>
+<li>
+<p>炎症因感染、过敏及某种皮肤异常所致。</p>
+</li>
+<li>
+<p>眼睑充血、红肿且伴有烧灼感及痒感。</p>
+</li>
+<li>
+<p>根据患者的症状以及眼睑外观常可出诊断。</p>
+</li>
+<li>
+<p>治疗任何基础疾病，有时使用抗生素眼膏或滴眼液、抗病毒药物、类固醇（有时也称为糖皮质激素或皮质类固醇）软膏、人工泪液或进行联合用药。</p>
+</li>
+</ul>
+<h5 id="h15-h253">睑缘炎的病因</h5>
+<p>可导致睑缘炎的疾病包括，眼睑或开口于睑缘的深部腺体导管细菌（通常为葡萄球菌）感染、某些病毒感染（通常为单纯性疱疹）和过敏反应（对花粉或有时对眼妆和/或滴眼液）等。</p>
+<p>皮肤疾病，如脂溢性皮炎、酒糟鼻和特应性皮炎（湿疹），可累及面部（包括眼睑），导致炎症和睑缘炎。</p>
+<p>另一个原因是睑缘的油脂腺发炎、堵塞（称为睑板腺功能障碍），可因脂溢性皮炎或酒糟鼻所致。</p>
+<p>滴眼液和眼妆会引发导致睑缘炎的过敏反应（称为接触性过敏性睑缘炎）。</p>
+<p>急性睑缘炎</p>
+<p>睑缘炎是眼睑边缘发炎。在这张照片中，眼睑缘肿胀、发红，睫毛上结痂。</p>
+<p>西部眼科医院/科学图片库</p>
+<p>慢性睑缘炎</p>
+<p>在这张照片中，患有特应性皮炎（湿疹）相关性慢性睑缘炎的患者的下眼睑睫毛脱落。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>有时，发炎的原因未知。</p>
+<h5 id="h15-h254">睑缘炎的症状</h5>
+<p>睑缘炎可能会导致眼睛出现异物感。眼睛和眼睑可能会发痒和烧灼感，眼睑边缘可能会变红。当睑缘炎由过敏原因而非感染原因引起，则瘙痒更为常见。眼睛可能会溢泪，畏光。</p>
+<p>在某些类型的睑缘炎中，如因细菌感染引起的睑缘炎，眼睑可能会肿胀，有时睫毛会变白，或者甚至脱落。这种类型的睑缘炎通常是急性的，也就是说它会突然发生。有时患眼睫毛根部毛囊内可出现小的脓疱及脓血，并最终形成表浅溃疡（即溃疡性睑缘炎）。可能会结痂，并粘在眼睑边缘。移除痂时，表面可能会流血。睡眠时，分泌物干燥，使眼睑粘在一起，因此醒来后症状可能会更严重。</p>
+<p>对于某些类型的睑缘炎（例如皮脂腺 [睑板腺]
+阻塞引起的睑缘炎），腺体被坚硬的蜡样沉积物堵塞。这种类型的睑缘炎可能是慢性的，也就是说它会持续很长时间。患者通常有脂溢性皮炎或酒渣鼻，并出现麦粒肿或霰粒肿（眼睑囊肿）。</p>
+<p>某些有睑缘炎的患者会出现干眼症。</p>
+<p>大部分类型的睑缘炎往往会复发，较难根治。虽然给患者带来诸多不便并影响外观，但睑缘炎一般不会伤及角膜或导致视力丧失。偶尔，溃疡性睑缘炎可能导致睫毛脱落、睑缘瘢痕，甚至累及角膜的睑缘炎症（这种情况较少发生）。</p>
+<p>慢性睑缘炎也可能发生在患有以下疾病的人群中：</p>
+<ul>
+<li>
+<p>眼睑癌（特别是如果睑缘炎仅影响一侧眼睑，并且有睫毛脱落时）</p>
+</li>
+<li>
+<p>眼黏膜类天疱疮（一种自身免疫性疾病，会在结膜 [眼睑内衬并覆盖眼白的膜] 和角膜 [虹膜和瞳孔前的透明层] 留下疤痕）</p>
+</li>
+<li>
+<p><em>蠕形螨</em> 侵染（显微镜下才能看到的螨虫，存在于人体毛囊中）</p>
+</li>
+</ul>
+<h5 id="h15-h255">睑缘炎的诊断</h5>
+<ul>
+<li>症状和医生的检查</li>
+</ul>
+<p>通常根据眼睑的症状和眼睑外观可诊断睑缘炎。医生可用裂隙灯更加仔细地检查眼睑。偶尔会对眼睑边缘的物质采样并在实验室进行培养，以鉴定引起感染的细菌种类并测定其对常用抗生素的敏感性。</p>
+<h5 id="h15-h256">睑缘炎的治疗</h5>
+<ul>
+<li>
+<p>支持性措施（例如敷贴、眼睑清洁）</p>
+</li>
+<li>
+<p>病因治疗</p>
+</li>
+</ul>
+<p>一些治疗能帮助缓解症状，如刺激。白天使用人工泪液、夜晚使用润滑软膏有所帮助。湿敷也可缓解症状，过敏性或接触敏感睑缘炎冷敷，其他病因的睑缘炎热敷。如果这些措施无效，偶尔会使用一种类固醇（有时也称为糖皮质激素或皮质类固醇）软膏。</p>
+<p>可能时，治疗引发睑缘炎的问题。例如，停止使用引发过敏性接触敏感睑缘炎的眼药水。</p>
+<p>医生可开具抗生素眼膏或滴眼液处方，如杆菌肽加多粘菌素 B、庆大霉素、红霉素或磺胺醋酰等，或口服抗生素（如多西环素）治疗<strong>因细菌引起的溃疡性睑缘炎</strong>
+。通常不使用类固醇。</p>
+<p><strong>病毒性睑缘炎</strong> 使用能有效对抗单纯性疱疹的抗病毒药物（如伐昔洛韦）治疗，单纯性疱疹是常见的病因。</p>
+<p>对于<strong>脂溢性皮炎所致的睑缘炎</strong>
+，通常可用经由婴儿洗发水稀释液（半杯温水加两三滴婴儿洗发水）浸湿的毛巾或棉签，或者含有茶树油或次氯酸等成分的市售湿巾和洗涤液轻轻擦拭眼睑炎，每天两次，即可保持眼睑清洁。如果脂溢性皮炎是病因，也必须治疗面部和头皮。有时，泪点塞（阻塞泪点或泪管并因此减少眼泪流出的插入物）有用。</p>
+<p>在有些情况下，如果怀疑蠕形螨侵染，医生可能会开处方给予一种杀体外寄生虫物药，这种药物可杀死寄生在身体上的寄生虫。</p>
+<p>对于<strong>睑板腺功能障碍者</strong>
+，热敷可帮助睑板油脂腺中的油脂流出，缓解炎症，减轻瘙痒和烧灼感。眼睑按摩可帮助从有助于覆盖眼球的睑板腺中释放油脂。还应该治疗引起睑板腺功能异常的酒糟鼻。</p>
+<h4 id="h15-h257">眼睑痉挛</h4>
+<p>眼睑痉挛是指眼睛周围的肌肉发生痉挛。</p>
+<p>眼睑痉挛的原因通常不明。女性多于男性，往往发生于家庭中。它有时可能是由其他眼部疾病引起的，例如倒睫、眼睛中有异物、干眼症，有时由神经系统疾病如帕金森病所致。</p>
+<p>眼睑痉挛的症状是不受控制的眨眼和闭眼。在严重的情况下，患者无法睁开眼睛。痉挛可能因疲劳、强光和焦虑而加剧。</p>
+<p>如果睑板痉挛轻微，可以通过简单的手法缓解，例如触摸面部、遮盖眼睛、唱歌或打哈欠。否则，治疗方式为向眼肌内注射 A
+型肉毒毒素，可缓解或预防痉挛。药物（减轻焦虑）和太阳镜（降低光敏感）可能有帮助。如果注射 A 型肉毒毒素无效，且症状严重，可以做手术切除眼睑肌肉。</p>
+<h4 id="h15-h258">泪小管炎</h4>
+<p>泪小管炎是泪小管的炎症（通常由感染导致）。泪小管是眼睑内角附近的短通道，眼泪通过泪小管流入泪囊。（每只眼有 2
+个泪小管，一个位于上眼睑，另一个位于下眼睑。）</p>
+<p>泪小管炎可导致流泪、产生分泌物、眼红、轻度眼痛等。眼红及压痛常以内眼角为重。症状可能像泪囊炎的症状。</p>
+<p>眼泪从何而来</p>
+<h5 id="h15-h259">泪小管炎的诊断</h5>
+<ul>
+<li>症状和医生的检查</li>
+</ul>
+<p>医生根据症状及相关检查结果作出泪小管炎的诊断。当医生按压泪小管或泪囊时，一种浑浊的物质会从泪小管排出。</p>
+<p>Canaliculitis</p>
+<p>This photo shows a doctor using a cotton swab to press on the canaliculus and
+express pus (discharge).</p>
+<p>Photo courtesy of Richard C. Allen, MD, PhD.</p>
+<h5 id="h15-h260">泪小管炎的治疗</h5>
+<ul>
+<li>
+<p>眼科医生清除感染物并进行冲洗</p>
+</li>
+<li>
+<p>热敷和抗生素滴眼液</p>
+</li>
+</ul>
+<p>眼科医生（专门进行眼睛疾病评估、进行手术和非手术治疗的医生）通常尝试从泪小管移除感染部分，然后用抗生素溶液冲洗受感染的泪小管。之后患者应热敷和使用抗生素类眼药水。有时，感染需要手术治疗，以疏通泪小管中的阻塞。这种手术（称为泪小管切开术）通常可治愈泪小管炎。</p>
+<p>如何点眼药水和眼膏</p>
+<p>点眼药水或眼膏时，人应该向后仰且向上看。用干净的食指，将下眼睑轻轻向下拉，形成一个囊腔。然后将眼药水滴入囊腔，不是直接滴在眼球上。点眼膏时，则将一小条眼膏置入囊腔内，而后眨眼使眼药水或眼膏涂布于眼表。眨眼使眼药水或眼膏涂布于眼表。</p>
+<h4 id="h15-h261">睑板腺囊肿和麦粒肿（睑腺炎）</h4>
+<p>小知识</p>
+<p><strong>睑板腺囊肿</strong> 是由腺开口处阻塞引起的、眼睑深处脂腺（与丘疹类似）的增大。<strong>麦粒肿</strong> 通常是受感染的睫毛毛囊。</p>
+<p>睑板腺囊肿发炎，但不感染。麦粒肿通常由葡萄球菌感染引起，有些患者可同时伴有睑缘炎（见）。有时候，患者还会出现睑缘炎（眼睑边缘发炎）。人一生可能发生 1 或
+2 次麦粒肿，有些患者可反复发生。罕见情况下，麦粒肿（睑腺炎）发生于眼睑其中一个较深的腺体（内麦粒肿）。</p>
+<h5 id="h15-h262">睑板腺囊肿和麦粒肿的症状</h5>
+<h6 id="h15-h263">霰粒肿</h6>
+<p>霰粒肿</p>
+<p>霰粒肿是眼睑内增长缓慢的圆形无痛肿胀物。</p>
+<p>科学图片库</p>
+<p>首先，睑板腺囊肿有眼睑水肿、轻度眼睑胀痛及刺激症状。数天后症状消失，在眼睑上遗留一个圆形、无痛性肿块，此肿块在第一周缓慢长大。有时，肿块持续增长可能压迫眼球导致视物模糊。肿块位于在眼睑内侧面，呈一红色或灰色块状物。</p>
+<h6 id="h15-h264">麦粒肿（睑腺炎）</h6>
+<p>麦粒肿初发期常表现为眼睑红肿、压痛及睑缘疼痛。而后形成一个小圆形有触痛感的肿胀区。患者常有流泪、畏光及异物感等不适症状。眼睑肿胀多较局限，有时也可累及整个眼睑，后期在睑缘肿胀区中心可形成一个黄色小脓点。通常在睑缘肿胀区中心可形成一个黄色小脓点。麦粒肿一般在
+2～4 天后破溃，释放出少量其内的物质（通常为脓液），此时病程即告结束。</p>
+<p>麦粒肿</p>
+<p>大部分麦粒肿位于眼睑外缘（外），如此处下眼睑图所示。麦粒肿会肿胀、发红、发炎，中间呈淡黄色。</p>
+<p>CHRIS HALE 博士/科学图片库</p>
+<p>内麦粒肿的疼痛和其他症状通常比外麦粒肿更为严重。疼痛、充血、肿胀往往出现在眼睑下方。感染较严重者，偶可伴有发热和寒战。</p>
+<h5 id="h15-h265">睑板腺囊肿和麦粒肿的诊断</h5>
+<ul>
+<li>医生的检查</li>
+</ul>
+<p>医生根据检查结果做出睑板腺囊肿和麦粒肿的诊断。</p>
+<h5 id="h15-h266">睑板腺囊肿和麦粒肿的治疗</h5>
+<ul>
+<li>
+<p>对于霰粒肿和麦粒肿，热敷</p>
+</li>
+<li>
+<p>有时候，对麦粒肿进行手术或抗生素治疗</p>
+</li>
+</ul>
+<h6 id="h15-h267">霰粒肿</h6>
+<p>多数睑板腺囊肿无需治疗，在 2～8 周内可自行消散。每日热敷数次（例如每天 2~3 次，每次 5~10
+分钟），可促进睑板腺囊肿更快消退。若超过此时间睑板腺囊肿仍未消退或已导致视力改变，医生可能会进行引流或向其中注入类固醇（有时也称为糖皮质激素或皮质类固醇）。由于睑板腺囊肿不是由感染引起的，抗生素通常没有效果。不能通过治疗消退的霰粒肿应该进行活检，以排除眼睑癌。</p>
+<h6 id="h15-h268">麦粒肿（睑腺炎）</h6>
+<p>最好的治疗方法是热敷。热气可使麦粒肿出脓，破裂，同时流出脓液。外麦粒肿不会通过敷贴消退，可能需要医生引流。由于内麦粒肿很少会自行破裂，因此医生可能需要手术引流。内麦粒肿常复发。</p>
+<p>尽管有时直接对眼睛使用抗生素治疗麦粒肿，但通常没有太大帮助，因为大部分麦粒肿即使不使用抗生素也会在几天内消退。有时，如果出现眼周感染或在内麦粒肿手术引流后，给予口服抗生素。</p>
+<h4 id="h15-h269">泪囊炎</h4>
+<p>泪囊炎是泪囊受到感染，通常因泪（鼻泪）管阻塞导致。</p>
+<p>泪囊是泪液排出通道中的一个小腔隙。泪囊炎的常见原因是从泪囊到鼻子的鼻泪管阻塞。</p>
+<p>眼泪从何而来</p>
+<p>泪囊炎可分急性和慢性两种类型。</p>
+<h5 id="h15-h270">泪囊炎的症状</h5>
+<p>泪囊炎的感染一般较轻。有时感染严重可致发热。有时脓液（脓肿）储留在泪囊中，可突破表面皮肤，在面部形成一个瘘道。</p>
+<p>急性泪囊炎表现为泪囊周围区域疼痛、红肿。眼周区域可能会出现眼红、溢泪、溢脓等症状。轻轻压迫泪囊区，脓液可从内眼角的泪道开口处流出来。由于引流受影响，眼睛会过度流泪。</p>
+<p>急性泪囊炎</p>
+<p>眼泪流入的腔隙（泪囊）发红、肿胀、疼痛。此图显示已成形且穿透皮肤后破裂的脓液积存（脓肿），形成一个瘘道（通道），脓液会通过这个瘘道流出。</p>
+<p>医学博士 James Garrity 供图。</p>
+<p>慢性泪囊炎</p>
+<p>泪囊炎通常为慢性，并且泪液排出的小腔隙（泪囊）上方的皮肤凸出。凸出通常无痛。</p>
+<p>医学博士 James Garrity 供图。</p>
+<p>慢性泪囊炎导致泪液排放到的小室（泪囊）上方的皮肤凸起。施加压力时，凸起部分可能不痛，但一般会有脓液状物质从鼻子旁眼睑内角处的开口（泪点或泪管）中排出。慢性泪囊炎者通常还有慢性结膜炎（红眼病）。</p>
+<h5 id="h15-h271">泪囊炎的诊断</h5>
+<ul>
+<li>症状和医生的检查</li>
+</ul>
+<p>根据症状及相关检查结果，医生可作出泪囊炎的诊断。</p>
+<h5 id="h15-h272">泪囊炎的治疗</h5>
+<ul>
+<li>
+<p>对于急性泪囊炎，先抗生素后手术</p>
+</li>
+<li>
+<p>对于慢性泪囊炎，手术</p>
+</li>
+</ul>
+<p>急性泪囊炎通常通过口服抗生素治疗。若感染严重出现发热症状，可静脉输注抗生素。每日泪囊区热敷数次有助于治疗。急性感染解决后，医生建议患者行分流术（泪囊鼻腔吻合术[DCR]），以使感染不再复发。DCR
+也是慢性泪囊炎的主要治疗方法。</p>
+<p>早期手术可能有效，有助于促进感染更快消退。</p>
+<h4 id="h15-h273">泪管狭窄</h4>
+<p>泪管狭窄是指从眼睛排出眼泪的鼻泪管缩窄。</p>
+<p>泪管狭窄可以是出生时就存在（先天性）或在出生后形成（后天性）。两种类型均可导致流泪或泪囊感染（泪囊炎）。</p>
+<h5 id="h15-h274">先天性泪管狭窄</h5>
+<p>鼻泪管任何部分发育不良都可引起先天性泪管狭窄。通常是鼻泪管的最远端出现阻塞。这导致眼泪过多流出到面颊（泪溢）或导致持续结痂。可单眼发病也可累及双眼。</p>
+<p>该问题通常最早在 4 周龄左右的患儿中发现。这种鼻泪管阻塞一般不需治疗，通常可随着鼻泪管的发育成熟在 6～9 个月时自愈。在孩子 1
+岁左右之前，医生往往指导患儿父母用指尖轻轻按摩鼻泪管区，每天四五次，促进阻塞的鼻泪管尽早开通。</p>
+<p>若阻塞不能自行通畅，需由耳鼻喉科医生或眼科医生用一根小探针从眼睑内侧泪小管开口处（泪点）插进泪道以进行探通。儿童患者在术中通常是给予全麻。</p>
+<p>眼泪从何而来</p>
+<h5 id="h15-h275">后天性泪管狭窄</h5>
+<p>后天性泪管狭窄通常由年龄相关鼻泪管缩窄引起。发病原因还包括受伤或手术后形成的瘢痕，或可引起炎症的疾病，如结节病或肉芽肿性多血管炎。慢性结膜炎、某些类型的化疗药物、某些滴眼液的副作用、自身免疫性疾病和放疗也可导致泪管狭窄。单纯用探针进行泪道探通常起不到治疗的效果。若泪管狭窄导致持续、让人困扰的流泪或感染反复发作，则可能需要行手术（泪囊鼻腔造瘘术
+[DCR]）在泪囊和鼻子中间造一条通道。</p>
+<h4 id="h15-h276">睑内翻和睑外翻</h4>
+<p>小知识</p>
+<p><strong>眼睑内翻</strong> 是指眼睑向着眼球面翻转（内翻），导致睫毛与眼球摩擦。<strong>眼睑外翻</strong> 则指眼睑向外翻转（外翻），导致其边缘不与眼球接触。</p>
+<p>眼睑内翻</p>
+<p>眼睑内翻是指眼睑向内翻转。最常见于老年人。下睑缘内卷，看不到睫毛。</p>
+<p>科学图片库</p>
+<p>睑外翻</p>
+<p>眼睑外翻是指眼睑向外翻转。这张照片显示下眼睑外翻。</p>
+<p>MID ESSEX HOSPITAL SERVICES NHS TRUST/科学图片库</p>
+<p>正常情况下，上下睑可以严密闭合，以保护眼球免受外伤，防止泪液蒸发。若眼睑内翻，睫毛摩擦眼球可导致角膜溃疡和瘢痕形成。若眼睑外翻，上下睑闭合不全，则泪液不能均匀涂布于眼球表面。</p>
+<p>这些疾病都更常见于老年人（通常是随年龄增长组织松弛所致）；因感染、自身免疫性疾病、手术或外伤导致眼睛发生变化的患者；或眼睑痉挛的患者。睑外翻还可发生于贝尔面瘫患者。</p>
+<h5 id="h15-h277">眼睑内翻和眼睑外翻的症状</h5>
+<p>眼睑内翻和眼睑外翻都可对眼睛产生刺激，导致异物感、流泪及眼红。</p>
+<h5 id="h15-h278">眼睑内翻和眼睑外翻的诊断</h5>
+<ul>
+<li>症状和医生的检查</li>
+</ul>
+<p>根据症状及相关检查结果，医生可作出睑内翻和睑外翻的诊断。</p>
+<h5 id="h15-h279">眼睑内翻和眼睑外翻的治疗</h5>
+<ul>
+<li>
+<p>人工泪液和眼膏</p>
+</li>
+<li>
+<p>有时需要进行手术</p>
+</li>
+</ul>
+<p>在睑内翻或睑外翻患者中，人工泪液和润滑眼膏（用过夜）可用于保持眼表湿润，减轻刺激症状。必要时，眼睑内翻和眼睑外翻都可行手术治疗，以防止眼球受损（如眼睑内翻所致的角膜溃疡）、保护视力、消除不适感并改善外观。</p>
+<h4 id="h15-h280">眼睑肿物</h4>
+<p>眼睑可发生良性或恶性肿瘤。</p>
+<h5 id="h15-h281">黄斑瘤</h5>
+<p>黄斑瘤</p>
+<p>眼下可看到被称为黄斑瘤的黄白肿块。这一发现可能表示胆固醇水平高，但通常不是。</p>
+<p>图像由医学博士 Thomas Habif 提供。</p>
+<p>其中一种更常见的良性眼睑肿瘤是黄斑瘤，这是一种由脂肪物质堆积形成的黄白色扁平肿块。它不是真正的肿瘤，因为不是新组织的异常增生。有些黄斑瘤患者可能出现胆固醇水平升高。黄斑瘤不需要切除，除非其外观令人困扰。</p>
+<h5 id="h15-h282">眼基底细胞癌</h5>
+<p>眼睑基底细胞癌</p>
+<p>此图显示下眼睑上圆形、红色和溃疡样赘生物。眼睑癌患者常出现睫毛脱落。</p>
+<p>RALPH C. EAGLE, JR./科学图片库</p>
+<p>基底细胞癌是一种皮肤癌，常发生于眼睑边缘、眼的内角和上颊部。根据组织活检（切除一小片标本显微镜下观察）可作出诊断。肿瘤通常可手术切除。</p>
+<p>您知道吗……</p>
+<ul>
+<li>若眼睑新生物持续存在数周以上，则需要手术切除并在显微镜下检查以除外肿瘤。</li>
+</ul>
+<h5 id="h15-h283">眼睑的其他癌性增生</h5>
+<p>鳞状细胞癌、睑板（皮脂）腺癌（发生于眼睑油腺的癌）和黑色素瘤都可发生于眼睑，尽管较为少见。若眼睑的新生物在数周内不消退，应由医生进行活检，而后手术切除。肿瘤通常可手术切除。眼睑肿瘤有时会与其他眼部疾病（如睑缘炎和睑板腺囊肿）表现相似，因此医生通常对初始治疗无效的赘生物进行活检。</p>
+<h4 id="h15-h284">倒睫</h4>
+<p>倒睫是指在不存在睑内翻的情况下，因睫毛位置异常摩擦眼球导致的疾病。</p>
+<p>倒睫可能在发生慢性睑缘炎（眼睑边缘发炎）或者眼睑或结膜外伤或损伤之后出现。有些人生来就有多余的眼睑皮褶（眼睑赘皮），导致睫毛直接长入眼内或多长出一排睫毛（双行睫毛）。</p>
+<p>倒睫与睑内翻（一种眼睑向内翻的疾病）不同，前者眼睑的位置并无异常。</p>
+<p>倒睫</p>
+<p>倒睫是指眼睑边缘位置正常的睫毛内翻。</p>
+<p>医学博士James Garrity供图。</p>
+<h5 id="h15-h285">倒睫的症状</h5>
+<p>对于倒睫患者，眼会变红、有刺激感，感觉眼内好像有异物（异物感），遇光流泪和敏感，有时会疼痛。如果倒睫长时间存在，可能会出现角膜瘢痕并影响视力。</p>
+<h5 id="h15-h286">倒睫的诊断</h5>
+<ul>
+<li>症状和医生的检查</li>
+</ul>
+<p>根据症状及相关检查结果，医生可作出倒睫的诊断。</p>
+<h5 id="h15-h287">倒睫的治疗</h5>
+<ul>
+<li>去除睫毛</li>
+</ul>
+<p>对于倒睫患者，眼科医生可使用镊子去除睫毛。如果睫毛再长出来，可使用其他方法移除，如电解（用热量和电流摧毁毛囊）或冷冻手术（使用极端冷却摧毁毛囊）。</p>
+<h3 id="h15-h288">眼眶疾病</h3>
+<h4 id="h15-h289">眼眶疾病简介</h4>
+<p>眼窝（眼眶）是容纳和保护眼球及其支撑结构的骨性腔隙（见图和）。累及眼眶内容物的疾病包括：</p>
+<ul>
+<li>
+<p>骨折</p>
+</li>
+<li>
+<p>海绵窦血栓</p>
+</li>
+<li>
+<p>炎症</p>
+</li>
+<li>
+<p>感染（如眼眶蜂窝织炎和眶隔前蜂窝织炎）</p>
+</li>
+<li>
+<p>肿瘤</p>
+</li>
+</ul>
+<p>眼球内部结构</p>
+<p>甲状腺疾病也可累及眼眶内容物。</p>
+<p>眼眶疾病的诊断与治疗需眼科医生来完成。</p>
+<p>眼保护器</p>
+<h4 id="h15-h290">海绵窦血栓</h4>
+<p>海绵窦血栓是一种非常罕见的疾病，血块（血栓）在海绵窦（颅底的大静脉）中形成。</p>
+<ul>
+<li>
+<p>海绵窦血栓通常由面部（包括鼻腔内壁）、眼眶或鼻窦感染的细菌扩散引起。</p>
+</li>
+<li>
+<p>症状包括头和面部疼痛、视觉障碍、眼睛迅速凸出和高热。</p>
+</li>
+<li>
+<p>诊断基于症状和磁共振成像或计算机断层扫描的结果。</p>
+</li>
+<li>
+<p>即使治疗，此病也可能导致严重的后遗症或致命。</p>
+</li>
+<li>
+<p>患者需住院治疗，并经静脉给予大剂量抗生素以消除感染。</p>
+</li>
+</ul>
+<p>海绵窦是眼球后方颅骨基底部的一支大静脉。该静脉用于排出面部静脉中的血液。海绵窦不鼻周围的充气窦（鼻窦）之一。</p>
+<p>海绵窦血栓会影响控制眼球运动和面部感觉的颅神经。CST
+也可能导致大脑感染（脑炎）和脑膜周围液体的感染（脑膜炎）、脑脓肿、中风、失明和垂体活化不足（垂体功能减退症）。（另见眼眶疾病简介。）</p>
+<p>眼保护器</p>
+<h5 id="h15-h291">海绵窦血栓的病因</h5>
+<p>海绵窦血栓通常由来自面部、牙齿或鼻窦感染的细菌（通常是 <em>金黄色葡萄球菌</em>
+）扩散所导致。海绵窦血栓可能由常见的面部感染，例如鼻腔内毛囊周围的小疖（疖子）、眼眶蜂窝织炎、蝶窦炎或筛窦炎所致。由于海绵窦血栓是一种可能的并发症，医生始终将鼻周至眼眶边缘区域的感染视为严重的疾病。</p>
+<h5 id="h15-h292">海绵窦血栓的症状</h5>
+<p>海绵窦血栓可能会引起如下症状：</p>
+<ul>
+<li>
+<p>持续数天的眼球异常凸出（眼球突出）</p>
+</li>
+<li>
+<p>眼睑肿胀</p>
+</li>
+<li>
+<p>严重的头痛。</p>
+</li>
+<li>
+<p>面部疼痛或麻木</p>
+</li>
+<li>
+<p>眼球运动障碍（眼肌麻痹），伴有复视</p>
+</li>
+<li>
+<p>瞳孔过度扩张或瞳孔大小不等</p>
+</li>
+<li>
+<p>视力丧失</p>
+</li>
+<li>
+<p>瞌睡</p>
+</li>
+<li>
+<p>高烧</p>
+</li>
+</ul>
+<p>如果细菌扩散至大脑，可能产生更严重的嗜睡、癫痫、昏迷和感觉异常或局部肌无力。</p>
+<h5 id="h15-h293">海绵窦血栓的诊断</h5>
+<ul>
+<li>
+<p>磁共振成像或计算机断层扫描</p>
+</li>
+<li>
+<p>血培养</p>
+</li>
+<li>
+<p>脊椎抽液（腰椎穿刺）</p>
+</li>
+</ul>
+<p>要诊断海绵窦血栓，医生通常会对鼻窦、眼和脑进行磁共振成像 (MRI) 或计算机断层扫描 (CT)。有时，会在将造影剂注入血流后进行 MRI 或 CT
+检查，以显示更多细节。对比增强 MR 静脉造影 (MRV) 或 CT
+静脉造影（静脉内给予造影剂以勾勒出静脉轮廓）的灵敏度更强。为了鉴别引起疾病的细菌，将血样送到实验室进行培养。也可进行脊髓穿刺。</p>
+<h5 id="h15-h294">海绵窦血栓的治疗</h5>
+<ul>
+<li>
+<p>静脉给予抗生素</p>
+</li>
+<li>
+<p>手术引流感染</p>
+</li>
+<li>
+<p>类固醇和其他补充激素</p>
+</li>
+</ul>
+<p>在海绵窦血栓患者中，应立即开始通过静脉（静脉内）给予大剂量抗生素。受损鼻窦需行引流手术，尤其当患者 24 小时抗生素治疗后病情仍未改善时。</p>
+<p>如果颅神经受累，有时会使用类固醇（有时称为糖皮质激素或皮质类固醇）。如果存在垂体功能减退，通常会使用类固醇和其他补充激素。</p>
+<p>如果没有禁忌症，也可以使用抗凝剂（防止新血栓形成和已形成的血栓增大的药物）。</p>
+<h5 id="h15-h295">海绵窦血栓的预后</h5>
+<p>即使通过抗生素治疗，海绵窦血栓也仍可能威胁生命。约有 10% 至 15%
+的患者死亡。另有三分之一的患者会出现严重的后遗症，例如眼球运动障碍和复视、失明、卒中以及垂体激素水平降低（垂体功能减退症）引起的症状。</p>
+<h4 id="h15-h296">眼眶炎症</h4>
+<p>眼窝（眼眶）内的任何或所有结构都可能由于全身性炎症性疾病或仅累及眼眶的炎症疾病而发炎。</p>
+<p>各年龄阶段的人均可发病。眼眶内结构的炎症可能是短暂的，也可能是长期的，可能由感染引起，也可能不是由感染引起，并且可能会复发。（另见眼眶疾病简介。）</p>
+<p>眼保护器</p>
+<h5 id="h15-h297">眼眶炎症的病因</h5>
+<p>眼眶炎症可以作为全身系统性疾病的一个局部表现，也可单独发生。有时，炎症仅累及眼眶。炎症可由感染或非感染性疾病引起。由累及眼睑、皮肤和眼前部组织的感染引起的眼眶炎症称为眶隔前蜂窝织炎。因累及眼眶内及眼睛周围和后方组织的感染引起的炎症称为眼眶蜂窝织炎。非感染性眼眶炎症有很多原因。非感染性眼眶炎症最常见的原因是甲状腺眼病（也称为
+Graves 眼病）。</p>
+<p><strong>累及眼睛/眼眶的全身性炎症性疾病</strong> 包括肉芽肿性多血管炎，其中炎症累及全身血管（称为血管炎）。另一种炎症类型被称为 IgG4 相关性眼眶炎症（也请参见
+IgG4 相关性疾病）。IgG4 相关性眼眶炎症累及的结构与肉芽肿性多血管炎相同，但症状通常较少。</p>
+<p>仅影响眼部的炎症性疾病和仅影响眼睑的疾病将在其他章节讨论。</p>
+<h5 id="h15-h298">眼眶炎症的症状</h5>
+<p>症状根据真正发炎的结构不同而不同。通常，症状会在几天内开始出现。通常眼球或眼睑疼痛并发红。有时，疼痛可能十分严重，令人无法忍受。还可能会出现异常眼球凸出（眼球突出）、复视和视力损失。另一方面，与
+IgG4 相关性眼眶炎症相关的症状通常很少。很少有不适，但眼球突出和眼睑肿胀很常见。其他症状取决于导致眼眶炎症的疾病。</p>
+<h5 id="h15-h299">眼眶炎症的诊断</h5>
+<ul>
+<li>
+<p>计算机断层扫描或磁共振成像</p>
+</li>
+<li>
+<p>活检</p>
+</li>
+<li>
+<p>用于确定病因的其他检查</p>
+</li>
+</ul>
+<p>可进行计算机断层扫描 (CT) 或磁共振成像 (MRI) 检查。医生可能会进行血液检查，并从炎症部位获取少量标本使用显微镜检查（活检）以明确病因。</p>
+<h5 id="h15-h300">眼眶炎症的治疗</h5>
+<ul>
+<li>
+<p>治疗炎症的药物（类固醇）</p>
+</li>
+<li>
+<p>放疗或改变免疫应答和治疗潜在疾病的药物</p>
+</li>
+</ul>
+<p>许多引起眼眶炎症的疾病都可以口服类固醇（有时称为糖皮质激素或皮质类固醇）治疗。如果炎症严重，类固醇也可以通过静脉给药。有时可采用放疗或改变身体免疫反应的药物和治疗。IgG4
+相关性炎症通常对类固醇有反应，或必要时，用其他药物改变机体的免疫应答（例如，利妥昔单抗）。</p>
+<p>有时，需要实施手术来帮助缓解或预防甲状腺疾病的进展。</p>
+<h4 id="h15-h301">眶蜂窝织炎</h4>
+<p>眼眶蜂窝织炎是指累及眼眶内及眼睛周围和后方组织的感染。</p>
+<ul>
+<li>
+<p>感染可自鼻周如鼻窦等部位蔓延扩展而来。</p>
+</li>
+<li>
+<p>症状包括眼痛、肿胀、红眼、发热、眼球凸出、视力受损和眼球运动障碍。</p>
+</li>
+<li>
+<p>通常进行眼眶计算机断层扫描或磁共振成像。</p>
+</li>
+<li>
+<p>静脉给予抗生素，患者住院治疗。</p>
+</li>
+</ul>
+<p>蜂窝织炎（一种感染）可累及眼睑和眶隔前的皮肤（眶隔前蜂窝织炎），或眶隔后的组织（眼眶蜂窝织炎）。眼眶蜂窝织炎和眶隔前蜂窝织炎都多见于儿童。眶隔前蜂窝织炎比眼眶蜂窝织炎更常见。但是，眼眶蜂窝织炎更危险。（另见眼眶疾病简介。）</p>
+<p>眼眶蜂窝织炎通常是鼻窦感染扩散到眼眶而导致的，但也可能由牙齿或血行感染扩散而来。动物咬伤、昆虫叮咬或其他眼睑伤口也可使感染传播，并导致眼眶蜂窝织炎。眼眶内异物，特别是有机异物（如木屑）也可引起眼眶蜂窝织炎。</p>
+<p>如果治疗不当，眼眶蜂窝织炎可导致失明以及严重疾病。感染可扩散到脑膜和脊髓，引起脑膜炎。血栓可在眼周静脉形成并扩散到大脑基底部的一条大静脉（海绵窦），引起称为海绵窦血栓的严重疾病。</p>
+<p>眼保护器</p>
+<h5 id="h15-h302">眼眶蜂窝织炎的症状</h5>
+<p>眼眶蜂窝织炎的症状包括：</p>
+<ul>
+<li>
+<p>疼痛</p>
+</li>
+<li>
+<p>突眼（眼球突出）</p>
+</li>
+<li>
+<p>红眼</p>
+</li>
+<li>
+<p>眼球运动减少</p>
+</li>
+<li>
+<p>复视</p>
+</li>
+<li>
+<p>眼球运动疼痛</p>
+</li>
+<li>
+<p>眼睑肿胀</p>
+</li>
+<li>
+<p>发热</p>
+</li>
+</ul>
+<p>患者也可能出现引起眼眶蜂窝织炎的原发感染的症状。例如，如果病因是鼻窦感染，则可能出现鼻腔分泌物和面部疼痛，或者如果病因是牙齿感染，则可能会出现牙齿或牙龈疼痛以及牙龈肿胀。</p>
+<p>眶蜂窝织炎</p>
+<p>眼眶隔前（眶周）蜂窝织炎和眼眶蜂窝织炎均可发生眼睑发红和肿胀。但是，从头顶明显可见的眼球凸出（突眼）表示患有眶蜂窝织炎（上图）。</p>
+<p>医学博士James Garrity供图。</p>
+<p>最终，视力受损。</p>
+<h5 id="h15-h303">眼眶蜂窝织炎的诊断</h5>
+<ul>
+<li>
+<p>计算机断层扫描或磁共振成像</p>
+</li>
+<li>
+<p>可通过血液和鼻窦样本进行细菌培养</p>
+</li>
+</ul>
+<p>一般不进行实验室检查，医生也能诊断眶蜂窝织炎。但是，通常通过计算机断层扫描 (CT) 或磁共振成像 (MRI)
+来确认诊断。不过要确定病因则需进一步详查，如行 CT、MRI 检查等检查邻近的鼻窦、口腔、牙齿等部位。</p>
+<p>医生可从鼻窦等获取样本，或抽取血样进行实验室培养，以明确致病微生物的种类、受感染部位以及敏感的抗生素。将这些样本进行培养（使微生物生长）以确定引起感染的细菌、发生感染的部位、以及应该使用的抗生素。眼眶蜂窝织炎患者应接受眼科医师（专门治疗眼科疾病的医生）指示的更为详细的检查。</p>
+<h5 id="h15-h304">眼眶蜂窝织炎的治疗</h5>
+<ul>
+<li>
+<p>抗生素</p>
+</li>
+<li>
+<p>手术</p>
+</li>
+</ul>
+<p>眼眶蜂窝织炎患者通常需入院治疗。在获知实验室检查结果之前，尽快开始抗生素治疗。可静脉给予抗生素治疗。如果细菌培养结果提示还有效果更好的抗生素，则应更换敏感药物。有时，如果视力受损，需要进行手术引流脓包（脓肿）或感染的鼻窦、除去异物，或者帮助治疗感染（如果仅使用抗生素无效的话）。</p>
+<h4 id="h15-h305">眶隔前蜂窝织炎</h4>
+<h5 id="h15-h306">（眶周蜂窝织炎）</h5>
+<p>眶隔前蜂窝织炎是眼睑和眼睛前部周围皮肤以及组织的感染。</p>
+<p>眶隔前蜂窝织炎和眼眶蜂窝织炎都多见于儿童。眶隔前蜂窝织炎比眼眶蜂窝织炎更常见。但是，眼眶蜂窝织炎更危险。（另见眼眶疾病简介。）</p>
+<p>眶隔前蜂窝织炎常由面部或眼睑感染扩散、被感染昆虫或动物叮咬、睑板腺囊肿或睑腺炎（麦粒肿）或鼻窦炎导致。</p>
+<p>眶隔前蜂窝织炎</p>
+<p>此图片显示十几岁儿童的眶隔前蜂窝织炎所特有的肿胀和发红。</p>
+<p>医学博士 James Garrity 供图。</p>
+<p>眼保护器</p>
+<h5 id="h15-h307">眶隔前蜂窝织炎的症状</h5>
+<p>在眶隔前蜂窝织炎患者中，眼睛周围的组织肿胀、发热、压痛，通常发红。患者可出现发热。有时，眼睑肿胀到无法轻松张开。但是，一旦眼睑张开，视力和眼球运动就不会受损，眼球也不会膨胀。</p>
+<h5 id="h15-h308">眶隔前蜂窝织炎的诊断</h5>
+<ul>
+<li>
+<p>医生评估</p>
+</li>
+<li>
+<p>有时，需要进行计算机断层扫描或磁共振成像检查</p>
+</li>
+</ul>
+<p>根据眶隔前蜂窝织炎的典型症状，医生常可作出诊断，但有时也可能为更严重的感染，如眼眶蜂窝织炎。</p>
+<p>坏死性筋膜炎是一种可影响眼眶的软组织感染。这会导致一种严重的眶隔前蜂窝织炎，可迅速侵入并导致周围组织死亡（坏死）。这是一种应该及时治疗的严重感染。</p>
+<p>计算机断层扫描 (CT) 或磁共振成像 (MRI) 用于确诊这些更严重的感染。</p>
+<h5 id="h15-h309">眶隔前蜂窝织炎的治疗</h5>
+<ul>
+<li>抗生素</li>
+</ul>
+<p>眶隔前蜂窝织炎的治疗包括口服抗生素（例如，阿莫西林与克拉维酸）。如果患者感染严重或无法吃药，建议住院治疗，并静脉给予抗生素。患者应由医生密切监测，严重的情况下最好咨询眼科医生（专门治疗眼部疾病的医生）。</p>
+<p>对于坏死性筋膜炎，静脉注射抗生素和手术切除受累组织通常有效。</p>
+<h4 id="h15-h310">眼眶肿瘤</h4>
+<p>眼球后组织可发生良性或恶性肿瘤，但比较少见。</p>
+<p>肿瘤可以是在眼后的组织内形成的，或从临近鼻窦（鼻后充气腔隙）扩散而来的。来自身体其他部位的癌性肿瘤也可扩散（转移）到眼后的组织。（另见眼眶疾病简介。）</p>
+<p>眼保护器</p>
+<p>这些肿瘤可推挤眼球向前，造成眼球异常突出（称为眼球突出）。也可能出现眼痛、复视、眼睑下垂和视力损失。</p>
+<p>进行计算机断层扫描 (CT)、磁共振成像 (MRI)
+或两者都做，以获取肿瘤图像，并排除其他异常。通常需要通过活检确定肿瘤的类型，并根据活检结果确定治疗方案。</p>
+<p>眼睑毛细血管瘤</p>
+<p>毛细血管瘤是非癌性（良性）的，可出现在眼或眼睑附近，并可能导致弱视眼（弱视）。这些问题应由眼科医生进行评估。</p>
+<p>© Springer Science+Business Media</p>
+<p>治疗取决于肿瘤的类型。对于良性肿瘤，如需要治疗，可使用药物、激光治疗或手术切除。恶性肿瘤可能需要手术切除、放疗、化疗或联合治疗。</p>
+<h3 id="h15-h311">青光眼</h3>
+<h4 id="h15-h312">青光眼</h4>
+<p>小知识</p>
+<p>青光眼是一类以进行性视神经损害（往往但却并不一定与眼压升高有关）为特征的眼部疾病，可引发不可逆的视力丧失。</p>
+<ul>
+<li>
+<p>当眼内压升高，可出现视神经的损害。</p>
+</li>
+<li>
+<p>视力损失比较缓慢，因而患者可能在很长时间不能察觉。</p>
+</li>
+<li>
+<p>有青光眼危险因素的患者应行全面的眼部检查，包括眼压、视野等。</p>
+</li>
+<li>
+<p>青光眼患者常需终生控制眼压，降眼压眼药水最为常用，有时可能还需要手术治疗。</p>
+</li>
+</ul>
+<p>美国大约有 400 万青光眼患者，而全世界范围内大约有 7000
+万。青光眼是世界上排名第二的主要致盲性眼病，在美国是第二位致盲原因，而在黑人和西班牙裔中，青光眼是主要致盲原因。只有一半青光眼患者知道自己患有此病。青光眼可发生于任何年龄，但
+60 岁以上老人的发病率是其他年龄人群的6倍。</p>
+<p>患此病风险最高的人群具有以下特征：</p>
+<ul>
+<li>
+<p>年龄在 40 岁以上</p>
+</li>
+<li>
+<p>黑人</p>
+</li>
+<li>
+<p>有家庭成员（曾）患此疾病</p>
+</li>
+<li>
+<p>近视（开角型青光眼中）或远视（闭角型青光眼中）</p>
+</li>
+<li>
+<p>糖尿病</p>
+</li>
+<li>
+<p>高血压</p>
+</li>
+<li>
+<p>长期使用皮质类固醇药物</p>
+</li>
+<li>
+<p>眼部外伤史</p>
+</li>
+</ul>
+<p>房水的产生与排出之间不平衡，到达一定的程度即可导致眼内压升高，发生青光眼。滋润眼睛的房水由虹膜后的睫状体产生，从后房经瞳孔流入前房，然后经虹膜和角膜之间的引流通道（“房角”）排出眼外。正常工作时，该系统像水龙头（睫状体）和水槽排水（引流通道）一样运作。房水产生和排出之间的平衡—打开的水龙头和正常排水的水槽—保持房水自由流动，防止眼睛内部的压力聚集。</p>
+<p>正常房水引流途径</p>
+<p>房水由虹膜后方的睫状体（后房中）产生，进入眼睛的前部（前房），然后通过引流通道或葡萄膜巩膜通道（黑色箭头）流出。</p>
+<p>在青光眼中，引流通道堵塞、阻塞或覆盖。即使后房不断产生新房水，但房水无法离开眼睛。换言之，水槽“堵住了”，而水龙头仍在流动。由于眼睛内没有其他地方可容纳房水，因此眼睛内的压力升高。当压力超过视神经的耐受范围时，会对视神经造成伤害。这种损伤会导致青光眼。</p>
+<p>有的患者眼压升高并没有超过正常范围，但仍然超出了视神经的耐受范围，也可发生青光眼，称为低压性青光眼或正常眼压性青光眼。在美国，大约三分之一的青光眼患者有低眼压性青光眼。低眼压性青光眼在亚洲人中更为常见。</p>
+<p>在大部分患者中，青光眼的病因未知。当青光眼病因未知时，称为原发性青光眼。当青光眼病因已知时，称为继发性青光眼。继发性青光眼的病因包括使用某些药物、感染、发炎、肿瘤、大面积白内障等病况，以及白内障手术。这些病因阻止房水自由排出，导致眼压升高，视神经受损。</p>
+<p>青光眼</p>
+<p>3D 模型</p>
+<h5 id="h15-h313">青光眼类型</h5>
+<p>成人和儿童青光眼的形式多种多样。大部分青光眼分为两类：</p>
+<ul>
+<li>
+<p>开角型青光眼</p>
+</li>
+<li>
+<p>闭角型青光眼（闭角青光眼）</p>
+</li>
+</ul>
+<p><strong>开角型青光眼</strong>
+比闭角型青光眼更常见。此型患眼房水引流通道在数月或数年内逐渐阻塞，而房水产生正常，因而眼压逐渐升高。此类型青光眼为“开角型”，是因为引流通道没有明显阻塞（使用裂隙灯放大检查时），但通过通道进行引流仍存在障碍。由于房水以正常速率产生，但引流速度缓慢，导致眼睛压力缓慢升高。</p>
+<p><strong>闭角型青光眼</strong>
+较开角型青光眼少见。对于闭角型青光眼而言，房水引流通道因角膜与虹膜之间的房角太窄而阻塞或关闭，房角阻塞的发生可急可缓。此类型青光眼为“闭角型”，是因为引流通道明显阻塞。阻塞可以是突然发生的（称为急性闭角型青光眼）或缓慢发生的（称为慢性闭角型青光眼）。如果房角阻塞突然发生，则眼压迅速升高。如果房角阻塞慢慢发生，则眼压缓慢升高，与开角型青光眼相似。</p>
+<h5 id="h15-h314">青光眼的症状</h5>
+<h6 id="h15-h315">开角型青光眼</h6>
+<p>开角型青光眼无眼痛，因而早期没有任何的症状。双眼通常均受影响，但一般不同。开角型青光眼的主要症状是，数月至数年后，出现盲点或部分视力丧失。盲点慢慢变大并融合在一起。通常首先丧失周边视力。患者可能会踏错楼梯，阅读时看不到部分字，或者开车时有困难。视力丧失发展缓慢，以至于通常只有在大部分视力丧失后才会注意到。因中心视野常最后受累，很多患者最后发展成管状视野，即患者注视正前方时，中心视力良好，但看不见周围的物体。如果未得到及时的治疗，仅有的管状视力也将受损，患眼将完全失明。</p>
+<h6 id="h15-h316">闭角型青光眼</h6>
+<p>在<strong>急性闭角型青光眼中，</strong>
+眼压急剧升高，患者常感觉剧烈的眼痛伴头痛、眼红、视物模糊、彩虹色光晕和突发视力下降。急性闭角型青光眼青光眼属于眼科急症。发作后如果不及时治疗，视力可在
+2～3 小时内完全丧失。</p>
+<p>若闭角型青光眼眼压缓慢升高，即<strong>慢性闭角型青光眼</strong>
+，开始时症状通常与开角型青光眼类似。一些患者可能会出现眼红、不适、视力模糊或头痛（入睡后头痛减轻）。眼压可能正常，但患侧眼睛通常较高。</p>
+<p>对于单只眼睛患有开角型或闭角型青光眼的患者，另一只眼也有可能出现此病。</p>
+<h5 id="h15-h317">青光眼的诊断</h5>
+<ul>
+<li>医生检查眼睛</li>
+</ul>
+<p>如果医生怀疑青光眼（例如，根据他们在常规眼科检查中发现的情况），他们会对青光眼进行全面的眼科检查。全面的青光眼眼睛检查由五部分组成：</p>
+<ul>
+<li>
+<p>眼压测量</p>
+</li>
+<li>
+<p>视神经评估</p>
+</li>
+<li>
+<p>视野检查</p>
+</li>
+<li>
+<p>前房角镜检查</p>
+</li>
+<li>
+<p>测量角膜</p>
+</li>
+</ul>
+<p>医生测量眼内压力。这种测量使用一种称为眼压计的仪器完成，是无痛的。正常眼压读数的范围是 11 至 21 毫米汞柱(mm Hg)。一般认为眼压大于 21 mm
+Hg 表示眼压偏高。</p>
+<p>但单纯测量眼压显然不够，因为至少 1/3
+的青光眼患者眼压在平均范围，而且有些人的高眼压不是青光眼导致的。所以医生还要使用检眼镜以及有时使用其他器械（如光学相干断层扫描）来观察有无提示青光眼性眼部损伤的视神经改变。</p>
+<p>此外，视野检查（即周边视力检查）能让医生检测盲点。视野检查最常使用一台机器测定人看见整个视野区域内小亮点的能力。</p>
+<p>医生可采用一种特制的透镜——前房角镜来观察眼睛的引流通道，即前房角镜检查。该检查可鉴别青光眼属于开角型还是闭角型。</p>
+<p>医生还会测量角膜厚度。如果角膜较薄，青光眼更有可能发生。但是，薄角膜并不意味着存在青光眼。</p>
+<p>您知道吗……</p>
+<ul>
+<li>引起抗胆碱能作用的药物（例如过敏药、感冒药或含有抗组胺药的安眠药）会使瞳孔扩大，导致虹膜阻塞房角内的房水引流通道。因此，在老年人服用这些药物之前，应检查他们的眼睛，看看是否有可能出现闭角型青光眼。</li>
+</ul>
+<h6 id="h15-h318">筛查</h6>
+<p>大多数青光眼可在数年间导致慢性进行性无症状性的视力下降，因而早期发现和诊断极为重要。所有存在青光眼高风险（见风险因素列表）的人应每 1～2
+年进行一次常规的全面眼科检查。</p>
+<h5 id="h15-h319">青光眼的治疗</h5>
+<ul>
+<li>
+<p>药物</p>
+</li>
+<li>
+<p>有时需要进行手术</p>
+</li>
+</ul>
+<p>青光眼的损伤一旦形成，则不再可逆。但是若青光眼能及时诊断并合理治疗，则可以阻止视力的进一步损失。因此，青光眼治疗的目的是预防视力损失的发生或阻止其进一步发展。</p>
+<p>青光眼的治疗是长期的和终生性的。降低眼压有两类方法，即增加液体从眼球排出和减少眼球内的房水生成。少数人眼压较高但视神经并未见到明显的损害，称为可疑青光眼，可暂不治疗，随访观察。</p>
+<p>药物（通常为滴眼剂）和手术是青光眼的主要治疗方法。青光眼的类型和严重程度决定什么治疗是合适的：</p>
+<ul>
+<li>
+<p>治疗所用药物对多数开角型青光眼的效果良好。</p>
+</li>
+<li>
+<p>闭角型青光眼患者也可使用这些药物，但手术治疗（而非滴眼液）才是主要治疗方法。</p>
+</li>
+</ul>
+<h6 id="h15-h320">药物</h6>
+<p>通常使用含有β受体阻滞剂（如
+timolol）的眼药水、前列腺素类化合物、α肾上腺素受体激动剂或碳酸酐酶抑制剂治疗青光眼。过去常使用胆碱能药物（如毛果芸香碱），但现在已经很少用。</p>
+<p>抗青光眼眼药水比较安全，但也可能导致一些副作用。青光眼患者可能需要终身用药，因此定期检查眼压、视神经和视野状况非常有必要。通常，这些药物起初只用于单眼（称为单眼试验）。如果接受治疗的眼睛在1至4周后有所改善，则对两个眼睛均进行治疗。</p>
+<p><strong>急性闭角型青光眼</strong>
+是医疗急症，因此医生可使用强效和速效药，快速降低眼压。患者立刻接受多种药物，先从滴眼液开始（如噻吗洛尔、溴莫尼定或毛果芸香碱）。如果医生认为眼睛容易出现高压，则可给予乙酰唑胺片和利尿药，如甘油或异山梨醇（口服）或甘露醇（静脉注射）。尽快对双眼进行紧急激光手术。双眼均接受治疗是因为如果不予以治疗，健侧眼睛可能也会受影响。</p>
+<p>治疗青光眼的药物</p>
+<p>治疗青光眼的药物</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>治疗青光眼的药物药物</th>
+<th>一些副作用</th>
+<th>注释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>前列腺素类化合物</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Bimatoprost拉坦前列素他氟前列素曲伏前列素</td>
+<td>眼睛和皮肤色素沉着增多睫毛增多变长肌肉痛、关节疼痛、背痛皮疹眼前部炎症（葡萄膜炎）可能恶化</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>作用机制：</strong> 增加房水流出<strong>给药途径：</strong> 眼药水<strong>其他：</strong> 此类眼药水很少导致全身副作用。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>β-受体阻滞剂</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>噻吗洛尔倍他索洛尔喹酮心安LevobetaxalolLevobunololMetipranolol</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>哮喘或致气短的肺部疾病患者可出现呼吸困难心率减慢失眠疲劳抑郁症意识模糊性功能障碍参见表降压药</td>
+<td><strong>作用机制：</strong> 减少房水生成<strong>给药途径：</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>眼药水<strong>其他：</strong> 此类眼药水不影响瞳孔大小。对心脏病或血管疾病患者部分副作用会加重。部分副作用可缓慢产生，可误认为是因年龄或其他身体因素所致。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>胆碱能药物*</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>CarbacholPilocarpine</td>
+<td>出汗 头痛非自主的摇摆运动震颤唾液分泌过多腹泻、腹部痉挛性绞痛、恶心</td>
+<td><strong>作用机制：</strong></td>
+</tr>
+<tr>
+<td>收缩瞳孔（缩瞳）和使房水流出增多<strong>给药途径：</strong> 眼药水<strong>其他：</strong> 这些滴眼液不如 β</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>阻滞剂一样有效。瞳孔颜色较深的人可能需要高强度的滴眼液。这些药物使眼睛更难适应黑暗。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>胆碱酯酶抑制剂*</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Echothiophate</td>
+<td>与胆碱能激动剂一样，但更可能发生</td>
+<td><strong>作用机制：</strong> 收缩瞳孔（缩瞳）和使房水流出增多<strong>给药途径：</strong></td>
+</tr>
+<tr>
+<td>眼药水<strong>其他：</strong> 这些滴眼液作用非常持久。它们可能会导致白内障和视网膜脱离，而且有闭角型青光眼的患者不应使用。这些药物使眼睛更难适应黑暗。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Rho 激酶抑制剂</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>奈他地尔</td>
+<td>眼睛发红眼部血管破裂角膜沉积物</td>
+<td><strong>作用机制：</strong> 增加房水流出<strong>给药途径：</strong> 眼药水</td>
+</tr>
+<tr>
+<td>α肾上腺素能受体激动剂</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>ApraclonidineBrimonidine</td>
+<td>血压升高、心率加快异常心律可有瞳孔散大<strong>阿可乐定：</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>长时间用药后作用减轻，常需增加剂量才能达到初期的效果<strong>溴莫尼定：</strong> 可致口干，与其他药物相比，对此药过敏者较少，2岁以下患儿可致死</td>
+<td><strong>作用机制：</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>减少房水生成并增加房水流出<strong>给药途径：</strong> 眼药水</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>碳酸酐酶抑制剂</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>乙酰唑胺布林佐胺Dorzolamide醋甲唑胺</td>
+<td><strong>乙酰唑胺、醋甲唑胺可致：</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>疲劳味觉异常食欲不振（不常见）抑郁症肾结石水盐（电解质）失衡麻木或针刺感血细胞减少或增加（恶液质）体重减轻恶心腹泻<strong>布林佐胺、多佐胺：</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>口腔味觉差皮疹</td>
+<td><strong>作用机制：</strong> 减少房水生成<strong>给药途径：</strong> 对于乙酰唑胺：口服或静脉注射对于醋甲唑胺：口服对于布林佐胺和多佐胺：眼药水</td>
+<td></td>
+</tr>
+<tr>
+<td>渗透性利尿药</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>甘油甘露醇</td>
+<td>尿液排出增加可改变一些人的机体水盐（电解质）平衡，导致严重的副作用（如加重心脏衰竭或大脑异常），或者会导致脱水</td>
+<td><strong>作用机制：</strong></td>
+</tr>
+<tr>
+<td>增加血液中的盐浓度，使眼内的液体渗透进入血液，降低眼内压<strong>给药途径：</strong> 对于甘油：口服对于甘露醇：静脉注射<strong>其他：</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>这些药物最常被用来治疗急性闭角型青光眼。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>* 这些药物很少使用。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>这些药物很少使用。</li>
+</ul>
+<h6 id="h15-h321">手术</h6>
+<p>对于眼压极高的患者、眼药水无法有效控制眼压的患者、无法使用眼药水的患者、因使用眼药水产生不耐受副作用的患者、或者第一次看医生时已存在严重视野损害的患者，可能需要手术。对于急性闭角型青光眼患者，紧急情况下通常手术。</p>
+<p><strong>激光手术</strong>
+可用于增加开角型青光眼患者房水的引流（激光小梁成形术），或在急性或慢性闭角型青光眼患者的虹膜上开口（激光周边虹膜切开术）。激光手术非常方便，常在医生办公室、门诊或诊所进行，手术时表面麻醉即可预防疼痛，术后当天即可回家，不用住院。使用麻醉眼药水来预防疼痛。术后当日患者即可回家，不需住院。有证据表明，激光手术治疗开角型青光眼时至少与药物治疗一样有效。对于新确诊的患者，开始激光小梁成形术治疗是可以接受的，并且通常是可取的。</p>
+<p>青光眼激光治疗后最常见的并发症是一过性眼压升高，可使用抗青光眼眼药水进行降眼压治疗。偶尔，激光治疗可能出现角膜灼伤，一般情况下可迅速愈合。</p>
+<p><strong>青光眼滤过手术</strong>
+是治疗青光眼的另一种手术方式。经典的青光眼滤过手术是人为地建立一条新的房水引流通道（小梁切除术或引流阀植入术），使得房水能绕过阻塞的通道滤出眼外。</p>
+<p><strong>部分厚度手术</strong>
+（黏小管切开扩张术、深部巩膜切除术和黏小管成形术）是另一种滤过手术，仅去除部分引流系统以增加房水的流出。这些手术可以在医院或门诊手术中心完成。患者通常当天即可回家。</p>
+<p>小梁切除术滤过手术很少会引起眼睛严重感染（眼内炎）。青光眼滤过手术可能会引起白内障生长加速、眼压过低或眼后部肿胀。</p>
+<h6 id="h15-h322">继发性青光眼</h6>
+<p>继发性青光眼应根据病因进行治疗。</p>
+<p>对于因感染或炎症引起的青光眼，使用适当的抗生素、抗病毒药物或皮质类固醇滴眼液治疗基础疾病可能是青光眼的有效治疗方法。</p>
+<p>应治疗阻塞液体引流的肿瘤，也应治疗因过大以至于导致眼压增高的白内障。摘除此类白内障有助于预防继发性青光眼，但偶尔会使眼压升高。若白内障手术后继发性眼压升高应使用降眼压眼药水进行治疗。若药物不能控制眼压，则可行青光眼滤过手术。</p>
+<h5 id="h15-h323">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>青光眼研究基金会 (The Glaucoma Research Foundation)：获取有助于找到青光眼治愈方法的创新研究信息以及有关该病患者的护理和治疗的基本信息。</p>
+</li>
+<li>
+<p>美国盲人理事会 (ACB)：提高失明和视力受损人士的生活质量的计划和服务，包括盲文论坛和出版物、ACB 广播节目以及其他相关媒体。</p>
+</li>
+<li>
+<p>美国盲人基金会（American Foundation for the Blind）：获得研究、教育和就业计划，以扩大失明或视力障碍患者的机会。</p>
+</li>
+</ol>
+<h3 id="h15-h324">视神经疾病</h3>
+<h4 id="h15-h325">视神经疾病概述</h4>
+<p>视网膜（眼睛后部的内侧表面）的小感光细胞接收到光线后，将光刺激传导至视神经。再由每只眼睛的视神经传导到大脑，形成视觉。</p>
+<p>视神经的任何一段或向大脑传递信息的通路受损都可导致视力下降。大脑中有一个结构称为视交叉，视神经纤维在通过此结构时，一半交叉走行至对侧。由于其解剖学分布，沿视神经通路的损伤会造成特定模式的视力丧失。通过了解视力丧失模式，医生通常可以确定问题出现在通路的哪个位置。</p>
+<p>视觉通路和损伤的后果</p>
+<p>左右眼的神经信号分别沿相应的视神经纤维传导。2
+个视神经在视交叉处汇合。来自一眼的视神经纤维一半交叉到对侧，一半在同侧向大脑延伸。由于这种解剖关系，大脑都可以接收来自左右两侧视野的信息。眼部或视路受损的部位不同，视野缺损的类型也各有差异。</p>
+<h4 id="h15-h326">压迫性视神经病变</h4>
+<p>压迫性视神经病变是指当某物（通常是肿瘤）压迫视神经时发生的损伤。</p>
+<ul>
+<li>
+<p>视神经受压会导致缓慢、无痛、进行性视力丧失。</p>
+</li>
+<li>
+<p>应进行视神经成像（通常通过磁共振成像 [MRI]）评估是否存有肿块或肿瘤。</p>
+</li>
+<li>
+<p>治疗依据病因而定，但通常会涉及手术。</p>
+</li>
+</ul>
+<h5 id="h15-h327">压迫性视神经病变的病因</h5>
+<p>压迫性视神经病变的病因有很多，有直接影响眼眶（如眼眶肿瘤）、源于脑部（如垂体肿瘤）以及由炎症（如眼眶假瘤）或其他疾病（如甲状腺眼病）引起。</p>
+<h5 id="h15-h328">压迫性视神经病变的症状</h5>
+<p>肿瘤或肿块引起的压迫性视神经病变通常会导致缓慢、无痛、进行性视力丧失。一般来说累及单眼，通常会影响中心视力，但垂体肿瘤除外，垂体肿瘤可压迫视交叉（在脑内视神经交叉处）。如果发生这种情况，双眼周边视力丧失。</p>
+<h5 id="h15-h329">压迫性视神经病变的诊断</h5>
+<ul>
+<li>
+<p>医生通过眼底镜检查（一种医学检查，让医护人员能观察眼内后部）进行评估</p>
+</li>
+<li>
+<p>影像学检查</p>
+</li>
+</ul>
+<p>为了诊断是否为压迫性视神经病变，医生会评估患者的视力丧失和视神经损伤。这通常需要眼科医生（验光师或眼科医生）获取患者的视野结果以及直摄眼睛前部的视神经照片。视神经可能肿胀、苍白或看似正常。需要进行神经影像学检查（通常是脑部和眼眶的磁共振成像
+[MRI]）来发现压迫视神经的任何肿块或肿瘤。</p>
+<h5 id="h15-h330">压迫性视神经病变的治疗</h5>
+<ul>
+<li>
+<p>手术</p>
+</li>
+<li>
+<p>有些情况下需要放疗</p>
+</li>
+</ul>
+<p>治疗依据压迫性视神经病变的病因而定。通常需要手术切除肿块或缩小肿块。除手术外，针对某些肿瘤也可使用放疗。一些患者的视力在术后会得到改善。</p>
+<h4 id="h15-h331">遗传性视神经疾病</h4>
+<h5 id="h15-h332">（遗传性视神经病变）</h5>
+<p>显性视神经萎缩和 Leber 遗传性视神经病变不常见，是损害视神经、造成视力丧失的遗传性疾病。</p>
+<ul>
+<li>
+<p>视力丧失累及双眼，通常产生于童年或青春期，但可在任何年龄发展恶化。</p>
+</li>
+<li>
+<p>显性视神经萎缩会在数年至数十年内逐渐缓慢导致视力丧失，而 Leber 遗传性视神经病变会在数周至数月内更快导致视力丧失。</p>
+</li>
+<li>
+<p>此类患者可能很少有心脏或神经系统功能异常。</p>
+</li>
+<li>
+<p>医生评估进行诊断，有时通过基因检测来确定。</p>
+</li>
+<li>
+<p>疾病无法逆转，但需要采取措施，以提高视力。</p>
+</li>
+</ul>
+<p>（另见视神经疾病概述。）</p>
+<h5 id="h15-h333">遗传性视神经疾病的病因</h5>
+<p>显性视神经萎缩和 Leber 遗传性视神经病变是由异常基因导致的遗传性疾病。这两种疾病均不常见。</p>
+<p><strong>显性视神经萎缩</strong> 遗传自母亲或父亲的显性基因，显性基因的意思是患此病只需一份该基因。换言之，如果父亲或母亲患有此病，则每个子女患此病的几率为 50%。</p>
+<p><strong>Leber 遗传性视神经病变</strong>
+只遗传自母亲，因为异常基因位于线粒体中。线粒体是细胞中为细胞提供能量的结构，内有基因，并仅遗传自母亲。受累男性不会将此病传给他们的孩子。Leber
+遗传性视神经病变在男性中更常见。</p>
+<h5 id="h15-h334">遗传性视神经疾病的症状</h5>
+<p>在<strong>显性视神经萎缩</strong> 中，视力损失常常始于 10
+岁之前，甚至很早。视力损失在数年至数十年内发展得非常缓慢。在罕见情况下，患者还可能出现眼震（眼睛向一个方向快速摆动，然后向原始方向较缓慢返回，如此交替）、听力减退或两者都有。患者也很难分辨蓝色和黄色。</p>
+<p>在 <strong>Leber 遗传性视神经病变</strong> 中，视力损失通常始于 15~35
+岁之间。视力损失在数周至数月内发展得相当迅速。在罕见情况下，患者有心脏传导或神经系统功能异常。</p>
+<h5 id="h15-h335">遗传性视神经疾病的诊断</h5>
+<ul>
+<li>
+<p>医生通过眼底镜检查进行评估（一种帮助医生观察眼内后部的检查）</p>
+</li>
+<li>
+<p>有时进行基因检测</p>
+</li>
+</ul>
+<p>医生评估进行诊断。检测可以识别出部分（但并非全部）导致这些疾病的异常基因。疑似 Leber 遗传性视神经病变患者应进行心电图检查，以评估其心脏。</p>
+<h5 id="h15-h336">遗传性视神经疾病的治疗</h5>
+<ul>
+<li>
+<p>低视力助视器</p>
+</li>
+<li>
+<p>有时使用基因疗法</p>
+</li>
+</ul>
+<p>研究表明，基因疗法有时对治疗 Leber 遗传性视神经病变有效。避免饮酒（酒精可能会影响线粒体）和不使用烟草制品可能有助于减缓视力丧失的速度。</p>
+<p>放大镜、用大号铅字排印设备和报时手表（低视力助视器）或可帮助视力丧失的人。</p>
+<p>应考虑遗传咨询。</p>
+<p>患有心脏或神经系统问题的患者应转诊给专家。</p>
+<h4 id="h15-h337">缺血性视神经病变</h4>
+<p>缺血型视神经病变是指因血液供应阻塞所致的视神经损害。</p>
+<ul>
+<li>
+<p>阻塞可伴随动脉发炎（称为动脉炎性，通常是称为巨细胞动脉炎的疾病的一部分），或不伴动脉发炎（称为非动脉炎性）。</p>
+</li>
+<li>
+<p>唯一的持续性症状是无痛视力丧失，通常是突发的。</p>
+</li>
+<li>
+<p>医生基于患者的症状并使用检眼镜观察患者的眼睛从而作出诊断。</p>
+</li>
+<li>
+<p>血液检查或动脉管壁活检有助于颞动脉炎的诊断。</p>
+</li>
+<li>
+<p>针对非动脉炎性类型的治疗无效。</p>
+</li>
+<li>
+<p>动脉炎型视神经病变的治疗不能恢复视力，但如果另一只眼睛尚未受累，则可以帮助保护它。</p>
+</li>
+</ul>
+<h5 id="h15-h338">缺血性视神经病变的病因</h5>
+<p>视神经眼内部分血压供应障碍可引起视神经细胞的功能紊乱和视力丧失。可出现两种类型：非动脉炎性和动脉炎性。</p>
+<p><strong>非动脉缺血性视神经病变</strong> 较为常见，多见于 50
+岁及以上的患者。视力丧失通常没有动脉缺血性视神经病变那么严重。风险因素包括解剖学上充血的视神经（视神经的某些特征可以通过检眼镜看出来）、高血压、吸烟、糖尿病和动脉粥样硬化。其他风险因素可能包括阻塞性睡眠呼吸暂停、使用某些药物（例如，胰高血糖素样肽-1
+受体激动剂 (GLP-1)、胺碘酮，以及可能包括磷酸二酯酶抑制剂类药物，例如用于治疗勃起功能障碍的西地那非）、血栓形成倾向以及夜间低血压。</p>
+<p><strong>动脉缺血性视神经病变</strong> 多见于 70 岁及以上的患者。因动脉炎症（动脉炎）导致视神经血供阻塞，最主要的动脉炎是巨细胞动脉炎。</p>
+<h5 id="h15-h339">缺血性视神经病变的症状</h5>
+<p>视力通常在数分钟、数小时或数天内迅速丧失，但无痛。对于非动脉炎性缺血性视神经病变，单眼视力通常受损。对于动脉炎性缺血性视神经病变，损害可能涉及双眼。受累眼的视力下降程度可从接近正常到完全失明。</p>
+<p>巨细胞动脉炎患者以老年人多见，视力下降的程度也相对较重。可伴有咀嚼时颌痛、头痛、肌肉酸痛及梳头时头皮痛等。</p>
+<h5 id="h15-h340">缺血性视神经病变的诊断</h5>
+<ul>
+<li>
+<p>医生的评估包括视野检查和眼底镜检查（一种让医护人员观察眼内后壁的医学检查）</p>
+</li>
+<li>
+<p>对于颞动脉炎，血液化验和活检</p>
+</li>
+<li>
+<p>有时进行影像学检查或其他检查</p>
+</li>
+</ul>
+<p>诊断包括使用带放大镜的灯（检眼镜）检查眼睛后部和测量中央或周边视力损失的视野检查。眼球后部的视神经头（视盘）会肿胀。确定病因时需要确定患者是否患有任何已知为风险因素的疾病。</p>
+<p>如果怀疑是巨细胞动脉炎引起的，则需要进行血液检查，并立即开始使用类固醇（也称为糖皮质激素或皮质类固醇）以防止视力进一步丧失。可采集颞动脉组织样本（活检）并在显微镜下检查以明确诊断。血液化验可确定红细胞沉降率(ESR)、C
+反应蛋白水平 (CRP) 和某些类型血细胞的水平（全血细胞计数）。这些测试的结果可能指示颞动脉炎所特有的炎症。若患者并无颞动脉炎的症状，则需行脑部磁共振成像
+(MRI) 或计算机断层扫描 (CT) 检查，以确定是否有肿瘤压迫视神经。</p>
+<p>可能的病因决定需要什么其他检查。例如，如果患者有阻塞性睡眠呼吸暂停的症状（如日间过度困倦或打鼾），可进行多导睡眠监测。如果患者有血块，可做血液检查以诊断凝血障碍。</p>
+<h5 id="h15-h341">缺血性视神经病变的治疗</h5>
+<ul>
+<li>
+<p>对于非动脉缺血性视神经病变，控制动脉粥样硬化的风险因素</p>
+</li>
+<li>
+<p>对于由巨细胞动脉炎引起的动脉炎性缺血性视神经病变，可使用类固醇（也称为糖皮质激素或皮质类固醇）和托珠单抗进行治疗</p>
+</li>
+</ul>
+<p>在<strong>非动脉缺血性视神经病变患者中，</strong>
+恢复视力损失的治疗无效。治疗包括减少动脉粥样硬化风险因素，比如控制血压和糖尿病。其他病因，如凝血障碍和阻塞性睡眠呼吸暂停，也需要治疗。</p>
+<p>对于巨细胞动脉炎所致的<strong>动脉缺血性视神经病变患者，</strong>
+可尽早口服和/或静脉注射高剂量类固醇以预防对侧眼的视力下降。在类固醇治疗中加入托珠单抗（一种减轻炎症的药物）已被证明有助于治疗巨细胞动脉炎。</p>
+<p>放大镜、大字印刷设备和语音手表等低视力辅助工具可以帮助视力丧失的人。</p>
+<h5 id="h15-h342">缺血性视神经病变的预后</h5>
+<p>非动脉缺血性视神经病变无有效治疗。然而，多达 40% 的非动脉炎性缺血性视神经病变患者可自发出现轻度视力改善。在这种情况下，同一只眼的反复发作较为少见，但有
+15% 的患者另一只眼会受到影响。</p>
+<p>在巨细胞动脉炎导致的动脉炎性病变中，视力丧失通常比非动脉缺血性视神经病变的严重。及时使用类固醇（也称为糖皮质激素或皮质类固醇）治疗并不能恢复患眼的视力，但可以保护未受累的眼睛。治疗不充分会增加另一只眼视力损失的风险。</p>
+<h4 id="h15-h343">营养性和中毒性视神经病变</h4>
+<h5 id="h15-h344">（中毒性弱视；营养性弱视）</h5>
+<p>营养性视神经病变和中毒性视神经病变是由营养不良（营养性视神经病变）或接触对视神经有害的物质（中毒性视神经病变）引起的视神经损伤，例如铅、甲醇（木醇或甲基醇）、乙二醇（防冻剂）或某些药物。</p>
+<ul>
+<li>
+<p>视神经病变有时为营养缺乏或毒性物质所致。</p>
+</li>
+<li>
+<p>表现为视力逐渐下降。</p>
+</li>
+<li>
+<p>患者需避免进一步暴露于有毒物质中，或补充相应的营养。</p>
+</li>
+</ul>
+<p>（另见视神经疾病概述。）</p>
+<h5 id="h15-h345">营养性和中毒性视神经病变的病因</h5>
+<p>由营养缺乏引起的视神经病变（尤其是维生素 B1 和 B12 或叶酸
+[叶酸；另见维生素概述]）称为营养性视神经病变。接受过减肥（减重）手术的人和有酒精使用障碍的人特别容易患上营养性视神经病变。酒精使用障碍者较易发病，但致病的真正原因可能还是营养缺乏而非酒精的毒性作用。</p>
+<p>因药物（如氯霉素、异烟肼、乙胺丁醇和地高辛）导致的视神经病变极为少见，因接触毒性物质，如铅、乙二醇（防冻剂）或甲醇（木醇或甲醇）导致的视神经病变也较为罕见。当由某种物质、药物或毒素引起时，这种疾病被称为中毒性视神经病变。</p>
+<h5 id="h15-h346">营养性和中毒性视神经病变的症状</h5>
+<p>在营养性或中毒性视神经病变患者中，视力通常在数天至数周内逐渐恶化。可能出现盲点并逐渐扩大，通常累及视觉中心。起初可能没有注意到。色觉受损程度可能比视力受损（视觉清晰度）更为严重。通常双眼均受累。</p>
+<p>乙二醇中毒尤其是甲醇中毒者可出现突发的完全性视力丧失。乙烯中度尤其是甲醇中毒者可出现突发的完全性视力丧失，出现昏迷、呼吸困难、呕吐、腹痛等严重症状。</p>
+<p>您知道吗……</p>
+<ul>
+<li>饮用防冻液（乙二醇）或甲醇（木醇或木精）可导致突发的视力完全丧失。</li>
+</ul>
+<h5 id="h15-h347">营养性和中毒性视神经病变的诊断</h5>
+<ul>
+<li>
+<p>医生通过眼睛检查进行评估</p>
+</li>
+<li>
+<p>有时需要进行检测</p>
+</li>
+</ul>
+<p>医生可根据患者的营养不良史、接触有毒物质或化学物质情况、眼部症状和视力检查结果确诊营养性或中毒性神经病。有时还需进行毒物监测或维生素缺乏相关的实验检查。</p>
+<h5 id="h15-h348">营养性和中毒性视神经病变的治疗</h5>
+<ul>
+<li>
+<p>对于营养不良者或酗酒者，提供维生素补充剂并避免酒精</p>
+</li>
+<li>
+<p>治疗药物或毒素引起的病因（如针对铅中毒的螯合药物、或者针对乙二醇或甲醇进行血液透析和使用甲吡唑）</p>
+</li>
+<li>
+<p>低视力助视器</p>
+</li>
+</ul>
+<p>若视神经病变因饮酒或营养不良所致，患者应停止饮酒，平衡饮食并补充维生素如叶酸、B 族维生素等。但在维生素 B12 缺乏的患者，单纯饮食治疗是不够的。维生素
+B12缺乏常常需要行维生素 B12注射治疗。</p>
+<p>中毒性视神经病变患者应避免接触酒精和其他可能有毒的化学物质、药物或毒品。若中毒性视神经病变因铅中毒所致，螯合药物（如二巯丁二酸或二巯丙醇）有助于将其从体内清除。若因乙二醇或甲醇中毒所致，快速进行血液透析以清除这些毒素，并使用解毒剂甲吡唑可能会有所帮助。乙醇（有时称为乙醇、谷类酒精或酒精）也可有助于减少毒素（乙二醇或甲醇）转化为有害副产物。</p>
+<p>放大镜、用大号铅字排印设备和报时手表（低视力助视器）或可帮助视力丧失的人。</p>
+<h5 id="h15-h349">营养性和中毒性视神经病变的预后</h5>
+<p>经过及时治疗，多数营养性或中毒性视神经病变患者的视力部分恢复。</p>
+<h4 id="h15-h350">视神经炎</h4>
+<p>视神经炎是沿视神经的炎症。</p>
+<ul>
+<li>
+<p>多发性硬化是最为常见的原因。</p>
+</li>
+<li>
+<p>可出现视力丧失，并且眼球活动时疼痛。</p>
+</li>
+<li>
+<p>行磁共振成像检查。</p>
+</li>
+<li>
+<p>也可以使用类固醇（有时也称为糖皮质激素或皮质类固醇）。</p>
+</li>
+</ul>
+<p>Optic Neuritis</p>
+<p>In this illustration, the images in the left column show a healthy optic nerve
+and healthy myelin sheaths.</p>
+<p>The images in the right column show an inflamed optic nerve and damaged
+myelin.</p>
+<p>The bottom line graphics show visual evoked potentials (VEP). A VEP measures
+how quickly and strongly visual signals travel from the eye to the brain. In
+optic neuritis, these signals are usually slower, and in some cases weaker.</p>
+<p>Alila Medical Media/stock.adobe.com</p>
+<h5 id="h15-h351">视神经炎的病因</h5>
+<p>视神经炎是 50
+岁以下成人中最常见的视神经疾病。多发性硬化是导致视神经炎的最常见原因。一些视神经炎患者已知被诊断为多发性硬化症，而另一些视神经炎患者后来被发现患有多发性硬化症。以下原因也可导致视神经炎的发生：</p>
+<ul>
+<li>
+<p>视神经脊髓炎 (NMO)</p>
+</li>
+<li>
+<p>髓鞘少突胶质细胞糖蛋白抗体相关疾病 (MOGAD)</p>
+</li>
+<li>
+<p>感染，如病毒性脑炎（尤其是儿童）、脑膜炎、梅毒、鼻窦炎、结核和人免疫缺陷病毒 (HIV)</p>
+</li>
+<li>
+<p>药物，如肿瘤坏死因子 (TNF) -α 抑制剂或检查点抑制剂</p>
+</li>
+<li>
+<p>自身免疫性疾病，如系统性红斑狼疮</p>
+</li>
+</ul>
+<p>不过，有很多视神经炎患者原因不明。</p>
+<p>视神经炎</p>
+<p>3D 模型</p>
+<h5 id="h15-h352">视神经炎的症状</h5>
+<p>视神经炎可导致严重的视力损失，可单眼发病，也可累及双眼。视力丧失可能会在数天内加重。受累眼的视力下降程度可从接近正常到完全失明。色觉可能尤其容易受到影响，但患者没有注意到。大部分人有轻度眼痛，在眼球运动时常感觉加重。</p>
+<p>根据不同的病因，患者的视力多在 2~3 个月内恢复，但并不总是完全恢复。有的患者可出现视神经炎病情反复。</p>
+<h5 id="h15-h353">视神经炎的诊断</h5>
+<ul>
+<li>
+<p>医生通过眼睛和神经系统检查进行评估</p>
+</li>
+<li>
+<p>通常进行磁共振成像</p>
+</li>
+</ul>
+<p>诊断包括检查瞳孔反应，使用带放大镜的灯（检眼镜）观察眼睛后部。眼睛后部的视神经头（视盘）可出现水肿。视野检查通常表现为部分视野丧失。</p>
+<p>脑部磁共振成像 (MRI) 可能显示以下疾病证据：多发性硬化；髓鞘少突胶质细胞糖蛋白抗体相关性疾病（也称为
+MOGAD），一种神经性免疫介导的疾病，其中视神经发炎；或视神经脊髓炎（也称为 NMO），一种罕见的可损害脊髓和视神经的免疫性疾病。脑部和眼眶 MRI
+通常会显示视神经异常。在有神经系统症状的患者中可进行脊髓成像。</p>
+<h5 id="h15-h354">视神经炎的治疗</h5>
+<ul>
+<li>有时会使用类固醇（也称为糖皮质激素或皮质类固醇）</li>
+</ul>
+<p>在某些情况下，会通过静脉给予类固醇来治疗视神经炎。几天后，可以口服类固醇。这些药物可能加速康复。如果视力严重下降，并且在类固醇治疗后没有开始缓解，有时可以进行血浆置换。如果视神经炎与多发性硬化、NMO、MOGAD
+或感染相关，还应治疗基础疾病。</p>
+<p>放大镜、用大号铅字排印设备和报时手表（低视力助视器）或可帮助视力丧失的人。</p>
+<h4 id="h15-h355">视神经乳头水肿</h4>
+<p>因颅内或颅周压升高，视神经在入眼处发生水肿称为视神经乳头水肿。</p>
+<ul>
+<li>
+<p>视觉症状可能是短暂的视觉障碍。</p>
+</li>
+<li>
+<p>脑内或脑周压力增加的其他症状包括耳鸣、头痛、呕吐或组合症状。</p>
+</li>
+<li>
+<p>医生通过检眼镜观察患者的视乳头即可作出诊断。</p>
+</li>
+<li>
+<p>应尽快治疗导致颅内压增高的原发疾病。</p>
+</li>
+</ul>
+<p>（另见视神经疾病概述。）</p>
+<h5 id="h15-h356">视神经乳头水肿的病因</h5>
+<p>导致视神经乳头水肿的原因通常包括：</p>
+<ul>
+<li>
+<p>特发性颅内高压（最常见原因），一种非脑部肿块（如肿瘤或脓肿）引起的以高脑脊液 (CSF) 压为特征的疾病</p>
+</li>
+<li>
+<p>脑肿瘤或脑脓肿</p>
+</li>
+<li>
+<p>头颅外伤</p>
+</li>
+<li>
+<p>颅内出血</p>
+</li>
+<li>
+<p>脑（脑炎）或覆盖其的组织（脑膜炎）感染</p>
+</li>
+<li>
+<p>脑内一些大静脉部分存在血凝块（脑静脉窦血栓形成）</p>
+</li>
+<li>
+<p>阻塞性脑积水（一种脑内液体流动受阻的疾病）</p>
+</li>
+</ul>
+<p>上述这些原因均可导致双眼的视神经乳头水肿。</p>
+<p>视盘肿胀（如可能由视神经炎或缺血性视神经病变引起）而脑内和/或脑周没有压力升高，不认为是视神经乳头水肿。</p>
+<h5 id="h15-h357">视神经乳头水肿的症状</h5>
+<p>视神经乳头水肿可能并不表现出视力下降的症状。一过性视力改变是视神经乳头水肿的特征性表现，包括视物模糊、复视、闪光感或完全性的视力丧失等，症状常持续几秒钟而后自行恢复。脑部压力升高可引起其他症状。可出现耳内搏动性鸣响、头痛、恶心、呕吐或组合症状。该疾病不会引起眼部疼痛。</p>
+<h5 id="h15-h358">视神经乳头水肿的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>影像学检查</p>
+</li>
+<li>
+<p>腰椎穿刺（脊椎穿剌）</p>
+</li>
+</ul>
+<p>要诊断视神经乳头水肿，医生可使用检眼镜（一个带放大镜的灯，用于观察眼睛后部）。眼科医生（专门进行眼睛疾病评估和治疗的医生）通常需要确诊，并帮助确定病因。</p>
+<p>脑部和眼眶磁共振成像 (MRI) 或计算机断层扫描 (CT) 可用于帮助确定病因，并监测治疗效果。可进行头部 MR 静脉造影或 CT
+静脉造影，以排除脑静脉窦血栓形成。</p>
+<p>除非磁共振成像或计算机断层扫描指示脊椎穿刺不安全，否则会进行腰椎穿刺（脊椎穿刺）测量脑脊液的压力。脑脊液样本检查也可查找颅内肿瘤或感染等的证据。</p>
+<p>有时会进行眼部超声检查，以区分视乳头水肿和其他导致视神经肿胀的疾病。光学相干断层扫描 (OCT)
+是一种使用反射光产生更详细的眼球后部和视神经图像的特殊技术。有时基于乳头水肿这一怀疑的原因进行其他检查。</p>
+<h5 id="h15-h359">视神经乳头水肿的治疗</h5>
+<ul>
+<li>病因的治疗</li>
+</ul>
+<p>应尽快治疗导致颅内压增高的原发疾病。例如，如果脑脊液压力升高是由脑肿瘤所致，则可能会使用类固醇（有时也称为糖皮质激素或皮质类固醇），但可能仍需要手术切除肿瘤或放疗以缩小肿瘤体积。</p>
+<p>若视神经乳头水肿是由特发性颅内高血压所致，需减轻体重，并给予利尿药进行治疗。如果不成功，可进行外科手术。</p>
+<p>若为细菌感染所致，则需应用抗生素。</p>
+<p>若颅内脓肿形成，则需行脓肿引流，并给予抗生素进行治疗。</p>
+<h3 id="h15-h360">屈光不正</h3>
+<h4 id="h15-h361">屈光不正概述</h4>
+<h5 id="h15-h362">（屈光不正）</h5>
+<p>出现屈光不正时，因进入眼内的光线无法聚焦在视网膜上而导致视物模糊。</p>
+<ul>
+<li>
+<p>眼球或角膜的形态异常或年龄相关性晶状体僵硬度增加都可能降低眼球的聚焦能力。</p>
+</li>
+<li>
+<p>可能出现看远不清、看近不清，或看远看近都不清楚。</p>
+</li>
+<li>
+<p>眼科医生或验光师确定矫正视力的最佳方式。</p>
+</li>
+<li>
+<p>视力可采用框架眼镜、接触镜或屈光手术进行矫正。</p>
+</li>
+</ul>
+<p>了解屈光</p>
+<p>正常情况下，角膜和晶状体具有折光能力，能将进入眼内的光线折射后聚焦在视网膜上。正视眼的角膜和晶状体能将光线聚焦于视网膜，而在屈光不正者，角膜和晶状体则不能将光线正确地聚焦在视网膜上。屈光不正可以通过框架眼镜、隐形眼镜或眼科手术来矫正。</p>
+<p>角膜和晶状体具有折光能力，能将进入眼内的光线折射后聚焦在视网膜上，因而人眼能产生清晰的物像。角膜的形状不会变化，但晶状体会改变其形状，以聚焦于距离眼睛不同位置的物体。变为圆形时，晶状体可以使近处的物体聚焦。变得扁平时，晶状体可以使远处的物体聚焦。当角膜和晶状体不能使物体投射在视网膜上形成清晰的物像时，即为屈光不正。</p>
+<p>您知道吗……</p>
+<ul>
+<li>眼睛的晶状体十分灵活，会改变形状，因而能使不同距离的物体聚焦在视网膜上，但大约 43 岁以后，开始失去此灵活性。</li>
+</ul>
+<h5 id="h15-h363">屈光不正的原因</h5>
+<p>导致屈光不正的原因有多种。</p>
+<p>眼球过大，超出了角膜和晶状体的屈光能力，此种情况称为<strong>近视</strong>
+。由于角膜曲度和相对较长尺寸，光线聚焦在视网膜之前（而非之上），因此人们看不清远处的物体。在儿童中，近视程度会在儿童停止生长前不断加深。</p>
+<p>眼球过小，达不到角膜和晶状体的屈光能力，此种情况称为<strong>远视</strong>
+。由于相对较短，光线聚焦在视网膜之后。对于轻度远视的儿童和青少年，如果晶状体足够灵活，使光线能够在视网膜上正确重新聚焦，他们或许能够清楚看见。但是，随着年龄增加，晶状体僵硬。因此，随着远视成人患者年龄增加，要看清楚近处的物体变得越来越困难，要看清楚远处的物体也变得越来越困难。在光线昏暗时，近处物体更加模糊。</p>
+<p><strong>散光</strong> 是指角膜或晶状体形状不完整（不完全是圆形或球形的），导致任何距离的物体看起来都很模糊。</p>
+<p>在<strong>屈光参差</strong> 的患者中，双眼之间的屈光不正存在显著差异。</p>
+<p><strong>老花眼</strong> 随年龄增长而出现。当人们接近 40 或 45
+岁时，晶状体变得越来越僵硬。晶状体无法轻松改变形状，因此无法在近处的物体上聚焦。因此，随着成人年龄增加，他们经常会发现自己在看近处物体时存在困难。</p>
+<p><strong>无晶状体</strong>
+是指由于出生缺陷、眼部损伤或白内障治疗手术而造成的晶状体缺失。如果为了治疗白内障而摘除晶状体，但又没有进行晶状体植入术，则任何距离的物体看起来都是模糊的。</p>
+<h5 id="h15-h364">屈光不正的症状</h5>
+<p>屈光不正的患者可能会注意到，看远处物体、近处物体或无论远近时，视力模糊。例如，近视的儿童可能难以看清学校的黑板。有时患者因眯眼或皱眉而出现头痛。儿童阅读时皱眉和眯眼以及过度眨眼或揉眼睛都可能表示儿童有屈光不正。屈光不正会导致眼疲劳（眼不适和疲劳），当一个人长时间凝视并试图阅读或在电脑前工作时，会发生这种情况；眼睛会变干、发痒、发红或发炎，视力似乎暂时模糊。</p>
+<h5 id="h15-h365">屈光不正的诊断</h5>
+<ul>
+<li>眼科检查，包括测量视觉锐度（视敏度）</li>
+</ul>
+<p>所有人都应该定期让眼科医生（专门进行眼睛疾病评估和 [手术和非手术]
+治疗的医生）或验光师（专门诊断和治疗屈光不正的健康照护从业人员）进行眼科检查。眼科检查应该每 1 至 2
+年进行一次。儿童筛查帮助检查屈光不正，以使其不会影响学习。</p>
+<p>检查时，视力表用来测定视敏度。根据视力正常（未受损）者所看到的状态，测量视敏度。例如，视力为 20/60 的人在 20 英尺（约 6
+米）处能看清的事物与视力正常者在 60 英尺（约 18 米）处能看清的事物相同。换言之，对于视力正常者在 60 英尺开外的地方能够看清的事物，患者必须在
+20 英尺以外的地方才能看清。</p>
+<p>虽然屈光不正通常出现在其他方面都健康的眼睛中，但检测一般也包括与屈光不正无关的评估，如视野、眼压和眼球运动检测。</p>
+<h5 id="h15-h366">屈光不正的治疗</h5>
+<ul>
+<li>
+<p>眼镜</p>
+</li>
+<li>
+<p>隐形眼镜</p>
+</li>
+<li>
+<p>手术</p>
+</li>
+</ul>
+<p>屈光不正的常规治疗方式是佩戴框架眼镜或隐形眼镜（矫正镜片）。但是，进行改变角膜形状的特定手术和激光治疗也可矫正屈光不正。</p>
+<h4 id="h15-h367">矫正镜片</h4>
+<p>可以佩戴安装在镜框内的玻璃或塑料镜片（框架眼镜）或者浮在或贴在角膜上的塑料小镜片（隐形眼镜）矫正屈光不正。框架眼镜或接触镜均可以良好地矫正视力。对大部分人而言，选择取决于外观、方便性、成本、风险和舒适性。</p>
+<p>什么是低视力助视器？</p>
+<p>帮助应对视力下降的装置（称为低视力助视器）可以为仅部分视力丧失的人提供巨大帮助。用于阅读、写字、看电视和参与户外活动的低视力助视器包括：</p>
+<ul>
+<li>印刷字体较大的书本</li>
+<li>较大数字键的电话机、钟、手表、温度计等</li>
+<li>近距离放置电视以放大物体</li>
+<li>电子语音钟及其他语音设备</li>
+<li>能扫描文件并将其放大或读出来的计算机程序</li>
+<li>提高对比度的滤光片</li>
+<li>带彩色标记的药瓶</li>
+<li>手持放大镜</li>
+<li>减轻炫目的太阳镜</li>
+<li>手持双筒望远镜</li>
+</ul>
+<p>通常，眼科医生与其他医疗保健专业人员相互协作，共同评估视力下降对患者的影响。然后，他们会为患者推荐其认为能够最好地帮助患者完成日常事务的低视力组合辅助措施。</p>
+<h5 id="h15-h368">眼镜</h5>
+<p>框架眼镜镜片可以由塑料或玻璃制成。</p>
+<p>框架眼镜<strong>塑料镜片</strong> 较轻，但更容易被刮花。这些镜片比玻璃镜片更常用，因为更轻薄，而且可以涂上帮助抵抗划痕的物质。</p>
+<p>框架眼镜<strong>玻璃镜片</strong> 较塑料镜片更耐用且不易划伤，但更容易打碎，有可能导致受伤。</p>
+<p>玻璃镜片和塑料镜片都可采用化学物质进行处理，在强光下颜色能自动加深。此外，镜片也可作化学涂层，以过滤掉对眼睛有潜在危害性的紫外线。</p>
+<p>新型塑料镜片（由聚碳酸酯或聚氨酯单体制成）可完全阻挡紫外线，有很高的抗破裂性，并且还可以涂有防刮物质。</p>
+<p>双光眼镜包括 2
+副镜片，上方的镜片用于矫正远处物体视野，下方的镜片则用于矫正近处物体视野，如阅读。然而，人们有时候也需要看中距离的物体，如电脑屏幕。三光眼镜符合此需要，因为它们包含针对中距离的第三个镜片。连续可变的镜片（渐进镜片或无痕双光镜片）也可以实现中距离聚焦，并且具有美观的优势，因为眼镜镜片的区域之间没有线条或明显区分。</p>
+<h5 id="h15-h369">隐形眼镜</h5>
+<p>很多人认为隐形眼镜能让他们比戴框架眼镜更活跃，或让他们更好看。一些人认为戴隐形眼镜时视力更自然。不过，与框架眼镜相比，隐形眼镜需更小心护理，极少情况下还可能损伤眼睛。有些人，尤其是患有震颤或关节炎的患者，在取戴接触镜时可能会遇到困难。</p>
+<p>隐形眼镜比框架眼镜提供更好的周边视力（视野的外边界）。</p>
+<p>隐形眼镜可以制造成能够在镜片不同部位矫正不同视力问题（如远距和近距视力）的眼镜。这些就是所谓的双焦点或多焦点隐形眼镜。</p>
+<p>隐形眼镜可以矫正</p>
+<ul>
+<li>
+<p>近视</p>
+</li>
+<li>
+<p>远视</p>
+</li>
+<li>
+<p>散光</p>
+</li>
+<li>
+<p>屈光参差</p>
+</li>
+<li>
+<p>物象不等（图像大小不同）</p>
+</li>
+<li>
+<p>无晶状体眼（眼内无晶状体——可能在出生时即已存在 [先天性]，也可能是白内障手术中取出晶状体但未植入替代晶状体）</p>
+</li>
+<li>
+<p>圆锥角膜（圆锥形角膜）</p>
+</li>
+</ul>
+<p>软性或硬性接触镜均可用于矫正近视和远视。软性复曲面透镜（其前镜片表面采用不同曲率）或硬性隐形眼镜可以矫正散光，但需要专业验配。</p>
+<p>老花眼也可以通过隐形眼镜进行矫正。有一种治疗称为单眼视法，一只眼睛进行阅读矫正，另一只眼睛进行远距视力矫正。但是，一些人难以适应单眼视法。另一种方法是每只眼都佩戴双焦点或多焦点隐形眼镜。</p>
+<p>无论是硬性还是软性接触镜，均无法为眼睛提供框架眼镜所具备的钝器或锐器损伤保护。</p>
+<h6 id="h15-h370">硬性接触镜</h6>
+<p>硬性接触镜通常具有透气性，是由硬塑料制成的薄圆片。比软性接触镜小，仅覆盖部分角膜。角膜正常工作所需的氧气无法轻易穿透老式硬性隐形眼镜的塑料。当代透气性隐形眼镜
+(GPCL) 则采用新型氟硅丙烯酸酯化合物等塑料制成，能让更多氧气达到角膜。硬性接触镜可用于矫正因角膜不规则引起的散光。</p>
+<p>GPCL 可以设计得准确贴合眼部。初次配戴硬性接触镜时，眼睛往往需要一定的适应期，大约配戴 4 至 7
+天后不适感才逐渐消失。在此过程中，可逐渐增加每日接触镜配戴时间以渐渐适应。不过，尽管硬性角膜接触镜在刚开始戴时不很舒服，但一般不会引起疼痛。疼痛通常表示不合适。对于佩戴透气性隐形眼镜的人，当他们取下隐形眼镜再戴上框架眼镜后，通常会有暂时性视力模糊（不到
+2 小时）。通过硬性接触镜矫正的视力往往比通过软性接触镜矫正的视力更加敏锐，尤其是具有散光的人。</p>
+<h6 id="h15-h371">巩膜镜</h6>
+<p>巩膜镜由硬质的气体可渗透材料制成，比角膜接触镜大。之所以称作巩膜镜，是因为晶状体的周边部分位于巩膜（眼白）上。巩膜镜更舒适，因为它可以让一层液体覆盖在眼睛表面。因此，即使眼部表面有严重疾病的患者通常也能轻松佩戴。</p>
+<p>由于每对巩膜镜都是定制的，因此通常比直径较小的传统镜片更容易适应。</p>
+<p>巩膜镜可以矫正高度不规则散光（例如，晚期圆锥角膜）。</p>
+<h6 id="h15-h372">软性接触镜</h6>
+<p>软性亲水性（吸水）接触镜是由柔韧性较好的塑料制成的，有 30% 至 79%
+是水。软性亲水性接触镜是由柔韧性较好的材料制成的，镜片较硬性接触镜大，可覆盖整个角膜。软性隐形眼镜可用于矫正近视、远视、散光和老花眼。并非所有软性接触镜都可以使氧气轻松到达角膜。</p>
+<p>由于软性接触镜更大，因此与硬性接触镜相比，不太容易掉出来，也不太容易有灰尘及其他颗粒堆积在下方。此外，从第一次佩戴开始，软性接触镜通常较为舒适。软性接触镜需要细心呵护，以避免出现问题，因为软性接触镜的感染风险比硬性接触镜更高。干燥时，软性接触镜脆弱，容易断裂。</p>
+<p>您知道吗……</p>
+<ul>
+<li>使用硬性接触镜矫正的视力通常比使用软性接触镜矫正的视力更敏锐。</li>
+<li>降低感染风险的最佳方式是睡觉时不佩戴接触镜。</li>
+</ul>
+<h6 id="h15-h373">隐形眼镜的护理和并发症</h6>
+<p>大多数非抛弃型接触镜都需要每天睡前取下和清洗（日戴型），以进行消毒并除去蛋白和钙质沉淀。切勿使用自来水，尤其是清洁软性或透气接触镜时。在处理镜片之前，应该用肥皂和水洗手并完全擦干。每个镜片都应单独清洗。将镜片放在一只手的手掌中，然后将几滴新鲜溶液滴在其上。另一只手的食指指尖清洁镜片，在镜片的两个表面上轻轻地来回移动。然后再用几滴溶液冲洗镜片。清洁后，所有隐形眼镜都应进行消毒，将它们存放在隐形眼镜盒中的新鲜消毒液中过夜。</p>
+<p>第二天戴上接触镜后，应清除接触镜盒中的消毒液。然后用新鲜溶液冲洗镜盒并放入柜子或抽屉中，让其暴露在空气中以使其干燥。盒子不应敞开放在卫生间洗脸盆周围的台子上，因为刷牙或冲厕所后溅开的小水滴可能含有微生物，并可落在盒子里，开始引发感染。接触镜盒应每
+1 至 2 个月更换一次。</p>
+<p>配戴隐形眼镜超过建议时间或超过眼睛承受时间的话，可能导致眼睛发红、流泪和光敏感（称为隐形眼镜过度佩戴综合征或隐形眼镜过度使用综合征）。摘下镜片后，这些症状往往会在一天左右后消退，但持续更长时间的症状可能是更严重感染的迹象。</p>
+<p>有些接触镜还需进行每周一次的清洁酶处理。日抛弃型接触镜在每天使用后丢弃。有些常规或抛弃型软性接触镜能连续配戴好几天，睡觉也无需取出，常见的有能连续配戴 7
+天的，也有一些能连续配戴长达 30 天的。整夜佩戴任何接触镜都会增加感染风险，因此人们应该了解每种接触镜的风险和益处。</p>
+<p>配戴接触镜者角膜溃疡的风险明显增高，可能导致眼痛等症状，甚至出现严重的视力下降。角膜溃疡可能由细菌、病毒、真菌或阿米巴引起，会导致视力下降。严格遵守眼科医生的镜片护理说明可以大幅降低风险。</p>
+<p>戴着接触镜游泳或淋浴，或用家庭自制盐水、唾液、自来水、蒸馏水等清洗接触镜可增加感染的风险。戴着任何类型的隐形眼镜睡觉也会大大增加严重感染的风险。每晚戴着软性接触镜睡觉也会增加感染的风险。降低感染风险的最佳方法是睡觉不戴隐形眼镜、正确消毒和不将隐形眼镜暴露在自来水中。如果出现眼睛疼痛、眼睛水分过多、遇光疼痛、视力变化或眼睛发红，应立即取下接触镜。如果症状没能迅速缓解，应及时找眼科医生就诊。</p>
+<p>您知道吗……</p>
+<ul>
+<li>在不用于存放隐形眼镜时，隐形眼镜盒应敞开放在抽屉或柜子里。敞开的盒子不应放在卫生间洗脸盆周围的台子上，因为刷牙或冲厕所时溅开的小水滴可能含有微生物，并可落在盒子里，开始引发感染。</li>
+</ul>
+<h4 id="h15-h374">屈光手术</h4>
+<p>有些外科和激光手术（屈光手术）可用于矫正近视、远视和散光。这些手术通常是通过改变角膜形态，使光线更好地聚焦在视网膜上。针对严重近视者的另一类型屈光手术是将一个薄的晶状体插入眼内。</p>
+<p>屈光手术的目的是帮助患者减少对框架眼镜或接触镜的依赖。在决定接受此类手术之前，患者应与眼科医生（专门评估和治疗 [手术和非手术方式]
+眼部疾病的医生）深入探讨，认真考虑自己的需求和期望，权衡利弊。</p>
+<p>对于屈光手术的最佳人选是18岁以上有健康的眼睛，或爱好运动（如游泳、滑雪）而不适于戴框架眼镜或接触镜者，是手术的最佳人群。也有不少患者为方便生活或美容的目的而行手术。但并不是所有屈光不正的人都建议行屈光手术。</p>
+<p><strong>通常不应接受屈光手术的人群</strong> 包括存在以下情况的人：</p>
+<ul>
+<li>
+<p>在过去一年更换框架眼镜或接触镜处方者</p>
+</li>
+<li>
+<p>患有影响伤口愈合的疾病，例如某些自身免疫性疾病或结缔组织疾病</p>
+</li>
+<li>
+<p>活动性眼部疾病，如严重干眼症</p>
+</li>
+<li>
+<p>圆锥角膜（圆锥形角膜）者</p>
+</li>
+<li>
+<p>涉及角膜的复发性单纯疱疹感染</p>
+</li>
+</ul>
+<p>其他 <em>无法</em> 进行屈光手术的患者包括</p>
+<ul>
+<li>
+<p>使用特定药物者（例如异维 A 酸或胺碘酮）</p>
+</li>
+<li>
+<p>未满18岁者（少数例外）</p>
+</li>
+</ul>
+<p>医生在手术前诊断精确的屈光不正（框架眼镜处方）。对眼睛进行全面检查，特别注意角膜表面细胞（包括角膜表层是否松散或固定良好）、角膜的形状和厚度（使用形态法、断层扫描和角膜厚度测量法等检测方法）、瞳孔大小、眼内压、视神经和视网膜。</p>
+<p>屈光手术通常很快完成，并且几乎不引起不适。眼药水用于麻醉眼睛。在手术过程中，患者应尽量将眼睛视线固定在指定目标上。通常患者在手术后不久就可以回家。</p>
+<p>屈光手术后，大部分患者的远视力恢复到足够好，能够顺利完成大部分事情（例如，开车或看电影），但是在手术后，并非所有人都能获得 20/20
+的完美视力。手术后最有可能获得 20/20 远视力的患者是在手术前使用轻度至中度眼镜处方者。超过 95%
+的患者不需要远视力的矫正镜片。但是，即使不佩戴远视力的眼镜，进行屈光手术后的大部分人在超过 40 岁后，在阅读时仍需要佩戴眼睛。</p>
+<p><strong>屈光手术的副作用</strong> 包括短暂出现以下症状：</p>
+<ul>
+<li>
+<p>感觉好像眼睛里有东西（异物感）</p>
+</li>
+<li>
+<p>光周围有眩光或光晕</p>
+</li>
+<li>
+<p>眼干</p>
+</li>
+</ul>
+<p>有时，这些症状不会消失。干燥可能导致视物模糊。</p>
+<p><strong>屈光手术的可能并发症</strong> 包括：</p>
+<ul>
+<li>
+<p>过矫</p>
+</li>
+<li>
+<p>欠矫</p>
+</li>
+<li>
+<p>感染</p>
+</li>
+</ul>
+<p>务必由经验丰富的屈光手术医生行高质量的手术，以最大程度减少并发症。</p>
+<h5 id="h15-h375">屈光手术的类型</h5>
+<p>两种<strong>最常见的角膜屈光手术程序</strong> 是</p>
+<ul>
+<li>
+<p>准分子激光原位角膜磨镶术 (LASIK)</p>
+</li>
+<li>
+<p>准分子激光屈光性角膜切削术 (PRK)</p>
+</li>
+</ul>
+<h5 id="h15-h376">准分子激光原位角膜磨镶术 (LASIK)</h5>
+<p>LASIK
+可矫正近视、远视及散光。术中用激光或角膜微切器在角膜中央切削出一个很薄的角膜瓣，提起角膜瓣，在瓣下用准分子激光切削掉一部分角膜组织，然后将角膜瓣回复原位，几天后伤口即可自行愈合。提起角膜瓣，在瓣下用准分子激光中密集紫外线的计算机控制脉冲切削掉一部分角膜组织，以重塑角膜。然后将角膜瓣回复原位，几天后伤口即可自行愈合。</p>
+<p>在术中和术后，LASIK 几乎不会引起不适。视力快速恢复，许多人在 1 至 3 天内便能够回去上班。</p>
+<p>并发症包括潜在的角膜瓣相关问题，以及角膜长期变薄和凸出（膨出）。如果术中出现角膜瓣问题，手术会停止，但有时可以在大约 3-6
+个月后再次尝试。另一个角膜瓣问题是角膜瓣脱位，通常发生在重度眼睛受伤后，并导致视力模糊。此问题通常可通过立即治疗搞定。在极罕见的情况下，例如，在角膜瓣愈合但留有皱褶从而导致视物模糊或眼冒金星或光晕时，会发生角膜瓣问题。如果这些角膜瓣问题不能纠正，它们可能永久损伤功能，如在夜间开车，除非佩戴硬性隐形眼镜。膨出可导致视物模糊、近视增加和不规则的散光。其他并发症包括干眼导致的间歇性视物模糊，罕见情况下会导致威胁视力的角膜感染或炎症。</p>
+<p>不具备手术条件、角膜薄及角膜上皮细胞疏松者。</p>
+<h5 id="h15-h377">准分子激光屈光性角膜切削术 (PRK)</h5>
+<p>PRK 主要用于矫正近视、散光及远视。PRK 需要使用准分子激光来重塑角膜。与 LASIK 不同，不创建角膜瓣。在手术开始时移除角膜表面的细胞。与
+LASIK
+相同，密集紫外线的计算机控制脉冲切削掉少量角膜，从而改变其形状，无需框架眼镜或接触镜，即可更好地在视网膜上聚焦光线，并提高视力。在术后将隐形眼镜放在眼球上，作为绷带（称为绷带式隐形眼镜）。它帮助表面细胞恢复生长并帮助缓解疼痛。</p>
+<p>并发症包括，如果去除大量角膜组织，可能会形成雾感（引起视力模糊或浑浊）。此外，术后 1-3
+个月，患者需要使用类固醇（有时也称为皮质类固醇）滴眼液。使用类固醇滴眼液可能导致青光眼。因此，医生需要密切监测使用类固醇眼药水的患者。威胁视力的严重角膜感染也是一个罕见并发症。</p>
+<p>虽然与 LASIK 相比，PRK 会引发更多不适且愈合时间更长（因为切掉的表面细胞需要重新生长），但 PRK 有时可以在无法进行 LASIK
+的患者中进行，如角膜表层松弛者或角膜较薄者。</p>
+<h5 id="h15-h378">其他屈光手术</h5>
+<p>与 LASIK 和 PRK 相比可能具有优点或存在不同风险的其他手术技术包括：</p>
+<ul>
+<li>
+<p>角膜微透镜取出术 (KLEx)</p>
+</li>
+<li>
+<p>有晶体眼人工晶体 (IOL)</p>
+</li>
+<li>
+<p>透明晶状体切除术（屈光性晶状体置换术)</p>
+</li>
+<li>
+<p>放射状和散光性角膜切开术</p>
+</li>
+</ul>
+<h6 id="h15-h379">角膜微透镜取出术 (KLEx)</h6>
+<p>KLEx 用于治疗近视和散光。在 KLEx
+手术中，医生利用一束激光从角膜组织切下一个微透镜（圆片）。之后通过附近角膜的一个极小切口取出该组织。经过形状重塑的角膜可以纠正屈光不正。</p>
+<p>KLEx 在有效性和安全性方面与 LASIK（激光原位角膜磨镶术）相似。但与 LASIK 不同，KLEx
+无需制作组织瓣，所以可避免发生瓣相关并发症（例如瓣脱位）。另外，由于切口很小，干眼的风险较低。</p>
+<p>如果稳定眼球的装置丧失抽吸功能，则 KLEx 的术中并发症风险确实略高。然而，这种并发症通常不会损害视力，因为它可以得到有效的治疗。</p>
+<h6 id="h15-h380">有晶体眼人工晶体（有晶体眼 IOL）</h6>
+<p>对于患中度至重度近视的患者，可将塑料人工晶体放置在眼内部、虹膜前面或后面（有晶体眼 IOL 植入）。患者自身的晶状体保留在原处。</p>
+<p>有晶体眼 IOL 植入术的风险包括形成白内障、青光眼、感染和角膜肿胀（这些很少发生）。</p>
+<p>在高度近视患者中，通过有晶体眼 IOL 达到的视力优于激光视力矫正。有些人会在植入有晶体眼 IOL 后进行激光视力矫正，以进一步矫正视力。</p>
+<h6 id="h15-h381">透明晶状体切除术（屈光性晶状体置换术)</h6>
+<p>有时会切除患者自身的晶状体，在晶状体囊中植入塑料透镜（透明晶状体切除术联合 IOL 植入，也称为屈光性晶状体置换术或
+RLE）。它的程序与白内障手术相同，但无白内障或浑浊的晶体。适合接受 RLE 的人群应符合以下特征：年龄 45-50
+岁以上；已经出现老花眼（阅读时需要佩戴眼镜）；并且发生视网膜脱离的风险不高。上述两种手术均需在眼部进行开口，因此会有一个非常小的眼内出现严重感染的风险（但明显高于
+LASIK）。对于年轻的近视患者，透明晶状体切除术应慎用，因为与老年近视患者相比，年轻患者在术后发生视网膜脱离的风险更高。</p>
+<h6 id="h15-h382">放射状和散光性角膜切开术</h6>
+<p>在放射状和散光性角膜切开术中，医生使用钻石或不锈钢刀片或激光在角膜作深切口来改变角膜的形状。</p>
+<p><strong>放射状角膜切开术</strong> 已被激光视力矫正替代，很少使用。</p>
+<p>尽管如此，<strong>散光性角膜切开术</strong> 通常会在白内障手术过程中进行，以纠正患者存在的轻度散光。风险包括感染、欠矫、过矫和角膜穿孔。</p>
+<h3 id="h15-h383">视网膜疾病</h3>
+<h4 id="h15-h384">视网膜疾病概述</h4>
+<p><strong>视网膜</strong> 是眼睛后部的透明感光结构。<strong>角膜</strong> 和<strong>晶状体</strong> 将光线聚焦到视网膜上。视网膜的中央是<strong>黄斑</strong>
+，含有高密度的对色觉敏感的光感受器（感光）细胞。这些细胞称为<strong>视锥细胞</strong>
+，产生的视觉图像最清晰，主司中心视力和色觉。黄斑周围视网膜周边区域的感光细胞称为<strong>视杆细胞</strong> ，负责暗视觉，对颜色不敏感。视杆细胞司周边视觉和暗视觉。</p>
+<p>查看视网膜</p>
+<p><strong>视神经</strong>
+负责传递感光细胞（即视锥细胞和视杆细胞）产生的信号。每一个感光细胞发出一根纤维与视神经相连，视神经纤维又与神经细胞相连接，将信息传导到大脑视觉中枢。最后由大脑对信息进行处理，形成物像。</p>
+<p>视神经和视网膜拥有丰富的血管供应血液和氧气。其中一部分血管供应来自于<strong>脉络膜</strong> ，脉络膜是位于视网膜和眼睛白色外层（称为<strong>巩膜</strong>
+）之间的血管层。<strong>视网膜中央动脉</strong> （视网膜另一主要血液来源）在视神经附近到达视网膜，之后在视网膜内分支。血液从视网膜流向<strong>视网膜中央静脉</strong>
+的各分支。视网膜中央静脉在视神经内流出眼睛。</p>
+<p>检查患者的视网膜时，医生在眼睛内滴入眼药水，使瞳孔扩张。这样一来，可以使用检眼镜（将一束光照射到眼睛后部，通过放大镜观察）更加仔细地检查视网膜。</p>
+<p>视网膜疾病通过由眼科医生诊断和治疗。眼科医生是专门进行所有眼睛疾病评估和治疗（外科和非外科）的医生。视网膜疾病的诊断常需专业的眼科医生，而治疗往往需由主攻视网膜疾病的眼科医生来完成。</p>
+<h4 id="h15-h385">年龄相关性黄斑变性 （AMD 或 ARMD）</h4>
+<h5 id="h15-h386">（老年性黄斑变性）</h5>
+<p>小知识</p>
+<p>年龄相关性黄斑变性 (AMD) 是视网膜最重要的中心区域——黄斑发生进展性病变，会导致中央视力逐渐下降。</p>
+<ul>
+<li>
+<p>中央视力下降，看不清物体的细节，看直线呈弯曲状。</p>
+</li>
+<li>
+<p>检眼镜下可看到特征性的改变。</p>
+</li>
+<li>
+<p>改变饮食习惯可能有助于减缓病变的进展。</p>
+</li>
+<li>
+<p>有些患者可能需要眼内注射或激光治疗。</p>
+</li>
+</ul>
+<p><strong>视网膜</strong> 是眼睛后部的透明感光结构。视网膜的中央是<strong>黄斑</strong>
+，含有高密度的感光细胞。这些细胞产生的视觉图像最清晰，主司中心视力和色觉。（另请参见视网膜疾病概述。）</p>
+<p>年龄相关性黄斑变性 (AMD) 是老年人中央视力不可逆地丧失的最常见病因。男女患病几率相等。它在白人中更为常见。</p>
+<h5 id="h15-h387">AMD 的病因</h5>
+<p>以下是年龄相关性黄斑变性的风险因素：</p>
+<ul>
+<li>
+<p>年龄</p>
+</li>
+<li>
+<p>家族病史</p>
+</li>
+<li>
+<p>吸烟</p>
+</li>
+<li>
+<p>存在特定的基因异常</p>
+</li>
+<li>
+<p>心血管疾病（如动脉粥样硬化）</p>
+</li>
+<li>
+<p>高血压</p>
+</li>
+<li>
+<p>肥胖</p>
+</li>
+<li>
+<p>暴露于阳光下</p>
+</li>
+<li>
+<p>饮食中缺乏 Omega-3 脂肪酸（有些鱼中富含此成分）和绿叶蔬菜</p>
+</li>
+</ul>
+<h6 id="h15-h388">类型</h6>
+<p>AMD 有 2 种类型：</p>
+<ul>
+<li>
+<p>干性（有时称为萎缩性或非渗出性）</p>
+</li>
+<li>
+<p>湿性（有时称为新生血管性或渗出性）</p>
+</li>
+</ul>
+<p>所有的 AMD 都是从干性开始的。有些人（约 15％）继续发展为湿性 AMD。大约 85% 的 AMD 患者只有干性 AMD。虽然相对较少的患者为湿性，但因
+AMD 引起的严重视力损失中，有 80% 至 90% 来自于湿性。</p>
+<p><strong>干性 AMD</strong>
+可导致黄斑组织变薄（也称为萎缩），因为细胞消失了。视杆细胞和视锥细胞的蓄积废物可能会在视网膜（眼球后部内表面的一层透明感光膜）内产生沉积，称为玻璃膜疣（黄色斑块）。在干性中，双眼可同时发病。黄斑部未见瘢痕、出血或其他液体渗漏。</p>
+<p>当黄斑下方的脉络膜（位于视网膜和称为巩膜的眼睛白色外层之间的血管层）中长出异常血管并渗漏血液和液体（因此描述为“湿性”）时即发生<strong>湿性 AMD</strong>
+。最终视网膜下可形成瘢痕。湿性黄斑变性患者常一眼先发病，但最终常双眼发病。</p>
+<h5 id="h15-h389">AMD 的症状</h5>
+<h6 id="h15-h390">干性 AMD</h6>
+<p>对于干性年龄相关性黄斑变性患者，中心视力下降缓慢且无痛。患者几乎没有或者没有症状，但当有症状时，通常双眼均会出现。物体可能看起来像被水洗掉色了一样，看不清细节，阅读可能变得更加困难。随着病情的发展，通常会形成中心盲点（暗点），并且有时可严重损害视力。大部分患者保留足够视力，可阅读和开车。</p>
+<h6 id="h15-h391">湿性 AMD</h6>
+<p>而对于湿性黄斑变性患者，常表现为视力突然（往往在几天或几周内）下降并迅速进展。若异常血管出血，则发作会更加突然。首发症状可能是部分中心视力模糊、呈波状或扭曲。视野外边缘的视力（周边视力）通常不受影响。湿性年龄相关性黄斑变性通常一次只发生在一只眼睛。在阅读或看电视时通常有困难。</p>
+<p>AMD 可严重破坏视力，导致患眼出现法定盲。</p>
+<h5 id="h15-h392">AMD 的诊断</h5>
+<ul>
+<li>
+<p>医生检查眼睛</p>
+</li>
+<li>
+<p>可能进行彩色摄影、荧光血管造影和/或光学相干断层扫描</p>
+</li>
+</ul>
+<p>医生通常通过检眼镜（将一束光通过放大镜照射到眼睛后部）来检查眼睛，即可诊断年龄相关性黄斑变性
+(AMD)。即使在症状出现前，视网膜损伤几乎始终可见。为了确诊湿性
+AMD，医生可能对视网膜进行彩色摄影或进行荧光血管造影。光学相干断层扫描是一种影像学检查，常用于帮助确诊湿性 AMD 和评估患者的治疗疗效。</p>
+<h5 id="h15-h393">AMD 的治疗</h5>
+<ul>
+<li>
+<p>膳食补充剂</p>
+</li>
+<li>
+<p>药物和激光手术</p>
+</li>
+<li>
+<p>低视力助视器和咨询</p>
+</li>
+</ul>
+<p>干性黄斑变性目前尚没有特殊有效的治疗方法。轻度病变目前不建议治疗。戒烟可能有助于降低发生年龄相关性黄斑变性 (AMD) 的风险。</p>
+<h6 id="h15-h394">膳食补充剂</h6>
+<p>单眼中期或晚期龄相关性黄斑变性患者建议使用膳食补充剂。人们可通过以下补充剂来降低发生晚期 AMD 的风险：</p>
+<ul>
+<li>
+<p>锌</p>
+</li>
+<li>
+<p>铜</p>
+</li>
+<li>
+<p>维生素 C</p>
+</li>
+<li>
+<p>维生素E</p>
+</li>
+<li>
+<p>叶黄素加玉米黄质（对于过去或目前吸烟的人）</p>
+</li>
+<li>
+<p>β-胡萝卜素或维生素 A（对于目前和过去不吸烟的人）</p>
+</li>
+</ul>
+<p>但是，β 胡萝卜素或维生素 A 可能增加肺癌的发病风险，因而在过去 7
+年内有过吸烟史的人不得摄入这两种成分。叶黄素加玉米黄质可以代替使用。摄取这些膳食补充剂的男性出现尿道和前列腺问题的风险更高，而摄取这些膳食补充剂的女性出现压力性尿失禁的风险更高。β-胡萝卜素可能导致皮肤变黄。</p>
+<p>Dr. Garg Talks About Reducing ...</p>
+<p>视频</p>
+<p>控制动脉粥样硬化风险因素（如高血压）和定期摄入更多富含 Ω-3 脂肪酸的食物及食用更多深绿色叶蔬菜可能有助于延缓 AMD 的进展。但是，摄入 Ω-3
+脂肪酸补充剂不能减缓进展。</p>
+<h6 id="h15-h395">药物和激光手术</h6>
+<p>在湿性 AMD 中，可向眼内（玻璃体内）注射雷珠单抗、贝伐单抗、阿柏西普或 brolucizumab 等药物，以阻止新生血管渗漏。这些药物——称为抗
+VEGF（血管内皮生长因子）药物——通过减少新生血管的生长和水肿（肿胀）起作用。玻璃体内注射抗 VEGF 需要每 1 到 3
+个月重复一次给药，可以降低视力丧失的风险，并帮助三分之一的人恢复阅读视力。早期报告表明，与其他类似药物相比，Brolucizumab
+可能具有更高的副作用风险（例如，眼睛发炎和/或视网膜供血动脉出现问题）。如果所用药物是较高剂量的阿柏西普或法瑞西单抗（一种效果类似的新药），则可能不需要重复治疗。</p>
+<p>最近，用于连续将雷珠单抗递送至玻璃体（眼球中使其呈圆形的透明、凝胶样物质）的外科植入式输液港递送系统被主动召回，目前正在重新设计。</p>
+<p>另一种方法是光动力治疗。另一种方法是光动力治疗将一种特定的光敏物质自肘静脉注射入视网膜的新生血管，选用特定波长的激光照射视网膜，即可封闭异常的血管，若新生血管不在黄斑区，可选择温热疗法在进一步造成损害前将其封闭。若新生血管不在黄斑区，可选择热激光疗法在进一步造成损害前将其封闭。</p>
+<p>对于湿性年龄相关性黄斑变性，很少做手术。</p>
+<h6 id="h15-h396">适应视力损失</h6>
+<p>放大镜、高功率老花镜、望远镜头和闭路电视放大设备可帮助视力差者。计算机用户可以选择各类低视力助视器（见侧边栏）。此外还有一些有助于低视力患者使用电脑的措施，如有一种装置能将计算机处理的图像投射到视网膜的未受损区域。有些软件能将计算机中的数据用大号字显示出来或用合成声音读出来。电子书方便阅读，因为允许患者调节字体大小和对比度。对于
+AMD 导致永久性严重中心视力损失的患者，可植入微型望远镜。</p>
+<p>可以向低视力专家（专门治疗视力不良的眼科医生或验光师）咨询有关视力差者可使用的设备类型，专家通常会给出建议。</p>
+<h5 id="h15-h397">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<ol>
+<li>
+<p>美国黄斑变性基金会：有关年龄相关黄斑变性 (AMD) 的最新信息，包括健康生活的提示以及支持 AMD 预防、治疗和治愈研究的机会。</p>
+</li>
+<li>
+<p>国家眼科研究所：用于了解成人和儿童眼部健康（英语和西班牙语）以及提供参与外联活动的资源。只需输入适当的检索词。</p>
+</li>
+<li>
+<p>预防失明、眼部疾病和病况：大量关于 AMD 和其他眼部疾病的信息，其中强调治疗方案（包括可能对控制病情有用的营养补充剂）以及低视力生活的技巧。</p>
+</li>
+</ol>
+</li>
+</ol>
+<h4 id="h15-h398">视网膜中央动脉及分支视网膜动漫闭塞</h4>
+<h5 id="h15-h399">（视网膜中央动脉阻塞；视网膜分支动脉阻塞）</h5>
+<p>视网膜（眼球后部内表面的一层透明感光膜）中的动脉可能会发生阻塞，引起突发性无痛性视力丧失。</p>
+<ul>
+<li>
+<p>医生通过使用检眼镜详查眼底能得出诊断，有时通过进行测试。</p>
+</li>
+<li>
+<p>在恢复视力方面，治疗往往不成功。</p>
+</li>
+</ul>
+<p><strong>视网膜中央动脉</strong>
+是向视网膜供血的主要血管。此动脉可能因栓塞或血栓（动脉内形成血凝块）而完全阻塞。阻塞可发生在主动脉中或者其分支动脉中。（另请参见视网膜疾病概述。）</p>
+<p><strong>栓塞</strong>
+是指漂浮在血流中的固态物质聚集，直到其卡住并阻塞血管。形成栓子的物质可来自颈部动脉的动脉粥样硬化斑块、脂肪、来自感染心脏瓣膜（心内膜炎）的感染物质，或心室中的非癌性（良性）肿瘤（心房粘液瘤）。</p>
+<p>巨细胞动脉炎是一种血管炎症，也是视网膜动脉阻塞的可能原因，通常见于 50 岁以上人群，尤其是风湿性多肌痛患者。</p>
+<p>视网膜静脉阻塞常见于青光眼、糖尿病或高血压患者，多见于老年人。</p>
+<h5 id="h15-h400">视网膜动脉阻塞的症状</h5>
+<p>患侧眼的整个视野会出现严重的突发性但无痛视力丧失。有时，只有部分视野受影响。</p>
+<p>视网膜中央动脉或静脉的阻塞可导致视网膜或虹膜异常血管的形成，常导致出血或继发青光眼。有时，这些异常血管可导致出血或疼痛型青光眼（称为新生血管性青光眼）。在新生血管性青光眼中，虹膜内形成的异常血管会封闭虹膜和角膜之间的空间，阻止液体从眼内排出并导致眼压升高。</p>
+<h5 id="h15-h401">视网膜动脉阻塞的诊断</h5>
+<ul>
+<li>
+<p>医生检查眼睛</p>
+</li>
+<li>
+<p>荧光素血管造影</p>
+</li>
+<li>
+<p>光学相干断层扫描</p>
+</li>
+<li>
+<p>有时进行超声心动图、普勒超声检查和/或血液检查</p>
+</li>
+</ul>
+<p>通过检眼镜检查，医生可看到视网膜血管的改变。如果视网膜中央动脉发生阻塞，视网膜可能会变得苍白。</p>
+<p>荧光血管造影有助于判断视网膜损伤范围和帮助医生做治疗计划。在该手术中，医生向手臂静脉注入染料，然后对视网膜进行拍摄。光学相干断层扫描（一种影像学检查）可帮助显示视网膜是否肿胀（一种常见表现）。</p>
+<p>若诊断为视网膜动脉阻塞，医生还需要寻找栓塞的源头。医生可进行超声心动图和颈动脉多普勒超声等检查。还会进行血液化验，以诊断颞动脉炎。</p>
+<p>如果患者的一只眼睛突然短暂性失明，并且医生认为这是由于凝血块阻塞了视网膜动脉，则立即开始治疗，而不是等待影像学检查的过程中延误治疗。</p>
+<h5 id="h15-h402">视网膜动脉阻塞的治疗</h5>
+<ul>
+<li>
+<p>通过控制风险因素来预防</p>
+</li>
+<li>
+<p>有时采取措施降低眼内压力，包括滴眼液、眼部按摩或用针去除眼内液体</p>
+</li>
+<li>
+<p>有时会激光治疗异常或出血血管</p>
+</li>
+<li>
+<p>对于巨细胞动脉炎，使用皮质类固醇</p>
+</li>
+</ul>
+<p>由于治疗往往不是非常有效，最好是通过控制风险因素（例如，高血压、糖尿病及动脉粥样硬化的其他风险因素）预防视网膜动脉阻塞。</p>
+<p>当发生视网膜中央动脉阻塞时，通常会立即进行治疗以试图疏通视网膜动脉。但是，治疗很少有效。有时，通过给予降血压药（如 timolol
+眼药水或口服乙酰唑胺）可降低眼睛内的压力。</p>
+<p>可通过按摩或前房穿刺术（使用针头将眼睛内的液体抽出）降低眼内压。降低眼内压可能会解除血栓或其他栓子的阻塞，或促进栓子进入较小的分支血管，从而减少视网膜的损伤范围。</p>
+<p>疑似巨细胞动脉炎的患者应尽快口服或静脉给予高剂量皮质类固醇。</p>
+<p>可使用激光治疗破坏异常血管，以治疗或预防新生血管性青光眼，和/或预防因眼内出血而导致的进一步视力丧失。然而，治疗新生血管性青光眼是困难的。</p>
+<p>由于视网膜中央动脉阻塞的患者卒中风险增加，医生会立即将他们转介到专门的卒中中心进行进一步评估。</p>
+<h5 id="h15-h403">视网膜动脉阻塞的预后</h5>
+<p>如果阻塞发生在视网膜中央动脉的分支，患者可能仍保持良好至中等视力。</p>
+<p>如果阻塞发生在视网膜中央动脉本身，视力损失往往非常严重，即使经过了治疗。</p>
+<p>视网膜组织一旦永久受损（可发生在阻塞 90 分钟后，十分快速），视力丧失通常也是永久性的。</p>
+<p>如果巨细胞动脉炎是视网膜动脉闭塞的原因，迅速诊断和治疗可能会使患者恢复一部分丧失的视力，并防止对另一只眼睛造成损伤。</p>
+<p>视网膜动脉阻塞患者向脑部供血的动脉可能也受到阻塞。这些阻塞会增加卒中的风险，尤其在视网膜中央动脉阻塞后数周内。</p>
+<h5 id="h15-h404">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资源的内容不承担责任。</p>
+<ol>
+<li>
+<ol>
+<li>国家眼科研究所：用于了解成人和儿童眼部健康（英语和西班牙语）以及提供参与外联活动的资源。</li>
+</ol>
+</li>
+</ol>
+<h4 id="h15-h405">视网膜中央静脉及分支视网膜静脉阻塞</h4>
+<h5 id="h15-h406">（视网膜中央静脉阻塞；视网膜分支静脉阻塞）</h5>
+<p>视网膜（眼球后部内表面的一层透明感光膜）中的静脉可能会发生阻塞，引起突发性无痛性视力丧失。</p>
+<ul>
+<li>
+<p>医生通过使用检眼镜详查眼底能得出诊断，有时进行诊断测试。</p>
+</li>
+<li>
+<p>治疗通常可以改善视力。</p>
+</li>
+</ul>
+<p><strong>视网膜中央静脉</strong> 是将血液排出视网膜的主要静脉。阻塞可发生在主静脉或者其分支中。（另请参见视网膜疾病概述。）</p>
+<p>视网膜中央静脉阻塞多见于老年人。危险因素包括</p>
+<ul>
+<li>
+<p>高血压</p>
+</li>
+<li>
+<p>青光眼</p>
+</li>
+<li>
+<p>糖尿病</p>
+</li>
+<li>
+<p>血液粘度（稠度）增加</p>
+</li>
+</ul>
+<p>视网膜静脉阻塞常见于青光眼、糖尿病或高血压患者，多见于老年人。</p>
+<h5 id="h15-h407">视网膜静脉阻塞的症状</h5>
+<p>视网膜中央静脉可能会发生阻塞，导致突发性无痛性视力缺失，但视力缺失有时会在数天或数周内逐渐出现。</p>
+<p>视网膜中央静脉的阻塞可导致视网膜或虹膜异常血管的形成。有时，这些异常血管会出血或导致疼痛型青光眼（称为新生血管性青光眼）。在新生血管性青光眼中，虹膜内形成的异常血管会关闭虹膜和角膜之间的空间，阻塞眼睛排液，导致眼内压积存（青光眼）。其他并发症可能包括玻璃体（眼球中使其呈圆形的透明凝胶状物质）出血。</p>
+<h5 id="h15-h408">视网膜静脉阻塞的诊断</h5>
+<ul>
+<li>
+<p>医生检查眼睛</p>
+</li>
+<li>
+<p>荧光素血管造影</p>
+</li>
+<li>
+<p>光学相干断层扫描</p>
+</li>
+<li>
+<p>有时进行其它检查</p>
+</li>
+</ul>
+<p>通过检眼镜检查，医生可看到视网膜血管的改变。如果视网膜中央静脉阻塞，静脉可能会充血（看起来变大），可见出血点分散在整个视网膜，且视神经前部可能会肿胀。</p>
+<p>荧光血管造影有助于判断视网膜损伤范围和帮助医生做治疗计划。在该检查中，医生向患者手臂静脉注入荧光素造影剂，然后对视网膜进行拍摄。染料使视网膜血管在摄影中显像更佳。光学相干断层扫描（一种影像学检查）可帮助显示视网膜是否肿胀（一种常见表现）。</p>
+<p>视网膜静脉阻塞确诊后，医生通常进行检查，以识别会导致阻塞风险增加的疾病。例如，根据所怀疑的具体疾病，医生可检查患者是否有糖尿病（通过测量血糖或血红蛋白
+A1C 水平）、青光眼（通过测量眼压）、高血压（通过测量血压）以及引起血液异常变稠的疾病（称为高粘血症）。</p>
+<h5 id="h15-h409">视网膜静脉阻塞的治疗</h5>
+<ul>
+<li>
+<p>眼内注射药物</p>
+</li>
+<li>
+<p>使用激光治疗血管异常或出血</p>
+</li>
+</ul>
+<p>可向眼内注射某些药物，或者在眼睛内植入可缓慢稳定释放皮质类固醇的植入物。对于某些视网膜分支静脉阻塞的患者，激光治疗渗漏血管也可帮助改善视力。虽然治疗有助于恢复一些人的视力，但许多人有部分永久性视力损失。因此，最好是通过控制风险因素（例如，高血压、糖尿病及动脉粥样硬化的其他风险因素）预防此类阻塞。</p>
+<p>激光治疗可用于破坏异常血管，治疗或预防新生血管性青光眼，或预防因眼内流血导致的进一步视力损失。</p>
+<h5 id="h15-h410">视网膜静脉阻塞的预后</h5>
+<p>视网膜静脉阻塞患者保留多少视力主要取决于以下两点：</p>
+<ul>
+<li>
+<p>阻塞是影响视网膜中央静脉还是分支静脉</p>
+</li>
+<li>
+<p>阻塞时的视觉锐度（视敏度）</p>
+</li>
+</ul>
+<p>大部分患者的部分视力永久丧失。</p>
+<p>如果在视网膜静脉阻塞时视敏度良好（通常当只有分支静脉阻塞时），则可能仍然保持良好，有时接近正常。如果视敏度差（例如，低于 20/200），则 80%
+的患者视力会保持较差或恶化。视网膜中央静脉阻塞很少复发。</p>
+<h5 id="h15-h411">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资源的内容不承担责任。</p>
+<ol>
+<li>
+<ol>
+<li>国家眼科研究所：用于了解成人和儿童眼部健康（英语和西班牙语）以及提供参与外联活动的资源。</li>
+</ol>
+</li>
+</ol>
+<h4 id="h15-h412">视网膜肿瘤</h4>
+<p><strong>视网膜</strong>
+是眼睛后部的透明感光结构。影响视网膜的肿瘤常常发生于脉络膜，一层致密的血管层。脉络膜像三明治一样位于视网膜和巩膜之间（眼周的眼白部分），视网膜所需的养分一半来源于脉络膜。脉络膜的肿瘤会影响视网膜的血液供应，从而影响视力。（另请参见视网膜疾病概述。）</p>
+<h5 id="h15-h413">脉络膜黑色素瘤</h5>
+<p>脉络膜黑色素瘤起源于脉络膜的黑色素细胞，是最常见的眼内原发性肿瘤，白皮肤蓝眼睛的人种中较为多发。脉络膜黑色素瘤是最常见的眼内原发性肿瘤。它在白人中最为常见。最多发生于55至60岁之间人群。</p>
+<h6 id="h15-h414">脉络膜黑色素瘤的症状</h6>
+<p>在早期，脉络膜黑色素瘤通常不影响视力。到后期，可导致视力模糊或视网膜脱离，出现的症状包括闪光感、视野似乎被幕遮住、或者飞蚊症（在视野内移动的物体）突然增多或变化。黑色素瘤尤其是较大的黑色素瘤可向眼眶浸润或随血流转移至全身其他部位，导致患者死亡。</p>
+<h6 id="h15-h415">脉络膜黑素瘤的诊断</h6>
+<ul>
+<li>
+<p>医生检查眼睛</p>
+</li>
+<li>
+<p>其他测试</p>
+</li>
+</ul>
+<p>脉络膜黑色素瘤较小时，治疗比较容易，因此早期诊断极为重要。</p>
+<p>可使用检眼镜和包括超声波检查、荧光血管造影和连续眼底照相等检查作出诊断。</p>
+<h6 id="h15-h416">脉络膜黑色素瘤的治疗</h6>
+<ul>
+<li>
+<p>对于小肿瘤，使用激光、辐照或放射性植入物</p>
+</li>
+<li>
+<p>对于大肿瘤，摘除眼球</p>
+</li>
+</ul>
+<p>如果肿瘤较小，可采用激光、放射治疗或巩膜外放置放射材料敷贴放疗，以保存眼球、保留视力。</p>
+<p>若肿瘤较大，则需要行眼球摘除。</p>
+<h5 id="h15-h417">脉络膜转移癌</h5>
+<p>脉络膜转移癌由身体其他部位的肿瘤转移而来。由于脉络膜有丰富的血管，常为转移性肿瘤的多发部位。其中，女性最为常见的原因是乳腺癌。男性则为肺癌。</p>
+<h6 id="h15-h418">脉络膜转移瘤的症状</h6>
+<p>脉络膜转移瘤通常在病情进展之前不会引起症状。当发生症状时，往往是视力下降或视网膜脱离症状，如飞蚊症、闪光、视物模糊，以及视野中似乎有面纱或窗帘遮挡。视力损失轻重不一。</p>
+<h6 id="h15-h419">脉络膜转移瘤的诊断</h6>
+<ul>
+<li>
+<p>医生检查眼睛</p>
+</li>
+<li>
+<p>通常进行超声检查</p>
+</li>
+<li>
+<p>活检</p>
+</li>
+</ul>
+<p>脉络膜转移瘤有时是在常规眼科检眼镜检查时做出诊断的。超声波检查有助于诊断。</p>
+<p>细针穿刺获取少量样本进行显微镜活检可明确诊断。</p>
+<h6 id="h15-h420">脉络膜转移瘤的治疗</h6>
+<ul>
+<li>化疗和/或放疗</li>
+</ul>
+<p>脉络膜转移瘤的治疗取决于原发癌症，通常采取化疗、放疗或两者同时进行。</p>
+<h6 id="h15-h421">了解更多信息</h6>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资源的内容不承担责任。</p>
+<ol>
+<li>
+<ol>
+<li>国家眼科研究所：用于了解成人和儿童眼部健康（英语和西班牙语）以及提供参与外联活动的资源。只需输入适当的检索词。</li>
+</ol>
+</li>
+</ol>
+<h4 id="h15-h422">视网膜脱离</h4>
+<h5 id="h15-h423">（视网膜脱离）</h5>
+<p>小知识</p>
+<p>视网膜（眼球后部的透明感光结构）脱离是指视网膜与其下附着层之间发生分离。</p>
+<ul>
+<li>
+<p>患者可突发眼前黑影增多、闪光感、眼前幕帘遮挡或突发视力下降。</p>
+</li>
+<li>
+<p>检眼镜下详查眼底能得出诊断。</p>
+</li>
+<li>
+<p>多数患者脱离的视网膜经治疗可复位，若视网膜复位及时，患者视力可能会有所恢复。</p>
+</li>
+</ul>
+<p>Dr. Garg Talks About Floaters ...</p>
+<p>视频</p>
+<p>视网膜脱离可能从一小片区域开始，通常是视网膜破裂（撕裂或裂孔，后者较不常见）导致。若未得到及时治疗，则可能发展到全视网膜。视网膜破裂可导致视网膜脱离，更常见于目前或曾经有以下情况的患者：</p>
+<ul>
+<li>
+<p>高度近视</p>
+</li>
+<li>
+<p>白内障手术</p>
+</li>
+<li>
+<p>眼睛损伤</p>
+</li>
+<li>
+<p>晶格视网膜变性（常见疾病，以视网膜边缘或周边变薄和瘢痕形成为特征）</p>
+</li>
+<li>
+<p>视网膜脱离家族史</p>
+</li>
+</ul>
+<p>当视网膜脱离时，将与部分血液供给分离。除非视网膜重新连接，否则可能会因缺血造成永久性损伤。（另请参见视网膜疾病概述。）</p>
+<p>有时，视网膜脱离不是由破裂引起的。一些脱离是因损坏视网膜的疾病并发症（如糖尿病，可导致糖尿病性视网膜病变）所致。损伤血管中流出的液体或血液也可能会在视网膜和底部组织之间聚积，造成脱离。</p>
+<h5 id="h15-h424">视网膜脱离的症状</h5>
+<p>视网膜脱离无痛。患者通常会看到越来越多的漂浮物（飞蚊症—穿过患者视野的物体）或者持续不足一秒的许多强光闪烁（闪光幻觉）并且视物模糊。通常首先丧失周边视力，随着脱离进一步发展，视力丧失逐渐扩散。视力丧失可导致视野变灰，或者视线似乎被幕遮盖。</p>
+<p>患者眼睛后部附近的胶状组织（玻璃体）内出血（玻璃体出血）。如果黄斑（视网膜的中央区域）脱离，视力迅速恶化，一切都变得模糊。一些视网膜脱离在开始时不会引发症状。</p>
+<h5 id="h15-h425">视网膜脱离的诊断</h5>
+<ul>
+<li>
+<p>医生检查眼睛</p>
+</li>
+<li>
+<p>有时进行超声检查</p>
+</li>
+</ul>
+<p>滴眼药水散瞳后，医生使用检眼镜检查视网膜，通常可以看到脱离。如果看不见脱离，眼睛超声检查可帮助进行识别。</p>
+<h5 id="h15-h426">视网膜脱离的治疗</h5>
+<ul>
+<li>
+<p>手术修复</p>
+</li>
+<li>
+<p>对于由液体渗漏引起且没有视网膜破裂的脱离，药物治疗</p>
+</li>
+</ul>
+<p>多数视网膜脱离能通过治疗得到修复。外科医生可通过激光手术或冷冻治疗（冷冻疗法）将视网膜裂孔封闭。对于大面积视网膜脱离，外科医生可通过在眼睛周围放硅胶带（称为巩膜扣）或通过手术（称为玻璃体切除术）移除晶状体后面、视网膜前面的玻璃体，将视网膜和眼壁连在一起。通常使用气泡将视网膜固定到位。对于小面积脱离，激光手术可防止视网膜继续脱离，或可使用冷冻联合气泡（一种称为充气性视网膜固定的手术）来使视网膜重新附着。</p>
+<p>因影响视网膜的疾病（如糖尿病）导致的脱离可通过玻璃体切除进行治疗。</p>
+<p>因液体渗漏导致且不累及视网膜破裂的脱离可通过口服皮质类固醇或抑制免疫系统的药物（免疫抑制剂，如甲氨蝶呤和硫唑嘌呤）进行治疗。皮质类固醇也可以注入植入物形式进入眼内，缓慢释放稳定水平的皮质类固醇。</p>
+<h5 id="h15-h427">视网膜脱离的预后</h5>
+<p>手术通常可帮助预防进一步视力丧失。视力通常会有所恢复，但以下情况除外：</p>
+<ul>
+<li>
+<p>视网膜已脱离数天或数周。</p>
+</li>
+<li>
+<p>发生出血或瘢痕。</p>
+</li>
+<li>
+<p>黄斑区视网膜脱离或黄斑区受损。</p>
+</li>
+</ul>
+<h5 id="h15-h428">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资源的内容不承担责任。</p>
+<ol>
+<li>
+<ol>
+<li>国家眼科研究所：用于了解成人和儿童眼部健康（英语和西班牙语）以及提供参与外联活动的资源。只需输入适当的检索词。</li>
+</ol>
+</li>
+</ol>
+<h4 id="h15-h429">糖尿病视网膜病变</h4>
+<p>小知识</p>
+<p>糖尿病性视网膜病变是由于糖尿病导致的视网膜（眼球后部内表面的一层透明感光膜）损伤。</p>
+<ul>
+<li>
+<p>视网膜血管渗漏。</p>
+</li>
+<li>
+<p>新生血管形成，常导致出血、瘢痕形成或视网膜脱离。</p>
+</li>
+<li>
+<p>诊断根据散瞳后眼底检查的结果而定。</p>
+</li>
+<li>
+<p>对于已存在或可能发生糖尿病视网膜病变的患者，控制血糖、血压非常重要。</p>
+</li>
+<li>
+<p>有时，激光治疗有助于预防或延缓进一步损伤的发生。</p>
+</li>
+</ul>
+<p>糖尿病是美国及其他发达国家的主要致盲原因之一，尤其是工作年龄的成人中。无论是否使用胰岛素治疗，糖尿病患者几年后都有可能发生视网膜病变。因糖尿病和高血压都可损害视网膜，因而糖尿病合并高血压的患者发生糖尿病视网膜病变的风险明显增加。怀孕也可导致糖尿病视网膜病变的加重。</p>
+<p>血糖升高使小血管壁脆弱，容易受损，从而导致血和液体渗漏进入视网膜。受损的视网膜血管可渗出血液和液体，进入视网膜。</p>
+<p>糖尿病视网膜病变的严重性和视力损失的严重程度与以下因素有关：</p>
+<ul>
+<li>
+<p>血糖控制水平</p>
+</li>
+<li>
+<p>血压水平</p>
+</li>
+<li>
+<p>糖尿病患病时间的长短</p>
+</li>
+</ul>
+<p>通常，Ⅰ型糖尿病患者确诊后5年发生糖尿病视网膜病变。而 2
+型糖尿病患者可在数年内不能察觉病变而无法作出诊断，因而糖尿病视网膜病变可能在确诊糖尿病时就已存在。</p>
+<p>（另请参见视网膜疾病概述。）</p>
+<h5 id="h15-h430">糖尿病性视网膜病变的症状</h5>
+<p>糖尿病可导致 2 种类型的眼部改变。</p>
+<ul>
+<li>
+<p>非增殖期糖尿病性视网膜病变：首先发生</p>
+</li>
+<li>
+<p>增殖期糖尿病视网膜病变：在非增殖期糖尿病性视网膜病变后发生，且更严重</p>
+</li>
+</ul>
+<h6 id="h15-h431">非增殖期糖尿病视网膜病变</h6>
+<p>对于非增殖期糖尿病视网膜病变患者，视网膜内的小血管渗出液体或血液，可发展成小膨出。受渗漏影响的视网膜区域肿胀，导致部分视野受损。</p>
+<p>最初，对视力的影响可能微乎其微，但之后，视力逐渐受损。可能会出现盲点，但患者可能没有注意到，通常只有在进行检查时才会发现。如果黄斑（视网膜的中央区域，包含高密度的感光细胞）附近发生渗漏，中央视力可能模糊。若因血管渗漏造成黄斑性水肿，将导致严重的视力下降。但是，即使视网膜病变发展到晚期，患者可能也不会出现视力下降。</p>
+<h6 id="h15-h432">增殖期糖尿病视网膜病变</h6>
+<p>增殖期糖尿病视网膜病变患者，糖尿病损害会促进新生血管的生长，新生血管的异常生长可引起出血、瘢痕，瘢痕的扩展可导致视网膜脱离。新生血管异常生长，可引起出血、瘢痕。大面积瘢痕可导致视网膜脱离。与非增殖期糖尿病视网膜病变相比，增殖期糖尿病视网膜病变导致视力下降更严重。与非增殖期糖尿病视网膜病变相比，增殖期糖尿病视网膜病变对视力的危害更大，可因玻璃体（充满眼球后方的胶状物）大量积血或牵拉性视网膜脱离导致完全或几乎完全的视力丧失。新血管的生长也可导致疼痛型青光眼的发生（新生血管性青光眼）。在新生血管性青光眼中，虹膜内形成的异常血管会关闭虹膜和角膜之间的空间，阻塞眼睛排液，导致眼内压积存（青光眼）。黄斑性水肿可导致严重的视力下降。</p>
+<p>增殖期糖尿病视网膜病变的症状可能包括视物模糊、视野中出现漂浮物（黑点）或闪光、严重的突发无痛视力下降。</p>
+<h5 id="h15-h433">糖尿病性视网膜病变的诊断</h5>
+<ul>
+<li>
+<p>医生检查眼睛</p>
+</li>
+<li>
+<p>荧光素血管造影</p>
+</li>
+<li>
+<p>彩色照相和光学相干断层扫描</p>
+</li>
+</ul>
+<p>医生通过检眼镜对视网膜进行检查，从而诊断非增殖期糖尿病视网膜病变和增殖期糖尿病视网膜病变。医生进行荧光血管造影，以帮助确定渗漏位置，以及血液流动差的部位和形成新异常血管的部位，确定视网膜病变程度，制定治疗计划，并监测治疗结果。医生在进行荧光血管造影时对视网膜进行彩色拍摄。</p>
+<p>光学相干断层扫描（一项影像学检查）可以帮助评估黄斑性水肿的严重程度，并评估患者对治疗的反应程度。</p>
+<h5 id="h15-h434">糖尿病性视网膜病变的治疗</h5>
+<ul>
+<li>
+<p>控制血糖和血压的措施</p>
+</li>
+<li>
+<p>对于黄斑性水肿，将药物注入眼内</p>
+</li>
+<li>
+<p>激光光凝术</p>
+</li>
+<li>
+<p>有时需要进行玻璃体切除术</p>
+</li>
+</ul>
+<p>糖尿病性视网膜病变治疗旨在控制血糖和血压。</p>
+<p>黄斑积液（黄斑水肿）患者中，可向眼部注射某些药物（例如，雷珠单抗、贝伐珠单抗、阿柏西普或法瑞西单抗），这些药物称为抗血管内皮生长因子 (VEGF)
+药物。还可向患者给予注射皮质类固醇植入物，以向眼内缓慢释放稳定水平的皮质类固醇。含有皮质类固醇地塞米松的植入物对持续性黄斑性水肿的患者有用。在某些国家/地区，对于因糖尿病导致黄斑性水肿的患者，可以使用含有皮质类固醇氟轻松的植入物。用药物缓解黄斑水肿可改善视力。</p>
+<p>激光视网膜光凝术是治疗糖尿病视网膜病变的一种有效方法，激光作用在眼底视网膜上，可减慢新生血管的生长并减少渗漏。激光治疗可能需要分多次重复进行。如果受损血管大量出血，可能需要进行玻璃体切除。在该手术中，从玻璃体所在的腔室内清除出血。在治疗玻璃体出血、牵拉性视网膜脱离或黄斑性水肿的玻璃体切除术后，视力通常改善。激光治疗一般不会提高视力，但能阻止病情的进一步发展。</p>
+<h5 id="h15-h435">糖尿病性视网膜病变的预防</h5>
+<p>积极控制糖尿病和血压水平是预防糖尿病视网膜病变最有效的方法。糖尿病患者应每年进行眼部检查，需散瞳后详细检查是否有糖尿病视网膜病变的发生以及是否有必要尽早进行治疗。患有糖尿病的孕妇则应每3个月检查一次。</p>
+<h5 id="h15-h436">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资源的内容不承担责任。</p>
+<ol>
+<li>
+<ol>
+<li>国家眼科研究所：用于了解成人和儿童眼部健康（英语和西班牙语）以及提供参与外联活动的资源。只需输入适当的检索词。</li>
+</ol>
+</li>
+</ol>
+<h4 id="h15-h437">黄斑前膜</h4>
+<h5 id="h15-h438">（黄斑皱褶；玻璃纸样黄斑病变；黄斑纤维化）</h5>
+<p>黄斑前膜为视网膜上形成的一层薄膜，可引起视力下降。</p>
+<p>黄斑前膜是视网膜内表面的一层薄的纤维化膜(在眼睛背面的透明的感光结构) ，膜的收缩可使其下的视网膜发生皱褶。（另请参见视网膜疾病概述。） 黄斑前膜多发生于
+50 岁以上的老年人，75 岁以上者更为多见。</p>
+<p>导致黄斑前膜、视网膜皱褶的原因有很多，包括：</p>
+<ul>
+<li>
+<p>糖尿病视网膜病变</p>
+</li>
+<li>
+<p>葡萄膜炎</p>
+</li>
+<li>
+<p>视网膜脱落或撕裂</p>
+</li>
+<li>
+<p>眼外伤</p>
+</li>
+</ul>
+<p>但是，大多数时候，无法确定黄斑前膜的明确病因。</p>
+<h5 id="h15-h439">黄斑前膜的症状</h5>
+<p>黄斑前膜前膜的症状可包括视物模糊或变形（例如，直线可能呈波浪状）。许多患者表示，就像是透过塑料薄膜或玻璃纸看东西一样。</p>
+<h5 id="h15-h440">黄斑前膜的诊断</h5>
+<ul>
+<li>
+<p>医生检查眼睛</p>
+</li>
+<li>
+<p>可能进行彩色摄影、荧光血管造影和/或光学相干断层扫描</p>
+</li>
+</ul>
+<p>医生通过使用检眼镜检查眼睛后部确诊黄斑前膜。彩色照相术、荧光血管造影和/或光学相干断层扫描（一种影像学检查）可能有所帮助。</p>
+<h5 id="h15-h441">黄斑前膜的治疗</h5>
+<ul>
+<li>有时需要进行玻璃体切除和膜剥离术</li>
+</ul>
+<p>大多数患者不需治疗。如果视力模糊或扭曲令人困扰，可以通过膜剥离的玻璃体切除手术切除玻璃体和薄膜。此手术可在局部麻醉下进行，整个手术大概需要 30 分钟。</p>
+<h5 id="h15-h442">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资源的内容不承担责任。</p>
+<ol>
+<li>
+<ol>
+<li>国家眼科研究所：用于了解成人和儿童眼部健康（英语和西班牙语）以及提供参与外联活动的资源。只需输入适当的检索词。</li>
+</ol>
+</li>
+</ol>
+<h4 id="h15-h443">高血压视网膜病变</h4>
+<p>高血压视网膜病变是指因血压升高所致的视网膜（眼球后部内表面的一层透明感光膜）损伤。</p>
+<p>当血压升高时（一种称为高血压的疾病），视网膜可能会受到损伤。高血压可损伤视网膜的小血管，造成小血管管壁增厚，其内血流量减少。因此，视网膜的血液供应减少。由于供血不足，视网膜斑块可能会受损。</p>
+<p>随着高血压视网膜病变的进一步发展，血液可能会渗漏进入视网膜。随着高血压视网膜病变的进一步发展，血液可渗漏进入视网膜，视力逐渐下降，尤其是病变影响到黄斑区视网膜的中央区域，视力将明显下降。即使轻度的高血压，若长期不治疗，多年后也会造成视网膜血管的损伤。</p>
+<p>如果血压高到危险程度（称为高血压急症），视网膜静脉可能会扩张和扭曲，并且视神经盘（视神经与视网膜交汇处）可能会肿胀（称为视神经乳头水肿）。</p>
+<p>（另请参见视网膜疾病概述。）</p>
+<h5 id="h15-h444">高血压性视网膜病变的诊断</h5>
+<ul>
+<li>医生检查眼睛</li>
+</ul>
+<p>医生通过检眼镜检查可发现高血压患者视网膜的特征性改变。视网膜血管损伤的严重程度与身体其他器官血管受高血压损伤的严重程度存在一定的相关性，如颅内、心脏及肾脏等。当血压非常高时，医生可能观察到视神经盘肿胀（称为视神经乳头水肿），提示需要立即治疗（参见表）。</p>
+<p>您知道吗……</p>
+<ul>
+<li>眼睛是人体内唯一一个医生可以直接观察动脉和深静脉（通过使用检眼镜）的器官。通过眼底镜，医生可观察到眼底的动脉和静脉，根据血管的外观医生可推测高血压和动脉硬化对全身其他部位血管的影响。</li>
+</ul>
+<h5 id="h15-h445">高血压性视网膜病变的治疗</h5>
+<ul>
+<li>治疗高血压的措施</li>
+</ul>
+<p>高血压性视网膜病变治疗的目标是长期降低血压。但血压显著升高并威胁生命时，应立即进行治疗以挽救视力并防止其他并发症的发生，包括脑卒中、心力衰竭、肾衰竭及心脏病发作等。</p>
+<h5 id="h15-h446">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资源的内容不承担责任。</p>
+<ol>
+<li>
+<ol>
+<li>国家眼科研究所：用于了解成人和儿童眼部健康（英语和西班牙语）以及提供参与外联活动的资源。只需输入适当的检索词。</li>
+</ol>
+</li>
+</ol>
+<h4 id="h15-h447">视网膜色素病变</h4>
+<p>视网膜色素病变是一种较为少见的进行性视网膜（眼球后部内表面的一层透明感光膜）退行性疾病，最终可导致中重度的视力缺失。</p>
+<p>视网膜色素病变多具有遗传性。一种形式是显性遗传模式，父母双方只要有一方带致病基因。其他形式为隐性遗传，需要父母双方都带有致病基因。一种 X
+染色体连锁隐性遗传形式主要发生在遗传了母亲的致病基因的男性中。另有些病例同时伴有听力减退，多见于男性，称为 Usher 综合征。</p>
+<p>（另请参见视网膜疾病概述。）</p>
+<h5 id="h15-h448">视网膜色素病变的症状</h5>
+<p>视网膜色素病变的患者视杆细胞逐渐退行性变性，由于视杆细胞主司暗视力，患者在暗光下视力明显减退（夜盲）。因此，在夜间或暗光下看东西变得困难。</p>
+<p>视网膜色素病变的症状可出现于各年龄阶段，常见于儿童时期。周边视力随时间的推移逐渐下降，并发展成法定盲。患者最终可能会丧失在夜间或暗光下的视力。在疾病晚期，患者通常只有一小部分中心视力，几乎没有周边视力（视野狭窄）。有时候在晚期，黄斑（视网膜负责中央视力的区域）肿胀。这种肿胀被称为黄斑性水肿，影响中央视力。</p>
+<h5 id="h15-h449">视网膜色素病变的诊断</h5>
+<ul>
+<li>
+<p>医生检查眼睛</p>
+</li>
+<li>
+<p>可能进行视网膜电图描记术</p>
+</li>
+<li>
+<p>检查家庭成员</p>
+</li>
+</ul>
+<p>如果患者夜间视力差或有该病的家族史，医生会怀疑是视网膜色素病变。使用检眼镜检查视网膜时，医生可看到指示该诊断的特定变化。</p>
+<p>视网膜电流图等检查可评估视网膜对光的电反应，有助于确认诊断，并确定疾病的严重程度如何随时间变化。</p>
+<p>若条件允许，视网膜色素变性患者的家属也要接受检查以明确其遗传类型。若家族成员中有视网膜色素变性的患者，其他成员在打算怀孕时应进行相关的遗传咨询。</p>
+<h5 id="h15-h450">视网膜色素病变的治疗</h5>
+<ul>
+<li>
+<p>维生素 A 棕榈酸酯</p>
+</li>
+<li>
+<p>叶黄素加玉米黄质补充剂</p>
+</li>
+<li>
+<p>有时，使用称为碳酸酐酶抑制剂的药物</p>
+</li>
+<li>
+<p>有时，手术植入计算机芯片</p>
+</li>
+</ul>
+<p>传统的治疗不能阻止和逆转视网膜的损害。在部分患者中，维生素A棕榈酸酯可帮助减缓疾病发展。补充黄体素加玉米黄体素也可减缓视力丧失。视网膜肿胀（黄斑性水肿）的患者，可口服或以滴眼液形式给予称为碳酸酐酶抑制剂的药物（通常为乙酰唑胺或多佐胺）。</p>
+<p>一种被称为 voretigene neparovovec-ryzl
+的基因治疗药物可能会使携带特定突变的人恢复一些视力，前提是他们仍然有一些视网膜细胞能够存活和再生。</p>
+<p>失去全部视力或几乎失去全部视力的患者可以通过在眼内手术植入计算机芯片，恢复对光线和形状的部分感知。</p>
+<h5 id="h15-h451">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资源的内容不承担责任。</p>
+<ol>
+<li>
+<ol>
+<li>国家眼科研究所：用于了解成人和儿童眼部健康（英语和西班牙语）以及提供参与外联活动的资源。只需输入适当的检索词。</li>
+</ol>
+</li>
+</ol>
+<h3 id="h15-h452">葡萄膜炎及相关疾病</h3>
+<h4 id="h15-h453">葡萄膜炎</h4>
+<p>葡萄膜是眼内富含色素的一层结构，葡萄膜任何部分的炎症都统称为葡萄膜炎。</p>
+<ul>
+<li>
+<p>感染、外伤、全身自身免疫类疾病（导致身体攻击其自身的组织）或其他未知因素都可导致葡萄膜发炎。</p>
+</li>
+<li>
+<p>症状包括眼痛、眼红、眼前黑影飘动、视力下降等。</p>
+</li>
+<li>
+<p>治疗常用皮质类固醇（滴眼液、口服、或注射至眼中或眼周）、扩张和松弛受累眼睛瞳孔的滴眼液，有时候使用抑制免疫系统的药物。</p>
+</li>
+</ul>
+<p><strong>葡萄膜</strong> 由三个结构组成：</p>
+<ul>
+<li>
+<p>虹膜</p>
+</li>
+<li>
+<p>睫状体</p>
+</li>
+<li>
+<p>脉络膜</p>
+</li>
+</ul>
+<p><strong>虹膜</strong> 为围绕瞳孔的环形彩色结构，像照相机的快门一样，瞳孔的开大和缩小决定着进入眼内光线的多少。</p>
+<p><strong>睫状体</strong> 是一组肌肉，收缩时，可使晶状体变厚，从而看清近处的物体。肌肉舒张时，睫状体使晶状体变薄，从而看清远处的物体。这一过程称为调节。</p>
+<p><strong>脉络膜</strong>
+衬于眼球内面，前方起始于睫状肌，向后延伸至眼底后极部的视神经。脉络膜位于内层视网膜和外层巩膜之间。脉络膜含有丰富的血管，营养眼球的内层，尤其是视网膜。</p>
+<p>查看葡萄膜</p>
+<p>葡萄膜由 3 种结构组成：虹膜、睫状体和脉络膜。</p>
+<p>炎症可发生于部分或全部葡萄膜。局限于葡萄膜部分的炎症根据其位置进行命名：</p>
+<ul>
+<li>
+<p><strong>前葡萄膜炎</strong> 是葡萄膜前端的炎症，包括虹膜。</p>
+</li>
+<li>
+<p><strong>中间葡萄膜炎</strong> 是葡萄膜中部的炎症，通常也包含填充眼球的胶状物质（称为玻璃体）。</p>
+</li>
+<li>
+<p><strong>后葡萄膜炎</strong> 是葡萄膜后端的炎症，包含视网膜和脉络膜。</p>
+</li>
+<li>
+<p><strong>全葡萄膜炎</strong> 是指影响整个葡萄膜的炎症。</p>
+</li>
+</ul>
+<p>有时，按照发炎的特定部位的名称指代葡萄膜炎。例如，<strong>虹膜炎</strong> 是指虹膜的炎症，<strong>脉络膜炎</strong> 是脉络膜的炎症，<strong>脉络膜视网膜炎</strong>
+是指涉及脉络膜及上覆盖的视网膜的炎症。在很多葡萄膜炎患者中，葡萄膜炎多单眼发病，但也可双眼发病。</p>
+<h5 id="h15-h454">葡萄膜炎的病因</h5>
+<p>该炎症有很多可能的病因。一些病因局限于眼睛本身，其他病因则是影响全身的疾病。在大部分患者中，病因未确定，被称为患有特发性葡萄膜炎（或病因未知的葡萄膜炎）。</p>
+<p>许多葡萄膜炎患者同时患有影响身体其他器官的疾病。这些疾病包括炎性疾病，如白塞综合征、强直性脊柱炎、青少年特发性关节炎、肉状瘤病、反应性关节炎、炎症性肠病（克罗恩氏病和溃疡性结肠炎）、肾小管间质性肾炎-
+葡萄膜炎综合征 (TINU)，以及发生在亚裔、亚洲印第安裔、美洲印第安裔和西班牙裔中的小柳原田病。有些患者出现广泛感染，如结核病、梅毒或莱姆病。</p>
+<p>其他可能的原因包括可能仅累及眼的感染，如疱疹（由单纯疱疹病毒导致）感染、带状疱疹（由水痘-
+带状疱疹病毒导致）、弓形虫病、巨细胞病毒感染等。巨细胞病毒主要发生在免疫系统受损的人中，如感染人类免疫缺陷病毒 (HIV) 或服用抑制免疫系统药物的患者。</p>
+<p>眼睛损伤是前葡萄膜炎的常见病因。</p>
+<p>虽然罕见，但一些药物（如帕米磷酸钠、利福布汀、磺胺类抗生素和西多福韦以及免疫疗法和化疗药物）会引起葡萄膜炎。</p>
+<h5 id="h15-h455">葡萄膜炎的症状</h5>
+<p>根据炎症累及的部位及炎症的严重程度，葡萄膜炎的早期症状可轻可重。</p>
+<ul>
+<li>
+<p><strong>前葡萄膜炎</strong> 的症状通常最为明显。前葡萄膜炎的症状最为明显，表现为剧烈的眼痛、结膜充血、畏光、和视力下降。医生可以在靠近角膜边缘的眼球表面上看到突出的血管，填充眼球前部的液体（房水）中漂浮着白细胞，以及白细胞沉积在角膜内侧表面。较少情况下，前葡萄膜炎是慢性的，可能没有症状或仅引起刺激或视力下降。</p>
+</li>
+<li>
+<p><strong>中间葡萄膜炎</strong> 通常无痛。视力可能减退，患者可能会看到越来越多的不规则的漂浮黑点（飞蚊症）。</p>
+</li>
+<li>
+<p><strong>后葡萄膜炎</strong> 通常也会引起视力减退和飞蚊症。视神经可能发炎（见视神经炎）。炎症的症状包括视力下降，表现为小暗点或全盲）。</p>
+</li>
+<li>
+<p><strong>全葡萄膜炎</strong> 可引起这些症状自由组合出现。</p>
+</li>
+</ul>
+<p>有时会没有症状。</p>
+<p>葡萄膜炎可迅速损害眼睛。可引起长期性威胁视力的并发症，如黄斑水肿、视网膜损伤、青光眼和白内障等。许多患者的葡萄膜炎只发作一次。也有人在若干月至若干年中周期性复发，或有需要长期治疗的慢性炎症。</p>
+<h5 id="h15-h456">葡萄膜炎的诊断</h5>
+<ul>
+<li>医师的评估</li>
+</ul>
+<p>医生根据症状和体检结果得出诊断。检查过程中，医生使用裂隙灯。裂隙灯是一种让医生在高倍放大下检查眼睛的仪器。如果医生怀疑是也影响其他器官的疾病，可进行相应检查。</p>
+<h5 id="h15-h457">葡萄膜炎的治疗</h5>
+<ul>
+<li>
+<p>皮质类固醇</p>
+</li>
+<li>
+<p>扩张瞳孔的药物</p>
+</li>
+<li>
+<p>有时使用其他药物或治疗</p>
+</li>
+</ul>
+<p>葡萄膜炎应尽早治疗，以防止造成永久性损害。治疗几乎始终包括皮质类固醇，通过以眼药水形式给予。也可口服皮质类固醇，或注射入眼内或眼周。皮质类固醇植入物目前可用于治疗由葡萄膜炎引起的眼部活动性炎症和黄斑（视网膜的最关键部位）肿胀。然而，它们可能会加速白内障的形成并增加患青光眼的风险。</p>
+<p>还使用扩张瞳孔的药物，如后马托品或环喷托酯滴眼液，有助于缓解症状。</p>
+<p>可使用其他药物治疗特定的葡萄膜炎病因。例如，如果病因是感染，可以使用抗生素来消灭感染生物。</p>
+<p>偶尔需要其他治疗方法，例如手术、使用激光、口服或通过静脉注射（静脉内）或皮肤注射抑制免疫系统的药物（免疫抑制剂）。</p>
+<h4 id="h15-h458">眼内炎</h4>
+<p>眼内炎是一种眼内感染。这是急症。</p>
+<ul>
+<li>
+<p>眼部手术、外伤或血流感染都可能导致眼内炎。</p>
+</li>
+<li>
+<p>可出现眼部剧痛、重度眼红、视力丧失。</p>
+</li>
+<li>
+<p>取眼部液体进行培养并尽快给予抗生素治疗。</p>
+</li>
+</ul>
+<p>眼内炎不常见。微生物进入眼内的途径包括手术切口和眼球损伤等，偶见随血液进入者。血流感染可能有多种原因，如牙科手术、静脉用药、脓肿（脓包）、皮肤溃疡、感染（如感染性肺炎或脓毒症）或身体任何部位的手术。</p>
+<p>引起眼内炎的感染大多为细菌感染 (如 <em>金黄色葡萄球菌</em>)，也可能是真菌或原虫感染。病毒也可导致眼部的严重炎症，但一般不称为眼内炎。</p>
+<h5 id="h15-h459">眼内炎的症状</h5>
+<p>眼内炎的症状较重，表现为眼痛、眼白发红、极度畏光、视力下降，有时还会出现眼睑肿胀。</p>
+<h5 id="h15-h460">眼内炎的诊断</h5>
+<ul>
+<li>
+<p>医生检查眼睛</p>
+</li>
+<li>
+<p>从眼睛取样培养</p>
+</li>
+<li>
+<p>血液和尿液培养</p>
+</li>
+</ul>
+<p>眼内炎的诊断可基于症状、眼部检查和鉴定导致感染的生物体的培养结果。可从房水（眼睛前部的液体）和玻璃体（填充眼球后方的胶状物质）中取样培养，以确定引起感染的生物体，以及哪些药物最有效。患者可能也需要血液和尿液培养。</p>
+<h5 id="h15-h461">眼内炎的治疗</h5>
+<ul>
+<li>
+<p>抗生素</p>
+</li>
+<li>
+<p>有时使用皮质类固醇或手术</p>
+</li>
+</ul>
+<p><em>眼内炎是医疗急症</em> 。</p>
+<p>通常需要使用抗生素进行紧急治疗，以保护视力，保护眼睛健康。在极端情况下，即使延迟几小时也会导致不可逆的视力丧失。应根据致病菌的种类选择敏感抗生素。抗生素可眼内注射、静脉滴注或口服。</p>
+<p>医生在检查视力非常差的患者时，可给予皮质类固醇或进行手术。可在注射抗生素后经口给予皮质类固醇数天，也可注射到眼内。必要时可行手术清除眼内感染组织，控制炎症。</p>
+<h5 id="h15-h462">眼内炎的预后</h5>
+<p>即使及早进行适当的治疗，视力的预后通常较差。</p>
+<h4 id="h15-h463">交感性眼炎</h4>
+<p>交感性眼炎是只眼受伤或手术后、另一只眼发生的葡萄膜发炎（葡萄膜炎）。</p>
+<p>交感性眼炎是葡萄膜炎的一种罕见类型，导致形成细胞的小的异常聚集（肉芽肿）。一只（受伤）眼穿透伤（如当铅笔、钢笔或棍棒刺穿眼睛）或手术后，未受伤眼患此病。最终，未受伤眼的葡萄膜发炎。大多数受累患者在受伤或手术后的
+2 到 12 周内出现葡萄膜炎。罕见的情况是，在初始受伤或手术的一周或30年后患交感性眼炎。</p>
+<p>查看葡萄膜</p>
+<p>葡萄膜由 3 种结构组成：虹膜、睫状体和脉络膜。</p>
+<h5 id="h15-h464">交感性眼炎的病因</h5>
+<p>交感性眼炎的病因并不完全清楚。很多医生认为它是由于身体免疫系统功能异常导致身体攻击未受伤的葡萄膜所引起的。</p>
+<h5 id="h15-h465">交感性眼炎的症状</h5>
+<p>交感性眼炎的症状通常包括飞蚊症和视力减退。</p>
+<h5 id="h15-h466">交感性眼炎的诊断</h5>
+<ul>
+<li>医师的评估</li>
+</ul>
+<p>医生基于眼睛检查和患者最近是否有眼部受伤或手术以及双眼是否有炎症来诊断交感性眼炎。</p>
+<h5 id="h15-h467">交感性眼炎的治疗</h5>
+<ul>
+<li>
+<p>皮质类固醇和免疫抑制剂</p>
+</li>
+<li>
+<p>在一些情况下，需要摘除受伤眼</p>
+</li>
+</ul>
+<p>交感性眼炎的治疗通常需要口服皮质类固醇，外加另一类长期服用的、抑制免疫系统的药物（免疫抑制剂）。</p>
+<p>有时医生在视力丧失两周内摘除一只严重受损的眼，以将另一只眼患交感性眼炎的风险降至最低。但是，只有当受伤眼视力完全丧失、无恢复视力的可能时，才进行摘除手术。</p></div>
+<div class="pager"><a href="section_14.html"><span class="dir">上一节</span>皮肤病</a><a href="section_16.html" style="text-align:right"><span class="dir">下一节</span>老年人健康</a></div>
+</div>
+<button class="totop" id="totop" onclick="scrollTo(0,0)" title="回到顶部">↑</button>
+<script>
+(function(){
+  // 跨页锚点：直接定位，不要从顶部缓慢滑下来
+  if(location.hash){
+    var hit=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(hit){
+      var sb=document.documentElement.style.scrollBehavior;
+      document.documentElement.style.scrollBehavior='auto';
+      hit.scrollIntoView();
+      setTimeout(function(){document.documentElement.style.scrollBehavior=sb||'';},0);
+    }
+  }
+  var bar=document.getElementById('bar'),totop=document.getElementById('totop');
+  function onScroll(){
+    var h=document.documentElement;
+    var top=h.scrollTop||document.body.scrollTop;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(top/max*100):0)+'%';
+    totop.classList.toggle('show',top>600);
+    spy();
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // 字号
+  function setFs(d){
+    var cur=parseFloat(getComputedStyle(document.body).fontSize);
+    var n=Math.min(22,Math.max(14,cur+d*0.5));
+    document.body.style.fontSize=n+'px';
+    localStorage.setItem('docfs',n);
+  }
+  window.setFs=setFs;
+  var saved=localStorage.getItem('docfs');
+  if(saved) document.body.style.fontSize=saved+'px';
+
+  // 页码
+  var pgOn=localStorage.getItem('showpg')==='1';
+  function applyPg(){
+    document.body.classList.toggle('hide-pg',!pgOn);
+    document.getElementById('pgBtn').classList.toggle('on',pgOn);
+  }
+  window.togglePg=function(){pgOn=!pgOn;localStorage.setItem('showpg',pgOn?'1':'0');applyPg();};
+  applyPg();
+
+  // 目录筛选
+  var f=document.getElementById('olFilter');
+  f.addEventListener('input',function(){
+    var v=f.value.trim();
+    document.querySelectorAll('#outline details').forEach(function(d){
+      d.classList.toggle('hidden', v && d.textContent.indexOf(v)<0);
+      if(v) d.open=true;
+    });
+    document.querySelectorAll('#outline .leaf').forEach(function(a){
+      a.classList.toggle('hidden', v && a.textContent.indexOf(v)<0);
+    });
+  });
+
+  // 滚动高亮
+  var links={},ids=[];
+  document.querySelectorAll('#outline a[href^="#"]').forEach(function(a){
+    var id=a.getAttribute('href').slice(1); links[id]=a; ids.push(id);
+  });
+  var current=null;
+  function spy(){
+    var best=null;
+    for(var i=0;i<ids.length;i++){
+      var el=document.getElementById(ids[i]);
+      if(!el) continue;
+      if(el.getBoundingClientRect().top<120) best=ids[i]; else break;
+    }
+    if(best===current) return; current=best;
+    document.querySelectorAll('#outline a.active').forEach(function(a){a.classList.remove('active');});
+    if(best&&links[best]){
+      links[best].classList.add('active');
+      var d=links[best].closest('details'); if(d&&!d.open) d.open=true;
+    }
+  }
+
+  // 移动端点目录后关闭
+  document.querySelectorAll('#outline a').forEach(function(a){
+    a.addEventListener('click',function(){document.body.classList.remove('nav-open');});
+  });
+})();
+</script>
+</body></html>

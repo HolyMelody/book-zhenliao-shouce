@@ -1,0 +1,5270 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>默沙东诊疗手册 · 专业版 · 营养</title><style>
+:root{
+  --bg:#f5f6f8; --paper:#ffffff; --ink:#1b1f24; --ink2:#454c54; --muted:#8b929b;
+  --line:#e9ebef; --accent:#0b6b62; --accent-soft:#e9f4f1; --warn:#b42318; --warn-soft:#fff5f4;
+  --shadow:0 1px 2px rgba(16,24,40,.04), 0 10px 30px rgba(16,24,40,.05);
+  --fs:17px; --lh:1.9; --sw:304px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:var(--fs);line-height:var(--lh);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* 顶栏 */
+.topbar{position:fixed;inset:0 0 auto 0;height:56px;z-index:60;display:flex;align-items:center;gap:12px;
+  padding:0 18px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tb-back{font-size:13.5px;color:var(--ink2);white-space:nowrap;padding:6px 10px;border-radius:8px}
+.tb-back:hover{background:#f0f2f5;text-decoration:none}
+.tb-title{font-size:14.5px;font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+.tb-tools{display:flex;align-items:center;gap:4px}
+.tb-btn{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;height:30px;min-width:30px;
+  padding:0 8px;font-size:13px;cursor:pointer;line-height:1}
+.tb-btn:hover{background:#f4f6f8;border-color:#dfe3e8}
+.tb-btn.on{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:transparent}
+.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .1s linear}
+
+/* 侧栏 */
+.sidebar{position:fixed;top:56px;left:0;bottom:0;width:var(--sw);padding:16px 12px 48px;overflow-y:auto;
+  border-right:1px solid var(--line);background:var(--bg);z-index:40}
+.sidebar::-webkit-scrollbar{width:8px}
+.sidebar::-webkit-scrollbar-thumb{background:#d8dce1;border-radius:8px}
+.ol-head{font-size:12px;letter-spacing:.12em;color:var(--muted);margin:4px 0 8px 10px}
+.ol-filter{width:100%;padding:8px 11px;border:1px solid var(--line);border-radius:9px;margin-bottom:12px;
+  font-size:13px;background:#fff;color:var(--ink);outline:none}
+.ol-filter:focus{border-color:#bfe0d8;box-shadow:0 0 0 3px var(--accent-soft)}
+.outline{font-size:13.5px;line-height:1.55}
+.outline details{margin:0}
+.outline summary{list-style:none;cursor:pointer;padding:7px 10px;border-radius:8px;font-weight:600;color:#2b3238;
+  display:flex;gap:7px;align-items:flex-start}
+.outline summary::-webkit-details-marker{display:none}
+.outline summary:before{content:"▸";font-size:10px;color:#aab1b9;line-height:1.9;flex:none;display:inline-block;transition:transform .15s}
+.outline details[open]>summary:before{transform:rotate(90deg)}
+.outline summary:hover{background:#eceff2}
+.outline .leaf{display:block;padding:7px 10px;border-radius:8px;color:var(--ink2);font-weight:600}
+.outline .leaf:hover{background:#eceff2;text-decoration:none}
+.outline .sub{padding:2px 0 8px 0}
+.outline .sub a{display:block;padding:5px 10px 5px 22px;border-radius:8px;color:#3d444c;font-size:13px;
+  line-height:1.5;font-weight:600}
+.outline .sub a.lv4{padding-left:34px;font-size:12.5px;color:#6f777f;font-weight:400}
+.outline .sub a.lv4:hover{color:#2b3238}
+.outline .sub a.lv5,.outline .sub a.lv6{display:none}
+.outline .sub a:hover{background:#eceff2;text-decoration:none}
+.outline a.active{background:var(--accent-soft)!important;color:var(--accent)!important;font-weight:600}
+.outline .hidden{display:none}
+
+/* 正文 */
+.main{margin-left:var(--sw);padding:78px 32px 120px}
+.doc{width:100%;max-width:860px;margin:0 auto;word-wrap:break-word;overflow-wrap:break-word;background:var(--paper);border-radius:16px;padding:56px 64px 88px;box-shadow:var(--shadow)}
+.doc>:first-child{margin-top:0}
+.doc h1{font-size:31px;line-height:1.32;font-weight:700;letter-spacing:-.01em;margin:0 0 10px}
+.doc h2{font-size:23px;line-height:1.45;font-weight:700;margin:2.4em 0 .7em;padding-bottom:.45em;border-bottom:1px solid var(--line)}
+.doc h3{font-size:19.5px;line-height:1.5;font-weight:700;margin:2.1em 0 .5em;scroll-margin-top:72px}
+.doc h4{font-size:17.5px;line-height:1.55;font-weight:600;margin:1.8em 0 .4em;color:#20272e;scroll-margin-top:72px}
+.doc h5{font-size:16px;line-height:1.6;font-weight:600;margin:1.6em 0 .3em;color:#586470}
+.doc p.cap{font-size:15px;line-height:1.85;color:#59636d;margin:1.2em 0 .2em;font-weight:600}
+.doc p.cap+ p{margin-top:.2em}
+.doc h6{font-size:14px;line-height:1.6;font-weight:600;margin:1.4em 0 .2em;color:#7d8791}
+.doc h2:first-of-type{margin-top:1.4em}
+.doc [id]{scroll-margin-top:74px}
+.doc p:has(> a[id]:only-child){margin:0}
+.doc p{margin:0 0 1.05em}
+.doc ul,.doc ol{margin:0 0 1.15em;padding-left:1.45em}
+.doc li{margin:.28em 0}
+.doc li>p{margin:0 0 .3em}
+.doc strong{font-weight:600;color:#101418}
+.doc em{font-style:normal;color:#2a3138;background:#fbf7ea;padding:0 .1em;border-radius:2px}
+.doc blockquote{margin:1.4em 0;padding:14px 18px;background:#f7faf9;border-left:3px solid #9dd0c5;
+  border-radius:0 10px 10px 0;color:var(--ink2);font-size:15.5px;line-height:1.8}
+.doc blockquote p:last-child{margin-bottom:0}
+.doc h1+blockquote{margin:14px 0 30px;padding:14px 18px;background:#fafbfc;border:1px solid var(--line);
+  border-left:3px solid #e2e6ea;border-radius:10px;font-size:13px;line-height:2.05;color:var(--muted)}
+.doc code{background:#f1f3f5;padding:.12em .38em;border-radius:4px;font-size:.9em;font-family:ui-monospace,Consolas,monospace}
+.doc hr{border:none;border-top:1px solid var(--line);margin:2.2em 0}
+.doc img{max-width:100%;height:auto;border-radius:10px}
+.table-wrap{overflow-x:auto;margin:1.4em 0;border:1px solid var(--line);border-radius:10px;-webkit-overflow-scrolling:touch}
+.doc table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.7}
+.doc th,.doc td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.doc th{background:#f7f9fa;font-weight:600;white-space:nowrap}
+.doc tr:last-child td{border-bottom:none}
+
+/* 页码标记 */
+.pgmark{display:flex;align-items:center;gap:14px;margin:26px 0 18px;color:#c2c8cf;
+  font-size:11px;letter-spacing:.14em;user-select:none;font-variant-numeric:tabular-nums}
+.pgmark:before,.pgmark:after{content:"";flex:1;height:1px;background:var(--line)}
+body.hide-pg .pgmark{display:none}
+
+/* 前置页折叠 */
+.front{background:#fafbfc;border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin:18px 0 26px}
+.front summary{cursor:pointer;font-size:13.5px;color:var(--muted);list-style:none}
+.front summary::-webkit-details-marker{display:none}
+.front summary:before{content:"▸ "}
+.front[open] summary:before{content:"▾ "}
+.front .inner{margin-top:14px;font-size:14px;color:var(--muted);line-height:1.8}
+.front .inner h1,.front .inner h2,.front .inner h3{font-size:15px;margin:.8em 0 .3em;border:none;padding:0}
+.front .inner .pgmark{margin:12px 0 10px}
+
+/* 翻页 */
+.pager{max-width:860px;margin:22px auto 0;display:flex;gap:12px;justify-content:space-between}
+.pager a{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 18px;
+  font-size:14px;box-shadow:var(--shadow)}
+.pager a:hover{border-color:#bfe0d8;text-decoration:none}
+.pager .dir{display:block;font-size:12px;color:var(--muted);margin-bottom:2px}
+
+.totop{position:fixed;right:26px;bottom:26px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--ink2);font-size:17px;cursor:pointer;box-shadow:var(--shadow);z-index:50;display:none}
+.totop.show{display:block}
+
+/* 导航首页 */
+.nav{max-width:1080px;margin:0 auto;padding:52px 24px 96px}
+.hero{padding:8px 4px 26px}
+.hero .kicker{font-size:12.5px;letter-spacing:.16em;color:var(--accent);margin-bottom:10px}
+.hero h1{margin:0 0 10px;font-size:34px;line-height:1.3;letter-spacing:-.015em}
+.hero p{margin:0;color:var(--ink2);font-size:15.5px;max-width:640px}
+.searchbox{margin-top:22px;display:flex;gap:10px;max-width:720px}
+.searchbox input{flex:1;padding:15px 18px;border:1px solid var(--line);border-radius:12px;font-size:16px;
+  background:#fff;box-shadow:var(--shadow);outline:none;color:var(--ink)}
+.searchbox input:focus{border-color:#bfe0d8;box-shadow:0 0 0 4px var(--accent-soft)}
+.searchbox button{padding:15px 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer}
+.results{margin-top:14px;max-width:720px}
+.result{display:block;background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 15px;margin:7px 0;font-size:14.5px}
+.result:hover{border-color:#bfe0d8;text-decoration:none}
+.result .meta{color:var(--muted);font-size:12.5px;margin-left:8px}
+
+.danger{background:var(--warn-soft);border:1px solid #f6d5d2;border-radius:14px;padding:18px 22px;margin:8px 0 4px}
+.danger h3{color:var(--warn);margin:0 0 8px;font-size:15.5px}
+.danger ul{margin:0;padding-left:20px;font-size:14.5px;color:#5d3430;line-height:1.85}
+
+.sec{margin-top:44px}
+.sec h2{font-size:19px;margin:0 0 4px;font-weight:700}
+.sec .hint{font-size:13.5px;color:var(--muted);margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;color:var(--ink2);border:1px solid var(--line);border-radius:20px;padding:7px 15px;
+  font-size:13.5px;cursor:pointer}
+.chip:hover{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+.tile h3{margin:0 0 4px;font-size:15.5px;display:flex;align-items:center;gap:8px;font-weight:600}
+.tile h3 .ico{font-size:15px;opacity:.9}
+.tile p{margin:0;font-size:13px;color:var(--muted);line-height:1.65}
+.tile-link{display:block;position:relative;transition:border-color .15s,transform .15s}
+.tile-link:after{content:"→";position:absolute;right:16px;top:14px;color:#c8d0d4;font-size:15px}
+.tile-link:hover:after{color:var(--accent)}
+.tile-link:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px)}
+.tile-link h3{margin-bottom:6px}
+.crow{display:flex;gap:14px;padding:9px 2px;border-bottom:1px solid var(--line);font-size:14px;align-items:baseline}
+.crow:last-child{border-bottom:none}
+.cname{width:112px;flex:none;color:var(--ink);font-weight:600;font-size:13.5px}
+.clinks{display:flex;flex-wrap:wrap;gap:5px 7px}
+.clinks a{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;line-height:1.7;
+  background:#eff2f4;color:#5c656d;transition:background .12s,color .12s}
+.clinks a.l{background:#f6f1ea;color:#7b6a54}
+.clinks a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.catlist{background:#fff;border:1px solid var(--line);border-radius:13px;padding:6px 20px;box-shadow:var(--shadow)}
+.tile .links{display:flex;flex-wrap:wrap;gap:6px 12px}
+.tile .links a{font-size:13px;color:var(--ink2)}
+.tile .links a:hover{color:var(--accent)}
+
+/* 首页核心关注九宫格 */
+.coregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.core{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 16px 14px;
+  position:relative;transition:border-color .15s,transform .15s,box-shadow .15s}
+.core:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px);
+  box-shadow:0 6px 18px rgba(16,24,40,.06)}
+.core .n{display:block;font-size:11px;letter-spacing:.12em;color:#b0b7bf;margin-bottom:7px;
+  font-variant-numeric:tabular-nums}
+.core b{display:block;font-size:15.5px;font-weight:600;color:var(--ink)}
+.core em{display:block;font-style:normal;font-size:13px;color:var(--muted);line-height:1.6;margin-top:4px}
+.core:after{content:"→";position:absolute;right:14px;top:14px;color:#d2d8dd;font-size:13px}
+.core:hover:after{color:var(--accent)}
+.tailnote{margin:14px 0 0;font-size:13px;color:var(--muted);line-height:1.7}
+.tailnote a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+@media (max-width:760px){
+  .coregrid{grid-template-columns:repeat(2,1fr)}
+  .core{padding:13px 14px}
+}
+@media (max-width:470px){
+  .coregrid{grid-template-columns:1fr}
+}
+.bookrow{display:flex;align-items:flex-start;gap:16px;background:#fff;border:1px solid var(--line);
+  border-radius:13px;padding:18px 20px;margin-bottom:10px;box-shadow:var(--shadow)}
+.bookrow .num{font-size:12px;color:var(--muted);letter-spacing:.1em;padding-top:3px;width:26px;flex:none}
+.bookrow h3{margin:0 0 4px;font-size:16px}
+.bookrow p{margin:0 0 8px;font-size:13.5px;color:var(--muted);line-height:1.65}
+.bookrow .tag{color:#9aa2ab!important;font-size:12.5px!important;margin-top:6px!important}
+.bookrow .open{font-size:13.5px;white-space:nowrap;padding-top:2px}
+.steps{counter-reset:s}
+.steps li{margin:.5em 0;font-size:14.5px;color:var(--ink2)}
+.foot{margin-top:52px;font-size:12.5px;color:var(--muted);line-height:1.9;border-top:1px solid var(--line);padding-top:20px}
+.notice{font-size:13px;color:var(--muted);margin-top:8px}
+
+.menu-btn{display:none}
+@media (max-width:1000px){
+  :root{--sw:0px}
+  .sidebar{transform:translateX(-100%);transition:transform .22s ease;width:290px;background:#fff}
+  body.nav-open .sidebar{transform:none;box-shadow:0 10px 40px rgba(0,0,0,.14)}
+  .main{margin-left:0;padding:74px 14px 100px}
+  .doc{padding:30px 22px 56px;border-radius:12px}
+  .doc h1{font-size:25px}.doc h2{font-size:20px}.doc h3{font-size:18px}.doc h4{font-size:16.5px}
+  .tb-title{display:none}
+  .menu-btn{display:inline-block}
+  .nav{padding:34px 16px 80px}
+  .hero h1{font-size:26px}
+  .searchbox{flex-direction:column}
+  .bookrow{flex-direction:column;gap:10px}
+}
+@media print{
+  .topbar,.sidebar,.pager,.totop,.front{display:none}
+  .main{margin:0;padding:0}
+  .doc{box-shadow:none;padding:0;max-width:none}
+  .pgmark{color:#999}
+}
+</style></head><body class="hide-pg">
+<div class="topbar">
+  <button class="tb-btn menu-btn" onclick="document.body.classList.toggle('nav-open')" title="目录">☰</button>
+  <a class="tb-back" href="../index.html">← 首页</a>
+  <div class="tb-title">默沙东诊疗手册 · 专业版 · 营养</div>
+  <div class="tb-tools">
+    <button class="tb-btn" onclick="setFs(-1)" title="缩小字号">A－</button>
+    <button class="tb-btn" onclick="setFs(1)" title="放大字号">A＋</button>
+    <button class="tb-btn" id="pgBtn" onclick="togglePg()" title="显示/隐藏原书页码">页码</button>
+  </div>
+  <div class="progress"><i id="bar"></i></div>
+</div>
+<aside class="sidebar" id="sidebar">
+  <div class="ol-head">本页目录</div>
+  <input id="olFilter" class="ol-filter" placeholder="筛选标题…">
+  <nav class="outline" id="outline"><details open><summary>营养</summary><div class="sub"><a class="lv4" href="#s23-h3">营养概述</a><a class="lv4" href="#s23-h21">营养需求</a><a class="lv4" href="#s23-h24">临床营养</a><a class="lv4" href="#s23-h27">营养素与药物的相互关系</a><a class="lv4" href="#s23-h31">食物添加剂和污染物</a><a class="lv3" href="#s23-h34">元素缺乏症和中毒</a><a class="lv4" href="#s23-h35">元素（矿物质）的概述</a><a class="lv4" href="#s23-h40">铬缺乏</a><a class="lv4" href="#s23-h42">铬的毒性</a><a class="lv4" href="#s23-h44">铜缺乏</a><a class="lv4" href="#s23-h51">铜毒性</a><a class="lv4" href="#s23-h53">威尔逊病</a><a class="lv4" href="#s23-h70">氟缺乏症</a><a class="lv4" href="#s23-h71">氟的毒性</a><a class="lv4" href="#s23-h73">碘缺乏症</a><a class="lv4" href="#s23-h78">碘中毒</a><a class="lv4" href="#s23-h79">铁缺乏</a><a class="lv4" href="#s23-h81">铁中毒</a><a class="lv4" href="#s23-h82">锰缺乏症</a><a class="lv4" href="#s23-h84">锰的毒性</a><a class="lv4" href="#s23-h85">钼缺乏症</a><a class="lv4" href="#s23-h87">钼毒性</a><a class="lv4" href="#s23-h89">硒缺乏</a><a class="lv4" href="#s23-h91">硒中毒</a><a class="lv4" href="#s23-h92">锌缺乏</a><a class="lv4" href="#s23-h95">锌中毒</a><a class="lv3" href="#s23-h96">营养支持疗法</a><a class="lv4" href="#s23-h97">营养支持疗法概述</a><a class="lv4" href="#s23-h107">肠道内营养</a><a class="lv4" href="#s23-h130">为濒死或患有严重痴呆症的病人提供营养支持</a><a class="lv3" href="#s23-h131">营养不良</a><a class="lv4" href="#s23-h132">营养不良概述</a><a class="lv4" href="#s23-h173">必需脂肪酸缺乏</a><a class="lv4" href="#s23-h175">维生素概述</a><a class="lv4" href="#s23-h180">生物素和泛酸</a><a class="lv4" href="#s23-h181">叶酸缺乏症</a><a class="lv4" href="#s23-h191">烟酸缺乏症</a><a class="lv4" href="#s23-h198">烟酸中毒</a><a class="lv4" href="#s23-h201">核黄素缺乏症</a><a class="lv4" href="#s23-h208">硫胺缺乏症</a><a class="lv4" href="#s23-h217">维生素A缺乏症</a><a class="lv4" href="#s23-h229">维生素A中毒</a><a class="lv4" href="#s23-h238">维生素 B6缺乏症及依赖症</a><a class="lv4" href="#s23-h246">维生素 B6中毒</a><a class="lv4" href="#s23-h250">维生素B12缺乏症</a><a class="lv4" href="#s23-h258">维生素C缺乏症</a><a class="lv4" href="#s23-h267">维生素C中毒</a><a class="lv4" href="#s23-h270">维生素D缺乏症和依赖</a><a class="lv4" href="#s23-h289">维生素D中毒</a><a class="lv4" href="#s23-h296">维生素E缺乏症</a><a class="lv4" href="#s23-h304">维生素E中毒</a><a class="lv4" href="#s23-h306">维生素K缺乏症</a><a class="lv4" href="#s23-h316">维生素K中毒</a></div></details></nav>
+</aside>
+<div class="main">
+
+<div class="doc" id="doc"><h2 id="s23-h1">营养</h2>
+<h3 id="s23-h2">营养学：概论</h3>
+<h4 id="s23-h3">营养概述</h4>
+<p>营养学是一门研究食物及其各种成分对健康影响的科学。营养素是指食物中可被机体用于生长、维持和能量代谢的化学物质。</p>
+<p>不能由人体合成或合成不足，必须从食物中摄取的营养素，称为必需营养素。它们包括</p>
+<ul>
+<li>
+<p>维生素</p>
+</li>
+<li>
+<p>矿物质</p>
+</li>
+<li>
+<p>某些氨基酸</p>
+</li>
+<li>
+<p>某些脂肪酸</p>
+</li>
+</ul>
+<p>虽然也可通过膳食获取，但能够由其他化合物在体内合成的营养素则称为非必需营养素。但在患病、应激等特定情况下，正常状态下的非必需营养素的合成过程可能受阻，进而转变为必需营养素。这类
+<strong>条件性必需营养素</strong> 必须通过膳食补充。</p>
+<p>宏量营养素 （碳水化合物、蛋白质和脂肪）是机体需要量相对较大的营养物质； 微量营养素 （维生素及部分微量矿物质）的人体需求量则极少。</p>
+<p>营养素的缺乏可以导致营养不良，进而导致营养不良综合征（如 恶性营养不良、 糙皮病）。宏量营养素摄入过多可以造成肥胖病
+及相关疾病；微量营养素摄入过多则可能导致中毒。此外，不同类型营养素的平衡状态也会影响疾病的发生发展，如不饱和脂肪与饱和脂肪的摄入比例。</p>
+<h5 id="s23-h4">宏量营养素</h5>
+<p>宏量营养素是食物中营养成分的主要部分，包括供能营养素和许多必需营养素。碳水化合物、蛋白质（包括各种必需氨基酸）、脂肪（包括各种必需脂肪酸）、常量元素和水属于宏量营养素。碳水化合物、脂肪和蛋白质可作为能量来源相互替代；脂肪的产能为
+9 千卡 / 克（37.8 千焦 / 克），蛋白质与碳水化合物的产能均为 4 千卡 / 克（16.8 千焦 /
+克）。每天对热量、碳水化合物、脂肪和蛋白质的需要量因患者的年龄和体重而异(1)。</p>
+<h5 id="s23-h5">碳水化合物</h5>
+<p>食物中的碳水化合物被分解为葡萄糖及其他的单糖。碳水化合物能够提高血糖水平，并提供热量。</p>
+<p><strong>简单碳水化合物</strong> 由小分子的单糖或双糖构成，能够迅速地提高血糖水平。</p>
+<p><strong>复合碳水化合物</strong> 由三个及以上的单糖结合而成，然后在消化过程中分解成单糖。复合碳水化合物升高血糖的速度较慢但持续时间更长。</p>
+<p>葡萄糖和蔗糖是简单的碳水化合物；淀粉、纤维和糖原是复合碳水化合物。</p>
+<p><strong>升糖指数</strong>
+是一种对食物进行分类的方法，其依据是摄入碳水化合物使血浆葡萄糖水平相对于某一标准的增加速度。数值范围从1（最慢的升高速度）到100（最快的升高速度，相当于纯葡萄糖）。然而，实际升糖速率还受到碳水化合物同时摄入的食物种类的影响。食物的升糖指数有多种来源(2)。</p>
+<p>具有较高升糖指数的碳水化合物能够迅速将血浆葡萄糖提高到很高水平。据推测，由此导致胰岛素分泌增加，引起血糖降低和饥饿感，从而导致过量卡路里摄入和体重增加
+(3) 。低升糖指数碳水化合物可使血浆葡萄糖水平缓慢升高，进而降低餐后胰岛素
+水平、减轻饥饿感，这或许能减少过量热量的摄入。预计这些效果将导致更有利的血脂状况，并降低肥胖症、糖尿病和糖尿病并发症（如果存在）的风险。</p>
+<h6 id="s23-h6">膳食纤维</h6>
+<p>膳食纤维是一种复杂的碳水化合物，以各种形式存在（如纤维素、半纤维素、果胶、树胶）。膳食纤维可以是可溶的或不溶的。不溶性纤维增加胃肠蠕动，预防
+便秘，增加粪便体积，并有助于控制 憩室病。不溶性纤维被认为可以加速消除大肠中细菌产生的致癌物质。流行病学证据表明结肠癌与膳食纤维摄入不足存在关联
+(4)，并且膳食纤维对肠易激综合征及便秘患者具有改善作用
+(5)。可溶性纤维（存在于水果、蔬菜、燕麦、大麦和豆类中）可以减少餐后血糖和胰岛素的升高，并且降低胆固醇水平 (6) 。</p>
+<p>在美国，典型的膳食由于大量摄入精制小麦粉以及较少摄入水果和蔬菜，因此膳食纤维的摄入量是比较低的（大约每天 15
+克）（7）。每日纤维素摄入的一般建议约为女性25克/天，男性38克/天。建议每天至少摄入30克纤维，这很容易通过食用蔬菜、水果和高纤维谷物获得(8)。但需注意，过量摄入膳食纤维可能会降低部分矿物质的吸收率。</p>
+<h5 id="s23-h7">蛋白质</h5>
+<p>蛋白质是一种含有碳、氢、氧和氮的复杂有机分子。蛋白质是组织维持、更换、功能和生长所必需的。特定的蛋白质充当酶，构成某些激素，并在维持体液平衡方面发挥重要作用。当人体无法通过膳食摄入或组织储存（尤其是脂肪储存）获取充足热量时，蛋白质可能会被分解供能。膳食蛋白质会被分解为肽段与氨基酸。</p>
+<p>当食物中的蛋白质被用于合成机体组织时，体内蛋白质成分呈净增长状态（正氮平衡）。
+当体内蛋白质处于分解代谢状态时（饥饿、感染、烧伤），蛋白质的消耗大于吸收（因为机体组织被分解），从而导致蛋白质净丢失（负氮平衡）。氮平衡的最佳测定方式是：用摄入的氮量减去尿液与粪便中排出的氮量。</p>
+<p>蛋白质由20种氨基酸组成。11种非必需氨基酸(丙氨酸、精氨酸、天冬酰胺、天冬氨酸、半胱氨酸、谷氨酸、谷酰胺、甘氨酸、脯氨酸、丝氨酸、酪氨酸)可由体内合成。9种必需氨基酸(EAAs)——组氨酸、异亮氨酸、亮氨酸、赖氨酸、蛋氨酸、苯丙氨酸、苏氨酸、色氨酸和缬氨酸——无法由体内合成，必须从饮食中获得。所有人群都需要这8种必需氨基酸；婴儿由于合成途径尚不成熟，还需要组氨酸。</p>
+<p>经体重校正的膳食蛋白质需求量与生长速率相关，而生长速率会从婴儿期持续下降至成年期。每日膳食蛋白质的需求量从婴儿（0至6个月大）约1.5克/公斤，降至儿童（1至3岁）的1.0克/公斤，再到成年人的0.8克/公斤（1）。此外，某些患者对蛋白质的需求更高。例如，在怀孕和哺乳期间，以及在快速生长和疾病康复期间，蛋白质需求急剧增加。还有一些建议表明老年人需要增加蛋白质摄入以维持和恢复瘦体重(9、10)。试图增加肌肉质量的成年人需要额外的蛋白质（例如，1.4至2.0克/公斤/天），超出平均每日必需氨基酸的需求（11）。</p>
+<p>蛋白质的氨基酸组成差异很大。根据定义，蛋白质的生物价（biological value，
+BV）反映了蛋白质氨基酸组成与动物组织的相似度，因此BV可用于评估膳食蛋白质为人体提供必需氨基酸（EAAs）的百分比：</p>
+<ul>
+<li>
+<p>蛋类的蛋白质氨基酸组成是最适宜的，BV值为100。</p>
+</li>
+<li>
+<p>牛奶和肉中的动物蛋白质也具有很高的BV值（约为90）。</p>
+</li>
+<li>
+<p>谷物与蔬菜中的蛋白质生物价（BV）较低（约 40）</p>
+</li>
+<li>
+<p>一些衍生蛋白（例如明胶）的BV值为0。</p>
+</li>
+</ul>
+<p>食物中各种蛋白质相互补充缺失氨基酸的程度（互补性）决定了饮食的整体生物价值（BV）。蛋白质的推荐膳食供给量（RDA）假定：普通混合膳食的生物价为 70。</p>
+<h5 id="s23-h8">脂肪</h5>
+<p>脂肪在体内被分解为脂肪酸和甘油。脂肪是提供组织生长和激素产生的必需营养物质。饱和脂肪酸常见于动物脂肪中，在室温下通常为固体。除了棕榈油和椰子油之外，从植物中提取的脂肪在室温下往往呈液态；这些脂肪含有高水平的单不饱和脂肪酸或多不饱和脂肪酸（PUFA）。</p>
+<p>在食品加工的过程中，部分不饱和脂肪酸氢化后可以成为反式脂肪酸，反式脂肪酸在室温下是固体或半固体。直到最近，在美国，反式脂肪酸的主要膳食来源是部分氢化植物油，用于生产某些食品（例如，饼干、薄脆饼干、薯片）以延长保质期。然而，在2015年，美国食品药品监督管理局（FDA）将部分氢化油从其“普遍认为安全”类别中移除（12），原因是担心反式脂肪酸会升高低密度脂蛋白胆固醇，降低高密度脂蛋白胆固醇，并增加患冠状动脉疾病的风险（13,
+14）。自2018年6月以来，美国禁止使用人造反式脂肪。</p>
+<p>必需脂肪酸（EFAs）是</p>
+<ul>
+<li>
+<p>亚油酸，一种omega-6 (n-6) 脂肪酸</p>
+</li>
+<li>
+<p>亚麻酸，一种omega-3 (n-3) 脂肪酸</p>
+</li>
+</ul>
+<p>其他的omega-6脂肪酸（如花生四烯酸）和omega-3脂肪酸（如二十碳五烯酸和二十二碳六烯酸）也是人体代谢所必需，但是可以在体内由EFAs合成。</p>
+<p>EFAs是合成各种二十烷花生烯酸类（具有生物活性的脂类）所必需的，包括前列腺素、血栓烷素、前列环素和白三烯。摄取omega-3脂肪酸可降低罹患冠状动脉疾病的风险
+(15) 。</p>
+<p>EFAs的需要量随年龄而不同，α-亚麻酸的适当摄入量男性为1.6克/天，女性为1.1克/天（16）。亚油酸的适宜摄入量为19至50岁男性每天17克，女性每天12克。（适宜摄入量的定义是：健康人群日常摄入的营养素平均水平。）植物油能够提供亚油酸和亚麻酸。由红花、向日葵、玉米、大豆、月见草、南瓜及小麦胚芽制成的油类，可提供大量亚油酸。深海鱼油，以及由亚麻籽、南瓜、大豆和芥花籽制成的油类，可提供大量亚麻酸。深海鱼油富含大量其他类型的omega-3脂肪酸。EFAs的推荐摄入量可以通过每天2至3汤匙植物脂肪，或者每周两次食用约3至3.5盎司煮熟的高脂肪鱼类（如鲑鱼）来满足。</p>
+<h5 id="s23-h9">常量元素</h5>
+<p>钠、氯、钾、钙、磷、镁每天的需要量相对较高（见表 、、）。</p>
+<p>表格</p>
+<p>常量矿物质</p>
+<p>表格</p>
+<h3 id="s23-h10"></h3>
+<p>常量矿物质</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>常量矿物质营养素</th>
+<th>主要来源</th>
+<th>功能</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>钙</td>
+<td>牛奶和乳制品、肉类、鱼类、蛋类、谷类、豆类、水果、蔬菜</td>
+<td>骨骼和牙齿的形成，参与凝血过程，神经传导、肌肉收缩、心肌传导</td>
+</tr>
+<tr>
+<td>氯</td>
+<td>多种食物（以动物制品为主，也包括部分蔬菜）；与钠的来源类似</td>
+<td>维持血液及细胞内的酸碱平衡、渗透压，以及肾脏功能</td>
+</tr>
+<tr>
+<td>钾</td>
+<td>多种食物，包括全脂 / 脱脂牛奶、香蕉、西梅、葡萄干及肉类</td>
+<td>肌肉收缩、神经传导、细胞内的酸碱平衡，水平衡</td>
+</tr>
+<tr>
+<td>镁</td>
+<td>绿叶蔬菜、坚果、谷类、谷物、海鲜</td>
+<td>（参与）骨骼与牙齿形成、神经传导、肌肉收缩、酶激活</td>
+</tr>
+<tr>
+<td>钠</td>
+<td>多数食物都含有，包括牛肉、猪肉、沙丁鱼、乳酪、橄榄、玉米面包、土豆片、泡菜</td>
+<td>血液和细胞内酸碱平衡、渗透压、肌肉收缩、神经传递、细胞膜梯度的维持</td>
+</tr>
+<tr>
+<td>磷</td>
+<td>牛奶，乳酪，肉类、家禽、鱼类、粮食、果仁和豆类</td>
+<td>骨骼和牙齿形成、血液和细胞内酸碱平衡、能量产生</td>
+</tr>
+</tbody>
+</table></div>
+<p>表格</p>
+<p>美国国家科学院医学研究所食品与营养委员会制定的《部分宏量营养素推荐膳食参考摄入量》*</p>
+<p>表格</p>
+<h3 id="s23-h11"></h3>
+<p>美国国家科学院医学研究所食品与营养委员会制定的《部分宏量营养素推荐膳食参考摄入量》*</p>
+<p>美国国家科学院医学研究所食品与营养委员会制定的《部分宏量营养素推荐膳食参考摄入量》*分类| 年龄或时段（岁）| 蛋白质（g/kg）| 能量(千卡/公斤)|
+钙（mg/kg）| 磷（mg/kg）| 镁（mg/kg）
+---|---|---|---|---|---|---
+婴儿| 0.0～0.5| 2.2| 108.3| 66.7| 50.0| 6.7
+| 0.5～1.0| 1.6| 94.4| 66.7| 55.6| 6.7
+儿童| 1～3| 1.2| 100.0| 61.5| 61.5| 6.2
+| 4～6| 1.2| 90.0| 40.0| 40.0| 6.0
+| 7～10| 1.0| 71.4| 28.6| 28.6| 6.1
+男性| 11–14| 1.0| 55.6| 26.7| 26.7| 6.0
+| 15–18| 0.9| 45.5| 18.2| 18.2| 6.1
+| 19～24| 0.8| 40.3| 16.7| 16.7| 4.9
+| 25～50| 0.8| 36.7| 10.1| 10.1| 4.4
+| 51+| 0.8| 29.9| 10.4| 10.4| 4.5
+女性| 11–14| 1.0| 47.8| 26.1| 26.1| 6.1
+| 15–18| 0.8| 40.0| 21.8| 21.8| 5.5
+| 19～24| 0.8| 37.9| 20.7| 20.7| 4.8
+| 25～50| 0.8| 34.9| 12.7| 12.7| 4.4
+| 51+| 0.8| 29.2| 12.3| 12.3| 4.3
+妊娠期| —| 0.9| 4.6| 18.5| 18.5| 4.9
+母乳喂养| 第1年| 1.0| 7.9| 19.0| 19.0| 5.4
+*这些摄入量旨在为在正常环境条件下生活的大多数健康美国人提供各年龄阶段的体现个体差异的每日摄入量。Adapted from U.S. Department of Agriculture and U.S. Department of Health and Human Services.Dietary Guidelines for Americans, 2025-2030.January 2026.Available at DietaryGuidelines.gov and Heymsfield SB, Shapses SA.Guidance on Energy and Macronutrients across the Life Span. <em>N Engl J Med.</em> 2024;390(14):1299-1310.doi:10.1056/NEJMra2214275.</p>
+<p>*这些摄入量旨在为在正常环境条件下生活的大多数健康美国人提供各年龄阶段的体现个体差异的每日摄入量。Adapted from U.S. Department of Agriculture and U.S. Department of Health and Human Services.Dietary Guidelines for Americans, 2025-2030.January 2026.Available at DietaryGuidelines.gov and Heymsfield SB, Shapses SA.Guidance on Energy and Macronutrients across the Life Span. <em>N Engl J Med.</em> 2024;390(14):1299-1310.doi:10.1056/NEJMra2214275.</p>
+<h5 id="s23-h12">水</h5>
+<p>水被认为是一种常量营养素，因为它需要量为每消耗1千卡能量需要1毫升（0.24毫升/千焦）的水，或大约每天2500毫升。水的需要量随发热、生理活动量，或者气候冷热和环境湿度而变化。总水量的充足摄入量女性为2.7升，男性为3.7升
+(1)。</p>
+<h5 id="s23-h13">常量营养素参考</h5>
+<ol>
+<li>
+<p>1.Heymsfield SB, Shapses SA.Guidance on Energy and Macronutrients across the Life Span. <em>N Engl J Med.</em> 2024;390(14):1299-1310.doi:10.1056/NEJMra2214275</p>
+</li>
+<li>
+<p>2.Atkinson FS, Brand-Miller JC, Foster-Powell K, Buyken AE, Goletzke J.International tables of glycemic index and glycemic load values 2021: a systematic review. <em>Am J Clin Nutr.</em> 2021;114(5):1625-1632.doi:10.1093/ajcn/nqab233</p>
+</li>
+<li>
+<p>3.Riccardi G, Rivellese AA, Giacco R.Role of glycemic index and glycemic load in the healthy state, in prediabetes, and in diabetes. <em>Am J Clin Nutr.</em> 2008;87(1):269S-274S.doi:10.1093/ajcn/87.1.269S</p>
+</li>
+<li>
+<p>4.Bingham SA, Day NE, Luben R, et al; European Prospective Investigation into Cancer and Nutrition.Dietary fibre in food and protection against colorectal cancer in the European Prospective Investigation into Cancer and Nutrition (EPIC): an observational study.<em>Lancet.</em> 2003 May 3;361(9368):1496-501.doi: 10.1016/s0140-6736(03)13174-1.Erratum in: <em>Lancet.</em> 2003 Sep 20;362(9388):1000.</p>
+</li>
+<li>
+<p>5.Singh P, Tuck C, Gibson PR, Chey WD.The Role of Food in the Treatment of Bowel Disorders: Focus on Irritable Bowel Syndrome and Functional Constipation.<em>Am J Gastroenterol.</em> 2022 Jun 1;117(6):947-957.doi: 10.14309/ajg.0000000000001767.Epub 2022 Apr 8.Erratum in: <em>Am J Gastroenterol.</em> 2024 Jul 1;119(7):1442-1444.doi: 10.14309/ajg.0000000000002297</p>
+</li>
+<li>
+<p>6.Giacosa A, Rondanelli M.The right fiber for the right disease: an update on the psyllium seed husk and the metabolic syndrome. <em>J Clin Gastroenterol.</em> 2010;44 Suppl 1:S58-S60.doi:10.1097/MCG.0b013e3181e123e7</p>
+</li>
+<li>
+<p>7.King DE, Mainous AG, Lambourne CA.Trends in dietary fiber intake in the United States, 199–2008.<em>J Acad Nutr Dietetics.</em> 112;5:P642-648.doi.org/10.1016/j.jand.2012.01.019</p>
+</li>
+<li>
+<p>8.Dahl WJ, Stewart ML.Position of the Academy of Nutrition and Dietetics: Health implications of dietary fiber.<em>J Acad Nutr Dietetics.</em> 115;11: P1861-1870.doi.org/10.1016/j.jand.2015.09.003</p>
+</li>
+<li>
+<p>9.Bauer J, Biolo G, Cederholm T, et al.Evidence-based recommendations for optimal dietary protein intake in older people: a position paper from the PROT-AGE Study Group. <em>J Am Med Dir Assoc.</em> 14(8):542-559, 2013.doi:10.1016/j.jamda.2013.05.021</p>
+</li>
+<li>
+<p>10.Baum JI, Kim IY, Wolfe RR.Protein consumption and the elderly: What is the optimal level of intake? <em>Nutrients.</em> 8(6):359, 2016.doi:10.3390/nu8060359</p>
+</li>
+<li>
+<p>11.Campbell B, Kreider RB, Ziegenfuss T, et al.International Society of Sports Nutrition position stand: protein and exercise. <em>J Int Soc Sports Nutr.</em> 4:8, 2007.doi:10.1186/1550-2783-4-8</p>
+</li>
+<li>
+<p>12.U.S. Food and Drug Administration.Trans Fat.Accessed July 22, 2025.</p>
+</li>
+<li>
+<p>13.Ascherio A, Willett WC.Health effects of trans fatty acids. <em>Am J Clin Nutr.</em> 1997;66(4 Suppl):1006S-1010S.doi:10.1093/ajcn/66.4.1006S</p>
+</li>
+<li>
+<p>14.Lichtenstein AH, Appel LJ, Vadiveloo M, et al.2021 Dietary Guidance to Improve Cardiovascular Health: A Scientific Statement From the American Heart Association. <em>Circulation.</em> 2021;144(23):e472-e487.doi:10.1161/CIR.0000000000001031</p>
+</li>
+<li>
+<p>15.Michos ED, McEvoy JW, Blumenthal RS.Lipid Management for the Prevention of Atherosclerotic Cardiovascular Disease. <em>N Engl J Med.</em> 2019;381(16):1557-1567.doi:10.1056/NEJMra1806939</p>
+</li>
+<li>
+<p>16.Institute of Medicine (IOM).Dietary fats: Total fat and fatty acids.In <em>Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids</em> ; National Academics Press: Washington, DC, USA, 2005 DOI 10.17226/10490</p>
+</li>
+</ol>
+<h5 id="s23-h14">微量营养素</h5>
+<p>需求量极微的维生素和矿物质（微量矿物质）属于微量营养素。</p>
+<p><strong>水溶性维生素</strong> 包括维生素C以及8种维生素B族的成员：生物素、叶酸、烟酸、泛酸、核黄素（维生素 B2）、硫胺素（维生素 B1）、维生素
+B6（吡哆醇）和维生素 B12 （钴胺素）。</p>
+<p><strong>脂溶性维生素</strong> 包括维生素A（视黄醇）、维生素D（胆钙化醇和麦角钙化醇）、维生素E（α-生育酚）、维生素K（叶绿醌和甲萘醌）。</p>
+<p>只有维生素A、E和B12能在体内大量储存；其他维生素必须定期摄入才能维持组织健康。</p>
+<p><strong>必需的微量元素</strong>
+包括铬、铜、碘、铁、锰、钼、硒、锌。除了铬以外，上述其他元素在代谢过程中都同相关的酶或激素结合，成为其中的组成成分。在食物安全风险较低的国家，除铁与锌缺乏外，其他微量矿物质缺乏并不常见。</p>
+<p>其他矿物质（例如，铝、砷、硼、钴、氟化物、镍、硅、钒）尚未被证实对人类是必需的。氟虽然不是必需的微量元素，但它能通过与钙结合形成稳定牙齿中矿物质基质的氟化钙（CaF2），从而防止龋齿的发生。</p>
+<p>所有微量矿物质在高剂量下均具有毒性，部分矿物质（砷、镍、铬）还可能致癌。</p>
+<h5 id="s23-h15">其他的食物成分</h5>
+<p>人类的日常食物中含有数以十万计的化学成分（例如，咖啡中含有1000种），然而仅300种具有营养价值，其中部分才是人体必需的。但食物中的许多非营养成分也具有实用价值。
+例如食物添加剂（包括防腐剂、乳化剂、抗氧化剂和稳定剂等）能够改善食品的质量和保存，微量成分（如香料、风味物质、气味物质、色素、植物化学物及其他多种天然产物）可改善食物的外观与口感。</p>
+<h5 id="s23-h16">加工食品、有机食品和生物工程或转基因食品</h5>
+<h6 id="s23-h17">加工食品</h6>
+<p>美国农业部（USDA）将加工食品定义为经过清洗、清洁、研磨、切割、切碎、加热、巴氏杀菌、杀青、烹饪、罐装、冷冻、干燥、脱水、混合、包装或任何其他改变食物天然状态的程序的任何原始农产品。根据这个定义，几乎所有的食物都经过一定程度的加工。一些现代的<strong>食品加工</strong>
+，会剥夺食物中的营养。例如，碾磨会去除麸皮和胚芽，从而使谷物失去纤维、铁以及多种B族维生素。食品加工过程通常还会添加各类添加剂，例如防腐剂（如苯甲酸盐、山梨酸盐、亚硝酸盐、亚硫酸盐、柠檬酸）；人工色素、香精、甜味剂；稳定剂；乳化剂；人工合成的维生素与矿物质；以及盐、味精（MSG）、糖、脂肪、精炼油等其他添加剂。一些食品添加剂尤其会对儿童产生不利影响。</p>
+<p><strong>超加工食品</strong>
+（如糖果、咸味零食、含糖饮料、重组肉和鱼、即食食品和快餐）越来越常见，占许多国家食品供应的近一半。它们由廉价成分（包括不健康的脂肪、精制谷物和淀粉，以及添加的糖和盐）制成，这些成分通常与食品添加剂（包括人工色素、香料和防腐剂）结合使用，使它们价格低廉且非常美味，并延长保质期。大多数含有很少或不含全食物。这些食物会促进暴饮暴食和体重增加，并且相对缺乏有价值的营养物质，从而增加胰岛素抵抗以及其他疾病（例如，冠状动脉疾病、抑郁症、肠易激综合征、癌症，甚至过早死亡）的风险。</p>
+<h6 id="s23-h18">有机食品</h6>
+<p>要获得美国农业部（USDA）认证的有机标签，必须根据联邦指导方针种植和加工<strong>有机食品</strong>
+，这些指导方针涉及许多因素，包括土壤质量、动物饲养做法、病虫害和杂草控制以及添加剂的使用。例如，要将肉类标记为有机食品，动物必须在适应其自然行为（例如能够在牧场放牧）的环境中饲养，必须喂食
+100% 的有机饲料和草料，并且不得使用抗生素或激素。要贴上美国农业部有机认证标志，产品必须含有 95% 的有机成分。</p>
+<p>尽管有机食品对健康益处的确定性和程度尚不清楚，但不含抗生素有助于防止抗生素耐药性。合成农药也可能增加儿童 自闭症 (1), 注意力缺陷/多动症
+(2)（ADHD）和认知能力受损的风险。控制有机食品成本上升的策略之一是参考环境工作组织（EWG）每年发布的农药残留水平清单，其中农药残留十二大高风险蔬果清单指农药残留量高于其他作物的农产品和农药残留十五大低风险蔬果清单指农药残留量最低的农产品。</p>
+<h6 id="s23-h19">生物工程或转基因食品</h6>
+<p><strong>生物工程或转基因食品</strong> 是指含有转基因生物 (GMOs)
+的食品。根据世界卫生组织（WHO）的说法，这些食品含有通过实验室技术修饰的DNA，这些DNA不能通过传统育种产生，也不能在自然界中发现。自20世纪90年代初以来，转基因食品就存在于美国食品供应中，其对人类和动物的安全由美国食品药品监督管理局（FDA）、环境保护局（EPA）和美国农业部监督。</p>
+<p>自 2022 年 1 月起，食品需要贴上标签，表明其是否为生物工程食品。这些食物往往是常见的成分，可能难以识别。</p>
+<p>尽管食用生物工程食品对人体健康无风险，但食品安全倡导组织仍提出了一些担忧：例如（若转入的 DNA
+来自致敏食物）可能引发过敏，以及食用除草剂改良作物可能使抗生素耐药基因转移至人体消化道，进而导致抗生素耐药性。世界卫生组织表示，这种抗生素耐药性的风险很小，但并非微不足道。</p>
+<h6 id="s23-h20">微量营养素参考值</h6>
+<ol>
+<li>
+<p>1.von Ehrenstein OS, Ling C, Cui X, et al.Prenatal and infant exposure to ambient pesticides and autism spectrum disorder in children: population based case-control study.<em>BMJ.</em> 2019; 364 doi: https://doi.org/10.1136/bmj.l962</p>
+</li>
+<li>
+<p>2.Tessari L, Angriman M, Díaz-Román A, Zhang J, Conca A, Cortese S.Association Between Exposure to Pesticides and ADHD or Autism Spectrum Disorder: A Systematic Review of the Literature. <em>J Atten Disord.</em> 2022;26(1):48-71.doi:10.1177/1087054720940402</p>
+</li>
+</ol>
+<h4 id="s23-h21">营养需求</h4>
+<p>良好的营养旨在达到和保持理想的身体组成（低脂肪比例和高瘦质量比例）。平衡能量摄入与能量消耗对于理想的体重是必要的。能量消耗取决于年龄、性别和体重（见表）、新陈代谢和体力活动。热量供给超过体内消耗会导致体重增长。反之，则造成体重减少。</p>
+<p>每日必需营养素的膳食需求也取决于年龄、性别、体重以及代谢和体力活动。美国国家科学院国家研究理事会的食品与营养委员会和美国农业部（USDA）每五年颁布一次蛋白质、能量、某些维生素和矿物质的dietary
+reference
+intakes（膳食营养素参考摄入量）（DRIs），（见表、和）。对于那些了解较少的维生素和矿物质，安全和适当的每日膳食摄入量是估算出来的。</p>
+<p>孕妇和婴儿有特殊的营养需求（与能量和微量营养素需求增加有关）。</p>
+<p>美国农业部（USDA）发布了我的餐盘，该工具可帮助人们养成健康的饮食习惯，并选择符合自身需求的健康食物。这些建议是根据不同年龄、性别和生理活动列出的个性化的建议。</p>
+<p>表格</p>
+<p>普遍膳食推荐量a，适用于40岁中度体育活动量人群b</p>
+<p>表格</p>
+<h3 id="s23-h22"></h3>
+<p>普遍膳食推荐量a，适用于40岁中度体育活动量人群b</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>普遍膳食推荐量a，适用于40岁中度体育活动量人群b食物种类</th>
+<th>用量/每天</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>男性</td>
+<td>女性</td>
+</tr>
+<tr>
+<td>谷类c</td>
+<td>9盎司</td>
+</tr>
+<tr>
+<td>蔬菜d</td>
+<td>3.5杯</td>
+</tr>
+<tr>
+<td>水果e</td>
+<td>2杯</td>
+</tr>
+<tr>
+<td>乳制品f</td>
+<td>3杯</td>
+</tr>
+<tr>
+<td>蛋白质g</td>
+<td>6.5盎司</td>
+</tr>
+<tr>
+<td>油类h</td>
+<td>6茶匙</td>
+</tr>
+<tr>
+<td>每天估计摄入量i</td>
+<td>2600卡</td>
+</tr>
+<tr>
+<td>a实际所需摄入量会因身高与体重而异，最准确的测定方式是：监测体重随膳食摄入变化的情况。该表中的数据是针对31-59岁男性的，计算标准是身高5英尺10英寸（178厘米），体重150磅（68公斤）。女性的摄入量数据基于身高</td>
+<td></td>
+</tr>
+<tr>
+<td>5 英尺 6 英寸（168 厘米）、体重 130 磅（59 千克）的标准。</td>
+<td></td>
+</tr>
+<tr>
+<td>b每天30分钟-60分钟的中等程度或较剧烈的活动，例如快走、慢跑、骑自行车、有氧运动操以及园艺工作。</td>
+<td></td>
+</tr>
+<tr>
+<td>c至少一半应该是全谷物。通常，谷物类的 1 盎司当量相当于：1 片面包、1 杯即食麦片，或 0.5 杯熟米饭、熟意面、熟麦片。</td>
+<td></td>
+</tr>
+<tr>
+<td>d人们应多样化食用蔬菜，包括豆类、深绿色蔬菜（如西兰花、绿叶菜、生菜、菠菜）、橙色蔬菜（如胡萝卜、红薯、冬南瓜）、淀粉类蔬菜（如玉米、土豆），以及其他蔬菜（如芦笋、花椰菜、蘑菇、番茄）。一般来说，1杯蔬菜类食物</td>
+<td></td>
+</tr>
+<tr>
+<td>= 1杯生或熟蔬菜或蔬菜汁或2杯生绿叶蔬菜。</td>
+<td></td>
+</tr>
+<tr>
+<td>e通常，1 杯水果组 = 1 杯水果或 0.5 杯干果。果汁不算在内。</td>
+<td></td>
+</tr>
+<tr>
+<td>f乳制品类的 1 杯当量相当于：1 杯（8 盎司）牛奶、酸奶或豆奶（豆制饮品），1.5 盎司天然奶酪，或 2 盎司加工奶酪。使用 1% 或脱脂牛奶、低脂干酪</td>
+<td></td>
+</tr>
+<tr>
+<td>(1%) 或低脂酸奶。</td>
+<td></td>
+</tr>
+<tr>
+<td>g蛋白质食品类包括肉类、家禽、海鲜、豆类、豌豆、鸡蛋、加工豆制品、坚果和籽类。一般来说，蛋白质食品类中的1盎司当量 =</td>
+<td></td>
+</tr>
+<tr>
+<td>1盎司的肉类、家禽或鱼类；0.25杯煮熟的豆类；1个鸡蛋；1汤匙花生酱；或0.5盎司的坚果或种子。肉类和家禽的选择应该是瘦肉或低脂。大多数专家建议限制红肉和加工肉类的摄入。</td>
+<td></td>
+</tr>
+<tr>
+<td>h 选择在室温下呈液态的植物油。</td>
+<td></td>
+</tr>
+<tr>
+<td>i这些数值是一般估计值；每日卡路里摄入量因人而异。</td>
+<td></td>
+</tr>
+<tr>
+<td>Adapted from United States Department of Agriculture, MyPlate.</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>a实际所需摄入量会因身高与体重而异，最准确的测定方式是：监测体重随膳食摄入变化的情况。该表中的数据是针对31-59岁男性的，计算标准是身高5英尺10英寸（178厘米），体重150磅（68公斤）。女性的摄入量数据基于身高
+5 英尺 6 英寸（168 厘米）、体重 130 磅（59 千克）的标准。
+b每天30分钟-60分钟的中等程度或较剧烈的活动，例如快走、慢跑、骑自行车、有氧运动操以及园艺工作。
+c至少一半应该是全谷物。通常，谷物类的 1 盎司当量相当于：1 片面包、1 杯即食麦片，或 0.5 杯熟米饭、熟意面、熟麦片。
+d人们应多样化食用蔬菜，包括豆类、深绿色蔬菜（如西兰花、绿叶菜、生菜、菠菜）、橙色蔬菜（如胡萝卜、红薯、冬南瓜）、淀粉类蔬菜（如玉米、土豆），以及其他蔬菜（如芦笋、花椰菜、蘑菇、番茄）。一般来说，1杯蔬菜类食物
+= 1杯生或熟蔬菜或蔬菜汁或2杯生绿叶蔬菜。
+e通常，1 杯水果组 = 1 杯水果或 0.5 杯干果。果汁不算在内。
+f乳制品类的 1 杯当量相当于：1 杯（8 盎司）牛奶、酸奶或豆奶（豆制饮品），1.5 盎司天然奶酪，或 2 盎司加工奶酪。使用 1% 或脱脂牛奶、低脂干酪
+(1%) 或低脂酸奶。
+g蛋白质食品类包括肉类、家禽、海鲜、豆类、豌豆、鸡蛋、加工豆制品、坚果和籽类。一般来说，蛋白质食品类中的1盎司当量 =
+1盎司的肉类、家禽或鱼类；0.25杯煮熟的豆类；1个鸡蛋；1汤匙花生酱；或0.5盎司的坚果或种子。肉类和家禽的选择应该是瘦肉或低脂。大多数专家建议限制红肉和加工肉类的摄入。
+h 选择在室温下呈液态的植物油。
+i这些数值是一般估计值；每日卡路里摄入量因人而异。
+Adapted from United States Department of Agriculture, MyPlate.</p>
+<p>一般来说，随着年龄的增长，建议摄入量会减少，因为体力活动往往会减少，导致能量消耗减少。</p>
+<p>以下是针对成人和儿童的一般准则 (1)：</p>
+<ul>
+<li>
+<p>在人生的每个阶段都遵循健康的饮食模式</p>
+</li>
+<li>
+<p>根据个人喜好、文化传统和预算考量，定制并享用营养丰富的食物和饮料。</p>
+</li>
+<li>
+<p>专注于通过营养密集型的食物和饮料来满足食物组的需求，并保持在热量限制内。</p>
+</li>
+<li>
+<p>限制添加糖、饱和脂肪和钠含量较高的食品和饮料，并限制酒精饮料</p>
+</li>
+</ul>
+<p>充足的液体摄入也十分重要。</p>
+<p>脂肪的可接受常量营养素分配范围为总能量摄入的20%～35%，且饱和脂肪酸不应超过10%。过量摄入饱和脂肪会导致动脉粥样硬化。用多不饱和脂肪酸替代饱和脂肪，可降低动脉粥样硬化的发病风险。</p>
+<p>日常服用营养补充剂并非必要或有益；有些补充剂可能有害。例如，过量维生素A可导致维生素A过量症、头痛、骨质疏松症和皮疹。</p>
+<h5 id="s23-h23">参考文献</h5>
+<ol>
+<li>1.U.S. Department of Health and Human Services and US Department of Agriculture. Dietary Guidelines for Americans, 2025-2030.10th Edition.January 2026.</li>
+</ol>
+<h4 id="s23-h24">临床营养</h4>
+<p>营养不良通常会使健康状况恶化（无论是否存在疾病），而某些疾病（例如，吸收不良）会导致营养不良。此外，许多患者（例如，急性住院期间的老年患者）患有未被发现的营养不足，需要治疗。许多医疗中心已经建立由医师、护士、营养学家和药剂师等组成的临床营养支持疗法的多学科专业团队，提供对营养缺乏症的预防、诊断和治疗服务。</p>
+<p>过度营养可能导致慢性疾病，如癌症、高血压、肥胖症、糖尿病和冠心病。 对某些遗传性代谢性疾病（如半乳糖血症、苯丙酮尿症）实施饮食控制是必要的。</p>
+<h5 id="s23-h25">营养状态的评价</h5>
+<p>营养评估的适应症包括：</p>
+<ul>
+<li>
+<p>异常的体重或体质组成</p>
+</li>
+<li>
+<p>怀疑存在特定的必需营养素缺乏或中毒</p>
+</li>
+<li>
+<p>在婴幼儿中，生长发育迟滞</p>
+</li>
+</ul>
+<p>营养状况应作为临床检查的一部分，进行常规评估</p>
+<ul>
+<li>
+<p>婴儿和儿童</p>
+</li>
+<li>
+<p>老年人</p>
+</li>
+<li>
+<p>接受几种药物的人</p>
+</li>
+<li>
+<p>患有精神疾病的人</p>
+</li>
+<li>
+<p>患有持续数天以上的全身性疾病的人群</p>
+</li>
+</ul>
+<p>营养评价的一般内容包括病史、体格检查，有时需要化验。如果怀疑存在营养缺乏，应该进行 实验室检验 （如血清白蛋白测定）和延迟性超敏反应皮肤检查。
+体质成分组成的检测（如皮褶厚度测量和生物电阻抗测定）通常用于评估体内脂肪的含量以诊断 肥胖病。</p>
+<p>历史记录包括关于饮食摄入、体重变化以及营养缺乏风险因素的问题，以及有针对性的系统回顾（参见表 ）。营养师可采集更详细的饮食史。饮食史通常包含：过去 24
+小时内的进食清单，以及食物调查问卷。可通过饮食日记记录所有进食的食物。“自由进食称重法”（由患者称重并记录所有摄入的食物）是最准确的饮食记录方式。</p>
+<p>表格</p>
+<p>营养缺乏症的临床症状和体征</p>
+<p>表格</p>
+<h3 id="s23-h26"></h3>
+<p>营养缺乏症的临床症状和体征</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>营养缺乏症的临床症状和体征部位/系统</th>
+<th>症状或体征</th>
+<th>缺乏的营养素</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>总体外观</td>
+<td>消瘦</td>
+<td>总热量</td>
+</tr>
+<tr>
+<td>皮肤</td>
+<td>皮疹</td>
+<td>多种维生素、 锌 、 必需脂肪酸</td>
+</tr>
+<tr>
+<td>在阳光照射区域出现皮疹</td>
+<td>烟酸（糙皮病）</td>
+<td></td>
+</tr>
+<tr>
+<td>容易出血、瘀伤</td>
+<td>维生素C或维生素K</td>
+<td></td>
+</tr>
+<tr>
+<td>毛发和指甲</td>
+<td>毛发稀疏或脱落</td>
+<td>蛋白质</td>
+</tr>
+<tr>
+<td>白发早现</td>
+<td>硒</td>
+<td></td>
+</tr>
+<tr>
+<td>匙状甲（甲面上翘）</td>
+<td>铁</td>
+<td></td>
+</tr>
+<tr>
+<td>眼睛</td>
+<td>夜视能力受损</td>
+<td>维生素A</td>
+</tr>
+<tr>
+<td>角膜软化症（角膜干燥和云翳）</td>
+<td>维生素A</td>
+<td></td>
+</tr>
+<tr>
+<td>口腔</td>
+<td>唇炎和舌炎</td>
+<td>核黄素， 烟酸，吡哆醛，铁</td>
+</tr>
+<tr>
+<td>牙龈出血</td>
+<td>维生素C，核黄素</td>
+<td></td>
+</tr>
+<tr>
+<td>四肢</td>
+<td>水肿</td>
+<td>蛋白质</td>
+</tr>
+<tr>
+<td>神经系统</td>
+<td>袜套手套型分布的感觉异常或麻木</td>
+<td>硫胺 （脚气病）</td>
+</tr>
+<tr>
+<td>手足搐搦</td>
+<td>钙，镁</td>
+<td></td>
+</tr>
+<tr>
+<td>认知和感觉缺陷</td>
+<td>硫胺素，烟酸，吡哆醇，维生素B12</td>
+<td></td>
+</tr>
+<tr>
+<td>痴呆</td>
+<td>硫胺，烟酸，维生素B12</td>
+<td></td>
+</tr>
+<tr>
+<td>肌肉骨骼系统</td>
+<td>肌肉萎缩</td>
+<td>蛋白质</td>
+</tr>
+<tr>
+<td>骨骼畸形（如O形腿、膝外翻、脊柱弯曲）</td>
+<td>维生素D，钙</td>
+<td></td>
+</tr>
+<tr>
+<td>骨压痛</td>
+<td>维生素D</td>
+<td></td>
+</tr>
+<tr>
+<td>关节痛或水肿</td>
+<td>维生素C</td>
+<td></td>
+</tr>
+<tr>
+<td>胃肠系统</td>
+<td>腹泻</td>
+<td>蛋白质， 烟酸，叶酸，维生素 B12</td>
+</tr>
+<tr>
+<td>腹泻和味觉障碍</td>
+<td>锌</td>
+<td></td>
+</tr>
+<tr>
+<td>吞咽困难或吞咽痛（由普卢默 - 文森综合征引起）</td>
+<td>铁</td>
+<td></td>
+</tr>
+<tr>
+<td>内分泌系统</td>
+<td>甲状腺肿大</td>
+<td>碘</td>
+</tr>
+</tbody>
+</table></div>
+<p>应进行全面的体格检查，包括测量身高、体重及体脂分布。体质指数（BMI）--体重（kg）/身高（m）2,
+通过调整身高来计算体重，此种评价方法比身高和体重表准确。婴儿、儿童以及青少年都有各自的生长和体重增加标准（见婴儿和儿童的身体发育）。</p>
+<p>诊断或者筛查成年人超重和肥胖的重要指标是体重指数(BMI)，计算公式：体重（kg）除以身高平方（m2）。</p>
+<ul>
+<li>
+<p>超重：≥ 25 且 &lt; 30=""&gt;2</p>
+</li>
+<li>
+<p>I 级肥胖：≥ 30 且 &lt; 35=""&gt;2</p>
+</li>
+<li>
+<p>II 级肥胖：≥ 35 且 &lt; 40=""&gt;2</p>
+</li>
+<li>
+<p>III 级肥胖: ≥ 40 kg/m2</p>
+</li>
+</ul>
+<p>体内脂肪的部位分布也是评价的重要方面，躯干性肥胖（即腰臀比 &gt; 0.8）相比其他部位的脂肪堆积，更易与心脑血管疾病、高血压、糖尿病相关联。对 BMI&lt;35
+的患者测量腰围，有助于判断其是否存在躯干性肥胖，并预测糖尿病、高血压、高胆固醇血症及心血管疾病的发病风险。若男性腰围=""&gt; 102 厘米（&gt;40
+英寸）、女性腰围 &gt; 88 厘米（&gt;35 英寸），发病风险会升高。35&gt;</p>
+<p>临床计算器</p>
+<h4 id="s23-h27">营养素与药物的相互关系</h4>
+<p>营养会影响身体对药物的反应，反之，药物也会影响人体的营养状态。</p>
+<p>食物可促进、延缓或降低药物的吸收。食物会影响许多抗生素的吸收。
+食物可能改变药物的体内代谢，例如，含高蛋白的膳食可以通过激活细胞色素P-450促进某些药物的代谢过程。食用葡萄柚可以抑制细胞色素P-450
+34A，从而减缓某些药物的代谢(如胺碘酮、卡马西平、环孢素、某些钙通道阻滞剂、他汀类药物)。改变肠道菌群的饮食可能会显着影响某些药物的整体代谢。</p>
+<p>有些食物会影响身体对药物的反应。例如，酪胺是一种奶酪的成分，也是一种强效的血管收缩剂，可能会导致一些服用单胺氧化酶抑制剂并食用奶酪的患者发生高血压危象。</p>
+<p>营养不良会影响药物的吸收和代谢。严重的能量和蛋白质缺乏会降低组织酶浓度，并可能通过减少吸收或蛋白质结合以及导致肝功能障碍来损害对药物的反应。胃肠道的变化会损害药物的吸收并影响对药物的反应。
+钙、镁、锌缺乏可影响某些药物的代谢。维生素C的缺乏可以降低体内某些药物代谢酶的活性，尤其在老年人群中。</p>
+<p>许多药物影响食欲、食物吸收和组织新陈代谢（见表）。 有些药物（如甲氧氯普胺）能够促进消化道的蠕动并因此减少食物的吸收。
+还有些药物（如阿片类、抗副交感神经类药物）则具有降低消化道动力的作用。有些药物随同食物服用可以改善对其的耐受性。</p>
+<p>表格</p>
+<p>某些药物和物质对食欲、食物吸收及代谢的影响</p>
+<p>表格</p>
+<h3 id="s23-h28"></h3>
+<p>某些药物和物质对食欲、食物吸收及代谢的影响</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>某些药物和物质对食欲、食物吸收及代谢的影响药物或其他物质</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>酒精、抗组胺药、糖皮质激素、多那比诺、胰岛素、甲地孕酮、米氮平、许多精神类药物、磺酰脲、甲状腺激素</td>
+<td>增进食欲</td>
+</tr>
+<tr>
+<td>部分抗生素、容积性泻药（甲基纤维素、瓜尔胶）、环磷酰胺、地高辛、胰高血糖素、吲哚美辛、吗啡、氟西汀</td>
+<td>减退食欲</td>
+</tr>
+<tr>
+<td>奥利司他</td>
+<td>降低脂肪吸收</td>
+</tr>
+<tr>
+<td>奥曲肽，阿片类，吩噻嗪，二代抗精神病药，苯妥英，丙磺舒，噻嗪类利尿剂，皮质醇类，华法林</td>
+<td>提高血糖水平</td>
+</tr>
+<tr>
+<td>血管紧张素转换酶（ACE）抑制剂、阿司匹林、巴比妥类药物、β 受体阻滞剂、口服降糖药、非那西丁、保泰松、磺胺类药物</td>
+<td>降低血糖水平</td>
+</tr>
+<tr>
+<td>阿司匹林与 <em>p</em> -对氨基水杨酸、L - 天冬酰胺酶、金霉素、秋水仙碱、右旋糖酐、胰高血糖素、烟酸、苯茚二酮、他汀类药物、磺吡酮、三氟哌多</td>
+<td>降低血脂水平</td>
+</tr>
+<tr>
+<td>肾上腺皮质激素、氯丙嗪、部分第二代抗精神病药、乙醇、生长激素、口服避孕药（雌孕激素复方制剂）、硫氧嘧啶、维生素 D</td>
+<td>提高血脂水平</td>
+</tr>
+<tr>
+<td>氯霉素、四环素</td>
+<td>降低蛋白质代谢</td>
+</tr>
+</tbody>
+</table></div>
+<p>某些药物和物质会影响矿物质代谢（参见表格）。 有些抗生素（例如四环素）可以阻碍铁的吸收，某些食物（如蔬菜、茶和糠麸）也有同样作用。</p>
+<p>表格</p>
+<p>药物对元素代谢的可能影响</p>
+<p>表格</p>
+<h3 id="s23-h29"></h3>
+<p>药物对元素代谢的可能影响</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>药物对元素代谢的可能影响Medications（药物应用史）</th>
+<th>影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>利尿剂（尤其是噻嗪类利尿剂）以及皮质类固醇药物</td>
+<td>可以消耗身体内的钾*</td>
+</tr>
+<tr>
+<td>如果反复使用泻药</td>
+<td>可能会造成血清钾的流失*</td>
+</tr>
+<tr>
+<td>皮质醇、去氧皮质酮、醛固酮†</td>
+<td>可以造成明显的钠和水潴留，至少在短期内</td>
+</tr>
+<tr>
+<td>磺酰脲类药物和锂制剂</td>
+<td>磺脲和锂制剂能够损害甲状腺对碘的吸收和释放</td>
+</tr>
+<tr>
+<td>口服避孕药</td>
+<td>口服避孕药可能降低血清锌水平并增加铜的水平</td>
+</tr>
+<tr>
+<td>某些抗生素（如四环素类）</td>
+<td>可减少铁的吸收</td>
+</tr>
+<tr>
+<td>*缺钾会增加地高辛诱发心律失常的易感性。</td>
+<td></td>
+</tr>
+<tr>
+<td>†强的松，泼尼松龙和一些其他皮质类固醇类似物对钠和水潴留的作用比较轻。</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>*缺钾会增加地高辛诱发心律失常的易感性。
+†强的松，泼尼松龙和一些其他皮质类固醇类似物对钠和水潴留的作用比较轻。</p>
+<p>某些药物会影响维生素吸收或代谢（见表 ）。</p>
+<p>表格</p>
+<p>药物对维生素吸收或代谢的可能影响</p>
+<p>表格</p>
+<h3 id="s23-h30"></h3>
+<p>药物对维生素吸收或代谢的可能影响</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>药物对维生素吸收或代谢的可能影响Medications（药物应用史）</th>
+<th>影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>酒精</td>
+<td>损害硫胺的利用率</td>
+</tr>
+<tr>
+<td>异烟肼</td>
+<td>影响 烟酸 和吡哆醇(维生素B6)代谢</td>
+</tr>
+<tr>
+<td>乙醇和避孕药都抑制叶酸的吸收</td>
+<td>抑制叶酸的吸收</td>
+</tr>
+<tr>
+<td>苯妥英、苯巴比妥、扑米酮或吩噻嗪</td>
+<td>很多患者出现叶酸缺乏*，可能是因为肝微粒体药物代谢酶受到影响</td>
+</tr>
+<tr>
+<td>抗癫痫药（例如卡马西平、苯巴比妥、苯妥英）</td>
+<td>会降低维生素 D 代谢</td>
+</tr>
+<tr>
+<td>氨基水杨酸、缓释型碘化钾、秋水仙碱、三氟拉嗪、二甲双胍、乙醇和口服避孕药</td>
+<td>影响其他药物吸收B12</td>
+</tr>
+<tr>
+<td>质子泵抑制剂</td>
+<td>会减少维生素 B12、维生素C、铁、钙和镁的吸收</td>
+</tr>
+<tr>
+<td>* 叶酸补充剂可减弱苯妥英的药效。</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>叶酸补充剂可减弱苯妥英的药效。</li>
+</ul>
+<h4 id="s23-h31">食物添加剂和污染物</h4>
+<h5 id="s23-h32">添加剂</h5>
+<p>加入食物中的一些化学物质，起到防腐、保存和增加口味的作用。只有经实验室检测证明安全的添加剂剂量，才允许用于市售加工食品。</p>
+<p>很难权衡食物添加剂的利弊得失（例如，减少浪费、增加可食用食物种类和防止食源性疾病）。例如，腌制肉类中使用的亚硝酸盐可以抑制 <em>Clostridium
+botulinum</em>
+（肉毒梭菌）的生长并改善风味。然而亚硝酸盐在体内可以转化为亚硝胺，动物试验证明亚硝胺能够致癌。另一方面，由唾液腺可以将天然食品中的硝酸盐转化为亚硝酸盐，与其数量相比，腌制肉类中添加的亚硝酸盐的量是比较小的。食物中的维生素C可以减少消化道中亚硝酸盐的形成。</p>
+<p>很少有添加剂（例如亚硫酸盐） 食物过敏反应 这些反应多数是由普通食物引起的。</p>
+<h5 id="s23-h33">污染物</h5>
+<p>有时食品中会允许存在少量污染物，因为完全去除这些污染物可能会破坏食品本身。常见污染物包括农药、重金属（铅、镉、汞）、硝酸盐（存在于绿叶蔬菜中）、黄曲霉毒素（存在于坚果与牛奶中）、生长促进激素（存在于乳制品与肉类中）、动物毛发与粪便、昆虫残骸。</p>
+<p>U.S. Food and Drug Administration (FDA)-estimated safe levels are levels that
+have not caused illness or adverse effects in
+people.但要证明极低剂量暴露与不良效应之间的因果关系十分困难；长期不良效应虽可能性较低，但仍有可能发生。安全剂量通常是基于共识确定的，而非确凿证据。环境中所谓的内分泌干扰化学物质（例如杀虫剂，石化产品，工业溶剂，增塑剂）会影响内分泌系统并改变激素水平，导致性器官、免疫功能、神经系统功能、生长发育和某些癌症的改变。</p>
+<h3 id="s23-h34">元素缺乏症和中毒</h3>
+<h4 id="s23-h35">元素（矿物质）的概述</h4>
+<p>人类需要的六种 <strong>常量元素</strong> 以克来计量，（参见表 。）</p>
+<ul>
+<li>
+<p>包括四种阳离子：钠，钾，钙和镁，</p>
+</li>
+<li>
+<p>伴随二种 阴离子: 氯和磷，</p>
+</li>
+</ul>
+<p>每天需要量在0.3～2.0g之间。这些宏量元素对于维持骨骼、肌肉、心脏和脑的功能至关重要。</p>
+<p>（参见 水钠平衡）</p>
+<p>人类需要的九种 <strong>微量矿物质</strong> ，需求量极少：</p>
+<ul>
+<li>
+<p>铬</p>
+</li>
+<li>
+<p>铜</p>
+</li>
+<li>
+<p>氟</p>
+</li>
+<li>
+<p>碘</p>
+</li>
+<li>
+<p>铁</p>
+</li>
+<li>
+<p>锰</p>
+</li>
+<li>
+<p>钼</p>
+</li>
+<li>
+<p>硒</p>
+</li>
+<li>
+<p>锌</p>
+</li>
+</ul>
+<p>膳食指南 对于微量元素的需要量都有明确规定(见表
+)。所有微量元素的摄入量过高都有毒性作用，其中一些（铬）可能是致癌物质。目前尚不清楚是否应将铬视为必需（必需）微量元素（1)。</p>
+<p>正常饮食的成年人中不易自然发生微量元素缺乏（碘、铁、锌除外）；婴幼儿由于生长迅速且摄入量差异较大，因而更容易患病。</p>
+<p>导致微量元素失衡的原因有：遗传性疾病（如，血色素沉着症、Wilson病）、肾透析、静脉营养、患有 先天性代谢性疾病而需限制膳食的患者，或各种流行的饮食方案。</p>
+<p>表格</p>
+<p>微量元素</p>
+<p>表格</p>
+<h3 id="s23-h36"></h3>
+<p>微量元素</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>微量元素营养成分</th>
+<th>主要来源</th>
+<th>功能</th>
+<th>缺乏的一些影响和中毒</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>铬</td>
+<td>肝脏、加工肉类、全谷物麦片、坚果</td>
+<td>促进葡萄糖耐受</td>
+<td><strong>缺乏：</strong> 可能降低葡萄糖耐受<strong>毒性：</strong> 工作场所接触六价铬 (CrO3)</td>
+</tr>
+<tr>
+<td>后的皮肤、肺和胃肠道刺激；可能导致鼻中隔穿孔和肺癌</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>铜</td>
+<td>动物内脏、贝类、坚果、干豆类、干果、全谷物麦片、豌豆、可可、蘑菇、番茄制品</td>
+<td>酶组成成分、血细胞生成、骨骼形成</td>
+<td><strong>缺乏</strong></td>
+</tr>
+<tr>
+<td>：营养不良儿童发生贫血，也可出现在Menkes（卷发）综合征中<strong>中毒：</strong> 铜中毒； 可能出现于威尔逊病中</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>氟</td>
+<td>海产品、茶、强化氟的水（氟化钠1.0～2.0ppm）</td>
+<td>骨骼和牙齿的形成</td>
+<td><strong>缺乏</strong> ：易患龋齿、可能发生骨质疏松<strong>中毒</strong> ：斑釉、恒牙出现斑影和凹痕、脊柱外生骨疣</td>
+</tr>
+<tr>
+<td>碘</td>
+<td>海产品、加碘盐、蛋类、奶酪、饮用水（含量不一）</td>
+<td>甲状腺素（T4）和三碘甲腺原氨酸（T3）的合成、胎儿发育</td>
+<td><strong>缺陷表现：</strong></td>
+</tr>
+<tr>
+<td>单纯性（胶样、地方性）甲状腺肿、伴聋哑的先天性甲状腺功能减退、胎儿生长与脑发育受损（克汀病）<strong>中毒</strong> ：甲状腺功能亢进或黏液性水肿</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>铁</td>
+<td>多种食物（乳制品除外）—— 大豆粉、牛肉、肾脏、肝脏、鱼类、禽类、豆类、蛤蜊、糖蜜、强化谷物（植物来源的生物利用度不一）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>合成血红蛋白和肌红蛋白，细胞色素酶，硫磺铁蛋白</td>
+<td><strong>缺乏</strong> ：贫血、异食癖、舌炎、口角炎<strong>中毒：</strong> 肝硬化，糖尿病，皮肤色素沉着；</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>可能出现于血色素沉着症中</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>锰</td>
+<td>全谷物麦片、菠萝、坚果、茶、豆类、番茄</td>
+<td>健康骨骼组织；锰特异性酶的组成部分：糖基转移酶、磷酸烯醇式丙酮酸羧化激酶、锰超氧化物歧化酶</td>
+<td><strong>缺乏</strong></td>
+</tr>
+<tr>
+<td>： 尚不明了<strong>中毒</strong> ：神经症状，类似帕金森病或Wilson病的症状</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>钼</td>
+<td>牛奶、豆类、全谷类食品或面包、深色绿叶蔬菜</td>
+<td>亚硫酸盐氧化酶、黄嘌呤脱氢酶和醛氧化酶的辅酶成分</td>
+<td><strong>缺乏表现：</strong></td>
+</tr>
+<tr>
+<td>心动过速、头痛、恶心、意识模糊（亚硫酸盐毒性）</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>硒</td>
+<td>肉类、海鲜、坚果、植物类食品（食物中硒含量因土壤中硒浓度而异）</td>
+<td>谷胱甘肽过氧化物酶和以碘组成的甲状腺激素组成成分</td>
+<td><strong>缺乏表现：</strong></td>
+</tr>
+<tr>
+<td>：克山病（病毒性心肌病）、肌无力<strong>中毒</strong> ：脱发、指甲异常、恶心、皮炎、外周神经性疾病</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>锌</td>
+<td>肉类、肝脏、牡蛎、海鲜、强化麦片、花生、全谷物（植物来源的生物利用度不一）</td>
+<td>酶的组成成分、皮肤完整性、伤口愈合、体格生长</td>
+<td><strong>缺乏表现：</strong></td>
+</tr>
+<tr>
+<td>生长受损与性发育延迟、性腺功能减退、味觉减退<strong>毒性表现：</strong> 红细胞小细胞性改变、中性粒细胞减少、免疫功能受损</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>表格</p>
+<p>微量元素的每日摄入量指南</p>
+<p>表格</p>
+<h3 id="s23-h37"></h3>
+<p>微量元素的每日摄入量指南</p>
+<p>微量元素的每日摄入量指南种类| 年龄（岁*）或年龄段| 铬（mcg）| 铜（mcg）| 氟（mg）| 碘（mcg）| 铁（mg）| 锰（mg）|
+钼（mcg）| 硒（mcg）| 锌（mg）
+---|---|---|---|---|---|---|---|---|---|---
+<strong>每日推荐摄入量</strong>
+婴儿| 0.0–6个月| <strong>0.2</strong>| <strong>200</strong>|  0.01| <strong>110</strong>| <strong>0.27</strong>| <strong>0.003</strong>| <strong>2</strong>|
+<strong>15</strong>| <strong>2</strong>
+7个月–1岁| <strong>5.5</strong>| <strong>220</strong>| <strong>0.5</strong>| <strong>130</strong>|  11| <strong>0.6</strong>| <strong>3</strong>| <strong>20</strong>| <strong>3</strong>
+儿童| 1～3| <strong>11</strong>|  340| <strong>0.7</strong>|  90| 7| 1.2| 17| 20| 3
+4–8| <strong>15</strong>|  440| <strong>1</strong>|  90| 10| 1.5| 22| 30| 5
+男性| 9–13| <strong>25</strong>|  700| <strong>2</strong>|  120| 8| 1.9| 34| 40| 8
+14–18| <strong>35</strong>|  890| <strong>3</strong>|  150| 11| 2.2| 43| 55| 11
+19–30| <strong>35</strong>|  900| <strong>4</strong>|  150| 8| 2.3| 45| 55| 11
+31–50| <strong>35</strong>|  900| <strong>4</strong>|  150| 8| 2.3| 45| 55| 11
+51+| <strong>30</strong>|  900| <strong>4</strong>|  150| 8| 2.3| 45| 55| 11
+女性| 9–13| <strong>21</strong>|  700| <strong>2</strong>|  120| 8| 1.6| 34| 40| 8
+14–18| <strong>24</strong>|  890| <strong>3</strong>|  150| 15| 1.6| 43| 55| 9
+19–30| <strong>25</strong>|  900| <strong>3</strong>|  150| 18| 1.8| 45| 55| 8
+31–50| <strong>25</strong>|  900| <strong>3</strong>|  150| 18| 1.8| 45| 55| 8
+51+| <strong>20</strong>|  900| <strong>3</strong>|  150| 8| 1.8| 45| 55| 8
+14–18岁孕妇| <strong>29</strong>|  1000| <strong>3</strong>|  220| 27| 2.0| 50| 60| 12
+19-30岁孕妇| <strong>30</strong>|  1000| <strong>3</strong>|  220| 27| 2.0| 50| 60| 11
+31–50岁孕妇| <strong>30</strong>|  1000| <strong>3</strong>|  220| 27| 2.0| 50| 60| 11
+14–18岁哺乳期女性| 44| 1300| <strong>3</strong>|  290| 109| 2.6| 50| 70| 13
+19-30岁哺乳期女性| 45| 1300| <strong>3</strong>|  290| 9| 2.6| 50| 70| 12
+31-50岁哺乳期女性| 45| 1300| <strong>3</strong>|  290| 9| 2.6| 50| 70| 12
+* 除非另有说明。
+注：<strong>推荐膳食供给量（RDAs）</strong> 以常规字体显示。RDAs值是指满足一个年龄组中97%～98%人群的需要量。<strong>每日适宜摄入量（AIs）</strong>
+用<strong>粗黑</strong>
+字体显示。对母乳喂养的健康婴儿，他们的适宜摄入量是指平均摄入量。对其他年龄组来说，适宜摄入量是指满足这个年龄组所有人群的需要。但是，由于缺乏资料，所覆盖人群的百分比不能用可信区间来确定。
+NR=不推荐；ND= 因数据不足无法确定，因此摄入来源应限于食物。
+Adapted from Dietary Reference Intakes (DRIs): Recommended Dietary Allowances
+and Adequate Intakes, Elements, Food and Nutrition Board, National Academies,
+2019.</p>
+<ul>
+<li>除非另有说明。
+注：<strong>推荐膳食供给量（RDAs）</strong> 以常规字体显示。RDAs值是指满足一个年龄组中97%～98%人群的需要量。<strong>每日适宜摄入量（AIs）</strong>
+用<strong>粗黑</strong>
+字体显示。对母乳喂养的健康婴儿，他们的适宜摄入量是指平均摄入量。对其他年龄组来说，适宜摄入量是指满足这个年龄组所有人群的需要。但是，由于缺乏资料，所覆盖人群的百分比不能用可信区间来确定。
+NR=不推荐；ND= 因数据不足无法确定，因此摄入来源应限于食物。
+Adapted from Dietary Reference Intakes (DRIs): Recommended Dietary Allowances
+and Adequate Intakes, Elements, Food and Nutrition Board, National Academies,
+2019.</li>
+</ul>
+<h5 id="s23-h38">参考文献</h5>
+<ol>
+<li>1.Vincent JB.New evidence against chromium as an essential trace element. <em>J Nutr.</em> 147(12):2212–2219, 2017.doi:10.3945/jn.117.255901</li>
+</ol>
+<h5 id="s23-h39">更多信息</h5>
+<p>以下英语资源可能会有用。请注意，本手册对这些资源的内容不承担任何责任。</p>
+<ol>
+<li>U.S. Department of Agriculture: Micronutrients.Accessed April 18, 2025.</li>
+</ol>
+<h4 id="s23-h40">铬缺乏</h4>
+<p>实际上只有1%～3%具有生物活性的三价铬（Cr）被吸收。血浆中铬的正常值水平为0.05～0.5mcg/L（1.0～9.6nmol/L）。但是，尚不清楚是否应将铬视为必需（必需）微量元素（1)。</p>
+<p>铬能够增强 胰岛素 活性;然而，补充吡啶甲酸铬对治疗糖尿病是否有益尚不得而知。除非在糖尿病专家监督指导下，否则糖尿病患者不宜服用铬补充剂。
+铬补充剂不能增加肌肉大小或力量。</p>
+<p>接受长期TPN的患者很少出现铬缺乏症。</p>
+<p>铬 缺乏症的症状可能包括体重减轻、意识模糊、协调能力受损和糖耐量受损，从而增加患糖尿病的风险。</p>
+<p>用三价铬治疗铬缺乏症。</p>
+<h5 id="s23-h41">参考文献</h5>
+<ol>
+<li>1.Vincent JB.New evidence against chromium as an essential trace element. <em>J Nutr.</em> 147(12):2212–2219, 2017.doi:10.3945/jn.117.255901</li>
+</ol>
+<h4 id="s23-h42">铬的毒性</h4>
+<p>实际上只有1%～3%具有生物活性的三价铬（Cr）被吸收。血浆中铬的正常值水平为0.05～0.5mcg/L（1.0～9.6nmol/L）。但是，尚不清楚是否应将铬视为必需（必需）微量元素（1)。</p>
+<p>铬能够增强 胰岛素 活性;然而，补充吡啶甲酸铬对治疗糖尿病是否有益尚不得而知。除非在糖尿病专家监督指导下，否则糖尿病患者不宜服用铬补充剂。
+铬补充剂不能增加肌肉大小或力量。</p>
+<p>通过静脉给予高剂量的三价铬会导致皮肤过敏，但是小剂量口服是无毒的。在工作场所（如焊接厂、钢厂）中六价铬（CrO3）暴露，可能刺激皮肤、肺与胃肠道，还可能导致鼻中隔穿孔与肺癌。</p>
+<h5 id="s23-h43">参考文献</h5>
+<ol>
+<li>1.Vincent JB.New evidence against chromium as an essential trace element. <em>J Nutr.</em> 147 (12):2212–2219, 2017.doi:10.3945/jn.117.255901</li>
+</ol>
+<h4 id="s23-h44">铜缺乏</h4>
+<p>铜是人体多种蛋白质的组成成分，人体中铜几乎都与铜蛋白相结合。</p>
+<p>铜缺乏症可能是获得性的或先天遗传性的。</p>
+<h5 id="s23-h45">获得性铜缺乏症</h5>
+<p>如果控制铜代谢的遗传机制是正常的，那么饮食不足很少会导致临床上显著的铜缺乏（除了补充不足的全胃肠外营养）。铜缺乏的原因包括：</p>
+<ul>
+<li>
+<p>童年严重的蛋白质缺乏</p>
+</li>
+<li>
+<p>持续的婴儿期腹泻（通常和饮食仅限于牛奶有关）</p>
+</li>
+<li>
+<p>严重吸收不良（如在口炎性腹泻或囊性纤维化）</p>
+</li>
+<li>
+<p>减肥或远程胃肠道手术（其中也可能存在维生素B12缺乏）</p>
+</li>
+<li>
+<p>过量摄入锌</p>
+</li>
+</ul>
+<p>铜缺乏可能导致中性粒细胞减少、骨钙化受损、脊髓病、神经病变（症状与维生素 B12 缺乏相似）（1）以及对铁补充剂无反应的低色素性贫血。</p>
+<p>获得性铜缺乏的<strong>诊断</strong> 依据是血清铜和铜蓝蛋白水平低下，但这些检查并非始终可靠。</p>
+<p><strong>治疗</strong> 获得性铜缺乏症的方法是去除病因和口服铜（通常为硫酸铜）。</p>
+<h5 id="s23-h46">先天性铜缺乏症 （门克斯综合征）</h5>
+<p>先天性铜缺乏症发生在男婴中，为X-
+链基因突变遗传所致。它的发病率在活产儿中为1/100,000~1/250,000。肝脏、血清以及必需的铜蛋白（包括细胞色素C氧化酶、铜蓝蛋白和赖氨酰氧化酶）中均缺乏铜。</p>
+<p>（参见 威尔逊病.)</p>
+<h6 id="s23-h47">遗传性铜缺乏的症状和体征</h6>
+<p>遗传性铜缺乏症的临床症状包括重度智力障碍、呕吐、腹泻、蛋白丢失性肠病、色素减退、骨骼改变、动脉破裂；毛发稀疏、发质刚硬或卷曲。</p>
+<p>大多数受影响的儿童在10岁之前死亡。</p>
+<h6 id="s23-h48">遗传性铜缺乏症的诊断</h6>
+<ul>
+<li>血清铜与铜蓝蛋白水平</li>
+</ul>
+<p>遗传性 铜 缺乏症的诊断基于血清中的低 铜
+和铜蓝蛋白水平，尽管这些检测的诊断准确性有限。由于这种疾病的早期诊断和治疗有利于较好的预后，因此在出生后2周龄内检出本病较为理想。</p>
+<h6 id="s23-h49">遗传性铜缺乏症的治疗</h6>
+<ul>
+<li>组氨酸铜</li>
+</ul>
+<p>肠外补铜通常采用皮下注射 250 微克铜组氨酸；治疗期间必须监测肾功能。静脉注射可用于治疗严重的铜 缺乏症。</p>
+<p>尽管得到早期治疗，许多孩子仍然可能发生神经发育异常。</p>
+<h6 id="s23-h50">参考文献</h6>
+<ol>
+<li>Winston GP, Jaiser SR. Copper deficiency myelopathy and subacute combined degeneration of the cord - why is the phenotype so similar?. <em>Med Hypotheses.</em> 2008;71(2):229-236.doi:10.1016/j.mehy.2008.03.027</li>
+</ol>
+<h4 id="s23-h51">铜毒性</h4>
+<p>铜是许多身体蛋白质的组成部分。人体几乎所有的铜都与铜蛋白结合。未结合（游离）的铜离子是有毒的。遗传机制调控铜与脱辅基蛋白的结合，以及防止体内铜毒性蓄积的过程。超过代谢需要的铜通过胆汁排泄。</p>
+<p>铜中毒可能是获得性的或先天遗传性的（如 威尔逊病)。</p>
+<p>获得性铜中毒是因为消化或吸收过多的铜所致（如食用长时间存放在铜器皿中的酸性食品或饮料）。表现为自限性胃肠道炎，常伴有恶心、呕吐和腹泻。</p>
+<p>严重的铜中毒通常是因食用（通常有自杀意图）大量的铜盐（如硫酸铜）或通过皮肤（例如用铜盐浸透的敷料覆盖在大面积烧伤的皮肤上）大量吸收所致。严重铜中毒会导致溶血性贫血和无尿，而且可能是致命的。</p>
+<p>印度型儿童肝硬化、非印度型儿童肝硬化和先天性铜中毒的病理变化可能是相同的，均因铜过量导致肝硬化。所有（铜中毒）病例似乎均因摄入经煮沸、或储存在腐蚀的铜/
+黄铜容器中的牛奶所致。研究表明，患有特发性铜中毒的婴儿可能有尚未确定的遗传缺陷。</p>
+<p><strong>诊断</strong> 获得性铜中毒的通常需进行肝活检，镜下可见Mallory透明小体形成。</p>
+<h5 id="s23-h52">铜中毒的治疗</h5>
+<ul>
+<li>
+<p>螯合剂</p>
+</li>
+<li>
+<p>支持治疗</p>
+</li>
+</ul>
+<p>对于摄入大量的铜所致的铜中毒，需要立即洗胃。</p>
+<p>铜中毒会引起诸如溶血性贫血、无尿或肝毒性等并发症，也可使用以下方法之一进行螯合疗法治疗。</p>
+<ul>
+<li>
+<p>口服青霉胺</p>
+</li>
+<li>
+<p>二巯丙醇</p>
+</li>
+</ul>
+<p>发病的早期使用血液透析，治疗可能有效。</p>
+<p>尽管得到治疗，铜中毒偶尔也有死亡的案例。</p>
+<h4 id="s23-h53">威尔逊病</h4>
+<h5 id="s23-h54">威尔逊病（先天性铜中毒）</h5>
+<p>威尔逊病（也称为进行性肝豆状核变性）导致在肝脏和其他器官中铜的积累。损害肝脏或者神经系统症状的发展。诊断依据是血清铜蓝蛋白水平降低、尿铜排泄量升高，有时还需结合肝活检结果。治疗包括低铜饮食、药物包括青霉胺或者曲恩汀。</p>
+<p>威尔逊病是一种进行性铜代谢障碍，发病率为1/30,000。受累者为位于 13
+号染色体上的常染色体隐性基因的纯合子。杂合子为携带者，无临床症状，在人群中约占1.1%。</p>
+<p>治疗包括低铜饮食、药物包括青霉胺或者曲恩汀 (1, 2)。</p>
+<h5 id="s23-h55">参考文献</h5>
+<ol>
+<li>
+<p>1.Ala A, Walker AP, Ashkan K, Dooley JS, Schilsky ML.Wilson's disease. <em>Lancet.</em> 2007;369(9559):397-408.doi:10.1016/S0140-6736(07)60196-2</p>
+</li>
+<li>
+<p>2.Roberts EA, Schilsky ML.Current and Emerging Issues in Wilson's Disease. <em>N Engl J Med.</em> 2023;389(10):922-938.doi:10.1056/NEJMra1903585</p>
+</li>
+</ol>
+<h5 id="s23-h56">威尔逊病的病理生理学</h5>
+<p>在威尔逊病的基因的缺陷导致铜的转运障碍。转运障碍会减少铜向胆汁中的分泌，进而导致铜过载，最终在肝脏蓄积（出生时即开始）。转运障碍会影响铜与铜蛋白（铜蓝蛋白）的结合，进而降低血清铜蓝蛋白水平。</p>
+<p>肝纤维化逐渐出现，最终导致肝硬化。铜从肝内扩展进入血液，然后进入其他组织。其后果危害最大的是大脑损害，同样也损害肾脏和生殖器官，还会引起溶血性贫血。铜还会沉积在角膜的后弹性层上及虹膜边缘，形成Kayser-
+Fleischer环。这些环似乎环绕虹膜。</p>
+<h5 id="s23-h57">威尔逊病的症状和体征</h5>
+<p>威尔逊病的症状通常出现在5岁到35岁之间，但也可以从2岁到72岁期间发生。</p>
+<p>近一半患者，特别是青少年，首发症状为</p>
+<ul>
+<li>急性、慢性活动或暴发性肝炎</li>
+</ul>
+<p>当然，肝炎也可能在任何时候发生。</p>
+<p>大约有40%的患者，特别是年轻成年人，最先出现的症状</p>
+<ul>
+<li>中枢神经系统（CNS）</li>
+</ul>
+<p>运动功能障碍很常见，表现为震颤、肌张力障碍、构音障碍、吞咽困难、舞蹈症、流涎、共济失调的任意组合。中枢神经系统症状也可能表现为认知或精神异常。</p>
+<p>Kayser-Fleischer环</p>
+<p>图片</p>
+<p>Kayser-Fleischer 环（由实心黑色箭头表示）是角膜边缘区域后旋膜中的金色、绿金色、金棕色或棕绿色环。这些环是由角膜中的铜沉积物产生的。</p>
+<p>© Springer Science+Business Media</p>
+<p>5%-10% 的患者，首发症状是偶然发现的金 / 淡金色凯泽 - 弗莱舍环或新月形环（由于铜沉积在角膜）、闭经或反复流产，或血尿。</p>
+<h5 id="s23-h58">威尔逊病的诊断</h5>
+<ul>
+<li>
+<p>裂隙灯检查Kayser-Fleischer环</p>
+</li>
+<li>
+<p>血清铜蓝蛋白水平，有时血清铜水平，以及24小时尿铜排泄量</p>
+</li>
+<li>
+<p>必要时使用青霉胺激发试验或者肝脏活检进行确诊</p>
+</li>
+</ul>
+<p>对于40岁以下且有以下任何情况的人群，应怀疑威尔逊病：</p>
+<ul>
+<li>
+<p>无法解释的肝脏、神经或精神疾病</p>
+</li>
+<li>
+<p>不能用其他原因解释的持续肝转氨酶升高</p>
+</li>
+<li>
+<p>兄弟姐妹、父母或表亲患有肝豆状核变性</p>
+</li>
+<li>
+<p>暴发性肝炎</p>
+</li>
+</ul>
+<p>若怀疑肝豆状核变性，需行裂隙灯检查（观察凯泽 - 弗莱舍环），并检测血清铜蓝蛋白水平与 24 小时尿铜排泄量
+(1)。可以测量血清铜水平，但通常血清铜蓝蛋白水平足以进行诊断。通常也会检测转氨酶水平；转氨酶升高与该诊断相符。</p>
+<h6 id="s23-h59">Kayser-Fleischer环</h6>
+<p>凯泽 -
+弗莱舍环合并典型运动神经异常，或铜蓝蛋白降低几乎是威尔逊病的特征性表现。罕见情况下，这些环也可出现于其他肝脏疾病（如胆道闭锁、原发性胆汁性肝硬化），但铜蓝蛋白水平通常不受影响。</p>
+<h6 id="s23-h60">铜蓝蛋白</h6>
+<p>威尔逊病患者的血清铜蓝蛋白含量（正常20～35mg/dL [200～350 mg/L]）通常低下，但也可能正常。
+在杂合子异常基因携带者中或者某些其他肝脏疾病患者（如病毒性肝炎、药物或者酒精性肝病），血清铜蓝蛋白水平也是低下的。如果血清铜蓝蛋白低下同时伴有Kayser-
+Fleischer环，本病的诊断可以基本明确。此外，无论临床表现如何，水平&lt; 5="" mg/dl=""&gt;&lt; 50="" mg/l)=""&gt;</p>
+<h6 id="s23-h61">血清铜</h6>
+<p>有时候需要测定血清铜含量，但结果可能高、正常或低下。</p>
+<h6 id="s23-h62">尿铜排出</h6>
+<p>威尔逊病患者的24小时尿铜排出量（正常≤30 微克 / 天）通常&gt;100 微克 /
+天。若血清铜蓝蛋白降低且尿铜排泄量升高，诊断即可明确。若指标不明确，给予青霉胺后检测尿铜排泄量（青霉胺激发试验）可能确诊；但成人通常不做此检查，因临界值尚未明确。</p>
+<h6 id="s23-h63">肝活检</h6>
+<p>对于不明确的病例（例如，转氨酶升高，无凯泽 -
+弗莱舍环，铜蓝蛋白和尿铜结果不确定），可通过肝活检测量肝铜浓度来确诊。但可能出现假阴性结果，原因包括取样误差（因肝脏铜浓度有较大差异）或爆发性肝炎（坏死释放大量铜）。</p>
+<h6 id="s23-h64">威尔逊病的筛查</h6>
+<p>由于早期治疗的效果非常理想，因此应该对高危人群（其兄弟姐妹、父母亲或堂表兄弟姐妹中有威尔逊病患者）应该进行筛查
+(1)。筛查包括裂隙灯检查以及转氨酶水平、血清铜和铜蓝蛋白、24小时尿铜排泄量的测量。如果条件允许，筛查应包括 <em>ATP7B</em>
+基因突变检测。其中任何一项结果出现异常，都应该进一步进行肝脏活检以测定肝脏中的铜含量。</p>
+<p>由于出生后数月内血清铜蓝蛋白的水平处于较低水平，因此筛查应该在一岁以后进行。有威尔逊病家族史且检查结果正常的6岁的儿童，应在5到10年后复查。</p>
+<h6 id="s23-h65">诊断参考文献</h6>
+<ol>
+<li>1.Schilsky ML, Roberts EA, Bronstein JM, et al.A multidisciplinary approach to the diagnosis and management of Wilson disease: 2022 Practice Guidance on Wilson disease from the American Association for the Study of Liver Diseases. <em>Hepatology.</em> Published online December 7, 2022.doi:10.1002/hep.32801</li>
+</ol>
+<h5 id="s23-h66">威尔逊病的治疗</h5>
+<ul>
+<li>
+<p>青霉胺或曲恩汀</p>
+</li>
+<li>
+<p>低铜膳食</p>
+</li>
+<li>
+<p>维持治疗需终身使用小剂量青霉胺、曲恩汀，或口服锌剂</p>
+</li>
+</ul>
+<p>无论临床症状是否出现，肝豆状核变性患者必须接受持续的终生治疗
+(1)。低铜饮食（例如，避免牛肝、腰果、黑眼豌豆、蔬菜汁、贝类、蘑菇和可可）并使用青霉胺、曲恩汀，有时口服锌可以防止铜积累。应检测饮用水中的铜含量，并建议人们不要服用任何含铜的维生素或矿物质补充剂。</p>
+<p><strong>青霉胺</strong>
+是比较常用的药物螯合剂，但是具有某些副作用（如发热、皮疹、中性粒细胞减少症、血小板减少症和蛋白尿）。此外，在青霉素过敏的患者中可能出现交叉过敏。口服吡哆醇与青霉胺一起服用。少数情况下，使用青霉胺会导致神经系统症状恶化。</p>
+<p>青霉胺的合适剂量基于尿铜排泄量和游离血清铜水平的测量结果。</p>
+<p><strong>盐酸曲恩汀</strong> ，也是一种螯合剂，是青霉胺的替代疗法。</p>
+<p><strong>醋酸锌</strong> 可减少肠道对铜的吸收，从而防止对青霉胺或曲恩汀不耐受或对其他药物无反应的神经系统症状患者体内铜的再蓄积。（注意:
+<em>青霉胺或曲恩汀不得同时与锌服用，因为这些药物可与锌结合，形成没有治疗效果的化合物.</em>)</p>
+<p>长期药物治疗依从性差的情况很常见。治疗1至5年后可以改为低剂量药物维持。建议由肝病专家进行定期随访。</p>
+<p>对于患有威尔逊病和暴发性肝衰竭或对药物难治的严重肝功能不全的患者，肝移植可能可以挽救生命。</p>
+<h6 id="s23-h67">治疗参考文献</h6>
+<ol>
+<li>1.Schilsky ML, Roberts EA, Bronstein JM, et al.A multidisciplinary approach to the diagnosis and management of Wilson disease: 2022 Practice Guidance on Wilson disease from the American Association for the Study of Liver Diseases. <em>Hepatology.</em> Published online December 7, 2022.doi:10.1002/hep.32801</li>
+</ol>
+<h5 id="s23-h68">威尔逊病的预后</h5>
+<p>威尔逊病患者的预后通常良好，除非在治疗开始前疾病已进入晚期。</p>
+<p>不经治疗的威尔逊病患者通常在30岁前夭折。</p>
+<h5 id="s23-h69">关键点</h5>
+<ul>
+<li>
+<p>威尔逊病是一种罕见的常染色体隐性遗传病，导致铜在各种器官中蓄积。</p>
+</li>
+<li>
+<p>儿童期或成年期发病，通常是5岁到35岁之间。</p>
+</li>
+<li>
+<p>高危人群包括具有家族史，以及不明原因的肝、神经或精神异常的患者（包括转氨酶升高水平）。</p>
+</li>
+<li>
+<p>主要通过裂隙灯检查（观察凯泽 - 弗莱舍环）以及测量血清铜蓝蛋白（降低）和24小时尿铜排泄量（升高）来确诊。</p>
+</li>
+<li>
+<p>患者应该遵循低铜饮食，并给予青霉胺、曲恩汀治疗。如果不能耐受这些药物或治疗无效，可以口服锌治疗。</p>
+</li>
+</ul>
+<h4 id="s23-h70">氟缺乏症</h4>
+<p>人体中氟（F）大部分沉积在骨骼和牙齿中。氟化物（氟的离子形式）广泛存在于自然界。氟化饮用水是氟化物的主要来源。</p>
+<p>氟缺乏可能导致龋齿发生，并且也可能引起骨质疏松。水中氟化物含量1ppm（理想含量）能降低龋齿的发生率。如果儿童饮用水中没有被氟化，应遵医嘱口服氟补充剂。在世界上不容易获得含氟牙膏或氟化饮用水的地区，在牙齿上涂抹氟化物（含氟清漆）可能有助于减少儿童早期蛀牙。</p>
+<h4 id="s23-h71">氟的毒性</h4>
+<p>人体中氟（F）大部分沉积在骨骼和牙齿中。氟化物（氟的离子形式）广泛存在于自然界。饮用水是氟化物的主要来源。</p>
+<p>氟过量会沉积在骨骼和牙齿中，引起氟中毒。高氟摄入期间发育的恒牙最易受累；需更高氟暴露才会影响乳牙。饮用水中氟化物含量高（&gt;10ppm）是氟中毒最常见的原因。在美国，推荐的饮水氟化物含量为0.7ppm。</p>
+<p>氟中毒的 <strong>早期的表现</strong> 是牙齿呈</p>
+<ul>
+<li>垩白色，釉质的表面上不规则地分布的氟斑点</li>
+</ul>
+<p>这些斑点渐渐变成褐黄色或棕黄色，从而出现有特征性的斑点。严重氟中毒会使珐琅质地变脆，表面出现蚀损斑。骨骼改变（包括骨硬化、脊柱外生骨疣、膝外翻）可发生，但仅出现于长期高氟摄入的成人。</p>
+<p>尽管存在争议，但有证据表明，长期接触高氟饮用水（远高于正常氟化饮用水中的含量）与智商分数降低有关，但在低于1.5ppm的水平下未发现这种关联（1）。</p>
+<p>氟中毒的<strong>诊断</strong> 基于症状。可以进行测量血清和尿液氟化物水平的测试。</p>
+<p>氟中毒的<strong>治疗</strong> 包括减少氟的摄入；例如，在高氟水地区，患者不应饮用氟化水或服用氟补充剂。应该不断地告诫儿童不要咽下含氟的牙膏。</p>
+<h5 id="s23-h72">参考文献</h5>
+<ol>
+<li>1.Taylor KW, Eftim SE, Sibrizzi CA, et al.Fluoride Exposure and Children's IQ Scores: A Systematic Review and Meta-Analysis. <em>JAMA Pediatr.</em> 2025;179(3):282-292.doi:10.1001/jamapediatrics.2024.5542</li>
+</ol>
+<h4 id="s23-h73">碘缺乏症</h4>
+<p>人体中的碘（I）主要用来合成两种甲状腺激素：四碘甲腺原氨酸（T4）和三碘甲腺原氨酸（T3）。</p>
+<p>环境和饮食中的碘主要以碘化物形式存在
+(1)。成年人中，吸收的碘化物中约80%被甲状腺摄取。环境中的碘大多数存在于海水中；其中小部分进入大气，并通过降雨进入地下水和近海的土壤。
+因此，聚居在远离大海和高海拔地区的人群特别容易缺碘。</p>
+<p>强化碘盐（通常碘含量为70mcg/g）有助确保充足的碘摄入（150mcg/d）。孕妇的需要量比较高（220mcg/d），哺乳期乳母的需要量更高（290mcg/d）。</p>
+<p>在食用加碘盐的地区，碘缺乏症较为罕见，但在全球范围内却很常见。当碘化物摄入20微克 / 天时就可能出现碘缺乏症。</p>
+<h5 id="s23-h74">治疗参考文献</h5>
+<ol>
+<li>1.Zimmermann MB, Boelaert K.Iodine deficiency and thyroid disorders.<em>Lancet Diabetes Endocrinol.</em> 2015 Apr;3(4):286-95.doi: 10.1016/S2213-8587(14)70225-6</li>
+</ol>
+<h5 id="s23-h75">碘缺乏的症状和体征</h5>
+<p>受促甲状腺激素（TSH）影响，轻度或中度碘缺乏症患者中，甲状腺自身出现肥大，积聚碘化物，导致胶质性甲状腺肿。通常，患者的甲状腺功能维持正常；然而，严重碘缺乏的成年人可能会导致甲状腺功能减退（地方性黏液性水肿）。碘缺乏症患者可能出现生育能力下降，以及死胎、自发流产、围产儿和婴儿死亡率的危险性上升。</p>
+<p>孕妇严重缺碘会阻碍胎儿生长及脑部发育，有时会导致出生缺陷。先天性甲状腺功能减退症的表现可能包括智力障碍、聋哑、行走困难、身材矮小，有时还包括甲状腺功能减退（克汀病）。</p>
+<h5 id="s23-h76">碘缺乏症的诊断</h5>
+<ul>
+<li>甲状腺结构和功能的检查</li>
+</ul>
+<p>成人和儿童碘缺乏的诊断通常基于 甲状腺功能检查（主要为 TSH）、甲状腺肿大的体格检查，以及用于识别甲状腺功能和结构异常的影像学检查。
+所有新生儿都应测定TSH水平筛查甲状腺功能减退症。</p>
+<h5 id="s23-h77">碘缺乏症的治疗</h5>
+<ul>
+<li>补充碘或者给予左旋甲状腺素</li>
+</ul>
+<p>患有碘缺乏症的婴儿应该给予口服左旋甲状腺素，每天3mcg/kg，一天1次，持续一周；同时给予碘剂口服，每天50～90mcg，一天1次，持续数周，以迅速恢复甲状腺功能。</p>
+<p>儿童的治疗方案为每日服用90～120mcg碘和左甲状腺素，直至其能够自主合成甲状腺素。</p>
+<p>成人每天一次给予碘150mcg。碘缺乏引起的甲状腺功能减退症可通过给予左甲状腺素治疗。</p>
+<p>怀孕或哺乳期妇女应摄入足够的碘。在未定期摄入碘盐的地区，此类女性应每日摄入225至375微克碘。在美国和加拿大建议补充150微克碘，大多数（但非全部）产前维生素都含有此剂量。</p>
+<p>所有患者都应该检测血清中TSH的水平，直至其水平达到正常（如，5mcIU/mL）。</p>
+<h4 id="s23-h78">碘中毒</h4>
+<p>在人体内，碘（I）主要参与两种甲状腺激素 —— 甲状腺素（T4）与三碘甲状腺原氨酸（T3）的合成。</p>
+<p>自然环境中的碘主要通过饮食摄入人体。在成人中，吸收的碘化物约 80%
+会被甲状腺摄取。环境中的碘大部分存在于海水中；少量进入大气，经降雨进入近海的地下水与土壤。</p>
+<p>强化碘盐（通常碘含量为70mcg/g）有助确保充足的碘摄入（150mcg/d）。孕妇的需要量比较高（220mcg/d），哺乳期乳母的需要量更高（290mcg/d）。</p>
+<p>只有当碘摄入量&gt;1.1mg/d时才会发生慢性碘中毒。大多数人摄入过量碘的仍能维持正常的甲状腺功能。有些人摄入过量碘，特别是那些患有碘缺乏的人，会出现甲状腺功能亢进（巴塞多现象，Jod-
+Basedow）。奇怪的是，过量摄入的碘进入甲状腺后可能会抑制甲状腺激素的合成（称Wolff-Chaikoff效应）。碘中毒最终会导致高碘性甲状腺肿、
+甲状腺功能减退或黏液性水肿。</p>
+<p>大量碘化物可能导致口中金属味、唾液分泌增加、胃肠道刺激、痤疮样皮损。经常接受大剂量含碘的放射性造影剂或药物胺碘酮的患者需要监测甲状腺功能。</p>
+<p>碘中毒的<strong>诊断</strong> 通常依据 甲状腺功能测试 与影像学结果，并结合临床资料。测量碘排泄更具特异性，但通常不进行。</p>
+<p><strong>治疗</strong> 碘中毒的治疗包括纠正甲状腺功能异常，如果摄取过量，应该进行饮食调整。</p>
+<p>因碘过量所致的甲状腺功能减退多在停用过量碘后数周内可自行恢复；然而，部分患者可能持续性甲减，应长期给予甲状腺激素替代治疗。</p>
+<h4 id="s23-h79">铁缺乏</h4>
+<p>铁（Fe）是机体内血红蛋白、肌红蛋白和许多酶的组成成分。血红素铁主要存在于动物产品中。血红素铁比植物和谷物中的非血红素铁更容易吸收。在平衡膳食中，非血红素铁占&gt;85%。伴随动物性蛋白和维生素C的同时摄入，非血红素铁的吸收率也会上升。</p>
+<p>铁缺乏是世界上最常见的元素缺乏症。其发生的主要原因是：</p>
+<ul>
+<li>
+<p>铁摄入不足，常见于婴儿、青春期女孩和孕妇</p>
+</li>
+<li>
+<p>吸收不良（如乳糜泻）</p>
+</li>
+<li>
+<p>慢性出血，包括月经过多和胃肠道异常出血（如肿瘤、炎症性肠病、胃炎)</p>
+</li>
+</ul>
+<p>当病史无法明确识别缺铁原因时，确定其病因至关重要。患有缺铁症的中老年人应该接受内窥镜肠道检查，因为结肠癌引起的慢性出血是中老年人的一个严重原因。</p>
+<p>铁缺乏和缺铁性贫血在精英跑者和铁人三项运动员中很常见（1）。</p>
+<p>慢性肾病 和 炎症性肠病
+也与缺铁有关。慢性肾脏疾病患者，包括血液透析患者、炎症性肠病患者或其他慢性炎症性疾病患者，肝脏中铁调素的合成增加，干扰铁吸收，导致缺铁。然而，慢性炎症也会通过减少用于制造红细胞的铁的利用来增加血清铁，从而导致慢性病贫血并使铁状态的评估复杂化。</p>
+<p>当铁缺乏到一定程度时，可出现小细胞性贫血。</p>
+<p>除贫血外，铁缺乏可以引起异食癖（渴求非食物）与匙状甲，并与不宁腿综合征相关。罕见情况下，铁缺乏会因环后食管蹼导致吞咽困难。</p>
+<p>缺铁可能会加剧某些类型的心力衰竭；在这种情况下，患者可能会受益于铁替代（2–4 ）。</p>
+<p><strong>诊断</strong> 依靠全血细胞计数、血清铁蛋白和转铁蛋白饱和度（TSAT）测定。在缺乏状态下，铁蛋白水平往往较低（ 50 mcg/L），转铁蛋白饱和度通常
+20%（5）。</p>
+<p>极少情况下，仍不能明确诊断铁缺乏时，可能需要检查骨髓中的铁。</p>
+<p>铁缺乏的<strong>治疗</strong> 包括：如有可能，纠正病因（如治疗出血性肠肿瘤）。中、重度铁缺乏症患者和部分轻度缺乏症患者应该给予补充铁剂的治疗。</p>
+<h5 id="s23-h80">参考文献</h5>
+<ol>
+<li>
+<p>1.Coates A, Mountjoy M, Burr J.Incidence of Iron Deficiency and Iron Deficient Anemia in Elite Runners and Triathletes. <em>Clin J Sport Med.</em> 2017;27(5):493-498.doi:10.1097/JSM.0000000000000390</p>
+</li>
+<li>
+<p>2.Cheema B, Chokshi A, Orimoloye O, Ardehali H.Intravenous Iron Repletion for Patients With Heart Failure and Iron Deficiency: JACC State-of-the-Art Review. <em>J Am Coll Cardiol.</em> 2024;83(25):2674-2689.doi:10.1016/j.jacc.2024.03.4312</p>
+</li>
+<li>
+<p>3.Graham FJ, Guha K, Cleland JG, Kalra PR.Treating iron deficiency in patients with heart failure: what, why, when, how, where and who.<em>Heart.</em> 2024;110(20):1201-1207.Published 2024 Sep 25.doi:10.1136/heartjnl-2022-322030</p>
+</li>
+<li>
+<p>4.Cleland JGF, Kalra PA, Pellicori P, et al; IRONMAN Study Group.Intravenous iron for heart failure, iron deficiency definitions, and clinical response: the IRONMAN trial.<em>Eur Heart J.</em> 2024 Apr 21;45(16):1410-1426.doi: 10.1093/eurheartj/ehae086.Erratum in: <em>Eur Heart J.</em> 2024 Sep 29;45(36):3766.doi: 10.1093/eurheartj/ehae243</p>
+</li>
+<li>
+<p>5.DeLoughery TG, Jackson CS, Ko CW, Rockey DC.AGA Clinical Practice Update on Management of Iron Deficiency Anemia: Expert Review.<em>Clin Gastroenterol Hepatol.</em> 2024 Aug;22(8):1575-1583.doi: 10.1016/j.cgh.2024.03.046</p>
+</li>
+</ol>
+<h4 id="s23-h81">铁中毒</h4>
+<p>铁（Fe）是机体内血红蛋白、肌红蛋白和许多酶的组成成分。血红素铁主要存在于动物产品中。它的吸收率远高于植物与谷物中的非血红素铁。在平衡膳食中，非血红素铁含量&gt;85%。伴随动物性蛋白和维生素C的同时摄入，非血红素铁的吸收率也会上升。</p>
+<p>铁在机体内蓄积的原因如下：</p>
+<ul>
+<li>
+<p>在接受铁剂治疗时，摄入过量或摄入时间过长</p>
+</li>
+<li>
+<p>反复输血</p>
+</li>
+<li>
+<p>酒精性肝病</p>
+</li>
+<li>
+<p>服用的铁剂量过高</p>
+</li>
+</ul>
+<p>铁过载也可由遗传性铁过载疾病(血色素沉着症)所致，这是一种潜在致命但易治疗的遗传病，特征为铁吸收过多。在美国，血色素沉着症患者人数约&gt;100万。</p>
+<p>铁过量具有毒性，会导致呕吐、腹泻，以及肠道与其他器官损伤。</p>
+<p>铁中毒的<strong>诊断</strong> 基于临床表现，并通过血清铁、转铁蛋白饱和度和铁蛋白（&gt;600 mcg/L）浓度进行确认。</p>
+<p><strong>治疗</strong> 常用去铁敏（deferoxamine），其能够与铁结合并从尿中排出体外。血色素沉着症采用静脉切开术治疗。</p>
+<h4 id="s23-h82">锰缺乏症</h4>
+<p>锰（Mn）为机体骨骼构成所必需，也是几种酶类的组成成分，包括特异由锰激活的糖基转化酶和磷酸烯醇式丙酮酸羧基激酶。锰平均摄入量通常为1.6~2.3mg/d；吸收率为5%~10%。</p>
+<p><strong>锰 缺乏</strong>尚未得到明确证实。在一项实验研究中，严格限制锰摄入会导致皮炎和低胆固醇血症(1)。</p>
+<h5 id="s23-h83">参考文献</h5>
+<ol>
+<li>1.Friedman BJ, Freeland-Graves JH, Bales CW, et al.Manganese balance and clinical observations in young men fed a manganese-deficient diet.<em>J Nutr.</em> 1987 Jan;117(1):133-43.doi: 10.1093/jn/117.1.133</li>
+</ol>
+<h4 id="s23-h84">锰的毒性</h4>
+<p>锰（Mn）为机体骨骼构成所必需，也是几种酶类的组成成分，包括特异由锰激活的糖基转化酶和磷酸烯醇式丙酮酸羧基激酶。锰平均摄入量通常为1.6~2.3mg/d；吸收率为5%~10%。</p>
+<p><strong>锰 毒性</strong>
+采矿和精炼矿石的人主要面临风险，但即使是低水平的职业接触和受污染的食物（例如婴儿配方奶粉）或水也可能有害。长期接触会导致类似帕金森综合征或威尔逊病的神经系统症状，并且还可能改变心血管功能。治疗（可能无法缓解神经症状）包括停止暴露与螯合治疗。</p>
+<h4 id="s23-h85">钼缺乏症</h4>
+<p>钼（Mo）是某些辅酶的组成成分，为维持黄嘌呤氧化酶、亚硫酸盐氧化酶和醛氧化酶的活性所必需。</p>
+<p>先天性钼缺乏和营养性钼缺乏均曾有报道，但极少见
+(1)。1967年发现一名儿童患有先天性亚硫酸盐氧化酶缺乏症，表现为摄入足够的钼但不能合成钼辅酶，这种缺乏症导致智力迟缓、惊厥、强制性背痉挛和眼晶体脱位。</p>
+<p>一名长期接受全肠外营养的患者因缺钼而导致亚硫酸氧化酶活性降低，并出现亚硫酸盐中毒。症状包括心动过速、呼吸急促、头痛、恶心、呕吐、昏迷。实验室检查显示血液与尿液中亚硫酸盐、黄嘌呤水平升高，硫酸盐、尿酸水平降低。每日静脉给予
+300 微克钼酸铵后，患者显著恢复。</p>
+<h5 id="s23-h86">参考文献</h5>
+<ol>
+<li>1.Johannes L, Fu CY, Schwarz G.Molybdenum Cofactor Deficiency in Humans.<em>Molecules.</em> 2022 Oct 14;27(20):6896.doi: 10.3390/molecules27206896</li>
+</ol>
+<h4 id="s23-h87">钼毒性</h4>
+<p>钼（Mo）是某些辅酶的组成成分，为维持黄嘌呤氧化酶、亚硫酸盐氧化酶和醛氧化酶的活性所必需。</p>
+<p>过度暴露于钼可能与不良健康影响相关，但数据有限。在饮食或职业性钼暴露过量的成人中观察到类似痛风的关节疼痛和高尿酸血症，但因果关系尚未确定(1,2)。</p>
+<h5 id="s23-h88">参考文献</h5>
+<ol>
+<li>
+<p>1.Vyskocil A, Viau C.Assessment of molybdenum toxicity in humans.<em>J Appl Toxicol.</em> 1999 May-Jun;19(3):185-92.doi: 10.1002/(sici)1099-1263(199905/06)19:3&lt;185::aid-jat555&gt;3.0.co;2-z185::aid-jat555&gt;</p>
+</li>
+<li>
+<p>2.Seldén AI, Berg NP, Söderbergh A, Bergström BE.Occupational molybdenum exposure and a gouty electrician.<em>Occup Med (Lond).</em> 2005 Mar;55(2):145-8.doi: 10.1093/occmed/kqi018</p>
+</li>
+</ol>
+<h4 id="s23-h89">硒缺乏</h4>
+<p>硒（Se）是谷胱甘肽过氧化物酶的组成成分，该酶可代谢多不饱和脂肪酸生成的氢过氧化物。硒也是甲状腺激素脱碘酶的组成成分。一般来讲，硒作为抗氧化剂和维生素E共同发挥作用。硒的主要膳食来源包括面包、谷物、肉类、禽类、海鲜和蛋类（1）。</p>
+<p>一些流行病学研究发现，硒水平低下和癌症有关(2)。然而，最近的一项研究表明硒补充剂不能防止结肠直肠腺瘤患者手术切除后的复发（3)
+总的来说，没有证据表明硒补充剂可以预防癌症 (4)。</p>
+<p>根据硒摄入量不同，血浆硒含量为8～25mcg/dL (0.1-0.3 micromoles/L)不等。</p>
+<p>硒缺乏症极少见，尽管在新西兰和芬兰人群的硒摄入量只有30～50mcg/d，美国、加拿大为100～250mcg/d，也极少发生硒缺乏。</p>
+<p>在中国一些地区，硒平均摄入量为10～15mcg/d，硒缺乏导致克山病，这是一种地方性病毒性心肌病，主要影响儿童和年轻的妇女。这种心肌病可以通过口服亚硒酸钠50mcg/d预防，但不能治愈。</p>
+<p>接受长期全肠外营养的患者会出现硒缺乏，表现为肌肉疼痛、压痛；补充硒代蛋氨酸后症状缓解 (5)。</p>
+<p>在中国和俄罗斯的西伯利亚地区，处于生长发育中的儿童如果发生硒缺乏，可能演变成慢性骨关节病（Kashin-Beck病）。</p>
+<p>硒缺乏可能协同性地加重碘缺乏，导致甲状腺肿和甲状腺功能减退(6)。</p>
+<p><strong>诊断</strong> 硒缺乏症基于病史和体格检查，有时通过测量谷胱甘肽过氧化物酶活性或血浆硒水平，但这些检测方法都不易获取。</p>
+<p><strong>治疗</strong> 包括口服亚硒酸钠100mcg/d。</p>
+<h5 id="s23-h90">参考文献</h5>
+<ol>
+<li>
+<p>1.National Institutes of Health, Office of Dietary Supplements.Selenium Fact Sheet for Professionals.Accessed March 21, 2025.</p>
+</li>
+<li>
+<p>2.Hughes DJ, Duarte-Salles T, Hybsier S, et al.Prediagnostic selenium status and hepatobiliary cancer risk in the European Prospective Investigation into Cancer and Nutrition cohort.<em>Am J Clin Nutr.</em> 2016 Aug;104(2):406-14.doi: 10.3945/ajcn.116.131672</p>
+</li>
+<li>
+<p>3.Thompson PA, Ashbeck EL, Roe DJ, et al.Selenium supplementation for prevention of colorectal adenomas and risk of associated type 2 diabetes.<em>J Natl Cancer Inst.</em> 108 (12), 2016.doi: 10.1093/jnci/djw152</p>
+</li>
+<li>
+<p>4.Vinceti M, Filippini T, Del Giovane C, et al: Selenium for preventing cancer. <em>Cochrane Database Syst Rev</em> 1 (1):CD005195, 2018.doi:10.1002/14651858.CD005195.pub4</p>
+</li>
+<li>
+<p>5.van Rij AM, Thomson CD, McKenzie JM, Robinson MF.Selenium deficiency in total parenteral nutrition.<em>Am J Clin Nutr.</em> 1979 Oct;32(10):2076-85.doi: 10.1093/ajcn/32.10.2076</p>
+</li>
+<li>
+<p>6.Winther KH, Rayman MP, Bonnema SJ, Hegedus L: Selenium in thyroid disorders—essential knowledge for clinicians.<em>Nat Rev Endocrinol</em> 16:165–176, 2020.doi: 10.1038/s41574-019-0311-6</p>
+</li>
+</ol>
+<h4 id="s23-h91">硒中毒</h4>
+<p>硒 (Se)
+是谷胱甘肽过氧化物酶的一部分，可代谢由多不饱和脂肪酸形成的氢过氧化物。硒也是使甲状腺激素脱碘的酶的一部分。一般来讲，硒作为抗氧化剂和维生素E共同发挥作用。</p>
+<p>根据硒摄入量不同，血浆硒含量为8～25微克 / 分升 (0.1-0.3 微摩尔 / 升)不等。</p>
+<p>高剂量硒补充（&gt;900mcg/d）会导致中毒。</p>
+<p>硒中毒的症状主要是胃肠道紊乱（如恶心、腹泻）。其他表现包括脱发、指甲异常、皮炎、周围神经病变、疲劳、烦躁不安以及呼吸带有蒜臭味。</p>
+<p>至今血浆硒的毒性水平没有得到明确的界定。</p>
+<p><strong>诊断</strong> 硒中毒通常基于病史和体格检查。可以测量血液或尿液中的硒含量。</p>
+<p><strong>治疗</strong> 硒中毒的方法包括减少硒的摄入。</p>
+<h4 id="s23-h92">锌缺乏</h4>
+<p>锌（Zn）主要存在骨骼、牙齿、头发、皮肤、肝脏、肌肉、白细胞和睾丸中。锌是数百种酶的组成成分，包括许多烟酰胺腺嘌呤二核苷酸（NADH）脱氢酶、RNA与DNA聚合酶、DNA修复因子以及碱性磷酸酶、超氧化物歧化酶和碳酸酐酶
+(1)。</p>
+<p>含有高纤维和肌醇六磷酸的饮食（如，含全谷物面包）会降低锌的吸收。</p>
+<p>饮食正常的健康人群不可能发生锌缺乏。在以下情况下可能发生继发性锌缺乏：</p>
+<ul>
+<li>
+<p>服用利尿剂的患者</p>
+</li>
+<li>
+<p>患有糖尿病、镰状细胞病、慢性肾病、肝病、酒精使用障碍、慢性胃肠道疾病（吸收不良、乳糜泻和克罗恩病）的患者以及接受减肥手术后。</p>
+</li>
+<li>
+<p>患有应激性严重急性疾病（如脓毒症、烧伤、头部受伤）的患者</p>
+</li>
+<li>
+<p>在养老机构的老人、家庭病床的病人（常见）</p>
+</li>
+<li>
+<p>Infants and adults with general malnutrition</p>
+</li>
+</ul>
+<p>孕妇的锌缺乏可能导致胎儿畸形和低出生体重儿。</p>
+<p>儿童缺锌会导致生长迟滞、味觉和嗅觉受损（味觉减退）、性成熟迟缓、男性性腺功能减退和少精子症。在儿童或成人中，（锌缺乏）表现还包括脱发、免疫功能受损、厌食、皮炎、夜盲症、贫血、嗜睡、伤口愈合不良。怀孕期间缺锌可能会导致出生低体重和早产。</p>
+<p>对于营养不足的患者，若出现典型症状体征，且对锌补充剂有反应，临床医生应怀疑锌缺乏。然而，因为轻度锌缺乏的许多症状和体征是非特异性的，临床诊断比较困难。其他营养素缺乏，包括生物素、核黄素、必需脂肪酸缺乏，可能与锌缺乏表现相似，或同时存在。实验室诊断也很困难，需要特殊的采集技术。白蛋白水平低常见于缺锌，会使血清锌水平难以解释；尿液锌水平和头发中锌水平对于急性缺乏症的诊断是不可靠的。如果有条件的话，放射性核素检测锌含量更准确。</p>
+<p>缺锌的治疗包括元素锌1～3 mg/kg口服，每日1次，直至临床症状和体征消失。</p>
+<h5 id="s23-h93">肠病性肢端皮炎</h5>
+<p>肠病性肢端皮炎（一种罕见的常染色体隐性基因病）导致锌吸收不良。银屑病样皮炎好发于眼、鼻、口周围，臀部、会阴部，以及肢端部位。该病症也可导致脱发、甲沟炎、免疫力受损、复发性感染、生长迟滞和腹泻。通常在母乳喂养儿断乳后出现上述症状和体征。出现此类表现时，医生会怀疑肠病性肢端皮炎。每日口服1~3mg/kg的锌元素通常可导致完全缓解。</p>
+<p>锌缺乏</p>
+<p>肠病性肢端皮炎伴肛周和会阴皮炎</p>
+<p>可发生银屑病样皮炎。</p>
+<p>可发生银屑病样皮炎。</p>
+<p>© Springer Science+Business Media</p>
+<p>肠病性肢端皮炎伴严重肛周和会阴皮炎</p>
+<p>银屑病样皮炎已发展为局部红皮病。</p>
+<p>银屑病样皮炎已发展为局部红皮病。</p>
+<p>© Springer Science+Business Media</p>
+<p>肠病性肢端皮炎伴甲沟炎</p>
+<p>皮炎可累及指甲褶皱并发展为甲沟炎。</p>
+<p>皮炎可累及指甲褶皱并发展为甲沟炎。</p>
+<p>© Springer Science+Business Media</p>
+<p>小儿肠病性肢端皮炎</p>
+<p>可见的特征性发现包括脱发和面部银屑病样皮炎。</p>
+<p>可见的特征性发现包括脱发和面部银屑病样皮炎。</p>
+<p>© Springer Science+Business Media</p>
+<p>肠病性肢端皮炎的严重面部皮炎</p>
+<p>© Springer Science+Business Media</p>
+<p>肠病性肢端皮炎伴肛周和会阴皮炎</p>
+<p>可发生银屑病样皮炎。</p>
+<p>可发生银屑病样皮炎。</p>
+<p>© Springer Science+Business Media</p>
+<p>肠病性肢端皮炎伴严重肛周和会阴皮炎</p>
+<p>银屑病样皮炎已发展为局部红皮病。</p>
+<p>银屑病样皮炎已发展为局部红皮病。</p>
+<p>© Springer Science+Business Media</p>
+<p>肠病性肢端皮炎伴甲沟炎</p>
+<p>皮炎可累及指甲褶皱并发展为甲沟炎。</p>
+<p>皮炎可累及指甲褶皱并发展为甲沟炎。</p>
+<p>© Springer Science+Business Media</p>
+<p>小儿肠病性肢端皮炎</p>
+<p>可见的特征性发现包括脱发和面部银屑病样皮炎。</p>
+<p>可见的特征性发现包括脱发和面部银屑病样皮炎。</p>
+<p>© Springer Science+Business Media</p>
+<p>肠病性肢端皮炎的严重面部皮炎</p>
+<p>© Springer Science+Business Media</p>
+<h5 id="s23-h94">参考文献</h5>
+<ol>
+<li>1.Sandstead HH.Human zinc deficiency: discovery to initial translation.<em>Adv Nutr.</em> 2013 Jan 1;4(1):76-81.doi: 10.3945/an.112.003186</li>
+</ol>
+<h4 id="s23-h95">锌中毒</h4>
+<p>锌（Zn）主要存在于骨骼、牙齿、毛发、皮肤、肝脏、肌肉、白细胞与睾丸中。锌是数百种酶的组成成分，包括多种烟酰胺腺嘌呤二核苷酸（NADH）脱氢酶、RNA 与
+DNA 聚合酶、DNA 转录因子，以及碱性磷酸酶、超氧化物歧化酶、碳酸酐酶。</p>
+<p>成人锌摄入量的推荐上限为40mg/天；婴儿和儿童的上限较低。锌中毒非常少见。</p>
+<p>长期摄入元素锌（100-150 毫克 /
+天）会干扰铜代谢；并导致血铜水平降低、红细胞小细胞性改变、中性粒细胞减少、免疫功能受损；更高剂量仅能短期使用，且需密切随访患者。</p>
+<p>摄入更大剂量（200-800 毫克 / 天，通常因食用酸性食物或饮用镀锌容器盛装的饮品）会导致厌食、呕吐、腹泻。慢性锌中毒可导致铜缺乏，并可能导致神经损伤。</p>
+<p>金属烟热（也称为黄铜铸造工热或锌震颤）由吸入工业氧化锌烟雾引起，表现为发热、呼吸困难、恶心、乏力、肌痛、口中金属味。
+症状发作通常是在暴露后4〜12小时。在无锌环境中，症状通常 12-24 小时内缓解。</p>
+<p><strong>诊断</strong> 锌中毒通常是基于时间过程和接触史。</p>
+<p><strong>治疗</strong> 锌中毒包括消除对锌的接触；目前没有有效的解毒剂。</p>
+<h3 id="s23-h96">营养支持疗法</h3>
+<h4 id="s23-h97">营养支持疗法概述</h4>
+<p>许多营养不足的患者需要营养支持。营养支持旨在维持或增加瘦体重的比例。对于存在厌食或进食 /
+吸收障碍的部分患者，经口喂养可能存在困难。危重病人通常需要营养支持疗法（1, 2)。</p>
+<p>有时进行饮食行为测量可能促进经口的营养摄入量，包括以下内容：</p>
+<ul>
+<li>
+<p>鼓励进食</p>
+</li>
+<li>
+<p>加热或调味食物</p>
+</li>
+<li>
+<p>提供特别喜爱的食物</p>
+</li>
+<li>
+<p>鼓励少量定时多餐</p>
+</li>
+<li>
+<p>围绕用餐安排其他护理或活动</p>
+</li>
+<li>
+<p>给予辅助喂养</p>
+</li>
+<li>
+<p>与家人和/或朋友协调用餐时间</p>
+</li>
+</ul>
+<p>如果行为措施无效，则应考虑营养支持——口服营养、肠内营养或肠外营养——除非是临终或患有严重痴呆症的患者。</p>
+<h5 id="s23-h98">参考文献</h5>
+<ol>
+<li>
+<p>1.Compher C, Bingham AL, McCall M, et al.Guidelines for the provision of nutrition support therapy in the adult critically ill patient: The American Society for Parenteral and Enteral Nutrition [published correction appears in <em>JPEN J Parenter Enteral Nutr</em>. 2022 Aug;46(6):1458-1459. doi: 10.1002/jpen.2419]. <em>JPEN J Parenter Enteral Nutr</em>.2022;46(1):12-41.doi:10.1002/jpen.2267</p>
+</li>
+<li>
+<p>2.McClave SA, Taylor BE, Martindale RG, et al.Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.)[published correction appears in <em>JPEN J Parenter Enteral Nutr</em>. 2016 Nov;40(8):1200]. <em>JPEN J Parenter Enteral Nutr</em>.2016;40(2):159-211.doi:10.1177/0148607115621863</p>
+</li>
+</ol>
+<h5 id="s23-h99">营养需要量的预测</h5>
+<p>为了制订营养支持治疗的方案，需要预测营养的需要量，可以通过公式计算或者热量仪间接测算。间接量热法需要使用代谢车（一种封闭的再呼吸系统，根据氧气消耗和二氧化碳总产量确定能量消耗）。间接量热法是确定能量需求的首选方法，但它需要特殊的专业知识并且并不总是可用。因此，通常需估算总能量消耗与蛋白质需求量。</p>
+<h6 id="s23-h100">热量消耗</h6>
+<p>总能量消耗 (TEE) 根据患者的体重、活动水平和代谢压力程度（代谢需求）而变化。在成人中，TEE
+的范围很广，对于患有严重代谢压力（如创伤或烧伤）的人，TEE 可从每天每千克体重低至 20 千卡到每天每千克体重高至 45 千卡（1， 2）。</p>
+<p>TEE 等于以下各项的总和：</p>
+<ul>
+<li>
+<p>静止状态下代谢率（RMR，或者称作静止状态下热量需要量）一般占TEE的70％</p>
+</li>
+<li>
+<p>食物消化耗热（占TEE的10％）</p>
+</li>
+<li>
+<p>生理活动耗热（占TEE的20％）</p>
+</li>
+</ul>
+<p>营养不良可以使RMR降低至20％。增加代谢应激的情况（如危重症、感染、炎症、创伤、手术）会升高静息代谢率（RMR），但升高幅度很少超过 &gt;50%。</p>
+<p>相比于常用的哈里斯 - 本尼迪克特公式，米弗林 - 圣乔尔公式对静息代谢率的估算更为精准、误差更小，其计算结果与间接测热法的实测值偏差通常不超过 20%。</p>
+<p>可以通过将约 10%（对于久坐的人）和约 40%（对于重病患者）添加到 RMR 来估算 TEE。</p>
+<p>临床计算器</p>
+<h6 id="s23-h101">蛋白质需要量</h6>
+<p>健康人的蛋白质需要量估计为每天0.8克/千克体重，然而，以下情况可导致需要量增加(见表) ：</p>
+<ul>
+<li>
+<p>代谢增强的患者</p>
+</li>
+<li>
+<p>需要透析的肾衰竭患者</p>
+</li>
+<li>
+<p>患者年龄 &gt; 70岁</p>
+</li>
+</ul>
+<p>表格</p>
+<p>成人每日蛋白质需求量估算</p>
+<p>表格</p>
+<h3 id="s23-h102"></h3>
+<p>成人每日蛋白质需求量估算</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>成人每日蛋白质需求量估算病人情况</th>
+<th>需要量（克/千克体重/天）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>健康成年人</td>
+<td>0.8</td>
+</tr>
+<tr>
+<td>年龄&gt;70岁</td>
+<td>1.0</td>
+</tr>
+<tr>
+<td>未经透析的肾功能衰竭（肾小球滤过率 &lt; 25="" ml/分钟/1.73=""&gt;2)</td>
+<td>0.6–0.75</td>
+</tr>
+<tr>
+<td>需透析的肾衰竭</td>
+<td>1.2</td>
+</tr>
+<tr>
+<td>代谢应激（如危重症、创伤、烧伤、手术）</td>
+<td>1.2–2.0*</td>
+</tr>
+<tr>
+<td>* McClave SA, Taylor BE, Martindale RG, et al.Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.)[published correction appears in <em>JPEN J Parenter Enteral Nutr</em>. 2016 Nov;40(8):1200]. <em>JPEN J Parenter Enteral Nutr</em>.2016;40(2):159-211.doi:10.1177/0148607115621863</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>McClave SA, Taylor BE, Martindale RG, et al.Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.)[published correction appears in <em>JPEN J Parenter Enteral Nutr</em>. 2016 Nov;40(8):1200]. <em>JPEN J Parenter Enteral Nutr</em>.2016;40(2):159-211.doi:10.1177/0148607115621863</li>
+</ul>
+<h6 id="s23-h103">要求参考</h6>
+<ol>
+<li>
+<p>1.Compher C, Bingham AL, McCall M, et al.Guidelines for the provision of nutrition support therapy in the adult critically ill patient: The American Society for Parenteral and Enteral Nutrition [published correction appears in <em>JPEN J Parenter Enteral Nutr</em>. 2022 Aug;46(6):1458-1459]. <em>JPEN J Parenter Enteral Nutr</em>.2022;46(1):12-41.doi:10.1002/jpen.2267</p>
+</li>
+<li>
+<p>2.McClave SA, Taylor BE, Martindale RG, et al.Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.)[published correction appears in <em>JPEN J Parenter Enteral Nutr</em>. 2016 Nov;40(8):1200. doi: 10.1177/0148607116670155]. <em>JPEN J Parenter Enteral Nutr</em>.2016;40(2):159-211.doi:10.1177/0148607115621863</p>
+</li>
+</ol>
+<h5 id="s23-h104">营养支持疗法的疗效评估</h5>
+<p>目前尚无评价营养支持效果的金标准。对于重度体重不足的患者，临床医生可通过体重指数（BMI）的变化进行评估，目标是将体重增加至正常 BMI
+范围。然而，常规使用 BMI
+作为营养支持反应的指标可能会受到液体增加（常见于肠外营养）而不是真正的瘦体重增加的限制。可以监测身体成分分析和身体脂肪分布评估，但可能需要诊所或医院可能没有的专门设备。监测营养支持的临床反应很重要，包括伤口愈合、力量改善和耐力改善。（更多评估信息请参见
+营养不良评估：体格检查。</p>
+<p>如果患者需要长期营养支持，可以通过以下方法评估瘦体重的增长： 身体成分测量。</p>
+<p>其他测量方法如氮平衡和肌肉强度测量也可用于评估对营养支持的反应，但它们的使用受到可用性的限制。</p>
+<p>氮平衡测定：氮平衡测定值能够反映体内蛋白质供需平衡的状态，等于氮摄入量和氮消耗量之间的差值。正氮平衡（即摄入量大于消耗量）表明蛋白质摄入量是适宜的，精确测量是不切实际的，但估算有助于评估营养支持的效果，特别是当进行连续测量（例如，每周1至2次）时：</p>
+<ul>
+<li>
+<p>氮的摄入量可以通过蛋白质的摄入量来推算：氮（克）等于蛋白质（克）/6.25。</p>
+</li>
+<li>
+<p>估计的氮丢失包括尿氮丢失（通过精确收集24小时尿并测量其尿素氮含量来估算）、粪便丢失（若有排便，按1克/天估算；若无排便，可忽略不计）以及非显性与其他未测量丢失（按3克估算）。</p>
+</li>
+</ul>
+<p>肌肉力量间接反映了瘦体重的增加。可通过握力计进行定量测量，或通过电生理方法（通常用电极刺激尺神经）测量。</p>
+<p>急相蛋白质的测定：血清中某些蛋白质测定，尤其是半衰期短的蛋白质（如前白蛋白、视黄酸结合蛋白和转铁蛋白等）能够用于判断营养支持疗法的效果。但是应该注意，这些蛋白质与炎症的关系更为密切
+(1)。</p>
+<p>临床计算器</p>
+<h6 id="s23-h105">评估响应参考</h6>
+<ol>
+<li>1.Evans DC, Corkins MR, Malone A, et al.The Use of Visceral Proteins as Nutrition Markers: An ASPEN Position Paper [published correction appears in <em>Nutr Clin Pract</em>. 2021 Aug;36(4):909]. <em>Nutr Clin Pract</em>.2021;36(1):22-28.doi:10.1002/ncp.10588</li>
+</ol>
+<h5 id="s23-h106">关键点</h5>
+<ul>
+<li>
+<p>行为性措施可避免营养支持的需要。</p>
+</li>
+<li>
+<p>根据患者的体重、性别、活动水平及代谢应激程度（如因危重症、创伤、烧伤或近期手术），预测其能量需求。</p>
+</li>
+<li>
+<p>正常蛋白质的需要量是0.8克/千克/天，但是，如果年龄&gt;70岁或者患者患有肾功能衰竭和代谢应激状态，则应该调整供给量。</p>
+</li>
+<li>
+<p>使用伤口愈合、力量改善和耐力改善等临床指标来评估对营养支持的反应。</p>
+</li>
+<li>
+<p>如果患者需要长期营养支持，则可以通过测量身体成分来评估瘦体重的增长。</p>
+</li>
+</ul>
+<h4 id="s23-h107">肠道内营养</h4>
+<p>肠道内营养适用于那些消化道功能正常，但是不能经口摄入或者不愿意进食的病人 (1)。</p>
+<p>与肠外营养相比，肠内营养具有以下优点：</p>
+<ul>
+<li>
+<p>能够较好地保留和利用消化道的原有结构和功能</p>
+</li>
+<li>
+<p>价格比较低廉</p>
+</li>
+<li>
+<p>治疗引起的并发症比较少，尤其是感染方面</p>
+</li>
+</ul>
+<p>肠道内营养的<strong>适应证</strong> 包括：</p>
+<ul>
+<li>
+<p>长期的厌食症患者</p>
+</li>
+<li>
+<p>蛋白质-热能营养不良</p>
+</li>
+<li>
+<p>昏迷或者意识障碍者</p>
+</li>
+<li>
+<p>吞咽困难 继发于中风或其他神经系统疾病</p>
+</li>
+<li>
+<p>肝功能衰竭</p>
+</li>
+<li>
+<p>因头部或颈部损伤导致不能经口进食的病人</p>
+</li>
+<li>
+<p>其他的重症病人（如烧伤）伴随代谢应激（负荷增加）</p>
+</li>
+<li>
+<p>机械通气且无法经口摄入营养者</p>
+</li>
+</ul>
+<p>其他适应症可能包括手术前营养不良患者的营养优化、大规模肠切除术后进行小肠适应治疗的患者（稳定后）或需要基于肽的肠内配方的吸收不良性疾病（例如克罗恩病）患者的营养优化。</p>
+<h5 id="s23-h108">参考文献</h5>
+<ol>
+<li>1.Bechtold ML, Brown PM, Escuro A, et al.When is enteral nutrition indicated?. <em>JPEN J Parenter Enteral Nutr</em>.2022;46(7):1470-1496.doi:10.1002/jpen.2364</li>
+</ol>
+<h5 id="s23-h109">肠内管类型和放置位置</h5>
+<p>如果需要管饲≤4到6周，通常使用由硅胶或聚氨酯制成的小口径软质鼻胃管或鼻肠管（例如，鼻十二指肠管、鼻空肠管）。</p>
+<p>若鼻损伤 / 畸形导致经鼻置管困难，或需要管饲 &gt; 4至6周后，应放置胃造瘘管或空肠造瘘管。</p>
+<p>空肠造口术置管适用于那些不适宜采用胃造口术的病人（例如出现胃切除手术，梗阻部位接近空肠的病人）。但与普遍认知不同，这类管道的气管支气管误吸风险并不低于胃造瘘管。空肠造口管很容易脱落，应该用于必须有空肠通路的患者（例如，食管切除术或胃切除术后）。</p>
+<p>对于接受机械通气的患者，可以放置口胃管或其他口肠管。</p>
+<h3 id="s23-h110"></h3>
+<p>经验与提示</p>
+<ul>
+<li>使用空肠造口管进行气管支气管误吸的风险与使用胃造口管的风险一样高。</li>
+</ul>
+<hr />
+<p>对于意识清醒的患者，可在床边盲置鼻胃管或鼻肠管；通过放射线照相确认放置是否正确。否则，可以通过内窥镜、手术或介入放射学放置管子。选择通常取决于医生的能力和患者的偏好；然而，如果无法进行内窥镜和放射线放置、技术上不可行或不安全（例如，由于肠道上覆），则可使用手术放置。可以根据情况选择开腹或者腹腔镜的方式。</p>
+<p>（参见 如何插入鼻胃管.)</p>
+<h5 id="s23-h111">肠内营养配方</h5>
+<p>肠内营养的液体配方可能是聚合物、部分水解或完全水解的。有针对特定疾病的处方。模块化产品可以调整喂养方案以满足患者的个人需求。</p>
+<p><strong>聚合物配方</strong>
+含有完整的蛋白质、碳水化合物和脂肪，有些配方还含有添加的纤维。这些产品旨在提供完整、均衡的饮食并满足微量营养素的需求。它们是最常用的公式。市售的大多数产品不含乳糖；含乳产品通常采用无乳糖牛奶制作，适用于经口食用，而非肠内管饲。由搅拌食品制成的配方奶粉也可在市场上买到，也可以在家里制作。</p>
+<p><strong>部分或完全水解的配方</strong> 的蛋白质被分解为小肽（部分水解）或游离氨基酸（完全水解，有时称为要素配方）。这些配方脂肪含量低，但中链甘油三酯 (MCT)
+油的脂肪比例较高。这些配方适用于存在吸收障碍性疾病的患者。部分或完全水解的配方可供商业购买。</p>
+<p><strong>特殊配方</strong>
+包括部分水解或完全水解配方，也包括针对肾病或糖尿病等特定疾病设计的配方。其他针对特定疾病的配方包括支持伤口愈合或改变对创伤或代谢压力的免疫反应的配方。一些特殊配方可以满足重要的临床需求（例如，对于需要限制钾、磷和液体的肾衰竭患者），而其他特殊配方可能没有强有力的证据证明临床结果证明其费用是合理的。专门的配方可供商业购买。</p>
+<p><strong>模块化产品</strong>
+含有单一营养素，有时含有两种营养素。除了市售的聚合物配方外，还可以使用蛋白质模块化产品来增加对高蛋白质需求患者的总蛋白质输送量。对于需要额外能量而不需要额外蛋白质的患者，可以使用仅含碳水化合物和脂肪的组合产品；这些产品通常混入食物中，但可用于补充肠内配方。纤维模块化产品包括可溶性纤维或可溶性和不溶性纤维的混合物，适合需要额外纤维来帮助控制腹泻或便秘的患者。市售有模块化营养产品。</p>
+<h5 id="s23-h112">肠内营养管理</h5>
+<p>肠内营养管理取决于喂食管的类型和对喂食的耐受性。</p>
+<p><strong>鼻胃管或胃造口管喂养</strong> 可以每天多次以推注方式喂食。推注喂养更符合生理学，可能更适合病情稳定的糖尿病患者，因为它允许 胰岛素
+根据每次注射的碳水化合物含量来调整剂量。每日配方总量分为 4-6 次喂养，通过注射器经管道注入，或通过抬高的营养袋重力输注。管饲期间及管饲后 1-2
+小时，患者应保持
+30-45°直立坐姿，以降低吸入性肺炎的发生率，并借助重力促进胃排空。如果患者因恶心或呕吐而无法耐受推注喂养（且改变肠内配方后症状没有改善），则可能需要持续喂养。</p>
+<p><strong>鼻十二指肠、鼻空肠或空肠造口管喂养</strong>
+需要肠内喂养泵。推注喂养并不合适，因为小肠没有足够的储存容量来在短时间内容纳大量的配方奶。喂食通常从连续输注开始，然后可以在较短的时间内以较高的速率输注（即循环），以允许患者在日常生活活动中有一些时间不进食。与推注喂养相同，管饲期间患者应保持
+30-45° 直立坐姿，以降低吸入性肺炎风险。</p>
+<p><strong>泵辅助喂养</strong> 可以以 20 至 30 毫升/小时的速度开始，然后每 4 至 8 小时增加 10 至 20
+毫升/小时，直到达到提供目标容量所需的目标速度。配方目标容量为患者能量需求除以配方的千卡 / 毫升（例如：每日能量需求 2400 千卡、配方为 1 千卡 /
+毫升时，每日容量为 2400 毫升；若持续输注，则速率为 100 毫升 /
+小时）。如果临床医生担心患者可能无法耐受肠内配方（例如出现腹部不适、腹胀或腹泻），则可以从较低的速度开始幽门后喂养，并缓慢推进。空肠喂养的最大速率通常为
+125 毫升/小时；但是，有些患者可能可以耐受更高的速率。</p>
+<p><strong>推注喂养</strong> 通常从所需目标量的一半开始，然后通过后续的推注喂养，直到达到目标量和频率。</p>
+<p><strong>需水量</strong> 必须通过肠内通路装置用注射器进行额外的水冲洗。配方奶的热量密度范围为 1.0 至 2.0 kcal/mL；随着浓度的增加，每 kcal
+水分含量会减少。临床医生应计算患者的水需求量（肠内营养的常用方法是使用 1 mL 水/提供 kcal
+热量），从公式中减去提供的水量（从制造商的产品信息中获得），然后将剩余的水量分成 4 至 6
+次/天的冲水量。有空肠通路的患者可能无法耐受大量水冲洗（例如，&gt; 150至200毫升），并且可能需要更频繁的小量冲洗以满足补水需求。建议每 4 小时至少用
+30
+毫升水冲洗一次，以保持管道通畅。随药物给予的水也应计入患者的总输水量。对于住院患者，可以通过静脉输液补充液体不足，特别是当液体丢失（例如由于呕吐、腹泻、出汗或发烧）超过正常量时。</p>
+<h5 id="s23-h113">肠道内营养治疗的并发症</h5>
+<p>肠内营养的并发症很常见，而且有些可能很严重（见表)。</p>
+<p>表格</p>
+<p>肠内营养并发症</p>
+<p>表格</p>
+<h3 id="s23-h114"></h3>
+<p>肠内营养并发症</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>肠内营养并发症并发症</th>
+<th>产生的影响</th>
+<th>注释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>与饲管相关</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>饲管置入</td>
+<td>鼻、咽或食管损伤鼻窦炎</td>
+<td>管道（尤其是粗管道）会刺激组织，导致组织糜烂。可以引起鼻窦孔阻塞。</td>
+</tr>
+<tr>
+<td>管腔阻塞</td>
+<td>管饲受阻</td>
+<td></td>
+</tr>
+<tr>
+<td>过稠的管饲制剂可能造成管腔的阻塞，特别在使用小口径饲管的情况下。此时使用胰腺酶或者其他市售制剂缓慢灌注可能疏通阻塞定期用水冲洗管道可以减少堵塞的风险。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>鼻胃管放置误入颅腔</td>
+<td>脑创伤、感染</td>
+<td>在头面部严重受伤的情况下，如果患者的颅骨筛板已经断裂，很容易造成鼻胃管放置时误入颅腔。</td>
+</tr>
+<tr>
+<td>鼻胃管或者经口放置胃饲管时误入气管</td>
+<td>肺炎</td>
+<td></td>
+</tr>
+<tr>
+<td>有反应的患者会立即出现咳嗽与恶心。在那些反应迟钝的病人中，饲管误入气管后，临床症状可能不明显；如果不及时发现，灌输的制剂将进入肺部引起肺炎。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>胃造瘘管或空肠造瘘管移位</td>
+<td>腹膜炎</td>
+<td>管道移位后，可能被误置入腹膜腔。若管道最初是通过侵入性技术放置的，更换会更困难，且更易引发并发症。</td>
+</tr>
+<tr>
+<td><strong>与配方相关</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>患者对配方中的某个主要营养素不耐受</td>
+<td>腹泻、消化道不适、*恶心、呕吐以及肠系膜缺血（偶发）</td>
+<td></td>
+</tr>
+<tr>
+<td>多达20%的患者和50%的危重患者出现不耐受现象。推注喂养更常导致不耐受。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>渗透性腹泻</td>
+<td>频繁的稀便</td>
+<td>山梨醇常存在于经喂养管给予的液体制剂中，会加重腹泻。</td>
+</tr>
+<tr>
+<td>营养素失衡</td>
+<td>电解质紊乱、高血糖、容量超负荷、高渗状态</td>
+<td>应频繁监测体重及血电解质、血糖、镁、磷水平（第一周每日监测）。</td>
+</tr>
+<tr>
+<td><strong>其他</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>管饲液反流或口咽分泌物排出困难</td>
+<td>气道误吸入</td>
+<td>如果患者有其中一种情况，即使管子放置正确并且床头抬高，也可能会发生吸入。</td>
+</tr>
+<tr>
+<td>*胃肠道不适可能有其他原因，包括：长期未进食导致胃萎缩、顺应性下降；喂养容量过大导致腹胀；幽门功能障碍导致胃排空延迟。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>*胃肠道不适可能有其他原因，包括：长期未进食导致胃萎缩、顺应性下降；喂养容量过大导致腹胀；幽门功能障碍导致胃排空延迟。</p>
+<h5 id="s23-h115">关键点</h5>
+<ul>
+<li>
+<p>肠道内营养适用于那些消化道功能正常，但是不能经口摄入或者不愿意进食的病人。</p>
+</li>
+<li>
+<p>如果预计肠道内营养治疗的时间&gt;4～6周，常常需要施行胃造口术或者空肠造口术放置饲管。</p>
+</li>
+<li>
+<p>聚合配方是最常用的类型，通常也是最易使用的配方。</p>
+</li>
+<li>
+<p>管饲期间及管饲后 1-2 小时，保持患者 30-45° 直立坐姿，以降低医院获得性吸入性肺炎的发生率，并借助重力促进胃排空。</p>
+</li>
+<li>
+<p>定期检查患者是否出现管饲相关并发症（如管道相关、配方相关、误吸）。</p>
+</li>
+</ul>
+<h4 id="s23-h116">肠外营养（PN）</h4>
+<h5 id="s23-h117">(全肠道外营养)</h5>
+<p>肠外营养（PN）按定义是经静脉（IV）给予的。PN 可以通过外周或中心静脉接入装置输注，具体取决于溶液的渗透压。</p>
+<p>外周 PN 可通过外周静脉通路装置输注。溶液的渗透压应≤900 mOsm/L。渗透压较高的溶液可能会引起血栓性静脉炎。</p>
+<p>中央 PN 需要中央静脉通路装置以确保安全输注，因为为中央 PN 配制的溶液的渗透压 &gt; 900 mOsm/L。</p>
+<p>对于胃肠道完整的患者，不应常规使用PN。相对于 肠道内营养，PN具有以下缺点：</p>
+<ul>
+<li>
+<p>更多并发症</p>
+</li>
+<li>
+<p>胃肠道的结构和功能保存较差</p>
+</li>
+<li>
+<p>成本较高</p>
+</li>
+</ul>
+<h5 id="s23-h118">肠外营养的适应症</h5>
+<p>对于胃肠道功能丧失，或存在需要完全肠道休息的疾病的患者，PN 可能是唯一可行的选择，例如以下情况 (1)：</p>
+<ul>
+<li>
+<p>溃疡性结肠炎某些阶段</p>
+</li>
+<li>
+<p>肠梗阻</p>
+</li>
+<li>
+<p>某些儿科消化道疾病（如先天性畸形、长期腹泻）的病人</p>
+</li>
+<li>
+<p>由于外科手术造成的短肠综合征</p>
+</li>
+</ul>
+<h6 id="s23-h119">适应症参考文献</h6>
+<ol>
+<li>1.Worthington P, Balint J, Bechtold M, et al.When Is Parenteral Nutrition Appropriate?. <em>JPEN J Parenter Enteral Nutr</em>.2017;41(3):324-377.doi:10.1177/0148607117695251</li>
+</ol>
+<h5 id="s23-h120">营养要求和配方含量</h5>
+<p>PN 要求患者补充水分，通常为 25 至 40 mL/kg 体重/天。对于需要限制液体摄入的患者，其水分需求量较低；能量、氨基酸、脂质、维生素和矿物质（见表
+）。</p>
+<p>需要PN的儿童可能有不同的液体需求，需要更多的能量（高达120千卡/公斤/天）和氨基酸（高达2.5或3.5克/公斤/天）。</p>
+<p>表格</p>
+<p>成人每日肠外营养的基本需求</p>
+<p>表格</p>
+<h3 id="s23-h121"></h3>
+<p>成人每日肠外营养的基本需求</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>成人每日肠外营养的基本需求<strong>营养素</strong></th>
+<th><strong>需要量</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>水分（/kg体重•d）</td>
+<td>25–40 毫升</td>
+</tr>
+<tr>
+<td>*<em>热量<em>（/kg体重•d）</em></em></td>
+<td></td>
+</tr>
+<tr>
+<td>内科病人</td>
+<td>25–35 千卡</td>
+</tr>
+<tr>
+<td>外科术后病人</td>
+<td>25–35 千卡</td>
+</tr>
+<tr>
+<td>代谢负担加重的病人</td>
+<td>30–45千卡</td>
+</tr>
+<tr>
+<td>重症患者，BMI 为 30–50 千克/平方米2</td>
+<td>11–14 千卡/千克实际体重</td>
+</tr>
+<tr>
+<td>重症患者，BMI &gt; 50 kg/m2</td>
+<td>22–25 千卡/公斤理想体重</td>
+</tr>
+<tr>
+<td><strong>氨基酸（/kg体重•d）</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>内科病人</td>
+<td>1.0–2.0 克</td>
+</tr>
+<tr>
+<td>外科术后病人</td>
+<td>1.5～2.0克</td>
+</tr>
+<tr>
+<td>危重症/高代谢病人</td>
+<td>1.2–2.0 克</td>
+</tr>
+<tr>
+<td>连续性肾脏替代治疗</td>
+<td>1.5～2.5克</td>
+</tr>
+<tr>
+<td>患有 I 级或 II 级肥胖的重症患者</td>
+<td>≥2g/kg理想体重</td>
+</tr>
+<tr>
+<td>重症患者，伴有 III 级肥胖</td>
+<td>≥2.5克/公斤理想体重</td>
+</tr>
+<tr>
+<td><strong>矿物质</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>乙酸盐</td>
+<td>根据需要维持酸碱平衡</td>
+</tr>
+<tr>
+<td>钙</td>
+<td>10～15毫当量</td>
+</tr>
+<tr>
+<td>氯</td>
+<td>根据需要维持酸碱平衡</td>
+</tr>
+<tr>
+<td>铬</td>
+<td>≤ 10 微克</td>
+</tr>
+<tr>
+<td>铜</td>
+<td>0.3～0.5毫克</td>
+</tr>
+<tr>
+<td>镁</td>
+<td>8～20毫当量</td>
+</tr>
+<tr>
+<td>锰</td>
+<td>55微克</td>
+</tr>
+<tr>
+<td>磷</td>
+<td>20–40 毫摩尔</td>
+</tr>
+<tr>
+<td>钾</td>
+<td>1 - 2毫当量/千克</td>
+</tr>
+<tr>
+<td>硒</td>
+<td>60–100 微克</td>
+</tr>
+<tr>
+<td>钠</td>
+<td>1 - 2毫当量/千克</td>
+</tr>
+<tr>
+<td>锌</td>
+<td>3～5毫克</td>
+</tr>
+<tr>
+<td><strong>维生素</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>维生素C</td>
+<td>200毫克</td>
+</tr>
+<tr>
+<td>生物素</td>
+<td>60 mcg</td>
+</tr>
+<tr>
+<td>钴胺素（维生素 B12）</td>
+<td>5 mcg</td>
+</tr>
+<tr>
+<td>叶酸（叶酸）</td>
+<td>600 mcg</td>
+</tr>
+<tr>
+<td>烟酸</td>
+<td>40 mg</td>
+</tr>
+<tr>
+<td>泛酸</td>
+<td>15 mg</td>
+</tr>
+<tr>
+<td>维生素B6</td>
+<td>6毫克</td>
+</tr>
+<tr>
+<td>核黄素</td>
+<td>3.6 mg</td>
+</tr>
+<tr>
+<td>硫胺素（维生素 B1）</td>
+<td>6毫克</td>
+</tr>
+<tr>
+<td>维生素 A</td>
+<td>990 微克</td>
+</tr>
+<tr>
+<td>维生素 D</td>
+<td>5 mcg</td>
+</tr>
+<tr>
+<td>维生素 E</td>
+<td>10 mg</td>
+</tr>
+<tr>
+<td>维生素 K</td>
+<td>150 微克</td>
+</tr>
+<tr>
+<td>*体温每升高 1℃，能量需求量增加 12%。</td>
+<td></td>
+</tr>
+<tr>
+<td>数据来自 美国肠外和肠内营养学会。Appropriate Dosing for Parenteral Nutrition (ASPEN</td>
+<td></td>
+</tr>
+<tr>
+<td>Recommendations).2019.Accessed August 26, 2024.</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>*体温每升高 1℃，能量需求量增加 12%。
+数据来自 美国肠外和肠内营养学会。Appropriate Dosing for Parenteral Nutrition (ASPEN
+Recommendations).2019.Accessed August 26, 2024.</p>
+<h5 id="s23-h122">肠外营养解决方案</h5>
+<p>可以使用无菌技术制备个体化 PN 溶液。对于个体化的 PN 溶液，可根据实验室结果和临床状况的变化调整电解质。</p>
+<p>对于没有资源制定个性化解决方案的机构，可以提供标准化、商业化的 PN 解决方案。</p>
+<p>还可以将标准维生素和微量元素制剂添加到 PN 中以满足微量营养素需求。PN 解决方案的稳定性取决于许多因素。临床医生应避免向标准化 PN
+溶液中添加电解质，以避免电解质沉淀的风险。由于对 PN 溶液进行修改可能会降低稳定性，因此修改（例如，添加电解质或其他物质）应由经验丰富的药剂师进行审查。</p>
+<p>PN 常量营养素组成随溶液类型不同而变化：</p>
+<ul>
+<li>
+<p>外周 PN：降低氨基酸和葡萄糖浓度以维持低渗透压，热量主要来自脂肪</p>
+</li>
+<li>
+<p>中心 PN：提高氨基酸与葡萄糖 浓度，以较少的容量提供更多能量</p>
+</li>
+</ul>
+<p>氨基酸剂量是根据患者计算的蛋白质需求量而定的。</p>
+<p>混合油脂质乳剂的出现改变了 PN 中的脂质给药方法，旨在平衡营养供应与潜在的不利影响。大豆油富含 omega-6
+多不饱和脂肪酸，与促炎和免疫抑制作用有关。因此，对于重症患者，100% 大豆油制成的传统脂质乳剂的剂量应限制在 &lt; 1=""
+g/kg/天，但对于病情稳定的患者，剂量可高达="" 1="" g/kg/天。混合油脂质乳剂包括大豆油、橄榄油、中链甘油三酯="" (mct)=""
+和=""&gt;鱼油，其 omega-6 多不饱和脂肪酸含量较低，且能够提供更高的总脂肪输送量。对于成人（稳定和危重患者），可以给予 1 至 1.5
+g/kg/天的橄榄油和大豆油的脂质乳剂混合物，而 1 至 2 g/kg/天的大豆油、MCT、橄榄油和 鱼油 可以给予。在美国，100% 鱼油
+脂肪乳剂尚未获准用于成人，但可用于治疗患有肠衰竭相关肝病的儿童。应由经验丰富的药剂师审查额外的剂量考虑因素（例如药物添加剂；钙、磷和镁含量），以确保溶液的稳定性。美国肠外和肠内营养学会已发布了有关脂肪乳剂适当剂量的建议（1，
+2）。</p>
+<p>如果氨基酸和脂质提供的总能量少于所需的总能量，一般用一水葡萄糖来弥补不足。然而，碳水化合物的最大摄入量通常为 5
+毫克/千克/分钟；超过这个量可能会导致高血糖。此外，喂养过多的能量会导致过量二氧化碳的产生和脂肪肝；喂养过多通常归因于碳水化合物输送过多。使用混合油脂质乳剂可以降低碳水化合物的输送量，并可能有助于减少过量碳水化合物输送的并发症。</p>
+<p>PN 溶液的体积、类型和浓度因患者因素而异，例如伴随疾病和年龄：</p>
+<ul>
+<li>
+<p>对于患有心脏、肝脏或肾脏衰竭的患者：限制体积（液体）的摄入量</p>
+</li>
+<li>
+<p>对于糖尿病患者：混合油脂肪乳剂，采用推荐剂量范围的上限，以便减少 葡萄糖 的供给量</p>
+</li>
+<li>
+<p>新生儿应该给予比较低浓度的葡萄糖（17%～18％）。</p>
+</li>
+</ul>
+<h6 id="s23-h123">溶液参考</h6>
+<ol>
+<li>
+<p>1.Mirtallo JM, Ayers P, Boullata J, et al.ASPEN Lipid Injectable Emulsion Safety Recommendations, Part 1: Background and Adult Considerations [published correction appears in <em>Nutr Clin Pract</em>. 2022 Apr;37(2):482]. <em>Nutr Clin Pract</em>.2020;35(5):769-782.doi:10.1002/ncp.10496</p>
+</li>
+<li>
+<p>2.Cober MP, Gura KM, Mirtallo JM, et al.ASPEN lipid injectable emulsion safety recommendations part 2: Neonate and pediatric considerations. <em>Nutr Clin Pract</em>.2021;36(6):1106-1125.doi:10.1002/ncp.10778</p>
+</li>
+</ol>
+<h5 id="s23-h124">肠外营养管理</h5>
+<p>与任何中心静脉导管一样，在导管插入和维护期间必须使用严格的无菌技术。中心管的PN管腔不应用于任何其他目的。应每24小时更换一次外置管，使用当天的第一个PN溶液袋。美国肠外和肠内营养学会建议使用
+1.2 微米在线过滤器和 PN，以减少颗粒物的暴露（1）。敷料应保持无菌，通常每 48 小时采用严格无菌技术更换一次。</p>
+<p>如果在医院外进行 PN，则必须教会患者及其护理伙伴适当的管路护理、PN 给药以及并发症（包括感染症状）的识别。必须安排合格的家庭护理。</p>
+<p>PN 溶液通常在第一天以 100 至 150 g 葡萄糖开始。第一天的初始 PN 量可能会受到限制，因此可能需要额外的 IV 液体来满足液体需求。</p>
+<p>应根据电解质和临床稳定性来推进 PN。若患者出现高血糖，应监测血糖浓度并给予常规胰岛素。其他类型的胰岛素 均不能与 PN 溶液配伍。接受 PN
+治疗的患者在输注溶液时的目标血糖水平为 &lt; 180="" mg/dl="" (10="" mmol/l)。常规的=""&gt;胰岛素
+可以根据需要直接添加到PN溶液中。典型的起始剂量是 1 单位常规胰岛素/10 克葡萄糖；患有糖尿病的患者可能需要额外的
+胰岛素。与内分泌学家的合作可以帮助优化血糖管理。</p>
+<h6 id="s23-h125">管理参考</h6>
+<ol>
+<li>1.Worthington P, Gura KM, Kraft MD, et al.Update on the Use of Filters for Parenteral Nutrition: An ASPEN Position Paper. <em>Nutr Clin Pract</em>.2021;36(1):29-39.doi:10.1002/ncp.10587</li>
+</ol>
+<h5 id="s23-h126">肠外营养监测</h5>
+<p>如有可能，由医师、营养师、药剂师和护士组成的跨学科营养小组应监测患者。</p>
+<p>应进行全血细胞计数分析。应频繁监测体重、电解质、镁、磷、血尿素
+氮及肌酐（例如：住院患者每日监测，门诊患者每周监测）。应每6小时监测一次血糖，直至患者及其血糖水平稳定。应每周至少监测一次肝脏检查，但如果检查结果异常，可能需要更频繁地监测。对于接受脂肪乳剂的住院患者，应每周至少监测两次甘油三酯水平。要持续记录液体出入量。</p>
+<p>在病人的情况稳定后，血液样本的测定次数可以减少。输注 PN 期间不应进行血液检查。</p>
+<p>全面营养评估（包括 BMI计算， 人体测量， 和 身体成分分析)
+应根据患者的临床状况重复进行。对于重症患者，可能需要更频繁地调整营养评估，而对于病情稳定并接受 PN 的门诊患者，则可能需要较少地调整营养评估。</p>
+<p>临床计算器</p>
+<h5 id="s23-h127">肠外营养的并发症</h5>
+<p>大约5%～10%的PN置管患者存在与中心静脉置管相关的并发症。</p>
+<p>自美国疾控中心（CDC）发布强调导管置入无菌技术及置入部位皮肤护理的指南后，<strong>导尿管相关脓毒症</strong>
+子发生率有所下降(1)。专门从事包括导管插入在内的各种操作的专科医生和护士团队的增加也使与导管相关的感染发生率下降。</p>
+<p>通过改变 PN 管理，例如避免过度喂养、维持最佳血糖浓度和使用混合油脂质乳剂，已经减少了与 PN 相关的感染并发症。</p>
+<p><strong>血糖异常</strong>
+很常见。可以通过经常监测血糖浓度、相应调节TPN制剂中胰岛素含量、或者根据情况采取皮下注射胰岛素的方法防止高血糖发生。突然停止持续的高浓度葡萄糖输注可引发低血糖。治疗上应该根据低血糖的程度酌情处理。治疗上应该根据低血糖的程度酌情处理，对于短期出现的低血糖患者可以给予50％葡萄糖静脉注射，低血糖持续时间比较长的患者应该在恢复中央静脉PN输注之前给予5%～10％葡萄糖输注24小时。</p>
+<p><strong>肝性并发症</strong> 包括肝功能衰竭、肝脏肿大伴肝痛、高氨血症，这些情况可以发生在各年龄阶段，但是最常见于婴儿，尤其是未成熟儿中（因为肝脏功能未发育成熟）。</p>
+<p>肝功能异常在TPN治疗的初期非常可能发生急性肝功能异常，表现为转氨酶、胆红素和碱性磷酸酶水平升高，这些指标的延迟出现或者持续升高可能与过量输注氨基酸有关。急性肝功能异常的发病机理仍不清楚，涉及的致病因素可能涉及胆汁郁积和炎症。少数病人可能发展成为肝脏进行性纤维化，鱼油脂肪乳剂可能有益；在儿童中，100%
+鱼油脂肪乳剂是治疗这种并发症的挽救性疗法。</p>
+<p>出现任何类型肝性并发症的婴儿都应该限制氨基酸的入量，每天不超过1克/kg体重。</p>
+<p><strong>血清电解质和矿物质异常</strong>
+一般通过调整后续的输液来纠正；如果急需纠正，应立即开始恰当的外周静脉输液。如果给予的配方制剂正确，一般不会出现维生素和矿物质的缺乏。升高的血尿素氮可能反映脱水，这可以通过外周静脉给予5%葡萄糖的游离水或增加PN中提供的水量来纠正。</p>
+<p>当患者每日能量需求较高、需摄入大量液体时，可能发生<strong>容量超负荷</strong> （体重日增加&gt;1 千克提示该情况）。具有管理 PN 专业知识的药剂师应审查 PN
+溶液以确定是否可以减少溶液的体积。</p>
+<p><strong>代谢性骨病，</strong>
+或称骨矿物质减少（骨质疏松或骨软化症），发生于部分接受PN治疗&gt;3个月的患者中。其发病机制尚不明确。疾病进展期可引发严重的关节周围痛、下肢痛及背痛。</p>
+<p><strong>脂肪乳剂的副作用</strong> 表现为呼吸困难、皮肤过敏反应、恶心、头痛、背痛、出汗、头晕）并不常见，但可能早期出现，尤其是当脂肪乳剂输注速率&gt;1.0 千卡 /
+千克体重 /
+小时时。可以发生暂时性的高脂血症，尤其在肝、肾衰竭的病人中，但是通常不需进行治疗。脂肪乳剂的迟发性不良反应包括肝大、肝酶轻度升高、脾大、血小板减少、白细胞减少；在合并呼吸窘迫综合征的早产儿中，还可能出现肺功能异常。暂时性或者持续地减慢甚至停止脂肪乳剂输注可以避免或者减轻这些副作用。</p>
+<p><strong>胆囊性并发症</strong>
+包括胆石病、胆囊内容物淤积和胆囊炎。这些并发症的发生或者加重可能与长期的胆囊活动停滞有关。如果每天20%～30％的热量由脂肪提供，以及每天保持数小时内不输入葡萄糖，可以刺激胆囊收缩，有助于防止胆囊性并发症发生。采用经口摄入或者肠道内营养都有助于缓解胆囊性并发症。对于部分发生胆汁郁积的病人，给予甲硝唑（metronidazole）、熊脱氧胆酸（ursodeoxycholic
+acid，优思弗）、苯巴比妥或者缩胆囊素（cholecystokinin）治疗有效。</p>
+<h6 id="s23-h128">并发症参考</h6>
+<ol>
+<li>1.Centers for Disease Control and Prevention (CDC): Guidelines for the Prevention of Intravascular Catheter-Related Infections (2011).Accessed May 9, 2024.</li>
+</ol>
+<h5 id="s23-h129">关键点</h5>
+<ul>
+<li>
+<p>对于消化道功能丧失的病人，或者因为某种疾病而需要肠道完全休息的病人，考虑进行静脉营养。</p>
+</li>
+<li>
+<p>计算水、能量、氨基酸、脂质、维生素和矿物质的需求。</p>
+</li>
+<li>
+<p>需根据患者年龄与器官功能状态选择营养液；新生儿，以及心、肾、肝功能受损的患者，需要不同的营养液配方。</p>
+</li>
+<li>
+<p>中央静脉插管的置入与维护需遵循严格无菌原则。</p>
+</li>
+<li>
+<p>需密切监测患者是否出现并发症（如中心静脉通路相关并发症；血糖、电解质、矿物质水平异常；肝或胆囊受累；脂肪乳剂反应；容量超负荷或脱水）。</p>
+</li>
+</ul>
+<h4 id="s23-h130">为濒死或患有严重痴呆症的病人提供营养支持</h4>
+<p>厌食症 或食欲减退在 临终患者中很常见。</p>
+<p>可增加口服摄入量的措施有：</p>
+<ul>
+<li>
+<p>采取灵活的喂养计划</p>
+</li>
+<li>
+<p>缓慢进食</p>
+</li>
+<li>
+<p>提供少量的或者特别喜爱的食物</p>
+</li>
+</ul>
+<p>某些抗抑郁药物、甲地孕酮（megestrol
+acetate）和屈大麻酚（dronabinol）具有刺激食欲的作用。甲氧氯普胺能够促进胃的排空，因此也具有促进食欲的功效，但是要服用1～2周后才能达到有效峰值。</p>
+<p>晚期痴呆最终导致无法进食;对受影响的病人有时需要采用肠内营养。但是没有确凿证据表明这种管饲营养能够延长生命、提供舒适感、改善功能或者防止并发症。</p>
+<p>肠内与肠外营养会引起不适，通常不用于临终患者，或因痴呆而无法进食的患者。病人的家庭成员可能难以接受放弃营养支持疗法的做法，但是他们应该懂得，病人自行选择进食的方式会使自己感觉更舒适。采用吸管吸取水和易于吞咽的食物也是有益的方法。支持性护理（包括良好的口腔卫生，如刷牙、必要时用棉签与冰屑湿润口腔、涂抹唇膏）可从生理与心理层面安抚患者及提供照护的家属。
+应鼓励患者参与临终关怀计划，这样可以提供必要的支持。</p>
+<p>在决定是否采用侵入性营养支持疗法时，应该向处于焦虑中的家庭成员提供耐心的咨询服务（见肠外营养和肠内营养）。姑息治疗医师接受过专门训练，可安抚患者与家属；建议尽早咨询姑息治疗团队。</p>
+<h3 id="s23-h131">营养不良</h3>
+<h4 id="s23-h132">营养不良概述</h4>
+<p>营养不足是营养不良的一种类型。（营养不良还包括营养过剩。）营养不良可能是由于营养摄入不足、吸收不良、代谢受损、腹泻引起的营养损失或营养需求增加（如在快速生长和营养需求增加的时期或疾病[例如癌症、感染]中发生的情况）造成的。当热量和必需营养素的摄入量长期不足，不足以满足一个人的营养需求时，就会发生慢性营养不良。营养不足的发展具有阶段性：若由厌食引起，进展可能较缓慢；若由快速进展的癌症相关恶病质引起，则可能进展极快。首先是血液与组织中的营养素水平发生变化，随后细胞内的生化功能与结构出现改变。最后，临床症状和体征显现。诊断依据病史、体格检查、体成分分析，有时还需实验室检查（如白蛋白）。</p>
+<p>营养不良是一个全球性的问题（1）。联合国粮食及农业组织报告指出，2022年全球约7.35亿人（占全球人口的9.2%）面临饥饿问题，该数据以营养不良发生率进行衡量。这一数字比
+2019 年 COVID-19 大流行前报告的人数多出 1.22
+亿人。疫情对全球各地区的影响程度不同，随后经济增长与复苏速度亦存在差异，从而进一步影响了世界不同地区营养不良的发生率。例如，非洲地区营养不良的患病率从2021年的19.4%上升至2022年的19.7%，增加了1100万人。相比之下，在亚洲，营养不良发生率从2021年的8.8%下降到2022年的8.5%，减少了超过1200万人。</p>
+<h5 id="s23-h133">参考文献</h5>
+<ol>
+<li>1.Food and Agriculture Organization of the United Nations.Food Security and Nutrition Around the World.Accessed September 15, 2025.</li>
+</ol>
+<h5 id="s23-h134">营养不良的危险因素</h5>
+<p>营养不良是由社会、文化和政治因素造成的。贫困仍然是低收入、中等收入和高收入国家营养不良的主要原因。战争、内乱、人口过剩、不安全的住房条件、传染病、流行病和城市化都可能导致营养不良。</p>
+<p>营养不良在某些时期（即婴儿期、幼儿期、青春期、怀孕期、母乳喂养期和老年期）尤其值得关注，因为这些情况涉及快速生长和/或增加对营养的需求。</p>
+<h6 id="s23-h135">婴幼儿期</h6>
+<p>婴幼儿需要比较多的热量和必需营养素，因此特别容易罹患营养不足。根据世界卫生组织（WHO）的数据，2022 年估计有 1.49 亿 5
+岁以下儿童发育迟缓（身高低于年龄标准），4500 万儿童消瘦（体重低于身高标准[1]）。蛋白质-能量营养不良（PEU—以前称为蛋白质-
+能量营养不良）是新生儿和1至4岁儿童死亡的重要原因（2）。全球范围内喂养不足的婴幼儿也存在铁、碘、叶酸、维生素A和锌缺乏的风险（3）。</p>
+<p>纯母乳喂养的婴儿应补充维生素 D，因为母乳中通常不含足够水平的 维生素 D（4）；此外，如母亲为严格素食者（纯素饮食），婴儿还可能发生 维生素 B12
+缺乏（5）。</p>
+<p>由于生长发育加速，处于青春期儿童的营养素需要量也相应增加。神经性厌食症尤其易影响青春期女性。</p>
+<h6 id="s23-h136">妊娠期和哺乳期</h6>
+<p>怀孕期间（以支持怀孕和胎儿生长的代谢需求）和母乳喂养期间对营养的需求增加。同时在妊娠期间可能发生诸如异食癖（摄入没有营养价值的物质，如粘土和木炭等）这样的饮食不当行为。缺铁性贫血是妊娠期贫血最常见的原因（6）。叶酸缺乏引起的贫血在服用口服避孕药的女性中也较为常见（7）。在妊娠后期，维生素D缺乏比较常见，可以导致儿童先天性的骨密度低下
+(8)。对于怀孕或哺乳的女性，临床医生可能需要推荐饮食计划或膳食补充剂，特别是在营养状况受损的情况下。</p>
+<h6 id="s23-h137">老年人</h6>
+<p>老年人患营养不良的风险较高，因为他们的营养需求在增加，而能量需求却通常在减少。这种差异需要食用营养丰富的食物。</p>
+<p>衰老（即使无疾病或膳食缺乏）会导致肌少症（瘦体重进行性丢失），通常从 40 岁后开始。营养不良会导致肌肉减少症（9）。</p>
+<p>肌少症的病因包括：</p>
+<ul>
+<li>
+<p>生理活动减少</p>
+</li>
+<li>
+<p>膳食摄入量的减少</p>
+</li>
+<li>
+<p>血清中白介素（特别是白介素-6）的水平上升</p>
+</li>
+<li>
+<p>生长激素和辅助生长因子（胰岛素样生长因子-3）的水平下降</p>
+</li>
+<li>
+<p>就男性老年人而言，男性激素的水平下降</p>
+</li>
+</ul>
+<p>基础代谢率在新生儿期通常逐渐升高，持续至约1岁，随后下降，并在成年期（20～60岁）趋于稳定（10）。60
+岁以后，基础代谢率下降（主要由于去脂体重减少所致）。</p>
+<p>老年人营养不良常由食物摄入减少所致，其原因广泛，主要包括以下因素（11，12）：</p>
+<ul>
+<li>
+<p>降低胃底平滑肌的容受性舒张</p>
+</li>
+<li>
+<p>增加胆囊收缩素的释放和活性（产生饱腹感）</p>
+</li>
+<li>
+<p>增加瘦素（脂肪细胞产生的一种促使机体减少摄食的激素）</p>
+</li>
+<li>
+<p>味觉和嗅觉减退也影响食欲，但通常只轻微减少食物摄取量。</p>
+</li>
+<li>
+<p>抑郁症（常见病因）及其他情绪障碍</p>
+</li>
+<li>
+<p>痴呆</p>
+</li>
+<li>
+<p>药物副作用</p>
+</li>
+</ul>
+<p>偶尔，神经性厌食症（有时在老年患者中称为迟发性厌食症）会干扰进食（11）。
+牙科疾病限制了咀嚼和消化食物的能力。吞咽困难是常见的（例如，由于中风、食管念珠菌病或口腔干燥症）。贫困导致的食物不安全亦可能限制营养素的获取。</p>
+<p>在养老机构中的老年人也非常容易罹患蛋白质－热量营养不良（13）。他们（老年人）可能出现认知混乱，可能无法表达饥饿感或食物偏好。他们中某些人可能已经丧失自己进食的能力。同时他们的咀嚼和吞咽能力非常低下，常使得护理人员没有足够的耐心在冗长单调的过程中喂给足够的食物。</p>
+<h6 id="s23-h138">某些疾病和处理措施</h6>
+<p>糖尿病可能减慢胃排空并降低吸收（14）。</p>
+<p>肠道切除术以及某些其他胃肠道手术（例如胃肠道旁路手术）也可能会影响脂溶性维生素、维生素 B12、钙和铁的吸收（15）。</p>
+<p>此外，麦麸性肠病、胰腺功能低下等也可能引起吸收不良。吸收障碍可能会导致铁缺乏和骨质疏松症。</p>
+<p>某些慢性疾病（如癌症、晚期HIV感染）可引起厌食。</p>
+<p>感染、创伤、甲亢、重度烧伤和长期发热都可能由于代谢增强而增加营养的需要量。任何引起各种细胞因子水平上升的疾病状态都可以导致肌肉萎缩、脂肪分解、血浆白蛋白水平下降和食欲下降。</p>
+<h6 id="s23-h139">素食和纯素食饮食</h6>
+<p>遵循素食或纯素饮食的人可能出现维生素B12、维生素B2、烟酸、碘、锌、钙、钾和硒缺乏（16）。</p>
+<h6 id="s23-h140">时尚膳食</h6>
+<p>许多流行饮食法因不摄入特定食物或食物类别而导致维生素、矿物质和蛋白质缺乏（17）。</p>
+<h6 id="s23-h141">药物和营养添加剂</h6>
+<p>许多药物（例如食欲抑制剂、地高辛、胰高血糖素样肽-1 [GLP-1]
+受体激动剂）会降低食欲；其他会损害营养吸收或新陈代谢。一些药物和其他物质（例如兴奋剂）具有分解代谢作用。
+还有些药物可以影响许多营养素的吸收，例如抗癫痫药物可以造成多种维生素的吸收障碍。</p>
+<h6 id="s23-h142">酒精或物质依赖</h6>
+<p>有酒精或物质依赖的病人可能会忽视他们的营养需求
+(18)。同时他们的营养吸收和代谢功能常常受到损害。酒精使用障碍可导致镁、锌以及包括维生素B1在内的某些维生素缺乏。</p>
+<h6 id="s23-h143">风险因素参考文献</h6>
+<ol>
+<li>
+<p>1.World Health Organization (WHO).Infant and young child feeding, 2021.December 20, 2023.Accessed September 15, 2025.</p>
+</li>
+<li>
+<p>2.Global Burden of Disease Child and Adolescent Health Collaboration, Kassebaum N, Kyu HH, et al.Child and Adolescent Health From 1990 to 2015: Findings From the Global Burden of Diseases, Injuries, and Risk Factors 2015 Study. <em>JAMA Pediatr.</em> 2017;171(6):573-592.doi:10.1001/jamapediatrics.2017.0250</p>
+</li>
+<li>
+<p>3.Bailey RL, West Jr KP, Black RE.The epidemiology of global micronutrient deficiencies.<em>Ann Nutr Metab.</em> 2015;66(Suppl 2):22-23.</p>
+</li>
+<li>
+<p>4.Tan ML, Abrams SA, Osborn DA.Vitamin D supplementation for term breastfed infants to prevent vitamin D deficiency and improve bone health. <em>Cochrane Database Syst Rev.</em> 2020;12(12):CD013046.Published 2020 Dec 11.doi:10.1002/14651858.CD013046.pub2</p>
+</li>
+<li>
+<p>5.Wirthensohn M, Wehrli S, Ljungblad UW, Huemer M.Biochemical, Nutritional, and Clinical Parameters of Vitamin B12 Deficiency in Infants: A Systematic Review and Analysis of 292 Cases Published between 1962 and 2022. <em>Nutrients.</em> 2023;15(23):4960.Published 2023 Nov 29.doi:10.3390/nu15234960</p>
+</li>
+<li>
+<p>6.James AH. Iron Deficiency Anemia in Pregnancy. <em>Obstet Gynecol.</em> 2021;138(4):663-674.doi:10.1097/AOG.0000000000004559</p>
+</li>
+<li>
+<p>7.Shere M, Bapat P, Nickel C, et al.Association Between Use of Oral Contraceptives and Folate Status: A Systematic Review and Meta-Analysis.<em>J Obstetric Gynaecol Canada.</em> 2015;37(5):430-438.https://doi.org/10.1002/jbmr.2138</p>
+</li>
+<li>
+<p>8.Zhu K, Whitehouse A, Hart P, et al.Maternal vitamin D status during pregnancy and bone mass offspring at 20 years of age: A prospective cohort study.<em>J Bone Mineral Res.</em> 2014;29(5):1088-1095.https://doi.org/10.1002/jbmr.2138</p>
+</li>
+<li>
+<p>9.Beaudart C, Sanchez-Rodriguez D, Locquet M, et al.Malnutrition as a Strong Predictor of the Onset of Sarcopenia.<em>Nutrients.</em> 2019, 11(12), 2883; https://doi.org/10.3390/nu11122883</p>
+</li>
+<li>
+<p>10. Pontzer H, Yamada Y, Sagayama H, et al.Daily energy expenditure through the human life course.<em>Science.</em> 2021;373(6556):808-812.DOI: 10.1126/science.abe5017</p>
+</li>
+<li>
+<p>11.Cruz-Jentoft AJ, Volkert D.Malnutrition in Older Adults. <em>N Engl J Med.</em> 2025;392(22):2244-2255.doi:10.1056/NEJMra2412275</p>
+</li>
+<li>
+<p>12.Morley JE.Decreased food intake with aging.<em>J Gerontol: Series A.</em> 2001;56:81-88.https://doi.org/10.1093/gerona/56.suppl_2.81</p>
+</li>
+<li>
+<p>13.Volkert D, Beck AM, Cederholm T, et al.ESPEN guideline on clinical nutrition and hydration in geriatrics. <em>Clin Nutr.</em> 2019;38(1):10-47.doi:10.1016/j.clnu.2018.05.024</p>
+</li>
+<li>
+<p>14.Goyal RK.Gastric Emptying Abnormalities in Diabetes Mellitus. <em>N Engl J Med.</em> 2021;384(18):1742-1751.doi:10.1056/NEJMra2020927</p>
+</li>
+<li>
+<p>15.Utrilla Fornals A, Costas-Batlle C, Medlin S, et al.Metabolic and Nutritional Issues after Lower Digestive Tract Surgery: The Important Role of the Dietitian in a Multidisciplinary Setting. <em>Nutrients.</em> 2024;16(2):246.Published 2024 Jan 12.doi:10.3390/nu16020246</p>
+</li>
+<li>
+<p>16.Yannakoulia M, Scarmeas N.Diets. <em>N Engl J Med.</em> 2024;390(22):2098-2106.doi:10.1056/NEJMra2211889</p>
+</li>
+<li>
+<p>17.Anderson K.Popular fad diets: An evidence-based perspective. <em>Prog Cardiovasc Dis.</em> 2023;77:78-85.doi:10.1016/j.pcad.2023.02.001</p>
+</li>
+<li>
+<p>18.Jeynes KD, Gibson EL.The importance of nutrition in aiding recovery from substance use disorders: A review. <em>Drug Alcohol Depend.</em> 2017;179:229-239.doi:10.1016/j.drugalcdep.2017.07.006</p>
+</li>
+</ol>
+<h5 id="s23-h144">营养不良的症状和体征</h5>
+<p>症状因营养不足的病因与类型而异（例如蛋白质-能量营养不良、维生素缺乏症）。</p>
+<h5 id="s23-h145">营养不良的评估</h5>
+<p>应该依据临床病史和膳食调查、体格检查、身体成分测定，以及某些特殊实验室检验的结果进行诊断。已经提出了明确的共识标准，但尚未得到普遍采纳（1)。</p>
+<h6 id="s23-h146">病史</h6>
+<p>病史应包括关于</p>
+<ul>
+<li>
+<p>膳食摄入量——见 简易营养评估 (MNA)，这是一种营养筛查和评估工具，可以识别年龄≥65岁的营养不良或有营养不良风险的患者（2)</p>
+</li>
+<li>
+<p>慢性疾病：参见Global Diet Quality Score (GDQS)（全球饮食质量评分），这是一种快速评估非妊娠、非哺乳期育龄妇女营养不良和慢性疾病风险的方法（3）</p>
+</li>
+<li>
+<p>近期的体重变化</p>
+</li>
+<li>
+<p>营养不良的危险因素包括药物和酒精摄入。</p>
+</li>
+</ul>
+<p>3 个月内非故意性体重丢失≥10％（相对于日常体重），提示存在营养不足的可能性极高 (1,
+4)。社会史采集应包含：食物安全相关问题，以及患者购物与烹饪的能力。</p>
+<p>系统回顾应注重了解是否存在各种营养缺乏的临床表现（见表）。例如夜间视力下降可能反映维生素A缺乏的可能。</p>
+<p>表格</p>
+<p>营养缺乏症的临床症状和体征</p>
+<p>表格</p>
+<h3 id="s23-h147"></h3>
+<p>营养缺乏症的临床症状和体征</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>营养缺乏症的临床症状和体征部位/系统</th>
+<th>症状和体征</th>
+<th>缺乏的营养素</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>一般表现</td>
+<td>消瘦</td>
+<td>热量</td>
+</tr>
+<tr>
+<td>皮肤</td>
+<td>皮疹</td>
+<td>多种维生素、锌、必需脂肪酸</td>
+</tr>
+<tr>
+<td>暴露于阳光下的皮肤出现皮疹</td>
+<td>烟酸（糙皮病）</td>
+<td></td>
+</tr>
+<tr>
+<td>容易出血、瘀伤</td>
+<td>维生素C或维生素K</td>
+<td></td>
+</tr>
+<tr>
+<td>毛发和指甲</td>
+<td>毛发稀疏或脱落</td>
+<td>蛋白质</td>
+</tr>
+<tr>
+<td>白发早现</td>
+<td>硒</td>
+<td></td>
+</tr>
+<tr>
+<td>指甲匙状变（向上卷曲）</td>
+<td>铁</td>
+<td></td>
+</tr>
+<tr>
+<td>眼睛</td>
+<td>夜盲</td>
+<td>维生素A</td>
+</tr>
+<tr>
+<td>角膜软化（角膜干燥和云翳）</td>
+<td>维生素A</td>
+<td></td>
+</tr>
+<tr>
+<td>口腔</td>
+<td>唇炎和舌炎</td>
+<td>核黄素 ， 烟酸 ， 吡哆醇 ，铁</td>
+</tr>
+<tr>
+<td>齿龈出血</td>
+<td>维生素C、核黄素</td>
+<td></td>
+</tr>
+<tr>
+<td>肢端</td>
+<td>水肿</td>
+<td>蛋白质</td>
+</tr>
+<tr>
+<td>神经系统</td>
+<td>袜套 - 手套样分布的感觉异常或麻木</td>
+<td>硫胺（脚气病）</td>
+</tr>
+<tr>
+<td>手足搐愵</td>
+<td>钙、镁</td>
+<td></td>
+</tr>
+<tr>
+<td>认知与感觉功能障碍</td>
+<td>硫胺素，烟酸，吡哆醇，维生素B12</td>
+<td></td>
+</tr>
+<tr>
+<td>痴呆</td>
+<td>硫胺素、烟酸，维生素B12</td>
+<td></td>
+</tr>
+<tr>
+<td>骨骼肌肉</td>
+<td>肌肉萎缩</td>
+<td>蛋白质</td>
+</tr>
+<tr>
+<td>骨骼畸形（如膝内翻、膝外翻、脊柱弯曲）</td>
+<td>维生素D、钙</td>
+<td></td>
+</tr>
+<tr>
+<td>骨压痛</td>
+<td>维生素D</td>
+<td></td>
+</tr>
+<tr>
+<td>关节痛或水肿</td>
+<td>维生素C</td>
+<td></td>
+</tr>
+<tr>
+<td>胃肠道</td>
+<td>腹泻</td>
+<td>蛋白质、烟酸、叶酸、维生素B12</td>
+</tr>
+<tr>
+<td>腹泻和味觉障碍</td>
+<td>锌</td>
+<td></td>
+</tr>
+<tr>
+<td>吞咽困难或吞咽痛（由于Plummer-Vinson综合征所致）</td>
+<td>铁</td>
+<td></td>
+</tr>
+<tr>
+<td>内分泌系统</td>
+<td>甲状腺肿大</td>
+<td>碘</td>
+</tr>
+</tbody>
+</table></div>
+<h6 id="s23-h148">体格检查</h6>
+<p>体格检查应常规进行</p>
+<ul>
+<li>
+<p>测量身高和体重</p>
+</li>
+<li>
+<p>检查身体的脂肪分布</p>
+</li>
+<li>
+<p>瘦体重的人体测量学评估</p>
+</li>
+</ul>
+<p><strong>体质指数</strong> （BMI =体重[kg]/身高[m]2）通过身高调整体重。如果BMI
+&lt;&gt;5）。虽然这些研究结果对诊断营养不良很有用，并且敏感度也是可接受的，但它们都缺乏特异性。</p>
+<p>临床计算器</p>
+<p><strong>上臂中部肌肉面积</strong>
+可用于估算瘦体重。这个指标由三头肌的皮下脂肪厚度（TSF）和中上臂围长度二者计算得出。测定方法应在患者肌肉松弛的状态下，测定右臂三头肌的皮下脂肪厚度以及同侧上臂中点的臂围周长。男性的平均上臂围约为34.1厘米，女性为31.9厘米（6）。上臂中部肌肉面积（cm2）的计算公式如下：</p>
+<p>这个公式校正了测定时脂肪和骨骼对上臂围的干扰影响，上臂中部肌肉面积的平均值，男性为54 ± 11 cm2，女性为30 ± 7 cm2。若测量值低于该标准的
+75%（依年龄而异），提示瘦体重耗竭(见表 )。测定值可以因生理活动、遗传因素和年龄的影响而出现个体差异。</p>
+<p>表格</p>
+<p>成人上臂中部肌肉面积</p>
+<p>表格</p>
+<h3 id="s23-h149"></h3>
+<p>成人上臂中部肌肉面积</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>成人上臂中部肌肉面积标准（%）</th>
+<th>男性（cm2）</th>
+<th>女性（cm2）</th>
+<th>肌容积</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>100 ± 20*</td>
+<td>54 ± 11</td>
+<td>30 ± 7</td>
+<td>正常</td>
+</tr>
+<tr>
+<td>75</td>
+<td>40</td>
+<td>22</td>
+<td>临界</td>
+</tr>
+<tr>
+<td>60</td>
+<td>32</td>
+<td>18</td>
+<td>减少</td>
+</tr>
+<tr>
+<td>50</td>
+<td>27</td>
+<td>15</td>
+<td>消瘦</td>
+</tr>
+<tr>
+<td>*上臂中部肌肉量均值±1个标准差。</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>数据来源于美国国家健康与营养调查（NHANES）I和II。</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>*上臂中部肌肉量均值±1个标准差。
+数据来源于美国国家健康与营养调查（NHANES）I和II。</p>
+<p>体格检查应重点关注特定营养缺乏症的体征。
+应寻找如水肿、肌肉萎缩和皮肤改变等蛋白质－热量营养不良的体征。同时也应该注意某些营养缺乏的诱发因素，例如牙齿问题。应评估精神状态，因为抑郁或者认知能力损害可以导致体重下降。</p>
+<p>以下评估工具可能有用：</p>
+<ul>
+<li>
+<p>营养不良筛查工具(MST)是一种两题筛查工具，旨在识别住院老年患者的营养不良。评分≥2分表示有营养不良风险,而评分 0～1 表示无风险（7）。</p>
+</li>
+<li>
+<p>营养不良通用筛查工具(MUST)由英国肠外肠内营养协会设计。该工具根据患者的BMI、非故意性体重减轻史以及因急性疾病导致未来体重减轻的可能性,将患者分为营养不良低、中、高风险(4)。</p>
+</li>
+<li>
+<p>广泛使用的主观全面评估（SGA）综合了来自患者病史（如体重减轻、摄入量变化、胃肠道症状）、体格检查结果（如肌肉和皮下脂肪减少、水肿、腹水）以及临床医生对患者营养状况的判断。</p>
+</li>
+<li>
+<p>简易营养评价量表 (MNA®)已通过验证，并得到广泛应用，尤其是在老年患者群体中。MNA 包含 18 个计分问题，分为四个部分：人体测量、综合评估、饮食史和代谢压力。可能的总分是30分；分数≥24表示营养状况正常，分数在17到23.5之间表示营养不良风险，分数&lt;&gt;8–10）。微型营养评定简表（MNA-SF）仅包含 6 项内容，因此使用更快捷简便。如果得分≤11分（总分14分），则表明存在营养不良的风险，此时应进行进一步的评估以确诊营养不良的情况（11）。</p>
+</li>
+<li>
+<p>简化的营养状态评估问卷（SNAQ）是一种预测社区居住老年人未来体重丢失的简单、有效的评价方法，可以使用（12）。</p>
+</li>
+</ul>
+<h3 id="s23-h150"></h3>
+<p>简化的营养状态评估问卷（SNAQ）</p>
+<hr />
+<h6 id="s23-h151">检查</h6>
+<p>很难规定哪些实验室的检验内容是必需的，应该根据病人的具体情况来决定。若病因明确且可纠正（如野外生存情境），检查可能无明显获益。其他患者可能需要更详细的评估。</p>
+<p><strong>血清
+白蛋白测定</strong>是一项常用的实验室检查项目,尽管尚未证实其是营养状况的可靠指标(13)。白蛋白和其他蛋白质（如前白蛋白[运甲状腺素蛋白]、转铁蛋白、视黄醇结合蛋白）水平下降可能提示蛋白质缺乏或蛋白质-
+能量营养不良（PEU）。在营养不良的发展过程中，白蛋白水平缓慢下降，随之前白蛋白、转铁蛋白和视黄醇结合蛋白迅速下降。血清白蛋白测定是一种比较廉价而有效的方法，比测定其他蛋白质能更好地预测发病和死亡。然而，白蛋白与发病率和死亡率的相关性可能与非营养因素和营养因素有关。炎症会产生细胞因子，导致白蛋白和其他营养性蛋白质标志物外渗，从而降低其血清水平。由于前白蛋白、转铁蛋白、视黄醇结合蛋白在饥饿时的下降速度快于白蛋白，这些指标的检测有时用于诊断或评估急性饥饿的严重程度。但是这些指标是否比白蛋白更灵敏或更具有特异性尚无定论。</p>
+<p><strong>尿肌酐</strong> 与肌肉质量有关。24 小时尿肌酐排泄量可用于计算肌酐身高指数（CHI [%]），该指数可反映瘦肌肉量。CHI 的计算方式为（24 小时尿肌酐
+x 100）/理想身高肌酐排泄量（从标准表格中获得）。CHI 表示肌肉损耗的程度如下：&gt; 30% 为严重，15 至 30% 为中度，5 至 15%
+为轻度（14）。</p>
+<p>其他实验室检查（如维生素与矿物质水平检测）会被选择性用于诊断特定营养素缺乏。</p>
+<h6 id="s23-h152">评估参考文献</h6>
+<ol>
+<li>
+<p>1.Cederholm T, Jensen GL, Correia MITD, et al.GLIM (Global Leadership Initiative on Malnutrition) criteria for the diagnosis of malnutrition: a consensus report from the global clinical nutrition community.<em>Clin Nutr.</em> 38(1):1–9, 2019.doi: 10.1016/j.clnu.2018.08.002</p>
+</li>
+<li>
+<p>2.Guigoz Y, Vellas B.Nutritional assessment in older adults: MNA® 25 years of a screening tool and a reference standard for care and research; What next?<em>J Nutr Health Aging.</em> 25(4):528–583, 2021.doi: 10.1007/s12603-021-1601-y</p>
+</li>
+<li>
+<p>3.Bromage S, Batis C, Bhupathiraju SN, et al.Development and validation of a novel food-based Global Diet Quality Score (GDQS).<em>J Nutr.</em> 151(12 Suppl 2):75S–92S, 2021.doi: 10.1093/jn/nxab244</p>
+</li>
+<li>
+<p>4.Stratton RJ, Hackston A, Longmore D, et al.Malnutrition in hospital outpatients and inpatients: prevalence, concurrent validity and ease of use of the 'malnutrition universal screening tool' ('MUST') for adults. <em>Br J Nutr.</em> 2004;92(5):799-808.doi:10.1079/bjn20041258</p>
+</li>
+<li>
+<p>5.Jensen GL, Cederholm T, Correia ITD, et al.GLIM criteria for the diagnosis of malnutrition: A consensus report from the global clinical nutrition community.<em>J Parenteral Enteral Nutr.</em> 2018; Accessed September 16, 2025.</p>
+</li>
+<li>
+<p>6.Fryar CD, Gu Q, Ogden CL, Flegal KM.Anthropometric reference data for children and adults: United States, 2011–2014.National Center for Health Statistics.<em>Vital Health Stat.</em> 3(39), 2016.</p>
+</li>
+<li>
+<p>7.Thanh XLT, Thi PD, Thi HL, et al.Validity of NRS-2002, MUST, MST, and MNA-SF as first-step screening tools for malnutrition based on GLIM criteria in older adults.<em>Clin Nutr Open Sci.</em> 2025;63:99-112.doi.org/10.1016/j.nutos.2025.07.008</p>
+</li>
+<li>
+<p>8.Laporte M, Keller HH, Payette H. et al.Validity and reliability of the new Canadian Nutrition Screening Tool in the ‘real-world’ hospital setting.<em>Eur J Clin Nutr.</em> 69(5):558–564, 2015.doi: 10.1038/ejcn.2014.270 Epub 2014 Dec 17.</p>
+</li>
+<li>
+<p>9.Kaiser MJ, Bauer JM, Rämsch C, et al.Frequency of malnutrition in older adults: A multinational perspective using the mini nutritional assessment.<em>J Am Geriatr Soc.</em> 58(9):1734–1738, 2010.doi: 10.1111/j.1532-5415.2010.03016.x</p>
+</li>
+<li>
+<p>10.Guigoz Y.The Mini Nutritional Assessment (MNA) review of the literature—What does it tell us? <em>J Nutr Health Aging.</em> 10(6):466–485; discussion 485–487, 2006.</p>
+</li>
+<li>
+<p>11.Soysal P, Veronese N, Arik F, et al.Mini Nutritional Assessment Scale-Short Form can be useful for frailty screening in older adults.<em>Clin Interv Aging.</em> 14:693–699, 2019.doi: 10.2147/CIA.S196770 eCollection 2019.</p>
+</li>
+<li>
+<p>12.Lau S, Pek K, Chew J, et al.The Simplified Nutritional Appetite Questionnaire (SNAQ) as a Screening Tool for Risk of Malnutrition: Optimal Cutoff, Factor Structure, and Validation in Healthy Community-Dwelling Older Adults. <em>Nutrients.</em> 2020;12(9):2885.Published 2020 Sep 21.doi:10.3390/nu12092885</p>
+</li>
+<li>
+<p>13.Evans DC, Corkins MR, Malone A, et al.The Use of Visceral Proteins as Nutrition Markers: An ASPEN Position Paper. <em>Nutr Clin Pract.</em> 2021;36(1):22-28.doi:10.1002/ncp.10588</p>
+</li>
+<li>
+<p>14.Hamada Y.Objective data assessment (ODA) methods as nutritional assessment tools.<em>J Med Invest.</em> 62(3–4):119–122, 2015.doi: 10.2152/jmi.62.119</p>
+</li>
+</ol>
+<h5 id="s23-h153">更多信息</h5>
+<p>以下英语资源可能会有用。请注意，本手册对这些资源的内容不承担任何责任。</p>
+<ol>
+<li>The State of Food Security and Nutrition in the World 2023</li>
+</ol>
+<h4 id="s23-h154">蛋白质－热量营养不良（PEU）</h4>
+<p>蛋白质 - 能量营养不足（PEU，曾称为蛋白质 -
+能量营养不良）是因所有宏量营养素缺乏（以蛋白质为主）导致的能量不足。通常还伴随多种微量营养素缺乏。PEU可能突然发生（饥荒时）或者渐进性发展。其严重程度可以从亚临床状态至明显消瘦（同时伴随水肿、脱发和皮肤萎缩），多脏器受损也常常出现。临床诊断通常涉及实验室检查，包括血清白蛋白。可以通过静脉输液或者口服补液进行水、电解质平衡治疗，同时应酌情给予营养补充治疗。</p>
+<p>蛋白质-
+能量营养不良(PEU)在机构收治的老年患者(如入住医院、养老院或康复和长期护理机构的患者)中很常见(1)。药物亦可降低食欲或影响营养物质的消化、吸收或代谢（2）。食物不安全可导致蛋白-
+能量营养不良（PEU），因为可获得的食物不足以提供所需的热量或蛋白质。</p>
+<p>（另请参见营养不良概述）</p>
+<h5 id="s23-h155">参考文献</h5>
+<ol>
+<li>
+<p>1.Cruz-Jentoft AJ, Volkert D.Malnutrition in Older Adults. <em>N Engl J Med.</em> 2025;392(22):2244-2255.doi:10.1056/NEJMra2412275</p>
+</li>
+<li>
+<p>2.Zanetti M, Veronese N, Riso S, et al.Polypharmacy and malnutrition in older people: A narrative review. <em>Nutrition.</em> 2023;115:112134.doi:10.1016/j.nut.2023.112134</p>
+</li>
+</ol>
+<h5 id="s23-h156">PEU的病因和分类</h5>
+<p>蛋白质-能量营养不良可分为：</p>
+<ul>
+<li>
+<p>主要原因：营养摄入不足</p>
+</li>
+<li>
+<p>继发性（PEU）：由干扰营养物质利用的疾病或药物引起</p>
+</li>
+</ul>
+<h6 id="s23-h157">原发性PEU</h6>
+<p>在世界范围内，原发性 PEU 主要发生在缺乏营养的儿童和老年人中，尽管老年人的常见病因是抑郁症。节食或神经性厌食也可引起PEU。虐待儿童 或者 虐待老人
+也可能是一个原因。</p>
+<p>儿童的慢性原发性PEU有三种常见形式：</p>
+<ul>
+<li>
+<p>Marasmus（消瘦型）</p>
+</li>
+<li>
+<p>Kwashiorkor（恶性营养不良病）</p>
+</li>
+<li>
+<p>消瘦型夸希奥科病</p>
+</li>
+</ul>
+<p>这种形式取决于非蛋白类和蛋白质类能量来源的平衡。饥饿是原发性 PEU 的急性重症类型。</p>
+<p><strong>消瘦症</strong> （也称为干燥形式的
+PEU）是一种严重的热量和蛋白质缺乏症，容易发生在婴儿和幼儿中。它会导致体重减轻以及脂肪和肌肉的消耗。在消瘦症中，身体的大部分皮下脂肪和深层脂肪储存都会丢失，使得肋骨、臀部、面部骨骼和脊柱透过皮肤可见。在食物安全风险较高的国家，消瘦是儿童
+PEU 的最常见类型。</p>
+<p><strong>恶性营养不良</strong>
+也称湿性或水肿性PEU，常见于过早脱离母乳喂养的婴儿，这种情况往往见于原来正在接受母乳喂养的婴儿不得不让位于刚出生的同胞，从而失去母乳喂养的机会。因此，罹患恶性营养不良的儿童年龄常常大于消瘦型营养不良患儿。夸希奥科病也可发生于已存在
+PEU
+的儿童，常由急性疾病（多为胃肠炎或其他感染，可能与细胞因子释放相关）诱发。如果膳食中蛋白质缺乏甚于热量的话，发生恶性营养不良的可能性会大于消瘦型营养不良。不同于消瘦型营养不良，恶性营养不良发生的地区比较局限，主要见于非洲农村、加勒比海和太平洋群岛地区。在这些地区，主食（如山药、木薯、红薯、青香蕉）通常蛋白质含量低、碳水化合物含量高。患夸希奥科病的儿童会出现生长迟缓；头发异常发黄、稀疏、易断；皮肤出现色素沉着斑。恶性营养不良时，由于细胞膜渗漏导致血管内液和蛋白质向血管外转移引起周围性水肿。</p>
+<p><strong>混合型营养不良症</strong> 当患有恶性营养不良的孩子没有摄入足够的热量时就会发生这种情况。它的特点是消瘦和恶性营养不良——水肿和消瘦。</p>
+<p>在这二类营养不良发生时，患者的细胞介导免疫功能受到损伤，导致对感染的易感性增加。
+细菌性感染（如肺炎、胃肠炎、中耳炎、尿路感染、脓毒症）常见。感染导致细胞因子释放，导致厌食，加重肌肉萎缩，并导致血清白蛋白水平明显下降。</p>
+<p><strong>饥饿</strong> 是指营养素完全缺乏的状态。偶尔在食物可获得时发生（如禁食或神经性厌食），但通常因食物匮乏（如饥荒、野外暴露）而发生。</p>
+<h6 id="s23-h158">继发性PEU</h6>
+<p>此类营养不良常常继发于以下疾病状态：</p>
+<ul>
+<li>
+<p><strong>影响胃肠道功能的疾病</strong> ：这类疾病会干扰消化（如胰腺功能不全）、吸收（如肠炎、肠病），或营养素的淋巴转运（如肠纤维化、米尔罗伊病）。</p>
+</li>
+<li>
+<p><strong>消耗性疾病：</strong> 在存在消耗的疾病中（如 晚期 HIV 感染, 癌症, 慢性阻塞性肺疾病, 肾功能衰竭），分解代谢会导致细胞因子过量，通过厌食与恶病质（肌肉与脂肪消耗）引发营养不足。末期心力衰竭可导致心脏恶病质，这是一种严重的营养不良形式；死亡率特别高。心源性恶病质的诱因可能包括：被动性肝淤血（导致厌食）、肠道水肿（影响吸收），以及疾病晚期因无氧代谢导致的氧需求增加。此外，消耗性疾病可以直接导致食欲减退和某些营养素的代谢障碍。</p>
+</li>
+<li>
+<p><strong>增加代谢需要量的疾病：</strong> 例如感染性疾病、甲亢、嗜铬细胞瘤、其他内分泌疾病，以及烧伤、创伤、外科手术或其他应激性情况。</p>
+</li>
+</ul>
+<h5 id="s23-h159">蛋白质能量营养不良的病理生理学</h5>
+<p>发生PEU时的初始病理改变是代谢率下降。为供应能量,脂肪组织通过脂肪分解代谢。如果这些组织被消耗殆尽，将开始分解蛋白质来提供能量，导致负氮平衡。内脏器官和肌肉被分解，导致体重减轻。器官重量的下降中，受累最严重的首推肝脏和小肠，心脏和肾脏居中，影响比较小的为神经系统。</p>
+<h5 id="s23-h160">蛋白质能量营养不足的症状和体征</h5>
+<p>中度PEU的临床症状可能是全身性的或者仅涉及某些组织系统。淡漠与易激惹是常见表现。患者表现为无力和工作效率下降，部分病人出现感知和意识障碍。会出现暂时性乳糖酶缺乏（1,
+2）与胃酸缺乏。腹泻常常发生，并且由于肠道中双糖酶（尤其是 乳糖酶）的缺乏而加重。性腺组织萎缩。组织萎缩，女性可以出现闭经，男女性均可出现性欲下降。</p>
+<p>在各种类型的PEU中，脂肪和肌肉组织的萎缩普遍存在。如果饥饿状态持续，体重下降可能达到50％，儿童可能会更严重。</p>
+<p>在成人中可以出现恶病质，在脂肪存储较多的部位最为明显
+（例如，肋骨、臀部、面部骨骼、脊柱）。肌肉萎缩，骨骼明显突出。皮肤变薄、干燥、缺乏弹性，面色苍白和畏冷。头发干燥和易脱落，变得稀疏。伤口不易愈合。在老年患者，髋部骨折和压力性溃疡（褥疮）的风险增加。</p>
+<p>急性或慢性重度PEU患者心脏大小和心搏出量下降，心率减慢，血压下降。呼吸频率与肺活量降低。体温下降，往往预示死亡的可能。此外，水肿、贫血、黄疸和淤斑可能出现，可能发生肝、肾或心力衰竭。</p>
+<p>婴儿中的<strong>消瘦症</strong> 会导致饥饿感、体重减轻、生长迟滞以及皮下脂肪和肌肉的消耗。肋骨与面部骨骼显得突出。松弛的皮肤变得明显并形成皮肤皱褶。</p>
+<p><strong>恶性营养不良</strong>
+的特征是由于血清白蛋白的减少而引起外周和眶周水肿由于腹肌松弛、小肠肿胀和肝脏肿大，导致腹部膨隆，也可能出现腹水。皮肤变薄、干糙而多皱，不同部位的皮肤在病情不同阶段可以有各种表现，开始可能表现为色素沉着和皲裂，随后变为色素减退、易破和萎缩。身体不同部位的皮肤可能在不同时期受累。毛发变细、颜色变成红色或灰白，头发容易脱落并逐渐稀疏，但是睫毛生长反而过度。营养不足与营养充足交替出现，可能导致头发呈现明显的
+“条纹旗” 外观。此外，患儿往往表现为淡漠，但是在被抱起时表现为激惹不安。</p>
+<p><strong>完全饥饿</strong> 通常在 8 至 12 周内致死，但这一持续时间差异很大。因此上述的某些症状并不一定有机会完全得以表现。</p>
+<h6 id="s23-h161">症状和体征参考</h6>
+<ol>
+<li>
+<p>1.Rosado JL.Lactose digestion and maldigestion: implications for dietary habits in developing countries. <em>Nutr Res Rev.</em> 1997;10(1):137-149.doi:10.1079/NRR19970008</p>
+</li>
+<li>
+<p>2.Nichols BL, Dudley MA, Nichols VN, et al.Effects of malnutrition on expression and activity of lactase in children. <em>Gastroenterology.</em> 1997;112(3):742-751.doi:10.1053/gast.1997.v112.pm9041235</p>
+</li>
+</ol>
+<h5 id="s23-h162">蛋白质能量营养不足的诊断</h5>
+<ul>
+<li>
+<p>诊断通常基于病史；</p>
+</li>
+<li>
+<p>确定严重程度：体重指数（BMI）、血清白蛋白、总淋巴细胞计数和血清转铁蛋白</p>
+</li>
+<li>
+<p>为了诊断并发症和评估后果：应进行全血细胞计数、电解质、血尿素氮、葡萄糖、钙、镁和磷。</p>
+</li>
+</ul>
+<p>可根据膳食摄入明显不足的病史诊断蛋白质能量营养不良（PEU）。
+此外，还应该了解造成摄入不足的原因，尤其在儿童中。在儿童和青少年中，应注意是否存在虐待儿童和神经性厌食的情况。</p>
+<p>体格检查包括测量身高体重、检查体脂分布，以及净体重的人体测量。测量体质指数（BMI=体重[kg]/身高[m]2）来判定严重程度。计算结果通常可以确认诊断结果。</p>
+<p>临床计算器</p>
+<p>如果饮食史不能明确表明热量摄入不足，则需要进行实验室检查。测定血浆白蛋白、总淋巴细胞计数、CD4＋T细胞计数、转铁蛋白和对皮肤抗原的反应有助于判断PEU的严重程度（见表）或确定临界案例的诊断。
+PEU发生时，还有一些其他实验室检验指标发生改变，如某些激素、维生素、脂类、胆固醇、前白蛋白、胰岛素样生长因子-1、纤维结合蛋白和视黄醇结合蛋白等。尿肌酐和甲基组氨酸的水平可以反映出肌肉组织分解的程度。由于体内蛋白质分解减少，尿素水平也下降。然而，这些检验结果对于治疗并无多少指导意义。</p>
+<p>表格</p>
+<p>蛋白质 - 能量营养不足严重程度的常用分级指标</p>
+<p>表格</p>
+<h3 id="s23-h163"></h3>
+<p>蛋白质 - 能量营养不足严重程度的常用分级指标</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>蛋白质 - 能量营养不足严重程度的常用分级指标测定指标</th>
+<th>正常</th>
+<th>轻度</th>
+<th>中度</th>
+<th>重度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>理想体重（%）</td>
+<td>90–110</td>
+<td>85–90</td>
+<td>75–85</td>
+<td>75</td>
+</tr>
+<tr>
+<td>体质指数（BMI）</td>
+<td>19–24*</td>
+<td>18～18.9</td>
+<td>16～17.9</td>
+<td>16</td>
+</tr>
+<tr>
+<td>血清白蛋白（g/dL）</td>
+<td>3.5～5.0</td>
+<td>3.1～3.4</td>
+<td>2.4～3.0</td>
+<td>2.4</td>
+</tr>
+<tr>
+<td>血清转铁蛋白（mg/dL）</td>
+<td>220–400</td>
+<td>201–219</td>
+<td>150–200</td>
+<td>150</td>
+</tr>
+<tr>
+<td>淋巴细胞总数（每 mcL）</td>
+<td>2000–3500</td>
+<td>1501–1999</td>
+<td>800–1500</td>
+<td>800</td>
+</tr>
+<tr>
+<td>迟发型超敏反应指数＃†</td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>*对于老年人群，BMI21可能增加死亡风险。</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>†迟发型超敏反应指数采用常见抗原（例如，来源于 <em>Candida</em> （念珠菌属）或 <em>Trichophyton</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>（毛癣菌属）的抗原）定量检测皮肤试验引发的硬结程度。硬结分级：0 = 0.5 cm，1 = 0.5–0.9 cm，2 = ≥ 1.0 cm。</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>*对于老年人群，BMI21可能增加死亡风险。
+†迟发型超敏反应指数采用常见抗原（例如，来源于 <em>Candida</em> （念珠菌属）或 <em>Trichophyton</em>
+（毛癣菌属）的抗原）定量检测皮肤试验引发的硬结程度。硬结分级：0 = 0.5 cm，1 = 0.5–0.9 cm，2 = ≥ 1.0 cm。</p>
+<p>若怀疑为继发性 PEU，需进行实验室检查以明确病因。当营养不良的原因不明时，应检测 C 反应蛋白或可溶性白细胞介素 - 2
+受体；这些检测结果有助于判断是否存在细胞因子过量现象（这可能表明存在其他隐匿性的炎症或消瘦性疾病，如感染、甲状腺功能亢进、晚期艾滋病感染或癌症）。甲状腺功能测定有时也可以应用。</p>
+<p>其他实验室检查可发现可能需要治疗的相关异常。测定血清电解质、尿素氮、葡萄糖，以及钙、镁、磷酸盐水平。
+血糖、电解质（尤其是钾，有时还有钠）、磷酸盐、钙、镁的水平通常较低。血尿素氮通常较低，除非有肾衰竭并存。代谢性酸中毒可能出现。通常获取全血细胞计数；常出现正常红细胞性贫血（由于蛋白质缺乏）或小细胞性贫血（由于同时缺铁）。</p>
+<p>如果患者腹泻严重并且治疗效果不显，应该进行大便培养以检查是否存在寄生虫及其虫卵。有时需通过尿常规、尿培养、血培养、结核菌素试验及胸部 X
+线检查诊断隐匿性感染，因为 PEU 患者对感染的反应可能较轻微。</p>
+<h5 id="s23-h164">蛋白质能量营养不足的治疗</h5>
+<ul>
+<li>
+<p>一般情况下，主张口服营养治疗；</p>
+</li>
+<li>
+<p>治疗中尽量避免给予乳糖（如果持续腹泻则提示可能存在乳糖不耐受）；</p>
+</li>
+<li>
+<p>支持性的辅助治疗（如改变环境、给予辅助喂养和开胃剂等）；</p>
+</li>
+<li>
+<p>对于儿童，需延迟 24-48 小时喂养</p>
+</li>
+</ul>
+<p>减少贫困、普及营养教育和改善公共卫生是预防PEU的全球性战略。</p>
+<p>轻度和中度PEU患者（包括短暂饥饿）可以通过均衡饮食纠正，最好是经口补充
+(1)。在不能消化固体食物的情况下可以给予液体口服营养制剂进行补充（通常不含乳糖）。口服喂养常并发腹泻，因为饥饿会使胃肠道更易将细菌转移至派尔集合淋巴结，从而诱发感染性腹泻。如果腹泻持续存在（提示乳糖不耐症），则给予酸奶配方奶粉，而不是牛奶配方奶粉，因为乳糖不耐症患者可以耐受酸奶。同时，还应该给予多种维生素补充治疗。</p>
+<p>严重PEU和长期处于饥饿状态的患者需要住院接受临床营养治疗。</p>
+<h6 id="s23-h165">儿童</h6>
+<p>首先应治疗原发病。</p>
+<p>对于腹泻患儿，喂养可延迟24至48小时，以免使腹泻加重;在此期间，儿童需要口服或静脉补液。进食应该遵循少量（100mL）多次的原则，一般每天6至12次，以避免小肠吸收功能超负荷。治疗的第一周，应该给予经强化的配方奶，酌情从少量逐渐增加进乳量。一周后，每天热量的摄入量应该达到175卡/千克体重，蛋白质供应量应该达到4g/kg体重。应使用市面上的多种维生素补充剂，提供两倍于RDA的微量营养素补充。4
+周后，可将配方奶替换为全脂牛奶（加鳕鱼肝油）与固体食物（包括鸡蛋、水果、肉类）。</p>
+<p>来自常量营养素的热量配比中，蛋白质应该占16％，脂肪占50％，碳水化合物占34％。例如，脱脂奶粉110g、蔗糖100g、植物油70g、水900mL。
+其他的膳食配方也可以使用，例如全脂奶加玉米油和麦芽糖糊精。配方奶粉应该用水稀释。</p>
+<p>其他要补充的营养素通常为：</p>
+<ul>
+<li>
+<p>镁 0.4 mEq/kg/d，肌注，共7天。</p>
+</li>
+<li>
+<p>前 3 天需经肠外给予 2 倍推荐每日摄入量的 B 族维生素，通常同时给予维生素A、磷、锌、锰、铜、碘、氟、钼和硒。</p>
+</li>
+<li>
+<p>由于此时PEU患儿对于铁的吸收能力比较低下，应该考虑给予口服或者肌注铁剂。</p>
+</li>
+</ul>
+<p>此外，还应该对家长进行科学喂养的普及教育。</p>
+<h6 id="s23-h166">成人</h6>
+<p>应处理与PEU相关的其他疾病问题。例如，如果严重的艾滋病感染或癌症导致细胞因子过度生产，那么醋酸甲地孕酮或甲羟孕酮可能会改善食物摄入。但是这些药物可以引起男性患者的睾丸激素水平明显下降，并可能造成肌肉容积减少，因此应该同时给予睾丸激素。此外这些药物可以导致肾上腺功能低下，因此用药时间不能过长（3个月）。</p>
+<p>对于病因不明的厌食患者，或终末期因厌食影响生活质量的患者，可给予食欲刺激药物（如大麻提取物屈大麻酚）。
+合成代谢类固醇（如睾丸激素庚酸盐、诺龙）或生长激素可使因肾衰竭引起的恶病质患者或老年患者受益（如增加净体重或改善某些功能）。</p>
+<p>一般来说，成人PEU患者的治疗进程类似儿童。进食应节制量宜少。但对于大多数成人，无需延迟喂养。可使用市售的口服营养配方。每日营养素供给量应为 60 千卡 /
+千克体重，蛋白质 1.2-2 克 /
+千克体重。如果在接受口服流质营养制剂的同时还进食固体食物，应该在进食前至少1小时先口服流质制剂，以保证固体食物的进食量。</p>
+<p>养老机构中的PEU患者需要多方面的干预措施：</p>
+<ul>
+<li>
+<p>改善环境（如使得进餐区更有魅力）；</p>
+</li>
+<li>
+<p>给予辅助喂食；</p>
+</li>
+<li>
+<p>改善食谱质量（例如在两餐间给予一些强化食品和热量补充剂）；</p>
+</li>
+<li>
+<p>治疗精神抑郁和其他潜在疾病；</p>
+</li>
+<li>
+<p>给予开胃药物和合成性类固醇，或者二者兼备。</p>
+</li>
+</ul>
+<p>对于严重吞咽困难患者，长期胃造瘘管喂养是必要的；但该方式在痴呆患者中的应用存在争议。越来越多的证据支持：机构养老患者应避免食用难吃的治疗饮食（如低盐、糖尿病、低胆固醇饮食），因为这类饮食会减少食物摄入，可能导致严重
+PEU。</p>
+<p>对于存在功能障碍的患者，送餐上门与喂食协助是关键措施。</p>
+<h6 id="s23-h167">并发症的治疗</h6>
+<p>PEU
+的治疗可能引发并发症（再喂养综合征），包括液体超负荷、电解质缺乏、高血糖、心律失常、腹泻。腹泻通常是轻度和可治愈的，但是严重PEU患者并发腹泻可能招致重度脱水甚至死亡。腹泻的原因（如管饲液中使用的山梨醇、患者使用抗生素后出现的
+<em>Clostridioides difficile</em>
+（艰难梭菌）感染），可能是可以纠正的。由于热量摄入过剩导致的渗透压性腹泻非常少见，只有在排除其他原因的基础上才考虑此种可能。</p>
+<p>由于PEU可能损害心脏和肾功能，补液过度可导致血管内容量超负荷。
+治疗使细胞外钾、镁水平下降。钾和镁的损耗可引起心律失常。治疗过程中糖代谢可以刺激胰岛素释放，继而促进磷离子进入细胞内，低磷血症可以导致肌肉无力、皮肤感觉异常、癫痫发作、昏迷和心律失常。由于肠外喂养期间血磷水平可能快速变化，需定期监测。</p>
+<p>在治疗过程中，内源性胰岛素可能变得不敏感，从而引发高血糖症。可能导致脱水和高渗状态。可能发生致命的室性心律失常，可能由QT间期延长引起。</p>
+<p>对于肠外喂养，感染是一种风险，因为导管长时间留在原处，溶液中的葡萄糖会促进细菌生长。</p>
+<p>由于未知原因，当全肠外营养持续使用超过约3个月时，会导致某些人的骨密度下降。最好的治疗方法是暂时或永久停止这种类型的喂养。全肠外营养也会导致肝功能障碍，最常见于早产儿。进行血液检查以监测肝功能。调整营养液配方可能有所改善。可能发生胆结石。治疗包括调整溶液，如果可能的话，口服或通过饲管提供食物。</p>
+<p>饲管可能会刺激和侵蚀鼻咽和/或食管组织。在这种情况下，使用不同类型的饲管可以继续饲喂。在通过管饲的老年患者中，误吸很常见。当缓慢给予溶液以及管饲后将床头抬高
+1 至 2 小时时，食物不太可能被误吸。</p>
+<h6 id="s23-h168">治疗参考文献</h6>
+<ol>
+<li>1.Cederholm T, Bosaeus I.Malnutrition in Adults. <em>N Engl J Med.</em> 2024;391(2):155-165.doi:10.1056/NEJMra2212159</li>
+</ol>
+<h5 id="s23-h169">蛋白质能量营养不足的预后</h5>
+<h6 id="s23-h170">儿童</h6>
+<p>儿童中的死亡率为5%～40%。在轻度PEU患儿和及时得到重症监护的患儿中死亡率相对较低。在治疗的起初几天死亡的原因常为电解质缺乏、脓毒血症、低体温和心力衰竭。意识障碍、黄疸、瘀点、低钠血症、持续性腹泻均为不良征兆。淡漠、水肿和厌食等症状的改善是病情缓解的表现。恶性营养不良的恢复往往比消瘦型营养不良更快。</p>
+<p>儿童 PEU
+的长期影响尚未被充分研究。有些患儿以后发展成慢性吸收不良或胰腺功能不全。小年龄儿童日后可以出现轻度的智力发育迟滞，并延续至学龄期。根据PEU发生的年龄、持续时间和严重程度，也可能出现永久性的智力损害。</p>
+<h6 id="s23-h171">成人</h6>
+<p>在成人中，PEU 可导致发病与死亡（如养老院老年患者的进行性体重丢失会增加死亡率）。在老年患者中，PEU 会增加手术、感染或其他疾病相关的发病与死亡风险。</p>
+<p>除非器官衰竭发生，一般而言成人PEU的治疗效果都是令人满意的。</p>
+<h5 id="s23-h172">关键点</h5>
+<ul>
+<li>
+<p>PEU可以是原发性的（例如营养素摄入过低导致），也可以继发于胃肠道疾病、消耗性疾病及增加代谢需要量的疾病。</p>
+</li>
+<li>
+<p>严重的PEU，可导致身体脂肪甚至内脏组织分解消失、免疫力受损、器官功能下降，甚至有时会导致多器官功能衰竭。</p>
+</li>
+<li>
+<p>判断PEU的严重程度时，可以测定体质指数（BMI）、血清白蛋白、淋巴细胞计数、CD4+细胞计数和血清转铁蛋白水平。</p>
+</li>
+<li>
+<p>诊断并发症、判断预后：测量全血细胞计数、电解质、血尿素氮、葡萄糖、钙、镁、磷酸盐。</p>
+</li>
+<li>
+<p>轻度病例可以给予平衡饮食治疗，有时需避免摄入含有乳糖的食物。</p>
+</li>
+<li>
+<p>对于重度 PEU，需住院治疗：给予控制饮食、纠正水和电解质紊乱、治疗感染；治疗的常见并发症（再喂养综合征）包括液体超负荷、电解质缺乏、高血糖、心律失常、腹泻。</p>
+</li>
+</ul>
+<h4 id="s23-h173">必需脂肪酸缺乏</h4>
+<p>必需脂肪酸（EFA）缺乏较罕见，最常发生于喂养 EFA
+不足饮食的婴儿。体征包括鳞屑性皮炎、脱发、血小板减少；儿童患者还会出现智力障碍。诊断是基于临床的。治疗措施采用膳食补充必需脂肪酸以纠正缺乏。</p>
+<p>（另请参见营养不良概述。）</p>
+<p>必需脂肪酸亚油酸与亚麻酸是内源性合成其他脂肪酸的底物，这些脂肪酸参与多种生理过程，包括维持皮肤与细胞膜的完整性，以及合成前列腺素与白三烯。例如，由必需脂肪酸合成而来的二十碳五烯酸和二十二碳六烯酸是大脑和视网膜组织的重要成分。</p>
+<p>日常生活中只要有少量的供给就能够防止必需脂肪酸缺乏，因此只有在膳食摄入严重不足的情况下必需脂肪酸缺乏症才可能发生。少量的EFAs就可以预防EFA缺乏的发生。虽然牛乳中亚油酸的含量仅为人乳的25％，但是牛乳的摄入量达到正常水平时即足以防止必需脂肪酸的缺乏。在食物安全风险较高的许多国家，人群的总脂肪摄入量可能极低，但脂肪常以植物来源为主，含大量亚油酸及足量亚麻酸，可预防
+EFA 缺乏。</p>
+<p>喂养亚油酸含量低的配方奶（如脱脂奶配方）的婴儿，可能出现 EFA
+缺乏。如果配方中没有脂肪成分，长期接受全胃肠外营养（TPN）的患者，极易发生EFA缺乏。目前多数静脉营养制剂中都含有脂肪乳剂，因此这种现象已经得以改善。
+在患有脂肪吸收不良、代谢需要额外增加（如外科手术、复合性创伤、烧伤等）的情况下，患者的临床表现可能不明显，而实验室检验可以显示必需脂肪酸缺乏症的存在。</p>
+<p>必需脂肪酸缺乏症引起的皮炎往往是全身性的，呈鳞状。在婴儿中，这种皮炎可能类似先天性鱼鳞癣。（EFA 缺乏导致的）皮炎会增加皮肤的水分丢失。</p>
+<p>通常根据临床表现可以进行<strong>诊断</strong> ，目前在一些大型的医疗中心可以提供实验室的检验方法。</p>
+<p><strong>治疗</strong> 方面可以通过膳食补充必需脂肪酸来纠正缺乏。</p>
+<h3 id="s23-h174">维生素缺乏症、依赖和中毒</h3>
+<h4 id="s23-h175">维生素概述</h4>
+<p>维生素是调节人体生理过程的重要有机物质。维生素可以是</p>
+<ul>
+<li>
+<p>脂溶性维生素（维生素A、D、E、K）</p>
+</li>
+<li>
+<p>水溶性维生素（B族维生素和维生素C）</p>
+</li>
+</ul>
+<p>B族维生素包括生物素、叶酸、烟酸,、泛酸、核黄素（B2）、硫胺素（B1）、维生素B6（如吡哆醇）和B12（钴胺素）。</p>
+<p>有关维生素的饮食要求、来源、功能、缺乏和毒性的影响、血液水平和常用治疗剂量，请参阅表和。</p>
+<p>膳食中维生素（以及其他营养素）的需要量以每日推荐摄入量（DRI）来表达，DRI有以下三种方式：</p>
+<ul>
+<li>
+<p><strong>建议膳食摄入量（RDA）：</strong> RDA 是平均每日膳食摄入量，旨在满足 97% 至 98% 健康人群的需求。</p>
+</li>
+<li>
+<p><strong>适宜摄入量（AI）：</strong> 是基于观测和试验的结果估算出健康人群的需要量，当计算某营养素RDA的数据不充足时，用AI来尽可能精确地估计。</p>
+</li>
+<li>
+<p><strong>可耐受最高摄入量（UL）：</strong> 指在无副作用危险的前提下，大多数成人每天可摄入的最大量。</p>
+</li>
+</ul>
+<p>在食品不安全率低的国家， <strong>维生素缺乏症</strong> 主要源于以下几点：</p>
+<ul>
+<li>
+<p>贫穷</p>
+</li>
+<li>
+<p>饮食潮流/时尚饮食</p>
+</li>
+<li>
+<p>药物、药品和食品（见维生素-药物之间的相互影响和表）</p>
+</li>
+<li>
+<p>酒精使用障碍</p>
+</li>
+<li>
+<p>长期和不适宜的静脉营养</p>
+</li>
+<li>
+<p>吸收障碍</p>
+</li>
+</ul>
+<p>在体质较差人群和养老机构中的老年人群中，伴随蛋白质-热量营养不良的同时，轻度维生素缺乏的现象也比较普遍。</p>
+<p>在食品不安全率高的国家，维生素缺乏可能是由于缺乏营养素造成的。水溶性维生素（维生素B12除外）可能会在营养不良发生后的数周至数月出现。脂溶性维生素与维生素
+B12 的缺乏需要 1
+年以上才会出现，因为人体会大量储存这些营养素。足以预防经典维生素缺乏病（如坏血病或脚气病）的维生素摄入量，可能并不足以达到最佳健康状态。维生素 D
+补充剂未使 COVID-19 感染患者获益。这一领域仍是争议与活跃研究的方向之一。</p>
+<p><strong>维生素依赖</strong> 则源于与某种维生素代谢有关的基因缺陷。在某些情况下，高达膳食营养素参考摄入量（DRI）1000
+倍的维生素剂量，可改善异常代谢通路的功能。</p>
+<p><strong>维生素中毒</strong> （维生素过多症）通常因为摄入了超大剂量的维生素A、D、C、B6或烟酸引起。</p>
+<p>由于许多人不能有规律地进餐，因此仅仅通过食物摄入不能满足机体对某些维生素的需要。在这种情形下，罹患某些癌症或其它疾病的风险就可能增加，然而，美国预防服务工作组
+2022
+年最新报告指出：经全面的科学研究回顾，目前尚无充分证据表明，社区居住的非妊娠成人每日常规服用复合维生素补充剂，或单独补充维生素、矿物质，能够降低癌症发生率或预防心血管疾病（1,
+2)。在美国普通健康的成年人中，连续20年每日服用复合维生素与长寿之间未发现关联（3）。复合维生素补充剂可能改善某些精神状态测试的表现，但不太可能具有临床意义上的获益或延缓痴呆的进展（4）。</p>
+<p>表格</p>
+<p>各种维生素的推荐摄入量</p>
+<p>表格</p>
+<h3 id="s23-h176"></h3>
+<p>各种维生素的推荐摄入量</p>
+<p>各种维生素的推荐摄入量年龄|  叶酸（mcg）| 烟酸（mg NE*）| 核黄素（mg）| 维生素B1（mg）| 维生素A（mcg）|
+维生素B6（mg）| 维生素B12（mcg）| 维生素 C（mg）| 维生素 D（IU）†| 维生素 E（mg）| 维生素 K（mcg）
+---|---|---|---|---|---|---|---|---|---|---|---
+<strong>婴儿</strong>
+0–6月| <strong>65</strong>| <strong>2</strong>| <strong>0.3</strong>| <strong>0.2</strong>| <strong>400</strong>| <strong>0.1</strong>| <strong>0.4</strong>| <strong>40</strong>|
+400| <strong>4</strong>| <strong>2.0</strong>
+7–12月| <strong>80</strong>| <strong>4</strong>| <strong>0.4</strong>| <strong>0.3</strong>| <strong>500</strong>| <strong>0.3</strong>| <strong>0.5</strong>| <strong>50</strong>|
+400| <strong>5</strong>| <strong>2.5</strong>
+<strong>儿童</strong>
+1-3岁| 150| 6| 0.5| 0.5| 300| 0.5| 0.9| 15| <strong>600</strong>|  6| <strong>30</strong>
+4–8岁| 200| 8| 0.6| 0.6| 400| 0.6| 1.2| 25| <strong>600</strong>|  7| <strong>55</strong>
+<strong>男性</strong>
+9-13岁| 300| 12| 0.9| 0.9| 600| 1.0| 1.8| 45| <strong>600</strong>|  11| <strong>60</strong>
+14-18岁| 400| 16| 1.3| 1.2| 900| 1.3| 2.4| 75| <strong>600</strong>|  15| <strong>75</strong>
+19–70岁| 400| 16| 1.3| 1.2| 900| 1.3| 2.4| 90| <strong>600</strong>|  15| <strong>120</strong></p>
+<blockquote>
+<p>70岁| 400| 16| 1.3| 1.2| 900| 1.7| 2.4| 90| <strong>800‡</strong>|  15| <strong>120</strong>
+<strong>女性</strong>
+9-13岁| 300| 12| 0.9| 0.9| 600| 1.0| 1.8| 45| <strong>600</strong>|  11| <strong>60</strong>
+14-18岁| 400| 14| 1.0| 1.0| 700| 1.2| 2.4| 65| <strong>600</strong>|  15| <strong>75</strong>
+19–70岁| 400| 14| 1.1| 1.1| 700| 1.3| 2.4| 75| <strong>600</strong>|  15| <strong>90</strong>
+70岁| 400| 14| 1.1| 1.1| 700| 1.5| 2.4| 75| <strong>800‡</strong>|  15| <strong>90</strong>
+<strong>妊娠期妇女</strong>
+19–50岁| 600| 18| 1.4| 1.4| 770| 1.9| 2.6| 85| <strong>600</strong>|  15| <strong>90</strong>
+<strong>哺乳期女性</strong>
+19–50岁| 500| 17| 1.6| 1.4| 1300| 2.0| 2.8| 120| <strong>600</strong>|  19| <strong>90</strong>
+<strong>上限（UL）§</strong>
+|  1000| 35| ND| ND| 3000| 100| ND| 2000| 4000| 1000| ND
+注：推荐膳食供给量（RDAs）以常规字体显示。RDAs能满足97％～98％健康人的需求。<strong>适宜摄入量（AIs）</strong> 以<strong>粗体</strong> 字表示。当计算某营养素
+RDA 的数据不足时，AI 基于健康人群营养素摄入量的观察或实验估算值确定。
+* 1烟酸当量（NE）等于1mg烟酸或60mg膳食色氨酸。
+†维生素D 200 IU相当于维生素D3 5 mcg。
+‡对于年龄≥70岁的人，建议摄入维生素D 800 IU。
+§ UL（可接受的上限摄入量）是大多数成年人每天可摄入的最大营养素量，不会产生不良影响。超过UL越多，出现副作用的可能性越大。
+IU = 国际单位；ND=因数据不足无法确定（摄入来源应限于食物）；RAE=视黄醇活性当量（1 微克预成维生素 A 的 RAE=3.33 单位）。
+Data from National Academies of Sciences, Engineering, and
+Medicine.<em>能量膳食参考摄入量</em> 。Washington (DC): National Academies Press (US); 2023
+https://doi.org/10.17226/26818</p>
+</blockquote>
+<p>注：推荐膳食供给量（RDAs）以常规字体显示。RDAs能满足97％～98％健康人的需求。<strong>适宜摄入量（AIs）</strong> 以<strong>粗体</strong> 字表示。当计算某营养素
+RDA 的数据不足时，AI 基于健康人群营养素摄入量的观察或实验估算值确定。
+* 1烟酸当量（NE）等于1mg烟酸或60mg膳食色氨酸。
+†维生素D 200 IU相当于维生素D3 5 mcg。
+‡对于年龄≥70岁的人，建议摄入维生素D 800 IU。
+§ UL（可接受的上限摄入量）是大多数成年人每天可摄入的最大营养素量，不会产生不良影响。超过UL越多，出现副作用的可能性越大。
+IU = 国际单位；ND=因数据不足无法确定（摄入来源应限于食物）；RAE=视黄醇活性当量（1 微克预成维生素 A 的 RAE=3.33 单位）。
+Data from National Academies of Sciences, Engineering, and
+Medicine.<em>能量膳食参考摄入量</em> 。Washington (DC): National Academies Press (US); 2023
+https://doi.org/10.17226/26818</p>
+<p>表格</p>
+<p>维生素的来源、功能及影响</p>
+<p>表格</p>
+<h3 id="s23-h177"></h3>
+<p>维生素的来源、功能及影响</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>维生素的来源、功能及影响营养素</th>
+<th>主要来源</th>
+<th>功能</th>
+<th>缺乏和中毒对机体的影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>生物素</td>
+<td>肝脏、肾脏、肉类、蛋类、牛奶、鱼类、干酵母、甘薯、种子和坚果</td>
+<td>对碳水化合物和脂肪酸的代谢过程必不可少</td>
+<td><strong>缺乏症：</strong> 极为罕见</td>
+</tr>
+<tr>
+<td>叶酸</td>
+<td>生的绿叶蔬菜、水果、内脏（如肝）、强化谷物和面包</td>
+<td>红细胞成熟嘌呤、嘧啶和蛋氨酸合成胎儿神经系统发育</td>
+<td><strong>缺乏表现:</strong></td>
+</tr>
+<tr>
+<td>巨幼细胞性贫血、神经管出生缺陷、意识模糊</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>尼克酸</td>
+<td>（食物来源：）肝脏、红肉、鱼类、禽类、豆类、全谷物或强化谷物及面包</td>
+<td>氧化还原反应糖类和细胞代谢</td>
+<td><strong>缺乏:</strong></td>
+</tr>
+<tr>
+<td>糙皮病（皮炎、舌炎、胃肠道及中枢神经系统功能障碍）<strong>毒性：</strong> 面红</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>泛酸</td>
+<td>动物产品、多种水果和蔬菜、强化谷物</td>
+<td>合成辅酶A，用于碳水化合物、蛋白质和脂肪代谢</td>
+<td><strong>缺乏症与毒性：</strong> 极为罕见</td>
+</tr>
+<tr>
+<td>核黄素（维生素B2）</td>
+<td>牛奶、奶酪、肝脏、肉类、鱼类、鸡蛋和强化谷物。</td>
+<td>对于碳水化合物和蛋白质的代谢以及健康黏膜如口腔黏膜至关重要</td>
+<td><strong>缺乏:</strong></td>
+</tr>
+<tr>
+<td>唇干裂、口角炎、角膜血管化</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>硫胺素（维生素B1）</td>
+<td>全麦、肉类（特别是猪肉和肝脏）、强化谷类食品、坚果、豆荚、土豆</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>碳水化合物、脂肪、氨基酸、葡萄糖和酒精的代谢中枢和外周神经系统功能心肌功能</td>
+<td><strong>缺乏:</strong> 脚气病（外周神经病变、心力衰竭），Wernicke-</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Korsakoff综合征</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>维生素A （视黄醇）</td>
+<td><strong>作为天然维生素:</strong> 鱼肝油、肝脏、蛋黄、黄油、维生素A强化奶制品<strong>作为维生素原类胡萝卜素的来源：</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>深绿色与黄色蔬菜、胡萝卜、黄 / 橙色水果</td>
+<td>视紫红质合成（视网膜中的一种感光色素）上皮完整性溶酶体稳定性糖蛋白合成</td>
+<td><strong>缺乏表现:</strong></td>
+<td></td>
+</tr>
+<tr>
+<td>夜盲症、毛囊周围角化过度、干眼病、角膜软化症、幼儿发病率与死亡率升高<strong>毒性表现:</strong> 头痛、皮肤脱屑、肝脾大、骨增厚、颅内高压、视乳头水肿、高钙血症</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>维生素B6族（吡哆醇、吡哆醛、吡哆胺）</td>
+<td>内脏（如肝）、全麦谷类、鱼、豆类</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>氮代谢许多方面（如转氨基、卟啉和亚铁血红素的合成、色氨酸向烟酸的转化）核酸生物合成（参与）脂肪酸、脂质与氨基酸代谢</td>
+<td><strong>缺乏表现：</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>癫痫发作、贫血、神经病变、脂溢性皮炎<strong>中毒:</strong> 外周神经病变</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>维生素B12（钴胺素）</td>
+<td>肉类（特别是牛肉、猪肉和肝脏等内脏）、家禽、鸡蛋、强化谷物、牛奶及奶制品、蛤、牡蛎、鲭鱼、鲑鱼</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>红细胞成熟、神经功能、DNA合成、髓鞘合成及修复</td>
+<td><strong>缺乏表现：</strong> 巨幼细胞性贫血、神经功能缺损（意识模糊、感觉异常、共济失调）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>维生素C（抗坏血酸）</td>
+<td>柑橘类水果、番茄、土豆、椰菜、草莓、甜椒</td>
+<td>胶原合成骨骼及血管健康肉碱、激素和氨基酸合成创口愈合</td>
+<td><strong>缺乏:</strong></td>
+</tr>
+<tr>
+<td>坏血病（出血、牙齿松动、牙龈炎和骨骼损害）<strong>毒性：</strong> 高草酸尿症</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>维生素D （胆钙化醇， 麦角钙化醇）</td>
+<td>（食物来源：）皮肤接受紫外线 B 直接照射（主要来源）、强化乳制品（主要膳食来源）、鱼肝油、高脂鱼类、肝脏</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>钙、磷吸收（参与）骨骼矿化与修复 肾小管重吸收钙胰岛素与甲状腺功能调节、免疫功能改善、降低自身免疫病风险</td>
+<td><strong>缺乏:</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>佝偻病（有时伴有手足抽搐），骨软化<strong>中毒:</strong> 高钙血症、厌食、肾衰、钙化灶</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>维生素E 族（alpha-生育酚，其他生育酚）</td>
+<td>植物油、坚果</td>
+<td>细胞内抗氧化剂清除生物膜中的自由基</td>
+<td><strong>缺乏:</strong> 红细胞溶血，神经缺陷<strong>中毒:</strong></td>
+</tr>
+<tr>
+<td>出血倾向</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>维生素K 族（叶绿醌，甲基萘醌）</td>
+<td>绿叶蔬菜（特别是羽衣甘蓝、菠菜和色拉用绿叶蔬菜），黄豆、植物油新生儿期过后的胃肠道细菌</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>参与凝血素、其他凝血因子和骨蛋白的合成</td>
+<td><strong>缺乏表现:</strong> 因凝血酶原及其他凝血因子缺乏导致的出血、骨量减少</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>表格</p>
+<p>某些药物与维生素之间的相互影响</p>
+<p>表格</p>
+<h3 id="s23-h178"></h3>
+<p>某些药物与维生素之间的相互影响</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>某些药物与维生素之间的相互影响营养素</th>
+<th>药物</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>生物素</td>
+<td>抗生素、抗癫痫药物</td>
+</tr>
+<tr>
+<td>叶酸</td>
+<td>酒精、5-氟尿嘧啶、二甲双胍、甲氨蝶呤、口服避孕药、抗癫痫药物（如苯巴比妥、苯妥英、普里米酮）、 氨苯蝶啶、甲氧苄氨嘧啶</td>
+</tr>
+<tr>
+<td>烟酸</td>
+<td>酒精、异烟肼</td>
+</tr>
+<tr>
+<td>核黄素</td>
+<td>酒精、苯巴比妥、吩噻嗪、噻嗪类利尿剂、三环类抗抑郁剂</td>
+</tr>
+<tr>
+<td>维生素B1</td>
+<td>酒精、口服避孕药，在咖啡、茶叶、生鱼、红球甘蓝中含有的硫胺拮抗物质</td>
+</tr>
+<tr>
+<td>维生素A</td>
+<td>消胆胺、矿物油</td>
+</tr>
+<tr>
+<td>维生素B6</td>
+<td>酒精、抗癫痫发作药物、糖皮质激素、环丝氨酸、肼屈嗪、异烟肼、左旋多巴、口服避孕药、青霉胺。</td>
+</tr>
+<tr>
+<td>维生素B12</td>
+<td>抗酸剂、二甲双胍、一氧化二氮（反复暴露）</td>
+</tr>
+<tr>
+<td>维生素C</td>
+<td>皮质类固醇</td>
+</tr>
+<tr>
+<td>维生素D</td>
+<td>抗精神病药物、皮质类固醇、矿物油、抗癫痫药物、利福平</td>
+</tr>
+<tr>
+<td>维生素E</td>
+<td>矿物油、华法林</td>
+</tr>
+<tr>
+<td>维生素K</td>
+<td>抗生素、抗癫痫药物、矿物油、利福平、华法林</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="s23-h179">参考文献</h5>
+<ol>
+<li>
+<p>1.Jia J, Cameron NA, Linder JA.Multivitamins and Supplements-Benign Prevention or Potentially Harmful Distraction?. <em>JAMA</em>.2022;327(23):2294-2295.doi:10.1001/jama.2022.9167</p>
+</li>
+<li>
+<p>2.U.S. Preventive Services Task Force, Mangione CM, Barry MJ, et al.Vitamin, mineral, and multivitamin supplementation to prevent cardiovascular disease and cancer: US Preventive Services Task Force Recommendation Statement.<em>JAMA</em>.327(23):2326-2333, 2022.doi:10.1001/jama.2022.8970</p>
+</li>
+<li>
+<p>3.Loftfield E, O'Connell CP, Abnet CC, et al.Multivitamin Use and Mortality Risk in 3 Prospective US Cohorts. <em>JAMA Netw Open</em>.2024;7(6):e2418729.Published 2024 Jun 3.doi:10.1001/jamanetworkopen.2024.18729</p>
+</li>
+<li>
+<p>4.Rutjes AW, Denton DA, Di Nisio M, et al. Vitamin and mineral supplementation for maintaining cognitive function in cognitively healthy people in mid and late life.<em>Cochrane Database Syst Rev</em>.2018;12(12):CD011906.Published 2018 Dec 17.doi:10.1002/14651858.CD011906.pub2</p>
+</li>
+</ol>
+<h4 id="s23-h180">生物素和泛酸</h4>
+<p>生物素（维生素B7）作为辅酶参与脂肪与碳水化合物代谢必需的羧化反应。成人的适宜摄入量是30mcg/d。</p>
+<p>泛酸（维生素B5）广泛存在食物中，是辅酶A的必需成分。成人每天大概需要5mg左右。补充泛酸对脂类代谢、类风湿性关节炎 或运动方面的有益作用尚待证实。</p>
+<p>单独存在的生物素或者泛酸缺乏在实际生活中几乎不存在。</p>
+<h4 id="s23-h181">叶酸缺乏症</h4>
+<h5 id="s23-h182">（叶酸；维生素B9缺乏症）</h5>
+<p>叶酸缺乏症比较常见。这可能是由于摄入不足、吸收不良或使用各种药物引起。 缺乏会引起巨幼细胞性贫血（与维生素
+B12缺乏引起的贫血没有区别）。孕期母体叶酸缺乏将增加胎儿神经管出生缺陷的危险性。叶酸缺乏症的诊断通常需要借助实验室检查来明确。中性粒细胞过度分裂是敏感而有效的检测方法。口服叶酸通常是行之有效的治疗方法。</p>
+<p>叶酸在植物性食物和肉类中含量很丰富，尤其是生的绿叶蔬菜、水果、内脏器官（如肝脏），但它在补充剂和强化食品中的生物利用度较其在天然食品中要高 (见表）。
+在美国和加拿大，许多膳食（如谷物或谷物制品）已经添加强化了叶酸，可降低叶酸缺乏风险。</p>
+<p>叶酸参与红细胞的成熟，以及嘌呤和嘧啶的合成。胎儿神经系统的发育需要叶酸。叶酸经十二指肠和空肠近段吸收。形成肠肝循环。</p>
+<p>叶酸补充剂可能降低卒中风险，但即便可降低同型半胱氨酸水平，整体心血管的获益甚微（1, 2）。目前的证据也不支持补充叶酸能够增加或减少罹患各种癌症的风险
+(3)。目前尚不确定在抑郁症患者中使用补充叶酸、甲基四氢叶酸或 L-甲基叶酸或检测 <em>5,10-亚甲基四氢叶酸还原酶</em> (<em>MTHFR</em>)
+基因突变的任何作用。</p>
+<p>叶酸摄入量的上限为每日一次 1000 mcg；对于曾分娩过患有神经管缺陷婴儿的女性，建议每日更高剂量，最高可达 4 mg。叶酸基本上是无毒性的。</p>
+<p>同时服用口服避孕药和抗惊厥药物的女性可能需要服用叶酸补充剂，以维持避孕效果。</p>
+<h5 id="s23-h183">参考文献</h5>
+<ol>
+<li>
+<p>1.Li Y, Huang T, Zheng Y, Muka T, Troup J, Hu FB.Folic Acid Supplementation and the Risk of Cardiovascular Diseases: A Meta-Analysis of Randomized Controlled Trials. <em>J Am Heart Assoc</em>.2016;5(8):e003768.Published 2016 Aug 15.doi:10.1161/JAHA.116.003768</p>
+</li>
+<li>
+<p>2.Ghattas Hasbun P, Calderon Martinez E, Arvelaez Pascucci J, et al.Efficacy of folic acid supplementation in the prevention of cardiovascular disease - a systematic review and meta-analysis of randomized controlled trials.<em>BMC Nutr</em>.2025;11(1):203.Published 2025 Nov 5.doi:10.1186/s40795-025-01178-z</p>
+</li>
+<li>
+<p>3.Wien TN, Pike E, Wisløff T, Staff A, Smeland S, Klemp M.Cancer risk with folic acid supplements: a systematic review and meta-analysis. <em>BMJ Open</em>.2012;2(1):e000653.Published 2012 Jan 12.doi:10.1136/bmjopen-2011-000653</p>
+</li>
+</ol>
+<h5 id="s23-h184">叶酸缺乏的病因</h5>
+<p>叶酸缺乏最常见的原因是：</p>
+<ul>
+<li>
+<p>摄入不足（通常见于营养不良患者或酒精使用障碍患者中）</p>
+</li>
+<li>
+<p>需要量增加（例如，由于怀孕或哺乳）</p>
+</li>
+<li>
+<p>吸收功能障碍（例如，在乳糜泻中或受某些药物影响）</p>
+</li>
+</ul>
+<p>生物利用度低下和排泄增加也可导致缺乏症（见表）。</p>
+<p>表格</p>
+<p>叶酸缺乏的病因</p>
+<p>表格</p>
+<h3 id="s23-h185"></h3>
+<p>叶酸缺乏的病因</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>叶酸缺乏的病因病因</th>
+<th>源自</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>摄入不足</td>
+<td>膳食中缺乏生的绿叶蔬菜或强化谷物、慢性酒精使用障碍、肠外营养</td>
+</tr>
+<tr>
+<td>吸收障碍</td>
+<td>乳糜泻、口炎性腹泻、其他吸收不良综合征、抗癫痫药物、先天性或获得性叶酸吸收不良</td>
+</tr>
+<tr>
+<td>生物利用率低下</td>
+<td>叶酸拮抗剂（二甲双胍，甲氨蝶呤，氨苯蝶啶，甲氧苄啶），抗癫痫药；先天性 / 获得性酶缺乏；酒精使用障碍</td>
+</tr>
+<tr>
+<td>需要量增加</td>
+<td>妊娠、哺乳、婴儿期、代谢增强</td>
+</tr>
+<tr>
+<td>排泄增加</td>
+<td>肾透析（腹膜或血液透析）</td>
+</tr>
+</tbody>
+</table></div>
+<p>长时间烹饪会破坏叶酸，从而导致摄入不足。 有时摄入量不足（例如，酗酒者）。肝脏储存量仅能满足几个月的供应。</p>
+<p>酒精能干扰叶酸的吸收、代谢、肾排泄和肠肝再吸收，导致摄入不足。5-氟脲嘧啶、二甲双胍、甲氨蝶呤、苯巴比妥、苯妥英、氨苯蝶啶和甲氧苄啶会损害叶酸代谢。</p>
+<h5 id="s23-h186">叶酸缺乏的症状和体征</h5>
+<p>叶酸缺乏可能导致舌炎、腹泻、抑郁和精神错乱。贫血可能隐匿发展，并且由于代偿机制，贫血严重程度可能超过症状所提示的程度。</p>
+<p>孕期叶酸缺乏增加了 胎儿神经管缺陷以及其他脑发育缺陷的危险性。</p>
+<h5 id="s23-h187">叶酸缺乏的诊断</h5>
+<ul>
+<li>CBC、维生素B12、叶酸的水平测定</li>
+</ul>
+<p>全血细胞计数结果可显示巨幼红细胞性贫血，与维生素B12缺乏所致的贫血难以区分。</p>
+<p>若血清叶酸微克 / 升（或纳克 / 毫升，（7纳摩尔 /
+升），提示缺乏叶酸的可能性大。在近期叶酸摄入量没有明显改变的情况下，血清叶酸能够反映叶酸的体内水平。如果近期摄入量发生改变，测定红细胞（RBC）的叶酸水平能比较准确地反映组织中叶酸储备的情况。
+测定结果140mcg/L或 ng/mL（305nmol/L）表明存在缺乏。</p>
+<p>另外，同型半胱氨酸水平增高提示组织叶酸缺乏（但其水平也可受维生素B12和维生素B6水平、以及肾功能不全和遗传因素的影响）。而甲基丙二酸（MMA）水平正常可以有助于鉴别叶酸缺乏与维生素B12缺乏，在维生素B12缺乏时MMA水平升高，但是叶酸缺乏时MMA没有变化。</p>
+<h5 id="s23-h188">叶酸缺乏的治疗</h5>
+<ul>
+<li>口服补充叶酸</li>
+</ul>
+<p>每天一次口服400～1000 mcg叶酸能有效补充组织中的储备，即便缺乏的原因是吸收障碍。正常需要量是400mcg/d。（警告：
+<em>对于巨幼细胞性贫血患者，在给予叶酸治疗前必须排除维生素 B12 缺乏。若存在维生素 B12
+缺乏，叶酸补充虽可缓解贫血，但无法逆转神经功能缺损，甚至可能使其加重</em> 。）</p>
+<p>孕妇叶酸的每日推荐供给量（RDA）是600mcg/d。所有怀孕或计划怀孕或可能怀孕的女性都应服用叶酸补充剂，每天口服 400 至 800 微克（1, 2
+）。对于曾生育过神经管缺陷胎儿 / 婴儿的女性，推荐剂量为 4000 微克 / 天，尽可能在受孕前 3 个月开始服用，并持续至妊娠 12 周 (3)。</p>
+<h6 id="s23-h189">治疗参考文献</h6>
+<ol>
+<li>
+<p>1.U.S. Preventive Services Task Force, Barry MJ, Nicholson WK, et al. Folic Acid Supplementation to Prevent Neural Tube Defects: US Preventive Services Task Force Reaffirmation Recommendation Statement.<em>JAMA</em>.2023;330(5):454-459.doi:10.1001/jama.2023.12876</p>
+</li>
+<li>
+<p>2.Seyoum Tola F.The concept of folic acid supplementation and its role in prevention of neural tube defect among pregnant women: <em>PRISMA. Medicine (Baltimore)</em>.2024;103(19):e38154.doi:10.1097/MD.0000000000038154</p>
+</li>
+<li>
+<p>3.American College of Obstetricians and Gynecologists (ACOG). Practice Bulletin No. 187: Neural Tube Defects.<em>Obstet Gynecol</em>.2017 (reaffirmed 2021); 130(6):e279-e290.doi:10.1097/AOG.0000000000002412</p>
+</li>
+</ol>
+<h5 id="s23-h190">关键点</h5>
+<ul>
+<li>
+<p>最常见的病因是摄入不足（如酗酒）、需要量增加（如因怀孕）以及吸收障碍（如某些药物或者影响吸收的疾病引起）。</p>
+</li>
+<li>
+<p>长时间高温烹煮会破坏叶酸，但很多膳食已经强化补充了叶酸。</p>
+</li>
+<li>
+<p>叶酸缺乏会引起巨幼红细胞性贫血，以及有时可能出现舌炎、腹泻、抑郁和谵妄。</p>
+</li>
+<li>
+<p>对于巨幼红细胞性贫血的患者应该进行血清中叶酸和维生素B12水平的检测。</p>
+</li>
+<li>
+<p>每天口服叶酸400～1000 mcg治疗叶酸缺乏症。</p>
+</li>
+</ul>
+<h4 id="s23-h191">烟酸缺乏症</h4>
+<h5 id="s23-h192">（糙皮病；维生素 B3 缺乏）</h5>
+<p>膳食烟酸缺乏症（导致糙皮病）在食品不安全率低的国家并不常见。其临床表现包括：局限性色素沉着性皮疹（dermatitis，皮炎）、胃肠炎（Diarrhea，腹泻）以及广泛性神经系统缺陷，包括认知障碍（Dementia，痴呆），即所谓的3D症状。诊断主要根据临床表现，膳食补充性治疗（口服或者必要时肌注）常常有效。</p>
+<p>烟酸（尼克酸、烟酰胺）的衍生物包括烟酰胺腺嘌呤二核苷酸（NAD）与烟酰胺腺嘌呤二核苷酸磷酸（NADP），二者是氧化还原反应中的辅酶。对于细胞的新陈代谢至关重要。</p>
+<p>烟酸的膳食来源包括肝脏、红肉、鱼类、禽类、豆类、全谷物或强化谷物及面包。因为膳食中的色氨酸可以被代谢为烟酸,
+富含色氨酸的食物（如乳制品）可补偿烟酸不足的饮食。</p>
+<h5 id="s23-h193">烟酸缺乏症的病因</h5>
+<p><strong>原发性
+烟酸缺乏症</strong>是由于烟酸和色氨酸二者严重摄入不足引起的，这通常发生在以玉米（印度玉米）为主要食物的地区。玉米中的结合型烟酸除非预先用碱处理过，就像在制作玉米饼时一样，否则不能被胃肠道消化吸收。玉米蛋白中色氨酸也是缺乏的。在印度，以高亮氨酸含量小米为食的人群中糙皮病发生率较高；亮氨酸会干扰色氨酸代谢，这一现象促使人们提出氨基酸失衡可能参与缺乏发生的假说。原发性烟酸缺乏症常伴有蛋白质和某些B族维生素的缺乏。</p>
+<p><strong>继发性
+烟酸缺乏</strong>可能是由于腹泻、肝硬化或酒精使用障碍引起。糙皮病也可能发生在类癌综合征（色氨酸被转而合成5-羟色氨酸与血清素）及哈特纳普病（肠道和肾脏对色氨酸的吸收存在缺陷）中。</p>
+<h5 id="s23-h194">烟酸缺乏的症状和体征</h5>
+<p>糙皮病主要表现为皮肤、黏膜、中枢神经系统以及胃肠道的症状。严重的糙皮病能引起对称性光敏性皮炎、口炎、舌炎、腹泻以及精神失常。这些症状可单一出现或联合出现。</p>
+<p><strong>皮肤症状</strong>
+包括几种类型的皮损，通常呈左右对称。皮损的分布部位（在压迫点或皮肤暴露部位）比皮损本身更具有特定的诊断意义。皮损在手上可呈手套样分布（糙皮病手套）或在足部和腿上成靴型分布（糙皮病靴）。日光照射会引起面部的Casal项链样或蝴蝶型皮损。</p>
+<p>糙皮病的皮肤表现</p>
+<p>糙皮病手套样皮损</p>
+<p>这张照片显示双手暴露在阳光下的背表面出现鳞状、红斑至棕色斑块，原因是烟酸不足。</p>
+<p>这张照片显示双手暴露在阳光下的背表面出现鳞状、红斑至棕色斑块，原因是烟酸不足。</p>
+<p>© Springer Science+Business Media</p>
+<p>卡萨勒项链征（糙皮病颈部皮损）</p>
+<p>这张照片显示了糙皮病患者的项链形状的色素沉着过度鳞状皮疹。注意手和前臂的皮肤变化。烟酸 缺乏症往往表现在暴露在阳光下的皮肤上。</p>
+<p>这张照片显示了糙皮病患者的项链形状的色素沉着过度鳞状皮疹。注意手和前臂的皮肤变化。烟酸 缺乏症往往表现在暴露在阳光下的皮肤上。</p>
+<p>Photo courtesy of the Public Health Image Library of the Centers for Disease
+Control and Prevention.</p>
+<p>糙皮病足部皮肤改变</p>
+<p>此照片显示了以糙皮病（烟酸缺乏症）为特征的色素沉着过度和角化过度的皮肤变化。</p>
+<p>此照片显示了以糙皮病（烟酸缺乏症）为特征的色素沉着过度和角化过度的皮肤变化。</p>
+<p>Photo courtesy of Karen McKoy, MD.</p>
+<p>糙皮病手部皮肤改变</p>
+<p>此照片显示了以糙皮病（烟酸缺乏症）为特征的色素沉着过度和角化过度的皮肤变化。</p>
+<p>此照片显示了以糙皮病（烟酸缺乏症）为特征的色素沉着过度和角化过度的皮肤变化。</p>
+<p>Photo courtesy of Karen McKoy, MD.</p>
+<p>糙皮病</p>
+<p>这张照片显示，暴露在阳光下的皮肤出现非特异性变色（前臂色素沉着和手部红斑）。</p>
+<p>这张照片显示，暴露在阳光下的皮肤出现非特异性变色（前臂色素沉着和手部红斑）。</p>
+<p>Photo courtesy of Karen McKoy, MD.</p>
+<p>糙皮病手套样皮损</p>
+<p>这张照片显示双手暴露在阳光下的背表面出现鳞状、红斑至棕色斑块，原因是烟酸不足。</p>
+<p>这张照片显示双手暴露在阳光下的背表面出现鳞状、红斑至棕色斑块，原因是烟酸不足。</p>
+<p>© Springer Science+Business Media</p>
+<p>卡萨勒项链征（糙皮病颈部皮损）</p>
+<p>这张照片显示了糙皮病患者的项链形状的色素沉着过度鳞状皮疹。注意手和前臂的皮肤变化。烟酸 缺乏症往往表现在暴露在阳光下的皮肤上。</p>
+<p>这张照片显示了糙皮病患者的项链形状的色素沉着过度鳞状皮疹。注意手和前臂的皮肤变化。烟酸 缺乏症往往表现在暴露在阳光下的皮肤上。</p>
+<p>Photo courtesy of the Public Health Image Library of the Centers for Disease
+Control and Prevention.</p>
+<p>糙皮病足部皮肤改变</p>
+<p>此照片显示了以糙皮病（烟酸缺乏症）为特征的色素沉着过度和角化过度的皮肤变化。</p>
+<p>此照片显示了以糙皮病（烟酸缺乏症）为特征的色素沉着过度和角化过度的皮肤变化。</p>
+<p>Photo courtesy of Karen McKoy, MD.</p>
+<p>糙皮病手部皮肤改变</p>
+<p>此照片显示了以糙皮病（烟酸缺乏症）为特征的色素沉着过度和角化过度的皮肤变化。</p>
+<p>此照片显示了以糙皮病（烟酸缺乏症）为特征的色素沉着过度和角化过度的皮肤变化。</p>
+<p>Photo courtesy of Karen McKoy, MD.</p>
+<p>糙皮病</p>
+<p>这张照片显示，暴露在阳光下的皮肤出现非特异性变色（前臂色素沉着和手部红斑）。</p>
+<p>这张照片显示，暴露在阳光下的皮肤出现非特异性变色（前臂色素沉着和手部红斑）。</p>
+<p>Photo courtesy of Karen McKoy, MD.</p>
+<p><strong>黏膜症状</strong>
+主要影响口部，但也可能影响阴道和尿道。舌炎和口腔炎是急性缺乏症的特征。随着病情的发展，舌头和口腔粘膜变红，随后出现口腔疼痛，流涎增加和舌头水肿。可能出现溃疡，尤其好发于舌下、下唇黏膜及磨牙对应的口腔黏膜处。</p>
+<p><strong>胃肠道症状</strong> 早期缺乏包括咽部和食道烧灼感、腹部不适和腹胀。便秘是常见的。之后，可能会出现恶心，呕吐和腹泻。因肠道充血与溃疡，腹泻常为血性。</p>
+<p><strong>中枢神经系统症状</strong> 包括精神病、脑病（以意识障碍为特征）、认知衰退（痴呆）。精神病的特征是记忆力减退，定向障碍，思维混乱和虚构。
+主要症状可能是兴奋、沮丧、躁狂、谵妄或妄想症。</p>
+<p>烟酸状态与高血压之间的任何关系都是不确定的。</p>
+<h5 id="s23-h195">烟酸缺乏症的诊断</h5>
+<ul>
+<li>病史和体格检查</li>
+</ul>
+<p>烟酸缺乏症的诊断需结合临床，同时出现皮肤和口部的病损、腹泻、谵妄和痴呆时，诊断比较明确。但通常情况下，临床表现并非这么特异。鉴别维生素B1缺乏所致的中枢神经系统改变很困难。缺乏烟酸和色氨酸的膳食史可能有助于建立诊断。此外，对烟酸治疗反应良好可以成为诊断的佐证。</p>
+<p>如有可能，可以借助于实验室检查，特别是当诊断不能明确时。N1 - 甲基烟酰胺（NMN）的尿排泄量降低；0.8毫克 / 天（5.8微摩尔 /
+天）提示烟酸缺乏。</p>
+<h5 id="s23-h196">烟酸缺乏症的治疗</h5>
+<ul>
+<li>烟酰胺和其他营养素</li>
+</ul>
+<p>由于多种营养素缺乏常同时存在，需摄入均衡饮食，包括其他 B 族维生素（特别是核黄素和吡哆醇）。</p>
+<p>烟酰胺（nicotinamide）常被用来治疗烟酸缺乏症，因为烟酰胺不同于尼克酸（烟酸存在的主要形式），不会引起面红、瘙痒、烧灼或刺痛感。每天口服烟酰胺剂量为250～500mg。</p>
+<h5 id="s23-h197">关键点</h5>
+<ul>
+<li>
+<p>烟酸缺乏会导致糙皮病，主要发生在食品不安全率高的国家。</p>
+</li>
+<li>
+<p>糙皮病导致光敏性皮疹、粘膜炎、胃肠功能紊乱、神经精神损害。</p>
+</li>
+<li>
+<p>诊断根据临床。</p>
+</li>
+<li>
+<p>使用烟酰胺治疗该缺乏症；治疗有效可确诊。</p>
+</li>
+</ul>
+<h4 id="s23-h198">烟酸中毒</h4>
+<h5 id="s23-h199">（烟酸中毒；维生素 B3 中毒）</h5>
+<p>大剂量的烟酸（尼克酸）被用来降低血浆中低密度脂蛋白（LDL）胆固醇和甘油三酯的水平，以及提高高密度脂蛋白（HDL）胆固醇的水平。烟酸中毒的症状包括出现皮肤发红，偶见肝细胞毒性。</p>
+<p>烟酸的衍生物包括烟酰胺腺嘌呤二核苷酸（NAD）与烟酰胺腺嘌呤二核苷酸磷酸（NADP），二者是氧化还原反应中的辅酶。它们在细胞代谢中至关重要。</p>
+<p>(参见表.)</p>
+<p>烟酸（但不是烟酰胺）的速释和缓释制剂可能会影响脂质水平。尽管烟酸补充剂可降低LDL水平，但在减少心血管疾病方面未显示获益；且补充烟酸也与不良事件增加相关，故不再推荐使用（1,
+2）。</p>
+<p>高剂量烟酸（3000 毫克 / 天）可能引发黄疸、腹部不适、视物模糊、高血糖加重，以及诱发既往痛风发作。高剂量 烟酸 有可能会导致肝病患者出现并发症。</p>
+<p><strong>潮红</strong> 由前列腺素介导，在速释制剂中更常见。饮酒、有氧运动、日晒、食用辛辣食物后，潮红可能更严重。如果饭后服用烟酸，
+或者服用烟酸前30～45分钟服用阿司匹林（325mg，效果优于低剂量），可以缓解面红发生。 起始时使用低剂量的即时释放烟酸（例如，50mg
+TID），然后逐渐缓慢增加剂量，能够减少严重面红发生的可能性。</p>
+<p><strong>肝毒性</strong> 在某些缓释制剂中可能更为常见。一些专家建议每6～8周测查尿酸、血糖和血浆转氨酶水平，直到烟酸使用的剂量稳定以后。</p>
+<h5 id="s23-h200">参考文献</h5>
+<ol>
+<li>
+<ol start="2">
+<li>1.HPS2-THRIVE Collaborative Group, Landray MJ, Haynes R, et al.Effects of extended-release niacin with laropiprant in high-risk patients.<em>N Engl J Med</em>.2014;371(3):203-212.doi:10.1056/NEJMoa1300955</li>
+</ol>
+</li>
+<li>
+<p>2.Ferrell M, Wang Z, Anderson JT, et al.A terminal metabolite of niacin promotes vascular inflammation and contributes to cardiovascular disease risk.<em>Nat Med</em>.2024;30(2):424-434.doi:10.1038/s41591-023-02793-8</p>
+</li>
+</ol>
+<h4 id="s23-h201">核黄素缺乏症</h4>
+<h5 id="s23-h202">（维生素B2缺乏）</h5>
+<p>核黄素缺乏症通常与其他B族维生素缺乏一起发生。症状与体征包括咽痛、唇及口腔黏膜损害、舌炎、结膜炎、脂溢性皮炎、正细胞正色素性贫血。诊断通常是临床诊断。治疗包括口服或必要时肌内注射核黄素。</p>
+<p>核黄素作为辅酶参与碳水化合物与蛋白质代谢中的多种氧化还原反应，因此参与碳水化合物代谢（参见表）。核黄素是无毒性的。</p>
+<p>膳食来源包括牛奶、奶酪、肝脏、肉类、鸡蛋、强化谷类食品</p>
+<h5 id="s23-h203">核黄素缺乏症的病因</h5>
+<p>以下物质摄取不足可导致<strong>原发性 核黄素缺乏症</strong>：</p>
+<ul>
+<li>
+<p>强化谷物</p>
+</li>
+<li>
+<p>乳类</p>
+</li>
+<li>
+<p>其他动物制品</p>
+</li>
+</ul>
+<p><strong>继发性 核黄素缺乏症</strong> 最常见的病因包括：</p>
+<ul>
+<li>
+<p>慢性腹泻</p>
+</li>
+<li>
+<p>吸收不良综合征</p>
+</li>
+<li>
+<p>肝脏疾病</p>
+</li>
+<li>
+<p>血液透析</p>
+</li>
+<li>
+<p>腹膜透析</p>
+</li>
+<li>
+<p>长期使用巴比妥类药物</p>
+</li>
+<li>
+<p>慢性酒精使用障碍</p>
+</li>
+</ul>
+<h5 id="s23-h204">核黄素缺乏的症状和体征</h5>
+<p>核黄素缺乏最常见的体征是：口角黏膜苍白、浸渍（口角炎），以及唇红缘浸渍（唇炎），最终演变为表浅的线性裂隙。裂缝可能感染 <em>Candida albicans</em>
+（白色念珠菌），引起灰白色病损（）。舌体可呈现洋红色。</p>
+<p>发生脂溢性皮炎，通常影响法令纹、耳朵、眼睑、阴囊或大阴唇部位。 这些区域会发红、鳞屑状脱皮和发生脂溢性改变。</p>
+<p>少数病人可以出现眼的角膜新血管形成和角膜炎，并由此产生流泪和畏光的症状。</p>
+<h5 id="s23-h205">核黄素缺乏症的诊断</h5>
+<ul>
+<li>
+<p>试验性治疗</p>
+</li>
+<li>
+<p>核黄素的尿排泄量</p>
+</li>
+</ul>
+<p>由核黄素缺乏引起的病理改变是非特异性的。如果患有B族维生素缺乏的病人同时出现这些病损，则应该怀疑有核黄素缺乏。</p>
+<p>核黄素缺乏的诊断可以通过治疗试验或实验室测试来确认，通常是通过测量尿液中核黄素的排泄。</p>
+<h5 id="s23-h206">核黄素缺乏症的治疗</h5>
+<ul>
+<li>
+<p>补充核黄素和其他水溶性维生素</p>
+</li>
+<li>
+<p>有时核黄素需经场外给药</p>
+</li>
+</ul>
+<p>核黄素的给药方案为：每日 5-30 毫克，分剂量口服，直至恢复。同时应该给予其他水溶性维生素。</p>
+<p>有时核黄素作为复合维生素制剂中的一种维生素，以肠外形式给药。</p>
+<h5 id="s23-h207">关键点</h5>
+<ul>
+<li>
+<p>核黄素缺乏会导致多种非特异性皮肤与黏膜损害，包括口角黏膜浸渍（口角炎）及唇黏膜浸渍（唇炎）。</p>
+</li>
+<li>
+<p>对于具有特征性症状且伴有其他B族维生素缺乏的患者，应怀疑核黄素缺乏；可通过核黄素补充剂的治疗试验或测量尿中核黄素排泄量来确诊。</p>
+</li>
+<li>
+<p>给予口服核黄素和其他水溶性维生素进行治疗</p>
+</li>
+</ul>
+<h4 id="s23-h208">硫胺缺乏症</h4>
+<h5 id="s23-h209">（Beriberi；维生素B1缺乏症）</h5>
+<p>硫胺素缺乏症（导致脚气病）最常见于食品不安全率高的国家中以白米或高度精制碳水化合物为生的人群以及酒精使用障碍人群。临床表现包括：弥散性多发性神经病、心力衰竭和Wernicke-
+Korsakoff综合征。补充硫胺可以用来帮助诊断及治疗缺乏症。</p>
+<p>硫胺在饮食中广泛存在，特别是在全麦、肉类（特别是猪肉和肝脏）、强化谷类食品、坚果、豆荚、土豆中（见表）硫胺参与碳水化合物、脂肪、氨基酸、葡萄糖和酒精的代谢，在中枢和周围神经细胞以及心肌的功能中尤为重要。</p>
+<p>硫胺是无毒性的。</p>
+<h5 id="s23-h210">硫胺素缺乏症的病因</h5>
+<p><strong>原发性硫胺素缺乏症</strong> 是由</p>
+<ul>
+<li>硫胺素摄入量不足引起，</li>
+</ul>
+<p>这通常是由于食物不安全率高的国家饮食中含有高度精炼的碳水化合物（如精米、白面、白糖）。当其他营养素摄入不足时，也会发生这种情况，例如患有严重 神经性厌食症
+或 由于多种因素导致营养不良的老年人；它常常与其他B族维生素缺乏症同时发生。</p>
+<p><strong>继发性硫胺素缺乏症</strong> 是由于</p>
+<ul>
+<li>
+<p>需要量增加引起（例如，由于甲状腺功能亢进症、怀孕、哺乳期、剧烈运动或发烧）</p>
+</li>
+<li>
+<p>吸收障碍（例如，由于长期腹泻）</p>
+</li>
+<li>
+<p>代谢障碍（例如，由于肝功能不全）</p>
+</li>
+</ul>
+<p>在酒精使用障碍患者中，许多机制导致硫胺素缺乏；它们包括摄入减少、吸收和利用障碍、需要量增加以及脱辅基酶蛋白的缺陷等等。</p>
+<h5 id="s23-h211">硫胺素缺乏的病理生理</h5>
+<p>硫胺素缺乏会导致周围神经、丘脑、乳头体及小脑变性。脑血流明显减少，脑内血管阻力增加。</p>
+<p>心脏可能扩张；肌纤维肿胀、碎裂、空泡变性，间质间隙因液体聚集而扩张。发生外周血管扩张，可导致足部和腿部水肿。动静脉血液分流增加。最终，可能发生高输出量心力衰竭。</p>
+<h5 id="s23-h212">硫胺素缺乏的症状和体征</h5>
+<p>早期表现是非特异性的，包括疲乏、烦躁、记忆力差、睡眠障碍、心前区疼痛、畏食和腹部不适。</p>
+<p>不同类型的脚气引起不同的症状。</p>
+<p><strong>干脚气</strong> 指由于硫胺素缺乏引起的周围神经系统缺陷。这些缺损为双侧性、大致对称，呈袜套 -
+手套样分布。主要累及下肢，初期表现为脚趾感觉异常、足部烧灼感（夜间尤重）、腓肠肌痉挛、腿痛、足底感觉障碍。腓肠肌触痛、患者难以从蹲坐位站起以及脚趾的震动感下降，都是发病的早期表现。发生肌肉萎缩。持续缺乏会加剧多发性神经病，最终可能会影响手臂。</p>
+<p><strong>韦尼克 - 科尔萨科夫综合征，</strong>
+由韦尼克脑病与科尔萨科夫精神病组合，见于部分未食用硫胺素强化食品的酒精使用障碍患者。韦尼克脑病表现为精神运动迟滞或淡漠、眼球震颤、共济失调、眼肌麻痹、意识障碍；若未治疗，可进展为昏迷甚至死亡。它可能是由于严重的急性缺乏症在慢性缺乏基础上造成的。科尔萨科夫精神病表现为精神混乱、发音困难、虚构，同时近事记忆受损。它可能是由于慢性缺乏引起的，并可能在Wernicke脑病反复发作后进展。</p>
+<p><strong>心血管（湿性）脚气病</strong>
+是硫胺缺乏导致的心肌疾病。起初表现为血管扩张、心动过速、脉压增高、出汗、皮温高以及乳酸性酸中毒。随后可能发生心脏衰竭，引起端坐呼吸以及肺部和外周水肿。血管扩张可以持续，有时导致休克的发生。</p>
+<p><strong>婴儿脚气病</strong> 发生于由硫胺素缺乏的母亲哺乳的婴儿（通常在3至4周龄时）。心力衰竭（可突发）、失音、深腱反射消失是其特征表现。</p>
+<p>值得注意的是，由于硫胺为葡萄糖代谢所必需，所以葡萄糖的输入很可能会促成或加剧硫胺缺乏患者的病情。</p>
+<h5 id="s23-h213">硫胺素缺乏症的诊断</h5>
+<ul>
+<li>接受硫胺治疗后的有效反应</li>
+</ul>
+<p>缺乏症状或体征的患者诊断硫胺素缺乏症常基于硫胺素治疗有效。由于其他疾病（如糖尿病、酒精使用障碍、维生素B12缺乏症、重金属中毒）引起的类似双侧下肢多发性神经病，用硫胺治疗无效。
+硫胺缺乏不可能引起单神经病（(单发性神经病变—如坐骨神经痛）以及多发性单神经病变 （多发性单神经炎）。</p>
+<p>应检测电解质水平，包括镁，以排除其他原因。对于模棱两可的病例，可测定红细胞转酮醇酶活性（因缺乏硫胺素而降低）和24小时尿硫胺素排泄量。</p>
+<p>如果存在其他导致心力衰竭的疾病，诊断心血管脚气病可能很困难。硫胺素的治疗性试验可能会有所帮助。</p>
+<h5 id="s23-h214">硫胺素缺乏症的治疗</h5>
+<ul>
+<li>补充硫胺，剂量根据临床表现酌情加减</li>
+</ul>
+<p>不管临床表现如何，确保膳食中硫胺的充足供给是非常重要的。</p>
+<p>由于静脉输注葡萄糖会加重硫胺素缺乏，酒精使用障碍患者及其他硫胺素缺乏高风险人群，在接受静脉葡萄糖溶液前应先给予 100 毫克静脉硫胺素。</p>
+<h3 id="s23-h215"></h3>
+<p>经验与提示</p>
+<ul>
+<li>对于酒精使用障碍患者及其他硫胺素缺乏高风险人群，在给予静脉葡萄糖前，应先给予 100 毫克静脉硫胺素。</li>
+</ul>
+<hr />
+<p>硫胺素的剂量是</p>
+<ul>
+<li>
+<p>对于轻度多神经病变的患者：10～20 mg口服，每日1次，持续2周</p>
+</li>
+<li>
+<p>中度或进展型神经病变的患者，剂量为20～30 mg/d（单次或分次给药）；并在症状消失后再持续几周</p>
+</li>
+<li>
+<p>为了快速改善心血管型脚气病所致的血管阻力、心肌效率和肾灌注：静脉注射 100 mg，每日一次，连续数日。</p>
+</li>
+</ul>
+<p>同时应该治疗心力衰竭。</p>
+<p>对于 <strong>韦尼克-科尔萨科夫综合症，</strong> 硫胺素需给药数天。尽管尚无证据证实某一方案更优，但常用方案为：连续 2 天每日 3 次、每次 500
+毫克静脉输注（30 分钟内完成）；之后 5 天每日 1 次、每次 250 毫克静脉或肌内注射，同时联用其他 B
+族维生素。静注硫胺极少引起过敏性反应。经硫胺补充治疗后，眼肌麻痹的症状可在一天内解除；Korsakoff精神病病人则需要1～3个月其症状才得以改善。韦尼克
+- 科尔萨科夫综合征及其他类型的硫胺素缺乏，其神经功能缺损的恢复通常不完全。</p>
+<p>因为硫胺缺乏症常常与其他B族维生素缺乏症共同发生，所以通常要给予多种水溶性维生素持续治疗几周。患者应继续食用营养丰富的饮食，提供每日推荐摄入量的1至2倍维生素。应停止一切酒精摄入。</p>
+<h5 id="s23-h216">关键点</h5>
+<ul>
+<li>
+<p>在以精制碳水化合物如精米和白面为生的人（如食物不安全率高的国家）或酒精使用障碍的人中，硫胺素缺乏的风险增加。</p>
+</li>
+<li>
+<p>早期表现可能不具特异性；也可能出现周围神经功能缺损、高输出量心力衰竭，以及韦尼克 - 科尔萨科夫综合征（主要见于酒精使用障碍患者）。</p>
+</li>
+<li>
+<p>根据临床检查结果，包括对硫胺素治疗的良好反应，可以进行诊断。</p>
+</li>
+</ul>
+<h4 id="s23-h217">维生素A缺乏症</h4>
+<h5 id="s23-h218">（视黄醇缺乏）</h5>
+<p>维生素A缺乏症可因摄入不足、脂肪吸收障碍或肝脏疾病引起。
+维生素A缺乏可以影响机体的免疫功能和造血功能，并导致皮疹和典型的眼部症状（如干眼病和夜盲症）。诊断依据典型的眼部表现和维生素A检测水平低下。治疗方案为口服维生素
+A；若症状严重或病因是吸收不良，则经肠外给药。</p>
+<p>维生素A是构成视紫红质所必需的，视紫红质是视网膜中的一种感光色素（见表）。维生素A 帮助维持上皮组织，对溶酶体的稳定性和糖蛋白合成很重要。</p>
+<p>预制维生素A的膳食来源包括鱼肝油、肝脏、蛋黄、黄油和强化维生素A的乳制品。β- 胡萝卜素及其他维生素原类胡萝卜素（存在于绿叶蔬菜、黄色蔬菜、胡萝卜、深色 /
+亮色水果中）可转化为维生素A。 蔬菜中的类胡萝卜素经脂类（如食用油）烹调和匀化后吸收更好。通常情况下，肝脏储存人体80％至90％的
+维生素A。机体将维生素A释放入血，后者与前白蛋白和视黄醇结合蛋白相结合。</p>
+<p>视黄醇活性当量（RAE）的提出，是因为维生素原 A 类胡萝卜素的维生素A活性低于预成维生素A，1 微克视黄醇 = 3.33 单位。</p>
+<p>合成型类维生素A（视黄醇衍生物）越来越多地被应用于皮肤病学。β-
+胡萝卜素与类视黄醇对部分上皮癌的潜在保护作用正在研究中，但不推荐将其用于癌症或心血管疾病的预防（1）。然而，补充β-
+胡萝卜素后，某些癌症（如肺癌）的风险（2）和心血管风险（3）可能会增加。</p>
+<h5 id="s23-h219">参考文献</h5>
+<ol>
+<li>
+<p>1.U.S. Preventive Services Task Force, Mangione CM, Barry MJ, et al.Vitamin, Mineral, and Multivitamin Supplementation to Prevent Cardiovascular Disease and Cancer: US Preventive Services Task Force Recommendation Statement. <em>JAMA.</em> 2022;327(23):2326-2333.doi:10.1001/jama.2022.8970</p>
+</li>
+<li>
+<p>2.O'Connor EA, Evans CV, Ivlev I, et al.Vitamin and Mineral Supplements for the Primary Prevention of Cardiovascular Disease and Cancer: Updated Evidence Report and Systematic Review for the US Preventive Services Task Force. <em>JAMA</em>.2022;327(23):2334-2347.doi:10.1001/jama.2021.15650</p>
+</li>
+<li>
+<p>3.Yang J, Zhang Y, Na X, Zhao A.β-Carotene Supplementation and Risk of Cardiovascular Disease: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. <em>Nutrients</em>.2022;14(6):1284.Published 2022 Mar 18.doi:10.3390/nu14061284</p>
+</li>
+</ol>
+<h5 id="s23-h220">维生素A缺乏症的病因</h5>
+<p><strong>原发性 维生素A缺乏症</strong>通常因</p>
+<ul>
+<li>长期的膳食摄入不足</li>
+</ul>
+<p>这种缺乏症在南亚和东亚等地区十分普遍，这些地区的主食是缺乏β -胡萝卜素的大米。在食物不安全率高的国家，原发性缺乏导致的干眼症是幼儿失明的常见原因。</p>
+<p><strong>继发 维生素A缺乏症</strong>可能是由于</p>
+<ul>
+<li>
+<p>维生素前体A类胡萝卜素的生物活性下降。</p>
+</li>
+<li>
+<p>干扰维生素A的吸收、储存或转运</p>
+</li>
+</ul>
+<p>吸收或储存障碍可能发生在乳糜泻、囊性纤维化、胰腺功能不全、十二指肠旁路术、慢性腹泻、胆管梗阻、贾第鞭毛虫病和肝硬化。维生素A缺乏症在长期的蛋白质-
+热量营养不良中很常见，这不仅因为饮食的缺乏，还因为 维生素A的储存和运输有缺陷。</p>
+<h5 id="s23-h221">维生素A缺乏的症状和体征</h5>
+<p>干眼症</p>
+<p>图片</p>
+<p>这张图片显示了结膜的慢性干燥，伴角化斑（称为毕脱斑，箭头所示）。</p>
+<p>Photo courtesy of the Nutrition Program via the Public Health Image Library of
+the Centers for Disease Control and Prevention.</p>
+<p>维生素A缺乏的早期症状是眼睛的暗适应能力受损，可能导致夜盲症。干眼病（几乎具有特异性）是眼部角化的结果。它包括干燥（干燥症）和结膜、角膜增厚。（眼部）会出现表浅的泡沫状斑，由上皮碎屑与分泌物组成，位于暴露的球结膜处（毕脱斑）。在严重缺乏时，眼角膜变得浑浊，进而糜烂，最终导致结构破坏（角膜软化）。</p>
+<p>皮肤、呼吸道、消化道和泌尿道的黏膜也可发生角质化。可能导致皮肤干燥，结垢、毛囊增厚以及呼吸道感染。</p>
+<p>免疫力普遍受损。</p>
+<p>患者年龄越小， 维生素A 缺乏引起的损伤越严重。发育迟缓和感染在儿童中很常见。重度维生素A缺乏症的儿童死亡率可超过50％(1)。</p>
+<h6 id="s23-h222">症状和体征</h6>
+<ol>
+<li>1.World Health Organization.Vitamin A deficiency.Accessed April 13, 2026.</li>
+</ol>
+<h5 id="s23-h223">维生素A缺乏症的诊断</h5>
+<ul>
+<li>
+<p>病史和体格检查</p>
+</li>
+<li>
+<p>血清视黄醇水平</p>
+</li>
+<li>
+<p>对维生素A的反应</p>
+</li>
+</ul>
+<p>眼部的特异性表现有助于维生素A缺乏症的诊断。
+暗适应能力下降也可见于其他疾病，如：锌缺乏症、色素性视网膜炎、严重的屈光不正、白内障、糖尿病性视网膜病。若暗适应受损，需行杆体视野计检查与视网膜电图检查，以明确是否由维生素A
+缺乏所致。</p>
+<p>检测血清视黄醇水平。正常范围是28-86 mcg/dL（1-3
+mcmol/L）。但是，由于肝脏中含有大量的维生素A，因此只有在病情加重后，水平才会降低。此外，在急性感染期间，视黄醇水平也会下降，同时还伴有视黄醇结合蛋白和甲状腺素转运蛋白（也称作前白蛋白）的短期间下降。</p>
+<p>维生素A的治疗性试验有助于明确诊断。</p>
+<h5 id="s23-h224">维生素A缺乏症的治疗</h5>
+<ul>
+<li>维生素A</li>
+</ul>
+<p>传统上，维生素A膳食缺乏的治疗方案是：油剂维生素 A 棕榈酸酯 60000 国际单位（IU，即 18000 微克 RAE），每日口服 1 次，连用 2
+天；之后改为 4500 IU，每日口服 1 次。如果出现呕吐或吸收不良，或可能有干眼症，可以进行肌肉注射。</p>
+<p>麻疹患者也应给予补充治疗，因为维生素 A缺乏是重症麻疹的危险因素；维生素 A 治疗可缩短病程，并可能减轻症状严重程度及降低总体死亡率（1）。剂量取决于年龄：</p>
+<ul>
+<li>
+<p>≥12个月（包括成人）：200,000 IU（60,000 mcg RAE）</p>
+</li>
+<li>
+<p>6 至 11 个月：100,000 IU（30,000 mcg RAE）</p>
+</li>
+<li>
+<p>&lt; 6="" 个月：50,000="" iu（15,000="" mcg=""&gt;</p>
+</li>
+</ul>
+<p>每天口服一次，连续服用两天，至少两周后服用第三剂。</p>
+<p>尽管尚无明确证据表明妊娠期 HIV 感染女性补充维生素 A 有益，但 HIV 感染母亲所生婴儿应在出生后 48 小时内给予 50,000 IU（15,000
+mcg RAE）。必须避免长期大剂量的使用，特别对于婴儿，因为可能会引起维生素A中毒 (1)。</p>
+<p>对孕妇或哺乳期妇女，预防或治疗剂量不应超过10,000 IU（3,000 mcg RAE）/天，以免对胎儿或婴儿产生损害。</p>
+<h6 id="s23-h225">参考文献</h6>
+<ol>
+<li>
+<p>1.Huiming Y, Chaomin W, Meng M.Vitamin A for treating measles in children.<em>Cochrane Database Syst Rev</em>.2005;2005(4):CD001479.Published 2005 Oct 19.doi:10.1002/14651858.CD001479.pub3</p>
+</li>
+<li>
+<p>2.Annan RA.Vitamin A supplementation and disease progression in HIV-infected adults.Accessed April 13, 2026.</p>
+</li>
+</ol>
+<h5 id="s23-h226">维生素A缺乏症的预防</h5>
+<p>膳食应包含深色绿叶蔬菜、深色或有色水果（如木瓜和橘子）、胡萝卜以及黄色蔬菜（如葫芦和南瓜）。维生素A强化的牛奶和谷物、肝脏、蛋黄以及鱼肝油对预防维生素A缺乏症非常有益。类胡萝卜素与脂肪同食有利于吸收。如果疑有牛奶过敏，在给予婴儿配方奶喂养时注意提供适宜的维生素A。</p>
+<p>世界卫生组织（WHO）为高风险婴幼儿维生素A的补充提供了指南（1）。在食物安全风险较高的国家，建议所有 1-5 岁儿童每 6 个月口服 1 次油剂维生素 A
+棕榈酸酯预防剂（200000 IU，即 60000 微克视黄醇活性当量 [RAE]）；6 月龄婴儿可单次给予 50000 IU（15000 微克
+RAE），6-12 月龄婴儿可单次给予 100000 IU（30000 微克 RAE）。</p>
+<h6 id="s23-h227">预防参考文献</h6>
+<ol>
+<li>1.World Health Organization.Guideline: Vitamin A supplementation in infants and children 6-59 months of age.Geneva, World Health Organization, 2011.Accessed April 13, 2026.</li>
+</ol>
+<h5 id="s23-h228">关键点</h5>
+<ul>
+<li>
+<p>维生素A 缺乏通常由膳食缺乏导致（如以不含 β- 胡萝卜素的大米为主食的地区），但也可能由干扰维生素A吸收、储存或转运的疾病引起。</p>
+</li>
+<li>
+<p>眼部表现包括夜视能力受损（早期），结膜角化和角膜软化。</p>
+</li>
+<li>
+<p>在严重缺乏的儿童中，生长迟缓和感染的风险增加。</p>
+</li>
+<li>
+<p>诊断依据典型的眼部表现和视黄醇水平低下。</p>
+</li>
+<li>
+<p>使用维生素 A 棕榈酸酯治疗。</p>
+</li>
+</ul>
+<h4 id="s23-h229">维生素A中毒</h4>
+<h5 id="s23-h230">（视黄醇毒性）</h5>
+<p>维生素A的毒性可能是急性的（通常是由于儿童误食），也可以是慢性的。两种类型通常会引起头痛和颅内压升高。急性中毒还会出现恶心和呕吐。慢性毒性会导致皮肤、毛发、指甲改变；肝功能检查异常；还会导致胎儿出生缺陷。诊断通常是临床的。除非存在先天缺陷，否则调整剂量几乎总是可以完全康复。</p>
+<p>维生素A 是形成视紫红质所必需的，视紫红质是视网膜中的一种感光色素（见表）。维生素A 帮助维持上皮组织，对于溶酶体稳定性和糖蛋白合成很重要。</p>
+<p>形成维生素A的饮食来源包括鱼肝油，肝脏，蛋黄，黄油和维生素A强化乳制品。通常情况下，肝脏储存人体80％至90％的
+维生素A。人体利用维生素A时，会将其释放入循环，与前白蛋白（转甲状腺素蛋白）及视黄醇结合蛋白结合。绿叶蔬菜和黄色蔬菜、胡萝卜和深色或颜色鲜艳的水果中所含的beta-
+胡萝卜素和其他类胡萝卜素可以转换成维生素A。 蔬菜中的类胡萝卜素经脂类（如食用油）烹调和匀化后吸收更好。</p>
+<p>视黄醇活性当量（RAE）的提出，是因为维生素原A类胡萝卜素的维生素A活性低于预成维生素A；1 微克视黄醇 = 3.33单位。</p>
+<p>合成型类维生素A（视黄醇衍生物）越来越多地被应用于皮肤病学。β-胡萝卜素和类视黄酸对某些上皮癌的可能保护作用正在研究中，但不建议使用β-
+胡萝卜素和类视黄酸来预防癌症或心血管疾病（1）。</p>
+<p>当作为补充剂服用时，β -胡萝卜素与增加癌症(如肺癌)(2)和心血管风险(3)有关;当类胡萝卜素从水果和蔬菜中摄入时，风险似乎不会增加。</p>
+<h5 id="s23-h231">参考文献</h5>
+<ol>
+<li>
+<p>1.U.S. Preventive Services Task Force, Mangione CM, Barry MJ, et al.Vitamin, Mineral, and Multivitamin Supplementation to Prevent Cardiovascular Disease and Cancer: US Preventive Services Task Force Recommendation Statement. <em>JAMA.</em> 2022;327(23):2326-2333.doi:10.1001/jama.2022.8970</p>
+</li>
+<li>
+<p>2.O'Connor EA, Evans CV, Ivlev I, et al.Vitamin and Mineral Supplements for the Primary Prevention of Cardiovascular Disease and Cancer: Updated Evidence Report and Systematic Review for the US Preventive Services Task Force. <em>JAMA</em>.2022;327(23):2334-2347.doi:10.1001/jama.2021.15650</p>
+</li>
+<li>
+<p>3.Yang J, Zhang Y, Na X, Zhao A.β-Carotene Supplementation and Risk of Cardiovascular Disease: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. <em>Nutrients</em>.2022;14(6):1284.Published 2022 Mar 18.doi:10.3390/nu14061284</p>
+</li>
+</ol>
+<h5 id="s23-h232">维生素A中毒的病因</h5>
+<p>{<strong>}急性 维生素A中毒{</strong>}在儿童中可能由于服用大剂量的维生素A（&gt;300,000国际单位[IU]或&gt;100,000 微克
+RAE）引起，通常是意外摄入。在成人中，北极探险者因食用北极熊或海豹肝发生过急性中毒，因为那些肝脏中含有几百万 IU 的维生素A。</p>
+<p><strong>慢性 维生素Ａ 中毒</strong>, 常发生于年长儿童和成人，见于连续服用每天&gt;100,000 IU （&gt;30,000 mcg RAE
+）剂量的维生素A数月之后。由于结节状粉刺或其他皮肤病而接受大剂量维生素A治疗也是导致维生素A中毒的原因，这些病人时常接受每日150,000～350,000
+IU [50,000～120,000 mcg RAE ]）的大剂量维生素A或其代谢活性物。成人若每天服用&gt; 4500 IU （&gt;1500 mcg RAE
+）的维生素A可能引起骨质疏松症。婴儿如果被给予超剂量（18,000～60,000 IU 〔6,000～20,000 mcg
+RAE〕）的水溶性维生素A，可以在几周内发生中毒。接受异维 A
+酸（与维生素A相关）治疗痤疮的女性，或妊娠期间服用大剂量维生素A的女性，其子女可能出现出生缺陷。大剂量 维生素A 会引起肝脏毒性。</p>
+<p>虽然胡萝卜素在体内能转换成 维生素A ，但是过量摄入胡萝卜素仅导致胡萝卜素血症，并不引起维生素A
+中毒。胡萝卜素血症常无症状，但也可以导致胡萝卜素黄皮病，患者皮肤呈现黄色。</p>
+<h5 id="s23-h233">维生素 A 中毒的症状和体征</h5>
+<p>尽管维生素Ａ中毒的症状可能不同，但在急性或慢性中毒期间通常会出现头痛和皮疹。</p>
+<p>急性毒性引起颅内压升高。嗜睡、易激惹、腹痛、恶心、呕吐是常见表现。有时伴有皮肤褪脱现象。</p>
+<p>慢性毒性的早期症状包括：毛发稀疏、粗糙；眉毛脱落；皮肤干燥、粗糙；眼干；唇裂。随后，出现严重头痛、特发性颅内高压（假性脑肿瘤）和全身无力。</p>
+<p>还可能发生骨质增生和关节痛，特别是儿童。骨折易于发生，特别在老年人中。在儿童中，中毒可能导致瘙痒、畏食和生长发育不良。可能出现肝肿大和脾肿大；儿童受累最为严重。</p>
+<p>胡萝卜素血症患者中，其皮肤（但不是巩膜）变成深黄色，特别是手掌和足底的皮肤。</p>
+<h5 id="s23-h234">维生素A中毒的诊断</h5>
+<ul>
+<li>病史和体格检查</li>
+</ul>
+<p>维生素A中毒的诊断基于临床表现血液维生素水平与毒性的相关性较差。但是，如果临床诊断不明确，可借助于实验室检查。维生素A
+中毒时，空腹血清视黄醇水平可从正常水平（28～86 微克 / 分升，即 1-3 微摩尔 / 升）升高至&gt;100 微克 / 分升（&gt;3.49 微摩尔 /
+升），有时可达&gt;2,000微克 / 分升（&gt;69.8 微摩尔 / 升））。此外，高钙血症比较常见。</p>
+<p>维生素A中毒与其他疾病的鉴别比较困难。</p>
+<p>可能因为胡萝卜素向维生素A转化的速度变慢的缘故，胡萝卜素黄皮病也可发生于严重的甲低和神经性厌食症患者中。</p>
+<h5 id="s23-h235">维生素A中毒的治疗</h5>
+<p>停止使用维生素Ａ。</p>
+<h5 id="s23-h236">维生素A中毒的预后</h5>
+<p>停止摄入维生素A通常可以达到完全的康复。慢性中毒的症状和体征一般在1～4周内消失。然而，因母亲服用大剂量维生素A或异维a酸所导致的出生缺陷则无法逆转。</p>
+<h5 id="s23-h237">关键点</h5>
+<ul>
+<li>
+<p>维生素A中毒是由于摄入高剂量的维生素A引起，分为急性中毒（常常是儿童误服）或慢性中毒（例如，大量维生素治疗或治疗皮肤病）。</p>
+</li>
+<li>
+<p>急性中毒表现为皮疹、腹痛、颅内压增高和呕吐。</p>
+</li>
+<li>
+<p>慢性毒性会导致皮疹、颅内压升高、毛发稀疏粗糙、皮肤干燥粗糙、关节痛；骨折风险升高，尤其在老年人中。</p>
+</li>
+<li>
+<p>诊断依靠临床表现。</p>
+</li>
+<li>
+<p>停服维生素A后，症状（出生缺陷除外）通常在 1-4 周内缓解。</p>
+</li>
+</ul>
+<h4 id="s23-h238">维生素 B6缺乏症及依赖症</h4>
+<h5 id="s23-h239">（吡哆醇缺乏症和依赖性）</h5>
+<p>因为维生素B6广泛存在于各种食物中，所以膳食摄入性缺乏很少见。而继发性缺乏症可因各种疾病引起。症状包括周围神经炎、糙皮病样综合征、贫血和癫痫样发作，后者特别见于婴儿，用抗惊厥药治疗无效。代谢受损（依赖性）很少见；
+它会引起各种症状，包括癫痫发作，智力障碍和贫血。诊断通常是临床的；
+没有实验室检测可以轻松评估维生素B6的状态。治疗包括口服维生素B6，并在可能的情况下治疗病因。</p>
+<p>维生素B6包括一组关系密切的化合物：吡哆醇、吡哆醛和吡哆胺。它们在体内代谢为吡哆醛磷酸盐，后者作为辅酶在血液、中枢神经系统以及皮肤代谢的许多重要反应中起作用。维生素B6在血红素和核酸的生物合成，以及脂类、碳水化合物和氨基酸的代谢中非常重要(见表)。</p>
+<p>膳食中维生素B6的来源包括内脏（如肝）、全麦谷类、鱼、豆类。</p>
+<h5 id="s23-h240">维生素B6缺乏症及依赖症的病因</h5>
+<p>尽管<strong>膳食维生素B6缺乏</strong> 的情况比较少见，但是过度加工可以使得食物中维生素B6大量损失，因此可能会发展成维生素B6缺乏症。</p>
+<p><strong>继发性维生素 B6缺乏</strong> 常由以下原因导致</p>
+<ul>
+<li>
+<p>蛋白质-热能营养不良</p>
+</li>
+<li>
+<p>吸收障碍</p>
+</li>
+<li>
+<p>酒精利用障碍</p>
+</li>
+<li>
+<p>使用吡哆醇灭活药物（如抗惊厥剂、异烟肼、环丝氨酸、肼苯哒嗪、皮质类固醇、青霉胺）。</p>
+</li>
+<li>
+<p>血液透析时过度丢失</p>
+</li>
+</ul>
+<p>代谢紊乱导致需要量增加的疾病（如甲亢）很少引起继发性维生素B6缺乏。</p>
+<p>存在罕见的遗传代谢性吡哆醇缺乏的病因。（见 遗传性代谢病引言.)</p>
+<h5 id="s23-h241">维生素 B6缺乏症及依赖症的症状和体征</h5>
+<p>维生素 B6
+缺乏会导致周围神经病变及糙皮病样综合征，表现为脂溢性皮炎、舌炎、唇炎；成人还会出现意识模糊、脑电图异常、癫痫发作。吡哆醇与焦虑或抑郁之间的关系尚不确定。</p>
+<p>罕见情况下，（维生素 B6）缺乏或依赖会导致婴儿癫痫发作。癫痫发作，尤其是婴儿癫痫发作，采用抗癫痫药物治疗可能难以控制病情。</p>
+<p>也可能进一步进展，导致正常细胞、小细胞或铁粒幼细胞性贫血。</p>
+<h5 id="s23-h242">维生素 B6缺乏症及依赖症的诊断</h5>
+<ul>
+<li>病史和体格检查</li>
+</ul>
+<p>以下情况需考虑维生素 B6 缺乏：</p>
+<ul>
+<li>
+<p>任何癫痫患儿</p>
+</li>
+<li>
+<p>使用抗癫痫药物治疗无效的癫痫患者</p>
+</li>
+<li>
+<p>任何其他B族维生素缺乏的患者，尤其是酒精使用障碍或蛋白质能量不足的患者</p>
+</li>
+</ul>
+<p>维生素 B6 缺乏症的诊断基本根据临床表现。目前尚无公认的单一维生素 B6 状态实验室检查；血清磷酸吡哆醛检测是最常用的方法。</p>
+<h3 id="s23-h243"></h3>
+<p>经验与提示</p>
+<ul>
+<li>使用抗癫痫药治疗无效的癫痫发作婴儿，应该考虑维生素 B6 缺乏症的可能，并给予吡哆醇治疗。</li>
+</ul>
+<hr />
+<h5 id="s23-h244">维生素 B6缺乏症及依赖症的治疗</h5>
+<ul>
+<li>
+<p>维生素B6</p>
+</li>
+<li>
+<p>尽量去除致病的风险因素</p>
+</li>
+</ul>
+<p>对于继发性维生素B6缺乏，应尽可能去除病因（诸如使用吡哆醇失活性药物和吸收障碍）。</p>
+<p>通常，成人口服50～100mg吡哆醇，每天一次能纠正维生素B6缺乏。大多数服用异烟肼的患者应该每天口服吡哆醇30～50 mg。</p>
+<p>如果维生素B6缺乏因代谢性需求增加引起，则需用大于给予补充。对多数有先天性代谢障碍的患者，高剂量的吡哆醇可能有效。</p>
+<h5 id="s23-h245">关键点</h5>
+<ul>
+<li>
+<p>维他命 B6 缺乏症通常由吡哆醇灭活药物（例如，异烟肼），蛋白质 - 能量营养不良、吸收不良、酒精中毒或过量丢失引起。</p>
+</li>
+<li>
+<p>缺乏可导致周围神经病变、脂溢性皮炎、舌炎和唇炎，在成人中，还可导致神志不清和癫痫发作。</p>
+</li>
+<li>
+<p>诊断根据临床表现。</p>
+</li>
+<li>
+<p>纠正继发性病因，或补充吡哆醇。</p>
+</li>
+</ul>
+<h4 id="s23-h246">维生素 B6中毒</h4>
+<h5 id="s23-h247">（吡哆醇毒性）</h5>
+<p>维生素B6中毒可能是因摄入大剂量（&gt;500毫克/天）吡哆醇引起的。毒性可能引起周围神经病变。诊断是基于临床的。恢复缓慢，有时无法完全恢复。</p>
+<p>维生素B6包括一组关系密切的化合物：吡哆醇、吡哆醛和吡哆胺。它们在体内代谢为吡哆醛磷酸盐，后者作为辅酶在血液、中枢神经系统以及皮肤代谢的许多重要反应中起作用。维生素B6在血红素和核酸的生物合成，以及脂类、碳水化合物和氨基酸的代谢中非常重要(见表
+)。</p>
+<p>维生素B6的膳食来源包括内脏（如肝）、全麦谷类、鱼、豆类。</p>
+<p>摄入大剂量吡哆醇（&gt;500毫克 / 天，如用于治疗腕管综合征或经前期综合征，尽管疗效未被证实）可能导致周围神经病变，表现为袜套 -
+手套样分布的功能缺损，包括进行性感觉性共济失调，以及位置觉与振动觉严重受损。触觉、温度觉和痛觉很少受影响。运动和中枢神经系统通常完好。</p>
+<h5 id="s23-h248">维生素B6中毒的诊断</h5>
+<ul>
+<li>病史和体格检查</li>
+</ul>
+<p>维生素 B6 毒性的诊断基于临床表现。</p>
+<h5 id="s23-h249">维生素B6中毒的治疗</h5>
+<p>维生素 B6 毒性的治疗方法是停用维生素 B6。</p>
+<p>恢复缓慢，部分患者无法完全恢复。</p>
+<h4 id="s23-h250">维生素B12缺乏症</h4>
+<p>维生素B12缺乏症通常因吸收不良引起，但是不接受维生素补充剂的完全素食者也可以发生缺乏症。（维生素
+B12）缺乏会导致巨幼细胞性贫血、脊髓与脑白质损害，以及周围神经病变。通常通过测量血清维生素B12水平进行诊断。希林试验有助于明确病因。治疗包括口服或胃肠外给予维生素B12。不应使用叶酸代替维生素B12，因为叶酸可以缓解贫血，但会导致神经功能缺损进展。</p>
+<p>一般将含有维生素B12生物活性的化合物称为钴胺素。这些化合物参与核酸代谢、甲基转移以及髓磷脂合成和修复，它们对于正常红细胞的形成和正常神经功能是必不可少的（见表）。</p>
+<p>维生素B12的膳食来源包括肉类（特别是牛肉、猪肉和肝脏等内脏）、家禽、鸡蛋、强化谷物、牛奶及奶制品、海鲜如蛤、牡蛎、鲭鱼、鲑鱼。与食物结合的维生素B12在胃的酸性环境中被释放并与R蛋白（haptocorrin）结合。在小肠中胰酶对这种维生素B12复合物（B12-R蛋白）进行解离，解离后的维生素B12再与胃黏膜中壁细胞分泌的内因子结合。维生素B12的吸收必须有内因子存在，吸收部位在回肠末端。</p>
+<p>血浆中的维生素B12与运钴胺素蛋白I和II结合，运钴胺素蛋白II主要负责将维生素B12运送到组织。肝脏储备大量的维生素B12。肠肝循环的再吸收有助于保持维生素B12水平。
+如果停止摄入B12（如成为纯素食者），肝脏中储备的维生素B12通常能维持机体3～5年的生理需要；而如果肠肝循环再吸收B12的能力缺失，则仅可维持数月到1年。</p>
+<p>大剂量的维生素B12不应作为常用的滋补药使用，尽管可能无毒性作用。</p>
+<h5 id="s23-h251">维生素B12缺乏的病因</h5>
+<p>维生素B12缺乏症可能源于</p>
+<ul>
+<li>
+<p>摄入不足</p>
+</li>
+<li>
+<p>吸收不良</p>
+</li>
+<li>
+<p>利用率低下</p>
+</li>
+<li>
+<p>使用某些药物</p>
+</li>
+</ul>
+<p><strong>维生素B12摄入不足</strong> 可能发生在纯素食者身上，但在其他情况下不太可能。严格素食母亲的母乳喂养婴儿，可能在 4-6 月龄时出现维生素 B12
+缺乏，因为这类婴儿的肝脏储存（其他婴儿通常较充足）有限，且快速生长导致需求量较高。</p>
+<p><strong>维生素 B12 吸收障碍</strong> 是维生素 B12缺乏的最常见原因（见表）。在年长者中常因胃酸分泌减少造成。
+在这种情况下，晶体维生素B12（如维生素补充剂中提供的）能够被吸收，但与食物结合的维生素B12不能正常解离和吸收。</p>
+<p>吸收不足可能发生在小肠细菌过度生长（盲袢综合征）或鱼绦虫感染；在这些情况下，细菌或寄生虫会利用摄入的维生素B12，导致可被吸收的量减少。</p>
+<p>此外，维生素B12的吸收不良也可能由于回肠的吸收部位因 肠道炎性疾病遭到损害或被手术切除的原因而造成。</p>
+<p>其他比较少见的维生素B12吸收不足的原因包括慢性胰腺炎、胃的减肥手术、吸收不良综合征、晚期艾滋病毒感染、某些药物的使用（如，抗酸药、二甲双胍），反复暴露于一氧化二氮以及引起回肠吸收不良的遗传性疾病（Imerslund-
+Grasbeck综合征）也可能造成吸收障碍。</p>
+<p><strong>维生素 B12利用率下降</strong> 或者 <strong>服用某些药物</strong> 导致维生素 B12 缺乏并不常见（见表）。</p>
+<p><strong>恶性贫血</strong>
+常被作为维生素B12缺乏症的同义词。但是，恶性贫血特指由自身免疫性化生萎缩性胃炎导致内因子缺乏所引起的维生素B12缺乏性贫血。典型的恶性贫血常见于年轻人，与胃癌和其他消化道癌症的风险增高有关。</p>
+<p>表格</p>
+<p>维生素B12缺乏的病因</p>
+<p>表格</p>
+<h3 id="s23-h252"></h3>
+<p>维生素B12缺乏的病因</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>维生素B12缺乏的病因病因</th>
+<th>源自</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>饮食不当</td>
+<td>完全素食者膳食完全素食者母亲用母乳喂养的婴儿时尚膳食</td>
+</tr>
+<tr>
+<td>吸收障碍</td>
+<td>缺乏内因子（由于自身免疫性化生萎缩性胃炎、胃黏膜破坏、胃部手术或胃旁路术导致）内因子抑制胃酸分泌减少 小肠疾病（如炎性肠病、 乳糜泻</td>
+</tr>
+<tr>
+<td>、癌症、胆道或胰腺疾病）维生素B12被争夺（鱼绦虫寄生病或盲袢综合征）晚期 HIV 感染抗酸药物二甲双胍、</td>
+<td></td>
+</tr>
+<tr>
+<td>生物利用率低下</td>
+<td>酶缺乏肝脏疾病转运蛋白异常</td>
+</tr>
+<tr>
+<td>代谢改变</td>
+<td>二甲双胍、一氧化二氮（重复暴露）</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="s23-h253">维生素B12缺乏的症状和体征</h5>
+<p>贫血通常隐匿发生。贫血程度常比临床症状所显现的更为严重，这是因为其缓慢的演变过程允许产生生理性适应。</p>
+<p>偶尔会发生肝脾肿大。可能出现多种胃肠道症状，包括体重丢失、定位不清的腹痛。常被描述成灼伤性舌的舌炎则比较少见。</p>
+<p>神经症状的发生与血液学异常无关，且常不伴血液学异常。</p>
+<p>亚急性联合变性 指由维生素 B12 缺乏导致的神经系统变性改变，主要累及脑与脊髓白质。可能发生脱髓鞘性或轴索性周围神经病变。</p>
+<p>早期出现肢端的位置和震动感减弱伴有轻到中度的虚弱感，以及神经反射减弱。晚期出现强直、伸肌足底反射阳性、下肢位置和震动感丧失明显以及共济失调。这些病变可呈长统袜-
+手套样分布。触觉、痛觉和温度觉通常完好，但可能难以在年长者中进行测评。</p>
+<p>有些病人还会出现烦躁和轻度抑郁。在病情进展过程中，患者可能表现为妄想狂、谵妄、精神错乱，以及间歇性体位性低血压。精神错乱的表现可能难以与和某些年龄相关的痴呆（如Alzheimer病）相鉴别。</p>
+<h5 id="s23-h254">维生素B12缺乏的诊断</h5>
+<ul>
+<li>
+<p>全血细胞计数（CBC）和维生素B12及叶酸水平测定</p>
+</li>
+<li>
+<p>有时检测甲基丙二酸水平或行希林试验</p>
+</li>
+</ul>
+<p>需注意：严重的神经系统疾病可能在无贫血或大细胞增多的情况下发生。</p>
+<p>维生素B12
+缺乏症的诊断依靠CBC、维生素B12以及叶酸水平的检测结果。CBC通常可检测出巨幼细胞性贫血。组织缺乏与大细胞指数异常可能先于贫血发生。维生素B12水平
+200 皮克 / 毫升（ 145 皮摩尔 /
+升）表示维生素B12缺乏。由于维生素B12缺乏必须与叶酸缺乏相区别，故必须测定叶酸水平。盲目补充叶酸可能掩盖维生素B12缺乏症，尽管结果可能减轻恶性贫血，但使得神经系统的病变进一步发展甚至恶化。</p>
+<p>当临床表现提示维生素B12缺乏，但血清维生素B12实际水平处于正常低值（200～350pg/mL[145～260pmol/L]）或者血液学指标均正常时，可以采用其他测试方法。
+这些检测包括：</p>
+<ul>
+<li>
+<p>血清甲基丙二酸（MMA）水平：MMA 升高支持维生素 B12 缺乏的诊断，但也可能由肾衰竭导致。此外，MMA水平还可用于监测治疗反应。 叶酸缺乏时MMA水平保持正常。</p>
+</li>
+<li>
+<p>维生素B12或叶酸缺乏时，同型半胱氨酸水平都可能升高。</p>
+</li>
+<li>
+<p>总钴胺素转运蛋白II（钴胺素转运蛋白II–B12复合物）测定较少采用，当其40pg/mL（30pmol/L）时，维生素B12缺乏。</p>
+</li>
+</ul>
+<p>在诊断出维生素B12缺乏症后，可能会对青壮年和中年人进行额外的检查（如Schilling试验），但通常不会对老年人进行检查。除非饮食中的维生素B12明显不足，否则可以测量血清胃泌素水平或内因子的自身抗体；
+这些检测的敏感性和特异性可能较差。</p>
+<h6 id="s23-h255">Schilling测试</h6>
+<p>仅在需要明确是否存在内因子缺乏的情况下（如典型的恶性贫血），才有必要进行Schilling测试。对于大多数老年患者而言，此测试不是必需的。</p>
+<p>Schilling试验测量游离的放射性标记的维生素B12的吸收。口服放射性核素标记的维生素 B12，1-6 小时后给予 1000 微克（1 毫克）肠外维生素
+B12，以减少肝脏对放射性核素标记维生素 B12
+的摄取。吸收的放射性标记的维生素B12从采集的24小时尿液中排出。测量排泄的量，确定总放射性标记的维生素B12的百分比。结果大于或等于9%，表明吸收正常；尿排泄减少（肾功能正常时
+5%）提示维生素B12吸收不足。在放射性核素标记的维生素 B12 中加入内因子后吸收改善，可确诊恶性贫血。</p>
+<p>由于尿液收集不完整或肾功能不足，该测试往往难以实行。此外，由于希林试验不检测蛋白结合型维生素 B12 的吸收，因此无法发现食物中维生素 B12
+的释放障碍（这在老年人中较常见）。Schilling测试的过程会补充维生素B12储量进而掩盖实际的缺乏，所以仅在所有其他诊断性测试和治疗性试验之后方可进行。</p>
+<p>如果发现吸收不良，可以在试验性口服抗生素2周后重复进行Schilling试验。如果抗生素治疗纠正了吸收不良，则可能的原因是小肠细菌过度生长（例如，盲袢综合征）。</p>
+<h5 id="s23-h256">维生素B12缺乏的治疗</h5>
+<ul>
+<li>补充维生素B12</li>
+</ul>
+<p>没有严重缺乏或神经系统症状或体征的患者，口服维生素B12 1000～2000 mcg，每天一次。即使内因子缺乏，大剂量口服维生素 B12 也可通过
+“质量作用” 被吸收。维生素B12的鼻用凝胶制剂价格较高。若甲基丙二酸（MMA）水平（有时用于监测治疗）未下降，提示患者可能未服用维生素 B12。</p>
+<p>对于较严重的缺乏，通常每周肌内注射 1 毫克维生素 B12，1-4 次，连用数周，直至血液学异常纠正；之后改为每月 1 次。</p>
+<p>血液学检验异常往往在6周内可纠正（网织红细胞计数可在一周内改善），神经系统症状的恢复则需要更长时间。神经系统症状若持续数月或数年不缓解将不可逆转。大多数患有维生素B12缺乏症和痴呆的老年人，治疗后认知未能改善。</p>
+<p>如果导致患者发生维生素B12缺乏症的原因不能得以纠正，维生素B12的治疗须持续一生。</p>
+<p>完全素食者母亲的母乳喂养婴儿应从出生起就给予维生素B12的补充。</p>
+<h5 id="s23-h257">关键点</h5>
+<ul>
+<li>
+<p>维生素 B12 缺乏的常见原因包括膳食摄入不足（如纯素食者），以及导致吸收受损的因素（如胃或小肠手术、炎症性肠病、年龄相关胃酸分泌减少，以及自身免疫性化生性萎缩性胃炎[后者可导致恶性贫血]）。</p>
+</li>
+<li>
+<p>维生素B12缺乏症通常还会导致巨幼细胞贫血、位置感和振动感减退（早期出现并恶化），以及缺乏严重时出现妄想、精神错乱和谵妄。</p>
+</li>
+<li>
+<p>检查包括全血细胞计数、血浆中维生素B12和叶酸水平的测定。</p>
+</li>
+<li>
+<p>对于中青年维生素B12 缺乏症患者，应该进行Schilling试验。</p>
+</li>
+<li>
+<p>补充维生素B12</p>
+</li>
+</ul>
+<h4 id="s23-h258">维生素C缺乏症</h4>
+<h5 id="s23-h259">（坏血病；抗坏血酸缺乏症）</h5>
+<p>在食物不安全率低的国家，维生素C缺乏症可能伴随普通性营养不良而发生，但严重缺乏（导致坏血病）并不常见。症状包括疲劳、抑郁，以及结缔组织缺损（如牙龈炎、瘀点、皮疹、内出血、伤口愈合不良）。在婴儿和儿童中，骨骼生长可能受损。诊断通常基于临床表现。治疗包括口服维生素C。</p>
+<p>维生素 C 参与胶原、肉碱、激素及氨基酸的合成。它对骨骼和血管健康以及创伤愈合至关重要，有助于烧伤后的恢复。维生素 C
+也是一种抗氧化剂，可支持免疫功能，并可能促进铁吸收（见表 ）。严谨的研究不支持维生素C补充剂可降低普通感冒的发生率、缩短病程或减轻症状严重程度。</p>
+<p>维生素C的膳食来源包括柑橘类水果、番茄、土豆、西兰花、草莓和甜椒。</p>
+<p>严重的维生素C缺乏将导致坏血病，一种以出血、骨质和牙本质发育异常为特征的疾病。</p>
+<h5 id="s23-h260">维生素C缺乏症的病因</h5>
+<p>原发性维生素C缺乏通常是由于</p>
+<ul>
+<li>饮食不当</li>
+</ul>
+<p>发热性疾病、炎症（特别是腹泻）、胃酸缺乏、吸烟、甲状腺功能亢进、缺铁、冷或热应激、手术、烧伤和蛋白质缺乏会增加对膳食维生素C的需求。</p>
+<p>加热（例如，杀菌、烹饪）会破坏食物中的部分维生素C。</p>
+<h5 id="s23-h261">维生素C缺乏症的病理生理</h5>
+<p>维生素 C 缺乏时，结缔组织、骨骼、牙本质中的细胞间黏合物质合成存在缺陷，导致毛细血管脆弱、继而出血，同时骨骼及相关结构出现缺损。</p>
+<p>骨组织形成受到影响，在儿童可导致骨损害和骨骼生长缓慢。骨干和骨骺间纤维组织形成，肋软骨连接处膨大。密集钙化的软骨片断嵌入在纤维组织中。可见儿童或成人的骨膜下出血，有时起因于小骨折。</p>
+<h5 id="s23-h262">维生素C缺乏的症状和体征</h5>
+<p>成人中，维生素C缺乏的症状会在维生素C耗尽后数周至数月才会出现。早期可能出现倦怠、乏力、易激惹、体重丢失，以及不明确的肌痛与关节痛。</p>
+<p>缺乏数月后，会出现坏血病症状（与结缔组织缺损相关）。可能表现为毛囊过度角化、头发卷曲，毛囊周围出血。牙龈会变得肿胀、发紫、水肿和易破，严重缺乏时容易出血。最终，牙齿松动和脱落。可能出现继发性感染。伤口愈合不良，容易撕裂，并可能出现自发出血，尤其是在下肢的皮肤瘀斑或球结膜出血部位。</p>
+<p>坏血病引起的牙龈肿胀、发炎</p>
+<p>图片</p>
+<p>这张照片显示了一个坏血病患者肿胀的紫色牙龈。</p>
+<p>BIOPHOTO ASSOCIATES/SCIENCE PHOTO LIBRARY</p>
+<p>坏血病导致的胫骨出血</p>
+<p>图片</p>
+<p>这张照片显示了坏血病患者出血和瘀斑的迹象。</p>
+<p>ST. MARY'S HOSPITAL MEDICAL SCHOOL/SCIENCE PHOTO LIBRARY</p>
+<p>其他症状与体征包括：股鞘内出血导致的股神经病变（类似深部静脉血栓）、下肢水肿，以及关节内疼痛性出血或积液。</p>
+<p>在婴儿中，症状包括易怒、运动时疼痛、厌食和生长缓慢。 婴儿和儿童可能发生骨骼生长受损、出血和贫血。</p>
+<h5 id="s23-h263">维生素C缺乏症的诊断</h5>
+<ul>
+<li>通常基于临床表现（依据皮肤 / 牙龈表现及危险因素）</li>
+</ul>
+<p>诊断维生素C缺乏症通常是临床上有维生素C缺乏症风险的患者存在皮肤或牙龈症状。可能会有实验室确认。全血细胞计数通常能发现贫血。出血，凝血和凝血酶原时间正常。</p>
+<p>骨骼 X
+线检查有助于诊断儿童（而非成人）坏血病。（坏血病的骨骼）改变在长骨末端最明显，尤其是膝关节处。早期改变类似于骨质萎缩，骨小梁丢失导致磨玻璃样表现。骨皮质变薄。在干骺端可见不规则的软骨钙化线（Fraenkel白线）。在白线近端、与白线平行的区域，可能出现稀疏带或线性骨折（仅表现为骨外侧缘的三角形缺损），但具有特异性。骨骺端可能缩窄。骨膜下出血愈合后可能增厚并形成骨膜钙化影。</p>
+<p>有时需要测定血浆中抗坏血酸水平，这种试验目前常在研究机构进行。血浆中抗坏血酸水平从正常范围下降到0.6mg/dL（34mcmol/L）时被认为处于缺乏边缘，当下降到0.2mg/dL（11mcmol/L）时表明存在维生素C缺乏。将血液离心后测定白细胞-
+血小板层中抗坏血酸水平，是一种尚未广泛展开也未标准化的实验室手段。</p>
+<p>成人中的坏血病诊断必须同关节炎、出血性疾病、齿龈炎以及蛋白质－能量营养不良进行鉴别。毛囊过度角化伴随周围充血或出血是此病特异性的表现。牙龈出血、结膜出血、皮肤淤点和淤斑则是非特异的。</p>
+<h5 id="s23-h264">维生素C缺乏症的治疗</h5>
+<ul>
+<li>营养饮食加补充抗坏血酸</li>
+</ul>
+<p>对于成年人的坏血病，可给予抗坏血酸。一种合理的方案是口服500至1000毫克，每天一次，持续1至2周，直至体征消失，然后进行1至2倍的营养饮食。</p>
+<p>投入治疗剂量的抗坏血酸数天后，维生素C缺乏造成的功能损伤可以恢复。症状和体征通常在1至2周后消失。广泛的皮下出血和慢性牙龈炎可能持续更长的时间。</p>
+<h5 id="s23-h265">维生素C缺乏症的预防</h5>
+<p>女性每日口服 75 毫克维生素 C、男性每日口服 90 毫克维生素
+C，可预防缺乏。吸烟者每天需额外增加35mg。儿童的预防剂量与年龄有关。接受透析的慢性肾病患者应每日补充多种维生素。</p>
+<p>大多数水果与蔬菜（每日推荐量）的 5 份即可提供&gt;200毫克维生素C。</p>
+<h5 id="s23-h266">关键点</h5>
+<ul>
+<li>
+<p>维生素C缺乏通常由饮食不足引起。</p>
+</li>
+<li>
+<p>在发热性疾病、炎症、腹泻、吸烟、甲亢、铁缺乏、冷热的应激、手术、烧伤和蛋白质缺乏的情况下，对食物中摄入的维生素C需要增加。</p>
+</li>
+<li>
+<p>数周或数月后，缺乏会导致非特异性症状（如乏力、倦怠、易激惹、关节痛、肌痛）；后期累及结缔组织，导致毛囊角化过度、毛发卷曲、牙龈肿胀出血、牙齿松动、伤口愈合不良、自发性出血。</p>
+</li>
+<li>
+<p>对于有皮肤 / 牙龈症状或缺乏危险因素的患者，需检测抗坏血酸水平。</p>
+</li>
+<li>
+<p>通过补充维生素C和营养膳食进行治疗。</p>
+</li>
+</ul>
+<h4 id="s23-h267">维生素C中毒</h4>
+<h5 id="s23-h268">（抗坏血酸毒性）</h5>
+<p>每日摄入＞2 克维生素 C 可能导致恶心、腹泻，干扰体内健康的抗氧化 - 促氧化平衡；在地中海贫血或血色沉着病患者中，还会促进 铁超载。</p>
+<p>维生素C在胶原蛋白，肉碱，激素和氨基酸形成中起作用。它对骨骼和血管的健康、伤口愈合以及烧伤后的恢复都是至关重要的。维生素 C
+也是一种抗氧化剂，可支持免疫功能，并可能促进铁吸收（见表 ）。</p>
+<p>维生素C的膳食来源包括柑橘类水果、番茄、土豆、花椰菜、草莓、甜椒。</p>
+<p>维生素C的可耐受最高摄入量是每天2000 mg(2 g)。</p>
+<p>有时每日摄入高达 10 g 的维生素
+C，用于一些尚未证实的健康获益，例如延缓或逆转癌症或动脉粥样硬化进展，或预防普通感冒等病毒感染或缩短其持续时间（1）。这类剂量可能使尿液酸化、引发恶心腹泻、干扰体内抗氧化
+- 促氧化平衡；在地中海贫血或血色沉着病患者中，还会促进铁过载。高剂量的维生素C也可能引起高草酸尿症，这可能促进草酸钙肾结石形成。</p>
+<p>维生素C摄入量低于上限对健康成人没有毒性作用。</p>
+<h5 id="s23-h269">参考文献</h5>
+<ol>
+<li>1.Hemilä H, Chalker E.Vitamin C for preventing and treating the common cold. <em>Cochrane Database Syst Rev</em>.2013;2013(1):CD000980.Published 2013 Jan 31.doi:10.1002/14651858.CD000980.pub</li>
+</ol>
+<h4 id="s23-h270">维生素D缺乏症和依赖</h4>
+<h5 id="s23-h271">（Rickets；骨软化症）</h5>
+<p>维生素 D缺乏可由膳食摄入减少、吸收减少、日照不足或代谢异常所致。（维生素
+D）缺乏会损害骨矿化，导致儿童佝偻病、成人骨软化症，还可能促进骨质疏松的发生。诊断包括检测血清25-羟基维生素D（D2 + D3)。
+治疗一般为口服维生素D，根据需要补充钙、磷。在某些罕见的遗传性疾病中存在维生素D代谢障碍（维生素D依赖症）。</p>
+<p>维生素D缺乏症在全球普遍存在。维生素D缺乏症通常导致佝偻病和骨软化症，但这些疾病也可能由其他情况引起，例如慢性肾病、各种肾小管疾病、家族性低磷酸盐血症性佝偻病（维生素D抵抗）、慢性代谢性酸中毒、甲状旁腺功能亢进症、甲状旁腺功能减退症（可降低维生素D的吸收）、钙摄入不足以及损害骨基质矿化的疾病或药物。</p>
+<p>维生素D缺乏导致低钙血症, 会刺激甲状旁腺激素（PTH）的产生，引起甲状旁腺功能亢进。甲状旁腺功能亢进会增加钙的吸收、骨动员与肾脏重吸收，但会增加磷的排泄。
+因此血钙水平可能维持正常，但由于低磷血症，骨骼的成骨钙化过程将受到损害。</p>
+<h5 id="s23-h272">维生素D缺乏症和依赖的生理学机制</h5>
+<p>维生素D有两种主要形式：</p>
+<ul>
+<li>
+<p>D2（麦角钙化醇）：植物来源；效力较弱，因此给药剂量更高</p>
+</li>
+<li>
+<p>D3（胆钙化醇）：天然存在的高效形式，也是用于低剂量补充的形式。</p>
+</li>
+</ul>
+<p>维生素D3可以通过阳光直射（紫外线B辐射）在皮肤中合成，或者直接从食物中获取（主要从鱼肝油和海水鱼中）
+(见表）。在一些国家，牛奶和其他食品都含有维生素D。人乳中维生素D含量低，平均仅为强化牛奶的10％。</p>
+<p>因为皮肤合成能力下降，维生素D水平会随年龄增长而减少。使用防晒霜和深色的皮肤色素沉着也会减少皮肤合成的维生素D。</p>
+<p>维生素D是一种类激素，其在体内的多个活性代谢产物发挥着激素样的作用。维生素D在肝脏中被代谢为25(OH)D（骨化二醇，也称为钙二醇、25-羟胆钙化醇或25-羟基维生素D），然后由肾脏转化为1,25-二羟维生素D（1,25-二羟胆钙化醇，骨化三醇，或活性维生素D激素）。25-羟基维生素D作为主要的循环形式，有着部分代谢活性，而1,25（OH）2D的代谢活性最强。向1,25-二羟维生素D的转化受其自身浓度、甲状旁腺激素
+(PTH) 以及血清钙和磷浓度的调节。</p>
+<p>维生素D作用于许多器官系统（见表），但主要是促进钙和磷在小肠的吸收、促进正常骨骼形成及钙化。</p>
+<p>维生素D和相关的类似物可被用于治疗牛皮癣、甲状旁腺功能减退和肾性骨发育不全。它在降低全因死亡率或预防白血病、乳腺癌、前列腺癌、结肠癌或其他癌症方面的作用尚未得到证实，在治疗成人各种其他非骨骼疾病方面也未得到证实
+(1–4)。维生素 D
+补充剂不能有效治疗或预防抑郁症或心血管疾病（5、6)，对预防急性呼吸道感染的作用微乎其微（7）。对于维生素D缺乏的患者，尤其是那些居住在护理机构中的人，同时摄入维生素D和钙的推荐膳食摄入量可能会略微降低跌倒风险(8)；然而，大剂量的维生素D可能会增加骨折风险(9,
+10)。由于跌倒的原因具有多因素性，其他研究并未发现单独补充维生素 D，或联合补钙，能够减少社区居住老年人的跌倒和骨折（11–13）。</p>
+<p>表格</p>
+<p>维生素D及其代谢产物的作用</p>
+<p>表格</p>
+<h3 id="s23-h273"></h3>
+<p>维生素D及其代谢产物的作用</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>维生素D及其代谢产物的作用器官</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>骨骼</td>
+<td>维持适当的钙、磷浓度促进骨形成</td>
+</tr>
+<tr>
+<td>免疫系统</td>
+<td>增强免疫功能和抗肿瘤能力降低自身免疫性疾病的风险</td>
+</tr>
+<tr>
+<td>小肠</td>
+<td>加强钙和磷的转运（吸收）</td>
+</tr>
+<tr>
+<td>肾脏</td>
+<td>促进肾小管重吸收钙</td>
+</tr>
+<tr>
+<td>甲状旁腺</td>
+<td>抑制甲状旁腺激素分泌</td>
+</tr>
+<tr>
+<td>胰腺</td>
+<td>促使胰岛素分泌增加</td>
+</tr>
+</tbody>
+</table></div>
+<h6 id="s23-h274">生理学参考文献</h6>
+<ol>
+<li>
+<p>1.Autier P, Mullie P, Macacu A, et al.Effect of vitamin D supplementation on non-skeletal disorders: A systematic review of meta-analyses and randomised trials.<em>Lancet Diabetes Endocrinol</em>.5(12):986–1004, 2017.doi: 10.1016/S2213-8587(17)30357-1</p>
+</li>
+<li>
+<p>2.Manson JE, Cook NR, Lee IM, et al.Vitamin D supplements and prevention of cancer and cardiovascular disease.<em>N Engl J Med</em>.380(1):33-44, 2019.doi: 10.1056/NEJMoa1809944</p>
+</li>
+<li>
+<p>3.Neale RE, Baxter C, Romero BD, et al.The D-Health Trial: a randomised controlled trial of the effect of vitamin D on mortality [published correction appears in <em>Lancet Diabetes Endocrinol</em>. 2022 Apr;10(4):e7. doi: 10.1016/S2213-8587(22)00083-3]. <em>Lancet Diabetes Endocrinol</em>.2022;10(2):120-128.doi:10.1016/S2213-8587(21)00345-4</p>
+</li>
+<li>
+<p>4.Cianferotti L, Bertoldo F, Bischoff-Ferrari HA, et al.Vitamin D supplementation in the prevention and management of major chronic diseases not related to mineral homeostasis in adults: research for evidence and a scientific statement from the European Society for Clinical and Economic aspects of Osteoporosis and Osteoarthritis (ESCEO).<em>Endocrine</em>.56:245-261, 2017.doi:10.1007/s12020-017-1290-9</p>
+</li>
+<li>
+<p>5.Okereke OI, Reynolds CF 3rd, Mischoulon D, et al.Effect of long-term vitamin D3 supplementation vs placebo on risk of depression or clinically relevant depressive symptoms and on change in mood scores: A randomized clinical trial. <em>JAMA</em>.324(5):471-480, 2020.doi: 10.1001/jama.2020.10224</p>
+</li>
+<li>
+<p>6.Barbarawi M, Kheiri B, Zayed Y, et al.Vitamin D supplementation and cardiovascular disease risks in more than 83,000 individuals in 21 randomized clinical trials: A meta-analysis [published correction appears in <em>JAMA Cardiol</em>. 2019 Nov 6]. <em>JAMA Cardiol.</em> 4(8):765-776, 2019.doi: 10.1001/jamacardio.2019.1870</p>
+</li>
+<li>
+<p>7.Jolliffe DA, Camargo CA Jr, Sluyter JD, et al.Vitamin D supplementation to prevent acute respiratory infections: a systematic review and meta-analysis of aggregate data from randomised controlled trials. <em>Lancet Diabetes Endocrinol</em>.2021;9(5):276-292.doi:10.1016/S2213-8587(21)00051-6</p>
+</li>
+<li>
+<p>8.Ling Y, Xu F, Xia X, et al.Vitamin D supplementation reduces the risk of fall in the vitamin D deficient elderly: an updated meta-analysis.<em>Clin Nutr</em>.40:5531-5537, 2021.doi:10.1016/j.clnu.2021.09.031</p>
+</li>
+<li>
+<p>9.Yao P, Bennett D, Mafham M, et al.Vitamin D and Calcium for the Prevention of Fracture: A Systematic Review and Meta-analysis. <em>JAMA Netw Open</em>.2019;2(12):e1917789.Published 2019 Dec 2.doi:10.1001/jamanetworkopen.2019.17789</p>
+</li>
+<li>
+<p>10.Zhao JG, Zeng XT, Wang J, Liu L.Association Between Calcium or Vitamin D Supplementation and Fracture Incidence in Community-Dwelling Older Adults: A Systematic Review and Meta-analysis. <em>JAMA</em>.2017;318(24):2466-2482.doi:10.1001/jama.2017.19344</p>
+</li>
+<li>
+<p>11.Appel LJ, Michos ED, Mitchell CM, et al.The effects of four doses of vitamin D supplements on falls in older adults: a response-adaptive, randomized clinical trial.<em>Ann Intern Med</em>.174:145-156, 2021.doi:10.7326/M20-3812</p>
+</li>
+<li>
+<p>12.LeBoff MS, Chou SH, Ratliff KA, et al.Supplemental Vitamin D and Incident Fractures in Midlife and Older Adults. <em>N Engl J Med</em>.2022;387(4):299-309.doi:10.1056/NEJMoa2202106</p>
+</li>
+<li>
+<p>13.Massé O, Mercurio CM, Dupuis S, et al.Calcium, vitamin D, or combined supplementation to prevent fractures and falls: systematic review and meta-analysis.<em>BMJ</em>.2026;393:e088050.Published 2026 May 20.doi:10.1136/bmj-2025-088050</p>
+</li>
+</ol>
+<h5 id="s23-h275">维生素D缺乏症和依赖的病因</h5>
+<p>维生素D缺乏的原因可能有以下方面：</p>
+<ul>
+<li>
+<p>阳光照射不足</p>
+</li>
+<li>
+<p>维生素D摄入不足，</p>
+</li>
+<li>
+<p>吸收维生素D减少</p>
+</li>
+<li>
+<p>维生素D代谢异常</p>
+</li>
+<li>
+<p>抵抗维生素D作用</p>
+</li>
+</ul>
+<h6 id="s23-h276">阳光照射不足或摄入不足</h6>
+<p>一般情况下，只有阳光照射不足和摄入不够同时存在时才会引起临床上的维生素D缺乏症。易感人群包括：</p>
+<ul>
+<li>
+<p>老年人（常存在营养不足，且日照暴露不足）</p>
+</li>
+<li>
+<p>特定群体（如长期居家的女性与儿童，或穿着遮盖全身及面部衣物的人群）</p>
+</li>
+</ul>
+<p>维生素D储存不足在老年人中普遍存在，特别是那些居家不外出的、被送进专门机构的、住院的或臀部骨折的老年人。</p>
+<p>建议让阳光直射手臂、腿部或者脸部、胳膊及手部5～15分钟（以不出现皮肤红疹为度），每周至少三次。然而，由于皮肤癌的风险可能增加，许多皮肤科医生不建议增加日光曝晒。</p>
+<h6 id="s23-h277">吸收减少</h6>
+<p>吸收不良会减少机体对膳食维生素D的吸收；只有少量的25(OH)D通过肠肝循环再吸收。</p>
+<h6 id="s23-h278">代谢异常</h6>
+<p>维生素D缺乏症可能由25(OH)D或1,25-二羟基维生素D的生成缺陷引起。由于肾脏产生1,25（OH）2D的能力下降，同时血磷的水平上升，导致慢性肾脏病患者可能发展成佝偻病或骨软化症。肝脏功能不全的病人也会由于维生素D活性产物的合成减少而导致维生素D的缺乏。</p>
+<p>I型遗传性维生素D依赖性佝偻病是一种常染色体隐性疾病，其特征是肾脏中25(OH)D向1,25-二羟维生素D转化能力缺失或存在缺陷。在 X
+连锁家族性低磷血症中，肾脏肾小球滤液中磷的重吸收减少，同时 1,25 - 二羟基维生素 D 水平偏低或异常正常，最终导致骨骼畸形。</p>
+<p>许多抗癫痫药物和糖皮质激素会增加维生素 D 补充剂的需求，因为它们会干扰 维生素D 代谢。</p>
+<h6 id="s23-h279">维生素D抵抗</h6>
+<p>II型遗传性维生素D依赖性佝偻病有几种形式，是由于1,25-二羟基维生素D受体发生突变所致。该受体影响肠道、肾脏、骨骼和其他细胞中1,25-二羟基维生素D的代谢。在该疾病中，1,25
+- 二羟基维生素 D 含量充足但无效，因受体功能异常。</p>
+<h5 id="s23-h280">维生素D缺乏症和依赖的症状和体征</h5>
+<p>任何年龄发生的维生素D缺乏症都可引起肌痛、肌无力和骨骼疼痛。</p>
+<p>孕妇患有维生素D缺乏症可使胎儿也出现相应缺乏。偶尔，当母亲患有严重缺乏维生素D并出现骨软化时，新生儿会出现佝偻病伴有干骺损伤。</p>
+<p>在小婴儿时，佝偻病可引起整个头骨软化（颅骨发育不良）。触诊时，枕骨和后顶骨可能容易凹陷。</p>
+<p>年龄略大的佝偻病婴儿，其能够坐、爬的时间均延迟，囟门关闭也滞后，头骨可出现结节，肋软骨增厚。肋软骨增厚形成沿侧胸壁的串珠样外观（佝偻病串珠）。</p>
+<p>1～4岁患儿可以出现桡骨、尺骨、胫骨和腓骨下端的骺软骨增大、脊柱后凸、走路延迟。</p>
+<p>年龄较大的儿童以及青少年患儿可能出现走路疼痛，在一些严重病例中，可以出现畸形如O形腿和 膝外翻 。骨盆的扁平变形化，可以造成青春期女童的产道狭窄。</p>
+<p>佝偻病手足抽搐症由低钙血症引起，并可能伴随有儿童或成人的维生素D缺乏症。手足搐搦可导致唇、舌、手指感觉异常；手足与面部痉挛；重症者可出现癫痫发作。母亲的维生素D缺乏症可造成新生儿手足抽搐症。</p>
+<p>骨软化易引起骨折。在老年人中，即使轻微的外伤也可能导致臀部骨折。</p>
+<h5 id="s23-h281">维生素D缺乏症和依赖的诊断</h5>
+<ul>
+<li>血清中25－羟基维生素D（D2+D3）的水平</li>
+</ul>
+<p>依据以下任何情况，应警惕维生素D缺乏症：</p>
+<ul>
+<li>
+<p>阳光照射不足或饮食中摄入不足病史</p>
+</li>
+<li>
+<p>佝偻病、骨质软化症的症状和体征，或新生儿手足抽搐</p>
+</li>
+<li>
+<p>X线所见的骨骼特征性改变</p>
+</li>
+</ul>
+<p>需要桡骨和尺骨的X光片以及血清钙、磷、碱性磷酸酶、甲状旁腺激素 (PTH) 和25(OH)D的水平，以区分 维生素D 缺乏与其他骨脱矿原因。</p>
+<p>根据病史和临床检查结果，应该对颅骨软化的婴儿进行维生素D营养状态的检测和梅毒血清学实验，多数颅骨软化的婴儿有自然好转的趋势。
+佝偻病可与软骨营养不良区分开，因为后者的主要特征是头大、四肢短小、骨骼较厚，血钙、磷酸盐、碱性磷酸酶水平正常。</p>
+<p>婴儿佝偻病引起的手足抽搐在临床上可能与其他原因引起的癫痫发作难以区分。血液检查和临床病史可能有助于区分它们。</p>
+<h6 id="s23-h282">射线照片</h6>
+<p>在X线影像上看到的骨骼改变先于临床症状。在佝偻病的影像中，桡骨和尺骨下端的变化最为明显。骨干末端失去原本明显清晰的轮廓，呈杯口状，并出现多斑的或穗状的密度减低。随后，由于桡骨、尺骨末端的脱钙化和密度减低，两者间距离以及与掌骨的距离增加。其他部位的骨基质也变得更加透明。软骨与骨干连接处的弯曲导致典型的畸形出现，因为该处骨干较弱。
+愈合开始时，骨骺处出现一条细小的白色钙化线，随着钙化的进展变得更密集、更厚。之后，骨基质在骨膜下变成钙化和不透明。</p>
+<p>佝偻病</p>
+<p>图片</p>
+<p>该X光片显示患有佝偻病的儿童的远端桡骨和尺骨呈透亮状态。</p>
+<p>Credit DU CANE MEDICAL IMAGING LTD / SCIENCE PHOTO LIBRARY</p>
+<p>成人骨脱矿（尤其累及脊柱、骨盆、下肢）可在 X 线片上显影；也可见纤维板层，皮质骨中会出现脱矿不完全的带状区域（假性骨折、卢瑟线、米尔克曼综合征）。</p>
+<h6 id="s23-h283">实验室检查</h6>
+<p>由于血清25(OH)D水平能反映 维生素D 的体内储存情况，并且与 维生素D 缺乏的症状和体征的相关性优于其他 维生素D 代谢物水平，因此诊断 维生素D
+缺乏的最佳方法通常是测量</p>
+<ul>
+<li>25-羟基维生素D（D2 + D3）水平</li>
+</ul>
+<p>骨健康最大化对应的 25 (OH) D 目标水平为＞20-24 纳克 / 毫升（约 50-60 纳摩尔 /
+升）；更高水平是否有其他获益尚不明确，且钙吸收增加可能升高冠状动脉疾病风险。</p>
+<p>如果诊断不明确，可测定血1,25（OH）2D水平和尿钙浓度。当严重缺乏时，血清中1,25-二羟基维生素D水平异常低下，往往测不到。
+除与酸中毒有关的钙缺乏症外，所有形式的钙缺乏症中尿钙浓度都是低的。</p>
+<p>维生素D缺乏时，血清钙水平可能降低，也可能因继发性甲状旁腺功能亢进而保持正常水平。 血清磷酸酶通常降低，碱性磷酸酶通常升高。 血清PTH可正常或升高。</p>
+<p>I型遗传性维生素D依赖性佝偻病表现为血清25(OH)D水平正常、血清1,25-二羟基维生素D和钙水平降低、血清磷正常或降低。</p>
+<h5 id="s23-h284">维生素D缺乏症和依赖的治疗</h5>
+<ul>
+<li>
+<p>纠正钙磷缺乏</p>
+</li>
+<li>
+<p>补充维生素D</p>
+</li>
+</ul>
+<p>钙缺乏（比较常见）和磷缺乏都应该及时纠正。</p>
+<p>只要钙与磷摄入充足，成人骨软化症与无并发症的儿童佝偻病可通过每日口服 1 次维生素 D3 40 微克（1600 国际单位
+[IU]）治愈。血清中25-羟基维生素D和1,25-二羟基维生素D的水平在1、2天内便开始升高。
+大约在治疗10天左右，血清钙、磷水平升高，碱性磷酸酶水平下降。治疗第3周，X线检查可见骨骼中有足够的钙、磷沉积。大约1个月后，剂量可逐步减少至正常维持水平，即每天15mcg（600IU）。</p>
+<p>如果出现手足抽搐，除了给予维生素D治疗外，还应静脉注射钙剂，持续一周（见 低钙血症）。</p>
+<p>一些老年患者可能需要每日服用维生素D3 25~&gt;50 微克（1000至≥2000 IU）以维持25(OH)D水平在&gt;20 纳克 / 毫升（&gt;50 纳摩尔 /
+升）以上；此剂量高于70岁以下人群的推荐膳食摄入量（600 IU）或70岁以上人群的推荐膳食摄入量（800 IU）。维生素D的可耐受摄入上限为4,000
+U/d。有时会开出更高剂量的维生素D2（例如，每周或每月25,000至50,000
+IU）；然而，由于维生素D3比维生素D2效力更强，现在更倾向于使用维生素D3。</p>
+<p>佝偻病的治疗</p>
+<p>图片</p>
+<p>这张 X 线片显示一名佝偻病患者同一右膝的 3
+张侧位影像。该按时间顺序递进的系列影像（自左至右）显示，经药物干预后，无机矿物质可重新有序沉积于骨骼软骨基质内，由此提升骨骼射线密度，恢复骨骼强度与弹性。</p>
+<p>CDC</p>
+<p>因体内维生素D合成代谢障碍所致的佝偻病和骨质软化症称作维生素D抵抗，给予常规剂量的维生素D治疗没有效果，尽管同样剂量能有效治疗因摄入不足引起的佝偻病。需行内分泌评估，因治疗方案取决于具体的缺陷类型。当
+25 (OH) D 合成存在缺陷时，每日 1 次维生素 D3 50 微克（2000
+IU）可升高血清水平并改善临床症状。肾脏疾病患者常常需要补充1,25二羟维生素D (骨化三醇）。</p>
+<p>I型先天性维生素D依赖性佝偻病患者，每天口服一次1～2mcg的 1,25(OH)2维生素D有治疗效果。
+有些II型先天性维生素D依赖性佝偻病患者对超大剂量（如每天10～24mcg）的 1,25(OH)2维生素D治疗有反应；另一些需要长期补钙。</p>
+<h5 id="s23-h285">维生素D缺乏症和依赖的预防</h5>
+<p>在有维生素D 缺乏危险的社区人群中进行饮食咨询非常重要。</p>
+<p>对于英国的印度籍移民，用维生素D（125mcg/kg）强化未经发酵的薄煎饼面粉，结果是有效的。</p>
+<p>日照暴露对维生素D状态的益处，需与皮肤损伤及皮肤癌风险增加进行权衡。</p>
+<p>从出生到六个月，所有母乳喂养的婴儿每天应补充10 mcg（400 IU）维生素D；
+在6个月时，可以有更加多样化的饮食。高于RDA剂量的任何益处都是未经证实的。</p>
+<h6 id="s23-h286">筛查</h6>
+<p>美国预防服务工作组认为：目前尚无充分证据评估无症状成人维生素D缺乏筛查的利弊（1）。美国、欧洲及其他国家的内分泌学会已发布临床实践指南，适用于无其他维生素D
+补充或检测指征的人群。本指南建议不要对18至74岁之间的人群（包括肥胖或皮肤色素沉着的成年人）进行经验性维生素D补充或25（OH）D筛查。维生素 D3
+补充剂的推荐膳食摄入量可能对 75 岁以上的人、糖尿病前期高风险人群和孕妇有益，但不需要常规进行 25(OH)D 检测（2）。</p>
+<h6 id="s23-h287">筛查参考文献</h6>
+<ol>
+<li>
+<p>1.U.S. Preventive Services Task Force, Krist AH, Davidson KW, et al.Screening for Vitamin D Deficiency in Adults: US Preventive Services Task Force Recommendation Statement. <em>JAMA</em>.2021;325(14):1436-1442.doi:10.1001/jama.2021.3069</p>
+</li>
+<li>
+<p>2.Demay MB, Pittas AG, Bikle DD, et al.Vitamin D for the Prevention of Disease: An Endocrine Society Clinical Practice Guideline. <em>J Clin Endocrinol Metab</em> 2024;109(8):1907-1947.doi:10.1210/clinem/dgae290</p>
+</li>
+</ol>
+<h5 id="s23-h288">关键点</h5>
+<ul>
+<li>
+<p>维生素D缺乏症是常见病，由于阳光曝露不足和饮食摄入不足引起（通常同时存在），也可能是慢性肾脏疾病的结果。</p>
+</li>
+<li>
+<p>缺乏症可导致肌肉疼痛和无力、骨痛以及骨软化症。</p>
+</li>
+<li>
+<p>对于阳光暴露极少且饮食摄入不足、有典型症状和体征（例如，佝偻病、肌肉疼痛、骨痛）或在X线检查中发现骨矿物质减少的患者，应怀疑维生素D缺乏症。</p>
+</li>
+<li>
+<p>对于此类患者应该检测25（OH）D的水平（D2+D3)以明确诊断。</p>
+</li>
+<li>
+<p>治疗方面除了给予维生素D补充，还应该纠正钙和磷的缺乏。</p>
+</li>
+</ul>
+<h4 id="s23-h289">维生素D中毒</h4>
+<p>通常，维生素D中毒是由于服用过量引起的。在维生素D毒性时，骨吸收和肠钙吸收增加，导致高钙血症。明显的高钙血症通常引起症状。诊断可根据血清中25-羟基维生素D水平升高。治疗包括停止维生素D，限制饮食中的钙，恢复血管内容量不足，如果毒性严重，给予皮质类固醇或双膦酸盐。</p>
+<p>因为1,25-二羟基维生素D（维生素D在体内的活性代谢物）的合成受到严格调控，所以维生素D中毒往往仅发生在摄入过量时（处方药、或高剂量维生素制剂）。维生素D31000mcg（40,000
+国际单位[IU]）/d 可在1～4个月内引起婴儿中毒。成人每天服用1250mcg（50,000
+IU），持续几个月，可发生中毒。当甲状旁腺功能减退症过度治疗时，可能发生医源性维生素D中毒。</p>
+<h5 id="s23-h290">维生素D中毒的生理学机制</h5>
+<p>维生素D有两种主要形式：</p>
+<ul>
+<li>
+<p>维生素D2 (麦角钙化醇)</p>
+</li>
+<li>
+<p>D3 (胆骨化醇)：天然存在的形式，也用于低剂量补充。</p>
+</li>
+</ul>
+<p>维生素D3可以通过阳光直射（紫外线B辐射）在皮肤中合成，或者直接从食物中获取（主要从鱼肝油和海水鱼中）
+(见表）。在一些国家，牛奶和其他食品会添加维生素D进行强化。人乳中维生素D含量低，平均仅为强化牛奶的10％。</p>
+<p>因为皮肤合成能力下降，维生素D水平会随年龄增长而减少。使用防晒霜和深色的皮肤色素沉着也会减少皮肤合成的维生素D。</p>
+<p>维生素D是一种类激素，其在体内的多个活性代谢产物发挥着激素样的作用。它经肝脏代谢为25(OH)D（骨化二醇，即 25 - 羟基胆钙化醇或 25 -
+羟基维生素 D），随后在肾脏中转化为1,25-二羟基维生素D（1,25-二羟胆钙化醇，
+骨化三醇，或活性维生素D激素）。25-羟基维生素D是主要的循环形式，有着部分代谢活性，而1,25（OH）2D才是最具代谢活性的。维生素D向1,25（OH）2D的转化受自身浓度、甲状旁腺素（PTH）及血清钙、磷水平的调节。</p>
+<p>维生素D作用于许多器官系统（见表），但主要是促进钙和磷在小肠的吸收、促进正常骨骼形成及钙化。</p>
+<p>维生素D和相关的类似物可被用于治疗 牛皮癣、甲状旁腺功能减退和
+肾性骨发育不全。它在降低全因死亡率或预防白血病、乳腺癌、前列腺癌、结肠癌或其他癌症方面的有效性尚未得到证实，它在治疗成人各种其他非骨骼疾病方面也没有功效（1–4）。维生素
+D
+补充剂不能有效治疗或预防抑郁症或心血管疾病（5、6)，对预防急性呼吸道感染的作用微乎其微（7）。对于维生素D缺乏的患者，尤其是那些居住在养老院等机构中的人，同时摄入维生素D和钙的推荐膳食摄入量可能会略微降低其跌倒风险（8）。然而，大剂量
+维生素D 可能会增加骨折风险（9、10）。由于跌倒的原因是多因素的，其他研究尚未发现单独补充维生素D可以减少老年人跌倒和骨折（11, 12）。</p>
+<p>表格</p>
+<p>维生素D及其代谢产物的作用</p>
+<p>表格</p>
+<h3 id="s23-h291"></h3>
+<p>维生素D及其代谢产物的作用</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>维生素D及其代谢产物的作用器官</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>骨骼</td>
+<td>维持适当的钙、磷浓度促进骨形成</td>
+</tr>
+<tr>
+<td>免疫系统</td>
+<td>刺激免疫原性与抗肿瘤活性降低自身免疫性疾病的风险</td>
+</tr>
+<tr>
+<td>小肠</td>
+<td>加强钙和磷的转运（吸收）</td>
+</tr>
+<tr>
+<td>肾脏</td>
+<td>促进肾小管重吸收钙</td>
+</tr>
+<tr>
+<td>甲状旁腺</td>
+<td>抑制甲状旁腺激素分泌</td>
+</tr>
+<tr>
+<td>胰腺</td>
+<td>促使胰岛素分泌增加</td>
+</tr>
+</tbody>
+</table></div>
+<h6 id="s23-h292">生理学参考</h6>
+<ol>
+<li>
+<p>1.Autier P, Mullie P, Macacu A, et al.Effect of vitamin D supplementation on non-skeletal disorders: A systematic review of meta-analyses and randomised trials.<em>Lancet Diabetes Endocrinol</em>.5 (12):986–1004, 2017.doi: 10.1016/S2213-8587(17)30357-1</p>
+</li>
+<li>
+<p>2.Manson JE, Cook NR, Lee IM, et al.Vitamin D supplements and prevention of cancer and cardiovascular disease.<em>N Engl J Med</em>.380(1):33-44, 2019.doi: 10.1056/NEJMoa1809944</p>
+</li>
+<li>
+<p>3.Neale RE, Baxter C, Romero BD, et al.The D-Health Trial: a randomised controlled trial of the effect of vitamin D on mortality [published correction appears in <em>Lancet Diabetes Endocrinol</em>. 2022 Apr;10(4):e7. doi: 10.1016/S2213-8587(22)00083-3]. <em>Lancet Diabetes Endocrinol</em>.2022;10(2):120-128.doi:10.1016/S2213-8587(21)00345-4</p>
+</li>
+<li>
+<p>4.Cianferotti L, Bertoldo F, Bischoff-Ferrari HA, et al.Vitamin D supplementation in the prevention and management of major chronic diseases not related to mineral homeostasis in adults: research for evidence and a scientific statement from the European Society for Clinical and Economic aspects of Osteoporosis and Osteoarthritis (ESCEO).<em>Endocrine</em>.56:245-261, 2017.doi:10.1007/s12020-017-1290-9</p>
+</li>
+<li>
+<p>5.Okereke OI, Reynolds CF 3rd, Mischoulon D, et al.Effect of long-term vitamin D3 supplementation vs placebo on risk of depression or clinically relevant depressive symptoms and on change in mood scores: A randomized clinical trial. <em>JAMA</em>.324(5):471-480, 2020.doi: 10.1001/jama.2020.10224</p>
+</li>
+<li>
+<p>6.Barbarawi M, Kheiri B, Zayed Y, et al.Vitamin D supplementation and cardiovascular disease risks in more than 83,000 individuals in 21 randomized clinical trials: A meta-analysis [published correction appears in <em>JAMA Cardiol</em>. 2019 Nov 6]. <em>JAMA Cardiol.</em> 4(8):765-776, 2019.doi: 10.1001/jamacardio.2019.1870</p>
+</li>
+<li>
+<p>7.Jolliffe DA, Camargo CA Jr, Sluyter JD, et al.Vitamin D supplementation to prevent acute respiratory infections: a systematic review and meta-analysis of aggregate data from randomised controlled trials. <em>Lancet Diabetes Endocrinol</em>.2021;9(5):276-292.doi:10.1016/S2213-8587(21)00051-6</p>
+</li>
+<li>
+<p>8.Ling Y, Xu F, Xia X, et al.Vitamin D supplementation reduces the risk of fall in the vitamin D deficient elderly: an updated meta-analysis.<em>Clin Nutr</em>.40:5531-5537, 2021.doi:10.1016/j.clnu.2021.09.031</p>
+</li>
+<li>
+<p>9.Yao P, Bennett D, Mafham M, et al.Vitamin D and Calcium for the Prevention of Fracture: A Systematic Review and Meta-analysis. <em>JAMA Netw Open</em>.2019;2(12):e1917789.Published 2019 Dec 2.doi:10.1001/jamanetworkopen.2019.17789</p>
+</li>
+<li>
+<p>10.Zhao JG, Zeng XT, Wang J, Liu L.Association Between Calcium or Vitamin D Supplementation and Fracture Incidence in Community-Dwelling Older Adults: A Systematic Review and Meta-analysis. <em>JAMA</em>.2017;318(24):2466-2482.doi:10.1001/jama.2017.19344</p>
+</li>
+<li>
+<p>11.Appel LJ, Michos ED, Mitchell CM, et al.The effects of four doses of vitamin D supplements on falls in older adults: a response-adaptive, randomized clinical trial.<em>Ann Intern Med</em>.174:145-156, 2021.doi:10.7326/M20-3812</p>
+</li>
+<li>
+<p>12.LeBoff MS, Chou SH, Ratliff KA, et al.Supplemental Vitamin D and Incident Fractures in Midlife and Older Adults. <em>N Engl J Med</em>.2022;387(4):299-309.doi:10.1056/NEJMoa2202106</p>
+</li>
+</ol>
+<h5 id="s23-h293">维生素D中毒的症状和体征</h5>
+<p>维生素D中毒的主要症状源于
+高钙血症。可发生厌食、恶心以及呕吐，随后出现多尿、烦渴、虚弱、神经过敏、瘙痒症，最终出现肾衰竭。蛋白尿、管型尿、氮血症和钙化灶（特别在肾脏）也可能发生。</p>
+<h5 id="s23-h294">维生素D中毒的诊断</h5>
+<ul>
+<li>高钙血症以及其他危险因素，或者25-羟基维生素D水平升高</li>
+</ul>
+<p>维生素D摄入过量病史可能是区分维生素D中毒和其他高钙血症病因的唯一线索。
+中毒症状发生时，血钙水平持续升高至12～16mg/dL（3～4mmol/L）。血清25-羟基维生素D水平通常升高，达到&gt;150ng/mL（&gt;375nmol/L）。1,25-二羟基维生素D的水平可能是正常的，不需要测量来确认诊断。当高钙血症由维生素D过量所致，血清甲状旁腺激素水平会偏低。</p>
+<p>所有接受大剂量维生素D治疗的患者，应该频繁监测血钙水平（最初每周一次，然后每月一次），尤其是活性较强的1,25(OH)2D。</p>
+<h5 id="s23-h295">维生素D中毒的治疗</h5>
+<ul>
+<li>静脉补液联合糖皮质激素或双膦酸盐</li>
+</ul>
+<p>停用维生素D后，通过补液（静脉输注生理盐水）及使用糖皮质激素或双膦酸盐（抑制骨吸收）来降低血钙水平。(参见 高钙血症的治疗。）</p>
+<p>如果出现肾脏损害或者钙化灶，这种损伤可能是不可逆的。</p>
+<h4 id="s23-h296">维生素E缺乏症</h4>
+<p>在食品不安全率高的国家，膳食维生素E缺乏症很常见；在其他国家的成年人中缺乏这种物质并不常见，通常是由于脂肪吸收不良。维生素E缺乏症的主要症状是溶血性贫血和神经损害。
+诊断基于血浆alpha-生育酚与总血脂比值的测定，低比值表明维生素E缺乏。治疗方法是口服维生素E，如果有神经损害或者缺乏是由吸收不良造成时，则需加大剂量。</p>
+<p>维生素E缺乏可导致红细胞脆性增加和神经元变性，特别是外周轴突和后柱的神经元。</p>
+<p>维生素E是一组具有相似生物活性的化合物（包括生育酚与生育三烯酚）。最具生物活性的是alpha‑生育酚，但beta-、gamma-、delta-
+生育酚，以及4种生育三烯酚和一些立体异构体也可能具有重要的生物活性。这些化合物具有抗氧化作用，能防止细胞膜上多不饱和脂肪酸发生脂质过氧化反应
+(见表)。维生素E的饮食来源包括植物油和坚果。</p>
+<p>血浆中生育酚水平伴随总血浆脂质水平而变化。 正常情况下，血浆alpha-生育酚水平是5～20mcg/mL（11.6mcmol/L～46.4mcmol/L）。</p>
+<p>大剂量维生素 E
+补充剂不能预防癌症或心血管疾病，美国预防服务工作组建议避免为此类目的服用维生素E（1）；补充剂是否可以预防迟发性运动障碍仍存在争议。尚无确凿证据表明，每日摄入高达
+2000 国际单位的天然维生素 E（相当于 1340 毫克 α- 生育酚 /
+天）可延缓阿尔茨海默病进展或降低前列腺癌风险；有研究提示补充维生素E可能增加前列腺癌风险（2）。维生素E补充剂可能使部分MASH（代谢功能障碍相关脂肪性肝炎）患者获益（3）。</p>
+<p>虽然许多强化食品和补充剂中的维生素E含量都是以国际单位（IU）表示的，但当前推荐以毫克 α- 生育酚为单位。</p>
+<h5 id="s23-h297">参考文献</h5>
+<ol>
+<li>
+<p>1.U.S. Preventive Services Task Force, Mangione CM, Barry MJ, et al.Vitamin, Mineral, and Multivitamin Supplementation to Prevent Cardiovascular Disease and Cancer: U.S. Preventive Services Task Force Recommendation Statement. <em>JAMA</em>.2022;327(23):2326-2333.doi:10.1001/jama.2022.8970</p>
+</li>
+<li>
+<p>2.Klein EA, Thompson IM Jr, Tangen CM, et al.Vitamin E and the risk of prostate cancer: The Selenium and Vitamin E Cancer Prevention Trial (SELECT).<em>JAMA</em>.306(14):1549-56, 2011.doi: 10.1001/jama.2011.1437</p>
+</li>
+<li>
+<p>3.Sanyal AJ, Chalasani N, Kowdley KV, et al.Pioglitazone, vitamin E, or placebo for nonalcoholic steatohepatitis.<em>N Engl J Med</em>.2010;362(18):1675-1685.doi:10.1056/NEJMoa0907929</p>
+</li>
+</ol>
+<h5 id="s23-h298">维生素E缺乏症的病因</h5>
+<p>在食品不安全率高的国家，维生素E缺乏症的最常见原因是</p>
+<ul>
+<li>维生素E摄入不足，</li>
+</ul>
+<p>在粮食不安全率较低的国家，最常见的原因是</p>
+<ul>
+<li>各种疾病导致的脂肪吸收障碍，包括无beta-脂蛋白血症 （Bassen-Kornzweig综合征，由于先天缺乏载脂蛋白B造成）、慢性胆汁淤积性肝胆疾病、 胰腺炎、短肠综合征和囊肿性纤维化</li>
+</ul>
+<p>曾报道有一种比较罕见的遗传性维生素E缺乏症，其发病机制不是由于脂肪吸收不良，而是因肝脏中维生素E代谢缺陷引起。</p>
+<h5 id="s23-h299">维生素E缺乏的症状和体征</h5>
+<p>维生素E缺乏的主要症状是轻度溶血性贫血和非特异性神经系统损害。 无beta-脂蛋白血症会使患者在20岁前出现进行性的神经病变和视网膜病变。</p>
+<p>维生素E缺乏症会引起早产儿出现早产性视网膜病变（也称为晶状体后纤维素增生）以及新生儿心室内和室管膜下出血。此外，早产儿患者会出现肌无力。</p>
+<p>在儿童中，慢性胆汁淤积性肝胆疾病或囊性纤维化损害脂肪和维生素的吸收，缺乏导致神经功能缺陷，包括脊髓小脑性共济失调伴深肌腱反射丧失、躯干和肢体共济失调、振动和位置感觉丧失、眼麻痹、肌肉无力、眼睑下垂、构音障碍。</p>
+<p>在吸收不良导致维生素E缺乏症的成人患者中，脊髓小脑性共济失调非常罕见，因为成人在脂肪组织中储存了大量维生素E。</p>
+<h5 id="s23-h300">维生素E缺乏症的诊断</h5>
+<ul>
+<li>alpha-生育酚水平下降或血浆alpha-生育酚与血脂的比值下降</li>
+</ul>
+<p>若无摄入不足史或易感因素，维生素E缺乏的可能性极低。确诊通常需要测量维生素水平。测量对过氧化物反应的红细胞溶血可提示诊断，但无特异性。由于维生素E缺乏会损害红细胞的稳定性，溶血效应增加。</p>
+<p>检测血清alpha-生育酚水平是最直接的诊断方法。 若成人alpha-生育酚水平5mcg/mL（11.6mcmol/L），提示维生素E缺乏。
+由于异常的血脂水平会影响维生素E的状态，所以成人高脂血症患者血清alpha-生育酚/脂质比降低（0.8mg/g总脂质）是更精准的指标。</p>
+<p>无beta-脂蛋白血症的儿童和成人患者，血清alpha-生育酚水平通常无法检测。</p>
+<h5 id="s23-h301">维生素E缺乏症的治疗</h5>
+<ul>
+<li>补充 alpha-生育酚或混合生育酚制剂（alpha-、beta-和gamma生育酚）</li>
+</ul>
+<p>若吸收障碍导致临床明显的缺乏表现，应该给予α-生育酚15～25mg/kg口服，每日1次。也可给予混合生育酚（200 IU）。
+在神经病变的早期阶段，或为了克服无beta-脂蛋白血症的吸收和转运缺陷，需要注射更大剂量的alpha-生育酚。</p>
+<h5 id="s23-h302">维生素E缺乏症的预防</h5>
+<p>尽管早产儿可能需要补充，但母乳与市售配方奶中的维生素E含量足以满足足月儿需求。</p>
+<h5 id="s23-h303">关键点</h5>
+<ul>
+<li>
+<p>维生素E缺乏通常是由粮食不安全发生率高的国家的饮食摄入不足或粮食不安全发生率低的国家的疾病导致脂肪吸收不良引起的。</p>
+</li>
+<li>
+<p>缺乏导致轻度的溶血性贫血和非特异性神经系统缺陷。</p>
+</li>
+<li>
+<p>对于存在摄入不足或易感因素且表现相符的患者，需检测 α- 生育酚水平以确诊。</p>
+</li>
+<li>
+<p>治疗措施为补充alpha-生育酚。</p>
+</li>
+</ul>
+<h4 id="s23-h304">维生素E中毒</h4>
+<p>相对大量的维生素E通常不会造成伤害，但偶尔会出现肌肉无力、疲劳、恶心和腹泻。最显著的风险是出血，主要是每天服用量 &gt; 1000 mg。</p>
+<p>维生素E是一组具有相似生物活性的化合物（包括生育酚和生育三烯酚）。生物活性最强的是 α- 生育酚，但 β-、γ-、δ- 生育酚、4
+种生育三烯酚及多种立体异构体也可能具有重要生物活性。这些化合物具有抗氧化剂作用，能防止细胞膜上多不饱和脂肪酸发生脂质过氧化反应
+(见表)。维生素E的饮食来源包括植物油和坚果。</p>
+<p>血浆中生育酚水平伴随总血浆脂质水平而变化。正常情况下，血浆 α- 生育酚水平为 5-20 微克 / 毫升（11.6-46.4 微摩尔 / 升）。</p>
+<p>大剂量维生素 E 补充剂不能预防癌症或心血管疾病，美国预防服务工作组建议避免为此类目的服用维生素E
+（1）；补充剂是否能预防迟发性运动障碍尚存争议。尚无确凿证据表明，每日摄入高达 2000 国际单位的天然维生素 E（相当于 1340 毫克 α- 生育酚 /
+天）可延缓阿尔茨海默病 进展或降低前列腺癌风险；有研究提示补充 维生素E 可能增加前列腺癌风险（2）。目前还不确定 维生素E 补充剂影响中风风险（3）。</p>
+<p>虽然许多强化食品和补充剂中的维生素E的含量以单位标注，但当前推荐以毫克 α- 生育酚为单位。</p>
+<p>许多成人连续数月或数年服用相对较大剂量的维生素E（alpha-生育酚
+400～800mg/d），没有出现任何明显的危害。偶尔，有人出现肌无力，疲劳，恶心和腹泻。最显著的风险是出血。但出血并不常见，除非剂量 &gt; 1000 毫克
+/ 天，或患者同时服用口服香豆素类药物或华法林。因此，19 岁及以上成人的任何形式生育酚摄入量上限为 1000 毫克。</p>
+<p>维生素E毒性的治疗方法是停止服用维生素或将摄入量减少到每天1000毫克的上限以下。</p>
+<h5 id="s23-h305">参考文献</h5>
+<ol>
+<li>
+<p>1.U.S. Preventive Services Task Force, Mangione CM, Barry MJ, et al.Vitamin, Mineral, and Multivitamin Supplementation to Prevent Cardiovascular Disease and Cancer: US Preventive Services Task Force Recommendation Statement. <em>JAMA</em>.2022;327(23):2326-2333.doi:10.1001/jama.2022.8970</p>
+</li>
+<li>
+<p>2.Klein EA, Thompson IM Jr, Tangen CM, et al.Vitamin E and the risk of prostate cancer: The Selenium and Vitamin E Cancer Prevention Trial (SELECT).<em>JAMA</em>.306(14):1549-56, 2011.doi: 10.1001/jama.2011.1437</p>
+</li>
+<li>
+<p>3.Loh HC, Lim R, Lee KW, et al.Effects of vitamin E on stroke: a systematic review with meta-analysis and trial sequential analysis. <em>Stroke Vasc Neurol</em>.2021;6(1):109-120.doi:10.1136/svn-2020-000519</p>
+</li>
+</ol>
+<h4 id="s23-h306">维生素K缺乏症</h4>
+<p>维生素K缺乏症是由于摄入不足或脂肪吸收不良所致。维生素K缺乏在母乳喂养儿中尤其常见。它会削弱凝血功能。常根据常规凝血试验怀疑诊断，并通过对维生素K的反应得到证实。治疗包括口服维生素K，或者在脂肪吸收不良或出血风险高的情况下，经肠胃外给予维生素K。</p>
+<p>维生素K缺乏症降低了凝血酶原和其他维生素K依赖凝血因子的水平，引起凝血障碍和潜在的出血倾向。</p>
+<p>在全球范围内，维生素 K 缺乏会增加婴儿发病率和死亡率。</p>
+<p>维生素K缺乏导致的新生儿出血性疾病，通常发生在产后的1至7天。维生素K缺乏的新生儿如果伴有产伤者可引起颅内出血。这种疾病的晚期可发生在约2至12周龄的婴儿中，通常见于母乳喂养并且未给予维生素K补充剂的婴儿。如果母亲服用了苯妥英抗惊厥药、香豆素类抗凝剂或头孢类抗生素，那么婴儿发生出血性疾病的风险会增加。</p>
+<p>在健康成人中，膳食维生素 K 缺乏并不常见，因维生素 K 广泛存在于绿色蔬菜中，且正常肠道菌群可合成甲萘醌。</p>
+<h5 id="s23-h307">维生素 K 缺乏的生理学</h5>
+<p>维生素K1（叶绿醌）是饮食中的维生素K。来源包括绿叶蔬菜（特别是羽衣甘蓝、菠菜和色拉用的绿叶蔬菜），大豆、植物油。膳食脂肪可以增加其吸收。婴儿配方奶粉含有补充维生素K。新生儿期过后，胃肠道中的细菌合成维生素K，被人体吸收和利用。</p>
+<p>维生素 K2 是指肠道细菌合成的一组化合物（甲萘醌）；其合成量无法满足人体对维生素 K 的需求。</p>
+<p>维生素K调控凝血因子Ⅱ（凝血酶原）、Ⅶ、Ⅸ和Ⅹ在肝脏中的合成(见表)。依赖维生素K的其他凝血因子有蛋白C，蛋白S和蛋白Z；
+蛋白C和S是抗凝剂。代谢途径可保留维生素K。维生素 K 参与凝血因子合成后，反应产物维生素 K 环氧化物会经酶促反应转化为活性形式 —— 维生素 K氢醌。</p>
+<p>维生素K依赖性蛋白的作用需要钙。维生素 K 依赖性蛋白（骨钙素与基质 γ- 羧基谷氨酸 [Gla]
+蛋白）可能在骨骼及其他组织中发挥重要作用。在日本及其他国家，维生素 K 制剂是骨质疏松症的常用治疗药物。</p>
+<h5 id="s23-h308">维生素K缺乏症的病因</h5>
+<p>因为下面的原因，<strong>新生儿</strong> 极易发生维生素K缺乏症：</p>
+<ul>
+<li>
+<p>通过胎盘获得的脂类和维生素K相对缺乏。</p>
+</li>
+<li>
+<p>新生儿肝脏合成凝血酶原的功能尚不成熟。</p>
+</li>
+<li>
+<p>母乳中维生素K含量较低，仅2.5mcg/L（牛奶中高达5,000mcg/L）。</p>
+</li>
+<li>
+<p>在出生后数天内，新生儿肠道处于无菌状态。</p>
+</li>
+</ul>
+<p><strong>成人中</strong> , 维生素K缺乏症的病因源自</p>
+<ul>
+<li>脂肪吸收不良（例如，因 胆道梗阻, 吸收障碍性疾病, 囊性纤维化, 或小肠切除术）</li>
+</ul>
+<p>香豆素类抗凝药会干扰肝脏中维生素 K 的循环利用或再活化，并抑制肝脏合成维生素 K 依赖性凝血蛋白，即凝血因子 II、VII、IX 和 X。</p>
+<p>某些抗生素（特别是一些头孢类和其他广谱抗生素）、水杨酸盐、大剂量维生素E的使用和肝功能不全都会增加维生素K缺乏症病人的出血危险性。</p>
+<p>维生素 K 摄入不足通常不会引发症状。</p>
+<h5 id="s23-h309">维生素K缺乏症的症状和体征</h5>
+<p>出血是常见的表现。可能出现易瘀斑及黏膜出血（尤其是鼻出血、胃肠道 [GI] 出血、月经过多、血尿）。伤口或手术切口常发生渗血。</p>
+<p>在婴儿中，新生儿出血性疾病和迟发性出血性疾病会引起皮下、胃肠道和胸腔出血，最严重的情况是引起颅内出血。在梗阻性黄疸的患儿中，如果发生出血，则常见于出生后的第4天或第5天。出血开始可以表现为在切口、牙龈、鼻或胃肠黏膜的缓慢渗血，也可以是胃肠道的大出血。</p>
+<h5 id="s23-h310">维生素K缺乏症的诊断</h5>
+<ul>
+<li>凝血酶原时间（PT）延长，或者国际标准化比值（INR）升高并且在注射维生素K1后下降。</li>
+</ul>
+<p>当高危病人出现异常出血倾向时，应警惕维生素K缺乏或其拮抗剂（由于双香豆素类抗凝血剂）存在的可能。血液凝集试验可作出初步诊断。凝血酶原时间（PT）延长、国际标准化比值（INR）升高，但部分凝血活酶时间（PTT）、凝血酶时间、血小板计数、出血时间，以及纤维蛋白原、纤维蛋白裂解产物、D
+- 二聚体水平均正常。</p>
+<p>若静脉给予 1 毫克植物甲萘醌（维生素 K1 的美国药典通用名）后，PT 在 2-6 小时内显著缩短，则肝脏疾病并非可能病因，可确诊维生素 K 缺乏。</p>
+<p>一些医疗中心可以通过直接检测血浆中维生素K水平来诊断维生素缺乏。维生素K1摄入充足（50～150mcg/d）的健康人群，血清维生素K1水平为0.2～1.0ng/mL。了解维生素K摄入量能够帮助解释维生素K的血浆水平；近期的摄入量影响其血浆中含量但不影响组织中的含量。</p>
+<p>维生素 K 状态的更敏感指标（如维生素 K 缺乏或拮抗诱导蛋白 [PIVKA]、未羧化骨钙素）尚在研究中(1, 2)。</p>
+<h6 id="s23-h311">诊断参考</h6>
+<ol>
+<li>
+<p>1.Zhang Z, Li Y, Li J, Yuan Y, Liu K, Shi X.The effect of vitamin K2 supplementation on bone turnover biochemical markers in postmenopausal osteoporosis patients: a systematic review and meta-analysis.<em>Front Endocrinol (Lausanne)</em>.2025;16:1703116.Published 2025 Nov 5.doi:10.3389/fendo.2025.1703116</p>
+</li>
+<li>
+<p>2.Pata M, Pham DNT, Lacombe J, et al.Vitamin K-dependent carboxylation in osteoblasts regulates bone resorption through GAS6 in male mice.<em>Bone Res</em>.2026;14(1):48.Published 2026 Apr 28.doi:10.1038/s41413-026-00528-2</p>
+</li>
+</ol>
+<h5 id="s23-h312">维生素K缺乏症的治疗</h5>
+<ul>
+<li>叶绿醌</li>
+</ul>
+<p>只要有可能，应该给予叶绿醌（维生素K1）口服或者皮下注射。通常的成人剂量为1至20毫克。（罕见情况下，即使植物甲萘醌被正确稀释并缓慢静脉输注，也可能导致过敏性反应或类过敏性反应。）国际标准化比值（INR）通常在6〜12小时内下降。若
+INR 未充分降低，可在 6-8 小时后重复给药。</p>
+<p>对于长期服用抗凝剂病人出现INR延长的情况时，如果情况并非紧急，可以给予叶绿醌1～10mg口服。通常可在6～8小时内得以纠正。若仅需部分纠正
+INR（如因人工心脏瓣膜需维持 INR 轻度升高），可给予低剂量植物甲萘醌（1～2.5毫克）。</p>
+<p>因维生素K缺乏导致出血的婴幼儿患者，可通过给予叶绿醌1mg皮下注射或肌肉注射一次来纠正。如果INR持续升高，可以重复剂量投入。如果其母亲一直服用口服抗凝剂，可能需要给予患儿较高剂量。</p>
+<h5 id="s23-h313">维生素K缺乏症的预防</h5>
+<p>建议所有新生儿在出生后6小时内肌注植物甲萘醌：体重&gt;1500g者给予1 mg<strong>或</strong> 体重≤1500g者给予0.3至0.5
+mg/kg，以降低因产伤和新生儿经典出血性疾病（出生后1至7天出血风险增加）（1）导致的颅内出血发生率。如果在出生时未预防性接种维生素K，在开展包括包皮环切术在内的任何婴幼儿外科手术前，也需预防性使用植物甲萘醌。</p>
+<p>一些临床医生建议服用过抗惊厥药物的孕妇在分娩前口服叶绿醌10mg，每天1次，连服1个月；或20mg，每天一次，连服2周。</p>
+<p>母乳中维生素 K1 含量较低，可通过将母亲膳食中植物甲萘醌（维生素 K1）摄入量增加至 5 mg/日来提高。</p>
+<h5 id="s23-h314">预防参考文献</h5>
+<ol>
+<li>1.Hand I, Noble L, Abrams SA.Vitamin K and the newborn infant.<em>Pediatrics</em>.149(3):e2021056036, 2022.doi: 10.1542/peds.2021-056036</li>
+</ol>
+<h5 id="s23-h315">关键点</h5>
+<ul>
+<li>
+<p>维生素 K 缺乏会增加全球婴儿发病率和死亡率。</p>
+</li>
+<li>
+<p>维生素K缺乏导致出血（例如，易皮下淤血、粘膜出血等）。</p>
+</li>
+<li>
+<p>在具有出血倾向的高危病人中应该警惕维生素K缺乏症的存在。</p>
+</li>
+<li>
+<p>在给予植物甲萘醌前后测量PT或INR；植物甲萘醌给药后，延长的PT缩短或升高的INR降低，可确诊。</p>
+</li>
+<li>
+<p>治疗上给予口服或皮下注射维生素K1。</p>
+</li>
+</ul>
+<h4 id="s23-h316">维生素K中毒</h4>
+<p>口服使用维生素K1没有毒性作用，甚至在大剂量服用时。然而，甲萘醌，即一种合成的水溶性维生素 K
+前体，主要用于动物饲料，可导致毒性反应；已有婴儿发生溶血性贫血、高胆红素血症、黄疸和核黄疸，因此不应用于治疗维生素 K 缺乏。</p>
+<p>维生素K1（叶绿醌）是饮食中的维生素K。来源包括绿叶蔬菜（特别是羽衣甘蓝、菠菜和色拉用的绿叶蔬菜），大豆、植物油。膳食中的脂肪可增加其吸收。婴儿配方食品含有补充维生素K。新生儿期过后，胃肠道中的细菌合成维生素K，被人体吸收和利用。</p>
+<p>维生素 K2 是指肠道细菌合成的一组化合物（甲萘醌）；其合成量无法满足人体对维生素 K 的需求。</p>
+<p>维生素K调控凝血因子Ⅱ（凝血酶原）、Ⅶ、Ⅸ和Ⅹ在肝脏中的合成(见表)。依赖维生素K的其他凝血因子有蛋白C，蛋白S和蛋白Z；
+蛋白C和S是抗凝剂。代谢途径可保留维生素K。一旦维生素K参与凝血因子的形成，其反应产物，即维生素K环氧化物，经酶催化转化为活性形式，即维生素K 氢醌。</p>
+<p>维生素K依赖性蛋白的作用需要钙。维生素K依赖性蛋白，骨钙素和基质gamma-羧基-
+谷氨酰胺（Gla）蛋白可能在骨骼和其他组织中起重要作用。在日本等国家，治疗骨质疏松症的过程中服用维生素K已经成为常规的方法。</p>
+<p>维生素 K 中毒罕见，但历史上最常见于配方奶喂养婴儿，当时配方奶中曾添加甲萘醌；目前已不再这样做。维生素 K
+中毒的影响可包括溶血性贫血和黄疸。新生儿黄疸可导致核黄疸。治疗方法是停止补充维生素 K 并提供支持性护理。</p></div>
+<div class="pager"><a href="section_22.html"><span class="dir">上一节</span>胃肠病学</a><a href="section_24.html" style="text-align:right"><span class="dir">下一节</span>血液学</a></div>
+</div>
+<button class="totop" id="totop" onclick="scrollTo(0,0)" title="回到顶部">↑</button>
+<script>
+(function(){
+  // 跨页锚点：直接定位，不要从顶部缓慢滑下来
+  if(location.hash){
+    var hit=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(hit){
+      var sb=document.documentElement.style.scrollBehavior;
+      document.documentElement.style.scrollBehavior='auto';
+      hit.scrollIntoView();
+      setTimeout(function(){document.documentElement.style.scrollBehavior=sb||'';},0);
+    }
+  }
+  var bar=document.getElementById('bar'),totop=document.getElementById('totop');
+  function onScroll(){
+    var h=document.documentElement;
+    var top=h.scrollTop||document.body.scrollTop;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(top/max*100):0)+'%';
+    totop.classList.toggle('show',top>600);
+    spy();
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // 字号
+  function setFs(d){
+    var cur=parseFloat(getComputedStyle(document.body).fontSize);
+    var n=Math.min(22,Math.max(14,cur+d*0.5));
+    document.body.style.fontSize=n+'px';
+    localStorage.setItem('docfs',n);
+  }
+  window.setFs=setFs;
+  var saved=localStorage.getItem('docfs');
+  if(saved) document.body.style.fontSize=saved+'px';
+
+  // 页码
+  var pgOn=localStorage.getItem('showpg')==='1';
+  function applyPg(){
+    document.body.classList.toggle('hide-pg',!pgOn);
+    document.getElementById('pgBtn').classList.toggle('on',pgOn);
+  }
+  window.togglePg=function(){pgOn=!pgOn;localStorage.setItem('showpg',pgOn?'1':'0');applyPg();};
+  applyPg();
+
+  // 目录筛选
+  var f=document.getElementById('olFilter');
+  f.addEventListener('input',function(){
+    var v=f.value.trim();
+    document.querySelectorAll('#outline details').forEach(function(d){
+      d.classList.toggle('hidden', v && d.textContent.indexOf(v)<0);
+      if(v) d.open=true;
+    });
+    document.querySelectorAll('#outline .leaf').forEach(function(a){
+      a.classList.toggle('hidden', v && a.textContent.indexOf(v)<0);
+    });
+  });
+
+  // 滚动高亮
+  var links={},ids=[];
+  document.querySelectorAll('#outline a[href^="#"]').forEach(function(a){
+    var id=a.getAttribute('href').slice(1); links[id]=a; ids.push(id);
+  });
+  var current=null;
+  function spy(){
+    var best=null;
+    for(var i=0;i<ids.length;i++){
+      var el=document.getElementById(ids[i]);
+      if(!el) continue;
+      if(el.getBoundingClientRect().top<120) best=ids[i]; else break;
+    }
+    if(best===current) return; current=best;
+    document.querySelectorAll('#outline a.active').forEach(function(a){a.classList.remove('active');});
+    if(best&&links[best]){
+      links[best].classList.add('active');
+      var d=links[best].closest('details'); if(d&&!d.open) d.open=true;
+    }
+  }
+
+  // 移动端点目录后关闭
+  document.querySelectorAll('#outline a').forEach(function(a){
+    a.addEventListener('click',function(){document.body.classList.remove('nav-open');});
+  });
+})();
+</script>
+</body></html>

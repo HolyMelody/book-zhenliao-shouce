@@ -1,0 +1,1458 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>默沙东诊疗手册 · 专业版 · 临床药理学</title><style>
+:root{
+  --bg:#f5f6f8; --paper:#ffffff; --ink:#1b1f24; --ink2:#454c54; --muted:#8b929b;
+  --line:#e9ebef; --accent:#0b6b62; --accent-soft:#e9f4f1; --warn:#b42318; --warn-soft:#fff5f4;
+  --shadow:0 1px 2px rgba(16,24,40,.04), 0 10px 30px rgba(16,24,40,.05);
+  --fs:17px; --lh:1.9; --sw:304px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:var(--fs);line-height:var(--lh);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* 顶栏 */
+.topbar{position:fixed;inset:0 0 auto 0;height:56px;z-index:60;display:flex;align-items:center;gap:12px;
+  padding:0 18px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tb-back{font-size:13.5px;color:var(--ink2);white-space:nowrap;padding:6px 10px;border-radius:8px}
+.tb-back:hover{background:#f0f2f5;text-decoration:none}
+.tb-title{font-size:14.5px;font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+.tb-tools{display:flex;align-items:center;gap:4px}
+.tb-btn{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;height:30px;min-width:30px;
+  padding:0 8px;font-size:13px;cursor:pointer;line-height:1}
+.tb-btn:hover{background:#f4f6f8;border-color:#dfe3e8}
+.tb-btn.on{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:transparent}
+.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .1s linear}
+
+/* 侧栏 */
+.sidebar{position:fixed;top:56px;left:0;bottom:0;width:var(--sw);padding:16px 12px 48px;overflow-y:auto;
+  border-right:1px solid var(--line);background:var(--bg);z-index:40}
+.sidebar::-webkit-scrollbar{width:8px}
+.sidebar::-webkit-scrollbar-thumb{background:#d8dce1;border-radius:8px}
+.ol-head{font-size:12px;letter-spacing:.12em;color:var(--muted);margin:4px 0 8px 10px}
+.ol-filter{width:100%;padding:8px 11px;border:1px solid var(--line);border-radius:9px;margin-bottom:12px;
+  font-size:13px;background:#fff;color:var(--ink);outline:none}
+.ol-filter:focus{border-color:#bfe0d8;box-shadow:0 0 0 3px var(--accent-soft)}
+.outline{font-size:13.5px;line-height:1.55}
+.outline details{margin:0}
+.outline summary{list-style:none;cursor:pointer;padding:7px 10px;border-radius:8px;font-weight:600;color:#2b3238;
+  display:flex;gap:7px;align-items:flex-start}
+.outline summary::-webkit-details-marker{display:none}
+.outline summary:before{content:"▸";font-size:10px;color:#aab1b9;line-height:1.9;flex:none;display:inline-block;transition:transform .15s}
+.outline details[open]>summary:before{transform:rotate(90deg)}
+.outline summary:hover{background:#eceff2}
+.outline .leaf{display:block;padding:7px 10px;border-radius:8px;color:var(--ink2);font-weight:600}
+.outline .leaf:hover{background:#eceff2;text-decoration:none}
+.outline .sub{padding:2px 0 8px 0}
+.outline .sub a{display:block;padding:5px 10px 5px 22px;border-radius:8px;color:#3d444c;font-size:13px;
+  line-height:1.5;font-weight:600}
+.outline .sub a.lv4{padding-left:34px;font-size:12.5px;color:#6f777f;font-weight:400}
+.outline .sub a.lv4:hover{color:#2b3238}
+.outline .sub a.lv5,.outline .sub a.lv6{display:none}
+.outline .sub a:hover{background:#eceff2;text-decoration:none}
+.outline a.active{background:var(--accent-soft)!important;color:var(--accent)!important;font-weight:600}
+.outline .hidden{display:none}
+
+/* 正文 */
+.main{margin-left:var(--sw);padding:78px 32px 120px}
+.doc{width:100%;max-width:860px;margin:0 auto;word-wrap:break-word;overflow-wrap:break-word;background:var(--paper);border-radius:16px;padding:56px 64px 88px;box-shadow:var(--shadow)}
+.doc>:first-child{margin-top:0}
+.doc h1{font-size:31px;line-height:1.32;font-weight:700;letter-spacing:-.01em;margin:0 0 10px}
+.doc h2{font-size:23px;line-height:1.45;font-weight:700;margin:2.4em 0 .7em;padding-bottom:.45em;border-bottom:1px solid var(--line)}
+.doc h3{font-size:19.5px;line-height:1.5;font-weight:700;margin:2.1em 0 .5em;scroll-margin-top:72px}
+.doc h4{font-size:17.5px;line-height:1.55;font-weight:600;margin:1.8em 0 .4em;color:#20272e;scroll-margin-top:72px}
+.doc h5{font-size:16px;line-height:1.6;font-weight:600;margin:1.6em 0 .3em;color:#586470}
+.doc p.cap{font-size:15px;line-height:1.85;color:#59636d;margin:1.2em 0 .2em;font-weight:600}
+.doc p.cap+ p{margin-top:.2em}
+.doc h6{font-size:14px;line-height:1.6;font-weight:600;margin:1.4em 0 .2em;color:#7d8791}
+.doc h2:first-of-type{margin-top:1.4em}
+.doc [id]{scroll-margin-top:74px}
+.doc p:has(> a[id]:only-child){margin:0}
+.doc p{margin:0 0 1.05em}
+.doc ul,.doc ol{margin:0 0 1.15em;padding-left:1.45em}
+.doc li{margin:.28em 0}
+.doc li>p{margin:0 0 .3em}
+.doc strong{font-weight:600;color:#101418}
+.doc em{font-style:normal;color:#2a3138;background:#fbf7ea;padding:0 .1em;border-radius:2px}
+.doc blockquote{margin:1.4em 0;padding:14px 18px;background:#f7faf9;border-left:3px solid #9dd0c5;
+  border-radius:0 10px 10px 0;color:var(--ink2);font-size:15.5px;line-height:1.8}
+.doc blockquote p:last-child{margin-bottom:0}
+.doc h1+blockquote{margin:14px 0 30px;padding:14px 18px;background:#fafbfc;border:1px solid var(--line);
+  border-left:3px solid #e2e6ea;border-radius:10px;font-size:13px;line-height:2.05;color:var(--muted)}
+.doc code{background:#f1f3f5;padding:.12em .38em;border-radius:4px;font-size:.9em;font-family:ui-monospace,Consolas,monospace}
+.doc hr{border:none;border-top:1px solid var(--line);margin:2.2em 0}
+.doc img{max-width:100%;height:auto;border-radius:10px}
+.table-wrap{overflow-x:auto;margin:1.4em 0;border:1px solid var(--line);border-radius:10px;-webkit-overflow-scrolling:touch}
+.doc table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.7}
+.doc th,.doc td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.doc th{background:#f7f9fa;font-weight:600;white-space:nowrap}
+.doc tr:last-child td{border-bottom:none}
+
+/* 页码标记 */
+.pgmark{display:flex;align-items:center;gap:14px;margin:26px 0 18px;color:#c2c8cf;
+  font-size:11px;letter-spacing:.14em;user-select:none;font-variant-numeric:tabular-nums}
+.pgmark:before,.pgmark:after{content:"";flex:1;height:1px;background:var(--line)}
+body.hide-pg .pgmark{display:none}
+
+/* 前置页折叠 */
+.front{background:#fafbfc;border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin:18px 0 26px}
+.front summary{cursor:pointer;font-size:13.5px;color:var(--muted);list-style:none}
+.front summary::-webkit-details-marker{display:none}
+.front summary:before{content:"▸ "}
+.front[open] summary:before{content:"▾ "}
+.front .inner{margin-top:14px;font-size:14px;color:var(--muted);line-height:1.8}
+.front .inner h1,.front .inner h2,.front .inner h3{font-size:15px;margin:.8em 0 .3em;border:none;padding:0}
+.front .inner .pgmark{margin:12px 0 10px}
+
+/* 翻页 */
+.pager{max-width:860px;margin:22px auto 0;display:flex;gap:12px;justify-content:space-between}
+.pager a{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 18px;
+  font-size:14px;box-shadow:var(--shadow)}
+.pager a:hover{border-color:#bfe0d8;text-decoration:none}
+.pager .dir{display:block;font-size:12px;color:var(--muted);margin-bottom:2px}
+
+.totop{position:fixed;right:26px;bottom:26px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--ink2);font-size:17px;cursor:pointer;box-shadow:var(--shadow);z-index:50;display:none}
+.totop.show{display:block}
+
+/* 导航首页 */
+.nav{max-width:1080px;margin:0 auto;padding:52px 24px 96px}
+.hero{padding:8px 4px 26px}
+.hero .kicker{font-size:12.5px;letter-spacing:.16em;color:var(--accent);margin-bottom:10px}
+.hero h1{margin:0 0 10px;font-size:34px;line-height:1.3;letter-spacing:-.015em}
+.hero p{margin:0;color:var(--ink2);font-size:15.5px;max-width:640px}
+.searchbox{margin-top:22px;display:flex;gap:10px;max-width:720px}
+.searchbox input{flex:1;padding:15px 18px;border:1px solid var(--line);border-radius:12px;font-size:16px;
+  background:#fff;box-shadow:var(--shadow);outline:none;color:var(--ink)}
+.searchbox input:focus{border-color:#bfe0d8;box-shadow:0 0 0 4px var(--accent-soft)}
+.searchbox button{padding:15px 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer}
+.results{margin-top:14px;max-width:720px}
+.result{display:block;background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 15px;margin:7px 0;font-size:14.5px}
+.result:hover{border-color:#bfe0d8;text-decoration:none}
+.result .meta{color:var(--muted);font-size:12.5px;margin-left:8px}
+
+.danger{background:var(--warn-soft);border:1px solid #f6d5d2;border-radius:14px;padding:18px 22px;margin:8px 0 4px}
+.danger h3{color:var(--warn);margin:0 0 8px;font-size:15.5px}
+.danger ul{margin:0;padding-left:20px;font-size:14.5px;color:#5d3430;line-height:1.85}
+
+.sec{margin-top:44px}
+.sec h2{font-size:19px;margin:0 0 4px;font-weight:700}
+.sec .hint{font-size:13.5px;color:var(--muted);margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;color:var(--ink2);border:1px solid var(--line);border-radius:20px;padding:7px 15px;
+  font-size:13.5px;cursor:pointer}
+.chip:hover{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+.tile h3{margin:0 0 4px;font-size:15.5px;display:flex;align-items:center;gap:8px;font-weight:600}
+.tile h3 .ico{font-size:15px;opacity:.9}
+.tile p{margin:0;font-size:13px;color:var(--muted);line-height:1.65}
+.tile-link{display:block;position:relative;transition:border-color .15s,transform .15s}
+.tile-link:after{content:"→";position:absolute;right:16px;top:14px;color:#c8d0d4;font-size:15px}
+.tile-link:hover:after{color:var(--accent)}
+.tile-link:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px)}
+.tile-link h3{margin-bottom:6px}
+.crow{display:flex;gap:14px;padding:9px 2px;border-bottom:1px solid var(--line);font-size:14px;align-items:baseline}
+.crow:last-child{border-bottom:none}
+.cname{width:112px;flex:none;color:var(--ink);font-weight:600;font-size:13.5px}
+.clinks{display:flex;flex-wrap:wrap;gap:5px 7px}
+.clinks a{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;line-height:1.7;
+  background:#eff2f4;color:#5c656d;transition:background .12s,color .12s}
+.clinks a.l{background:#f6f1ea;color:#7b6a54}
+.clinks a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.catlist{background:#fff;border:1px solid var(--line);border-radius:13px;padding:6px 20px;box-shadow:var(--shadow)}
+.tile .links{display:flex;flex-wrap:wrap;gap:6px 12px}
+.tile .links a{font-size:13px;color:var(--ink2)}
+.tile .links a:hover{color:var(--accent)}
+
+/* 首页核心关注九宫格 */
+.coregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.core{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 16px 14px;
+  position:relative;transition:border-color .15s,transform .15s,box-shadow .15s}
+.core:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px);
+  box-shadow:0 6px 18px rgba(16,24,40,.06)}
+.core .n{display:block;font-size:11px;letter-spacing:.12em;color:#b0b7bf;margin-bottom:7px;
+  font-variant-numeric:tabular-nums}
+.core b{display:block;font-size:15.5px;font-weight:600;color:var(--ink)}
+.core em{display:block;font-style:normal;font-size:13px;color:var(--muted);line-height:1.6;margin-top:4px}
+.core:after{content:"→";position:absolute;right:14px;top:14px;color:#d2d8dd;font-size:13px}
+.core:hover:after{color:var(--accent)}
+.tailnote{margin:14px 0 0;font-size:13px;color:var(--muted);line-height:1.7}
+.tailnote a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+@media (max-width:760px){
+  .coregrid{grid-template-columns:repeat(2,1fr)}
+  .core{padding:13px 14px}
+}
+@media (max-width:470px){
+  .coregrid{grid-template-columns:1fr}
+}
+.bookrow{display:flex;align-items:flex-start;gap:16px;background:#fff;border:1px solid var(--line);
+  border-radius:13px;padding:18px 20px;margin-bottom:10px;box-shadow:var(--shadow)}
+.bookrow .num{font-size:12px;color:var(--muted);letter-spacing:.1em;padding-top:3px;width:26px;flex:none}
+.bookrow h3{margin:0 0 4px;font-size:16px}
+.bookrow p{margin:0 0 8px;font-size:13.5px;color:var(--muted);line-height:1.65}
+.bookrow .tag{color:#9aa2ab!important;font-size:12.5px!important;margin-top:6px!important}
+.bookrow .open{font-size:13.5px;white-space:nowrap;padding-top:2px}
+.steps{counter-reset:s}
+.steps li{margin:.5em 0;font-size:14.5px;color:var(--ink2)}
+.foot{margin-top:52px;font-size:12.5px;color:var(--muted);line-height:1.9;border-top:1px solid var(--line);padding-top:20px}
+.notice{font-size:13px;color:var(--muted);margin-top:8px}
+
+.menu-btn{display:none}
+@media (max-width:1000px){
+  :root{--sw:0px}
+  .sidebar{transform:translateX(-100%);transition:transform .22s ease;width:290px;background:#fff}
+  body.nav-open .sidebar{transform:none;box-shadow:0 10px 40px rgba(0,0,0,.14)}
+  .main{margin-left:0;padding:74px 14px 100px}
+  .doc{padding:30px 22px 56px;border-radius:12px}
+  .doc h1{font-size:25px}.doc h2{font-size:20px}.doc h3{font-size:18px}.doc h4{font-size:16.5px}
+  .tb-title{display:none}
+  .menu-btn{display:inline-block}
+  .nav{padding:34px 16px 80px}
+  .hero h1{font-size:26px}
+  .searchbox{flex-direction:column}
+  .bookrow{flex-direction:column;gap:10px}
+}
+@media print{
+  .topbar,.sidebar,.pager,.totop,.front{display:none}
+  .main{margin:0;padding:0}
+  .doc{box-shadow:none;padding:0;max-width:none}
+  .pgmark{color:#999}
+}
+</style></head><body class="hide-pg">
+<div class="topbar">
+  <button class="tb-btn menu-btn" onclick="document.body.classList.toggle('nav-open')" title="目录">☰</button>
+  <a class="tb-back" href="../index.html">← 首页</a>
+  <div class="tb-title">默沙东诊疗手册 · 专业版 · 临床药理学</div>
+  <div class="tb-tools">
+    <button class="tb-btn" onclick="setFs(-1)" title="缩小字号">A－</button>
+    <button class="tb-btn" onclick="setFs(1)" title="放大字号">A＋</button>
+    <button class="tb-btn" id="pgBtn" onclick="togglePg()" title="显示/隐藏原书页码">页码</button>
+  </div>
+  <div class="progress"><i id="bar"></i></div>
+</div>
+<aside class="sidebar" id="sidebar">
+  <div class="ol-head">本页目录</div>
+  <input id="olFilter" class="ol-filter" placeholder="筛选标题…">
+  <nav class="outline" id="outline"><details open><summary>临床药理学</summary><div class="sub"><a class="lv3" href="#s01-h2">药物治疗学的概念</a><a class="lv4" href="#s01-h3">药物治疗学概念介绍</a><a class="lv4" href="#s01-h4">评估药物的疗效和安全性</a><a class="lv4" href="#s01-h17">药物不良反应</a><a class="lv4" href="#s01-h30">用药错误</a><a class="lv3" href="#s01-h38">影响对药物反应的因素</a><a class="lv4" href="#s01-h39">药物治疗的依从性</a><a class="lv4" href="#s01-h41">药物相互作用</a><a class="lv4" href="#s01-h44">药物遗传学</a><a class="lv4" href="#s01-h47">耐受性和抗药性</a><a class="lv3" href="#s01-h48">药效学</a><a class="lv4" href="#s01-h49">药效学概述</a><a class="lv4" href="#s01-h50">化学相互作用</a><a class="lv4" href="#s01-h51">剂量-反应关系</a><a class="lv4" href="#s01-h54">药物-受体相互作用</a><a class="lv3" href="#s01-h57">药动学</a><a class="lv4" href="#s01-h58">药动学概述</a><a class="lv4" href="#s01-h62">药物吸收</a><a class="lv4" href="#s01-h71">生物利用度</a><a class="lv4" href="#s01-h75">药物在组织的分布</a><a class="lv4" href="#s01-h79">药物代谢</a><a class="lv4" href="#s01-h85">药物排泄</a><a class="lv4" href="#s01-h89">质膜蛋白</a><a class="lv4" href="#s01-h91">纳米医学</a></div></details></nav>
+</aside>
+<div class="main">
+
+<div class="doc" id="doc"><h2 id="s01-h1">临床药理学</h2>
+<h3 id="s01-h2">药物治疗学的概念</h3>
+<h4 id="s01-h3">药物治疗学概念介绍</h4>
+<p>治疗药物的选择与反应取决于适应症、药物特性（例如，疗效、安全性、给药途径、消除途径、给药频率、成本）以及患者特征（例如，年龄、性别、合并症、其他用药情况，有时还包括体重、种族、遗传因素或当前或计划妊娠状态）。</p>
+<p>用药错误（例如，处方不当、误读医嘱、错误给药）和药物相互作用也会影响反应。</p>
+<h4 id="s01-h4">评估药物的疗效和安全性</h4>
+<p>药物（或任何医学治疗）只有在使患者获益时才能应用。效益既考虑了药物是否产生预期结果（疗效），也考虑了不良反应的类型和可能性（安全性）。费用通常也要与获益(参见临床决策中的经济分析)平衡。</p>
+<p>新药研发时，需通过临床试验评估其有效性和安全性。</p>
+<h5 id="s01-h5">临床药物试验</h5>
+<p>通过大规模筛选数百或数千种分子的生物活性，可以识别出有前景的化合物。在其他情况下，了解目标疾病的特定分子病理生理学可以通过计算机建模或修改现有药剂来合理设计药物。</p>
+<p>新研发药物的安全性最初在临床前研究中，通过人体细胞培养或动物模型进行体外评估。</p>
+<p>在人体中评估新药安全性和有效性的临床研究包含分阶段进行临床试验（参见美国食品药品管理局:临床研究）：</p>
+<p><strong>I期临床试验</strong> 评估人体安全性和给药剂量。将不同量的化合物给予少数（通常为 20 至 100 名）健康志愿者，以确定首次出现毒性的剂量。</p>
+<p><strong>II期试验</strong> 评估治疗目标疾病的有效性和副作用。该药物被用于更大规模人群（可达数百人）以治疗目标疾病。另一目的是测定理想的剂量－反应范围。</p>
+<p><strong>III期临床试验</strong>
+在规模更大（通常为数百至数千人）、更具异质性的目标疾病人群中评估药物的治疗效果，并将其与现有疗法、安慰剂或两者进行比较。目的是验证疗效并检测第 1 阶段和第
+2 阶段可能未观察到的不良反应。这一阶段提供了大部分安全性数据。</p>
+<p><strong>IV期临床试验</strong> （上市后监测，药物警戒）
+在美国是指药物获得美国食品药品监督管理局（FDA）批准上市后进行的阶段，该阶段可能包括正式的研究性试验以及对不良反应的持续报告。IV期试验可发现少见或缓慢发展的不良反应，这些反应在纳入严格符合入选标准受试者的小型短期研究中不太可能被识别。常常会研究特殊的亚人群（如孕妇、儿童、老年人）。一些在
+3 期临床试验后获得 FDA 批准的药物，由于在第 4 期临床试验中出现了新发现的严重不良反应，随后被撤出市场。</p>
+<h5 id="s01-h6">功效和有效性</h5>
+<ul>
+<li><strong>疗效</strong> 是指在理想条件下，某种干预措施产生特定益处（如降低血压）的能力。</li>
+</ul>
+<p>功效是在专家监督下在一群很有可能对药物有反应的患者中测定的，比如有对照的临床试验。</p>
+<ul>
+<li><strong>有效性</strong> 是指在真实世界条件下，某种干预措施产生特定有益结果的能力。</li>
+</ul>
+<p>在临床试验中有效的药物在实际使用中可能没有那么有效。例如，某药降血压的功效可能很高，但有效性可能较低，因为它引起了太多的 不良作用，导致患者停用。</p>
+<h6 id="s01-h7">以患者为中心的结果</h6>
+<p>以患者为中心（也称为患者重要性）的结局指标衡量患者的感受、功能或生存状况。在临床试验中，这些指标作为关键临床结局，是判定疗效和有效性的核心依据。它们涉及下列一项或多项：</p>
+<ul>
+<li>
+<p>延长寿命</p>
+</li>
+<li>
+<p>改进功能（例如，预防残疾）</p>
+</li>
+<li>
+<p>缓解症状</p>
+</li>
+</ul>
+<h6 id="s01-h8">替代终点与中间终点</h6>
+<p><strong>中间结局</strong> 是代表暴露（如某种药物）与疾病之间因果链中某一环节的因素。它们可能包括实验室检测结果、影像学结果或生理指标。</p>
+<p><strong>替代终点</strong> 是指用作目标临床结局替代指标的中间结局指标，这通常是由于以患者为中心的终点可能难以测量（1）。</p>
+<p>替代终点被认为可用于 <em>预测</em>
+以患者为中心的实际临床结局。例如，临床医生通常假设降低血压将预防由未控制的高血压并发症（例如，由于心肌梗塞或中风）引起的以患者为中心的死亡结果。然而需要指出的是，某些药物虽能降低血压，却未必能相应降低患者死亡率。因此，替代终点指标不如以患者为中心的终点指标作为疗效衡量标准理想，但通常更易于实施。</p>
+<p>替代结局理想情况下应被证明与以患者为中心的结局具有相关性。有许多研究似乎是出现了这样的对应关系，但实际上并不存在。例如，对绝经后妇女使用雌激素和孕激素进行治疗改善了其血脂谱，但未能实现预期的降低心肌梗死或心脏死亡风险的效果。另一个例子是，某些口服降糖药物可以降低血糖和糖化血红蛋白水平，但并不能降低心血管事件的风险。有些降压药降低了血压，但并未减少卒中的风险。</p>
+<h6 id="s01-h9">功效和效果参考文献</h6>
+<ol>
+<li>
+<p>1.Christensen R, Ciani O, Manyara AM, Taylor RS.Surrogate endpoints: a key concept in clinical epidemiology. <em>J Clin Epidemiol.</em> 2024;167:111242.doi:10.1016/j.jclinepi.2023.111242</p>
+</li>
+<li>
+<p>2.Califf RM.Biomarker definitions and their applications. <em>Exp Biol Med.</em>(Maywood).2018;243(3):213-221.doi:10.1177/1535370217750088</p>
+</li>
+</ol>
+<h5 id="s01-h10">安慰剂</h5>
+<p>术语“安慰剂”（拉丁语意为“我将取悦”）最初指一种无活性、无害的物质，通过暗示的力量给予患者以使其感觉好转。</p>
+<p>临床试验中将安慰剂用作活性治疗的对照。“安慰剂”通常指与试验药物对照使用的物质，但在医疗操作试验中也可指模拟干预措施（如假性电刺激、模拟外科手术）。</p>
+<p>安慰剂化合物虽设计为无活性物质，但仍可能产生效应，有时在临床实践中被用作治疗手段。</p>
+<h6 id="s01-h11">安慰剂效应</h6>
+<p>安慰剂虽然在生理学上不具有活性，但仍可能产生疗效或不良反应。这些效应似乎与对干预措施将会起作用的预期有关；对不良反应的预期有时被称为 <em>反安慰剂效应</em> 。
+安慰剂作用常常发生于主观性的反应（如疼痛、恶心）而非客观的反应（如腿部溃疡的愈合率，烧伤伤口的感染率）。</p>
+<p>对安慰剂的反应程度受多种因素影响，包括：</p>
+<ul>
+<li>
+<p>临床医生表达的信心（“这会让您感觉好得多”与“这可能会有帮助”）是安慰剂效应和医患沟通中一个至关重要的非特异性因素。</p>
+</li>
+<li>
+<p>患者信念的确定性（当患者确信自己正在接受活性药物时，其效果比他们知道自己可能接受安慰剂时要大）是影响安慰剂效应强度的核心心理因素。</p>
+</li>
+<li>
+<p>安慰剂的类型（例如，注射药物比口服药物有更大的安慰剂效应）</p>
+</li>
+</ul>
+<p>个体或试验参与人群的特征可能影响对安慰剂的反应倾向（1、2）。</p>
+<h6 id="s01-h12">安慰剂在临床试验中的应用</h6>
+<p>为准确评估药物疗效，许多临床试验采用随机分组设计，将受试者分配至药物治疗组或安慰剂对照组。该研究方法的有效性取决于两组之间的结果有临床和统计学上的显著差异。在某些研究中，治疗组与安慰剂组的结局指标均呈现改善趋势，导致难以充分证实积极治疗方案的疗效优势。</p>
+<h6 id="s01-h13">安慰剂在临床实践中的应用</h6>
+<p>如今，当临床医生判断患者的病情轻微且具有自限性（如非特异性不适或疲劳），而目前尚无有效的活性药物或不适合使用此类药物时，极少情况下可能会开具安慰剂处方。理由是安慰剂满足了患者的治疗要求，同时避免他们暴露于潜在的
+不良反应，并且通常会让他们感觉更好——这归因于安慰剂效应或自发性改善。</p>
+<h6 id="s01-h14">安慰剂和伦理考量</h6>
+<p>作为知情同意过程的一部分，临床试验的参与者被告知他们可能接受治疗或安慰剂。</p>
+<p>有时，道德方面的考虑是是否应该给予安慰剂。当存在有效的治疗方法（例如，使用阿片类镇痛药治疗重度疼痛）时，通常认为通过给予安慰剂而剥夺研究对象的治疗是不符合伦理的；在这种情况下，会使用一种已确立的治疗方法作为与研究干预措施进行比较的对照。</p>
+<p>在临床中给予安慰剂，患者不会被告知他们正在接受无活性的治疗。这种欺骗是有争议的。一些临床医生认为，这种行为在表面上（拉丁语“prima
+facie”，意为“乍看之下”）就是不道德的，而且一旦被发现，可能会损害医患关系。而其他医生认为不给患者一些可使其感觉好转的东西，更不伦理。纯粹为了安慰剂效应而给予活性治疗，可能进一步被视为不道德，因为这会使患者面临实际的不良反应风险（与反安慰剂效应引起的不良反应相对）。</p>
+<h6 id="s01-h15">安慰剂参考文献</h6>
+<ol>
+<li>
+<p>1.Hafliðadóttir SH, Juhl CB, Nielsen SM, et al.Placebo response and effect in randomized clinical trials: meta-research with focus on contextual effects. <em>Trials.</em> 2021;22(1):493.Published 2021 Jul 26.doi:10.1186/s13063-021-05454-8</p>
+</li>
+<li>
+<p>2.Kern A, Kramm C, Witt CM, Barth J.The influence of personality traits on the placebo/nocebo response: A systematic review. <em>J Psychosom Res</em>.2020;128:109866.doi:10.1016/j.jpsychores.2019.109866</p>
+</li>
+</ol>
+<h5 id="s01-h16">药物安全性</h5>
+<p>药物不良反应
+（也称为药物不良效应）是一个广义术语，指药物产生的非预期作用，这些作用具有不良性、不适性或危害性特征。严重不良事件包括危及生命或导致住院、残疾或先天性异常的事件。</p>
+<p>药物安全性是通过以患者为中心的结局指标来定义的。在临床试验中，常使用替代不良反应（例如，血清标志物浓度的改变），但这些替代指标最好能与以患者为中心的不良反应相关联。</p>
+<p>即使经过严谨设计的临床试验证实了疗效，若不良反应的发生时间长于疗效显现时间，或该不良反应发生率极低，则可能无法被识别。例如，质子泵抑制剂可在数日内缓解胃食管反流病症状，因此其疗效可通过相对短期的研究得以验证。但长期使用可能与维生素B12吸收不良相关，这在短期试验中无法检出。因此，加之临床试验可能排除了特定患者群体及高风险人群，药物不良反应在广泛临床使用数年后方可完全明确。</p>
+<h4 id="s01-h17">药物不良反应</h4>
+<h5 id="s01-h18">（药物不良反应，药物副作用）</h5>
+<p>药物不良反应（也称为药物不良效应）是一个广义术语，指药物产生的非预期作用，这些作用具有不良性、不适性或危害性特征。</p>
+<p>2011 至 2024 年间，美国通过食品药品监督管理局不良事件报告系统（FAERS） (1）累计报告了超过2900万例药物不良反应（ADRs）（见图
+）。美国约3%-6%的住院病例及欧洲2.5%-10.6%的住院病例由药物不良反应导致（2）。在低收入和中等收入国家，每年约发生1.34亿例药物不良反应，导致260万人死亡。</p>
+<p>所有药物都存在发生药物不良反应（ADRs）的潜在风险，因此，每次开具药物时都应权衡其益处与风险。药物不良反应的严重程度可以从轻微到严重不等。严重不良事件指那些可能致残、危及生命、导致住院或死亡，或先天性异常的事件。</p>
+<p>常用的术语“ <em>副作用</em> ”不够精确，通常用于指代药物在治疗剂量范围内产生的非预期效应。</p>
+<p>FDA不良事件报告系统（FAERS）公共数据面板</p>
+<p>图片</p>
+<p>该图像显示了 FDA 从 1999 年到 2024 年收到的不良事件 (AE) 报告。所示数据截至2024年9月30日。</p>
+<p>报告类型如下：</p>
+<ul>
+<li>
+<p>直接报告：由消费者和医疗保健专业人员通过MedWatch计划自愿提交给FDA</p>
+</li>
+<li>
+<p>加急报告：由制造商提交，包含≥1个目前未在产品标签中描述且导致患者严重后果的不良事件</p>
+</li>
+<li>
+<p>非加急报告：由制造商提交，不符合加急报告标准（包括被报告为预期的、非严重且非预期的、以及非严重且预期的不良事件）</p>
+</li>
+<li>
+<p>生物安全报告（BSR）：在2005年之前作为一种单独的报告类型提交给FDA，涉及疫苗和血液制品</p>
+</li>
+</ul>
+<p>Image from the U.S. Food and Drug Administration (FDA).</p>
+<h5 id="s01-h19">参考文献</h5>
+<ol>
+<li>
+<p>1.FDA Adverse Event Reporting System (FAERS).Public Dashboard, Database and Questions and Answers on FDA's Adverse Event Reporting System (FAERS).Accessed March 4, 2025.</p>
+</li>
+<li>
+<p>2.Chenchula S, Atal S, Uppugunduri CRS.A review of real-world evidence on preemptive pharmacogenomic testing for preventing adverse drug reactions: a reality for future health care. <em>Pharmacogenomics J.</em> 2024;24(2):9.Published 2024 Mar 15.doi:10.1038/s41397-024-00326-1</p>
+</li>
+</ol>
+<h5 id="s01-h20">药物不良反应的分类</h5>
+<p>药物不良反应的原因、临床表现和结局多种多样。一种分类系统将药物不良反应分为6种类型（1）：</p>
+<ul>
+<li>
+<p><strong>A型，固有型</strong> （亦称增强型）：与药物可预测的药理作用相关；呈剂量依赖性，通常可通过减少剂量或停药逆转；常见（如使用抗高血压药后出现低血压）</p>
+</li>
+<li>
+<p><strong>B型，特异质型</strong> （亦称怪异型）：不可预测且与剂量无关；少见（如超敏反应、史蒂文斯-约翰逊综合征、全身麻醉药导致的恶性高热）</p>
+</li>
+<li>
+<p><strong>C型，慢性型</strong> ：因长期用药发生；与累积剂量相关（如长期使用皮质类固醇导致肾上腺抑制、双膦酸盐导致颌骨坏死）</p>
+</li>
+<li>
+<p><strong>D型，迟发型</strong> ：在用药后一段时间出现或显现；通常与剂量相关；少见（如致畸作用、致癌作用）</p>
+</li>
+<li>
+<p><strong>E型，撤药型</strong> ：停药后立即发生（如阿片类药物戒断症状）</p>
+</li>
+<li>
+<p><strong>F型，治疗失败型</strong> ：意外治疗失败；可能由药物相互作用引起；与剂量相关；常见（如利福平合用导致口服避孕药疗效降低）</p>
+</li>
+</ul>
+<p>当药物的治疗指数窄时（如，口服抗凝药引起的出血），尤其要关注剂量相关性的ADRs。ADR可能源于肾功能或肝功能受损患者药物清除率降低，或源于药物相互作用。</p>
+<p>药物不良反应可被视为毒性的一种表现形式；然而，“毒性”一词通常用于描述过量摄入（意外或故意）药物所产生的影响，或用于描述在适当用药期间（例如，当药物代谢因某种疾病状态或另一种药物而暂时受到抑制时）发生的血药浓度升高或药物效应增强。</p>
+<p>由 药物超敏反应
+引发的ADRs与剂量无关，但需存在既往暴露史。当药物作为抗原或变应原时，就会发生过敏反应。患者致敏后，继而再暴露于药物就产生过敏反应各种类型中的一种。病史及适当的皮试有时有助于预测过敏性的ADRs。</p>
+<p>药物不良反应(ADR)通常可分为轻微、中度、严重或致死（见表格药物不良反应分类）。严重或致命的ADRs，在由生产商提供的医生处方信息中可能以黑框警告的方式特别提示。</p>
+<h6 id="s01-h21">分类参考文献</h6>
+<ol>
+<li>1.Schatz SN, Weber RJ.(2015) Adverse Drug Reactions.In: Lee MW and Murphy JE, Eds., PSAP 2015 Book 2 CNS/Pharmacy Practice, American College of Clinical Pharmacy, Lenexa, 5-26.</li>
+</ol>
+<h5 id="s01-h22">药物不良反应的危险因素</h5>
+<p>药物不良反应的发生率和严重程度因患者特征（如年龄、性别、种族、共病情况、遗传或地域因素）及药物特性（如药物类型、给药途径、剂量、生物利用度、疗程）而异。老年人群及多重用药患者的发生风险显著增高。处方医师的处方错误和患者对规定药物治疗方案的依从性差对药物不良反应发生率的影响尚不明确。</p>
+<p>常见风险因素或高危患者人群包括（1）：</p>
+<ul>
+<li>
+<p>老年人</p>
+</li>
+<li>
+<p>儿童</p>
+</li>
+<li>
+<p>肾功能或肝功能损害</p>
+</li>
+<li>
+<p>遗传变异（如引起阿巴卡韦超敏反应的基因变异）</p>
+</li>
+</ul>
+<p>在 老年人群中（参见
+老年患者药物相关问题)，ADRs的发生率和严重程度更高，但其主要原因可能是共病状态而非年龄因素。根据世界卫生组织的药物警戒数据库，致命的药物不良反应主要发生在75岁以上的患者中（2)。根据美国国家电子伤害监测系统的数据显示，治疗性使用抗凝药和糖尿病药物是导致老年人因药物不良反应就诊急诊室的最常见原因（3）。非治疗性使用镇静和催眠药物（如苯二氮卓类药物和止痛药）也会导致与药物有关的伤害。</p>
+<h5 id="s01-h23">危险因素参考</h5>
+<ol>
+<li>
+<p>1.Schatz SN, Weber RJ.(2015) Adverse Drug Reactions.In: Lee MW and Murphy JE, Eds., PSAP 2015 Book 2 CNS/Pharmacy Practice, American College of Clinical Pharmacy, Lenexa, 5-26.</p>
+</li>
+<li>
+<p>2.Montastruc J-L, Lafaurie M, de Canecaude C, et al.Fatal adverse drug reactions: A worldwide perspective in the World Health Organization pharmacovigilance database.<em>Br J Clin Pharmacol.</em> 87(11):4334-4340, 2021.doi: 10.1111/bcp.14851</p>
+</li>
+<li>
+<p>3.Budnitz DS, Shehab N, Lovegrove MC, et al.US emergency department visits attributed to medication harms, 2017-2019.<em>JAMA.</em> 326 (13):1-11, 2021.doi: 10.1001/jama.2021.13844</p>
+</li>
+</ol>
+<h5 id="s01-h24">药物不良反应的症状和体征</h5>
+<p>症状和体征可能在首次用药后即刻出现，也可能延迟显现或仅在长期用药后发生。这些症状和体征可能明显是由药物引起的，也可能过于细微，难以识别为与某种特定药物相关。</p>
+<p>过敏性药物不良反应通常不会在首次用药时发生。若出现超敏反应，再次用药后可能很快就发生药物不良反应。症状可包括瘙痒、皮疹、固定性药疹、伴呼吸困难的上呼吸道或下呼吸道水肿，和/或低血压。</p>
+<p>在老年患者中，不典型的药物不良反应可能导致功能状态衰退、精神状况改变、衰弱、食欲减退、意识模糊及抑郁。</p>
+<h5 id="s01-h25">药物不良反应的诊断</h5>
+<ul>
+<li>
+<p>病史和体格检查</p>
+</li>
+<li>
+<p>再激发的考虑</p>
+</li>
+</ul>
+<p>服药后不久出现的症状通常很容易与使用该药物有关。如果患者出现非特异性的症状，在开始对症处理之前总应作为ADRs考虑。</p>
+<p>诊断因长期使用药物而引起的症状需要相当程度的怀疑，而且通常很复杂。有时必须停药，但如果药物是治疗所必需且又没有可替代品时则成了难题。当药物与症状之间相关的证据非常重要时，应考虑再激发，除非是严重的过敏性反应。</p>
+<p>部分特定药物不良反应的诊断信息可参考药物超敏反应、药疹和过敏反应。</p>
+<p>美国的医疗保健专业人员应将大多数疑似药物不良反应上报至MedWatch（美国食品药品监督管理局的[FDA’s]药物不良反应监测计划），该系统是一个早期预警系统。MedWatch也监测ADRs的性质和发生频率的变化。鼓励在线报告ADR。有关报告药物不良反应的表格和信息可通过FDA不良事件报告系统（FAERS）获取。FAERS还可以作为一种检索工具，便于获取有关药物不良反应的数据。</p>
+<h5 id="s01-h26">药物不良反应的治疗</h5>
+<ul>
+<li>
+<p>如有必要，停止使用药物</p>
+</li>
+<li>
+<p>修改剂量</p>
+</li>
+</ul>
+<p>对于剂量相关的ADRs，调整给药剂量或消除/减少诱发因素可使其缓解。很少有必要提高药物的消除速率。有关特定药物和物质的毒性信息，请参阅表。</p>
+<p>对于药物超敏反应，大多数患者通常应停止用药且避免再次使用。对于过敏性的ADRs，通常需要改换使用不同的药物种类，有时遇到剂量相关性的ADRs也需要改换用药种类。在某些临床情况下，某种药物是最佳或唯一可用的治疗选择，可推荐预先使用抗组胺药或皮质类固醇（例如，在对某种特定药物或药物类别过敏的患者进行化疗前）或脱敏疗法（例如，对青霉素过敏的孕妇进行梅毒治疗）。</p>
+<p>有关某些特定药物不良反应的治疗信息，请参见药物超敏反应、药疹和过敏反应。</p>
+<h5 id="s01-h27">药物不良反应的预防</h5>
+<p>药物不良反应的防范需要熟悉药物及其可能的反应。ADRs的诸多诱因是可预防的（参见 ）。</p>
+<p>表格</p>
+<p>药品相关问题的可预防原因</p>
+<p>表格</p>
+<h3 id="s01-h28"></h3>
+<p>药品相关问题的可预防原因</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>药品相关问题的可预防原因分类</th>
+<th>定义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>药物相互作用</td>
+<td>药物使用可能导致药物-药物、药物-食物、药物-补充剂或药物-疾病的相互作用，从而引发不良反应或降低疗效。</td>
+</tr>
+<tr>
+<td>监测不足</td>
+<td>某种医学问题虽然使用了正确的药物治疗，但未对患者并发症或疗效进行充分监测，或两者兼有。</td>
+</tr>
+<tr>
+<td>药物选择不当</td>
+<td>某种需要药物治疗的医学问题，正在使用一种对该问题而言非最优或无效的药物进行治疗。</td>
+</tr>
+<tr>
+<td>治疗不当</td>
+<td>患者正在服用一种缺乏医学合理理由的药物，或该药物的治疗风险超过了其潜在获益。</td>
+</tr>
+<tr>
+<td>患者缺乏医从性</td>
+<td>针对医疗问题处方了正确的药物，但患者没有按照医嘱服用。</td>
+</tr>
+<tr>
+<td>用药过量</td>
+<td>某种医学问题正在使用过量（即剂量过大）的正确药物治疗。</td>
+</tr>
+<tr>
+<td>沟通不良</td>
+<td>当在医疗服务提供者和/或机构之间转换时，若交接不畅，可能导致药物剂量不当、重复用药、继续使用不当或不当停用。</td>
+</tr>
+<tr>
+<td>用药剂量不足</td>
+<td>某种医学问题正在使用剂量不足的正确药物治疗。</td>
+</tr>
+</tbody>
+</table></div>
+<p>药物不良反应报告系统（如FAERS）向临床医生、患者、监管机构和生产商提供信息，可能有助于避免后续的药物不良反应。</p>
+<p>当通过电子病历系统开具药物时，可识别并预防药物相互作用。此外，许多药物相互作用计算工具可在线获取。同样，药房通常在配药前使用数字系统检查药物相互作用。</p>
+<p>对于老年人，必须仔细选择药物和初始剂量（1 ）。对于儿童，许多药物是按照体重给药的，因此在开具新药前应测量体重。</p>
+<p>已经发现多种基因与不良药物反应有关。例如，已发现多种影响细胞色素P450肝代谢的肝酶，其中许多受单核苷酸多态性影响，从而对广泛常用处方药的代谢产生具有临床意义的效应。因此，药物基因组学检测可能有助于预测、减少和最小化药物不良反应（ADR）（2、3、4）。一项针对预防药物不良反应的预防性药物基因组检测试验表明，与标准治疗相比，进行基因检测的患者发生药物不良反应的风险降低了33%（5）。然而，在常规临床实践中只使用了有限数量的此类测试（例如，基因型指导的华法林治疗
+[6]）。</p>
+<h6 id="s01-h29">预防参考文献</h6>
+<ol>
+<li>
+<p>1.2023 American Geriatrics Society Beers Criteria® Update Expert Panel. American Geriatrics Society 2023 updated AGS Beers Criteria® for potentially inappropriate medication use in older adults.<em>J Am Geriatr Soc.</em> 2023; 71(7): 2052-2081.doi:10.1111/jgs.18372</p>
+</li>
+<li>
+<p>2.Zhou Z-W, Chen X-W, Sneed KB, et al.Clinical association between pharmacogenomics and adverse drug reactions.<em>Drugs.</em> 75:589-631, 2015.doi: 10.1007/s40265-015-0375-0</p>
+</li>
+<li>
+<p>3.Gerogianni K, Tsezou A, Dimas K.Drug-induced skin adverse reactions: The role of pharmacogenomics in their prevention.<em>Mol Diagn Ther.</em> 22(3): 297-314, 2018.doi: 10.1007/s40291-018-0330-3</p>
+</li>
+<li>
+<p>4.Micaglio E, Locati ET, Monasky MM, et al.Role of pharmacogenetics in adverse drug reactions: An update towards personalized medicine.<em>Front Pharmacol.</em> 12:651720, 2021 https://doi.org/10.3389/fphar.2021.651720</p>
+</li>
+<li>
+<p>5.Chenchula S, Atal S, Uppugunduri CRS.A review of real-world evidence on preemptive pharmacogenomic testing for preventing adverse drug reactions: a reality for future health care. <em>Pharmacogenomics J.</em> 2024;24(2):9.Published 2024 Mar 15.doi:10.1038/s41397-024-00326-1</p>
+</li>
+<li>
+<p>6.Bardolia C, Matos A, Michaud V, et al.Utilizing pharmacogenomics to educe adverse drug events._Am J Biomed Sci &amp; Res._11(3).doi: 10.34297/AJBSR.2020.11.00163</p>
+</li>
+</ol>
+<h4 id="s01-h30">用药错误</h4>
+<p>用药错误是指在药物由医疗专业人员、患者或照护者控制期间，任何可能引发或导致不当用药或患者伤害的可预防事件。</p>
+<p>用药错误可能导致也可能不导致药物不良反应。处方错误很常见，尤其是对于某些患者群体而言。老年人、育龄妇女和儿童尤其处于危险之中。</p>
+<p>药物错误导致发病和死亡。全球每年与用药错误相关的费用估计超过400亿美元（参见世界卫生组织：无伤害用药）。2000年，美国医学研究所发布了报告《人非圣贤，孰能无过：构建更安全的医疗体系》，显示用药错误导致的死亡人数超过工伤死亡人数（1）。</p>
+<p>用药错误可能涉及：</p>
+<ul>
+<li>
+<p>药物选择错误，或是处方中剂量、用药次数或疗程有误。</p>
+</li>
+<li>
+<p>药剂师误读处方，导致发错药物或剂量</p>
+</li>
+<li>
+<p>护理者错误地阅读药品包装标签，因而给错了药物或剂量</p>
+</li>
+<li>
+<p>不正确地指导患者</p>
+</li>
+<li>
+<p>临床医生、照护者或患者给药错误</p>
+</li>
+<li>
+<p>药剂师或患者储存不当，影响药物效力</p>
+</li>
+<li>
+<p>使用过期药物，药效改变</p>
+</li>
+<li>
+<p>临床医生之间处方信息传递不准确</p>
+</li>
+</ul>
+<h5 id="s01-h31">不清楚的处方</h5>
+<p>电子处方必须正确输入计算机医嘱系统，手写处方须尽可能清晰。有些药物的名称近似，如果书写得不清楚就会引起混淆。在美国，联合委员会提供了处方和医疗记录中使用的缩写指南。如，“qd”（每日1次）可能会被混淆成“qid”（每日4次）。"每日一次"的给药频率表述更为规范。电子化的或电脑印刷的处方可以避免字迹难辨以及不适当的缩写带来的问题。电子处方系统中采用复选框或下拉列表虽有助于引导处方者选择合适剂量，但也可能增加误选药物或剂量的风险。</p>
+<h5 id="s01-h32">药物使用不当</h5>
+<p>在住院或长期护理机构中，用药错误的发生风险尤为突出。药物可能给了错误的患者，或是在错误的时间或以错误的途径给药。某些药物在静脉应用时必须缓慢给药，有些药物不能同时给予。</p>
+<p>一旦认识到错误，应立即报告临床医生，并咨询药师。条形码和计算机化的药房系统可能有助于降低用药错误的发生率。</p>
+<h5 id="s01-h33">药物储存不当</h5>
+<p>药师应储存好药物以确保其效能。邮购药房应遵循规范以保证运输恰当。患者自行储存药物的条件往往欠佳（例如，浴室药柜虽是常见的药品存放场所，但由于高温高湿环境的影响，并非理想的储存地点）。如果储放不当，药物的效能就可能在标明的有效期限之前下降。</p>
+<p>说明书应明确表述药物是否需要存放于冰箱或是存放冷处，是否需要避热或避阳光，或者是否需要其他特殊储存方式。另一方面，不必要的警告会降低遵从性并且浪费患者的时间。例如，未开封的胰岛素应冷藏保存，但正在使用中的一瓶若未暴露于过热和阳光直射下，可在冰箱外安全存放较长时间。</p>
+<h5 id="s01-h34">超过药物有效日期</h5>
+<p>使用过期的药物经常发生。 过期的药物可能无效，有的（如：阿司匹林，四环素）过期使用会造成损害。</p>
+<h5 id="s01-h35">患者错误</h5>
+<p>用药错误通常源于患者对如何服药感到困惑。患者可能用错药或用错剂量。
+每种药物的剂量说明，包括处方该药物的原因，都应该向患者详细说明并尽可能以书面形式给出。应要求患者复述用药指导内容，并建议其向药剂师咨询有关药物服用的补充建议。包装应既方便又安全。如果孩童不太可能拿到药物并且患者打开可能有困难，就无必要提供有孩童防护的包装。</p>
+<h5 id="s01-h36">医疗保健专业人员之间的沟通不畅</h5>
+<p>错误的另一个常见原因是当患者的医疗从一家机构或临床医生转移到另一家机构或临床医生时（例如，从医院转到康复机构，从护理院转到医院，或在专科医生和初级保健医生之间），处方信息传输不准确。不同忙碌的临床医生之间的沟通通常需要积极的努力，当护理过渡时，改变药物治疗方案是很常见的。注重沟通可以有助于降低此类错误的风险。各种规范的药物核对程序，例如每次患者在不同机构间转移时准备一份完整的当前用药清单，可以降低风险。</p>
+<h5 id="s01-h37">参考文献</h5>
+<ol>
+<li>1.Institute of Medicine (US) Committee on Quality of Health Care in America, Kohn LT, Corrigan JM, Donaldson MS, eds. To Err is Human: Building a Safer Health System.Washington (DC): National Academies Press (US); 2000.</li>
+</ol>
+<h3 id="s01-h38">影响对药物反应的因素</h3>
+<h4 id="s01-h39">药物治疗的依从性</h4>
+<p>依从性（服从）是指患者听从药物治疗的程度。
+就药而言，依从性要求迅速地获取处方药物并且按照处方的剂量、用药间隔、疗程以及所有附加的特别的说明（如空腹用药）使用。患者应被告知，如果他们停止或改变用药方式，应告知他们的医生。</p>
+<p>离开医生办公室时拿着处方的患者大约只有一半是按指导用药的。最常见的不依从的理由是</p>
+<ul>
+<li>
+<p>用药频繁</p>
+</li>
+<li>
+<p>不认为有病</p>
+</li>
+<li>
+<p>对用药益处理解不足</p>
+</li>
+<li>
+<p>药物费用</p>
+</li>
+</ul>
+<p>不依从还有很多其他理由（见表不依从的原因）。</p>
+<p>表格</p>
+<p>不依从的原因</p>
+<p>表格</p>
+<h3 id="s01-h40"></h3>
+<p>不依从的原因</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>不依从的原因源自</th>
+<th>病因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>患者</td>
+<td>冷漠 对所用药物有顾虑（如：不良反应，成瘾）不承认有该病或是其严重性经济方面的考虑遗忘误解了处方时的指导不相信药物的功效</td>
+</tr>
+<tr>
+<td>身体上有困难（药片或胶囊的吞咽，瓶子的打开，或是配药）症状的减轻、波动和消失</td>
+<td></td>
+</tr>
+<tr>
+<td>药物治疗</td>
+<td>不良反应（真实或感知） 用药复杂（如：频频用药，用许多药物）不便或限制性预防措施（例如，禁酒或禁食奶酪）药物外观相似味道或气味不佳</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>儿童</strong>
+比成年人更难以坚持治疗方案。慢性疾病患者（如哮喘）的治疗依从性最差，尤其见于需长期复杂治疗方案者。家长可能无法准确理解处方用药说明，或部分遗漏医师告知的用药信息。</p>
+<p><strong>老年人</strong>
+遵守治疗方案的程度与其他成年人相当。然而，降低服药依从性的因素（例如，经济条件不足、使用多种药物或必须每天服用多次的药物）在老年人中更为常见（见
+老年人药物相关问题：患者缺乏服药依从性）。认知能力的损害可进一步降低依从性。</p>
+<p>不依从最明显的后果是疾病不能减轻或治愈。据估计，美国每年因不依从治疗导致的心血管疾病死亡人数达125,000例。当患者遵医嘱规范用药时，可避免高达23%的养老院入院病例、10%的住院病例、大量门诊就诊、多项诊断检查以及诸多不必要的治疗。某些情况下，不遵从确实可导致疾病的恶化。例如，漏用或提早停用抗生素或抗病毒药可导致微生物耐药。</p>
+<p>医疗保健专业人员可能会发现并帮助解决依从性问题。医疗保健提供者应询问患者错过药物的频率。如药师可注意到患者没有来续配处方或是续配太快。药剂师可以问病人：“你最后一次吃药是什么时候？”
+在与患者复核处方指导时，药师可发现患者的误解或恐惧，并帮助解决这些问题。药剂师或其他从业者可以推荐不太复杂或不太频繁的给药方案，或替代为安全、有效或更便宜的药物。患者与为患者提供护理的所有医疗从业者之间的良好沟通非常重要。</p>
+<h4 id="s01-h41">药物相互作用</h4>
+<p>药物相互作用指的是近期或是同时使用了另一个药物或另一些药物（药物-药物相互作用）、摄入了食物（药物-营养物相互作用），或摄入了膳食补充剂（膳食补充剂-
+药物相互作用）而改变了药物的作用。</p>
+<p>药物－药物相互作用有可能使其中的一个药物或两者增加或降低其作用。临床上显著的相互作用通常是可以预测的，而且通常是不希望的（见表
+）。可能导致不良作用或治疗失败。临床医生罕有利用可预测的药物相互作用来产生想要的治疗作用。例如让HIV感染的患者合用洛匹那韦和利托那韦来改变洛匹那韦的代谢，以增加洛匹那韦的血药浓度和有效性。</p>
+<p>表格</p>
+<p>某些可能有严重的药物－药物相互作用的药物*</p>
+<p>表格</p>
+<h3 id="s01-h42"></h3>
+<p>某些可能有严重的药物－药物相互作用的药物*</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>某些可能有严重的药物－药物相互作用的药物*机制</th>
+<th>示例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>安全范围狭窄†</td>
+<td>抗心律失常药（如奎尼丁） 抗肿瘤药（如甲氨蝶呤）地高辛锂茶碱华法林</td>
+</tr>
+<tr>
+<td>被某些肝酶广泛代谢</td>
+<td></td>
+</tr>
+<tr>
+<td>阿普唑仑阿米替林阿托伐他汀卡马西平氯氮平皮质类固醇环孢霉素地西泮HIV蛋白酶抑制剂丙米嗪洛伐他汀咪达唑仑奥氮平苯妥英西地那非辛伐他汀他克莫司他达拉非茶碱三唑仑伐地那非华法林</td>
+<td></td>
+</tr>
+<tr>
+<td>抑制了某些肝酶‡</td>
+<td></td>
+</tr>
+<tr>
+<td>阿瑞匹坦波普瑞韦西咪替丁环丙沙星克拉霉素可比司他考尼伐坦地尔硫䓬红霉素氟康唑氟西汀氟伏沙明伊曲康唑酮康唑帕罗西汀泊沙康唑利托那韦特拉匹韦泰利霉素维拉帕米伏立康唑</td>
+<td></td>
+</tr>
+<tr>
+<td>诱导了某些肝酶</td>
+<td>巴比妥类（如：苯巴比妥）波生坦卡马西平依非韦伦苯妥英利福布丁利福平圣约翰草</td>
+</tr>
+<tr>
+<td>*任何药物在与这些药物中的一种同时使用时，应全面评估可能的相互作用。†即使单独使用，这些药物也可有严重的不良作用。与其他增加这些药物作用的药物合用时会进一步增加不良作用的风险。关于潜在的药物相互作用的其他研究，请咨询可靠的资料来源，如Drugs.com的药物相互作用检查器。 ‡葡萄柚制品摄入之后也可能发生抑制</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>*任何药物在与这些药物中的一种同时使用时，应全面评估可能的相互作用。†即使单独使用，这些药物也可有严重的不良作用。与其他增加这些药物作用的药物合用时会进一步增加不良作用的风险。关于潜在的药物相互作用的其他研究，请咨询可靠的资料来源，如Drugs.com的药物相互作用检查器。 ‡葡萄柚制品摄入之后也可能发生抑制</p>
+<p>重复治疗指的是同时使用性质相似的两种药物，产生叠加效应。例如，服用苯二氮䓬类药物缓解焦虑，并在睡前服用另一种苯二氮䓬类药物治疗失眠，可能会产生累积效应，导致毒性反应。</p>
+<p>药物相互作用涉及</p>
+<ul>
+<li>
+<p>药效学</p>
+</li>
+<li>
+<p>药动学</p>
+</li>
+</ul>
+<p><strong>药效学的相互作用</strong>
+是一个药物通过相同（激动）或是阻断（拮抗）的作用，改变了组织对另一药物的敏感性或是反应。这些作用通常发生在受体水平，但也可能发生在细胞中。</p>
+<p><strong>药动学相互作用</strong>
+是一个药物改变了另一药物的吸收、分布、蛋白结合、代谢或排泄。从而改变了受体位点可获得的药物的数量和持续时间。药动学的相互作用改变的是药物作用的大小和持续时间，而不是类型。通常可通过了解具体药物特性、监测血药浓度或观察临床症状进行预测或识别。</p>
+<h5 id="s01-h43">使药物相互作用最小化</h5>
+<p>临床医生应该知道患者使用的所有药物，包括其他医生处方的药物以及所有的非处方药物、草药制剂和营养补充剂。应询问患者有关饮食和饮酒方面的问题。处方时应以最少的药物、最低的剂量、尽可能短的疗程为原则。所用药物的所有作用，无论是期望的还是不期望的，均应确定，因为这些作用通常包括了药物相互作用的范围。尽可能使用安全范围大的药物，以防出现任何不能预见的相互作用而引起毒性。</p>
+<p>应观察患者并监测不良作用，特别是在改变治疗后。有些相互作用（如：酶诱导影响的作用）可能需要≥1周的时间才会出现。应将药物相互作用考虑为任何非预期的问题的可能原因。当出现了非预期的临床作用时，处方者应测定所用药物的血清浓度，查询文献或是请教药物相互作用的专家，调整剂量直到获得满意的效果。如果调整剂量无效，就应换用与在使用的其他药物不发生相互作用的药物。</p>
+<h4 id="s01-h44">药物遗传学</h4>
+<p>药物遗传学涉及的是由于遗传的原因导致药物反应的变异。</p>
+<p>药物代谢酶的活性在健康人群中差异大，导致代谢极大的可变性。药物消除速率的差异可达40倍。这些差异大多数似乎可用遗传因素和年龄作解释。</p>
+<p>药物遗传学的变异（如：乙酰化、水解、氧化，或是药物代谢酶）会造成临床后果（见表）。迅速代谢某些药物的患者可能需要更大的剂量、更频繁地给药才能达到治疗浓度；而缓慢代谢某些药物的患者可能需要较低的剂量，较少的给药次数以避免中毒，尤其是在使用安全范围窄的药物时。例如，需要硫唑嘌呤或6-巯基嘌呤治疗的炎症性肠病患者现在会常规接受硫嘌呤甲基转移酶
+(TPMT) 基因型检测，以确定药物治疗最合适的起始剂量。
+大多数的遗传差别并不能在药物使用之前预测，但已经知道越来越多的药物（如，卡马西平、氯吡格雷、华法林）的有效性和毒性风险的改变与某些遗传变异有特殊关联。此外，许多环境和发育因素会相互影响，并与遗传因素相互作用，从而影响药物反应（见图）。</p>
+<p>表格</p>
+<p>药物遗传学变异的示例</p>
+<p>表格</p>
+<h3 id="s01-h45"></h3>
+<p>药物遗传学变异的示例</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>药物遗传学变异的示例</th>
+<th>效果示例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>快速乙酰化</td>
+<td>需增加乙酰化药物（如异烟肼）的剂量或给药频率以达到预期疗效。</td>
+</tr>
+<tr>
+<td>慢乙酰化（药物因肝脏 <em>N</em> -乙酰转移酶失活）</td>
+<td>对乙酰化药物的不良反应敏感性增加（例如异烟肼引起周围神经炎；肼屈嗪或普鲁卡因胺引起药物性狼疮）</td>
+</tr>
+<tr>
+<td>乙醛脱氢酶-2缺乏</td>
+<td>饮酒后血乙醛浓度明显升高，引起脸红、加快心率、出汗、肌无力，有时因儿茶酚胺调节，血管舒张引起欣快症</td>
+</tr>
+<tr>
+<td><em>CYP2C19</em> 基因多态性</td>
+<td>降低了氯吡格雷酶的活性，导致抗血小板作用下降，高风险患者的 血栓形成的风险增加</td>
+</tr>
+<tr>
+<td>G6PD缺乏</td>
+<td>使用氧化药物，诸如某些抗疟药（如氯喹、伯氨喹），增加发生 溶血性贫血的风险</td>
+</tr>
+<tr>
+<td><em>CYP2C9</em> 的基因多态性和维生素K环氧化物还原酶复合物亚基1（ <em>VKORC1</em> ）</td>
+<td>华法林的活性增加，出血事件的风险增加</td>
+</tr>
+<tr>
+<td>HLA-B*1502</td>
+<td>卡马西平的不良反应，包括严重的皮肤反应（如，Stevens-Johnson 综合征）的风险增加</td>
+</tr>
+<tr>
+<td>血浆拟胆碱酯酶缺乏</td>
+<td>琥珀酰胆碱失活减少使用常规剂量的琥珀酰胆碱时，呼吸肌麻痹时间延长，有时会出现持续性呼吸暂停，需要机械通气，直到药物通过替代途径被清除。</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="s01-h46"></h3>
+<p>能相互作用，在患者中引起药物反应变化的遗传、环境和发育因素</p>
+<hr />
+<h4 id="s01-h47">耐受性和抗药性</h4>
+<p><strong>耐受性</strong> 是指对重复使用的药物或物质的反应降低。<strong>抗药性</strong> 是指微生物或肿瘤细胞形成抵抗药物原有破坏作用的能力。</p>
+<p>导致耐受性的药物和物质的例子包括酒精和阿片类药物。耐受性的一个机制是加速代谢，例如通过诱导肝酶，如细胞色素P-450系统酶。一般而言，耐受性会导致需要增加药物剂量才能产生相同的效果。其他可能的机制有药物和受体之间的结合亲和力下降，受体数量的减少。药物耐受性的机制不一定都清楚。</p>
+<p>抗药性的例子如下：</p>
+<ul>
+<li>
+<p>当微生物的菌株不再能被以往有效的抗微生物药杀死或抑制时，它们就有了抗药性。这一机制始于由基因突变或基因获取引起的遗传变化。 因为以前有效的抗菌药优先清除了无抗药性的微生物，有抗药性的微生物就成为优势物种(参见抗菌药物/抗生素耐药概述)。</p>
+</li>
+<li>
+<p>如果出现的一个突变使之对抗癌药有了抗药性并且该抗癌药被反复使用，就优先清除了对该抗癌药无抗药性的肿瘤细胞，肿瘤就可以变得有抗药性。例如，由于 <em>T315I</em> 突变的出现，许多慢性粒细胞白血病的患者变得对酪氨酸激酶抑制剂伊马替尼有了抗药性。</p>
+</li>
+<li>
+<p>对皮质类固醇抗药可影响许多疾病如哮喘或炎性肠病的治疗。 这种类型的抗药机制尚未完全了解，但可能涉及许多不同的因素（如感染，氧化应激，过敏原暴露，炎症，缺乏维生素D3，基因突变或变异）。</p>
+</li>
+</ul>
+<h3 id="s01-h48">药效学</h3>
+<h4 id="s01-h49">药效学概述</h4>
+<p>药效学（有时被描述为药物对机体的作用），研究药物对机体的生物化学、生理和分子的作用，涉及 受体结合（包括受体的敏感性）、后受体作用以及
+化学的相互作用。药效学结合药代动力学（有时被描述为身体对药物的作用），一个描述药物吸收、生物利用度、分布、代谢和排泄的术语，有助于解释剂量和反应之间的关系。药理反应取决于药物与其靶点的结合。药物在受体位点的浓度影响药物的作用。</p>
+<p>药物的药效学可受生理变化的影响：</p>
+<ul>
+<li>
+<p>紊乱、状况或疾病</p>
+</li>
+<li>
+<p>年龄</p>
+</li>
+<li>
+<p>其他药物</p>
+</li>
+</ul>
+<p>影响药效反应的疾病包括基因突变、甲状腺毒症、营养不良、重症肌无力、帕金森病以及某些类型的胰岛素抵抗性糖尿病。这些疾患能改变受体的结合，改变结合蛋白的水平，或是降低受体的敏感性。</p>
+<p>衰老过程往往会通过改变受体结合或受体后反应敏感性来影响药效动力学反应。</p>
+<p>药效学药物-药物相互作用导致受体结合位点竞争或受体后反应改变。</p>
+<h4 id="s01-h50">化学相互作用</h4>
+<p>有些药物在没有改变细胞功能、没有与受体结合的情况下发挥作用。例如，大多数抗酸药通过简单的化学反应降低胃酸。抗酸药为碱，与酸发生化学反应生成了中性的盐。考来烯胺是胆酸的多价螯合剂，其基本的作用就是在胃肠道中与胆酸结合。</p>
+<p>（另见药效学概述。）</p>
+<h4 id="s01-h51">剂量-反应关系</h4>
+<p>不管药物的作用是如何发生的――通过受体结合还是化学的相互作用，药物在作用位点的浓度控制了其作用。然而，反应与浓度的关系可能是复杂的，且通常呈非线性。不管用药途径如何，药物剂量与细胞水平的药物浓度之间的关系更为复杂
+(参见药物代动力学)。</p>
+<p>剂量－反应数据一般可以图表示，以X轴作为剂量或剂量函数（如log10剂量），在Y轴上表示测得的作用（反应）。由于药物作用是剂量和时间的函数，这样作图描述的剂量－作用关系与时间无关。
+测得的作用常以在峰效应时或在稳态条件（如，在持续静脉输液中）下的最大值记录。药物作用可以用分子的、细胞的、组织的、器官的、器官系统的以及生物体的水平量化。</p>
+<p>假设的剂量-反应曲线有多种特征 (见图)：</p>
+<ul>
+<li>
+<p>效力（沿剂量轴的曲线位置）</p>
+</li>
+<li>
+<p>最大功效或天花板效应（最大可达到的反应）</p>
+</li>
+<li>
+<p>斜率（每单位剂量的反应变化）</p>
+</li>
+</ul>
+<h3 id="s01-h52"></h3>
+<p>假设的剂量-反应曲线</p>
+<hr />
+<p>生物学差异（同样的人群给予同样的药物剂量，受试者反应的强度有差异）也可发生。在同一条件下绘制研究药物的剂量-
+反应曲线，有助于比较药物的药理学特征(见图)。此信息有助于确定达到预期效果所需的剂量。</p>
+<h3 id="s01-h53"></h3>
+<p>药物 X、Y 和 Z 的剂量反应曲线比较</p>
+<p>药物X在等效剂量下具有更强的生物活性，因此比药物Y或Z更有效。药物X与Z，根据它们所能达到的最大的反应（天花板作用），说明功效相等。药物Y的效力强于药物Z，但其最大效能较低。|
+---|---</p>
+<p>剂量－反应涉及药动学和药效学的原理，决定了所需的剂量、频次和药物在人群中使用的治疗指数。治疗指数（最小中毒浓度与半数有效浓度的比值）有助于确定药物的疗效和安全性。提高治疗指数小的药物的剂量，就增加了中毒的概率。
+但是，这些特点在人群中不一致且受到患者相关因素的影响（如，妊娠, 年龄, 和器官功能 (如, 估算的GFR)。</p>
+<h4 id="s01-h54">药物-受体相互作用</h4>
+<p>受体是参与细胞间和细胞内化学信号传导的大分子；它们可能位于细胞表面膜或细胞质内。
+活化的受体直接或间接地对细胞的生化过程（如，离子电导、蛋白质磷酸化、DNA转录、酶的活性）进行调节。</p>
+<p>与受体结合的分子（如药物，激素，神经递质）称为配体。结合可以是特异性的、可逆的或不可逆的。配体可以激活受体或使受体失活;激活可能增加或减少特定的细胞功能。每一配体可与多种受体亚型相互作用。几乎没有任何药物对一种受体或亚型有绝对的特异性，但大多数药物有相对选择性。选择性是指药物对特定作用位点相对于其他位点的作用程度；选择性主要与药物与细胞受体的物理化学结合有关。（另见药效学概述。）</p>
+<p>表格</p>
+<p>某些生理学的和药物-受体蛋白的类型</p>
+<p>表格</p>
+<h3 id="s01-h55"></h3>
+<p>某些生理学的和药物-受体蛋白的类型</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>某些生理学的和药物-受体蛋白的类型类型</th>
+<th>结构</th>
+<th>细胞上的位置</th>
+<th>示例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>多亚基离子通道</td>
+<td></td>
+<td>细胞表面跨膜</td>
+<td>乙酰胆碱（烟碱样）GABA A谷氨酸甘氨酸</td>
+</tr>
+<tr>
+<td>G-蛋白-偶联受体</td>
+<td></td>
+<td>细胞表面跨膜</td>
+<td>乙酰胆碱（毒蕈碱样）Alpha-和beta-肾上腺能受体蛋白类花生酸</td>
+</tr>
+<tr>
+<td>蛋白激酶</td>
+<td></td>
+<td>细胞表面跨膜</td>
+<td>生长因子胰岛素肽类激素</td>
+</tr>
+<tr>
+<td>转录因子</td>
+<td></td>
+<td>细胞质</td>
+<td>甾体激素甲状腺素维生素D</td>
+</tr>
+<tr>
+<td>GABA = γ-氨基丁酸；GDP = 鸟苷二磷酸；GTP = 鸟苷三磷酸。</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>GABA = γ-氨基丁酸；GDP = 鸟苷二磷酸；GTP = 鸟苷三磷酸。</p>
+<p>药物影响特定受体的能力与其亲和力（药物在任一时刻占据受体的概率）和内在效能（内在活性——配体激活受体并引发细胞反应的程度）有关。药物的亲和力与活性取决于其化学结构。</p>
+<p>药理效应还取决于药物-
+受体复合物持续存在的时间（滞留时间）。药物－受体复合物的寿命受控制药物与靶向物结合和解离的速率的动态过程（构象变化）的影响。保留时间较长意味着药理作用延长。保留时间长的药物有非那雄胺和地瑞那韦等。当药物在体内的停留时间延长导致其毒性增加时，较长的停留时间可能成为潜在的劣势，但同时也有提高疗效和增加给药灵活性的潜在优势。对于有些受体，瞬间的药物占用产生所需的药理作用，然而持续地占用导致毒性。</p>
+<p>生理功能（如收缩、分泌）通常受多种受体介导机制的调节，在初始的药物-
+受体分子相互作用与最终的组织或器官反应之间，可能涉及多个步骤（如受体偶联、多种细胞内第二信使物质）。因此，可用一些不同的药物分子来产生相同的所要的反应。</p>
+<p>与受体结合的能力受到细胞内的调节机制和外界因素的影响。各组织的受体密度的基线和刺激－反应机制的效能各不相同。
+药物、衰老、基因突变和疾病能增加（上调）或降低（下调）受体的数量和结合亲和力。例如，可乐定会下调α2受体；因此，快速停用可乐定可能导致高血压危象。长期使用β受体阻滞剂治疗会上调β受体密度；因此，突然停药可能导致严重高血压或心动过速。受体上调与下调影响对药物的适应性（例如，脱敏、快速耐受性、耐受性、获得性耐药性、撤药后超敏反应）。</p>
+<p>在受体大分子中，配体与之精确结合的部位，称为识别位点。药物结合的位点与内源性的激动剂（激素或神经递质）的结合的位点，可以相同也可以不同。结合于受体相邻位点或不同位点的激动剂有时被称为变构激动剂。
+也存在非特异性的药物结合，即在非指定为受体（如，血浆蛋白）的分子位点上的结合。药物在此类非特异性位点上的结合，例如与血清蛋白结合，阻碍了药物与受体的结合，就使药物失去活性。未结合的药物可用于与受体结合，从而产生效应。</p>
+<h5 id="s01-h56">激动剂与拮抗剂</h5>
+<p>激动剂激活受体以产生期望的反应。传统激动剂增加激活受体的比例。反向激动剂稳定受体于其非活性构象，作用类似于竞争性拮抗剂。许多激素、神经递质（例如乙酰胆碱、组胺、去甲肾上腺素）和药物（例如吗啡、去氧肾上腺素、异丙肾上腺素、苯二氮䓬类、巴比妥类）可作为激动剂发挥作用。</p>
+<p>拮抗剂阻碍受体的活化。防止激活有一定的效果。拮抗剂如果阻断通常降低细胞功能的物质的作用，则会增强细胞功能。拮抗剂通过阻断通常增强细胞功能的物质的作用来降低细胞功能。</p>
+<p>受体拮抗剂可分成可逆的或不可逆性的。
+可逆的拮抗剂很快与其受体分离，不可逆的拮抗剂与受体形成了稳定、持久或是几乎持久的化学键（如，烷化反应）。假性不可逆拮抗剂则与其受体解离速度缓慢。</p>
+<p>在<strong>竞争性拮抗作用中，</strong> 拮抗剂与受体的结合会阻止激动剂与受体的结合。</p>
+<p>在<strong>非竞争性拮抗作用中，</strong> 激动剂和拮抗剂可同时结合，但拮抗剂的结合会减弱或阻止激动剂的作用。</p>
+<p>在<strong>可逆性竞争性拮抗作用中，</strong>
+激动剂与拮抗剂同受体形成短暂结合，并在激动剂、拮抗剂和受体之间达到稳态。这种拮抗作用可以通过增加激动剂的浓度来克服。例如，纳洛酮（一种在结构上与吗啡相似的阿片受体拮抗剂）在吗啡之前或之后不久给药时，会阻断吗啡的作用。但纳洛酮的竞争拮抗可因给予更多的吗啡而被克服。</p>
+<p>激动剂分子的结构类似物常兼具激动与拮抗特性；此类药物被称为部分（低效能）激动剂，或激动-
+拮抗剂。例如，喷他佐辛可激活阿片受体，但会阻断其他阿片类药物对其的激活作用。因此，喷他佐辛能产生阿片类效应，但若在喷他佐辛仍与受体结合时给予另一种阿片类药物，则会减弱后者的效果。一种在某一组织中作为部分激动剂的药物，在另一组织中可能充当完全激动剂。</p>
+<h3 id="s01-h57">药动学</h3>
+<h4 id="s01-h58">药动学概述</h4>
+<p>药动学，有时描述为身体对药物的作用，涉及的是药物进入、通过身体以及从身体出来的运动—―其吸收、生物利用度、分布、代谢和排泄的时间过程。</p>
+<p>药效学，描述的是药物对身体的作用，包括受体结合、后受体作用以及化学相互作用。</p>
+<p>药动学决定了药物作用的开始、持续时间和强度。与这些过程相关的数学公式概括了大多数药物的药代动力学模式 (见表)。</p>
+<p>表格</p>
+<p>定义基本药代动力学参数的公式</p>
+<p>表格</p>
+<h3 id="s01-h59"></h3>
+<p>定义基本药代动力学参数的公式</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>定义基本药代动力学参数的公式分类</th>
+<th>参数</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>吸收</td>
+<td>吸收率常数</td>
+<td>药物吸收速率 ÷ 待吸收药物量</td>
+</tr>
+<tr>
+<td>生物利用度</td>
+<td>药物吸收量÷药物剂量</td>
+<td></td>
+</tr>
+<tr>
+<td>分布</td>
+<td>表观分布容积</td>
+<td>体内药物含量÷血浆药物浓度</td>
+</tr>
+<tr>
+<td>游离分数</td>
+<td>血浆游离药物的浓度÷血浆总药物浓度</td>
+<td></td>
+</tr>
+<tr>
+<td>消除（代谢和排泄）</td>
+<td>消除率</td>
+<td>肾脏排泄+肾外消除（通常为代谢）</td>
+</tr>
+<tr>
+<td>清除</td>
+<td>药物消除速率÷血浆药物浓度，或消除速率常数× 表观分布容积</td>
+<td></td>
+</tr>
+<tr>
+<td>肾清除</td>
+<td>药物的肾排泄率÷血浆药物浓度</td>
+<td></td>
+</tr>
+<tr>
+<td>代谢性清除</td>
+<td>药物代谢率÷血浆药物浓度</td>
+<td></td>
+</tr>
+<tr>
+<td>原形排泄分数</td>
+<td>药物的肾排泄率÷药物消除率</td>
+<td></td>
+</tr>
+<tr>
+<td>消除率常数</td>
+<td>药物消除速率 ÷ 体内药物量</td>
+<td></td>
+</tr>
+<tr>
+<td>清除÷分布容积</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>生物半衰期</td>
+<td>0.693 ÷ 消除速率常数（仅适用于一级消除——参见速率）</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>药物的药动学与药物的化学性质相关，也与一些与患者相关的因素有关。
+有些患者相关的因素（如：肾功能、基因、性别、年龄）能用来预测人群中的药动学参数。例如：有些药物的半衰期，尤其是那些在体内既代谢又排泄的药物，在老年人中就可能明显延长（见图）。事实上伴随年龄的生理变化影响药动学的许多方面(见
+老年人的药代动力学 和 儿童药物代谢动力学) (1, 2)。</p>
+<p>其他因素涉及个体的生理机能。
+有些个体因素（如：肾衰、肥胖、肝衰竭、脱水）能合理地作预测，但其他特异性的因素，就没有可预测的作用。由于个体差异，药物的使用必须根据每一患者的需要—传统是依靠经验调整剂量直至达到治疗目标。这种方式经常有欠缺，因为会延误最佳反应的出现或是导致不良作用。</p>
+<p>药动学原理的知识有助于处方者更准确、更迅速地调整剂量。将药动学原理应用于个体化药物治疗称为药物治疗监测。</p>
+<h3 id="s01-h60"></h3>
+<p>年轻人（A）与老年人（B）地西泮药动学结果的比较</p>
+<p>地西泮在肝脏中通过P-450酶代谢为去甲地西泮。地西泮去甲基代谢物是一种具有镇静活性的物质，通过肾脏排出体外。0 = 给药时间。(Adapted from
+Greenblatt DJ, Allen MD, Harmatz JS, Shader RI: Diazepam disposition
+determinants. <em>Clin Pharmacol Ther</em> 27:301–312, 1980. doi:
+10.1038/clpt.1980.40)</p>
+<hr />
+<h5 id="s01-h61">参考文献</h5>
+<ol>
+<li>
+<p>1.Le J, Bradley JS.Optimizing Antibiotic Drug Therapy in Pediatrics: Current State and Future Needs. <em>J Clin Pharmacol</em> 2018;58 Suppl 10:S108-S122.doi:10.1002/jcph.1128</p>
+</li>
+<li>
+<p>2.Mangoni AA, Jackson SH.Age-related changes in pharmacokinetics and pharmacodynamics: basic principles and practical applications. <em>Br J Clin Pharmacol</em> 2004;57(1):6-14.doi:10.1046/j.1365-2125.2003.02007.x</p>
+</li>
+</ol>
+<h4 id="s01-h62">药物吸收</h4>
+<p>药物的吸收取决于药物的物理化学性质、组方以及用药的途径。
+按组方由药物加上其他成分组成的药剂（如：片剂、胶囊剂、溶液剂）是通过各种途径（如：吞服、口腔含服、舌下、直肠、肠胃外、局部的、吸入）使用的。不论是何种用药途径，药物必须成为溶液才能被吸收。
+因此，固态的形式（如：片剂）必须能被崩解和分散。</p>
+<p>除了静脉注射应用之外，药物在到达循环系统之前必须穿过若干半渗透性的细胞膜。细胞膜是生物屏障，它选择性地抑制药物分子通过。细胞膜主要是由双分子的脂质基质组成，后者决定了膜的通透性特点。药物可以通过下述方法穿过细胞膜</p>
+<ul>
+<li>
+<p>被动扩散</p>
+</li>
+<li>
+<p>易化被动扩散</p>
+</li>
+<li>
+<p>主动转运</p>
+</li>
+<li>
+<p>胞饮作用</p>
+</li>
+</ul>
+<p>有时，各种嵌入在基质中的球状蛋白有受体样的功能，帮助转运分子通过膜。</p>
+<p>(参见药动学概述 。）</p>
+<h5 id="s01-h63">被动扩散</h5>
+<p>药物跨过细胞膜从浓度高的一侧（如胃肠液体）扩散到浓度低的一侧（如血液）。扩散速率与浓度梯度成正比，但也取决于分子的脂溶性、大小、电离程度和吸收表面的面积。由于细胞膜是脂质，脂溶性的药物扩散最为迅速。分子小的要比分子大的穿过膜更快。</p>
+<p>大多数药物均为弱有机酸或碱，以非离子和离子的形式存在于水相环境。非离子型通常为脂溶性的（亲脂），能很快通过细胞膜扩散。离子型的脂溶性低（但水溶性高――即亲水），电阻大，不易穿过细胞膜。</p>
+<p>而非离子型的存在（亦即药物穿过膜的能力）的比例是由环境的pH和药物的p <em>K</em> a（酸解离常数）决定的。p <em>K</em>
+a是离子型与非离子型的浓度相等时的pH。当pH比p <em>K</em> a低时，对于弱酸是非离子型的占优势，对于弱碱，则是离子型的占优势。
+因此，在血浆中（pH7.4）弱酸（如：p <em>K</em>
+a为4.4）的非离子型与离子型的比值为1﹕1000；在胃液中（pH1.4）这一比值就反了过来（1000﹕1）。于是，当口服弱酸时，大多数在胃中的药物呈非离子型的，有利于扩散通过胃粘膜。对于p
+<em>K</em> a为4.4的弱碱，结果相反，大多数在胃中的药物呈离子型的。</p>
+<p>理论上，弱酸性的药物（如阿司匹林）比弱碱性药物（如奎尼丁）更易从酸性介质（如胃）中被吸收。但是，不论药物是酸性还是碱性，大部分吸收都是在小肠中进行，因为小肠的表面积更大，膜更易透过
+(见口服)。</p>
+<h5 id="s01-h64">易化被动扩散</h5>
+<p>某些低脂溶性的分子（如葡萄糖）穿过膜比预期的快。其理论是易化被动扩散：膜上的载物分子与细胞膜外的底物分子可逆性地结合，载体－底物复合物迅速地扩散通过膜，将底物释放于另一侧。只有那些具有比较特殊的分子构型的底物才能进行这样的膜的转运，载体的可获得性也限制了这一过程。这一过程不需要消耗能量，也不可能发生逆浓度梯度的转运。</p>
+<h5 id="s01-h65">主动转运</h5>
+<p>主动转运是选择性的，需要消耗能量，可以逆浓度梯度地转运。
+主动转运似乎局限于与内源性物质（如：离子、维生素、糖、氨基酸）在结构上相似的药物。这些药物通常在小肠的特殊的位点被吸收。</p>
+<h5 id="s01-h66">胞饮作用</h5>
+<p>胞饮时，液体或是颗粒被细胞吞入。细胞膜内陷，围住液体或颗粒，再融合生成小囊，然后分开，移向细胞内侧。这一作用需要消耗能量。胞饮作用可能在药物转运中作用不大，但在蛋白质药物转运中作用较大。</p>
+<h5 id="s01-h67">口服</h5>
+<p>口服药物为了被吸收，必须经受住低pH值和多种胃肠道分泌液（包括潜在的降解酶）的作用。肽类药物（如胰岛素）特别容易降解，因而不能口服应用。口服药物的吸收涉及在胃肠道中上皮细胞膜的穿越。影响吸收的有</p>
+<ul>
+<li>
+<p>胃肠道各段腔内的pH</p>
+</li>
+<li>
+<p>单位管腔体积的表面积</p>
+</li>
+<li>
+<p>血液灌注</p>
+</li>
+<li>
+<p>胆汁与黏液的存在</p>
+</li>
+<li>
+<p>上皮细胞膜的性质</p>
+</li>
+</ul>
+<p>口腔黏膜是一层有利于吸收的富集血管的薄薄的上皮，但对于物质吸收来说，接触时间通常太短。处在牙龈和颊部间（口腔含服），或是在舌下（舌下含服）的药物，停留的时间较长，增加吸收。</p>
+<p>胃通常是口服药物与胃肠液发生强烈接触的第一个器官（综述见[1]）。尽管胃有相对较大的上皮细胞的面积，但黏膜层厚、通过时间短，均限制了药物吸收。胃的这些特性会影响药物配方和行为。由于大部分的吸收都发生在小肠，胃排空通常成为限制吸收速率的一步。食物，尤其是脂肪食物减慢胃排空（和药物的吸收速率），说明了为何有些药物在空腹时应用可加快吸收。
+影响胃排空的药物（如：副交感神经阻滞药）会影响其他药物的吸收速率。食物可提高难溶性药物（如灰黄霉素）的吸收程度，降低在胃中被降解的药物（如青霉素G）的吸收程度，或对其影响甚微或无影响。</p>
+<p>在胃肠道中，小肠具有药物吸收最大的表面积，其膜也比胃中的更易穿透
+。由于这些原因，大多数药物主要在小肠吸收，尽管酸作为非离子药物易于穿过细胞膜，但在肠道吸收的速度比在胃中吸收的更快（综述见[1]）。十二指肠管腔内的pH为4至5，往下逐渐碱化，在回肠下部接近8。胃肠道的微生物可减少吸收。
+血流下降（如休克时）可降低肠黏膜两侧的浓度梯度，因而通过被动扩散方式的吸收减少。</p>
+<p>药物在肠内的通过时间会影响药物的吸收，尤其是通过主动转运吸收的（如：维生素B属）、溶解慢的（如：灰黄霉素）或是极性的（脂溶性低的，如：许多抗生素）药物。</p>
+<p>为最大限度地提高依从性，临床医生应为8岁的儿童开具口服混悬液和咀嚼片。在青少年和成年人中，大多数药物以片剂或胶囊剂口服应用，主要是方便、经济、稳定性好，易为患者接受。由于固体形式的药物在被吸收之前必须溶解，溶解的速率决定了要吸收的药物能被得到的程度。溶解如果比吸收慢，就变成限制速度的步骤。改变组方（即：药物的盐、晶体或水化物等形式）可改变溶解速率从而从总体上控制吸收。</p>
+<h6 id="s01-h68">参考文献</h6>
+<ol>
+<li>1.Vertzoni M, Augustijns P, Grimm M, et al: Impact of regional differences along the gastrointestinal tract of healthy adults on oral drug absorption: An UNGAP review.<em>Eur J Pharm Sci</em> 134:153-175, 2019.doi:10.1016/j.ejps.2019.04.013</li>
+</ol>
+<h5 id="s01-h69">胃肠道外应用</h5>
+<p>静脉注射的药物直接进入体循环。但是肌内注射或皮下注射的药物，必须通过一至多层生物膜才能到达体循环。如果将分子量&gt;20,000
+g/mol的蛋白质药物进行肌肉注射或皮下注射，其通过毛细血管膜的移动速度极慢，大部分吸收需通过淋巴系统完成。在这样的情况下，药物进入体循环慢，且由于在淋巴系统中被蛋白酶首过代谢（药物代谢发生在到达体循环之前），进入体循环也是不完全的。</p>
+<p>灌注（血流/克组织）对小分子的药物在肌内或皮下注射后的毛细血管吸收有很大影响
+。因此，注射部位能影响吸收率。对于难溶性碱和酸的盐类（例如，苯妥英的注射剂型）以及外周灌注不良的患者（例如，在低血压或休克期间），肌肉注射或皮下注射后的吸收可能会延迟或不稳定。</p>
+<h5 id="s01-h70">控释制剂</h5>
+<p>口服药物的控释剂型旨在减少半衰期短、药效持续时间短的药物的给药频率。此类剂型还能有效控制血药浓度的波动，在提供更为平稳治疗效果的同时，最大限度地减少不良反应的发生。用蜡或其他非水溶性材料对药物颗粒包衣；将药物包埋入基质中，在穿过胃肠道时再慢慢释放；或是用与离子交换树脂络合的办法，都可减慢吸收速率。这些剂型的吸收大部分都发生在大肠。弄碎或是用其他的方法破坏控释的片剂或胶囊常常会有危险。</p>
+<p>透皮控释制剂设计来延长药物的释放时间，有时可达几天。透皮给药的药物必须有适宜的穿过皮肤的特性且要有高效能，因为穿过率和使用的面积都是有限的。</p>
+<p>许多非静脉胃肠外的制剂的设计是为了维持血浆药物的浓度。抗微生物药物可以通过肌内注射其相对难溶的盐的剂型（如苄星青霉素G）的方法来延长吸收时间。至于其他药物，可设计混悬液或是非水性载体的溶液（如：胰岛素的晶体混悬液）来延长吸收。</p>
+<h4 id="s01-h71">生物利用度</h4>
+<p>生物利用度涉及的是药品的活性部分（药物或代谢物）进入体循环，继而到达作用位点的程度和比率。</p>
+<p>药物的生物利用度很大程度上取决于其剂型的性质，后者部分取决于其设计与制造。药物配制方法不同，生物利用度就会有不同，会造成不同的临床效果。因此，了解药物的制剂是否等效很重要。</p>
+<p><strong>化学等值</strong> 指的是药物的产品的活性化合物及其数量均相同，且都符合目前的法定标准。但其中的非活性成分可能不同。<strong>生物等效性</strong>
+指的是药物的产品以同样的剂量给相同的病人时，药物在血浆和组织中应有相同的浓度。<strong>治疗等效性</strong>
+是指当相同患者采用相同给药方案时，不同药品具有相同的治疗效果和不良反应。</p>
+<p>具有生物等效性的药物制剂，预期也具有治疗等效性。
+治疗不等效（如：不良作用多，疗效低）往往是在长期的治疗中对某产品的反应平稳的患者被换用了非等效的替代品时发现的。</p>
+<p>有时尽管生物利用度不同，治疗却可能等效。如，青霉素的治疗指数（最低中毒浓度与中间有效浓度之比）很宽，以致于因青霉素产品生物利用度不同造成的血浆浓度的一般性的差异并不会影响到其功效和安全性。相比之下，治疗指数较窄的药物，生物利用度的不同可确实引起治疗的非等效性。</p>
+<p>(参见药动学概述。）</p>
+<h5 id="s01-h72">生物利用度低的原因</h5>
+<p>口服的药物必须通过肠壁，然后进入门脉循环到达肝脏。两者均为常见的首过代谢（药物到达体循环之前的代谢）的部位。因此，许多药物在达到足够的血浆浓度之前已被代谢。生物利用度低最常见于水溶性差、吸收慢的口服药物。</p>
+<p>在胃肠道中吸收的时间不足是生物利用度低的常见原因。
+如果药物不能很快溶解或不能穿过上皮细胞膜（如，如果药物高度离子化且极性大），处在吸收位点的时间就可能不够。这种情况下，不仅生物利用度低，且有变化大的倾向。</p>
+<p>年龄、性别、身体活动度、遗传基因、压力、疾病（如：胃酸缺乏、吸收障碍综合征），或是胃肠道手术（如减肥手术）史也能影响药物的生物利用度。</p>
+<p>减少吸收的化学反应能降低生物利用度。它们包括：复合物的形成（如四环素与多价金属离子之间）、胃酸或消化酶的水解（如青霉素与氯霉素棕榈酸酯的水解）、在肠壁中的结合作用（如异丙肾上腺素的磺基结合）、被其他药物的吸附（如：地高辛与考来烯胺结合）以及被肠道内微生物的代谢。</p>
+<h5 id="s01-h73">生物利用度的评估</h5>
+<p>生物利用度通常通过测定血浆浓度-
+时间曲线下的面积（AUC—见图）来评估。AUC是药物生物利用度最可靠的指标。AUC与到达体循环的全部原形药物的数量直接成比例。药物的产品如果其血浆浓度曲线基本重合，可考虑在吸收程度和速率方面是生物等效的。</p>
+<h3 id="s01-h74"></h3>
+<p>单次口服假设药物后的代表性血浆浓度-时间关系</p>
+<hr />
+<p>血浆药物浓度随吸收的程度而增加，当药物的消除率与吸收率相等时就达顶峰。根据血浆峰浓度来评估生物利用度会误导，因为药物消除在药物一进入血流就开始了。达峰时间（达到最高血浆药物浓度的时间）是吸收率应用最广泛的一般性指标，吸收越慢，达峰时间越晚。</p>
+<p>对于基本以原形从尿中排泄的药物，可在服用单剂量后，通过测定药物排泄的总量估计生物利用度。理想地，应收集7至10个消除半衰期期间的尿，以完全回收吸收药物的累积排泄量。经过多次给药后，可在稳态条件下通过测定24小时内尿液中未代谢原形药物的回收量，来估算该药物的生物利用度。</p>
+<h4 id="s01-h75">药物在组织的分布</h4>
+<p>药物进入体循环后，就分布到身体组织。 由于血液灌注、组织结合（如脂类成分）、区域的pH以及细胞膜的通透性的差异，分布一般是不均衡的。</p>
+<p>药物进入组织的速率取决于该组织的血流量、组织质量以及药物在血液与组织间的分布特性。除了通过细胞膜的扩散为速率限制的过程之外，血管丰富的区域能更快地达到血液与组织间分布的平衡。达到平衡后，组织和细胞外液中的药物浓度可由血药浓度反映出来。代谢及排泄是和分布同时进行的，因而过程是动态的、复杂的。</p>
+<p>药物进入组织后，药物在组织间液中的分布主要取决于血液灌注。 在灌注差的组织（如肌肉、脂肪）中分布非常慢，如果该组织对该药物亲和力高则更是如此。</p>
+<p>(参见药动学概述。）</p>
+<h5 id="s01-h76">分布容积</h5>
+<p>表观分布容积是指理论上将所给药物总量完全稀释后，使其浓度与实测血药浓度相等时所需的体液总容积。例如，给予1000mg的药物后，其血浆浓度为10mg/L，表观上1000mg分布在100L中（剂量/容积=浓度；1000mg/<em>x</em>
+L=10mg/L；所以， <em>x</em> =1000mg/10mg/L=100L）。</p>
+<p>分布容积与机体的实际容积或体液间室不相干，而涉及的是体内的药物的分布。对于组织结合率极高的药物，其在血液循环中残留的量极少，因此血药浓度偏低，而表观分布容积则相应偏高。在循环系统中停留的药物往往具有较低的分布容积。</p>
+<p>分布容积提供了从所给剂量对血浆浓度作预计的参考，但对于分布的类型提供不了什么信息。每一药物在体内的分布都是独特的。有些药物很容易进入脂肪，而有的则停留在细胞外液，有的与特定的组织大量结合。</p>
+<p>许多酸性药物（例如，华法林、阿司匹林）具有高度蛋白结合性，因此表观分布容积较小。许多碱性药物（如苯丙胺、哌替啶）被组织大量摄取，因此表观分布容积大于整个身体的容积。</p>
+<h5 id="s01-h77">结合</h5>
+<p>药物分布进入组织的程度取决于与血浆蛋白和组织的结合程度。
+药物在血流中转运时，部分以游离型（非结合型）存在血液中，部分则与血液成分（如血浆蛋白、血细胞）可逆地结合。在众多能与药物发生相互作用的血浆蛋白中，白蛋白、α1-酸性糖蛋白和脂蛋白最为重要。酸性药物通常与白蛋白结合更多，碱性药物则通常与α1-酸性糖蛋白、脂蛋白或两者均更多结合。</p>
+<p>只有非结合型的药物才能向血管外或向药物产生药理作用的组织位点被动扩散。因此，体循环中非结合型的药物浓度基本决定了在活性位点的药物浓度以及产生的效应。</p>
+<p>药物浓度高时，因已有的结合位点的数目所限，结合型的药物数量有上限。结合位点的饱和是药物之间互相置换作用的基础。</p>
+<p>除蛋白外，药物还可和许多物质结合。结合通常发生于药物在水相环境中与大分子发生接触时，但也可发生于药物被分割进体脂时。由于脂肪组织的血液灌注量较低，药物在其中达到分布平衡所需的时间较长，对于高脂溶性的药物而言尤其如此。</p>
+<p>药物在组织或机体腔室的积聚能延长药物的作用，因为当血浆药物浓度下降时，组织就会把贮存药物释放出来。例如，硫喷妥钠具有高度脂溶性，单次静脉注射后迅速进入脑，有显著、迅速的麻醉作用。几分钟后，当药物向灌注更慢的脂肪组织再分布时，作用就终止。硫喷妥钠随后从脂肪储存中缓慢释放，维持亚麻醉血浆水平。如果重复使用硫喷妥钠，导致大量药物储存在脂肪中，这些浓度可能会变得显著。因此，药物在脂肪组织中的储存起初会缩短其药效持续时间，但随后又会起到延长药效的作用。</p>
+<p>有些药物与蛋白质、磷脂或核酸结合，因而在细胞内积聚。例如，氯喹在白细胞内和肝细胞内的浓度要比其在血浆中的浓度高出数千倍。细胞中的药物与血浆中的药物处于平衡状态，当药物从机体消除时，细胞中的药物进入血浆。</p>
+<h5 id="s01-h78">血－脑屏障</h5>
+<p>药物经脑毛细血管和脑脊液进入中枢神经系统。虽然脑部血流量约占心输出量的1/6，但由于脑组织的渗透性特点，药物的渗透有限制。有些脂溶性药物（如硫喷妥钠）能很快进入脑组织，但极性化合物并非如此。其原因是血脑屏障的存在，该屏障由脑毛细血管内皮细胞及星形胶质细胞鞘共同构成。与大多数毛细血管相比，脑部毛细血管的内皮细胞相互连接更为紧密，滞缓了水溶性药物的扩散。而星形细胞鞘是由一层与毛细血管内皮基膜紧密邻接的神经胶质结缔组织细胞（星形细胞）组成。随着年龄增长，血脑屏障的作用减退，更多的化合物可进入脑内。</p>
+<p>药物可由脉络丛直接进入脑室脑脊液，再由脑脊液被动扩散进入脑组织。同样是在脉络丛，有机酸类（如青霉素）从脑脊液（CSF）被主动转运到血液。</p>
+<p>药物透过血脑屏障进入脑脊液的速率，与其他组织细胞的情况类似，主要取决于药物与血浆蛋白的结合程度、解离状态以及脂水分配系数。与蛋白结合率高的药物的入脑通透速率慢，而离子型的弱酸或弱碱几乎为零。由于中枢神经系统的灌注极佳，药物分布速率基本由通透性决定。</p>
+<h4 id="s01-h79">药物代谢</h4>
+<p>肝脏是药物代谢的主要部位
+（综述见[1]）。虽然代谢一般使药物失去了活性，但有些药物代谢物仍有药理学活性――甚至有时比母体化合物的活性更强。具有活性代谢物的无活性或活性弱的物质，尤其是被设计来更有效地递送活性部分的物质称为前体药物。</p>
+<p>药物可通过氧化、还原、水解、水合、结合、缩合或异构化等途径进行代谢；无论通过何种过程，其最终目的都是使药物更易于排出体外。许多组织中都有代谢酶，而肝脏更为集中。</p>
+<p>药物代谢的速率因患者而异。有些患者代谢药物的速度很快，以至于血液和组织的药物浓度不能达到治疗效应，而有的代谢很慢，使用一般的剂量也可能中毒。个体的药物代谢率受遗传因素、并存疾患（特别是慢性肝病和晚期心脏衰竭）以及药物相互作用（尤其是那些涉及诱导或抑制代谢的）的影响。</p>
+<p>许多药物的代谢有2相。</p>
+<ul>
+<li>
+<p>I相反应通常涉及形成新的或经修饰的官能团，或发生裂解反应（如氧化、还原、水解等），这类反应属于非合成性反应。</p>
+</li>
+<li>
+<p>II相反应涉及与内源性物质（如葡萄糖醛酸、硫酸、甘氨酸）的结合；这些反应是合成性的。</p>
+</li>
+</ul>
+<p>合成的代谢物极性更大，比非合成反应形成的代谢物通过肾脏（以尿）和肝脏（以胆汁）排泄的速度更快。有些药物只经历Ⅰ相或只经历Ⅱ相的反应，因此，所谓Ⅰ、Ⅱ，仅反映功能，并非强调前后的顺序。</p>
+<p>肝脏药物转运蛋白存在于整个实质肝细胞中，并影响药物的肝脏分布、代谢和消除（综述，参见 [1、 2]）。转运蛋白的两种主要类型是</p>
+<ul>
+<li>
+<p>流入，将分子转移到肝脏</p>
+</li>
+<li>
+<p>外排，介导药物排泄到血液或胆汁中</p>
+</li>
+</ul>
+<p>基因多态性可以不同程度地影响肝脏药物转运蛋白的表达和功能，从而潜在地改变患者对药物不良反应的易感性和 药物性肝损伤。
+例如，当他汀类药物用于治疗高胆固醇血症时，某些转运蛋白基因型的携带者表现出他汀类药物的血液水平升高，并且更容易发生他汀类药物引起的肌病（1、2）。</p>
+<p>(参见药动学概述。）</p>
+<h5 id="s01-h80">速率</h5>
+<p>几乎所有药物的任一途径的代谢速率都有其上限（能力限度）。然而，在大多数药物的治疗浓度下，通常只有一小部分代谢酶的位点被占据，且代谢速率随药物浓度增加而提高。此时，就称为一级消除（或动力学），药物代谢的速率是体内剩余药物的常数分数（即药物都有特异的半衰期）。</p>
+<p>例如：开始时体内有500mg药物，在代谢后1小时可能就是250mg，2小时是125mg（即半衰期为1小时）。然而，如果大多数酶的位点都被占据，代谢即以其最大的速率进行，不再随药物的浓度成比例地改变，而是以每单位时间固定的药物的量的速率代谢（零级动力学）。在这种情况下，假设初始时刻体内药物总量为500毫克，经过代谢后，1小时时体内药物剩余量可能为450毫克，2小时时则降至400毫克（这表明最大清除速率为50毫克/小时，且无特定半衰期）。随着药物浓度的升高，代谢从一级动力学向零级动力学转换。</p>
+<h5 id="s01-h81">细胞色素P-450</h5>
+<p>I相代谢中最重要的酶系统是细胞色素P-450（CYP450），它属于微粒体超家族的同工酶，能够催化多种药物的氧化反应。电子由烟酰胺腺嘌呤二核苷酸磷酸（NADPH）-CYP450还原酶提供，这是一种黄素蛋白，能将电子从NADPH（还原型烟酰胺腺嘌呤
+二核苷酸磷酸）转移至CYP450。</p>
+<p>许多药物与物质能诱导或抑制CYP450酶系，这就是许多药物相互作用时，一个药物增加了其毒性或是降低了另一药物的治疗作用的原因。药物与特定酶相互作用的示例，参见表格
+与细胞色素P-450酶相互作用的常见物质 和 药物相互作用。</p>
+<p>表格</p>
+<p>常见的与细胞色素P-450酶相互作用的物质</p>
+<p>表格</p>
+<h3 id="s01-h82"></h3>
+<p>常见的与细胞色素P-450酶相互作用的物质</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>常见的与细胞色素P-450酶相互作用的物质酶</th>
+<th>底物</th>
+<th>抑制剂</th>
+<th>诱导剂</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CYP1A2</td>
+<td>对乙酰氨基酚咖啡因克拉霉素雌二醇氟哌啶醇利多卡因美沙酮奥氮平普萘洛尔利托那韦他克林茶碱三环类抗抑郁药维拉帕米 <em>（R）</em> -华法林</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>胺碘酮西咪替丁环丙沙星红霉素氟伏沙明噻氯匹定</td>
+<td>炭烤牛肉香烟烟雾奥美拉唑苯巴比妥苯妥英利福平</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>CYP2C9</td>
+<td>塞来昔布双氯芬酸氟西汀格列吡嗪格列本脲吲哚美辛硝苯地平苯妥英吡罗昔康黄体酮睾酮三环类抗抑郁药丙戊酸伏立康唑 <em>（S）</em> -华法林</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>胺碘酮西咪替丁氟康唑洛伐他汀利托那韦舍曲林磺胺甲噁唑托吡酯甲氧苄氨嘧啶伏立康唑扎鲁司特</td>
+<td>地塞米松苯巴比妥其他巴比妥类苯妥英利福平</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>CYP2C19</td>
+<td>地西泮 <em>（S）</em> -美芬妥英奥美拉唑喷他脒普萘洛尔伏立康唑 <em>（R）</em> -华法林</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>西咪替丁氟西汀氟伏沙明酮康唑兰索拉唑奥美拉唑帕罗西丁噻氯匹定</td>
+<td>卡马西平苯巴比妥泼尼松利福平</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>CYP2D6</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>beta受体阻断剂可待因右美沙芬氟卡尼氟哌啶醇利多卡因美西律吗啡奥美拉唑吩噻嗪类奎尼丁利培酮选择性5-羟色胺再摄取抑制剂他莫西芬睾酮曲马多曲唑酮三环类抗抑郁药文拉法辛</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>胺碘酮丁氨苯丙酮塞来昔布西咪替丁氟西汀氟伏沙明甲氧氯普胺美沙酮帕罗西丁奎尼丁利托那韦舍曲林</td>
+<td>卡马西平地塞米松苯巴比妥苯妥英利福平</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>CYP2E1</td>
+<td>对乙酰氨基酚酒精</td>
+<td>双硫仑</td>
+<td>酒精异烟肼吸烟</td>
+</tr>
+<tr>
+<td>CYP3A4</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>胺碘酮阿瑞匹坦吡咯类抗真菌药苯二氮䓬类钙通道阻滞剂咖啡因卡马西平克拉霉素环孢霉素地拉韦定依那普利雌二醇雌激素红霉素芬太尼非那司提茚地那韦利多卡因洛匹那韦氯雷他定美沙酮奈非那韦奥美拉唑阿片类镇痛药泼尼松黄体酮利托那韦沙奎那韦西地那非西罗莫司他汀类他克莫司他莫西芬三环类抗抑郁药</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><em>（R）</em> -华法林</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>胺碘酮安泼那韦阿扎那韦吡咯类抗真菌药西咪替丁环丙沙星克拉霉素地拉韦定地尔硫䓬红霉素氟西汀氟伏沙明葡萄柚汁茚地那韦甲硝唑萘法唑酮奈非那韦硝苯地平奥美拉唑帕罗西丁泊沙康唑右丙氧芬利托那韦沙奎那韦舍曲林维拉帕米伏立康唑</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>卡马西平地塞米松异烟肼苯巴比妥苯妥英泼尼松利福平</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>随着年龄的增长，由于肝脏体积缩小和肝血流量下降，肝脏通过CYP450酶系代谢的能力可降低≥30%。因此，通过这一系统代谢的药物在老年人体内浓度会更高，半衰期也延长（见图）。新生儿由于肝脏微粒体酶系尚未发育完全，对许多药物的代谢也会有困难。</p>
+<h5 id="s01-h83">结合反应</h5>
+<p>葡醛酸结合反应是Ⅱ相最常见的反应，也是唯一发生于肝微粒体酶系的反应。葡萄糖醛酸苷通过胆汁分泌并经尿液排出。因此，结合反应使大多数药物更易溶解，易于通过肾脏排泄。氨基酸与谷氨酰胺或甘氨酸的结合反应产生的结合物易于从尿中排泌但不能从胆汁中大量分泌。年龄不影响葡萄糖醛酸化反应。然而，在新生儿中，转化为葡萄糖醛酸苷的过程缓慢，可能导致严重后果（例如，与氯霉素的情况相似）。</p>
+<p>结合反应也可通过乙酰化或硫酸化的形式发生。硫酸酯是极性的，易于从尿中排泄。年龄对这些过程没有影响。</p>
+<h5 id="s01-h84">参考文献</h5>
+<ol>
+<li>
+<p>1.Patel M, Taskar KS, Zamek-Gliszczynski MJ: Importance of hepatic transporters in clinical disposition of drugs and their metabolites.<em>J Clin Pharmacol</em> 56(Suppl 7):S23–S39, 2016. doi: 10.1002/jcph.671</p>
+</li>
+<li>
+<p>2.Pan G: Roles of hepatic drug transporters in drug disposition and liver toxicity.<em>Adv Exp Med Biol</em> 1141:293-340, 2019.doi:10.1007/978-981-13-7647-4_6</p>
+</li>
+</ol>
+<h4 id="s01-h85">药物排泄</h4>
+<p>肾脏是排泄水溶性物质的主要器官。胆道系统有助于不被胃肠道重吸收的药物的排泄。一般情况下，肠、唾液、汗液、乳汁和肺对排泄药物所起的作用很小，但挥发性麻醉剂呼气排出是一例外。经乳汁的排泄可能对母乳喂养的婴儿会有影响（见表母乳喂养禁忌的某些药物）。</p>
+<p>肝脏代谢通常能提高药物的极性和水溶性。使代谢物更迅速地排泄。</p>
+<p>(参见药动学概述。）</p>
+<h5 id="s01-h86">肾脏排泄</h5>
+<p>大多数药物都是经肾过滤排泄的。到达肾小球的血浆约有1/5通过肾小球内皮细胞小孔被滤出，几乎所有的水以及大多数的电解质在肾小管中被动或主动地重吸收回循环
+。然而，极性化合物占药物代谢物的大多数，它们无法扩散回循环系统，除非存在特定的转运机制（例如葡萄糖、抗坏血酸和B族维生素）促进其重吸收，否则会被排出体外。随着年龄增长，肾脏药物排泄的能力降低
+(见表衰老对药物代谢和消除的影响)。80岁时的清除率基本降至30岁时的1/2
+。肾脏药物排泄也可能随着各种健康状况而变化。在危重患者中，肾损伤可能暂时降低药物经肾脏的排泄；相反，肾脏清除增强（例如，在可能更年轻且肾功能完好的危重患者中）可能增加药物经肾脏的排泄，导致某些药物（尤其是抗菌药物）在儿童和成人中的血浆浓度低于治疗水平（综述参见[1]）。</p>
+<p>跨膜转运原理决定了药物在肾脏中的处理方式。与血浆蛋白结合的药物保留在循环中；只有未结合的药物存在于肾小球滤液中。非离子型药物及其代谢物常常在小管液中迅速被重吸收。</p>
+<p>因为尿液pH值决定弱酸或碱的电离状态，因此尿液pH值（在4.5至8.0之间变化）可能会显著影响药物的再吸收和排泄（见被动扩散）。酸化的尿液增加弱酸的重吸收并减少其排泄，对弱碱则减少其重吸收。碱化的尿液作用相反。
+一些过量用药的病例就应用了这一原理以增加弱碱或弱酸的排泄。如，碱化尿液以增加阿司匹林的排泄。尿液pH值变化对药物消除速率的影响程度，取决于肾脏途径对总消除的贡献、非离子化形式的极性以及分子的电离程度。</p>
+<p>近端小管主动排泌对许多药物的消除很重要。这一过程需消耗能量，可被代谢抑制剂阻断。当药物浓度高时，分泌转运可达上限（最大转运程度）。每一物质都有其特定的最大转运程度。</p>
+<p>阴离子和阳离子由不同的转运机制处理。正常情况下，阴离子分泌系统消除与甘氨酸、硫酸盐或葡醛酸结合的代谢物。阴离子之间相互竞争分泌。
+这一竞争可用于治疗，如丙磺舒阻断青霉素正常的从肾小管迅速的分泌，导致血浆青霉素浓度更长时间地维持在较高的水平。在阳离子转运系统中，阳离子或有机碱（例如普拉克索、多非利特）由肾小管分泌；这一过程可被西咪替丁、甲氧苄啶、丙氯拉嗪、甲地孕酮或酮康唑抑制。</p>
+<h5 id="s01-h87">排泄参考文献</h5>
+<ol>
+<li>
+<ol>
+<li>Bilbao-Meseguer I, Rodríguez-Gascón A, Barrasa H, et al: Augmented renal clearance in critically ill patients: A systematic review.<em>Clin Pharmacokinet</em> 57(9):1107-1121, 2018.doi:10.1007/s40262-018-0636-7</li>
+</ol>
+</li>
+</ol>
+<h5 id="s01-h88">胆汁排泄</h5>
+<p>有些药物及其代谢物大量地在胆汁中排泌。由于是逆浓度梯度地跨胆道上皮细胞转运，需要主动的分泌转运。在血浆药物浓度高时，分泌转运可达上限（最大转运程度）。物理化学性质类似的物质会出现竞争排泄。</p>
+<p>分子量&gt;300g/mol以及同时存在极性基团和亲脂性基团的药物更易在胆汁中排泌。较小的分子一般只有微量的排泌。结合反应，尤其是与葡醛酸的结合，有助于从胆汁排泄。</p>
+<p>肠肝循环，即药物自胆汁中排泄后又被肠重吸收进入循环。仅在肠肝循环不完全，即有些分泌的药物没有在肠道中被重吸收时，胆汁排泄才能从体内消除物质。</p>
+<h4 id="s01-h89">质膜蛋白</h4>
+<p>质膜转运蛋白通过介导药物的吸收，分布，代谢和排泄影响药物的药理活性 (1)。 药物竞争结合药物转运蛋白会发生药物相互作用，改变药物反应并引起潜在的毒副作用
+(2, 3)。 两种主要转运蛋白是三磷酸腺苷（ATP）结合框（ABC，也称为P-
+糖蛋白）和溶质载体（SLC）转运蛋白。SLC转运蛋白包括新兴的有临床重要意义的转运蛋白，称为多药和毒素外排（MATE）转运蛋白，有助于二甲双胍的肾脏排泄，以及西咪替丁与其他药物的相互作用
+(2)。这些药物转运蛋白的表达水平在胎儿期和新生儿期通常较低，但在7岁以后会逐渐增加 (4)。</p>
+<p>(参见药代动力学概述。）</p>
+<h5 id="s01-h90">参考文献</h5>
+<ol>
+<li>
+<p>1.Mao Q, Lai Y, Wang J: Drug Transporters in Xenobiotic Disposition and Pharmacokinetic Prediction. <em>Drug Metab Dispos</em> 2018;46(5):561–566, 2018.doi:10.1124/dmd.118.081356</p>
+</li>
+<li>
+<p>2.Paglialunga S, Benrimoh N, van Haarst A: Innovative Approaches to Optimize Clinical Transporter Drug-Drug Interaction Studies.<em>Pharmaceutics</em> 16(8):992, 2024.doi: 10.3390/pharmaceutics16080992</p>
+</li>
+<li>
+<p>3.Ivanyuk A, Livio F, Biollaz J, Buclin T: Renal Drug Transporters and Drug Interactions.<em>Clin Pharmacokinet</em> 56(8):825–892, 2017.doi: 10.1007/s40262-017-0506-8</p>
+</li>
+<li>
+<p>4.Mooij MG, Nies AT, Knibbe CA, et al: Development of Human Membrane Transporters: Drug Disposition and Pharmacogenetics.<em>Clin Pharmacokinet</em> 55(5): 507-524, 2016.doi: 10.1007/s40262-015-0328-5</p>
+</li>
+</ol>
+<h4 id="s01-h91">纳米医学</h4>
+<p>纳米医学使用纳米技术工具（即生物相容性纳米粒子和纳米机器人）来传递药物、诊断疾病和进行 <em>体内</em>
+成像。纳米技术通过靶向特定器官来优化单个药物的功效和安全性，从而改善了药物输送。纳米颗粒的尺寸（通常在1至100纳米之间）、形状和表面化学性质是影响其药代动力学的重要因素，包括吸收程度、生物利用度、细胞摄取、生物分布以及清除率（1、2、3）。</p>
+<p>大多数纳米药物通过口服或静脉注射给药，并依靠被动靶向发挥作用，这种靶向依赖于在组织（包括肿瘤）中的非特异性积累（2）。脂质体是最早的纳米药物，至今仍是与化疗药物（如多柔比星和伊立替康）结合最成功的纳米颗粒之一，旨在改善其生物分布（2、4）。</p>
+<p>聚合物纳米颗粒（例如，聚乙二醇化非格司亭）可延长药物的半衰期并提高其生物利用度，常用于药物控释领域。胶束则用于包载水溶性差的药物（例如，雌二醇），以增强其在水溶液中的溶解性，从而促进吸收。</p>
+<p>纳米晶体仅由药物构成，具有纳米级尺寸（例如西罗莫司），这增加了溶解和溶解度的表面积。随着基于纳米医学的药物兴趣日益浓厚，必须密切评估其药代动力学和药效学，以优化药物向靶点的递送，同时最大限度地减少不良反应，因为纳米颗粒被设计为长效且器官内排泄极少。</p>
+<p>基于生理的药代动力学（PBPK）建模是一种强大的数学工具，用于量化吸收、分布、代谢和排泄（ADME）动力学过程，特别是药物在器官和组织中的分布；该工具对于理解纳米药物药代动力学所涉及的机制和变异来源具有重要价值。由于纳米颗粒的物理化学性质（如尺寸和材料）不同，其在某些器官（如肝脏、脾脏和肺部）的分布可能存在显著差异（5）。当与评估靶组织药理效应的药效学模型结合应用时，PBPK建模能够预测疗效和毒性，同时减少动物模型的使用。</p>
+<p>(参见药代动力学概述。）</p>
+<h5 id="s01-h92">参考文献</h5>
+<ol>
+<li>
+<p>1.Astruc D: Introduction to nanomedicine.<em>Molecules</em> 21(1):E4, 2015. doi: 10.3390/molecules21010004</p>
+</li>
+<li>
+<p>2.Bobo D, Robinson KJ, Islam J, et al: Nanoparticle-based medicines: A review of FDA-approved materials and clinical trials to date.<em>Pharmaceutical Research</em> 33(10):2373–2387, 2016.doi: 10.1007/s11095-016-1958-5</p>
+</li>
+<li>
+<p>3.Abdelbaky SB, Ibrahim MT, Samy H, et al: Cancer immunotherapy from biology to nanomedicine.<em>J Controlled Release</em> 336(10):410-432.doi.org/10.1016/j.jconrel.2021.06.025</p>
+</li>
+<li>
+<p>4.Allen TM, Cullis PR: Liposomal drug delivery systems: From concept to clinical applications.<em>Adv Drug Deliv Rev</em> 65(1):36-48, 2013. doi: 10.1016/j.addr.2012.09.037</p>
+</li>
+<li>
+<p>5.Kumar M, Kulkarni P, Liu S, Chemuturi N, Shah DK: Nanoparticle biodistribution coefficients: A quantitative approach for understanding the tissue distribution of nanoparticles. <em>Adv Drug Deliv Rev</em> 194:114708, 2023.doi:10.1016/j.addr.2023.114708</p>
+</li>
+</ol></div>
+<div class="pager"><span></span><a href="section_02.html" style="text-align:right"><span class="dir">下一节</span>传染病</a></div>
+</div>
+<button class="totop" id="totop" onclick="scrollTo(0,0)" title="回到顶部">↑</button>
+<script>
+(function(){
+  // 跨页锚点：直接定位，不要从顶部缓慢滑下来
+  if(location.hash){
+    var hit=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(hit){
+      var sb=document.documentElement.style.scrollBehavior;
+      document.documentElement.style.scrollBehavior='auto';
+      hit.scrollIntoView();
+      setTimeout(function(){document.documentElement.style.scrollBehavior=sb||'';},0);
+    }
+  }
+  var bar=document.getElementById('bar'),totop=document.getElementById('totop');
+  function onScroll(){
+    var h=document.documentElement;
+    var top=h.scrollTop||document.body.scrollTop;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(top/max*100):0)+'%';
+    totop.classList.toggle('show',top>600);
+    spy();
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // 字号
+  function setFs(d){
+    var cur=parseFloat(getComputedStyle(document.body).fontSize);
+    var n=Math.min(22,Math.max(14,cur+d*0.5));
+    document.body.style.fontSize=n+'px';
+    localStorage.setItem('docfs',n);
+  }
+  window.setFs=setFs;
+  var saved=localStorage.getItem('docfs');
+  if(saved) document.body.style.fontSize=saved+'px';
+
+  // 页码
+  var pgOn=localStorage.getItem('showpg')==='1';
+  function applyPg(){
+    document.body.classList.toggle('hide-pg',!pgOn);
+    document.getElementById('pgBtn').classList.toggle('on',pgOn);
+  }
+  window.togglePg=function(){pgOn=!pgOn;localStorage.setItem('showpg',pgOn?'1':'0');applyPg();};
+  applyPg();
+
+  // 目录筛选
+  var f=document.getElementById('olFilter');
+  f.addEventListener('input',function(){
+    var v=f.value.trim();
+    document.querySelectorAll('#outline details').forEach(function(d){
+      d.classList.toggle('hidden', v && d.textContent.indexOf(v)<0);
+      if(v) d.open=true;
+    });
+    document.querySelectorAll('#outline .leaf').forEach(function(a){
+      a.classList.toggle('hidden', v && a.textContent.indexOf(v)<0);
+    });
+  });
+
+  // 滚动高亮
+  var links={},ids=[];
+  document.querySelectorAll('#outline a[href^="#"]').forEach(function(a){
+    var id=a.getAttribute('href').slice(1); links[id]=a; ids.push(id);
+  });
+  var current=null;
+  function spy(){
+    var best=null;
+    for(var i=0;i<ids.length;i++){
+      var el=document.getElementById(ids[i]);
+      if(!el) continue;
+      if(el.getBoundingClientRect().top<120) best=ids[i]; else break;
+    }
+    if(best===current) return; current=best;
+    document.querySelectorAll('#outline a.active').forEach(function(a){a.classList.remove('active');});
+    if(best&&links[best]){
+      links[best].classList.add('active');
+      var d=links[best].closest('details'); if(d&&!d.open) d.open=true;
+    }
+  }
+
+  // 移动端点目录后关闭
+  document.querySelectorAll('#outline a').forEach(function(a){
+    a.addEventListener('click',function(){document.body.classList.remove('nav-open');});
+  });
+})();
+</script>
+</body></html>

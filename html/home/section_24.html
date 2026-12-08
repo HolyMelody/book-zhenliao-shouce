@@ -1,0 +1,5732 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>默沙东诊疗手册 · 家庭版 · 血液紊乱</title><style>
+:root{
+  --bg:#f5f6f8; --paper:#ffffff; --ink:#1b1f24; --ink2:#454c54; --muted:#8b929b;
+  --line:#e9ebef; --accent:#0b6b62; --accent-soft:#e9f4f1; --warn:#b42318; --warn-soft:#fff5f4;
+  --shadow:0 1px 2px rgba(16,24,40,.04), 0 10px 30px rgba(16,24,40,.05);
+  --fs:17px; --lh:1.9; --sw:304px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:var(--fs);line-height:var(--lh);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* 顶栏 */
+.topbar{position:fixed;inset:0 0 auto 0;height:56px;z-index:60;display:flex;align-items:center;gap:12px;
+  padding:0 18px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tb-back{font-size:13.5px;color:var(--ink2);white-space:nowrap;padding:6px 10px;border-radius:8px}
+.tb-back:hover{background:#f0f2f5;text-decoration:none}
+.tb-title{font-size:14.5px;font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+.tb-tools{display:flex;align-items:center;gap:4px}
+.tb-btn{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;height:30px;min-width:30px;
+  padding:0 8px;font-size:13px;cursor:pointer;line-height:1}
+.tb-btn:hover{background:#f4f6f8;border-color:#dfe3e8}
+.tb-btn.on{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:transparent}
+.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .1s linear}
+
+/* 侧栏 */
+.sidebar{position:fixed;top:56px;left:0;bottom:0;width:var(--sw);padding:16px 12px 48px;overflow-y:auto;
+  border-right:1px solid var(--line);background:var(--bg);z-index:40}
+.sidebar::-webkit-scrollbar{width:8px}
+.sidebar::-webkit-scrollbar-thumb{background:#d8dce1;border-radius:8px}
+.ol-head{font-size:12px;letter-spacing:.12em;color:var(--muted);margin:4px 0 8px 10px}
+.ol-filter{width:100%;padding:8px 11px;border:1px solid var(--line);border-radius:9px;margin-bottom:12px;
+  font-size:13px;background:#fff;color:var(--ink);outline:none}
+.ol-filter:focus{border-color:#bfe0d8;box-shadow:0 0 0 3px var(--accent-soft)}
+.outline{font-size:13.5px;line-height:1.55}
+.outline details{margin:0}
+.outline summary{list-style:none;cursor:pointer;padding:7px 10px;border-radius:8px;font-weight:600;color:#2b3238;
+  display:flex;gap:7px;align-items:flex-start}
+.outline summary::-webkit-details-marker{display:none}
+.outline summary:before{content:"▸";font-size:10px;color:#aab1b9;line-height:1.9;flex:none;display:inline-block;transition:transform .15s}
+.outline details[open]>summary:before{transform:rotate(90deg)}
+.outline summary:hover{background:#eceff2}
+.outline .leaf{display:block;padding:7px 10px;border-radius:8px;color:var(--ink2);font-weight:600}
+.outline .leaf:hover{background:#eceff2;text-decoration:none}
+.outline .sub{padding:2px 0 8px 0}
+.outline .sub a{display:block;padding:5px 10px 5px 22px;border-radius:8px;color:#3d444c;font-size:13px;
+  line-height:1.5;font-weight:600}
+.outline .sub a.lv4{padding-left:34px;font-size:12.5px;color:#6f777f;font-weight:400}
+.outline .sub a.lv4:hover{color:#2b3238}
+.outline .sub a.lv5,.outline .sub a.lv6{display:none}
+.outline .sub a:hover{background:#eceff2;text-decoration:none}
+.outline a.active{background:var(--accent-soft)!important;color:var(--accent)!important;font-weight:600}
+.outline .hidden{display:none}
+
+/* 正文 */
+.main{margin-left:var(--sw);padding:78px 32px 120px}
+.doc{width:100%;max-width:860px;margin:0 auto;word-wrap:break-word;overflow-wrap:break-word;background:var(--paper);border-radius:16px;padding:56px 64px 88px;box-shadow:var(--shadow)}
+.doc>:first-child{margin-top:0}
+.doc h1{font-size:31px;line-height:1.32;font-weight:700;letter-spacing:-.01em;margin:0 0 10px}
+.doc h2{font-size:23px;line-height:1.45;font-weight:700;margin:2.4em 0 .7em;padding-bottom:.45em;border-bottom:1px solid var(--line)}
+.doc h3{font-size:19.5px;line-height:1.5;font-weight:700;margin:2.1em 0 .5em;scroll-margin-top:72px}
+.doc h4{font-size:17.5px;line-height:1.55;font-weight:600;margin:1.8em 0 .4em;color:#20272e;scroll-margin-top:72px}
+.doc h5{font-size:16px;line-height:1.6;font-weight:600;margin:1.6em 0 .3em;color:#586470}
+.doc p.cap{font-size:15px;line-height:1.85;color:#59636d;margin:1.2em 0 .2em;font-weight:600}
+.doc p.cap+ p{margin-top:.2em}
+.doc h6{font-size:14px;line-height:1.6;font-weight:600;margin:1.4em 0 .2em;color:#7d8791}
+.doc h2:first-of-type{margin-top:1.4em}
+.doc [id]{scroll-margin-top:74px}
+.doc p:has(> a[id]:only-child){margin:0}
+.doc p{margin:0 0 1.05em}
+.doc ul,.doc ol{margin:0 0 1.15em;padding-left:1.45em}
+.doc li{margin:.28em 0}
+.doc li>p{margin:0 0 .3em}
+.doc strong{font-weight:600;color:#101418}
+.doc em{font-style:normal;color:#2a3138;background:#fbf7ea;padding:0 .1em;border-radius:2px}
+.doc blockquote{margin:1.4em 0;padding:14px 18px;background:#f7faf9;border-left:3px solid #9dd0c5;
+  border-radius:0 10px 10px 0;color:var(--ink2);font-size:15.5px;line-height:1.8}
+.doc blockquote p:last-child{margin-bottom:0}
+.doc h1+blockquote{margin:14px 0 30px;padding:14px 18px;background:#fafbfc;border:1px solid var(--line);
+  border-left:3px solid #e2e6ea;border-radius:10px;font-size:13px;line-height:2.05;color:var(--muted)}
+.doc code{background:#f1f3f5;padding:.12em .38em;border-radius:4px;font-size:.9em;font-family:ui-monospace,Consolas,monospace}
+.doc hr{border:none;border-top:1px solid var(--line);margin:2.2em 0}
+.doc img{max-width:100%;height:auto;border-radius:10px}
+.table-wrap{overflow-x:auto;margin:1.4em 0;border:1px solid var(--line);border-radius:10px;-webkit-overflow-scrolling:touch}
+.doc table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.7}
+.doc th,.doc td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.doc th{background:#f7f9fa;font-weight:600;white-space:nowrap}
+.doc tr:last-child td{border-bottom:none}
+
+/* 页码标记 */
+.pgmark{display:flex;align-items:center;gap:14px;margin:26px 0 18px;color:#c2c8cf;
+  font-size:11px;letter-spacing:.14em;user-select:none;font-variant-numeric:tabular-nums}
+.pgmark:before,.pgmark:after{content:"";flex:1;height:1px;background:var(--line)}
+body.hide-pg .pgmark{display:none}
+
+/* 前置页折叠 */
+.front{background:#fafbfc;border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin:18px 0 26px}
+.front summary{cursor:pointer;font-size:13.5px;color:var(--muted);list-style:none}
+.front summary::-webkit-details-marker{display:none}
+.front summary:before{content:"▸ "}
+.front[open] summary:before{content:"▾ "}
+.front .inner{margin-top:14px;font-size:14px;color:var(--muted);line-height:1.8}
+.front .inner h1,.front .inner h2,.front .inner h3{font-size:15px;margin:.8em 0 .3em;border:none;padding:0}
+.front .inner .pgmark{margin:12px 0 10px}
+
+/* 翻页 */
+.pager{max-width:860px;margin:22px auto 0;display:flex;gap:12px;justify-content:space-between}
+.pager a{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 18px;
+  font-size:14px;box-shadow:var(--shadow)}
+.pager a:hover{border-color:#bfe0d8;text-decoration:none}
+.pager .dir{display:block;font-size:12px;color:var(--muted);margin-bottom:2px}
+
+.totop{position:fixed;right:26px;bottom:26px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--ink2);font-size:17px;cursor:pointer;box-shadow:var(--shadow);z-index:50;display:none}
+.totop.show{display:block}
+
+/* 导航首页 */
+.nav{max-width:1080px;margin:0 auto;padding:52px 24px 96px}
+.hero{padding:8px 4px 26px}
+.hero .kicker{font-size:12.5px;letter-spacing:.16em;color:var(--accent);margin-bottom:10px}
+.hero h1{margin:0 0 10px;font-size:34px;line-height:1.3;letter-spacing:-.015em}
+.hero p{margin:0;color:var(--ink2);font-size:15.5px;max-width:640px}
+.searchbox{margin-top:22px;display:flex;gap:10px;max-width:720px}
+.searchbox input{flex:1;padding:15px 18px;border:1px solid var(--line);border-radius:12px;font-size:16px;
+  background:#fff;box-shadow:var(--shadow);outline:none;color:var(--ink)}
+.searchbox input:focus{border-color:#bfe0d8;box-shadow:0 0 0 4px var(--accent-soft)}
+.searchbox button{padding:15px 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer}
+.results{margin-top:14px;max-width:720px}
+.result{display:block;background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 15px;margin:7px 0;font-size:14.5px}
+.result:hover{border-color:#bfe0d8;text-decoration:none}
+.result .meta{color:var(--muted);font-size:12.5px;margin-left:8px}
+
+.danger{background:var(--warn-soft);border:1px solid #f6d5d2;border-radius:14px;padding:18px 22px;margin:8px 0 4px}
+.danger h3{color:var(--warn);margin:0 0 8px;font-size:15.5px}
+.danger ul{margin:0;padding-left:20px;font-size:14.5px;color:#5d3430;line-height:1.85}
+
+.sec{margin-top:44px}
+.sec h2{font-size:19px;margin:0 0 4px;font-weight:700}
+.sec .hint{font-size:13.5px;color:var(--muted);margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;color:var(--ink2);border:1px solid var(--line);border-radius:20px;padding:7px 15px;
+  font-size:13.5px;cursor:pointer}
+.chip:hover{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+.tile h3{margin:0 0 4px;font-size:15.5px;display:flex;align-items:center;gap:8px;font-weight:600}
+.tile h3 .ico{font-size:15px;opacity:.9}
+.tile p{margin:0;font-size:13px;color:var(--muted);line-height:1.65}
+.tile-link{display:block;position:relative;transition:border-color .15s,transform .15s}
+.tile-link:after{content:"→";position:absolute;right:16px;top:14px;color:#c8d0d4;font-size:15px}
+.tile-link:hover:after{color:var(--accent)}
+.tile-link:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px)}
+.tile-link h3{margin-bottom:6px}
+.crow{display:flex;gap:14px;padding:9px 2px;border-bottom:1px solid var(--line);font-size:14px;align-items:baseline}
+.crow:last-child{border-bottom:none}
+.cname{width:112px;flex:none;color:var(--ink);font-weight:600;font-size:13.5px}
+.clinks{display:flex;flex-wrap:wrap;gap:5px 7px}
+.clinks a{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;line-height:1.7;
+  background:#eff2f4;color:#5c656d;transition:background .12s,color .12s}
+.clinks a.l{background:#f6f1ea;color:#7b6a54}
+.clinks a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.catlist{background:#fff;border:1px solid var(--line);border-radius:13px;padding:6px 20px;box-shadow:var(--shadow)}
+.tile .links{display:flex;flex-wrap:wrap;gap:6px 12px}
+.tile .links a{font-size:13px;color:var(--ink2)}
+.tile .links a:hover{color:var(--accent)}
+
+/* 首页核心关注九宫格 */
+.coregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.core{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 16px 14px;
+  position:relative;transition:border-color .15s,transform .15s,box-shadow .15s}
+.core:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px);
+  box-shadow:0 6px 18px rgba(16,24,40,.06)}
+.core .n{display:block;font-size:11px;letter-spacing:.12em;color:#b0b7bf;margin-bottom:7px;
+  font-variant-numeric:tabular-nums}
+.core b{display:block;font-size:15.5px;font-weight:600;color:var(--ink)}
+.core em{display:block;font-style:normal;font-size:13px;color:var(--muted);line-height:1.6;margin-top:4px}
+.core:after{content:"→";position:absolute;right:14px;top:14px;color:#d2d8dd;font-size:13px}
+.core:hover:after{color:var(--accent)}
+.tailnote{margin:14px 0 0;font-size:13px;color:var(--muted);line-height:1.7}
+.tailnote a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+@media (max-width:760px){
+  .coregrid{grid-template-columns:repeat(2,1fr)}
+  .core{padding:13px 14px}
+}
+@media (max-width:470px){
+  .coregrid{grid-template-columns:1fr}
+}
+.bookrow{display:flex;align-items:flex-start;gap:16px;background:#fff;border:1px solid var(--line);
+  border-radius:13px;padding:18px 20px;margin-bottom:10px;box-shadow:var(--shadow)}
+.bookrow .num{font-size:12px;color:var(--muted);letter-spacing:.1em;padding-top:3px;width:26px;flex:none}
+.bookrow h3{margin:0 0 4px;font-size:16px}
+.bookrow p{margin:0 0 8px;font-size:13.5px;color:var(--muted);line-height:1.65}
+.bookrow .tag{color:#9aa2ab!important;font-size:12.5px!important;margin-top:6px!important}
+.bookrow .open{font-size:13.5px;white-space:nowrap;padding-top:2px}
+.steps{counter-reset:s}
+.steps li{margin:.5em 0;font-size:14.5px;color:var(--ink2)}
+.foot{margin-top:52px;font-size:12.5px;color:var(--muted);line-height:1.9;border-top:1px solid var(--line);padding-top:20px}
+.notice{font-size:13px;color:var(--muted);margin-top:8px}
+
+.menu-btn{display:none}
+@media (max-width:1000px){
+  :root{--sw:0px}
+  .sidebar{transform:translateX(-100%);transition:transform .22s ease;width:290px;background:#fff}
+  body.nav-open .sidebar{transform:none;box-shadow:0 10px 40px rgba(0,0,0,.14)}
+  .main{margin-left:0;padding:74px 14px 100px}
+  .doc{padding:30px 22px 56px;border-radius:12px}
+  .doc h1{font-size:25px}.doc h2{font-size:20px}.doc h3{font-size:18px}.doc h4{font-size:16.5px}
+  .tb-title{display:none}
+  .menu-btn{display:inline-block}
+  .nav{padding:34px 16px 80px}
+  .hero h1{font-size:26px}
+  .searchbox{flex-direction:column}
+  .bookrow{flex-direction:column;gap:10px}
+}
+@media print{
+  .topbar,.sidebar,.pager,.totop,.front{display:none}
+  .main{margin:0;padding:0}
+  .doc{box-shadow:none;padding:0;max-width:none}
+  .pgmark{color:#999}
+}
+</style></head><body class="hide-pg">
+<div class="topbar">
+  <button class="tb-btn menu-btn" onclick="document.body.classList.toggle('nav-open')" title="目录">☰</button>
+  <a class="tb-back" href="../index.html">← 首页</a>
+  <div class="tb-title">默沙东诊疗手册 · 家庭版 · 血液紊乱</div>
+  <div class="tb-tools">
+    <button class="tb-btn" onclick="setFs(-1)" title="缩小字号">A－</button>
+    <button class="tb-btn" onclick="setFs(1)" title="放大字号">A＋</button>
+    <button class="tb-btn" id="pgBtn" onclick="togglePg()" title="显示/隐藏原书页码">页码</button>
+  </div>
+  <div class="progress"><i id="bar"></i></div>
+</div>
+<aside class="sidebar" id="sidebar">
+  <div class="ol-head">本页目录</div>
+  <input id="olFilter" class="ol-filter" placeholder="筛选标题…">
+  <nav class="outline" id="outline"><details open><summary>血液紊乱</summary><div class="sub"><a class="lv3" href="#h24-h2">血液生物学</a><a class="lv4" href="#h24-h3">血液概述</a><a class="lv4" href="#h24-h4">血液成分</a><a class="lv4" href="#h24-h9">血细胞的生成</a><a class="lv3" href="#h24-h11">血液疾病的症状和诊断</a><a class="lv4" href="#h24-h12">血液疾病概述</a><a class="lv4" href="#h24-h13">血液疾病的症状</a><a class="lv4" href="#h24-h14">血液疾病的病史和体格检查</a><a class="lv4" href="#h24-h17">血液疾病的实验室检查</a><a class="lv4" href="#h24-h25">骨髓检查</a><a class="lv3" href="#h24-h26">淀粉样变性</a><a class="lv4" href="#h24-h27">淀粉样变性</a><a class="lv3" href="#h24-h36">贫血</a><a class="lv4" href="#h24-h37">贫血概述</a><a class="lv4" href="#h24-h46">过度失血引起的贫血</a><a class="lv4" href="#h24-h52">慢性病贫血</a><a class="lv4" href="#h24-h56">再生障碍性贫血</a><a class="lv4" href="#h24-h61">自身免疫性溶血性贫血</a><a class="lv4" href="#h24-h65">葡萄糖-6-磷酸脱氢酶 (G6PD) 缺乏症</a><a class="lv4" href="#h24-h69">镰状细胞病</a><a class="lv4" href="#h24-h88">缺铁性贫血</a><a class="lv4" href="#h24-h92">地中海贫血</a><a class="lv4" href="#h24-h98">维生素缺乏性贫血</a><a class="lv3" href="#h24-h103">血管异常引起的出血</a><a class="lv4" href="#h24-h104">血管异常引起的出血概述</a><a class="lv4" href="#h24-h105">引起瘀青或出血的蛋白质疾病</a><a class="lv4" href="#h24-h111">遗传性出血性毛细血管扩张症</a><a class="lv4" href="#h24-h118">单纯性紫癜</a><a class="lv3" href="#h24-h120">凝血功能障碍引起的出血</a><a class="lv4" href="#h24-h121">血液凝血功能障碍性疾病概述</a><a class="lv4" href="#h24-h127">血友病</a><a class="lv4" href="#h24-h136">循环性抗凝物质引起的凝血功能障碍</a><a class="lv4" href="#h24-h138">不常见的遗传性凝血功能障碍</a><a class="lv3" href="#h24-h141">凝血过程</a><a class="lv4" href="#h24-h142">如何凝血</a><a class="lv4" href="#h24-h148">瘀伤和出血</a><a class="lv3" href="#h24-h161">输血</a><a class="lv4" href="#h24-h162">输血概述</a><a class="lv4" href="#h24-h165">献血过程</a><a class="lv4" href="#h24-h171">血液制品</a><a class="lv4" href="#h24-h180">特殊的献血和输血方法</a><a class="lv4" href="#h24-h185">单采术</a><a class="lv4" href="#h24-h189">输血过程中的注意事项和不良反应</a><a class="lv3" href="#h24-h198">过度凝血</a><a class="lv4" href="#h24-h199">过度凝血</a><a class="lv3" href="#h24-h205">铁超负荷</a><a class="lv4" href="#h24-h206">铁超负荷概述</a><a class="lv4" href="#h24-h207">含铁血黄素沉着症</a><a class="lv4" href="#h24-h208">继发性铁超负荷</a><a class="lv4" href="#h24-h215">血色病</a><a class="lv3" href="#h24-h222">骨髓增生性疾病</a><a class="lv4" href="#h24-h223">骨髓增生性肿瘤概述</a><a class="lv4" href="#h24-h225">继发性红细胞增多症</a><a class="lv4" href="#h24-h230">原发性血小板增多症</a><a class="lv4" href="#h24-h237">继发性血小板增多症</a><a class="lv4" href="#h24-h239">真性红细胞增多症</a><a class="lv4" href="#h24-h245">骨髓纤维化</a><a class="lv3" href="#h24-h251">浆细胞疾病</a><a class="lv4" href="#h24-h252">浆细胞疾病概述</a><a class="lv4" href="#h24-h255">多发性骨髓瘤</a><a class="lv4" href="#h24-h262">巨球蛋白血症</a><a class="lv4" href="#h24-h267">重链病</a><a class="lv3" href="#h24-h271">血小板疾病</a><a class="lv4" href="#h24-h272">血小板疾病概述</a><a class="lv4" href="#h24-h275">血小板减少症概述</a><a class="lv4" href="#h24-h293">血小板功能障碍</a><a class="lv4" href="#h24-h299">血管性血友病</a><a class="lv3" href="#h24-h304">脾脏疾病</a><a class="lv4" href="#h24-h305">脾脏概述</a><a class="lv4" href="#h24-h307">脾脏肿大</a><a class="lv3" href="#h24-h313">卟啉病</a><a class="lv4" href="#h24-h314">卟啉病概述</a><a class="lv4" href="#h24-h323">急性间歇性卟啉病</a><a class="lv4" href="#h24-h331">红细胞生成性原卟啉病和 X 连锁原卟啉病</a><a class="lv4" href="#h24-h339">迟发性皮肤卟啉病</a><a class="lv3" href="#h24-h348">白细胞疾病</a><a class="lv4" href="#h24-h349">白细胞疾病概述</a><a class="lv4" href="#h24-h350">白细胞计数高</a><a class="lv4" href="#h24-h352">嗜碱性粒细胞疾病</a><a class="lv4" href="#h24-h353">嗜酸性粒细胞疾病</a><a class="lv4" href="#h24-h357">淋巴细胞性白细胞增多症</a><a class="lv4" href="#h24-h358">淋巴细胞减少症</a><a class="lv4" href="#h24-h366">单核细胞疾病</a><a class="lv4" href="#h24-h370">中性粒细胞减少症</a><a class="lv4" href="#h24-h381">中性粒细胞性白细胞增多症</a></div></details></nav>
+</aside>
+<div class="main">
+
+<div class="doc" id="doc"><h2 id="h24-h1">血液紊乱</h2>
+<h3 id="h24-h2">血液生物学</h3>
+<h4 id="h24-h3">血液概述</h4>
+<p>小知识</p>
+<p>血液概述</p>
+<p>视频</p>
+<p>血液是一种由以下物质构成的复杂混合物：</p>
+<ul>
+<li>
+<p>血浆（液体成分）</p>
+</li>
+<li>
+<p>红细胞（携氧成分）</p>
+</li>
+<li>
+<p>白细胞（抵抗感染的细胞）</p>
+</li>
+<li>
+<p>血小板（促进凝血的颗粒）</p>
+</li>
+</ul>
+<p>人体含有大约 5 至 6 夸脱（约 5 升）血液。</p>
+<p>血液在全身循环的同时，执行着各种非常重要的功能：</p>
+<ul>
+<li>
+<p>向身体组织运送氧和必需的营养物质（如脂肪、糖、矿物质和维生素）</p>
+</li>
+<li>
+<p>将二氧化碳运送到肺部</p>
+</li>
+<li>
+<p>将废物运送到肾脏以便从人体内清除</p>
+</li>
+<li>
+<p>运送激素（化学信使），以允许身体各部分间的互相通信</p>
+</li>
+<li>
+<p>携带抗感染成分</p>
+</li>
+<li>
+<p>携带止血成分，可在受伤时帮助止血</p>
+</li>
+</ul>
+<p>血液自心脏泵出后，20～30秒后完成血液循环回到心脏。</p>
+<h4 id="h24-h4">血液成分</h4>
+<p>血液的主要成分包括</p>
+<ul>
+<li>
+<p>血浆</p>
+</li>
+<li>
+<p>红细胞</p>
+</li>
+<li>
+<p>白细胞</p>
+</li>
+<li>
+<p>血小板</p>
+</li>
+</ul>
+<p>（也可参见血液概述。）</p>
+<p>血液概述</p>
+<p>视频</p>
+<h5 id="h24-h5">血浆</h5>
+<p>血浆是血液中的液体成分，红细胞、白细胞和血小板漂浮其中。血浆占血液容量的半数以上，主要成分是水，其中溶解了盐（电解质）及蛋白质。</p>
+<p>血浆中的主要蛋白质是白蛋白。白蛋白的作用是防止液体从血液漏出到组织中，并且白蛋白可以结合和运送激素及某些药物等。</p>
+<p>血浆中的其他蛋白质包括抗体（免疫球蛋白）和凝血因子，抗体可主动防御病毒、细菌、真菌和癌细胞对身体的侵袭，凝血因子可以在受伤时控制出血。</p>
+<p>血浆还有其他功能：</p>
+<ul>
+<li>
+<p>它作为水库，根据需要补充或吸收体内的水。</p>
+</li>
+<li>
+<p>有助于维持血压和循环。</p>
+</li>
+<li>
+<p>有助于维持体温。</p>
+</li>
+</ul>
+<p>血浆类似水库，可以为缺水的组织补充水分，或从组织中吸收过多的水。当身体组织需要额外的液体时，血浆中的水是满足这一需求的首要资源。</p>
+<p>血浆可以通过灌注血管和在血管中连续流动而防止血管塌陷和形成凝块，帮助维持血压和循环。</p>
+<p>血浆还能帮助调节体温，它可以把人体核心组织产生的热量携带到更容易散热的区域，如上肢、下肢和头部。</p>
+<h5 id="h24-h6">红细胞</h5>
+<p>红细胞（也称为红血球）约占血液容积的
+40%。它含有血红蛋白，血红蛋白使血液呈现红色，并从肺部携带氧气运送至全身组织。细胞利用氧气生成身体需要的能量，并产生废物二氧化碳。红细胞再把二氧化碳从组织运回肺部。</p>
+<p>当红细胞数目太低（贫血）时，血液携氧减少，人会感到疲劳和虚弱。</p>
+<p>当红细胞数目太高（红细胞增多症，如真性红细胞增多症）时，血液过稠，可能使血液容易产生凝块，增加心脏病发作和中风的风险。</p>
+<h5 id="h24-h7">白细胞</h5>
+<p>白细胞（也称为白血球）的数量远少于红细胞，比例大约为每含有 600 到 700 个红细胞的血液中存在 1 个白细胞。</p>
+<p>白细胞主要负责防御感染对身体的侵袭。</p>
+<p>白细胞有 5 种主要类型：</p>
+<ul>
+<li>
+<p>中性粒细胞</p>
+</li>
+<li>
+<p>淋巴细胞</p>
+</li>
+<li>
+<p>单核细胞</p>
+</li>
+<li>
+<p>嗜酸性粒细胞</p>
+</li>
+<li>
+<p>嗜碱性粒细胞</p>
+</li>
+</ul>
+<p><strong>中性粒细胞，</strong> 数目最多的类型，通过杀伤和吞噬细菌和真菌以及吞噬异物碎片来帮助抵御感染从而保护身体。</p>
+<p><strong>淋巴细胞</strong> 包含 3 种主要类型：T 细胞（T 淋巴细胞）和自然杀伤细胞，这两类细胞均可抵御病毒感染并能发现和破坏部分癌细胞；以及 B 细胞（B
+淋巴细胞），它可转变为产生抗体的细胞。</p>
+<p><strong>单核细胞</strong> 吞噬死亡或受损的细胞，并帮助抵御很多感染病原体。</p>
+<p><strong>嗜酸性粒细胞</strong> 杀死寄生虫、破坏癌细胞，并参与过敏反应。</p>
+<p><strong>嗜碱性粒细胞</strong> 也参与过敏反应。</p>
+<p>一些白细胞在血液中顺畅地流动，但许多粘附在血管壁上，或甚至穿透血管壁进入其他组织。当白细胞到达感染或其他病变的部位时，会释放一些物质吸引更多的白细胞。白细胞的功能类似军队，分散在身体各部，但随时待命召集并打败入侵的病原体。白细胞的功能是吞噬、消化病原体（称为吞噬作用，因此这些白细胞有时称为吞噬细胞），以及产生与病原体结合的抗体，使病原体很容易被破坏。</p>
+<p>如果白细胞数目太低（白细胞减少症），容易出现感染。</p>
+<p>白细胞数目高于正常值（白细胞增多症）可能不会直接引起症状，但白细胞数目高提示可能存在感染、炎症过程或白血病等潜在疾病。</p>
+<h5 id="h24-h8">血小板</h5>
+<p>血小板（也称为凝血细胞）是细胞样碎片，体积比红细胞和白细胞小。血小板数目比红细胞少，比例大约为每含有 20 个红细胞的血液中存在 1 个血小板。</p>
+<p>血小板通过聚集在出血部位、簇集在一起形成血栓帮助封闭血管来参与凝血过程。同时，它们通过释放一些物质促进凝血。</p>
+<p>当血小板数目太低（血小板减少症）时，更容易出现淤青和异常出血。</p>
+<p>当血小板数目太高（血小板增多症）时，可能会凝血过度，导致血管受阻，进而引起短暂性脑缺血发作等疾病。此外，当血小板数量极高时，血小板会吸收凝血蛋白，从而导致出血。</p>
+<h4 id="h24-h9">血细胞的生成</h4>
+<p>红细胞、大多数白细胞以及血小板在骨髓中产生。但是，在淋巴结和脾脏中也产生 2 种白细胞——T 细胞和 B 细胞（淋巴细胞）。胸腺中也会产生 T
+细胞并成熟。（也可参见血液概述。）</p>
+<p>在骨髓中，所有血细胞都起源于一类未分化细胞，称为干细胞。干细胞首先分化为不成熟的红细胞、白细胞或血小板生成细胞。不成熟细胞随后进一步分化成熟，并最终成为成熟红细胞、白细胞或血小板。</p>
+<p>血细胞生成速率受身体需求调控。正常血细胞寿命有限（白细胞从数小时到数天，血小板大约 10 天，红细胞大约 120 天），必须不断更新。</p>
+<p>某些情况可以导致血细胞过度生成。当身体组织的氧含量下降或红细胞数目减少，肾脏产生和释放促红细胞生成素，刺激骨髓产生更多红细胞。</p>
+<p>在感染时骨髓产生和释放更多白细胞。</p>
+<p>为应对出血，骨髓产生并释放更多的血小板。</p>
+<h5 id="h24-h10">衰老对血液的影响</h5>
+<p>衰老对骨髓和血细胞有一定的影响，可导致骨髓内的造血细胞减少。通常情况下这种减少并不会带来什么问题，但是当身体对血细胞的需求增加时就可能出现问题：老年人的骨髓有可能不能满足增加的需求。其最常见的结果是贫血。</p>
+<p>（也可参见衰老对免疫系统的影响。）</p>
+<h3 id="h24-h11">血液疾病的症状和诊断</h3>
+<h4 id="h24-h12">血液疾病概述</h4>
+<p>影响血液的疾病称为血液疾病或血液学失调。血液疾病有很多种，它们可影响血液中的细胞（血细胞）或者凝血系统或免疫系统中的蛋白质的数量和功能。</p>
+<p>有些血液疾病可导致血细胞数量<strong>减少</strong> ：</p>
+<ul>
+<li>
+<p>红细胞数量减少称为贫血。</p>
+</li>
+<li>
+<p>白细胞数量减少称为白细胞减少症。</p>
+</li>
+<li>
+<p>血小板数量减少称为血小板减少症。</p>
+</li>
+</ul>
+<p>另一些血液疾病可导致血细胞数量<strong>增加</strong> ：</p>
+<ul>
+<li>
+<p>红细胞数量增多称为红细胞增多症。</p>
+</li>
+<li>
+<p>白细胞数量增多称为白细胞增多症。</p>
+</li>
+<li>
+<p>血小板数量增多称为血小板增多或血小板增多症。</p>
+</li>
+</ul>
+<p>其他血液疾病可影响血细胞或血浆（血液的液体部分）内的蛋白质：</p>
+<ul>
+<li>
+<p>血红蛋白，红细胞内的携氧蛋白</p>
+</li>
+<li>
+<p>免疫系统的蛋白质，例如抗体（也称为免疫球蛋白）</p>
+</li>
+<li>
+<p>凝血因子</p>
+</li>
+</ul>
+<p>血液几乎会流向身体的每个细胞，对全身器官的健康和功能都很重要。</p>
+<p>血细胞在骨髓中产生，许多血液蛋白在肝脏或血细胞中生成。血细胞和血液蛋白质提供下列功能：</p>
+<ul>
+<li>
+<p>红细胞包含血红蛋白，可为身体的每一个部分运送氧气。</p>
+</li>
+<li>
+<p>白细胞和抗体可抵抗感染和癌症。</p>
+</li>
+<li>
+<p>血小板和凝血因子可止血或预防出血。</p>
+</li>
+</ul>
+<p>血液疾病引起症状是因为上述功能遭到干扰，并且这些症状可能产生于受到不良影响的任何组织和器官。</p>
+<p>医生会询问患者的症状并进行体检，但血液疾病通常是在医生对患者进行全面评估或探究患者为何感觉不适时，通过进行全血细胞计数 (CBC)
+等血液检查而首次发现的。医生通常必须进行进一步的血液检查以诊断患者的血液疾病，有时需要进行骨髓活检。</p>
+<h4 id="h24-h13">血液疾病的症状</h4>
+<p>血液疾病会在几乎全身任何区域引起各种症状。最常见的症状是血液成分减少引起的。</p>
+<ul>
+<li>
+<p>红细胞和血红蛋白减少会引起贫血症状，例如疲劳、虚弱和气短。</p>
+</li>
+<li>
+<p>白细胞或免疫系统蛋白质减少可引起反复发烧和感染。</p>
+</li>
+<li>
+<p>血小板或凝血因子减少可引起异常出血和淤青。</p>
+</li>
+</ul>
+<p>有时候，症状可能与血液成分的增多有关。</p>
+<ul>
+<li>
+<p>红细胞数量增加（红细胞增多症）可导致血液黏稠（血黏度增加），从而引起头痛和面色发红或红润（多血质）。</p>
+</li>
+<li>
+<p>免疫系统蛋白质增多也可导致血液黏稠（血黏度增加）。</p>
+</li>
+<li>
+<p>血小板数量增加（血小板增多症）或凝血因子增多可导致不适当的过度凝血（血栓形成）。</p>
+</li>
+</ul>
+<p>当血液疾病使血液变得黏稠时，这种黏稠（更黏滞）的血液可能难于通过小血管，从而减少身体某些区域的血流量，这是一种严重的疾病，称为高黏滞综合征。受累人群可能会出现气短、头痛、头晕和意识混乱等症状。在多发性骨髓瘤患者中，免疫系统蛋白质增多会引起高黏滞综合征。</p>
+<p>血液疾病常引起也可见于其他疾病的症状。例如，贫血引起的虚弱和气短也可由损害身体输氧能力的其他疾病（如心脏或肺部疾病）引起。易瘀伤（提示存在血液疾病的一种症状）也可由其他状况引起，例如血管疾病或使用阿司匹林等多种药物。尿血或便血可由某种血液疾病引起，但通常归因于泌尿道或消化道异常。</p>
+<p>尽管患者可能在受伤或接受医疗操作（例如牙科手术）后或月经期间出血，但存在某些血液疾病会使此类出血恶化。</p>
+<p>瘀点（皮肤）</p>
+<p>瘀点是皮肤上的红色、紫色或棕色小斑点。</p>
+<p>经出版商允许。摘自 Deitcher S. <em>临床血液病学图谱</em> 。由 JO Armitage 编辑。费城，《当代医学》，2004 年。</p>
+<p>某些症状更可能提示存在血液疾病，包括：</p>
+<ul>
+<li>
+<p>血栓（静脉炎），通常位于腿部，经常引起腿部肿胀、发红和/或发热；一些血栓可能会移行至肺部（肺栓塞），引起胸痛或气短</p>
+</li>
+<li>
+<p>血小板过少引起的瘀点（皮肤或粘膜上的细针点状红色、紫色或棕色斑点，如眼睑内表面或口腔内）</p>
+</li>
+<li>
+<p>口腔内有血疱（因血小板太少或凝血问题引起）</p>
+</li>
+<li>
+<p>由白细胞恶性肿瘤（例如白血病或淋巴瘤）引起的淋巴结肿大</p>
+</li>
+<li>
+<p>贫血引起的面色苍白（面色苍白、灰白或肤色灰暗）</p>
+</li>
+<li>
+<p>异食癖（吃冰、尘土或粘土）提示缺铁性贫血</p>
+</li>
+<li>
+<p>黄疸（皮肤或眼睛变黄）提示红细胞破坏增加</p>
+</li>
+</ul>
+<h4 id="h24-h14">血液疾病的病史和体格检查</h4>
+<p>医生首先采集患者病史（询问症状、职业暴露或其他暴露、用药情况以及家庭信息）。然后，医生会对患者进行体格检查。从病史和体格检查中发现的信息有助于医生决定需要进行哪些实验室检查。血液科医生专门研究和治疗血液疾病。</p>
+<h5 id="h24-h15">病史</h5>
+<p>医生可能会基于大量的可能症状怀疑血液疾病。此外，患者病史中的特定因素可表明其有患病风险。示例如下：</p>
+<ul>
+<li>
+<p>患者有一个家庭成员患有血液疾病</p>
+</li>
+<li>
+<p>存在可引起血液疾病的另一种疾病（如肾脏疾病或肝脏疾病）</p>
+</li>
+<li>
+<p>患者的族裔或种族（例如，镰状细胞病主要在黑人中发生）</p>
+</li>
+<li>
+<p>使用可引起出血的药物（如阿司匹林、非甾体类抗炎药或华法林）</p>
+</li>
+<li>
+<p>暴露于可能引起出血或损伤骨髓的化学品（例如，职业暴露）</p>
+</li>
+<li>
+<p>近期感染可能会升高或降低血细胞计数</p>
+</li>
+</ul>
+<h5 id="h24-h16">体格检查</h5>
+<p>在体格检查过程中，医生寻找与血液疾病相关的特定的体检信息。</p>
+<p>毛细血管扩张</p>
+<p>毛细血管扩张是皮肤表层附近扩张的血管。</p>
+<p>照片由 Thomas Habif 医学博士提供。</p>
+<ul>
+<li>
+<p>他们检查皮肤和黏膜（如眼睑或口腔内表面），寻找苍白、异常的血管（毛细血管扩张症）、瘀伤、小的红色、紫色或棕色斑点、黄疸或皮疹。</p>
+</li>
+<li>
+<p>医生会触摸颈部、腋下和腹股沟区域查找肿大的淋巴结。</p>
+</li>
+<li>
+<p>他们检查关节，查看是否存在触痛或肿胀。</p>
+</li>
+<li>
+<p>他们检查腹部，触摸查找肿大的脾脏或肝脏。</p>
+</li>
+<li>
+<p>他们进行直肠检查，查看粪便中是否存在血液。</p>
+</li>
+</ul>
+<p>从病史和体格检查中发现的信息有助于医生决定需要进行哪些实验室检查。</p>
+<h4 id="h24-h17">血液疾病的实验室检查</h4>
+<p>医生根据患者的症状和体格检查的结果，选择相关检查以帮助诊断血液疾病。</p>
+<p>有时血液疾病不会引起任何症状，但在因为其他原因进行实验室检查时发现。例如，作为常规体检一部分而进行的全血细胞计数可能发现血细胞计数低（贫血）。当怀疑存在血液疾病时，可能需要进行全血细胞计数和其他检查，以作出特定的诊断。</p>
+<p>如何采集血样</p>
+<p>从静脉进针抽血并将血液置入一个或多个样本管，有时也通过针刺指尖采血，这时仅采集一滴血液。一些采血管中含有防止血液凝结的物质。医务人员会决定使用哪条静脉，通常选择肘内侧的静脉。会在上臂缠绕止血带，使下方的静脉充血，从而使它们更容易被看到或摸到。在对静脉周围区域的皮肤进行彻底消毒后，立即用针刺入静脉。进针时通常会有刺痛感，但除此之外的抽血过程是无痛的。血液通过采血针流入注射器或采集管。一旦采集到足够的血液，就松开止血带，从静脉拔出针头，并在针刺区域加压止血。如果仅需要少量的血液，则在采血区域，通常是手指（婴儿的脚后跟），进行消毒并用针刺入皮肤。</p>
+<h5 id="h24-h18">全血细胞计数</h5>
+<p>最常用的血液检查是全血细胞计数 (CBC)。CBC 检查血液中的全部细胞成分（红细胞、白细胞和血小板）。全自动仪器只需要少量血液，在 1
+分钟内即可检测出结果。某些情况下，需要在显微镜下检查血细胞（血涂片）作为 CBC 的补充。</p>
+<p>实验室检测</p>
+<p>全血细胞计数</p>
+<p>CBC 评估的<strong>红细胞</strong> 参数包括：</p>
+<ul>
+<li>
+<p>红细胞数量（红细胞数量，RBC）</p>
+</li>
+<li>
+<p>红细胞占总血容量的比例（血细胞比容 [Hct]）</p>
+</li>
+<li>
+<p>血液中的血红蛋白（红细胞中的携氧蛋白）的含量（血红蛋白 [Hb]）</p>
+</li>
+<li>
+<p>红细胞的平均大小（平均红细胞容积 [MCV]）</p>
+</li>
+<li>
+<p>红细胞大小的变异性（红细胞分布宽度 [RDW]）</p>
+</li>
+<li>
+<p>单个红细胞的血红蛋白量（平均红细胞血红蛋白量 [MCH]）</p>
+</li>
+<li>
+<p>单个红细胞的血红蛋白浓度（平均红细胞血红蛋白浓度 [MCHC]）</p>
+</li>
+</ul>
+<p>这些参数的异常可以提醒实验室工作人员，红细胞存在异常（然后可以通过显微镜下检查进一步评估）。</p>
+<p>异常红细胞可能是破裂的或者形状类似泪滴、新月（镰刀形），或各种其他形状。红细胞的形状和大小有助于医生判断贫血的病因。例如，镰刀形细胞是镰状细胞病的特征，形成血红蛋白含量不足的小细胞可能归因于缺铁性贫血，形成大细胞则提示叶酸缺乏症（叶酸是一种维生素）或维生素
+B12 缺乏症所致的贫血。</p>
+<p>通过 CBC 评估的<strong>白细胞</strong> 参数包括</p>
+<ul>
+<li>
+<p>白细胞总数</p>
+</li>
+<li>
+<p>不同类型白细胞的百分比和数量</p>
+</li>
+</ul>
+<p>白细胞是身体免疫系统的主要组成部分。正常情况下，白细胞有五大类（中性粒细胞、淋巴细胞、单核细胞、嗜酸性粒细胞和嗜碱性粒细胞），当免疫系统对不同的应激或疾病作出应答时，不同类型的白细胞会被募集以参与行使其功能。对每类白细胞分别计数（白细胞分类计数）可向医生提示导致白细胞总数变化的可能原因。例如，中性粒细胞增加可能表明身体某处发生感染。如果腹泻患者最近去过某些地区，由于嗜酸性粒细胞增多，白细胞计数增加，医生可能会怀疑寄生虫感染，因为嗜酸性粒细胞常常被身体“招募”去抵抗寄生虫感染。</p>
+<p>为了提供更多白细胞相关的信息，医生可在显微镜下检查这些细胞。镜检可以发现作为某些疾病特有的细胞特征。例如，存在大量外观极不成熟的白细胞（原始细胞）可能提示白血病（白细胞的恶性肿瘤）。</p>
+<p><strong>血小板</strong> 计数也是 CBC
+的一部分。血小板是通过在出血部位聚集成簇形成血栓以促进凝血过程的细胞。血小板数目是衡量血液形成血凝块能力（形成血凝块是身体的保护机制，便于止血）的重要指标。血小板太少可能会削弱凝血能力。血小板数目升高（血小板增多症）可导致小血管内过度凝血，特别是心脏或脑部的血管。然而，在某些疾病中，血小板数目升高可能会导致过度出血。</p>
+<p>全血细胞计数 (CBC)</p>
+<p>全血细胞计数 (CBC)</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>全血细胞计数 (CBC)检查</th>
+<th>检查项目</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>血红蛋白</td>
+<td>血容量中这种携氧蛋白的量</td>
+</tr>
+<tr>
+<td>血细胞比容</td>
+<td>红细胞在血液（血容量）组成总量中所占的百分比（血浆组成其余部分）</td>
+</tr>
+<tr>
+<td>平均细胞（或红细胞）体积 (MCV)</td>
+<td>红细胞的平均体积</td>
+</tr>
+<tr>
+<td>平均细胞（或红细胞）血红蛋白量 (MCH)</td>
+<td>每个红细胞的血红蛋白含量</td>
+</tr>
+<tr>
+<td>平均细胞（或红细胞）血红蛋白浓度 (MCHC)</td>
+<td>红细胞内血红蛋白的平均浓度</td>
+</tr>
+<tr>
+<td>血红细胞（RBC）计数</td>
+<td>单位体积血液中红细胞的数目</td>
+</tr>
+<tr>
+<td>红细胞分布宽度</td>
+<td>红细胞大小的变异量</td>
+</tr>
+<tr>
+<td>白细胞计数</td>
+<td>单位体积血液中白细胞的数目</td>
+</tr>
+<tr>
+<td>白细胞分类计数</td>
+<td>不同类型白细胞的百分比和数量</td>
+</tr>
+<tr>
+<td>血小板计数</td>
+<td>单位体积血液中的血小板数目</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="h24-h19">血涂片</h5>
+<p>尽管自动化仪器可以快速确定不同血细胞的数量，并提供关于红细胞大小和性状以及白细胞类型的信息，但在显微镜下检查血液样本可能提供额外信息。为此，可将一滴血涂布在玻片上，形成薄层，这样易于观察到单个血细胞。然后，用有色化学物质对玻片染色以显示血细胞的具体特征，并在显微镜下检查。有经验的检查者通常可在细胞计数、大小和形状以及细胞具体特征方面获得比自动化仪器所得检测结果更有价值的信息。</p>
+<p>实验室检测</p>
+<p>血细胞分类计数</p>
+<p>实验室检测</p>
+<p>血液涂片</p>
+<h5 id="h24-h20">网织红细胞计数</h5>
+<p>网织红细胞计数测定单位体积血液中新形成（幼小）红细胞（网织红细胞）的数目。正常情况下，网织红细胞占红细胞总数的 0.5% 至 2.5%
+左右。当身体需要更多红细胞时（如失血后），正常情况下骨髓会产生更多网织红细胞。因此，网织红细胞计数可以评估骨髓生成新红细胞的能力。</p>
+<h5 id="h24-h21">血细胞的特殊检查</h5>
+<p>一旦医生判断血液中一种或多种细胞成分有问题，就可再进行多项检查以进一步明确。医生可以测定不同类型白细胞的占比，并可通过评估细胞表面的特定标志物来确定一些细胞的亚型。现有检查可以衡量白细胞抵抗感染的能力，评估血小板的功能及其凝血能力，测定红细胞含量来帮助确定贫血的病因或者细胞不能行使正常功能的原因。大多数这类检查的样本是血液，但是有些需要从骨髓中取样。</p>
+<h5 id="h24-h22">凝血检查</h5>
+<p>血小板计数是评估身体止血能力的一个测量指标。有时医生需要检查血小板的功能如何。还有一些检查可以评估正常凝血所需的多种蛋白质（凝血因子）的总体功能。其中最常用的是凝血酶原时间
+(PT) 和部分凝血活酶时间 (PTT)。也可以检测各种凝血因子的水平。</p>
+<p>实验室检测</p>
+<p>部分凝血活酶时间 (PTT) 检测</p>
+<p>实验室检测</p>
+<p>凝血酶原时间检测和 INR (PT/INR)</p>
+<h5 id="h24-h23">蛋白质和其他物质的检测</h5>
+<p>血浆（血液中的液体部分）中含有许多蛋白质。尿液中含有极少量的蛋白质。医生有时检测其中一些蛋白质，以寻找某些血液疾病发生时存在的蛋白质数量或结构异常。例如，在多发性骨髓瘤中，某种骨髓细胞（称为浆细胞）可能癌变并产生异常的抗体（免疫球蛋白）蛋白质，这类蛋白质可在血液和尿液中检测到。</p>
+<p>促红细胞生成素是肾脏分泌的一种蛋白质，可以刺激骨髓生成红细胞。这种蛋白质的水平可在血液中检测。铁和生成健康血细胞所需的特定维生素（如维生素 B12
+和叶酸）水平也可以检测。</p>
+<h5 id="h24-h24">血型鉴定</h5>
+<p>血型由红细胞表面存在的特种蛋白质决定。输血前必须进行血型鉴定。</p>
+<h4 id="h24-h25">骨髓检查</h4>
+<p>红细胞、大多数白细胞和血小板在骨髓（骨腔内的软脂肪组织）中产生。有时必须检查骨髓样本，明确血细胞异常或者某一类血细胞太少或太多的原因。医生采集的骨髓样本有两种不同类型：</p>
+<ul>
+<li>
+<p>骨髓穿刺：将针头插入骨髓，吸出体液和细胞</p>
+</li>
+<li>
+<p>骨髓粗针穿刺活检：使用芯针装置（类似于大孔径针头），取出一块完整骨髓</p>
+</li>
+</ul>
+<p>骨髓穿刺液可显示骨髓中有哪些细胞、是正常还是异常，并提供有关细胞大小、体积和其他特征的信息。医生可对样本做一些特殊检测，例如细菌、真菌或病毒培养，染色体分析和细胞表面蛋白分析。</p>
+<p>尽管骨髓穿刺液通常可以提供诊断所需的信息，但是骨髓抽入注射器的过程可能破坏脆弱的骨髓。因此，难以检查细胞原本的排列情况。</p>
+<p>如果需要确定细胞精确的解剖关系和评估组织结构，医生也需要进行骨髓粗针穿刺活检。使用特殊的骨髓活检针取出一小块完整骨髓，切成薄片，在显微镜下检查。</p>
+<p>芯针活检可取出整块骨髓，这不仅可显示存在哪些细胞，而且还显示骨髓中细胞的充满程度以及细胞在骨髓内的位置。</p>
+<p>采集骨髓样本</p>
+<p>骨髓样本通常取自髋骨（髂嵴）。患者可以侧卧，背对医生，大腿屈曲。在消毒皮肤并对骨骼周围的区域进行局部麻醉后，医生将针刺入骨骼并抽取骨髓。</p>
+<p>两种类型的样本通常都在一次操作中经髋骨（髂嵴）同时取样。罕见情况下，骨髓穿刺可以在胸骨取样。在非常年幼的孩子中，偶尔可以在小腿（胫骨）的一块骨骼采集骨髓样本。</p>
+<p>骨髓取样从清洁、消毒和麻醉骨骼上的皮肤开始。骨髓取样通常会引起轻度疼痛，继之有极轻微的不适。整个过程需要几分钟，不会对骨骼造成持久损伤。</p>
+<h3 id="h24-h26">淀粉样变性</h3>
+<h4 id="h24-h27">淀粉样变性</h4>
+<p>淀粉样变性是一种罕见疾病，其中异常折叠的蛋白形成称为淀粉样纤维的集合并积聚在各种组织和器官内，有时导致器官功能障碍、器官衰竭甚至死亡。</p>
+<ul>
+<li>
+<p>淀粉样变性的症状和严重程度取决于哪些生命器官受累。</p>
+</li>
+<li>
+<p>诊断之前，需采取一份组织样本（活检）在显微镜下检查。</p>
+</li>
+<li>
+<p>淀粉样变性有许多类型，因此需要做其他检查以明确疾病类型及病因。</p>
+</li>
+<li>
+<p>治疗方法取决于淀粉样变性的类型。</p>
+</li>
+</ul>
+<h5 id="h24-h28">淀粉样变性的病因</h5>
+<p>蛋白质是折叠成特定形状的长链分子。这种确切的形状对蛋白质的功能至关重要
+所有类型的淀粉样变性都涉及异常折叠的蛋白质。异常折叠的蛋白聚集成簇，并以淀粉样沉积物的形式积聚在各种组织中。这些沉积物由淀粉样纤维组成，其中含有异常蛋白质纤维，不易被身体分解。这些沉积物会干扰它们所在器官的正常功能。所有这些蛋白质都是在人体内产生的，并非来自人的饮食。一些淀粉样蛋白是正常蛋白的突变形式。另外一些则是正常蛋白，只是容易发生异常折叠而已。其中有些蛋白质是各种其他疾病（如结核病或类风湿性关节炎）产生的。</p>
+<h5 id="h24-h29">淀粉样变性的类型</h5>
+<p>淀粉样沉积物可能是</p>
+<ul>
+<li>
+<p>全身性的：遍及全身各处</p>
+</li>
+<li>
+<p>局限性的：仅累及一个器官或组织</p>
+</li>
+</ul>
+<p>这种病的严重程度取决于哪些器官受累于淀粉样沉积物。</p>
+<h6 id="h24-h30">全身性淀粉样变性</h6>
+<p>全身性淀粉样变性可分为四大类：</p>
+<ul>
+<li>
+<p><strong>AL 淀粉样变性</strong> （轻链淀粉样变性）发生在浆细胞（一种产生抗体的免疫细胞）出现异常并导致过量生成被称为轻链的异常抗体蛋白时。一些 AL 淀粉样变性患者还有浆细胞癌症（多发性骨髓瘤）。有约 10% 至 20% 的多发性骨髓瘤患者出现 AL 淀粉样变性。发生 AL 淀粉样变性时，淀粉样蛋白的典型积聚部位是皮肤、心脏、肾、神经、舌、肠道、肝、脾和血管。</p>
+</li>
+<li>
+<p>发生引起持续感染或炎症的各种疾病（例如结核病、类风湿性关节炎和家族性地中海热）及某些类型的癌症时，可能会发生 <strong>AA 淀粉样变性</strong> 。AA 淀粉样变性最常导致肾病，但其他器官也可能受累。</p>
+</li>
+<li>
+<p><strong>遗传性淀粉样变性</strong> 是一组罕见的遗传性疾病，会在成年期引起症状。出现这种产淀粉样蛋白缺陷，是因为血液中的特定蛋白存在遗传性突变。这些突变蛋白形成淀粉样纤维，通常靶向肾脏、神经或心脏。突变型转甲状腺素蛋白是一种由肝脏产生的蛋白，它是引起遗传性淀粉样变性的最常见原因。</p>
+</li>
+<li>
+<p><strong>ATTRwt（野生型转甲状腺素蛋白）淀粉样变性</strong> 通常影响心脏。在男性中比在女性中更为常见。ATTRwt 淀粉样变性是正常（野生型、未突变）转甲状腺素蛋白异常折叠导致的。淀粉样蛋白在心脏积聚的原因尚不清楚。</p>
+</li>
+</ul>
+<h6 id="h24-h31">局限性淀粉样变性</h6>
+<p>当淀粉样蛋白沉积在特定的器官或组织时，会发生局限性淀粉样变性。例如，淀粉样蛋白会积聚在阿尔茨海默病患者的脑部，目前认为这对阿尔茨海默病的发生起到作用。局限性淀粉样沉积物还可能在皮肤、消化道、气道或膀胱中形成。</p>
+<h5 id="h24-h32">淀粉样变性的症状</h5>
+<p>大量淀粉样沉积物的积聚会干扰许多器官的正常功能。有些人几乎没有症状，而另一些人则会出现危及生命的重度疾病。淀粉样变性的常见症状是疲劳和体重减轻。淀粉样变性的其他症状取决于淀粉样沉积物在哪个部位积聚。</p>
+<p>当心脏受累时，患者可能出现异常心律或心力衰竭，这可能引起气短、虚弱或晕厥。</p>
+<p>当神经受累时，患者可能出现手指或脚趾麻刺感或麻木，或者站起时头晕。当肾脏受累时，患者可能会出现足部和腿部肿胀（水肿），有时会出现腹部肿胀。</p>
+<p>巨舌（舌体肥大）</p>
+<p>舌体从嘴角伸出来，在这名淀粉样变性患者的牙齿处可看到痕迹。</p>
+<p>© Springer Science+Business Media</p>
+<p>当皮肤受累时，患者容易出现皮肤淤青，有时发生在眼睛周围。有时会出现舌体肥大（巨舌）。</p>
+<p>淀粉积聚的影响</p>
+<p>淀粉积聚的影响</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>淀粉积聚的影响积聚的器官或系统</th>
+<th>可能出现的后果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>血管</td>
+<td>容易瘀青</td>
+</tr>
+<tr>
+<td>脑</td>
+<td>阿尔茨海默病、脑淀粉样血管病</td>
+</tr>
+<tr>
+<td>消化道系统</td>
+<td>便秘或腹泻舌体肥大（巨舌）体重减轻营养吸收困难</td>
+</tr>
+<tr>
+<td>心</td>
+<td>异常的心脏节律（心律不齐）心脏扩大心力衰竭</td>
+</tr>
+<tr>
+<td>肾脏</td>
+<td>组织积水引起肿胀（水肿）肾衰竭</td>
+</tr>
+<tr>
+<td>肝脏</td>
+<td>肝大</td>
+</tr>
+<tr>
+<td>肺和气道</td>
+<td>呼吸困难哮鸣</td>
+</tr>
+<tr>
+<td>淋巴结</td>
+<td>淋巴结肿大</td>
+</tr>
+<tr>
+<td>肌肉骨骼系统</td>
+<td>腕管综合征、椎管狭窄、肌腱断裂</td>
+</tr>
+<tr>
+<td>神经</td>
+<td>麻木刺痛头晕目眩</td>
+</tr>
+<tr>
+<td>皮肤</td>
+<td>青肿小结</td>
+</tr>
+<tr>
+<td>甲状腺</td>
+<td>甲状腺肥大</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="h24-h33">淀粉样变性的诊断</h5>
+<ul>
+<li>活检</li>
+</ul>
+<p>有时医生难以鉴别淀粉样变性疾病，因为它引起的问题太多了，而这些问题中的很多也会由其他疾病引起。当患者出现累及全身多个器官的症状，或者发生不明原因的心力衰竭、肾衰竭或肝衰时，医生会疑诊淀粉样变性。巨舌不是常见症状，但如果发生，则提示淀粉样变性。如果有多个家族成员出现心脏或神经问题，则可能提示遗传性淀粉样变性。如果老年男性出现不明原因的心脏症状，则提示
+ATTRwt 淀粉样变性。</p>
+<p>通常往肚子插入针来采集少量腹部脂肪进行检测（脂肪垫活检）后，方可作出诊断。或者，医生还可采用以下方法做活检：从受累于淀粉样变性的某个身体部位（如心脏、肾脏或肝脏）采集一份组织样本，使用特殊染剂在显微镜下检查。</p>
+<p>在医生确定患者存在淀粉样变性后，会进行其他检查，以确定淀粉样变性的类型，并查明可能导致淀粉样变性的任何疾病。医生还会做检查来确定哪些器官受累。</p>
+<h5 id="h24-h34">淀粉样变性的治疗</h5>
+<ul>
+<li>
+<p>对于 AL 淀粉样变性，进行化疗和免疫治疗</p>
+</li>
+<li>
+<p>对于 AA 淀粉样变性，治疗基础疾病</p>
+</li>
+<li>
+<p>对于转甲状腺素蛋白沉积物引起的淀粉样变性，使用可稳定转甲状腺素蛋白或减少该蛋白生成的药物</p>
+</li>
+<li>
+<p>有时进行器官移植</p>
+</li>
+</ul>
+<p>对于各种类型的淀粉样变性患者，减少或控制淀粉样变性症状及并发症的治疗均可以改善生活质量。减缓或停止淀粉样蛋白形成的具体治疗对某些类型的淀粉样变性患者有帮助。</p>
+<p>对于 <strong>AL 淀粉样变性</strong> ，治疗的重点是基础浆细胞疾病。大剂量美法仑和干细胞移植可以延长缓解时间并提高生存率。然而，由于副作用风险增加，只有 15%
+至 20% 的新诊断 AL 淀粉样变性患者有资格接受这种治疗。或者，联合使用不同类别的药物（达雷妥尤单抗、环磷酰胺、硼替佐米和地塞米松 [称为 dara-
+VCd]）在治疗 AL 淀粉样变性方面非常有效。其他免疫疗法药物组合用于治疗复发的 AL 淀粉样变性患者。</p>
+<p>对于 <strong>AA 淀粉样变性</strong> ，治疗基础疾病可减少淀粉样沉积物。对于家族性地中海热引起的 AA 淀粉样变性，秋水仙碱非常有效。</p>
+<p>对于<strong>由转甲状腺素蛋白沉积物引起的淀粉样变性</strong> ，二氟尼柳、氯苯唑酸和 Acoramidis
+等药物可以稳定转甲状腺素蛋白（防止形成淀粉样纤维），从而减缓遗传性和野生型转甲状腺素蛋白淀粉样疾病的进展。如果心脏受累，Tafamidis和
+Acoramidis 尤其有用。减少转甲状腺素蛋白生成的基因疗法（例如，Patisiran 和
+Vutrisiran）可缓解遗传性疾病对神经系统的影响。对于转甲状腺蛋白淀粉样蛋白心脏病，基因疗法可延长患者生存期并降低因心脏相关疾病住院的频率。</p>
+<p>器官移植（如肾移植或心脏移植）可延长有些因淀粉样变性导致器官衰竭的患者的生存期。</p>
+<p>对于<strong>遗传性转甲状腺素蛋白淀粉样变性</strong>
+，可以进行肝移植。由于突变蛋白在肝脏生成，因此肝移植可以减缓疾病进展。从遗传性转甲状腺素蛋白淀粉样变性患者身上取下的肝脏有时会被移植到有肝硬化或肝癌等致命性肝病的患者体内。这种“多米诺移植”之所以可行，是因为家族性转甲状腺素蛋白淀粉样变性患者的肝脏在其他方面是正常的。虽然植入家族性转甲状腺素蛋白淀粉样变性患者的肝脏可能最终会发生淀粉样变性，但这种肝移植可以在短期内挽救受者的生命。</p>
+<h5 id="h24-h35">淀粉样变性的预后</h5>
+<p>预后取决于淀粉样变性的类型以及受累的器官系统。心脏受累是最危险的，并且预后不佳。</p>
+<h3 id="h24-h36">贫血</h3>
+<h4 id="h24-h37">贫血概述</h4>
+<p>小知识</p>
+<p>贫血是红细胞数目或血红蛋白水平低的一种疾病。</p>
+<p>红细胞含有血红蛋白，血红蛋白使红细胞能从肺部携带氧并运送到身体各处。当红细胞数目或血红蛋白水平下降时，血液不能携带足够的氧气。贫血的症状是由组织内供氧不足所致。</p>
+<h5 id="h24-h38">贫血的病因</h5>
+<p>贫血的病因非常多，但是多数可以归类为 3 种主要机制：</p>
+<ul>
+<li>
+<p>血液流失（过度出血）</p>
+</li>
+<li>
+<p>红细胞生成不足</p>
+</li>
+<li>
+<p>红细胞破坏过多</p>
+</li>
+</ul>
+<p>贫血的常见原因</p>
+<p>贫血的常见原因</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>贫血的常见原因机制</th>
+<th>举例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>慢性过度失血</td>
+<td>膀胱肿瘤消化系统恶性肿瘤月经大出血痔疮肾脏肿瘤鼻衄消化道息肉胃或小肠溃疡</td>
+</tr>
+<tr>
+<td>突然过度失血</td>
+<td>损伤分娩血管破裂手术消化道出血</td>
+</tr>
+<tr>
+<td>红细胞生成减少</td>
+<td></td>
+</tr>
+<tr>
+<td>酒精使用障碍再生障碍性贫血/纯红细胞发育不全慢性炎症、感染或癌症（慢性病贫血）叶酸缺乏铁缺乏白血病淋巴瘤转移性骨髓癌骨髓增生异常（骨髓组织内异常）骨髓纤维化（骨髓瘢痕形成）多发性骨髓瘤维生素</td>
+<td></td>
+</tr>
+<tr>
+<td>B12 缺乏</td>
+<td></td>
+</tr>
+<tr>
+<td>红细胞破坏增加</td>
+<td>红细胞的自身免疫反应脾脏肿大葡萄糖-6-磷酸脱氢酶 (G6PD) 缺乏症血红蛋白 C</td>
+</tr>
+<tr>
+<td>病遗传性椭圆形红细胞增多症遗传性球形红细胞增多症遗传性口形红细胞增多症遗传性干瘪红细胞增多症红细胞机械性损伤（例如心脏瓣膜相关性溶血（红细胞破坏）、或血栓性微血管病（红细胞破坏、血小板减少和小血管内血栓形成引起的器官损伤）阵发性睡眠性血红蛋白尿镰状细胞病（血红蛋白</td>
+<td></td>
+</tr>
+<tr>
+<td>SS 病、血红蛋白 S-C 病、血红蛋白 S-β 地中海贫血）地中海贫血（由于骨髓中红细胞前体破坏和循环中红细胞破坏增加导致红细胞生成减少）</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>更多的贫血原因</p>
+<p>更多的贫血原因</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>更多的贫血原因病因</th>
+<th>机制</th>
+<th>治疗</th>
+<th>注释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>脾脏肿大</td>
+<td>肿大的脾脏捕获并破坏红细胞。</td>
+<td>治疗导致脾脏肿大的病因。有时需要外科切除脾脏。</td>
+<td></td>
+</tr>
+<tr>
+<td>如有过度肿大的脾脏，摄入少量食物后即可引起腹痛和饱胀感。肿大的脾脏常常也捕获血小板和白细胞，导致血流中的血小板和白细胞数目减少。</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>红细胞机械损伤</td>
+<td>血管异常、人工瓣膜或受损瓣膜可使正常红细胞解体。</td>
+<td>发现损害的原因并予以纠正。</td>
+<td>红细胞在血管中被破坏。</td>
+</tr>
+<tr>
+<td>阵发性睡眠性血红蛋白尿</td>
+<td>免疫系统破坏红细胞。尿液中这些受损细胞的血红蛋白浓聚，导致出现暗红色的尿液。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>阻断补体系统的药物，有助于缓解症状和降低血栓风险。</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>患者可能有严重的胃痉挛，腹部、脑部和下肢的大静脉可能出现血栓。症状常常是发作性的（阵发性），但也有慢性红细胞破坏。</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>遗传性球形红细胞增多症</td>
+<td>红细胞畸形、僵硬，在脾脏中被捕获和破坏。</td>
+<td>通常不需要治疗，但是严重贫血时可能需要切脾。</td>
+<td></td>
+</tr>
+<tr>
+<td>这种遗传性疾病也可在严重病例中导致骨骼异常和发育迟缓。该病可能导致胆结石。由于细小病毒 B19</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>等感染，可能会发生短暂性再生障碍性危象（当骨髓不能产生足够的红细胞来补偿慢性红细胞破坏时）。</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>遗传性椭圆形红细胞增多症</td>
+<td>红细胞呈卵形或椭圆形，而非正常的碟形。</td>
+<td>严重贫血时可能需要切脾。</td>
+<td>贫血通常轻微，不需要治疗。</td>
+</tr>
+<tr>
+<td>红细胞酶异常</td>
+<td>葡萄糖-6-磷酸脱氢酶 (G6PD) 缺乏症：红细胞中缺失 G6PD 酶，使细胞更容易被破坏。丙酮酸激酶 (PK)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>缺乏症，通常在出生时就存在（先天性），也使红细胞脆性增加。</td>
+<td>G6PD 缺乏症患者可通过避免诱发因素（如药物）预防贫血。PK</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>缺乏症的有些患者可能会通过切除脾脏和使用贫血药物获益。</td>
+<td>G6PD 缺乏症是一种遗传性疾病，这种遗传性疾病几乎总是影响男性。约 10%</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>的有非洲裔或美国黑人血统的男性以及较小比例的地中海地区（意大利、希腊、波斯、阿拉伯或西班牙系犹太血统）或亚洲血统的人患有 G6PD</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>缺乏症。丙酮酸激酶缺乏症比较罕见。</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>其他的红细胞膜异常</td>
+<td>口形红细胞增多症（细胞膜有一条异常“裂缝”），可能是先天遗传的，也可能是后天形成的（获得性疾病），或见于血磷酸盐水平低的罕见病例中。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>获得性口形红细胞增多症患者应避免触发因素（如酒精）。遗传性口形红细胞增多症患者在极少见的情况下需要切除脾脏。对于血磷水平低的患者，需要使用磷酸盐补充剂。</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>贫血通常轻微，不需要治疗。</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h6 id="h24-h39">出血过多引起的贫血</h6>
+<p>贫血可由出血过多所致。出血可以是突然发生的，例如由于损伤或在手术过程中。通常，出血是缓慢、反复发生的（慢性出血），特别是由于消化道或泌尿道异常引起的出血或者月经期大量出血。慢性出血通常导致铁水平低，这会加重贫血（参见缺铁性贫血）。消化道出血可能缓慢而逐渐发生（例如息肉或癌症），也可能突然而大量出现（例如溃疡或憩室动脉破裂或食管静脉曲张破裂）。</p>
+<p>隐性残疾：贫血</p>
+<p>视频</p>
+<h6 id="h24-h40">红细胞生成不足导致的贫血</h6>
+<p>如果身体生成的红细胞不足，也可导致贫血（另见红细胞形成）。红细胞的产生称为红细胞生成。红细胞生成需要很多营养物质。最重要的营养物质是铁、维生素 B12
+和叶酸，但身体还需要微量铜，以及各种激素的适当平衡，特别是促红细胞生成素（刺激红细胞生成的激素）。没有这些营养物质和激素，红细胞会生成不足，或者红细胞可能会异常而不能有效携带氧。</p>
+<p>慢性炎症、感染或癌症也可抑制红细胞生成。在另一些情况下，产生血细胞的骨髓腔可能会被侵入和取代（例如，被白血病、淋巴瘤或转移性癌症），导致红细胞生成减少。</p>
+<h6 id="h24-h41">过多红细胞被破坏引起的贫血</h6>
+<p>如果过多红细胞被破坏也可以导致贫血。正常情况下，红细胞寿命大约 120
+天。骨髓、脾和肝脏中的巨噬细胞会识别并破坏接近或超过其正常寿命的红细胞。如果红细胞提前被破坏（溶血），骨髓会更快速产生新的细胞来代偿。当红细胞被破坏的速度超过其生成速度，就会导致贫血。相对于过度失血和红细胞生成下降导致的贫血，溶血性贫血相对少见。溶血性贫血可能因红细胞自身的疾病引起，但常见的是引起红细胞破坏的其他疾病所导致。</p>
+<h5 id="h24-h42">贫血的症状</h5>
+<p>症状随贫血的严重性以及贫血发生的速度而不同。一些轻度贫血的患者，尤其是当发生速度缓慢时，可以没有任何症状。另一些人仅在强体力活动时才出现症状。更严重的贫血甚至在休息时也会引起症状。当轻度或重度贫血迅速发展时（例如血管破裂导致出血时），症状更为严重。</p>
+<p>轻度贫血常常导致疲劳和虚弱。除了这些症状外，更严重的贫血可能会导致眩晕、头晕、容易口渴、出汗、肤色苍白、脉搏细速和呼吸急促。重度贫血可导致运动时小腿痛性痉挛、气短、胸痛，特别是当患者下肢血液循环受损或存在某种心肺疾病时。</p>
+<p>Paleness of the Hand in Iron Deficiency Anemia</p>
+<p>This photo shows the pale hand of a person who has iron deficiency anemia
+(left) compared with the healthy, pink hand of a person who does not have iron
+deficiency anemia (right). Note the paleness of the nails in the hand on the
+left.</p>
+<p>WESTMINSTER HOSPITAL/SCIENCE PHOTO LIBRARY</p>
+<p>有些症状也可提示贫血的病因。例如，黑色柏油样便、尿血、便血或咳血提示贫血由于出血引起。深色尿或黄疸（皮肤或眼白呈淡黄色）提示贫血的病因可能是红细胞被破坏。手足有烧灼或刺痛的感觉提示维生素
+B12 缺乏症。</p>
+<h6 id="h24-h43">老年人贫血</h6>
+<p>导致贫血的很多疾病，例如癌症（包括骨髓增生异常综合征和多发性骨髓瘤等血液癌症），往往在老年人中更为常见。因此，很多老年人患有贫血。老年人最常见的贫血原因是慢性病贫血（由慢性炎症、感染或癌症引起）以及异常出血导致的缺铁性贫血。贫血不是衰老的正常后果，当确定贫血时应始终寻找病因。</p>
+<p>任何年龄人群的贫血症状基本相同。即使贫血轻微，老年人跟年轻人相比更容易意识迷糊、情绪低落、易激怒或精神萎靡。他们还可能走路不稳或行走困难。这些问题会造成他们难以独立生活。然而，有些轻度贫血的老年人没有任何症状，尤其是贫血缓慢发生时，而老年人的贫血常常是缓慢发生的。</p>
+<p>老年人中维生素 B12 缺乏症引起的贫血可能会被误诊为痴呆，因为这种贫血可能影响心理功能。</p>
+<p>患贫血可能缩短老年人的预期寿命。因此，明确其病因并加以纠正特别重要。</p>
+<h5 id="h24-h44">贫血的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>有时在患者出现症状前，因血常规检查而发现贫血。</p>
+<p>如果检测血样发现血红蛋白水平低或血细胞比容（红细胞占总血容量的百分比）下降，可确诊贫血。其他检查，诸如显微镜下检查血样以及有时进行骨髓检查，有助于确定贫血原因。</p>
+<h5 id="h24-h45">贫血的治疗</h5>
+<ul>
+<li>
+<p>治疗贫血的病因</p>
+</li>
+<li>
+<p>需要时输血</p>
+</li>
+</ul>
+<p>治疗贫血前需明确病因。</p>
+<p>对于出血过多的患者，止血治疗最为急迫。例如，如果伤口显著出血，施加压力可以止血，但可能需要手术。消化道出血（例如溃疡出血）通常可以通过内镜或其他措施来止血。对于慢性子宫出血，可能需要采取口服避孕药或切除子宫肌瘤等措施。</p>
+<p>血细胞生成不足通常是由于生成血液所需的某种维生素或营养素（例如铁或 B12）数量不足。</p>
+<p>红细胞过早被破坏（溶血）的患者可能需要使用抑制免疫系统的药物进行治疗。</p>
+<p>最终，如果贫血严重或引起症状，可能需要通过输血挽救生命。</p>
+<h4 id="h24-h46">过度失血引起的贫血</h4>
+<p>当红细胞的丢失速度超过新的红细胞生成速度时，会因过度出血导致贫血。</p>
+<ul>
+<li>
+<p>当失血迅速时，血压下降，患者可能出现头晕。</p>
+</li>
+<li>
+<p>当失血缓慢时，患者可能感觉疲劳、气短和苍白。</p>
+</li>
+<li>
+<p>失血部位可能要通过检查粪、尿和影像学来确定。</p>
+</li>
+<li>
+<p>要纠正出血病因，需要时可能要输血及补铁。</p>
+</li>
+</ul>
+<p>贫血的最常见原因是：</p>
+<ul>
+<li>过度出血</li>
+</ul>
+<p>失血时，身体迅速将血管外的液体拉入血管内来保持血管充盈。因此，血液被稀释，血细胞比容（红细胞占体内总血量或总血容量的百分比）下降。最终，骨髓红细胞产量增加而纠正贫血。然而，随时间延长，出血导致身体铁的量下降，从而导致骨髓不能增加新红细胞的生成。</p>
+<h5 id="h24-h47">快速失血</h5>
+<p>症状最初可能比较严重，特别是损伤、手术、分娩、血管破裂等情况造成突然失血而导致贫血迅速发生时。突然大量失血会导致 2 个问题：</p>
+<ul>
+<li>
+<p>血管内剩余液量不足可导致血压下降。</p>
+</li>
+<li>
+<p>由于携氧红细胞数目快速下降而导致身体的氧供给严重下降。</p>
+</li>
+</ul>
+<p>这两个问题都可以导致心脏病发作、中风或死亡。</p>
+<h5 id="h24-h48">慢性失血</h5>
+<p>慢性（长期）失血远比突然失血更常见，它可以出现于身体各部位。鼻出血或痔疮等引起的大量失血很明显，但少量出血可能察觉不到。例如，粪便中的少量失血可能看不出来。这种失血被描述为隐匿性失血（难以发现）。如果小量出血持续很长时间，可能失血量很大。这种缓慢出血可在常见疾病中发生，例如胃或小肠溃疡、大肠息肉或大肠癌症。其他慢性失血来源包括肾脏肿瘤或膀胱肿瘤（它们可导致尿液中失血）、及月经期大量出血。</p>
+<h5 id="h24-h49">过度失血引起的贫血症状</h5>
+<p>症状和其他类型的贫血相似，严重程度或轻或重，这取决于：</p>
+<ul>
+<li>
+<p>失血量有多大</p>
+</li>
+<li>
+<p>失血速度有多快</p>
+</li>
+</ul>
+<p>当失血迅速（几小时甚至更短时间），丢失 1/3
+的血容量可以致命。当失血迅速时，平躺一段时间之后坐起或者站起通常会出现头晕（直立性低血压）。当失血缓慢时——数周或更长时间——贫血通常导致较少症状，并可能仅引起疲劳和无力，或根本无症状。</p>
+<p>出血本身或者导致出血的疾病可能会引起其他症状。胃或小肠出血，患者可能会有黑色的柏油便。肾脏或者膀胱出血可能引起红色或棕色尿。女性可能会存在月经期长，量大。导致慢性失血的某些疾病（如胃溃疡）会引起腹部不适。而憩室病、早期小肠癌症及息肉等另一些疾病则无症状。</p>
+<h5 id="h24-h50">过度失血引起的贫血诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>有时需要影像学或内窥镜检查</p>
+</li>
+</ul>
+<p>当患者描述贫血症状或注意到出血表现时，医生会进行血液检查发现贫血。检查粪便和尿液有助于判断出血来源。</p>
+<p>有时需要影像学检查或内窥镜检查来明确出血来源。</p>
+<h5 id="h24-h51">过度失血引起的贫血治疗</h5>
+<ul>
+<li>
+<p>止血</p>
+</li>
+<li>
+<p>通常需要补铁</p>
+</li>
+<li>
+<p>有时进行输血</p>
+</li>
+</ul>
+<p>对于大量或快速失血，必须明确出血部位并止血。可能需要输注红细胞。</p>
+<p>对于缓慢或少量失血，身体可以生成足够的红细胞纠正贫血，一旦出血停止，就不需要输血。</p>
+<p>生成红细胞所需的铁会在出血时流失，所以大多数因出血导致贫血的患者需要使用铁剂（多为补铁片）数月。有时患者需接受静脉补铁。</p>
+<h4 id="h24-h52">慢性病贫血</h4>
+<h5 id="h24-h53">（慢性病贫血）</h5>
+<p>在慢性病贫血/炎症性贫血中，由于铁的供应减少，由基础疾病引起的炎症会减缓红细胞的生成。</p>
+<p>炎症性贫血可见于患有慢性疾病（例如心力衰竭或慢性肾病）、系统性自身免疫性疾病（尤其是类风湿性关节炎）、感染或癌症的人，尤其是老年人。在世界范围内，慢性病贫血是第二常见的贫血类型。（也可参见贫血概述。）</p>
+<p>慢性病引起贫血的方式有 3 种：</p>
+<ul>
+<li>
+<p>身体不能有效利用铁</p>
+</li>
+<li>
+<p>抑制红细胞在骨髓生成</p>
+</li>
+<li>
+<p>红细胞寿命缩短</p>
+</li>
+</ul>
+<p>抑制红细胞生成通常不严重，所以贫血缓慢出现，逐渐加重。</p>
+<p>身体对铁的利用有问题，因此，骨髓无法使用储存的铁来合成新的红细胞。</p>
+<p>由于慢性病贫血进展缓慢，总体轻微到中度，通常几乎或完全无症状。如果确实出现症状（例如疲乏、虚弱或苍白），则可能由引起贫血的疾病而非贫血本身所致。</p>
+<p>红细胞寿命缩短可能是由炎症和其他因素引起的，导致细胞受损并从血液循环中清除。</p>
+<h5 id="h24-h54">慢性病贫血的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>尚无可诊断慢性病贫血的特异性实验室检查，所以本病的典型诊断方式是排除引起贫血的其他原因。可通过铁检查进行诊断。如果患者有不明原因的慢性病贫血，医生可进行血液检查诊断导致贫血的疾病。</p>
+<h5 id="h24-h55">慢性病贫血的治疗</h5>
+<ul>
+<li>
+<p>治疗导致贫血的疾病</p>
+</li>
+<li>
+<p>有时可用药刺激红细胞生成</p>
+</li>
+</ul>
+<p>因为对于这种贫血没有特异性治疗，医生主要治疗其基础疾病。在某些情况下，例如慢性肾病，可以使用促红细胞生成素或 Darbepoietin
+等刺激骨髓产生红细胞的药物。铁剂通常与促红细胞生成素或 Darbepoietin
+联用，确保身体可对这些药物作出正确的反应。除非铁储量充足，否则刺激红细胞生成的药物（通过刺激促红细胞生成素 [触发生成红细胞的信号]
+而起效）没有帮助。缺铁可与慢性疾病/炎症性贫血并存。还需要补充铁。</p>
+<p>罕见情况下，如果出现重度贫血，输血可能有帮助。</p>
+<h4 id="h24-h56">再生障碍性贫血</h4>
+<h5 id="h24-h57">（再生不良性贫血）</h5>
+<p>再生障碍性贫血是指可发育为成熟血细胞的骨髓细胞被破坏，导致红细胞、白细胞和/或血小板数目低。</p>
+<p>当发育为成熟血细胞和血小板的骨髓细胞（干细胞）受损或受到破坏，骨髓可停止造血。这种骨髓衰竭被称为再生障碍性贫血。骨髓衰竭导致红细胞过少（贫血）、白细胞过少（白细胞减少症）和血小板过少（血小板减少症）。</p>
+<p>“再生障碍性贫血”一词是指大多数或所有类型的血细胞生成均受到抑制时发生的贫血。如果只是红细胞生成受到抑制，则称为纯红细胞再生障碍性贫血。</p>
+<p>当再生障碍性贫血的病因无法诊断时（称为特发性再生障碍性贫血），其病因很可能是自身免疫疾病，导致免疫系统抑制骨髓干细胞。</p>
+<p>其他病因包括：</p>
+<ul>
+<li>
+<p>感染细小病毒（仅导致纯红细胞发育不全）、Epstein Barr 病毒或巨细胞病毒</p>
+</li>
+<li>
+<p>射线照射</p>
+</li>
+<li>
+<p>毒素（如苯）</p>
+</li>
+<li>
+<p>化疗药物和其他药物（如氯霉素）</p>
+</li>
+<li>
+<p>妊娠</p>
+</li>
+<li>
+<p>肝炎</p>
+</li>
+</ul>
+<h5 id="h24-h58">再生障碍性贫血的症状</h5>
+<p>再生障碍性贫血的症状通常在数周至数月内缓慢发展。</p>
+<p>贫血导致疲劳、虚弱和苍白。白细胞减少导致容易感染。血小板减少导致容易淤青和出血。</p>
+<h5 id="h24-h59">再生障碍性贫血的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>骨髓检查</p>
+</li>
+</ul>
+<p>有贫血症状者均需接受血液检查。如果血液检查显示所有血细胞的数目均减少，需进行骨髓检查。</p>
+<p>如果显微镜下检查骨髓样本（骨髓活检）发现骨髓细胞急剧下降，则可诊断再生障碍性贫血。</p>
+<h5 id="h24-h60">再生障碍性贫血的治疗</h5>
+<ul>
+<li>
+<p>输血</p>
+</li>
+<li>
+<p>干细胞移植</p>
+</li>
+</ul>
+<p>若不立即接受治疗，重度再生障碍性贫血患者可能会死亡。输注红细胞、血小板和生长因子可以暂时增加红细胞、白细胞和血小板的数目。</p>
+<p>干细胞移植是治疗再生障碍性贫血的一种方法，可以治愈这种疾病。或者，给予患者抗胸腺细胞球蛋白和环孢素来抑制免疫系统并使骨髓干细胞再生。Eltrombopag
+可刺激骨髓细胞，有时与这些药物一起给药。</p>
+<h4 id="h24-h61">自身免疫性溶血性贫血</h4>
+<p>自身免疫性溶血性贫血是一组疾病，其共同特征是免疫系统功能障碍，导致生成会把红细胞当成体内异物进行攻击的自身抗体。</p>
+<ul>
+<li>
+<p>有些患者没有症状，有些患者有疲劳、气短和苍白，并可能有黄疸或脾脏肿大。</p>
+</li>
+<li>
+<p>血液检查可以发现贫血及确定自身免疫反应的原因。</p>
+</li>
+<li>
+<p>治疗方法是使用类固醇（有时称为糖皮质激素或皮质类固醇）或其他抑制免疫系统的药物，有时还包括脾切除术（手术切除脾脏）。</p>
+</li>
+</ul>
+<p>自身免疫性溶血性贫血是一组少见疾病，可以发生于任何年龄。其中半数自身免疫性溶血性贫血的原因不详（特发性自身免疫性溶血性贫血）。自身免疫性溶血性贫血可由其他疾病引起或与其他疾病伴发，例如系统性红斑狼疮（狼疮）或淋巴瘤，自身免疫性溶血性贫血也可归因于青霉素等某些药物的使用。</p>
+<p>自身抗体（错误攻击身体自有细胞的抗体）对红细胞的破坏可能突然发生，也可能逐渐发生。如果由病毒或药物引起，那么这种破坏在一段时间后可停止。在其他患者中，红细胞的破坏持续存在，并转变为慢性。有
+2 种主要类型的自身免疫性溶血性贫血：</p>
+<ul>
+<li>
+<p>温抗体型溶血性贫血：在正常体温下，自身抗体附着于红细胞并将其破坏。</p>
+</li>
+<li>
+<p>冷抗体型溶血性贫血（冷凝集素病）：自身抗体在体温低于正常值时变得最为活跃并攻击红细胞。</p>
+</li>
+</ul>
+<p><strong>阵发性冷性血红蛋白尿症</strong> （Donath-Landsteiner
+综合征）是一种罕见的冷抗体型溶血性贫血。红细胞因暴露于寒冷环境中而受到破坏。即使寒冷暴露仅限于人体的小范围内，如在患者饮冷水或用冷水洗手时，红细胞也会受到破坏。抗体在低温下与红细胞结合并触发免疫系统的某部分（称为补体系统），导致红细胞遭到破坏。它最常发生在儿童或健康人群感染病毒性疾病之后，但也可见于某些患有梅毒的患者。贫血的严重程度和进展速度各不相同。</p>
+<h5 id="h24-h62">自身免疫性溶血性贫血的症状</h5>
+<p>部分自身免疫性溶血性贫血患者没有症状，特别是红细胞破坏轻微且缓慢进展的患者。部分患者症状类似其他类型贫血的患者（如疲劳、无力和苍白），特别是破坏严重、进展迅速时。</p>
+<p>红细胞严重或迅速被破坏的症状可包括黄疸（皮肤和眼白发黄）、发热、胸痛、晕厥、心力衰竭的症状（例如气短），甚至死亡。如果破坏持续数月或更长时间，脾脏可以增大，导致腹胀和腹部不适感。</p>
+<p>在冷抗体型自身免疫性溶血性贫血患者中，手和脚可能会冰冷或发青，可能出现溃疡和疼痛。</p>
+<p>当自身免疫性溶血性贫血由另一种疾病引起时，基础疾病的症状（例如淋巴结肿大触痛或发热）可能占主导地位。</p>
+<p>阵发性冷性血红蛋白尿症患者可能出现背部和腿部严重疼痛、头痛、呕吐和腹泻。尿液可能为深棕色。</p>
+<h5 id="h24-h63">自身免疫性溶血性贫血的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>一旦血液检查显示患有贫血，医生会寻找病因。如果血液检查显示未成熟红细胞（网织红细胞）数目增加或者血涂片（让一滴血在一片载玻片上摊开并在显微镜下检查）显示血细胞受到破坏的迹象，则医生会怀疑红细胞破坏量增加。或者，血液检查可能显示红细胞被破坏后生成的胆红素数量增加，触珠蛋白（可与从破裂红细胞中释放出的血红蛋白结合）数量减少。</p>
+<p>自身免疫性溶血性贫血的确诊依赖血液检查发现特定抗体量增加，包括与红细胞结合的抗体（直接抗球蛋白试验或直接库姆斯试验）或者存在于血液液体成分的抗体（间接抗球蛋白试验或间接库姆斯试验）。还有其他检查有助于判定破坏红细胞的自身免疫反应的原因。</p>
+<h5 id="h24-h64">自身免疫性溶血性贫血的治疗</h5>
+<ul>
+<li>
+<p>输血</p>
+</li>
+<li>
+<p>类固醇</p>
+</li>
+<li>
+<p>有时需实施脾切除术</p>
+</li>
+<li>
+<p>对于阵发性冷性血红蛋白尿症，应避免寒冷</p>
+</li>
+<li>
+<p>有时使用免疫抑制剂</p>
+</li>
+</ul>
+<p>当红细胞破坏严重时，需要输血。然而，输血不能治疗贫血的病因，只能暂时缓解贫血。</p>
+<p>泼尼松等类固醇通常是治疗温抗体型自身免疫性溶血性贫血的首选药物。开始用大剂量，经过多周或多个月逐渐减量。</p>
+<p>如果类固醇治疗无效或类固醇引起了不可耐受的副作用，下一步的治疗通常是使用利妥昔单抗或其他抑制免疫系统的药物，或进行脾切除手术（脾切除术）。有时免疫抑制剂与类固醇联合使用。切脾的原因是因为脾脏是抗体包被的红细胞被破坏的主要场所。</p>
+<p>冷抗体型溶血性贫血通常可通过避免症状触发因素或治疗潜在的致病疾病（如淋巴瘤）来治疗。有时会给予药物，例如利妥昔单抗单用或与化疗药物或阻断补体系统的药物（sutimlimab）联合使用。对重度病例可采用血浆分离术（血浆置换）去除致病抗体。在儿童中，阵发性冷性血红蛋白尿（一种冷性溶血性贫血）可能无需治疗即可自行消退。</p>
+<h4 id="h24-h65">葡萄糖-6-磷酸脱氢酶 (G6PD) 缺乏症</h4>
+<p>葡萄糖-6-磷酸脱氢酶 (G6PD) 缺乏症是一种遗传性疾病，可在急性疾病发作或使用某些药物后出现红细胞破坏（溶血）。</p>
+<ul>
+<li>
+<p>G6PD 缺乏症由参与红细胞代谢的一种酶存在遗传缺陷所致。</p>
+</li>
+<li>
+<p>G6PD 缺乏症导致红细胞在发生某些疾病或使用某些药物后被破坏。</p>
+</li>
+<li>
+<p>红细胞破坏引起的症状包括皮肤和眼白发黄、尿色深，有时会出现背痛或腹痛。</p>
+</li>
+<li>
+<p>一项血液检查可以评估 G6PD 酶的水平。</p>
+</li>
+<li>
+<p>通常无需治疗，但 G6PD 缺乏症患者应避免使用某些药物和物质。</p>
+</li>
+</ul>
+<p>G6PD 是一种对维持血红蛋白稳定性具有重要作用的酶。血红蛋白是红细胞内含有的蛋白质，使红细胞能够从肺部携带氧并运送到身体各处。G6PD
+有助于保护血红蛋白免受感染应激或使用某些药物或物质引起的损伤。G6PD 缺乏症患者遗传了负责生成 G6PD
+的基因内的一处缺陷，因此这种酶在血细胞中的数量不足。</p>
+<p>G6PD 缺乏症具有 X 连锁特点，这意味着患病人群主要是男性，该缺陷基因的携带者多为女性。然而，G6PD 基因的活性变化很大，因此在一些人中，G6PD
+起作用但未达到正常水平，而在另一些人中，它根本不起作用。</p>
+<p>这种缺陷常见于有非洲或美国黑人血统的男性。也常见于祖先来自地中海盆地的人群（例如意大利人、希腊人、阿拉伯人和西班牙系犹太人）以及亚裔人群。</p>
+<p>G6PD 缺乏症会缩短红细胞存活时间。当 G6PD
+缺乏症患者因病毒或细菌感染或者糖尿病酮症酸中毒等原因而生病时，其红细胞迅速分解。这些红细胞破坏性发作（溶血危象）通常自行消退。</p>
+<p>暴露于某些药物和其他物质后也可能出现红细胞破坏。这些药物和物质包括拉布立海、伯氨喹、水杨酸类、磺胺类、硝基呋喃类、非那西丁、萘、一些维生素 K
+衍生物、氨苯砜、非那吡啶、萘啶酸、亚甲蓝，在某些情况下还包括蚕豆。</p>
+<h5 id="h24-h66">G6PD 缺乏症的症状</h5>
+<p>在大多数病例中，红细胞破坏性发作轻微，不会引起任何症状。但当酶缺乏更严重时，可能出现黄疸（皮肤和眼白发黄）、尿色深、疲劳、呼吸短促等症状。有些人会出现背痛和/或腹痛。</p>
+<h5 id="h24-h67">G6PD 缺乏症的诊断</h5>
+<ul>
+<li>
+<p>G6PD 活性的血液检查</p>
+</li>
+<li>
+<p>血涂片评估</p>
+</li>
+</ul>
+<p>如果患者在感染性疾病发病期间出现黄疸或患者之前使用了已知会触发疾病发作的药物，则医生会怀疑 G6PD
+缺乏症。进行包括血涂片在内的血液检查，以查看红细胞是否分解。如果是，医生会检测红细胞内的 G6PD 活性。医生会在血细胞分解期间检测 G6PD
+活性，然后在停止分解后再次检测。</p>
+<p>G6PD 缺乏症筛查可对有该病风险的人群进行。</p>
+<h5 id="h24-h68">G6PD 缺乏症的治疗</h5>
+<ul>
+<li>
+<p>支持性治疗</p>
+</li>
+<li>
+<p>停止使用可能导致溶血的药物或物质</p>
+</li>
+<li>
+<p>避免已知的触发因素</p>
+</li>
+</ul>
+<p>通常无需治疗，患者只需等待红细胞数量恢复正常即可。如果疾病发作严重，患者可能需住院接受吸氧或静脉输液等治疗。有时需输血。</p>
+<p>医生建议患者停用可能导致溶血发作的任何药物或物质，并避免使用可能触发疾病发作的药物或物质。</p>
+<h4 id="h24-h69">镰状细胞病</h4>
+<h5 id="h24-h70">（血红蛋白 S 病）</h5>
+<p>小知识</p>
+<p>镰状细胞病是血红蛋白（红细胞中的携氧蛋白）的一种遗传性基因异常，其特征是红细胞呈镰刀（新月）形并且异常红细胞大量被破坏造成慢性贫血。</p>
+<ul>
+<li>
+<p>患者会有贫血，有时出现黄疸。</p>
+</li>
+<li>
+<p>长骨、腹部和胸部疼痛提示镰状细胞病危象。</p>
+</li>
+<li>
+<p>贫血、发热、气短和低氧水平加重可能提示急性胸部综合征，这是镰状细胞病的主要并发症。</p>
+</li>
+<li>
+<p>电泳可用于确定患者是否患镰状细胞病。</p>
+</li>
+<li>
+<p>避免可能导致危象的活动并快速控制感染及其他疾病有助于控制危象。</p>
+</li>
+</ul>
+<p>镰状细胞病是红细胞中的血红蛋白的遗传性基因异常，会导致红细胞畸形，容易被身体过早破坏。它们会阻塞小血管，阻碍血液流向组织，造成疼痛和器官损伤。</p>
+<p>镰状细胞病最常影响有非洲或美国黑人血统的人群。携带 1
+个镰状细胞病基因拷贝的人属于镰状细胞性状携带者。有镰状细胞性状者并不一定会发生镰状细胞病，但他们出现尿血等某些并发症的风险的确会增大。携带 2
+个镰状细胞病基因拷贝的人会患上镰状细胞病。</p>
+<p>红细胞形态</p>
+<p>正常红细胞柔软呈碟形，边缘比中间厚。一些遗传性疾病，红细胞变成球形（遗传性球形红细胞增多症）、卵形（遗传性椭圆形红细胞增多症）、或镰刀形（镰状细胞病）。</p>
+<p>镰状细胞病，红细胞含有异常的血红蛋白（携氧的蛋白质）。这种异常的血红蛋白被称为血红蛋白 S。当红细胞中含有血红蛋白
+S，容易变形为镰刀状，柔韧性变差。但是并非所有红细胞均为镰刀状。当患者感染或者血氧含量低时，镰刀状的细胞增多。</p>
+<p>镰状细胞很脆弱，存活时间较短。受损细胞也会从循环中清除。因为镰状细胞僵硬并粘在一起，所以难以通过最小的血管（毛细血管），导致血流阻塞，降低毛细血管阻塞部位组织氧供给。血流阻塞可以导致疼痛，并且随时间延长，可以导致脾脏、肾脏、脑、骨骼和其他器官损害。可能出现肾衰竭和心力衰竭。</p>
+<p>隐性残疾：镰状细胞病</p>
+<p>视频</p>
+<h5 id="h24-h71">镰状细胞病的症状</h5>
+<p>镰状细胞病患者总是存在一定程度的贫血（常引起疲乏、无力和苍白），并可能出现轻度黄疸（皮肤和眼白发黄）。一些患者会出现很少的其他症状。而另一部分患者则有严重、反复发作的症状，可以致残甚至早死。</p>
+<h6 id="h24-h72">镰状细胞性状</h6>
+<p>在有镰状细胞性状的人群中，红细胞不易碎，不易破裂。镰状细胞性状不会导致疼痛危象。</p>
+<p>有镰状细胞性状者发生慢性肾病和肺栓塞的风险增大。罕见情况下，患者会尿中带血。有镰状细胞性状者发生极罕见类型肾癌的风险也会增大。有镰状细胞性状的个体预期寿命正常。</p>
+<h6 id="h24-h73">镰刀细胞危象</h6>
+<p>任何减少血液中氧气含量的情况、低温或疾病都可能引发镰状细胞病危象（也称为病情加重）。镰状细胞疼痛（血管阻塞）危象是指症状加重的发作，可能包括贫血加重、疼痛（通常发生在胸部或四肢长骨）、有时会出现气短以及多个器官功能恶化。腹痛可能很严重，可出现呕吐，应立即考虑脾隔离症或肝隔离症。有时会出现其他并发症，包括：</p>
+<ul>
+<li>
+<p>再生障碍性危象：在感染某些病毒期间，骨髓停止生成红细胞</p>
+</li>
+<li>
+<p>急性胸部综合征：由肺毛细血管阻塞或感染所致</p>
+</li>
+<li>
+<p>急性脾或肝隔断（细胞在某器官内大量积聚）：脾或肝迅速肿大</p>
+</li>
+</ul>
+<p>急性胸部综合征可发生于任何年龄人群，但在儿童中最为常见。它通常表现为重度疼痛和呼吸困难。急性胸部综合征可致命。</p>
+<p>在儿童中，镰状细胞在脾内引起的急性隔断（隔断危象）可能导致脾脏肿大和贫血加重。急性肝（肝脏）隔断较少见，但可发生于任何年龄。</p>
+<h6 id="h24-h74">并发症</h6>
+<p>大多数镰状细胞病患者在儿童期出现脾脏肿大，因为镰状细胞会被捕获在脾内。到青春期后，脾脏受损严重以致萎缩，失去功能。因为脾脏有助于抵抗感染，所以镰状细胞病患者更容易发生肺炎球菌肺炎和其他感染。特别是病毒感染可以减少红细胞生成，因此贫血更为严重。</p>
+<p>肝脏会终生逐渐肿大（引起上腹饱胀感），红细胞碎片中的色素容易形成胆结石。</p>
+<p>心脏通常会肥大，而肥大的心脏不能将血液有效泵入全身，从而可能导致心力衰竭。心脏杂音比较常见。</p>
+<p>患镰状细胞病的儿童常表现为躯干相对较短，而手臂、腿、手指、足趾较长。骨和骨髓的改变可以导致骨痛，特别是手足部位。可能出现关节痛，髋关节可能损害严重而需要换髋。</p>
+<p>皮肤循环不好可以导致下肢特别是踝部溃疡。年轻男性可能会持续勃起，多有疼痛感（阴茎异常勃起）。阴茎异常勃起发作可能会永久性损害阴茎，使其无法再勃起。血管阻塞可以导致中风而损害神经系统。老年患者的肺和肾功能可能会恶化。</p>
+<h5 id="h24-h75">镰状细胞病的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>血红蛋白电泳</p>
+</li>
+<li>
+<p>产前检查</p>
+</li>
+</ul>
+<p>医生怀疑镰状细胞病时，会通过血液检查来判定。显微镜下检查会发现血液中有镰刀形红细胞和红细胞被破坏的碎片。</p>
+<p>也需进行另一项血液检查——血红蛋白电泳。电泳应用电流来区分不同类型的血红蛋白，从而发现异常的血红蛋白。</p>
+<p>可能需要进一步的检查，这取决于危象中患者出现的特殊症状。例如，如果患者出现呼吸困难或发烧，可进行胸部 X 光检查。</p>
+<h5 id="h24-h76">镰状细胞病筛查</h5>
+<p>患者的亲属要进行血液检查，因为他们也可能患有镰状细胞病或者携带镰状细胞性状。发现镰状细胞性状对于患者的计划生育很重要，可以判定他们小孩患镰状细胞病的风险。</p>
+<p>在美国，新生儿通常会接受镰状细胞病或镰状细胞性状携带的血液筛查。</p>
+<p>可在怀孕早期进行胎儿筛查，并允许对有生育镰状细胞病子女风险的夫妻进行产前咨询。通过羊膜穿刺或者绒毛活检获得胎儿细胞，并检测其是否存在镰状细胞基因。</p>
+<h5 id="h24-h77">镰状细胞病的治疗</h5>
+<ul>
+<li>
+<p>治疗目标是预防危象</p>
+</li>
+<li>
+<p>治疗危象及其病因</p>
+</li>
+</ul>
+<p>治疗目标是：</p>
+<ul>
+<li>
+<p>预防危象</p>
+</li>
+<li>
+<p>控制贫血</p>
+</li>
+<li>
+<p>缓解症状</p>
+</li>
+</ul>
+<p>干细胞移植可治愈镰状细胞病。病人可以接受没有镰状细胞病的家族成员或其他供者的骨髓或者干细胞移植。这种移植可能是治愈性的。</p>
+<p>基因治疗现已可用，它是将正常基因植入到前体细胞（产生血细胞的细胞）中的技术。基因疗法可能具有治愈作用。</p>
+<h6 id="h24-h78">预防镰状细胞危象</h6>
+<p>镰状细胞病的患者应该尽量避免可降低血氧含量的活动，即使发生轻微疾病（如病毒感染）也要尽快就医。由于患者的感染风险增大，因此应接种针对肺炎球菌、脑膜炎球菌、流感和
+B 型流感嗜血杆菌感染的疫苗。还建议接种新冠病毒疫苗。儿童通常需要口服青霉素，至少服用至 5 岁。</p>
+<p>药物可以帮助控制镰状细胞病。例如，羟基脲会增加主要见于胎儿的一种血红蛋白生成量，从而减少发生镰刀样变的红细胞数量。因此它可以降低镰状细胞危象和急性胸部综合征的发生频率。</p>
+<p>有助于控制镰状细胞病症状和并发症的其他药物有 L-谷氨酰胺和 crizanlizumab。</p>
+<h6 id="h24-h79">控制贫血</h6>
+<p>可以给予叶酸治疗，叶酸是帮助身体生成新的红细胞的一种维生素。</p>
+<p>输血可能会纠正该贫血。</p>
+<h6 id="h24-h80">治疗镰状细胞危象</h6>
+<p>镰状细胞危象可能需要住院治疗。患者按需吸氧、接受静脉（静脉内）补液并使用药物缓解疼痛。可能给予输血和吸氧。应治疗可能引起危象的疾病，如感染。</p>
+<h5 id="h24-h81">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>美国镰状细胞病协会</li>
+</ol>
+<h4 id="h24-h82">血红蛋白 C、S-C 和 E 病</h4>
+<p>血红蛋白 C、S-C 和 E 病是遗传性疾病，特征为影响红细胞内血红蛋白（携带氧气的蛋白质）的基因突变。这些红细胞比其他红细胞更快被破坏，导致慢性贫血。</p>
+<h5 id="h24-h83">血红蛋白 C 病</h5>
+<p>血红蛋白 C 病大多见于有非洲或美国黑人血统的人群。在美国，有非洲或美国黑人血统的人群中有 2%～3% 携带血红蛋白 C
+病致病基因的一个拷贝。然而，必须同时有 2 个异常基因才能发病。</p>
+<p>一般来说，症状少见。贫血严重性不等。本病患者可出现脾脏肿大和轻度黄疸，但不会出现危象，这与镰状细胞病不同。</p>
+<p>胆结石是血红蛋白 C 病的常见并发症。</p>
+<h5 id="h24-h84">血红蛋白 S-C 病</h5>
+<p>血红蛋白 S-C 病是一种镰状细胞病，见于同时有 1 个镰状细胞病基因和 1 个血红蛋白 C 病基因者。血红蛋白 S-C 病比血红蛋白 C
+病更常见，其症状与镰状细胞贫血相似，但贫血程度通常较轻，急性疼痛发作和危及生命的并发症发生频率较低，或出现较晚。但患者可能会出现肾脏疾病、脾脏肿大、眼后部出血（视网膜出血）和髋关节损伤。</p>
+<h5 id="h24-h85">血红蛋白 E 病</h5>
+<p>血红蛋白 E 病主要影响有东南亚血统的人群。该病可导致轻度贫血，但不会出现镰状细胞病和血红蛋白 C 病的任何其他症状。</p>
+<h5 id="h24-h86">血红蛋白 C、S-C 和 E 病的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>血红蛋白电泳</p>
+</li>
+</ul>
+<p>诊断血红蛋白 C、S-C 和 E 病需进行血液检查。医生会采集血样在显微镜下检查。红细胞具有各种异常形状，这些疾病患者的血样中也可观察到其他异常。</p>
+<p>也可进行另一项血液检查，称为血红蛋白电泳。电泳应用电流来区分不同类型的血红蛋白，从而发现异常的血红蛋白。还采用高效液相色谱法来区分血红蛋白的这些变体。</p>
+<h5 id="h24-h87">血红蛋白 C、S-C 和 E 病的治疗</h5>
+<ul>
+<li>偶尔输血</li>
+</ul>
+<p>治疗因症状和严重程度而不同。有些人不需治疗。</p>
+<p>血红蛋白 C 病患者在极少见的情况下需要输血，但通常不需要治疗。</p>
+<p>如果需要治疗血红蛋白 S-C 病，其治疗方法类似于镰状细胞病。</p>
+<p>大多数血红蛋白 E 病患者不需治疗。但重症患者可能需要定期输血或切除脾脏。</p>
+<h4 id="h24-h88">缺铁性贫血</h4>
+<p>小知识</p>
+<p>缺铁性贫血是生成红细胞所需要的储存铁减少或者缺失造成。</p>
+<ul>
+<li>
+<p>过度失血是最常见的原因。</p>
+</li>
+<li>
+<p>患者可以出现虚弱、气短和苍白。</p>
+</li>
+<li>
+<p>血液检查可以发现铁水平低下。</p>
+</li>
+<li>
+<p>补铁用于恢复正常铁水平。</p>
+</li>
+</ul>
+<p>缺铁性贫血通常缓慢发病，因为身体储存的铁需要几个月时间才能耗竭。随着储存铁下降，骨髓逐渐减少红细胞的产生。当储存耗竭时，红细胞不仅数量减少，而且体积异常小、颜色苍白。</p>
+<p>缺铁是贫血最常见的原因之一，失血是成年人缺铁最常见的原因。在男性和已停经的女性中，缺铁通常提示消化道出血。在有月经周期的女性中，月经出血是缺铁的最常见原因。在婴儿期、幼儿期、女孩青春期、怀孕期等铁需求增长的人生阶段，铁缺乏症也可能归因于饮食含铁量太少。消化道内铁吸收减少（称为吸收不良）的病因很多，最常见的是乳糜泻。</p>
+<p>您知道吗……</p>
+<ul>
+<li>在美国，因为许多食物中添加了铁，所以因为饮食中铁含量少造成的贫血罕见。</li>
+</ul>
+<h5 id="h24-h89">缺铁性贫血的症状</h5>
+<p>缺铁性贫血的症状往往逐渐出现，与其他贫血导致的症状类似。这些症状包括疲劳、无力和苍白。</p>
+<p>许多重度缺铁性贫血患者有异食癖。有异食癖的患者渴望消化一些东西，最常见的是冰，但有时是非食物，诸如污垢、粘土、白垩。</p>
+<h5 id="h24-h90">缺铁性贫血的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>一旦医生诊断贫血，常常会检查有无缺铁。缺铁患者的红细胞往往体积小、颜色苍白。血液铁和转铁蛋白（运送红细胞外铁的蛋白质）水平需要测定和比照。</p>
+<p>实验室检测</p>
+<p>血液铁蛋白检测</p>
+<p>实验室检测</p>
+<p>铁检测</p>
+<p>最准确的缺铁的检查是测定血铁蛋白（储存铁的蛋白质）水平。铁蛋白水平低提示缺铁。然而，有时铁蛋白水平也可能给出错误提示，因为其在发生肝损伤、炎症、感染或癌症时会虚假升高（从而表现为正常）。</p>
+<h5 id="h24-h91">缺铁性贫血的治疗</h5>
+<ul>
+<li>
+<p>止血</p>
+</li>
+<li>
+<p>铁剂</p>
+</li>
+</ul>
+<p>因为过度出血是缺铁最常见的原因，第一步是确定出血来源并止血。</p>
+<p>正常饮食铁摄入通常不能代偿慢性出血造成的铁流失，并且身体的铁储量很小。因此，失铁必须通过摄入铁剂来补充。</p>
+<p>通过补铁来纠正缺铁性贫血通常需要 3～6 周，即使出血停止后仍需补充。通常需口服铁剂。铁剂可使大便变暗或变黑，并常引起便秘。</p>
+<p>隔日服用铁补充剂吸收效果最佳，副作用也最小。铁剂不应与食物同服。补充维生素 C（橙汁或维生素 C
+补充剂）可能有助于铁的吸收。乳制品或钙补充剂会阻碍铁的吸收，应与铁剂分开服用。</p>
+<p>补铁通常持续至血细胞恢复正常后 6 个月，以补充身体储量。有时，如果需要大量补铁或患者无法耐受口服铁剂，则可通过静脉给予铁剂。</p>
+<p>需要定期检查血液以确定补铁是否充分。</p>
+<p>治疗缺铁可以纠正异食癖。</p>
+<h4 id="h24-h92">地中海贫血</h4>
+<h5 id="h24-h93">（地中海贫血；重型和轻型地中海贫血）</h5>
+<p>地中海贫血是组成血红蛋白（红细胞中的携氧蛋白）的 4 个氨基酸链之一生成失衡导致的一组遗传性疾病。</p>
+<ul>
+<li>
+<p>症状取决于地中海贫血的类型。</p>
+</li>
+<li>
+<p>部分患者出现黄疸、腹胀或腹部不适。</p>
+</li>
+<li>
+<p>诊断通常需要特殊的血红蛋白检测。</p>
+</li>
+<li>
+<p>轻度地中海贫血可能不需要治疗，但是重度地中海贫血可能需要骨髓移植。</p>
+</li>
+</ul>
+<p>血红蛋白由 2 对珠蛋白链组成。正常情况下，成年人有 1 对 α 链和 1 对 β
+链。有时，这些链中的一条或多条会减少或缺失。地中海贫血根据受累的链分类。2 种主要类型是：</p>
+<ul>
+<li>
+<p>α-地中海贫血（α 珠蛋白链受累）</p>
+</li>
+<li>
+<p>β-地中海贫血（β 珠蛋白链受累）</p>
+</li>
+</ul>
+<p>α-地中海贫血最常见于非洲、地中海或东南亚血统的人群。β-地中海贫血最常见于有地中海、中东、东南亚或印度血统的人群。</p>
+<p>地中海贫血根据其严重程度分类。</p>
+<p>β-地中海贫血的分类依据是患者是否需要持续输血（输血依赖型）或不需要持续输血（非输血依赖型）。</p>
+<ul>
+<li>
+<p>轻型地中海贫血或地中海贫血携带者是指无症状或仅有轻度贫血且不需要输血的患者。</p>
+</li>
+<li>
+<p>重型地中海贫血是指患有最严重类型地中海贫血的患者，其珠蛋白链生成完全缺失或严重减少，并伴有重度贫血，需要输血。</p>
+</li>
+</ul>
+<h5 id="h24-h94">地中海贫血的症状</h5>
+<p>所有地中海贫血有相似症状，但是严重性不等。</p>
+<p>轻型 α 地中海贫血和轻型 β 地中海贫血，常常表现为轻度贫血，没有症状。</p>
+<p>在重型
+α-地中海贫血中，患者有中度或重度贫血症状，包括疲劳、气短、苍白和脾脏肿大（引起饱胀感和腹部不适）。如果α链缺失，胎儿会出现重度贫血、心力衰竭和称为胎儿水肿的肿胀。如果不进行宫内输血，许多胎儿会在出生前死亡或死产。</p>
+<p>在重型
+β-地中海贫血（输血依赖型β地中海贫血，有时也称为库利贫血）中，患者有重度贫血症状（如疲劳、虚弱和气短），也可能会出现黄疸（导致皮肤和眼白发黄）、皮肤溃疡和胆结石。患者也可能出现脾脏肿大。过度活跃的骨髓可以导致一些骨骼（特别是头面部）增厚扩大。而四肢长骨可能变弱，容易骨折。</p>
+<p>重型
+β-地中海贫血的儿童可能生长更缓慢，发育成熟较正常减缓。因为铁吸收增加并常常需要输血（补充了更多的铁），过多的铁可以累积，并沉积在心肌，最终导致铁超负荷疾病和肝损伤、心力衰竭及过早死亡。</p>
+<h5 id="h24-h95">地中海贫血的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>血红蛋白电泳</p>
+</li>
+<li>
+<p>产前检查</p>
+</li>
+</ul>
+<p>诊断地中海贫血需要进行血液检查。医生会测量血细胞计数并在显微镜下检查血样。可观察到红细胞的特征性异常。</p>
+<p>也需进行另一项血液检查——血红蛋白电泳。电泳应用电流来区分不同类型的血红蛋白，从而发现异常的血红蛋白。取一滴血液检查血红蛋白电泳可能有助于诊断，但也可能不能明确诊断，特别是对于
+α 地中海贫血。因此，诊断通常基于基因检测和确定遗传模式。</p>
+<p>可进行基因检测，以在出生前发现地中海贫血。</p>
+<h5 id="h24-h96">地中海贫血的治疗</h5>
+<ul>
+<li>
+<p>有时输血、切除脾脏或采用铁螯合疗法</p>
+</li>
+<li>
+<p>干细胞移植</p>
+</li>
+</ul>
+<p>轻型地中海贫血患者不需要治疗。</p>
+<p>更严重的地中海贫血可能需要手术切除脾脏（脾切除术）、输血或铁螯合疗法。螯合疗法可从血液中去除过多的铁。铁螯合剂可通过口服（地拉罗司或去铁酮）或者皮肤下（皮下）或静脉（静脉内）输注（去铁胺）的方式给药。</p>
+<p>罗特西普可用于减少 β-地中海贫血患者的输血需求。</p>
+<p>有些重型地中海贫血患者可能需要干细胞移植。</p>
+<h5 id="h24-h97">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>库利贫血基金会</li>
+</ol>
+<h4 id="h24-h98">维生素缺乏性贫血</h4>
+<h5 id="h24-h99">（巨幼红细胞性贫血）</h5>
+<p>维生素缺乏性贫血是维生素B12或叶酸水平低或缺失造成。</p>
+<ul>
+<li>
+<p>患者可以出现虚弱、气短和苍白。</p>
+</li>
+<li>
+<p>可能出现神经功能障碍。</p>
+</li>
+<li>
+<p>血液检查可以发现提示维生素缺乏性贫血的异常细胞。</p>
+</li>
+<li>
+<p>需要补充缺乏的维生素。</p>
+</li>
+</ul>
+<p>维生素 B12 缺乏和叶酸缺乏可导致巨幼细胞性贫血。巨幼细胞性贫血，骨髓生成大而异常的红细胞（巨幼细胞）。</p>
+<p>维生素 B12 缺乏症或叶酸缺乏症的最常见病因是饮食中缺乏维生素（例如，素食）或消化道不能吸收相应的维生素。<strong>恶性贫血</strong> 是由影响维生素 B12
+吸收的自身免疫性疾病引起的一种维生素 B12 缺乏症。叶酸缺乏症有时是由用于治疗癌症的药物引起，或与大量饮酒有关。</p>
+<h5 id="h24-h100">维生素缺乏性贫血的症状</h5>
+<p>维生素 B12 缺乏或叶酸缺乏导致的贫血症状是缓慢出现的，类似于其他类型贫血的症状，例如疲劳、虚弱和苍白。维生素 B12
+缺乏症也可以引起神经功能障碍，导致刺痛、感觉丧失和无力。重度维生素 B12 缺乏症可能会引起意识模糊。在老年人中，维生素 B12
+缺乏症引起的贫血可能会因这一症状而被误诊为痴呆。</p>
+<h5 id="h24-h101">维生素缺乏性贫血的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>一旦血液检查显示患有贫血，应进行化验以确定病因是否为维生素 B12
+或叶酸缺乏。如果在显微镜下检查血样时观察到大红细胞和多层（高节段性）中性粒细胞（一类白细胞），应怀疑维生素 B12
+或叶酸缺乏引起的贫血。也可出现白细胞和血小板数目减少，特别是患者长时间存在维生素缺乏性贫血时。</p>
+<p>测定血液中 B12 维生素和叶酸的含量，也可能进行其他检查来确定维生素 B12 缺乏症的病因。</p>
+<h5 id="h24-h102">维生素缺乏性贫血的治疗</h5>
+<ul>
+<li>补充维生素 B12 或叶酸</li>
+</ul>
+<p>对于维生素 B12 或叶酸缺乏导致的贫血，治疗方法是补充缺乏的维生素。</p>
+<p>一般来说，维生素 B12 通过注射给药，特别是在严重缺乏或无法从消化道吸收该维生素时。开始，每天注射或者每周注射，持续数周直至血液维生素 B12
+水平恢复正常。然后一个月注射一次。维生素 B12 还可以每日鼻喷，或者片剂含于舌下，或片剂口服。维生素 B12 缺乏导致贫血的患者可能需要终生服用维生素
+B12 补充剂。</p>
+<p>叶酸可以每日服用一片。</p>
+<h3 id="h24-h103">血管异常引起的出血</h3>
+<h4 id="h24-h104">血管异常引起的出血概述</h4>
+<p>出血可能归因于以下方面的异常</p>
+<ul>
+<li>
+<p>血小板</p>
+</li>
+<li>
+<p>凝血因子</p>
+</li>
+<li>
+<p>血管</p>
+</li>
+</ul>
+<p>胶原蛋白对维持体内血管的强健具有重要作用。如果胶原蛋白异常或者血液内的异常物质进入血管壁，血管会变弱，容易出血。</p>
+<p>脆弱的血管导致皮下出血，使皮肤上出现微小的红色、紫色或棕色斑点（瘀点），稍大些的斑点看起来像淤血（紫癜），更大的看起来是一块青紫区域（瘀斑）。这在肤色较浅的人中可能为红色或紫色，在肤色较深的人中为棕色或黑色。血管脆弱引起的大多数疾病都不会造成严重失血。但遗传性出血性毛细血管扩张症是一个例外。</p>
+<p>血管内胶原蛋白异常可见于坏血病（由于饮食中缺乏维生素 C）、埃勒斯-
+当洛综合征以及其他罕见的遗传性结缔组织疾病（包括马凡综合征、成骨不全症和弹力纤维性假黄瘤），导致这些疾病患者的出血风险增大。</p>
+<p>血管也可能会由于异常蛋白质沉积于血管壁（如淀粉样变性、冷球蛋白血症和高丙种球蛋白血症性紫癜）或者由于炎症（如自身免疫性血管炎）而变得脆弱。例如，出血是免疫球蛋白
+A 相关性血管炎（幼年期常见的一种小血管炎症）的一个显著特征。</p>
+<p>通常，医生可以根据症状和检查确定出血是否由血管异常引起。有时，需要特殊检查来确认导致血管异常的疾病。</p>
+<p>治疗侧重于尽可能控制出血并提供支持性护理。许多患者需要铁治疗来弥补因反复的粘膜出血导致的铁流失（参见缺铁性贫血的治疗）。有些患者需要输血。</p>
+<h4 id="h24-h105">引起瘀青或出血的蛋白质疾病</h4>
+<p>导致血液中出现异常蛋白质或血液中某些正常蛋白质含量异常的疾病会导致血管脆性增加。当这些脆性增加的血管破裂时，患者皮肤上会出现红色或紫色瘀伤（紫癜）。可引起紫癜的疾病包括</p>
+<ul>
+<li>
+<p>淀粉样变性</p>
+</li>
+<li>
+<p>冷球蛋白血症</p>
+</li>
+<li>
+<p>高丙种球蛋白血症性紫瘢</p>
+</li>
+<li>
+<p>高粘滞综合征</p>
+</li>
+</ul>
+<h5 id="h24-h106">淀粉样变性</h5>
+<p>淀粉样变性引起蛋白质发生淀粉样改变，沉积在皮肤和皮下组织的血管内，这可能会增加血管的脆性，导致出现红色或紫色瘀伤，常见于手臂。如果患者出现眼周皮肤青紫或仅在轻揉后即出现瘀青，医生可能会怀疑淀粉样变性。医生可能会进行血液检查以寻找血液内的淀粉样物质，也会从腹壁脂肪或任何受影响器官的组织中取样检查，以确诊淀粉样变性。治疗取决于淀粉样变性的严重程度和哪些其他组织受累。</p>
+<h5 id="h24-h107">冷球蛋白血症</h5>
+<p>当血液变凉时（例如流经手臂和腿部时），血液中的异常免疫球蛋白（抗体）聚集成簇，发生冷球蛋白血症。这些异常的蛋白质被称为冷球蛋白。冷球蛋白在血管中聚集成簇时，血管可能会渗漏，导致皮肤瘀青并出现淡红疮。冷球蛋白可通过实验室检查发现。治疗基础疾病可缓解本病的症状。</p>
+<p>冷球蛋白血症</p>
+<p>这张照片显示冷球蛋白血症引起的皮肤瘀伤和红疮。</p>
+<p>经出版商允许。摘自 Deitcher S. <em>临床血液病学图谱</em> 。由 JO Armitage 编辑。费城，《当代医学》，2004 年。</p>
+<h5 id="h24-h108">高丙种球蛋白血症性紫瘢</h5>
+<p>在高丙种球蛋白血症性紫瘢患者中，血管因与血液中免疫球蛋白水平高相关的炎症而受损（血管炎）。这种疾病主要见于女性。下肢反复出现小的、凸起的红紫色斑。这些斑会留下小的残留的棕色斑点。很多患者有基础免疫疾病的临床表现，如干燥综合征或系统性红斑狼疮（狼疮）。</p>
+<p>医生通常会进行血液检查。通常检查显示一种免疫球蛋白（称为 IgG）升高。医生也可能需要采集皮肤样本进行检测（活检）。</p>
+<p>医生会治疗基础疾病。</p>
+<h5 id="h24-h109">免疫球蛋白 A 相关性血管炎</h5>
+<p>免疫球蛋白 A 相关性血管炎（亨诺赫-
+舍恩莱因紫癜）是多发于儿童并主要影响小血管的炎症。该病累及皮肤、关节、肠道和肾脏。通常形成外观为红紫色隆起和斑点的皮疹，最常见于小腿和臀部。</p>
+<p>医生会进行血液检查和皮肤活检。发现炎症和免疫球蛋白 A (IgA) 沉积可确诊该病。</p>
+<p>免疫球蛋白 A 相关性血管炎的许多症状可自行消退。医生用止痛药治疗血管炎症引起的关节疼痛。可能需要皮质类固醇和免疫抑制剂来治疗肾脏炎症。</p>
+<h5 id="h24-h110">高粘滞综合征</h5>
+<p>患者体内存在过多的某些血液蛋白质（免疫球蛋白）时会出现高粘滞性综合征，最常见的原因是血癌，例如巨球蛋白血症或多发性骨髓瘤。免疫球蛋白过多会导致血液粘度增加（变稠），使其流过血管的速度减慢。高粘滞性综合征会限制血液流向皮肤、手指、脚趾、鼻子和脑。血管充血并可能渗漏，导致皮肤变色。</p>
+<p>经常流鼻血和牙龈出血是最常见的症状，但当血液变得非常粘稠时，有时会发生心力衰竭或中风。医生可进行血液检查，包括测定血液粘度。</p>
+<p>由于血液高粘度而有症状的患者需接受血浆分离术治疗。血浆置换术是从人身上抽取血液后置入机器，在其中将血液的细胞部分与液体部分（血浆）进行分离。丢弃含有致病蛋白的血浆，然后将血细胞回输给患者。</p>
+<p>为治疗基础血癌，也可能需要化疗。</p>
+<h4 id="h24-h111">遗传性出血性毛细血管扩张症</h4>
+<h5 id="h24-h112">（Osler-Weber-Rendu 综合征）</h5>
+<p>遗传性出血性毛细血管扩张症是一种遗传性疾病，患者的血管畸形，导致血管脆性增加，容易出血。</p>
+<ul>
+<li>
+<p>扩张的血管（毛细血管扩张）主要存在于皮肤及口腔、鼻腔和消化道内壁。</p>
+</li>
+<li>
+<p>当血管破裂时，患者会出现这些血管的活动性出血，尤其是鼻腔内的血管。</p>
+</li>
+<li>
+<p>通过嘴唇和舌头上扩张血管的外观，医生通常会得到足够的信息来做出诊断。</p>
+</li>
+<li>
+<p>医生会给予止血治疗，并且如果出血导致贫血，则会给予患者铁剂或输血治疗。</p>
+</li>
+</ul>
+<p>皮下血管会破裂出血，导致出现小的红紫色斑点，尤其在面部、嘴唇、口腔和鼻腔的内壁，以及手指和脚趾尖。也可能会出现重度鼻出血。消化道和泌尿道、以及脑、肝、肺、脊髓等部位的小血管也可能受累，导致这些部位的出血。如果出血频繁发生，许多人会出现血液中铁含量低（缺铁性贫血）的情况。</p>
+<p>遗传性出血性毛细血管扩张症是一种遗传性疾病，这意味着患者会将突变基因传递给子女。其中部分基因已得到鉴定。</p>
+<h5 id="h24-h113">遗传性出血性毛细血管扩张症的症状</h5>
+<p>许多遗传性出血性毛细血管扩张症患者的动脉和静脉之间存在异常连接（动静脉畸形
+[AVM]）。这些异常连接会使血液远离某些组织（分流），导致其缺氧。例如，脑或脊髓内形成的 AVM 可导致癫痫发作、中风或瘫痪，肝脏 AVM
+可导致肝衰竭。血液分流以及出血所致贫血会使心脏工作强度加大，造成心力衰竭。如果 AVM
+位于肺内，流经肺部的血液获得的氧气不足，患者可能会出现气短，感觉疲劳或皮肤发绀。肺内的 AVM 也可能会使小血栓移至脑部，导致中风或短暂性脑缺血发作。</p>
+<p>遗传性出血性毛细血管扩张症示例</p>
+<p>遗传性出血性毛细血管扩张症（面部）</p>
+<p>这张照片显示遗传性出血性毛细血管扩张症患者面部肉眼可见的微小血管（毛细血管扩张）特写。</p>
+<p>这张照片显示遗传性出血性毛细血管扩张症患者面部肉眼可见的微小血管（毛细血管扩张）特写。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>遗传性出血性毛细血管扩张症（嘴唇）</p>
+<p>这张照片显示此遗传性出血性毛细血管扩张症患者的嘴唇和舌头上以及口腔周围出现肉眼可见的微小血管（毛细血管扩张）。</p>
+<p>这张照片显示此遗传性出血性毛细血管扩张症患者的嘴唇和舌头上以及口腔周围出现肉眼可见的微小血管（毛细血管扩张）。</p>
+<p>经出版商允许。摘自 Deitcher S. 临床血液病学图谱。由 JO Armitage 编辑。费城，《当代医学》，2004 年。</p>
+<p>手部毛细血管扩张</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>遗传性出血性毛细血管扩张症（面部）</p>
+<p>这张照片显示遗传性出血性毛细血管扩张症患者面部肉眼可见的微小血管（毛细血管扩张）特写。</p>
+<p>这张照片显示遗传性出血性毛细血管扩张症患者面部肉眼可见的微小血管（毛细血管扩张）特写。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>遗传性出血性毛细血管扩张症（嘴唇）</p>
+<p>这张照片显示此遗传性出血性毛细血管扩张症患者的嘴唇和舌头上以及口腔周围出现肉眼可见的微小血管（毛细血管扩张）。</p>
+<p>这张照片显示此遗传性出血性毛细血管扩张症患者的嘴唇和舌头上以及口腔周围出现肉眼可见的微小血管（毛细血管扩张）。</p>
+<p>经出版商允许。摘自 Deitcher S. 临床血液病学图谱。由 JO Armitage 编辑。费城，《当代医学》，2004 年。</p>
+<p>手部毛细血管扩张</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<h5 id="h24-h114">遗传性出血性毛细血管扩张症的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>影像学检查</p>
+</li>
+<li>
+<p>有时进行基因检测</p>
+</li>
+</ul>
+<p>对于面部、口周、手指、手掌和脚趾上存在典型血管扩张的患者，医生通常在考虑患者的家族史，明确有出血证据并有鼻出血史之后，作出遗传性出血性毛细血管扩张症的诊断。</p>
+<p>一旦疑诊该病，医生一般会做血液检查，明确有无缺铁性贫血。</p>
+<p>一旦医生作出遗传性出血性毛细血管扩张症的诊断，就会立即进行影像学检查，明确脑、肺、肝和肠内有无 AVM。</p>
+<p>实验室检测</p>
+<p>铁检测</p>
+<h6 id="h24-h115">筛查</h6>
+<p>AVM
+患者的家庭成员进入青春期时，医生会对其进行有关遗传性出血性毛细血管扩张症的筛查。筛查项目通常包括血液检查（用于确定有无贫血）以及肺、肝、脑的影像学检查。由于现已确定有些基因突变与遗传性出血性毛细血管扩张症有关，因此筛查项目可能也涉及基因检测。通常在青春期结束时再次筛查，之后每
+5 至 10 年筛查一次。</p>
+<h5 id="h24-h116">遗传性出血性毛细血管扩张症的治疗</h5>
+<ul>
+<li>
+<p>止血</p>
+</li>
+<li>
+<p>铁剂</p>
+</li>
+<li>
+<p>有时进行输血</p>
+</li>
+<li>
+<p>有时使用其他药物</p>
+</li>
+</ul>
+<p>遗传性出血性毛细血管扩张症的治疗目的是止住或预防出血。治疗方法可能包括：加压；使用可收缩血管的外用药物（收敛剂）；或使用激光束破坏鼻子或消化道内的渗漏血管。如果发生重度出血，则可能需要采用更具侵入性的治疗技术（包括手术）。</p>
+<p>肺内（有时也包括肝内）的 AVM
+可通过将一根柔韧细管（导管）插入一个小器械以封闭受影响血管的方式进行治疗。在这种操作中，医生插入导管，使导管通过患者的一条动脉进入通向 AVM
+的动脉。然后，医生通过导管传递一个小的弹簧栓子或一个塞子，以止住流经 AVM 的血流。</p>
+<p>出血几乎总是复发，导致缺铁性贫血。遗传性出血性毛细血管扩张症患者通常需要服用口服或静脉注射铁剂。患者也可能需要反复输血。有些人可能还需要服用可抑制血栓分解的药物（如氨基己酸或氨甲环酸），以尽可能减少出血。</p>
+<p>贝伐珠单抗、帕唑帕尼、泊马度胺或沙利度胺等其他药物可以降低异常血管的数量和密度。贝伐珠单抗已被证明可以降低鼻出血和消化道出血的发生率。泊马度胺也已被证明可以降低鼻出血和其他疾病相关症状的发生率。</p>
+<h5 id="h24-h117">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>CureHHT：有关遗传性出血性毛细血管扩张症的一般信息，包括研究和支持资源</li>
+</ol>
+<h4 id="h24-h118">单纯性紫癜</h4>
+<h5 id="h24-h119">（容易瘀伤）</h5>
+<p>单纯性紫癜是指因为血管脆弱而导致瘀伤增加。</p>
+<p>单纯性紫癜非常常见。病因不明。有些医生认为它可能是许多疾病的一个特征，但其他医生会认为它是一种正常的变异。</p>
+<p>阿司匹林和抗凝药（例如华法林）、体重轻、既往使用过皮质类固醇药物以及日光暴露可能会增加单纯性紫癜的发病风险。</p>
+<p>单纯性紫癜主要影响女性。患者虽无已知损伤却在大腿、臀部和上臂上出现瘀青。患者可能有同样容易瘀青的家庭成员。虽然医生常常会进行凝血系统检查以明确有无凝血功能异常，但目前没有发现异常（也可参见淤青和出血）。</p>
+<p>这种情况并不严重，没有必要进行治疗。但是，有时医生建议患者避免服用阿司匹林和含阿司匹林的药物。</p>
+<p>此外，皮下出血在老年人中可能更为常见（该病称为老年性紫癜）。老年性紫癜经常引起手部和前臂瘀青。</p>
+<p>老年性紫癜</p>
+<p>老年性紫癜是指皮肤某个区域出现瘀伤，常见于手臂和手部。</p>
+<p>SCIMAT/科学图片库</p>
+<h3 id="h24-h120">凝血功能障碍引起的出血</h3>
+<h4 id="h24-h121">血液凝血功能障碍性疾病概述</h4>
+<p>血凝块有助于止血。凝血功能障碍是指身体控制血凝块形成的功能发生障碍。这些功能障碍可能导致：</p>
+<ul>
+<li>
+<p>凝血过少，导致异常流血（出血）</p>
+</li>
+<li>
+<p>凝血过多，导致形成过多血凝块（血栓形成）</p>
+</li>
+</ul>
+<p>异常出血是指人太容易出现瘀伤和出血（也可参见淤青和出血以及如何凝血）。身体的以下部分发生病变可能会引起异常出血：</p>
+<ul>
+<li>
+<p>凝血（血液凝固）系统</p>
+</li>
+<li>
+<p>血管</p>
+</li>
+<li>
+<p>血小板（在凝血系统中发挥作用的细胞样小颗粒）</p>
+</li>
+</ul>
+<p>当身体不能生成足够数量能帮助凝血、阻止出血的蛋白质时，身体就会出现凝血功能障碍性疾病。这些蛋白质即所谓的凝血因子。所有的凝血因子均在肝脏中生成。肝脏需要维生素
+K 来制造某些凝血因子。</p>
+<p>有时，凝血异常会增加凝血风险（称为易栓症）。</p>
+<p>实验室检测</p>
+<p>凝血因子检测</p>
+<p>凝血功能障碍可能为：</p>
+<ul>
+<li>
+<p>遗传性的</p>
+</li>
+<li>
+<p>某些其他疾病的结果</p>
+</li>
+</ul>
+<p>凝血功能障碍偶尔也会自行发生（自发）。</p>
+<p>最常见的遗传性凝血功能障碍性疾病是：</p>
+<ul>
+<li>
+<p>血友病</p>
+</li>
+<li>
+<p>血管性血友病</p>
+</li>
+</ul>
+<p>由于另一种病症导致凝血功能障碍性疾病的主要原因是：</p>
+<ul>
+<li>
+<p>形成循环性抗凝物质（可降低特定凝血因子活性的抗体）</p>
+</li>
+<li>
+<p>弥散性血管内凝血 (DIC)</p>
+</li>
+<li>
+<p>重度肝脏疾病（包括肝硬化、肝炎、急性肝功能衰竭或妊娠期急性脂肪肝）</p>
+</li>
+<li>
+<p>维生素 K 缺乏症</p>
+</li>
+</ul>
+<h5 id="h24-h122">凝血功能检查</h5>
+<p>血小板计数是评估身体止血能力的常用检测指标之一。在少数情况下，医生会检查血小板的功能是否正常。</p>
+<p>还有一些检查可以评估正常凝血所需多种蛋白质（凝血因子）的总体协调功能。其中最常用的是凝血酶原时间 (PT) 和部分凝血活酶时间 (PTT)。</p>
+<p>也可以检测各种凝血因子的水平。</p>
+<p>实验室检测</p>
+<p>凝血酶原时间检测和 INR (PT/INR)</p>
+<p>实验室检测</p>
+<p>部分凝血活酶时间 (PTT) 检测</p>
+<h4 id="h24-h123">弥散性血管内凝血 (DIC)</h4>
+<p>小知识</p>
+<p>弥散性血管内凝血是血液中广泛形成小血栓，阻塞小血管的疾病。血栓增多，消耗了控制出血所需的血小板和凝血因子，导致过度出血。</p>
+<ul>
+<li>
+<p>可能的病因很多，包括感染、手术和分娩并发症。</p>
+</li>
+<li>
+<p>血栓过度形成之后会过量出血。</p>
+</li>
+<li>
+<p>检测血液中的凝血因子量。</p>
+</li>
+<li>
+<p>要治疗基础疾病。</p>
+</li>
+</ul>
+<p>（也可参见血液凝血功能障碍性疾病概述。）</p>
+<p>弥散性血管内凝血 (DIC)
+开始表现为血栓过度形成。这种血栓过度形成通常是由于某些物质进入血液造成，这些物质可能来源于疾病（诸如感染或某些癌症）或者分娩、死胎滞留或手术的并发症。存在重度头部损伤的患者或因休克、烧伤、冻伤、其他损伤、甚至毒蛇咬伤导致组织损伤的患者也有血栓过度形成的风险。</p>
+<p>由于凝血因子和血小板（在血液中循环的可帮助凝血的细胞碎片）耗竭，导致过度出血。</p>
+<p>DIC 可能：</p>
+<ul>
+<li>
+<p>突然发作</p>
+</li>
+<li>
+<p>缓慢发作</p>
+</li>
+</ul>
+<p>缓慢发作的 DIC 通常归因于癌症、动脉瘤或海绵状血管瘤（多条扩张的血管聚集在一起）。</p>
+<h5 id="h24-h124">DIC 的症状</h5>
+<p><strong>突然发作的 DIC</strong> 通常导致出血，可能很严重。若发生于手术或者分娩后，出血可能无法控制。出血可以发生于静脉注射部位或脑、消化道、皮肤、肌肉或体腔。</p>
+<p><strong>如果 DIC 发生缓慢</strong>
+（如癌症患者），静脉血栓（深静脉血栓形成）比出血更为常见。如果血栓在静脉（通常在腿部）内形成，病人可能出现相应部位的肿胀、发红，或疼痛。但是，有时无症状。静脉内形成的血栓可能脱落并移动（成为栓子）到肺部。肺部的血栓可能会使人呼吸短促。较少见的是，癌症患者的
+DIC 会导致动脉血栓形成，从而引发中风、心脏病发作（心肌梗死）或外周动脉血栓栓塞。</p>
+<h5 id="h24-h125">DIC 的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>用于诊断 DIC 的血液检查</p>
+<p>凝血因子检测</p>
+<p>D-二聚体检测</p>
+<p>凝血因子检测</p>
+<p>D-二聚体检测</p>
+<p>血液检查可提示血样中的血小板数目下降（血小板在凝血时耗尽），血液凝固需要更长时间。</p>
+<p>如果检查结果显示血浆
+D-二聚体的数量异常增加（D-二聚体是在血栓分解时释放的一种物质，该物质增多表明当前的血栓形成量比往常增加）并且通常伴有纤维蛋白原（血液凝固时会消耗的一种蛋白质）水平偏低或下降，则可确诊为
+DIC。</p>
+<h5 id="h24-h126">DIC 的治疗</h5>
+<ul>
+<li>基础疾病的治疗</li>
+</ul>
+<p>患者的基础疾病必须明确（是产科问题、感染或是癌症）并予以纠正。病因纠正后凝血问题可以纠正。</p>
+<p>突然发作的 DIC 可危及生命，应进行急救。输注血小板和凝血因子，以补充耗竭的血小板和凝血因子并止血。</p>
+<p>慢性轻度 DIC 常常表现为血栓而非出血，此时可以使用肝素减缓血栓形成。</p>
+<h4 id="h24-h127">血友病</h4>
+<p>小知识</p>
+<p>血友病是因以下两种血液凝血因子之一缺乏而引起的遗传性出血性疾病：凝血因子 VIII 或凝血因子 IX。</p>
+<ul>
+<li>
+<p>一些不同的基因异常可导致血友病。</p>
+</li>
+<li>
+<p>血友病患者会意外出血或轻微损伤后出血。</p>
+</li>
+<li>
+<p>诊断有赖于血液检查。</p>
+</li>
+<li>
+<p>输血可以纠正缺乏的凝血因子。</p>
+</li>
+</ul>
+<p>凝血因子是血液中的蛋白质，可通过相互作用帮助血液凝固，从而止住出血。人体有多种不同的凝血因子（也可参见如何凝血）。</p>
+<p>血友病有两种主要类型。</p>
+<ul>
+<li>
+<p>甲型血友病约占 80% 的病例，属于凝血因子 VIII 缺乏。</p>
+</li>
+<li>
+<p>乙型血友病属于凝血因子 IX 缺乏。</p>
+</li>
+</ul>
+<p>这两类血友病的出血模式和后果类似。</p>
+<p>血友病因几种不同的基因异常所致。此类基因异常表现为性连锁，这意味着基因异常遗传自母亲，且大多数患者为男性（另见 X 连锁遗传）。</p>
+<p>您知道吗……</p>
+<ul>
+<li>跟男性不一样，血友病几乎不会影响女性。</li>
+</ul>
+<h5 id="h24-h128">血友病的症状</h5>
+<p>主要症状是过度出血。出血可能进入关节或肌肉，存在于腹部或颅内，或来自切口、牙科手术、或手术。血友病儿童容易出现皮肤青紫。</p>
+<p>出血的严重程度取决于特定的基因异常如何影响 VIII 因子或 IX 因子的凝血活性。</p>
+<ul>
+<li>
+<p>轻度血友病：凝血活性是正常值的 5% 至 49%</p>
+</li>
+<li>
+<p>中度血友病：凝血活性是正常值的 1% 至 5%</p>
+</li>
+<li>
+<p>重度血友病：凝血活性低于正常值的 1%</p>
+</li>
+</ul>
+<h6 id="h24-h129">轻度血友病</h6>
+<p>轻度血友病患者可能尚未得到诊断。然而，这些人可能在手术、拔牙，或者重度损伤后出现较预期更严重的出血。</p>
+<h6 id="h24-h130">中度血友病</h6>
+<p>中度血友病患者很少出现自发性出血，但手术或损伤可能会导致不受控的致命出血。中度血友病的首次出血发作通常出现在婴儿满 18 个月之前。轻微损伤后可能出血。</p>
+<h6 id="h24-h131">重度血友病</h6>
+<p>当血友病达到重度时，轻微损伤后或没有明显原因即可出现严重出血和反复出血。</p>
+<p>重度血友病的首次出血通常在分娩过程中或分娩后即刻出现。婴儿可能会出现头皮下积血（头颅血肿）或在包皮环切术时出血过多。</p>
+<p>甚至肌肉注射导致的出血也可以造成大片青紫和积血（血肿）。反复发生的关节和肌肉内出血可能导致畸形，进而造成残疾。出血可以导致舌底部肿胀直至阻塞气道，导致呼吸困难。轻微头部撞击可以导致大量脑出血或脑和颅骨之间大量出血，导致脑损伤和死亡。</p>
+<h5 id="h24-h132">血友病的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>对于不明原因出血或损伤后出血量超过预期的儿童（尤其是男孩），医生会怀疑血友病。</p>
+<p>血液检查可确定此人的凝血速度是否异常减慢。如果减慢，进一步血液检查检测因子 VIII 和因子 IX 的水平会确定血友病的诊断，并确定其类型和严重程度。</p>
+<p>实验室检测</p>
+<p>凝血因子检测</p>
+<p>某些专科中心可对可能携带异常基因的女性进行基因检测，并能进行产前胎儿检测。</p>
+<h5 id="h24-h133">血友病的治疗</h5>
+<ul>
+<li>补充缺乏的凝血因子</li>
+</ul>
+<p>血友病患者应避免诱发出血的情况，并避免使用干扰血小板功能的药物（例如，阿司匹林和非甾体抗炎药
+[NSAID]）。应特别注意牙齿保健以避免拔牙。如果轻型血友病患者需要牙科或其他手术，氨基己酸或去氨加压素等药物可以用于暂时改善身体止血的能力，以避免输血。</p>
+<p>通常，治疗方法包括输血补充缺乏的凝血因子。正常情况下这些因子存在于血液的液体成分（血浆）中。凝血因子可通过血浆的浓缩或纯化从捐赠的血液中获得。血浆纯化后获得的凝血因子经处理以灭活可能存在于捐赠血浆中的大部分病毒。</p>
+<p>凝血因子也可在实验室中制备。这些人造的凝血因子被称为高度纯化的重组浓缩因子。因子 VIII 和因子 IX
+的重组形式均有提供。由于重组形式并不来自于人类供者，因此不同于从供者血液分离的因子，不存在轻微的感染风险。</p>
+<p>治疗的剂量、频度和疗程取决于出血的部位和严重程度。凝血因子也可以用于手术前预防出血或在刚出现出血表现时。</p>
+<p>甲型血友病可以使用艾美赛珠单抗（一种与因子 IX 和因子 X 结合，在无因子 VIII 的情况下使血液凝结的药物）治疗。</p>
+<p>一种基因疗法可用于治疗甲型和乙型血友病。</p>
+<p>部分血友病患者对输注的凝血因子产生了抗体，这些抗体可以破坏凝血因子。这样会造成凝血因子替代治疗的效果下降。如果血友病患者血液中发现抗体，可能需要增加重组因子或血浆浓聚物的剂量，或者可能需要使用不同类型的凝血因子或免疫抑制药物降低抗体水平。</p>
+<p>Concizumab、Marstacimab 和 Fitusiran 等药物可用于 A 型和 B
+型血友病患者，无论其是否存在抑制物。它们在凝血过程的不同环节发挥作用，以减轻因子 VIII 水平低下或抑制物破坏凝血因子输注的影响。Emicizumab
+本身是一种抗体，其功能类似于因子 VIII，可用于预防携带因子 VIII 抑制物的患者出血。</p>
+<h5 id="h24-h134">血友病的预防</h5>
+<p>家庭成员应该接受检查，了解他们是否携带异常基因。</p>
+<h5 id="h24-h135">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>美国国家出血性疾病基金会：有关出血性疾病的综合信息，包括教育计划、研究、宣传和社区资源</li>
+</ol>
+<h4 id="h24-h136">循环性抗凝物质引起的凝血功能障碍</h4>
+<p>有时人体免疫系统的功能障碍使其产生抗体，攻击人体自身的组织（自身抗体）而不是攻击外来异物或危险物质。这类疾病叫做自身免疫疾病。</p>
+<p>循环性抗凝物质通常为自发形成的自身抗体（针对自己并且病因未知）并降低特定凝血因子（一种有助于凝血的蛋白质）的活性，因此引起过度出血（也可参见血液凝血功能障碍性疾病概述）。例如，免疫系统可能会产生一种自身抗体对抗凝血因子
+VIII 或凝血因子 V。这些抗体被称为循环性抗凝物质，因为它们在血流中随血液移动（循环）。</p>
+<p>循环性抗凝物质通常导致过度出血。然而，一些具有某些类型的循环性抗凝物质的人群会出现动脉或静脉内血栓而不是过度出血。这种血栓可能会阻断血液的流动，造成发红和肿胀以及由血管供应的组织的损伤。</p>
+<p>出血过多且凝血检查结果异常的患者，怀疑其体内产生了循环性抗凝物质。</p>
+<p>治疗可能包括使用抑制无血友病患者自身抗体产生的药物。</p>
+<h5 id="h24-h137">因子 VIII 和因子 IX 抑制剂</h5>
+<p>约 30% 重度甲型血友病患者体内形成凝血因子 VIII 的抗体。形成该抗体是患者为了治疗血友病而反复暴露于正常 VIII
+因子后出现的一种并发症。类似地，重度乙型血友病患者体内可形成凝血因子 IX 的抗体，但这仅发生在 2% 至 3% 左右的患者中。</p>
+<p>VIII 因子自身抗体偶尔也可能出现在无血友病的人群中。例如，VIII
+因子抗凝物质可能出现在刚刚分娩的女性或患有自身免疫性疾病的人群，如类风湿关节炎或系统性红斑狼疮。有时候，无明显基础疾病的老年人也会出现 VIII
+因子抗凝物质。</p>
+<p>具有 VIII 因子抗凝物质的人群可出现危及生命的出血。</p>
+<p>需进行血液检查，包括测定 VIII 因子或 IX 因子的数量。</p>
+<p>实验室检测</p>
+<p>凝血因子检测</p>
+<p>在产后女性中，自身抗体可自然消失。否则，非血友病患者可能接受环磷酰胺、类固醇（有时也称为糖皮质激素或皮质类固醇）或利妥昔单抗等药物治疗，以抑制自身抗体的产生。正在出血的具有
+VIII 因子抗体的人群也可给予活化 VII 因子治疗。</p>
+<p>对于携带因子 VIII 或因子 IX 同种抗体的血友病患者，目前有几种药物可用于控制出血。Concizumab、Marstacimab 和
+Fitusiran 等药物可用于 A 型和 B 型血友病患者，无论其是否存在抑制物。它们在凝血过程的不同环节发挥作用，以减轻因子 VIII
+水平低下或抑制物破坏凝血因子输注的影响。Emicizumab 本身是一种抗体，其功能类似于因子 VIII，可用于预防携带因子 VIII 抑制物的患者出血。</p>
+<h4 id="h24-h138">不常见的遗传性凝血功能障碍</h4>
+<p>血友病是最常见的遗传性凝血功能障碍（也可参见血液凝血功能障碍性疾病概述）。血友病与某些凝血因子（帮助凝血、阻止出血的蛋白质）的遗传性缺乏有关。甲型血友病，缺乏凝血因子
+VIII，而乙型血友病，缺乏凝血因子 IX 。然而，还有极少数人存在其他凝血因子的遗传性缺乏。例如，缺乏凝血因子 II、V、VII、X、XI 或
+XIII。大多数这类疾病通过常染色体隐性方式遗传。换句话说，此人需要接受两个异常基因，一个来自父亲，一个来自母亲。</p>
+<p>缺乏这些凝血因子的人群容易出现瘀伤，出血后很难止住（也可参见瘀伤和出血）。如果无血友病患者在损伤或手术后很难控制出血，则可能表明患者存在不常见的凝血功能障碍。对于出现瘀伤或出血难以控制的人群，医生会对其采集血样，以测定凝血因子水平。</p>
+<p>实验室检测</p>
+<p>凝血因子检测</p>
+<p>治疗方法取决于具体缺乏哪种因子，但通常包括补充缺乏的凝血因子。其他一些凝血障碍包括：</p>
+<h5 id="h24-h139">凝血因子 XI 缺乏症</h5>
+<p>在罕见的遗传性凝血功能障碍性疾病中，凝血因子 XI 缺乏症最为常见。半数左右的凝血因子 XI 缺乏症病例发生在东欧犹太裔人群中。凝血因子 XI
+缺乏症对男性和女性都有影响，并可能导致损伤或手术后（多为牙科手术）出血。与甲型或乙型血友病相比，该病引起的自发出血通常少见且轻微。</p>
+<h5 id="h24-h140">α2-抗纤溶酶缺乏症</h5>
+<p>α2-抗纤溶酶可阻断纤溶酶的活性，纤溶酶存在于血液中，可帮助溶解血栓。在罕见的遗传病中，α2-抗纤溶酶水平严重偏低，可能会发生过度出血。对于其他引起过度出血的原因均已排除的患者，医生可测定
+α2-抗纤溶酶水平。氨基己酸或氨甲环酸用来控制或预防出血。</p>
+<h3 id="h24-h141">凝血过程</h3>
+<h4 id="h24-h142">如何凝血</h4>
+<p>小知识</p>
+<p><strong>止血</strong> 是指机体使受损血管停止出血的过程。止血过程包括凝血。</p>
+<ul>
+<li>
+<p>凝血不足可能会导致轻微损伤过多出血</p>
+</li>
+<li>
+<p>过度凝血可能会阻塞没有出血的血管</p>
+</li>
+</ul>
+<p>这个系统任何一部分的异常都会导致过度出血或过度凝血，两者都很危险。如果凝血功能差，即使血管的轻微损伤都可能会导致重度失血。如果凝血过度，关键部位的小血管可能会被血栓阻塞。脑血管阻塞可引起中风，通往心脏的血管阻塞可导致心脏病发作。腿部、骨盆或腹部的静脉血栓脱落的碎片可通过血流移动到肺内并阻塞肺内的大动脉（肺栓塞）。身体具有控制机制，以限制凝血和溶解不再需要的血栓。</p>
+<p>止血包含三个主要过程：</p>
+<ul>
+<li>
+<p>血管收缩</p>
+</li>
+<li>
+<p>血液内有助于凝血的细胞样颗粒（血小板）活化</p>
+</li>
+<li>
+<p>血液中与血小板一同帮助凝血的蛋白质（凝血因子）活化</p>
+</li>
+</ul>
+<p>血凝块：堵塞破损部位</p>
+<p>当损伤导致血管壁破损时，血小板激活。其形态从圆形变为棘形，黏附于破损血管壁并互相黏附，开始堵塞破损的血管壁。它们还可以与其他血液蛋白相互作用而形成纤维蛋白。纤维蛋白链形成网捕获更多血小板和血细胞，形成血栓封闭破损血管。</p>
+<p>血凝块：堵塞破损部位</p>
+<p>视频</p>
+<h5 id="h24-h143">血管因素</h5>
+<p>受损血管收缩使血液流出速度减缓，并启动凝血过程。同时，血管外血液堆积（血肿）压迫血管，防止进一步出血。</p>
+<h5 id="h24-h144">血小板因素</h5>
+<p>一旦血管壁发生损伤，一系列反应激活血小板，使其黏附于受损区域。将血小板黏附于血管壁的“胶水”是 von Willebrand
+因子，后者是血管壁细胞合成的大分子蛋白质。蛋白胶原和凝血酶作用于受损部位，诱导血小板黏附在一起。随着受损部位血小板的聚集，它们形成网，封闭受损部位。血小板形态由圆形变为棘形，并释放蛋白质和其他物质，捕获更多的血小板和凝血蛋白，从而使血栓增大形成血凝块。</p>
+<h5 id="h24-h145">凝血因子</h5>
+<p>实验室检测</p>
+<p>凝血因子检测</p>
+<p>血凝块的形成也需要激活一系列凝血因子，它们是主要由肝脏合成的蛋白质。目前发现的凝血因子超过 12
+种。它们在一系列复杂的化学反应中相互作用，最终生成凝血酶。凝血酶将纤维蛋白原（正常情况下溶解于血液中的一种凝血因子）转变为长链纤维蛋白，从血小板血栓辐射成网状，捕获更多血小板和血细胞。纤维蛋白链使血栓体积增大并将其固定，以堵塞受损的血管壁。</p>
+<p>几种肝病（如肝硬化或肝衰竭）可减少凝血因子的生成量，增加过度出血的风险。肝脏需要维生素 K 来合成某些凝血因子，因此维生素 K 缺乏症可导致过度出血。</p>
+<h5 id="h24-h146">停止凝血</h5>
+<p>血栓形成与抗血栓（即在血管愈合后停止凝血并溶解血栓）的反应相平衡。如果没有这种控制系统，轻微的血管损伤可能会引发遍及全身的广泛性凝血——这实际上已在某些疾病中出现（参见瘀伤和出血）。</p>
+<h5 id="h24-h147">药物和血栓</h5>
+<p>药物和身体控制出血（止血）的能力之间的关系比较复杂。身体形成血栓的能力对于止血来说是至关重要的，但过度凝血会增加心脏病发作、中风或肺栓塞的发病风险。许多药物，无论是有意还是无意，都会影响身体形成血栓的能力。</p>
+<p>有些人形成血栓的风险比较高，需要专门进行药物治疗以降低该风险。药物可降低血小板的粘性，使它们不会积聚在一起堵塞血管。举例来说，可干扰血小板活性的药物包括阿司匹林、噻氯匹定、氯吡格雷、普拉格雷、阿昔单抗、替格瑞洛和替罗非班。</p>
+<p>对于其他有血栓形成风险的人群，可以使用抗凝药，这类药物能抑制名为凝血因子的血液蛋白的作用。虽然抗凝药常被称为“血液稀释剂”，但其实它们并不能稀释血液。常用的抗凝药包括华法林（口服）和肝素注射剂。直接口服抗凝药
+(DOAC) 可直接抑制凝血酶或活化凝血因子 X，这些都是凝血所需的强效蛋白质。举例来说，DOAC 包括达比加群、阿哌沙班、依杜沙班和利伐沙班。</p>
+<p>使用华法林或肝素的患者必须接受密切的医学监测。医生会频繁进行血液检查（测定凝血时间）以监测这些药物的效果，并根据检查结果调整用药剂量。剂量太小不能防止血栓形成，剂量太大会引起重度出血。其他类型的抗凝药，如低分子量肝素（如达肝素、依诺肝素和替扎肝素）不需要过多的监测。服用
+DOAC 的患者不需频繁接受实验室凝血功能检查。</p>
+<p>如果患者体内已经形成血栓，可用溶栓药物（溶纤维蛋白药）帮助溶解。链激酶、组织纤溶酶原激活剂等溶栓药物有时用于治疗血栓引起的心脏病发作和中风。这些药物可挽救生命，但也可导致患者面临重度出血的风险。肝素作为降低血栓形成风险的药物使用，但有时却似乎会矛盾地意外起到激活血小板的作用，从而增加凝血风险（肝素诱导性血小板减少症-
+血栓形成）。</p>
+<p>单独使用雌激素，或作为口服避孕药使用，均可意外起到导致血栓过度形成的作用。天门冬酰胺酶等某些抗癌药（化疗药物）也会增加血栓形成风险。</p>
+<h4 id="h24-h148">瘀伤和出血</h4>
+<p>小知识</p>
+<p>损伤后皮肤青紫或出血是正常的（也可参见如何凝血）。然而，有些人患有某种疾病，使他们很容易出现瘀伤或出血。有时出血并没有任何明显的触发事件或损伤。自发性出血可发生于身体的几乎任何部位，但最常见于口鼻和消化道。</p>
+<p>血友病患者经常发生关节或肌肉出血。大多数情况下，出血是轻微的，但也可以严重到危及生命。然而，如果出血发生于脑中，即使是轻微的出血也很危险。</p>
+<p>某些症状可能提示出血性疾病：</p>
+<ul>
+<li>
+<p>原因不明的鼻出血（鼻衄）</p>
+</li>
+<li>
+<p>月经过量或延长（月经过多）</p>
+</li>
+<li>
+<p>轻微划伤、抽血、小型外科或牙科手术、或刷牙、用牙线清洁后出血时间延长</p>
+</li>
+<li>
+<p>不明原因的皮肤痕迹，包括浅色皮肤上小的红色或紫色点和深色皮肤上小的棕色点（瘀点），浅色皮肤上红色或紫色斑块及深色皮肤上的棕色斑块（紫癜），瘀伤（瘀斑）或小血管变宽，在皮肤或粘膜下可见（毛细血管扩张）</p>
+</li>
+</ul>
+<p>提示出血性疾病的皮肤症状</p>
+<p>手部毛细血管扩张</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>瘀点（口）</p>
+<p>瘀点是口腔中的红色小斑点。</p>
+<p>瘀点是口腔中的红色小斑点。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>瘀斑（瘀伤）</p>
+<p>这里的瘀斑是腿上看到的紫色大块瘀伤。</p>
+<p>这里的瘀斑是腿上看到的紫色大块瘀伤。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>手部毛细血管扩张</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>瘀点（口）</p>
+<p>瘀点是口腔中的红色小斑点。</p>
+<p>瘀点是口腔中的红色小斑点。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>瘀斑（瘀伤）</p>
+<p>这里的瘀斑是腿上看到的紫色大块瘀伤。</p>
+<p>这里的瘀斑是腿上看到的紫色大块瘀伤。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>有时由于其他原因进行的实验室检查可提示患者有易出血倾向。</p>
+<h5 id="h24-h149">瘀伤和出血的病因</h5>
+<p>三个要素可帮助受损血管止血：血小板（帮助凝血的细胞样血液颗粒）；凝血因子（主要由肝脏、也由血管内壁某些细胞生成的蛋白质）；血管缩窄（收缩）。这些要素中有任何一个出现异常都可导致过度出血或瘀伤：</p>
+<ul>
+<li>
+<p>血小板疾病，包括血小板太少（血小板减少症）、血小板太多以及血小板功能缺陷</p>
+</li>
+<li>
+<p>凝血因子活性下降（例如由于血友病、肝病、维生素 K 缺乏症或使用某些药物）</p>
+</li>
+<li>
+<p>血管的缺陷</p>
+</li>
+</ul>
+<p>引起瘀伤和出血的血小板疾病首先导致浅色皮肤出现小的红色或紫色点，深色皮肤出现小的棕色点（称为瘀点）。之后，如果疾病加重就可能发生出血。血液中凝血因子减少通常会导致出血和瘀伤。血管缺陷通常引起浅色皮肤上出现红色或紫色斑块及深色皮肤上棕色斑块，而不是出血。</p>
+<h6 id="h24-h150">老年性紫癜和单纯性紫癜</h6>
+<p>由于皮肤血管脆弱而容易发生或发生过度的瘀伤很常见。单纯性紫癜在女性中常见。老年人容易发生老年性紫癜。瘀伤往往见于大腿、臀部和上臂。然而，他们并没有过度出血的其他症状，并且血液检查结果是正常的。这类状况不严重，无需治疗。</p>
+<h6 id="h24-h151">常见原因</h6>
+<p>总的来说，容易出血的<strong>最常见病因</strong> 包括：</p>
+<ul>
+<li>
+<p>重度血小板缺乏症</p>
+</li>
+<li>
+<p>使用抑制凝血的药物（抗凝药），包括肝素、华法林和直接口服抗凝药</p>
+</li>
+<li>
+<p>肝病（导致凝血因子产生不足）</p>
+</li>
+</ul>
+<p>血小板缺乏症可归因于骨髓产生的血小板不足或者血小板过度被破坏（例如由于脾脏肿大、某些药物或感染）。</p>
+<p>有血栓形成倾向的人可能需要使用肝素、华法林或直接口服抗凝药（包括达比加群、阿哌沙班、依杜沙班和利伐沙班）以减弱这种倾向（参见药物和血栓）。然而，有时这些药物会过度地降低身体的凝血能力，患者因此会出血和/或出现瘀伤。</p>
+<p>肝脏是生成凝血因子的重要场所，并有助于调节凝血功能，因此肝病患者（如肝炎或肝硬化）往往容易出血。</p>
+<h6 id="h24-h152">不常见原因</h6>
+<p>血友病是指身体无法足量生成某种凝血因子的遗传性疾病。轻微创伤后，患者的深层组织（如肌肉、关节和腹腔后部）通常会过度出血。出血还可发生在脑内，而这可能是致命的。</p>
+<p>某些疾病可触发全身的凝血系统。这并不会引起全身各处形成血栓，但血小板和凝血因子会很快耗尽，从而发生出血。该过程被称为弥散性血管内凝血
+(DIC)，它可以由许多状况引发，包括重度感染、重度损伤、分娩以及某些癌症。DIC 患者通常已经住院。他们由于针刺而过度出血，并且往往有明显的消化道出血。</p>
+<p>过度出血的某些病因</p>
+<p>过度出血的某些病因</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>过度出血的某些病因病因</th>
+<th>举例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>血小板疾病</td>
+<td></td>
+</tr>
+<tr>
+<td>血小板数目减少</td>
+<td>再生障碍性贫血肝硬化伴脾脏增大进展迅速的 DIC溶血尿毒综合征人类免疫缺陷病毒 (HIV)</td>
+</tr>
+<tr>
+<td>感染免疫性血小板减少症白血病可引起血小板受到破坏的药物（包括肝素、奎尼丁、奎宁、磺胺类药物、磺酰脲类药物或利福平）血栓性血小板减少性紫癜</td>
+<td></td>
+</tr>
+<tr>
+<td>血小板数目增加（这往往导致过度凝血但有时会导致过度出血）</td>
+<td>原发性血小板增多症</td>
+</tr>
+<tr>
+<td>血小板功能障碍</td>
+<td>慢性肾病可引起血小板功能障碍的药物（包括阿司匹林或其他 NSAID） 多发性骨髓瘤血管性血友病</td>
+</tr>
+<tr>
+<td>凝血障碍</td>
+<td></td>
+</tr>
+<tr>
+<td>获得性的</td>
+<td>抗凝药（抑制凝血的药物），包括肝素、华法林或 DOAC（例如，达比加群、阿哌沙班、艾多沙班和利伐沙班）进展缓慢的 DIC肝脏疾病维生素 K</td>
+</tr>
+<tr>
+<td>缺乏症</td>
+<td></td>
+</tr>
+<tr>
+<td>遗传性的</td>
+<td>血友病 血管性血友病</td>
+</tr>
+<tr>
+<td>血管疾病</td>
+<td></td>
+</tr>
+<tr>
+<td>获得性的</td>
+<td>免疫球蛋白 A 相关性血管炎维生素 C 缺乏症</td>
+</tr>
+<tr>
+<td>遗传性的</td>
+<td>结缔组织病（如马凡氏综合征）遗传性出血性毛细血管扩张症</td>
+</tr>
+<tr>
+<td>DIC = 弥散性血管内凝血；DOAC = 直接口服抗凝药；HIV = 人类免疫缺陷病毒；NSAID = 非甾体类抗炎药。</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>DIC = 弥散性血管内凝血；DOAC = 直接口服抗凝药；HIV = 人类免疫缺陷病毒；NSAID = 非甾体类抗炎药。</p>
+<h5 id="h24-h153">瘀伤和出血的评估</h5>
+<p>医生首先要努力确定患者的症状是否的确显示其容易出血或过度出血。如果是这样的话，他们需要寻找可能的病因。以下信息可以帮助患者了解何时需要去就医以及就医过程中会发生什么。</p>
+<h6 id="h24-h154">警示体征</h6>
+<p>对容易瘀伤或出血的人，某些症状和特征需要引起关注。它们包括：</p>
+<ul>
+<li>
+<p>严重失血的症状，如出汗、虚弱、头晕或眩晕、恶心或极度口渴</p>
+</li>
+<li>
+<p>妊娠或近期分娩</p>
+</li>
+<li>
+<p>感染的征象，如发烧、寒战、腹泻或感觉全身不舒服</p>
+</li>
+<li>
+<p>头痛、意识混乱或者其他与脑或神经系统相关的突发症状</p>
+</li>
+</ul>
+<h6 id="h24-h155">何时就医</h6>
+<p>出现警示征象的患者如果仍在出血或失血超过一定的量应该立即就医。虽无警示征象但注意到容易出血或瘀伤者应该联系他们的医生。医生基于他们的症状和其他因素决定何时需要就医。通常情况下，感觉不舒服或有出血的风险因素，如肝病或使用某些药物，或有出血性疾病家族史的人，应在一至两天内看医生。感觉尚好，但有少量鼻出血且可自行止血，或在皮肤上有瘀伤或斑点的人可根据实际情况看医生。</p>
+<h6 id="h24-h156">医生会怎么做</h6>
+<p>医生首先询问有关患者症状和病史的问题。医生接下来进行体检。在病史和体格检查中的发现有时会提示出血或瘀伤的病因，但通常需要进行实验室检查。</p>
+<p>医生会询问出血的类型，包括频繁鼻出血、刷牙时牙龈出血、咳血（咯血）、大便或小便有血或黑色柏油样大便（黑便）。医生还询问其他症状，包括腹痛和腹泻（提示消化道疾病）、关节疼痛（提示结缔组织病）以及月经没来和晨吐（提示怀孕）。医生会询问是否正在服用已知可增加出血风险的药物（如阿司匹林、吲哚美辛、肝素或华法林）。如果服用华法林的患者容易出血（尤其是在近期增加了剂量时），很可能是由于用药引起的。医生会询问是否患有可能会导致凝血障碍的疾病，例如：</p>
+<ul>
+<li>
+<p>重度感染、癌症、肝病（如肝硬化或肝炎）、人类免疫缺陷病毒感染（HIV 感染）、怀孕、系统性红斑狼疮（狼疮）或慢性肾病</p>
+</li>
+<li>
+<p>有过量或异常出血史或者需要输血</p>
+</li>
+<li>
+<p>有过度出血的家族史</p>
+</li>
+</ul>
+<p>患者会被问及关于饮酒或静脉注射 (IV) 违禁药品的问题。酗酒是肝病的风险因素，静脉注射违禁药品是 HIV 感染的风险因素。</p>
+<p>有过度出血家族史的人有可能患有遗传性出血性疾病，例如遗传性出血性毛细血管扩张症、血友病或血管性血友病。然而，并非所有患有这些疾病的人都了解该疾病的家族史。</p>
+<p>体格检查时，医生会检查生命体征（体温、血压和心率）。这些体征可以提供严重疾病的早期迹象，特别是低血容量或感染。如果同时出现心率偏快和低血压，则提示出血导致血容量低。发烧提示出现感染。</p>
+<p>医生会检查皮肤和黏膜（鼻、口腔和阴道）以寻找出血征象。进行直肠指检以寻找消化道出血。医生还会寻找活动时压痛、局部肿胀等体征，这些可能提示更深层组织出血。颅内出血的人可能出现意识混乱、颈部僵硬或神经系统异常（如头痛、视觉问题或虚弱）。出血的部位可能会为寻找病因提供线索。浅表部位（包括皮肤和黏膜）出血提示血小板或血管有问题。另一方面，深部组织出血则提示凝血问题。</p>
+<p>进一步的检查结果可以帮助医生确定病因。腹腔积液（腹水）、脾脏肿大（脾肿大）以及皮肤和／或眼睛变黄（黄疸）提示出血由肝病引起。怀孕或近期分娩的女性，或者休克患者或有发热、寒战及其他严重感染征象的患者均有发生弥散性血管内凝血的风险。儿童出现发烧和消化不良（特别是血性腹泻）提示溶血性尿毒症综合征。腿部皮疹、关节痛和消化不良提示免疫球蛋白
+A 相关性血管炎。</p>
+<h6 id="h24-h157">检查</h6>
+<p>大多数过度出血患者需要接受血液检查。初期的检查包括</p>
+<ul>
+<li>
+<p>全血细胞计数（包括血小板计数），可评估血样中的所有细胞成分</p>
+</li>
+<li>
+<p>外周血涂片（在显微镜下检查血样，以观察血细胞是否受损、异常或未成熟）</p>
+</li>
+<li>
+<p>凝血酶原时间 (PT) 和部分凝血活酶时间 (PTT)，可衡量凝血因子的活性</p>
+</li>
+</ul>
+<p>这些检查属于筛查试验，旨在确定凝血系统是否正常。如果这些检查中有一项显示异常，往往需要额外的检查以确定病因。</p>
+<p>确认出血是由 HIV 感染或是肝炎所引起时可能需要进行其他的血液检查。如果医生怀疑是骨髓病变，则可能需要进行骨髓活检。</p>
+<p>进行<strong>影像学检查</strong> 通常旨在发现出血性疾病患者的内出血。例如，有重度头痛、头部损伤或意识障碍的患者应接受头部计算机断层扫描
+(CT)。而腹部疼痛的患者应接受腹部 CT。</p>
+<p>凝血系统检测</p>
+<p>凝血因子检测</p>
+<p>凝血酶原时间检测和 INR (PT/INR)</p>
+<p>部分凝血活酶时间 (PTT) 检测</p>
+<p>凝血因子检测</p>
+<p>凝血酶原时间检测和 INR (PT/INR)</p>
+<p>部分凝血活酶时间 (PTT) 检测</p>
+<h5 id="h24-h158">瘀伤和出血的治疗</h5>
+<p>依据容易瘀伤和出血的特定病因进行治疗。例如：</p>
+<ul>
+<li>
+<p>治疗癌症和感染</p>
+</li>
+<li>
+<p>停用导致出血的药物</p>
+</li>
+<li>
+<p>若有维生素缺乏症，则给予维生素</p>
+</li>
+<li>
+<p>肝病患者有时需使用维生素 K 或接受新鲜冰冻血浆输血</p>
+</li>
+</ul>
+<p>出血非常严重的患者需要静脉补液，有时需要输血。血小板计数非常低的患者通常需要输注血小板。在确定凝血障碍患者缺乏某种凝血因子之前，医生可能会给予包含各种凝血因子的新鲜冰冻血浆。一旦确定了所缺乏的因子，就可给患者单独输注该凝血因子。</p>
+<p>由于皮肤及血管脆弱而容易瘀伤者不需要治疗，尽管医生有时会建议避免服用阿司匹林和非甾体类抗炎药 (NSAID)。</p>
+<h5 id="h24-h159">老年人须知：瘀伤和出血</h5>
+<p>老年人可能更易出现瘀伤。随着年龄的增长，皮肤会变薄，同时皮肤表层下会失去部分脂肪保护层。所以轻微的碰撞更有可能引起血管破裂，从而导致瘀伤。同时，小血管本身弹性下降且更脆弱，也导致更容易瘀伤。老年人也更有可能服用阿司匹林、氯吡格雷、华法林或直接口服抗凝药，这使得更容易发生瘀伤和出血。</p>
+<p>老年性紫癜</p>
+<p>隐藏详情</p>
+<p>老年性紫癜是指皮肤某个区域出现瘀伤，常见于手臂和手部。</p>
+<p>SCIMAT/科学图片库</p>
+<h5 id="h24-h160">关键点</h5>
+<ul>
+<li>
+<p>过度出血可能是自发的或发生于轻微损伤后。</p>
+</li>
+<li>
+<p>出血量可能极小、也可能很大，如果出血发生在脑内，则非常危险。</p>
+</li>
+<li>
+<p>肝病、血小板计数低和某些药物（尤其是华法林、肝素、阿司匹林和非甾体类抗炎药）是引起出血的常见原因。</p>
+</li>
+<li>
+<p>弥散性血管内凝血是一种虽不常见但很严重的病因，最常发生于那些已生病或住院的患者中。</p>
+</li>
+<li>
+<p>老年人常常容易发生瘀伤，如果感觉良好且没有其他易出血的迹象则极少需要担心。</p>
+</li>
+</ul>
+<h3 id="h24-h161">输血</h3>
+<h4 id="h24-h162">输血概述</h4>
+<p>小知识</p>
+<p>输血是将血液或者血液成分从一个健康人（供者）转移给一个病人（受者）。输血的目的是增加血液携带氧气的能力，恢复机体的血容量（血量），以及纠正凝血异常。</p>
+<p>典型的输血或血液制品受者包括：</p>
+<ul>
+<li>
+<p>受伤的人</p>
+</li>
+<li>
+<p>接受手术的人</p>
+</li>
+<li>
+<p>接受癌症治疗的人（如白血病）</p>
+</li>
+<li>
+<p>接受其他疾病治疗的人（如镰状细胞病和地中海贫血等血液疾病）</p>
+</li>
+</ul>
+<p>美国食品药品监督管理局 (FDA)
+严格控制血液及其成分的采集、运输和储存。制定这些规定的目的是保护供者和受者。其他一些标准也得到了许多州和地方卫生机构、美国红十字会（参见献血资格要求）和
+AABB（血液和生物疗法促进协会）等组织的认可。由于这些规定，献血和受血非常安全。</p>
+<p>然而，输血仍然会对受者带来一些风险，如过敏反应、发烧和寒战、血容量过多，以及细菌和病毒感染等。尽管输血传染 HIV
+感染、肝炎或其他感染性疾病的可能性很小，但医生仍需要清楚意识到这些风险，在没有其他选择时才选择输血。预约输血前（紧急情况除外），医生会向患者解释输血的风险，并要求他们签署一份文件，确认他们了解风险，并确认同意输血（称为知情同意）。</p>
+<p>罕见情况下，有些供者在献血后也可能会出现副作用，包括眩晕、低血压、恶心以及抽血进针部位刺痛/麻木或瘀伤。</p>
+<h5 id="h24-h163">血型鉴定</h5>
+<p>不同的人有不同的血型。血型由红细胞表面是否存在特定抗原（可触发免疫应答的复杂的糖或蛋白分子）决定。血细胞抗原包括血型抗原 A、B 和 Rh 因子。</p>
+<p><strong>4 种主要血型</strong> 是 A、B、AB 和 O 型：</p>
+<ul>
+<li>
+<p>A：存在抗原 A（不存在 B）。</p>
+</li>
+<li>
+<p>B：存在抗原 B（不存在 A）。</p>
+</li>
+<li>
+<p>AB：存在抗原 A 和 B。</p>
+</li>
+<li>
+<p>O：既不存在抗原 A 也不存在抗原 B。</p>
+</li>
+</ul>
+<p>此外，血液可为 Rh 阳性（Rh 因子存在于红细胞表面）或 Rh 阴性（不存在 Rh 因子）。大多数人都是 Rh 阳性。</p>
+<p>在通常情况下，如果人缺乏 A 和／或 B 抗原，他们自然会产生针对其缺乏的一种或多种抗原的抗体。例如，A 型血者会自然具有抗 B 抗体，O 型血者（没有 A
+和 B 抗原）会自然产生抗 A 和抗 B 抗体。除了 A 和 B
+抗原，还有一些其它的血型抗原存在于红细胞上。然而，人并不会自然产生针对这些抗原的抗体。只有人通过输血暴露于这些抗原时才会产生这些抗体。</p>
+<p>有些血型比其他更常见。在美国，最常见的血型是 O 型 Rh 阳性和 A 型 Rh 阳性，其次是 B 型 Rh 阳性、O 型 Rh 阴性和 A 型 Rh
+阴性。不常见的血型是 AB 型 Rh 阳性、B 型 Rh 阴性和 AB 型 Rh 阴性。</p>
+<p>相容血型</p>
+<p>当输血血型与受者血型及 Rh
+状态匹配时，即当血型相容时，输血才最安全。因此，在输血前，血库会用供者和受者血液进行被称为“配型和交叉配血”的检查。此试验可最大程度减少危险或可能致命反应的机率。此外，受者的血液还需检查某些红细胞抗体。这些抗体可能引起输血反应。然而，危急情况下，任何人都可以接受
+O 型红细胞。因此，O 型血的人被认为是万能献血者。AB 型血的人可以接受任何血型的红细胞，而被认为是万能受血者。血液为 Rh 阴性的受者必须接受 Rh
+阴性供者的血液（除非在危及生命的紧急情况下），但血液为 Rh 阳性的受者可接受 Rh 阳性或 Rh 阴性血液。</p>
+<h5 id="h24-h164">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<ol>
+<li>
+<p>AABB：血液与生物治疗促进协会：供者和患者须知</p>
+</li>
+<li>
+<p>美国红十字会献血资格标准</p>
+</li>
+</ol>
+</li>
+</ol>
+<h4 id="h24-h165">献血过程</h4>
+<p>健康人捐献少量血液用于输血。献血者一般捐献 1 品脱（约 450
+毫升，大约不到人体总血量的十分之一）。通常，血液的不同成分（见血液制品）会被分离并提供给不同的人。</p>
+<p>捐献全血（也就是说，具有全部细胞成分的血液）的整个过程大约 1 小时。献血者必须年满 17 岁（有些地区准许 16
+岁公民在征得父母或监护人同意的情况下献血），体重至少 110 磅（50
+千克）。另外，献血者必须健康。必须测量献血者的脉搏、血压和体温，并采集血样检查其是否存在血细胞计数低（贫血）的问题。医生会询问一系列问题，涉及献血者的健康、可能影响健康的因素、以及他们去过的国家或地区。某些疾病和因素可永久或暂时令人无法献血。不合格的因素通常是那些可能会对捐献的供者产生危险或有将疾病传播至受者的风险因素。决定接受或拒绝捐赠者可以是复杂的过程。具体详情请查阅美国红十字会的网站（参见献血资格要求）。</p>
+<p>您知道吗……</p>
+<ul>
+<li>
+<p>很少有疾病会永久使人丧失献血的资格。</p>
+</li>
+<li>
+<p>许多不适合献血的人在一段时间之后仍然可能适合献血，因为大多数不适合献血的条件都是暂时性的。</p>
+</li>
+<li>
+<p>医生会对捐献的血液进行一系列检测以排除很多传染性疾病，因此通过输血感染疾病的可能性很小。</p>
+</li>
+</ul>
+<p>不适合献血的一些情况*</p>
+<p>不适合献血的一些情况*</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>不适合献血的一些情况*常见病因</th>
+<th>永久或暂时不合格</th>
+<th>注释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>感染和感染风险</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>人类免疫缺陷病毒 (HIV) 感染</td>
+<td>永久性</td>
+<td>这包括曾有 HIV 感染检测阳性的人。这包括曾经服用任何药物治疗 HIV 感染的患者。</td>
+</tr>
+<tr>
+<td>参加可增加 HIV 感染风险的活动</td>
+<td>暂时性</td>
+<td>最近一次注射任何药物来预防 HIV 感染（如长效抗病毒 PrEP 或 PEP）后等待 2</td>
+</tr>
+<tr>
+<td>年。最近一次口服任何药物以防止 HIV 感染（抗病毒 PrEP 或 PEP）后等待 3 个月。最近一次高风险活动后等待 3 个月。这些活动包括：</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>使用非处方注射药物</li>
+<li>为获得金钱或毒品而从事性交易</li>
+<li>在过去 3 个月内有新性伴侣或不止一个性伴侣，以及在过去 3 个月内进行过肛交</li>
+<li>与曾经 HIV 检测阳性的人发生性接触</li>
+<li>与过去 3 个月内使用非处方注射药物的人或过去 3 个月内为获得金钱或毒品而从事性交易的人发生性接触</li>
+<li>通过针刺或与供者的开放性伤口或粘膜接触而接触其他人的血液</li>
+<li>完成梅毒或淋病的治疗</li>
+<li>纹身、耳部穿刺或身体穿刺，除非是由国家管制实体用无菌针和不可重复使用的墨水完成，或使用一次性设备完成</li>
+</ul>
+<p>乙型肝炎或丙型肝炎感染| 永久性| 曾因病毒感染患肝炎者，或乙型肝炎或丙型肝炎检测阳性者不能献血。
+暴露于肝炎| 暂时性| 在可能的暴露之后必须等待 12 个月（例如，与肝炎患者生活或发生性关系，被监禁超过 72 小时，或被咬破皮肤）。
+疟疾或暴露于疟疾| 暂时性| 疟疾治疗后或居住在疟疾流行地区的人员必须等待 3 年。前往疟疾流行地区的人员必须等待 3 个月。
+输血| 暂时性| 在美国曾接受输血者必须等 3 个月。
+寨卡病毒感染| 暂时性| 美国食品药品监督管理局 (FDA) 建议，有寨卡病毒近期感染史的人从症状消退或最后一次检出阳性起等待 120
+天再献血，以较长的时间为准。
+疫苗（用活的或弱化的细菌或病毒制成的疫苗)| 暂时性| 需等多长时间取决于疫苗。
+癌症
+涉及血细胞的癌症（如白血病、淋巴瘤或骨髓瘤）| 永久性| 即使处于无癌状态也不能献血。
+其他肿瘤 | 暂时性| 如果处于无癌状态并且治疗已完成 12 个月以上，则可以献血。患有较轻、可治疗的肿瘤（如小皮肤癌）且肿瘤已完全切除者可在完成治疗后 12 个月之内献血。
+其他
+贫血（血液内的血红蛋白水平低）| 暂时性| 贫血痊愈后可献血。
+先天性出血性疾病| 永久性| —
+心脏病| 暂时性| 任何心脏疾病都必须经过医学评估和治疗，患者在过去 6 个月内不应有心脏相关症状。
+高血压| 暂时性| 在血压得到控制之后可献血。
+近期大手术| 暂时性| —
+妊娠| 暂时性| 在分娩后须等 6 周。
+药物（某些），如阿维 A 酸、度他雄胺、阿维 A 酯、非那雄胺和异维 A 酸| 暂时性| 须等待多久才能献血取决于药物。大多数药物并不妨碍人们献血。
+*血液还会进行多种细菌培养。
+来自美国 FDA 2023 年 5 月指南文件：“使用基于个体风险的问题评估供者资格以减少血液和血液制品传播人类免疫缺陷病毒的风险的建议”的数据。
+FDA = 美国食品药品监督管理局；HIV = 人类免疫缺陷病毒；PrEP = 暴露前预防；PEP = 暴露后预防。</p>
+<p>*血液还会进行多种细菌培养。
+来自美国 FDA 2023 年 5 月指南文件：“使用基于个体风险的问题评估供者资格以减少血液和血液制品传播人类免疫缺陷病毒的风险的建议”的数据。
+FDA = 美国食品药品监督管理局；HIV = 人类免疫缺陷病毒；PrEP = 暴露前预防；PEP = 暴露后预防。</p>
+<p>一般来说，献血者在 56 天之内不允许重复献血。给献血者付费的情况已经基本不存在了，因为付费会使需要钱的人愿意献血，有时他们会否认存在不适合献血的情况。</p>
+<p>若视为合格，献血者斜躺在靠背椅上或者躺在床上。医疗保健专业人员会检查献血者肘内侧，决定用哪个静脉。在静脉周围区域消毒后，用针穿刺入静脉并用无菌敷料暂时保护。进针时通常会有刺痛感，但除此之外的抽血过程是无痛的。血液通过针进入一个收集袋。实际采血时间仅为
+10 分钟左右，但整个流程（从询问健康史到献血后的短暂恢复期）需要大约一小时。</p>
+<p>新鲜采集的血液密封到一个含有防腐剂和抗凝物质的塑料袋里。从每个献血袋中少量取样，检测某些传染性病原体。</p>
+<h5 id="h24-h166">供者血液的传染病检测</h5>
+<p>输血可以传播供者血液的感染性病原体。因此卫生官员限制献血条件，并全面检测血液。对于所有捐献的血液，必须检测其是否存在可导致病毒性肝炎、HIV
+感染、其他特定感染性疾病（如西尼罗河病毒和梅毒）的病原体。有时通过血液检查确认有无其他感染（如巴贝西虫病和恰加斯病）。</p>
+<h6 id="h24-h167">人类免疫缺陷病毒感染</h6>
+<p>在美国，供者血液要接受有关人类免疫缺陷病毒（HIV）的检测。检测并非 100% 准确，因为感染 HIV
+后的最初几周内检测结果仍然不会为阳性。但是，对供者的询问也是筛查过程的一部分。访谈者会询问 HIV
+感染的风险因素——例如，潜在的供者或其性伴侣是否注射过毒品或有其他危险因素（参见表）。在美国，经过血液检查和筛查谈话，输血传播 HIV 感染的风险极低，约为
+1,500,000 至 2,000,000 单位发生 1 例。</p>
+<h6 id="h24-h168">病毒性肝炎</h6>
+<p>对于供者血液，必须检测可以通过输血传播的病毒性肝炎（乙型和丙型）的致病病毒。</p>
+<p>这些检查并不能把所有受感染的血液检测出来，但是借助严格的检测和供者筛查方法，输血几乎没有传播丙型肝炎的风险。在美国，目前的感染风险是每 2
+百万个输血单位发生不到 1 例感染。</p>
+<p>乙型肝炎仍然是最常见的可能通过输血传播的严重疾病，在美国，目前的风险是大约每输注 1,000,000 单位血液感染 1 例。</p>
+<h6 id="h24-h169">梅毒</h6>
+<p>输血很少传播梅毒。不仅是因为供者筛查以及血液检测梅毒的病原体，而且供者血液常常低温冰冻，这样会杀死其病原体。</p>
+<h5 id="h24-h170">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>AABB：血液与生物治疗促进协会：供者和患者须知</p>
+</li>
+<li>
+<p>美国红十字会献血资格标准</p>
+</li>
+</ol>
+<h4 id="h24-h171">血液制品</h4>
+<p>有时，重度出血（如受到损伤或出现妊娠并发症后）的人会接受全血输注，但一般情况下只输注患者需要的血液成分。血液的不同成分包括：</p>
+<ul>
+<li>
+<p>红细胞</p>
+</li>
+<li>
+<p>血小板</p>
+</li>
+<li>
+<p>血浆</p>
+</li>
+<li>
+<p>白细胞</p>
+</li>
+</ul>
+<p>血浆含有抗体（免疫球蛋白）和凝血因子，它们有时可从血浆中分离出来。</p>
+<p>不是所有的成分都是从捐献血液的一个特定单位中产生。例如，免疫球蛋白和凝血因子都是从许多捐助者的混合血浆中分离而来。白细胞和血小板通过单采技术获得。根据具体情况，仅给患者输注红细胞、血小板、血浆或凝血因子。仅输注特定血液成分可以使治疗更有针对性，降低副反应风险，并且可以有效地利用同一份血液的不同成分治疗多个患者。</p>
+<p>有时，血液制品经过照射处理，以降低输注的白细胞攻击受者的风险（移植物抗宿主病）。</p>
+<p>某些血液制品可使用可降低致感染微生物传播风险的化学物质进行处理。在这种病原体去除技术中，对某些血液制品使用可降低几乎所有微生物传播风险的化学物质进行处理。</p>
+<h5 id="h24-h172">红细胞</h5>
+<p>最常用的血液成分是压积红细胞，它可以恢复血液携氧能力。这种成分可以用于出血或重度贫血的患者。将红细胞与血液的液体成分（血浆）和其他细胞成分分离。这个过程浓缩了红细胞，因此称为“压积”。</p>
+<p>浓缩红细胞袋</p>
+<p>Chetniphat/stock.adobe.com</p>
+<p>有时红细胞是专门制备的（洗涤），所以它们可以用于那些对血浆有严重反应的人。洗涤红细胞是清洗掉几乎所有的血浆、大多数白细胞和血小板。</p>
+<p>专用过滤器常规用于去除白细胞以减少多种副作用，包括发烧、寒战、巨细胞病毒 (CMV) 感染，以及减少形成针对人类白细胞抗原 (HLA) 的抗体。HLA
+抗原是位于细胞表面的化学标记物，在每个生物体中都是独特的，使身体可区分自身物质与异物。</p>
+<p>红细胞可以冷冻保存 42 天。特殊情况下，比如要保存罕见类型的血液，红细胞可以冰冻达 10 年。</p>
+<h5 id="h24-h173">血小板</h5>
+<p>血小板是血液中小细胞状的颗粒，有助于血液凝集。血小板过少（血小板减少症，可导致重度自发出血）的患者通常需接受血小板输注。血小板在室温下储存，因此只能储存 5
+天。</p>
+<p>在过去，需要几个捐献者才能提供足够的血小板以使一个人获益。目前的单采技术可以更好地将血小板与其他血液成分分离，这样，一位献血者就可提供足以满足一人需求的血小板。</p>
+<h5 id="h24-h174">血浆</h5>
+<p>血浆是血液的液体成分，含有许多蛋白质，包括凝血因子。凝血因子是与血小板一同帮助凝血的蛋白质。如果没有凝血因子，创伤后出血就不会停止。</p>
+<p>血浆通常是从新鲜血液（新鲜冰冻血浆）分离后立即冰冻。采集后 24 小时内冰冻的血浆可储存长达 1
+年。它可用于出血性疾病，这类疾病尚未知道缺少哪种凝血因子或缺乏特定的凝血因子。血浆也用于补充因创伤或重大手术出血患者的凝血因子。</p>
+<p>您知道吗……</p>
+<ul>
+<li>医生可以决定输血时使用哪一类血液成分，从而使患者仅应用需要的成分来治疗其疾病。</li>
+</ul>
+<h5 id="h24-h175">冷沉淀</h5>
+<p>新鲜冰冻血浆首次解冻时，某些凝血因子（主要是纤维蛋白原、凝血因子 VIII、凝血因子 XIII
+和血管性血友病因子）在液态血浆的底部形成固体块。以这种方式形成的块状固体叫做“沉淀” (precipitate)。“Cryo”的意思是寒冷，因此命名为冷沉淀
+(cryoprecipitate)。因此，冷沉淀是含有浓缩凝血因子的血液制品。冷沉淀最常给予由于纤维蛋白原（一种重要的凝血因子）太少而发生重度出血的患者（例如弥散性血管内凝血或胎盘早剥的患者）。</p>
+<h5 id="h24-h176">凝血因子</h5>
+<p>单一凝血蛋白也可以从混合血浆中纯化或利用基因重组技术进行制备。单一浓缩凝血因子可以给予遗传性出血性疾病患者（如血友病或血管性血友病），也可用于逆转凝血抑制药物（抗凝药，例如华法林）的作用。</p>
+<h5 id="h24-h177">抗体</h5>
+<p>抗体（免疫球蛋白），是血液中抗病的成分，它有时可用于感染性疾病或者低抗体水平者，提供暂时的免疫力。抗体来自经过处理的多个供者的血浆。</p>
+<p>一些感染（包括水痘、肝炎、狂犬病和破伤风）有针对性的抗体可供使用。抗体也用于治疗某些自身免疫性血液系统疾病、神经系统疾病和风湿性疾病。</p>
+<p>免疫球蛋白通常在分娩或流产后立即给予 Rh 阴性母亲，除非婴儿也是 Rh 阴性。</p>
+<h5 id="h24-h178">白细胞</h5>
+<p>白细胞输注用于治疗患致命性感染且白细胞数目明显减低或白细胞功能异常的患者。白细胞输注的使用很少见，因为抗生素和细胞因子生长因子的使用可刺激患者产生更多自己的白细胞，从而大大减少了这种输血的需要。白细胞通过单采技术获得，最长保存
+24 小时。</p>
+<h5 id="h24-h179">血液替代品</h5>
+<p>研究人员正努力创造血液替代品，如使用某些化学物质或经特殊处理的血红蛋白溶液（使红细胞携氧的蛋白质）以携带和输送氧气至组织。</p>
+<h4 id="h24-h180">特殊的献血和输血方法</h4>
+<p>除了正常献血和输血之外，有时也会采用特殊方法。</p>
+<h5 id="h24-h181">血小板单采（捐献血小板）</h5>
+<p>在血小板单采中，献血者仅提供血小板，而非全血。其过程是从供者抽出全血，经过一个机器将其血小板选择性去除，其余成分再回到供者体内。因为供者的大部分血液会返回自身，因此供者可以安全地捐出相当于单次捐献全血的
+8 至 10 倍的血小板。他们还可以更频繁地捐献血小板，每 3 天一次（但一年不超过 24 次捐献）。从供者采集血小板需要大约 1 到 2
+小时，与之对照，全血采集仅需要大约 10 分钟。</p>
+<h5 id="h24-h182">双份红细胞捐献（单采术红细胞捐献）</h5>
+<p>所谓的双份红细胞捐献（单采术红细胞捐献）是指捐献两倍于单次全血捐献的红细胞。这种双份捐献是有可能的，因为献血者可以只捐献红细胞而不是全血。从献血者体内抽出全血，经过一个机器分离血液成分，将其红细胞选择性去除，其余血液成分（血小板和血浆）再回输给献血者。也通过静脉为供者补充一些液体，否则，供者的血压可能会太低导致出现症状，如头晕目眩或意识丧失。</p>
+<p>双份红细胞捐献后，供者最好数天内不要从事重体力劳动。双份红细胞捐献可每隔 112 天（每 16
+周）捐献一次。一些专家建议，供者可在双份红细胞捐献后服用铁补充剂，这样他们的身体可以更迅速地恢复红细胞量。</p>
+<h5 id="h24-h183">自体输血</h5>
+<p>在自体输血中，供者是自身血液的受者。在择期手术前几周，患者可以采集几个单位的血液以备术中或者术后输注。患者在采血后服用铁剂来恢复手术前失去的血细胞。在某些类型的手术和损伤中，失血也可以重新收集、净化并立即回输给患者（术中血液回收）。</p>
+<p>当患者有红细胞抗原抗体或罕见血型而难以获得匹配的血液时，可使用自体输血。</p>
+<p>自体输血不存在组织不相容和血源性疾病的风险。然而，医生并不像标准输血那样经常使用这种技术，这是因为由于严格的供者筛选和检测，一般的血液供应是非常安全的。</p>
+<h5 id="h24-h184">造血干细胞单采（干细胞移植）</h5>
+<p>在造血干细胞单采时，供者仅提供造血干细胞（可以发育成任何类型血细胞的未分化细胞），而非全血。在采集过程前，供者需要注射特殊的蛋白质（生长因子）刺激骨髓将干细胞释放到血流中。从供者体内抽出全血，用分离血液成分的机器选择性去除造血干细胞，其他成分回流到供者体内。干细胞供者必须与受者白细胞配型（人类白细胞抗原，HLA）相合，HLA
+是特异细胞上的蛋白质类型，而非血型。</p>
+<p>造血干细胞有时用于治疗白血病、淋巴瘤或其他血液恶性肿瘤患者。这种方法被称为干细胞移植。可以采集受者自身的干细胞，或者应用供者干细胞。</p>
+<h4 id="h24-h185">单采术</h4>
+<p>在单采术中，首先将血液从人体内抽出，在去除所需物质后再回输到体内。</p>
+<p>单采术可用于：</p>
+<ul>
+<li>
+<p>从献血者获取健康的血液成分，以输注给某病患者</p>
+</li>
+<li>
+<p>从某病患者的血液中去除有害物质或过量血细胞（称为治疗性单采术）</p>
+</li>
+</ul>
+<p>可分离的不同血液成分包括：</p>
+<ul>
+<li>
+<p>红细胞</p>
+</li>
+<li>
+<p>血小板</p>
+</li>
+<li>
+<p>血浆</p>
+</li>
+<li>
+<p>白细胞</p>
+</li>
+</ul>
+<p>血浆含有抗体（免疫球蛋白）和凝血因子，它们有时可从血浆中分离出来。</p>
+<p>用来去除血液中有害物质的 2 种最常见的单采术是：</p>
+<ul>
+<li>
+<p>血浆置换</p>
+</li>
+<li>
+<p>细胞分离</p>
+</li>
+</ul>
+<p>细胞分离术可能有不同的名称，这取决于从血液中分离出的细胞类型。</p>
+<ul>
+<li>
+<p>血小板分离术：去除血小板</p>
+</li>
+<li>
+<p>白细胞分离术：去除白细胞</p>
+</li>
+</ul>
+<p>将血浆从血液中分离出来的操作称为<strong>血浆分离术</strong> 。血浆分离术通常对健康供者捐献的血液进行，以获得供捐献的血浆或凝血因子等特殊物质。</p>
+<p>红细胞置换也涉及单采术。</p>
+<h5 id="h24-h186">血浆置换</h5>
+<p>在血浆置换中，患者的血液被取出，血浆与血细胞和血小板分离。血浆被丢弃，血细胞和血小板连同血浆置换液（如白蛋白）被回输至患者体内。</p>
+<p>血浆置换用来治疗患者血浆包含有害物质（多为抗体）的疾病。这类疾病包括多发性硬化、重症肌无力和 Guillain-Barré
+综合征（导致肌肉无力的神经系统疾病）、抗肾小球基底膜病（导致肺出血和肾衰竭的自身免疫疾病）、冷球蛋白血症（涉及异常抗体形成的疾病）和血栓性血小板减少性紫癜（罕见的凝血因子疾病）。单采术可以帮助控制某些慢性疾病，但通常不能治愈。然而，血栓性血小板减少性紫癜可通过血浆置换治愈。</p>
+<p>血浆置换必须经常进行，使去除有害物质的速度快于其在机体生成的速度，这样才能有效果。然而，单采术仅在必要时重复进行，因为随着血液的抽出和回输，大量液体在血管和组织间转移可能会引起并发症，尤其是对于已经患病者。免疫抑制剂也常用于减少这些有害物质的产生。</p>
+<p>血浆置换有几种特殊类型。</p>
+<p>在 <strong>LDL 单采中，</strong> 从血浆中去除低密度脂蛋白 (LDL) 胆固醇。对于血液中胆固醇水平高且对其他降胆固醇治疗反应不佳的患者，可以考虑进行此疗法。</p>
+<p>在<strong>体外光分离术中，</strong>
+一个人的血液会循环通过一种选择性收集特定白细胞（淋巴细胞或单核细胞）的单采装置。这些细胞会与一种可被紫外线激活的试剂混合。经处理的细胞在光线照射下，然后被输回患者体内。该疗法可以增强白细胞杀伤其他引起自身免疫性疾病的白细胞的能力。此疗法可用于治疗移植物抗宿主病、某种累及皮肤的淋巴瘤以及器官移植排斥反应。</p>
+<p>在<strong>免疫吸附中，</strong> 异常抗体或抗原-
+抗体复合物会从血浆中去除，并通过含有特定蛋白质的过滤器，这些蛋白质可以与靶抗体或免疫复合物结合，从而将其从体内清除。免疫吸附疗法也用于治疗多种自身免疫性疾病。</p>
+<h5 id="h24-h187">细胞分离</h5>
+<p>细胞分离用于去除过多的血细胞。红细胞分离术可用于治疗红细胞增多症(红细胞过多）。白细胞分离术是一种细胞分离术，可用于治疗某些类型的白血病(一种白细胞过多的癌症）。血小板分离术是一种细胞分离术，其中血小板被去除，可用于治疗血小板增多症(血小板过多）。</p>
+<h5 id="h24-h188">红细胞置换</h5>
+<p>在红细胞置换中，病变或异常红细胞通过单采术去除，然后补充供者的红细胞。红细胞置换用于治疗、有时也用于预防镰状细胞病的严重并发症，例如中风和急性胸部综合征。</p>
+<h4 id="h24-h189">输血过程中的注意事项和不良反应</h4>
+<p>输血的目的是增加血液携带氧气的能力，恢复机体的血容量（血量），以及纠正凝血异常。一般来说，输血是安全的，但有时受血者会发生不良反应。</p>
+<p>为了尽量减少输血过程导致不良反应，医疗保健专业人员应该注意一些事项。在输血前，通常是几小时甚至几天前，需将供者血液与受者进行交叉配型（输注血浆或血小板时不需进行）。交叉配型时，血库工作人员会混合供者和受者提供的少量血液，以确保不发生反应。</p>
+<p>在两次核对即将使用的血袋上的标签以确定输血单位数无误后，医疗保健专业人员会给受者缓慢地输血，一般每个单位的血液需要输注 1 至 4
+小时。因为多数不良反应发生于输血开始的 15 分钟内，输血开始应严密监测受者。之后，由护士定期检查受者，一旦出现不良反应必须立即停止输血。</p>
+<p>大多数输血是安全和成功的。然而，偶尔会出现轻微的反应，而且，极少会出现严重甚至致命的反应。</p>
+<p><strong>最常见</strong> 的反应是：</p>
+<ul>
+<li>
+<p>发热</p>
+</li>
+<li>
+<p>过敏反应</p>
+</li>
+</ul>
+<p><strong>最严重</strong> 的反应是：</p>
+<ul>
+<li>
+<p>体液超量</p>
+</li>
+<li>
+<p>肺损伤</p>
+</li>
+<li>
+<p>由于供者和受者的血型不匹配导致红细胞破裂</p>
+</li>
+</ul>
+<p><strong>罕见</strong> 反应包括：</p>
+<ul>
+<li>
+<p>移植物抗宿主病（输注的血细胞攻击受血者的细胞）</p>
+</li>
+<li>
+<p>感染</p>
+</li>
+<li>
+<p>大量输血的并发症（凝血功能差、体温低、低钙、低钾）</p>
+</li>
+</ul>
+<h5 id="h24-h190">发热</h5>
+<p>发烧可能由于对输注的白细胞或白细胞释放的化学物质（细胞因子）的反应而引起。由于这个原因，在美国的大多数医院会在采集后去除血液中的白细胞。</p>
+<p>除了体温升高，人会有寒战，有时会有头痛或背痛。有时会有过敏反应的症状（如瘙痒或皮疹）。</p>
+<p>通常，应用对乙酰氨基酚减缓发烧是所需的唯一治疗。出现发烧并且需要再输血的患者可在下一次输血前服用对乙酰氨基酚。</p>
+<h5 id="h24-h191">过敏反应</h5>
+<p>过敏反应的症状包括瘙痒、大面积皮疹、肿胀、头晕和头痛。不太常见的症状是呼吸困难、喘息和气道阻塞。罕见情况下，过敏反应达到重度，足以导致低血压和休克。</p>
+<p>如果发生过敏反应，需停止输血并给予抗组胺药。更严重的过敏反应可能需给予氢化可的松甚至是肾上腺素治疗。</p>
+<p>有效的治疗方法使那些先前曾出现输血过敏反应的人可以再次进行输血。对输血有重复、严重的过敏反应的人，可能需要洗涤红细胞。洗涤红细胞可去除血液中可能引起过敏性反应的成分。因为白细胞和血小板在捐献的血液被储存之前已被过滤掉（这一过程称为白细胞去除术），过敏反应并不常见。</p>
+<h5 id="h24-h192">体液超量</h5>
+<p>接受输血者所接受的液体量可能高于其身体能承受的体液量。过多的液体可引起身体水肿或呼吸困难。这种并发症（称为输血相关性循环超负荷）是输血相关性死亡的最常见原因。患有心脏疾病的受者是最脆弱的，所以他们的输血速度应更慢，并应接受密切监测。接受过量液体的患者会被给予一种药物，以帮助身体排出液体（利尿剂）。</p>
+<h5 id="h24-h193">肺损伤</h5>
+<p>另一个非常罕见的反应被称为输血相关性急性肺损伤
+(TRALI)，这是由于献血者血浆中的抗体而引起的。这可能导致严重的呼吸困难。这种并发症是引起输血相关死亡的第二常见原因。其发生率为每 5,000 至
+10,000 次输血中有一例，但很多病例程度轻微，所以可能并未被诊断。大多数轻度至中度肺损伤患者可给氧，以及其他旨在支持呼吸的治疗措施，直到治愈。</p>
+<h5 id="h24-h194">红细胞破坏（急性溶血性输血反应)</h5>
+<p>尽管进行了仔细的配型和交叉配血，供者和受者之间细微的差别导致的不相容（极少发生错误）仍然可能存在。当出现这种不相容时，输血后受者机体会迅速破坏输注的红细胞（溶血反应）。</p>
+<p>通常，在输血过程中或输血后不久，患者即感到全身不适或烦躁。有时有呼吸困难、胸部压迫感、面部潮红和严重的背痛。有时候，会出现皮肤湿冷和低血压（休克）。极少情况下，会出现死亡。</p>
+<p>一旦医生怀疑出现溶血反应时，他们会停止输血。医生会给予治疗以支持患者的呼吸和血压。医生可以通过检查患者的血液和尿液，以确定红细胞是否被破坏。</p>
+<p>有时，溶血反应为迟发性，发生在输血后一个月内。通常，这样的反应是轻微的，并且可能只有在为监测患者疾病的恢复情况而进行血液检测时才会注意到。发生这些反应是因为供者血液中存在某种不在常规检测范围内的不常见血型抗原。</p>
+<h5 id="h24-h195">移植物抗宿主病</h5>
+<p>移植物抗宿主病是一种少见的并发症，主要发生于免疫系统被药物或者疾病破坏的患者。这种疾病，受者（宿主）的组织受到供者白细胞（移植物）的攻击。症状包括发烧、皮疹、低血压、血细胞少于正常数量（血细胞计数低）、组织破坏和休克。这些反应可能是致命的。然而，可通过为免疫系统虚弱的患者输注经照射处理过的红细胞和血小板来消除移植物抗宿主病。</p>
+<h5 id="h24-h196">感染</h5>
+<p>尽管血液制品会仔细检验和储存，传染性病原体有时会通过输血传播。血液检测和对献血者的仔细评估可降低病原体传播。然而，如果供者最近才受到感染或者感染了一种目前无法检测的病原体，那么通过上述血液检测有时检测不出其血液中的病原体。</p>
+<h5 id="h24-h197">大量输血的并发症</h5>
+<p>大量输血是指在 24 小时或更短的时间内的输血量等于人体的血液总量（在成人平均约 10
+个单位）。在严重受伤后或某些手术中这种输血有时是必要的。大量输血的并发症主要是凝血功能差（凝血障碍）和体温低（低体温症）。</p>
+<p>发生凝血障碍是因为输注的血液中含有的有助于血液凝固的物质（凝血因子和血小板）不足。因此，如果医生认为患者可能需要大量输血，也可能输注新鲜冰冻血浆和血小板。新鲜冰冻血浆中含有凝血因子。</p>
+<p>有时，大量输血可造成低钙血症（血钙水平低）和/或低钾血症（血钾水平低）。血钙水平极低会引起肌肉痉挛（抽搐）和异常心律等症状。血钾水平极低会引起肌肉无力和心律失常。</p>
+<p>由于血液在储存期间是冷藏的，许多单位的血液输注可能会导致低体温。为了防止由于大量输血而导致的低体温，医生使用一种装置，该装置在血液通过静脉输液管时可对其进行温和加温。</p>
+<h3 id="h24-h198">过度凝血</h3>
+<h4 id="h24-h199">过度凝血</h4>
+<h5 id="h24-h200">（易栓症）</h5>
+<p>小知识</p>
+<p>过度凝血（易栓症）发生在血栓太容易形成或过度形成时。</p>
+<ul>
+<li>
+<p>遗传性疾病和获得性疾病均可以增加凝血风险。</p>
+</li>
+<li>
+<p>症状取决于血栓形成的具体血管位置。</p>
+</li>
+<li>
+<p>需测定血液中控制凝血的蛋白质水平。</p>
+</li>
+<li>
+<p>患者可能需要使用抗凝剂治疗。</p>
+</li>
+</ul>
+<p>（也可参见如何凝血。）</p>
+<p>大多数导致易栓症的疾病可增加静脉内形成血栓的风险。其中几种疾病可同时增加动脉和静脉形成血栓的风险。</p>
+<h5 id="h24-h201">过度凝血的病因</h5>
+<p>部分导致易栓症的疾病是遗传性的。其中多种疾病归因于血液中控制凝血的某些蛋白质的数量或功能发生改变。例如：</p>
+<ul>
+<li>
+<p>活化蛋白 C 抵抗（凝血因子 V Leiden 突变）</p>
+</li>
+<li>
+<p>抗凝血酶缺乏症</p>
+</li>
+<li>
+<p>蛋白 C 缺乏症</p>
+</li>
+<li>
+<p>蛋白 S 缺乏症</p>
+</li>
+<li>
+<p>蛋白 Z 缺乏症</p>
+</li>
+<li>
+<p>凝血酶原 20210 突变（凝血酶原基因的一种特异性突变，导致身体过量生成凝血酶原，该蛋白参与凝血过程）</p>
+</li>
+<li>
+<p>凝血因子 VIII、IX 和 XI 升高</p>
+</li>
+</ul>
+<p>其他导致易栓症的疾病是后天获得性的。这些疾病包括弥散性血管内凝血（常见于癌症患者）和抗磷脂抗体综合征（有时发生于系统性红斑狼疮患者中），其中，凝血因子的过度激活导致血栓形成风险增加。高同型半胱氨酸血症（同型半胱氨酸水平异常升高，通常由维生素
+B6、维生素 B12 或叶酸缺乏所致）可能会引起易栓症。</p>
+<p>许多其他增加凝血风险的因素涉及导致人体活动不足的状况，从而导致静脉内血液淤滞。例如，瘫痪、久坐（特别是在汽车或飞机等有限空间）、长期卧床休息、近期接受过手术和心脏病发作。心力衰竭（泵入血流的血液不足）也是一种风险因素。引起腿部静脉压升高的情况（如肥胖和怀孕）也会增加风险。对于存在血栓形成倾向且同时具备上述其他风险因素的人群而言，风险更为显著。</p>
+<h5 id="h24-h202">过度凝血的症状</h5>
+<p>虽然任何年龄均可形成血栓，但大多数遗传性疾病在青年之前不会导致血栓形成风险增加。</p>
+<p>具体症状取决于血栓所在位置。腿部深静脉中的血栓（称为深静脉血栓形成）会导致小腿或大腿疼痛以及腿部发热、发红和肿胀。如果血栓移动至肺脏（称为肺栓塞），患者会感到气短和胸痛（通常在呼吸时发作）。较少见的是，血栓可能形成于手臂、腹部（门静脉、肠系膜静脉或肝静脉血栓形成）或大脑（脑静脉窦血栓形成）的深静脉。</p>
+<p>血栓也可能形成于靠近皮肤表面的浅表静脉（称为浅表血栓性静脉炎或浅表静脉血栓形成）。通常患者会在皮肤表层受影响的浅表静脉区域出现肿胀、疼痛、发红和发热症状。</p>
+<p>腿部或手臂深静脉中的血栓可能导致患肢出现慢性肿胀、皮肤变色或溃疡（称为血栓后综合征）。</p>
+<p>当血栓阻塞动脉血流时，对组织的供血减少，组织可能受损或被破坏，从而有可能导致心脏病发作或中风。腿部或手臂动脉的血栓导致腿部或手臂寒冷、疼痛，有时麻木。</p>
+<p>血液凝固障碍可能导致女性反复流产，通常发生在孕中期或孕晚期。</p>
+<h5 id="h24-h203">过度凝血的诊断</h5>
+<ul>
+<li>
+<p>血液检查，以确定形成血栓的具体原因</p>
+</li>
+<li>
+<p>进行检测确定血栓的位置</p>
+</li>
+</ul>
+<p>实验室检测</p>
+<p>凝血因子检测</p>
+<p>那些在没有明显诱因（如瘫痪、长期卧床、近期手术）的情况下形成血栓的人，更可能具有遗传性凝血倾向（血栓形成倾向），尤其是年龄低于 50
+岁者。如果有血栓家族史者首次形成血栓，也应怀疑遗传性疾病。</p>
+<p>为了确定易栓症具体由哪些遗传性疾病引起，需进行血液检查，测定控制凝血的不同蛋白质的含量或活性。</p>
+<p>是否进行其他检测取决于形成血栓的部位。如果怀疑腿部有血栓，则需进行超声检查，寻找腿部静脉的阻塞之处。如果怀疑有肺栓塞，则需对肺脏进行计算机断层扫描血管造影或特殊的核扫描。</p>
+<h5 id="h24-h204">过度凝血的治疗</h5>
+<ul>
+<li>抗凝药</li>
+</ul>
+<p>突然形成血栓的患者需使用抗凝剂治疗。抗凝血剂是阻止血栓形成的药物。其中包括肝素、华法林以及直接口服抗凝药 (DOAC)
+达比加群、利伐沙班、阿哌沙班和依度沙班。</p>
+<p>因血栓住院的患者通常会先接受数天的低分子量肝素 (LMWH) 或普通肝素 (UFH) 静脉注射治疗，随后转为口服 DOAC
+或华法林。无需住院治疗的患者可直接开始使用某些（但非全部）DOAC，无需先接受肝素或其他静脉抗凝剂治疗。孕妇只使用肝素，因为华法林会导致新生儿出生缺陷或严重出血。同样，在怀孕期间使用
+DOAC 也不安全。</p>
+<p>服用华法林的患者需要经常进行血液检测，然后可能需要调整剂量，以确保抗凝水平正确。使用 DOAC 无需经常检测凝血功能，可有效替代华法林口服给药。</p>
+<p>对于那些患有原因不明的深静脉血栓或反复血栓的人，通常建议终生使用抗凝血剂，如华法林或 DOAC。针对个体患者的长期抗凝治疗决策，需综合考虑出血风险。</p>
+<p>导致易栓症的遗传性疾病无法治愈。</p>
+<p>高同型半胱氨酸血症需要补充缺乏的维生素进行治疗，但没有明确证据表明治疗可降低凝血风险。</p>
+<p>是否采用其他治疗取决于血栓所在位置。</p>
+<h3 id="h24-h205">铁超负荷</h3>
+<h4 id="h24-h206">铁超负荷概述</h4>
+<p>铁对维持生命而言至关重要，所以身体通常严格控制从食物中吸收的铁并会回收利用红细胞中的铁。人们每天都会因皮肤和消化道细胞脱落而流失少量的铁，甚至健康的饮食也只包含少量的铁。因此，人体内很少会出现过多的铁。体内铁过多（铁超负荷）的病因包括：</p>
+<ul>
+<li>
+<p>表现为铁吸收增加的一种遗传性疾病（血色病）</p>
+</li>
+<li>
+<p>反复输血</p>
+</li>
+<li>
+<p>服用太多含铁的药丸</p>
+</li>
+<li>
+<p>红细胞破坏过多</p>
+</li>
+</ul>
+<p>女性在月经期也会流失铁，因此月经来潮的女性在绝经后才可能出现铁超负荷的症状。</p>
+<p>当身体吸收的铁量逐渐超过所需的量时，多余的铁会沉积在全身的组织中。如果铁在内分泌器官（特别是胰腺、性腺和脑垂体）、肝脏或心脏积聚，则会出现症状和并发症。</p>
+<p>一次服用大量的铁（如服用过量的补铁片）是非常危险的。铁中毒会损害消化道、肝脏、心脏和脑，并且可能致命。</p>
+<p>在非洲，撒哈拉以南常喝富含铁质发酵饮料的人群最容易出现铁超负荷。目前认为有一种遗传因素对非洲铁超负荷的形成有诱发作用，但尚未确定任何基因。</p>
+<h4 id="h24-h207">含铁血黄素沉着症</h4>
+<p>含铁血黄素沉着症是指称铁沉积物（称为含铁血黄素）过量积聚在组织内，但对器官的损害很小或没有损害。</p>
+<p>（也可参见铁超负荷概述。）</p>
+<p>肺、肝、脾、骨髓和肾是含铁血黄素沉着症的常见发病部位。含铁血黄素沉着症可能是由于</p>
+<ul>
+<li>
+<p>出血直接渗入组织，然后分解红细胞并释放铁到组织中</p>
+</li>
+<li>
+<p>血管内的红细胞分解，导致铁释放到血液中，然后随着肾脏过滤血液中的废物，铁会在肾脏内积聚</p>
+</li>
+</ul>
+<p>铁沉积可能会导致器官受损，但通常情况下不会。受损程度取决于铁在器官内的沉积量。有些人完全没有损伤，而其他一些人则会受到一定程度的损伤。出血和红细胞分解导致的血色素病通常不需要治疗。</p>
+<p>如果存在器官内出血（例如患有某种肺病的患者发生肺内出血），来自血细胞的铁常常残留在出血器官内。根据残留在肺部的铁量，人们可能没有不良状况或出现不同程度的肺损伤。</p>
+<p>导致长时间发炎的疾病，如非酒精性脂肪肝病（现称为代谢功能障碍相关性脂肪变性肝病）和代谢综合征，可引起含铁血黄素沉着症。</p>
+<p>如果有人患上导致血管内红细胞过度分解的疾病（例如，溶血性贫血），从红细胞中释放的铁可在肾内积聚（肾含铁血黄素沉着症）。肾含铁血黄素沉着症的大多数病例不会导致肾损伤。</p>
+<p>铁吸收过多也可导致含铁血黄素沉着症，但铁吸收增加更常是含铁血黄素沉着症的特征。含铁血黄素沉着症是一种遗传性疾病，吸收的铁会在器官中积聚并造成损害。血色病通常需要治疗。</p>
+<h4 id="h24-h208">继发性铁超负荷</h4>
+<h5 id="h24-h209">（继发性血色病）</h5>
+<p>如果服用太多铁补充剂、接受大量输血、或患有不能有效形成红细胞的疾病而导致红细胞过度分解，则会出现继发性铁超负荷。</p>
+<ul>
+<li>
+<p>患者通常感觉虚弱和疲劳。</p>
+</li>
+<li>
+<p>诊断依据是通过血液检查测得的铁水平。</p>
+</li>
+<li>
+<p>治疗方法通常是使用能与体内铁结合并将其排出体外的药物（螯合作用）。</p>
+</li>
+</ul>
+<p>本病引起重度并发症的可能性低于血色病（可引起铁超负荷的一种遗传性疾病）。（也可参见铁超负荷概述。） 然而，有些患者会发生累及心脏、肝脏和内分泌器官的并发症。</p>
+<h5 id="h24-h210">继发性铁超负荷的病因</h5>
+<p>继发性铁超负荷常见于患有红细胞生成受损疾病的患者中，例如</p>
+<ul>
+<li>
+<p>血红蛋白结构或功能的遗传性疾病（例如，镰状细胞病、地中海贫血或铁粒幼细胞贫血）</p>
+</li>
+<li>
+<p>引起红细胞异常分解的疾病（出生时就存在的溶血性贫血，例如遗传性球形红细胞增多症或丙酮酸激酶缺乏症——参见表）</p>
+</li>
+<li>
+<p>未成形红细胞引起的疾病（骨髓增生异常）</p>
+</li>
+</ul>
+<p>在这类疾病中，身体有时会增加铁的吸收量。然而，因为难于生成新的红细胞，身体有时不能利用所有的铁。在这种情况下，会出现铁超负荷。</p>
+<p>当人们摄入过多的铁时，铁也会积聚在体内</p>
+<ul>
+<li>
+<p>铁剂治疗用药过量或时间过长</p>
+</li>
+<li>
+<p>反复输血</p>
+</li>
+</ul>
+<p>男性和绝经后女性通常无需服用铁补充剂。如果他们服用铁补充剂，则可能会导致体内铁过量，但这通常不足以引起危险。</p>
+<h5 id="h24-h211">继发性铁超负荷的症状</h5>
+<p>轻度铁超负荷的患者通常无症状。其他人通常会感觉虚弱和疲劳。继发性铁超负荷导致的的器官损伤不常见，但重度铁超负荷会导致器官损伤，症状与血色病相同：</p>
+<ul>
+<li>
+<p>肝硬化</p>
+</li>
+<li>
+<p>糖尿病</p>
+</li>
+<li>
+<p>青铜色皮肤</p>
+</li>
+<li>
+<p>勃起功能障碍</p>
+</li>
+<li>
+<p>心力衰竭（偶尔）</p>
+</li>
+<li>
+<p>关节疼痛</p>
+</li>
+<li>
+<p>肝癌风险增加</p>
+</li>
+<li>
+<p>不孕</p>
+</li>
+<li>
+<p>甲状腺活动不足（‬甲状腺功能减退）</p>
+</li>
+</ul>
+<h5 id="h24-h212">继发性铁超负荷的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>有时进行肝活检或磁共振成像 (MRI) 检查</p>
+</li>
+</ul>
+<p>继发性铁超负荷通过血液检查测定以下物质在血液中的含量进行诊断：</p>
+<ul>
+<li>
+<p>铁</p>
+</li>
+<li>
+<p>铁蛋白，储存铁的一种蛋白质</p>
+</li>
+<li>
+<p>转铁蛋白，当铁不在红细胞内时，该蛋白可在血液中运载铁</p>
+</li>
+</ul>
+<p>有时进行肝脏 MRI 或活检，以测量肝脏中累积的铁含量及其引起的任何损伤。</p>
+<h5 id="h24-h213">继发性铁超负荷的治疗</h5>
+<ul>
+<li>放血或螯合作用</li>
+</ul>
+<p>治疗目标是减少体内的铁含量。部分患者可应用放血（静脉切开术）治疗。然而，很多继发性铁超负荷患者同时也患有贫血。放血可加重贫血，因此应给这些患者进行铁螯合治疗。</p>
+<p>铁螯合治疗可选用地拉罗司或去铁酮口服给药，或者去铁胺皮下或静脉输注给药。有时，地拉罗司和去铁酮可联合用药。</p>
+<p>口服铁螯合剂对于降低体内的铁水平非常有效。口服铁螯合剂的副作用包括腹痛、腹泻和皮疹。治疗有时会引起肝肾损伤，因此应定期进行血液检查，以监测这些器官的功能。</p>
+<p>通常整夜输注去铁胺进行铁螯合治疗。副作用包括消化不良、低血压和重度过敏反应（速发型严重过敏反应）。长期用药有时会造成患者听力和视力下降。</p>
+<h5 id="h24-h214">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>铁疾病研究所：提供有关致铁失衡疾病的信息，包括这些疾病的检测以及带病生活建议</li>
+</ol>
+<h4 id="h24-h215">血色病</h4>
+<h5 id="h24-h216">（遗传性血色病；原发性血色病）</h5>
+<p>血色病是一种遗传性疾病，可使机体吸收过多的铁，导致铁在体内积聚并损伤器官。</p>
+<p>在美国，超过 100 万人患有血色病。男性患者通常多于女性。这种疾病可能会致命，但通常可治疗。（也可参见铁超负荷概述。）</p>
+<p>人们从食物中吸收铁。大部分的铁都包含在红细胞中。</p>
+<ul>
+<li>
+<p>铁可以在身体的任何部位积聚并造成损伤，尤其是心脏、肝脏和胰腺。</p>
+</li>
+<li>
+<p>患者可能会出现肝脏疾病或糖尿病，或只是感觉疲劳。</p>
+</li>
+<li>
+<p>血液检查会查明需要基因检测的患者，而通过基因检测可以确诊。</p>
+</li>
+<li>
+<p>定期放血（静脉切开术）可以防止进一步损伤。</p>
+</li>
+</ul>
+<h5 id="h24-h217">血色病的病因</h5>
+<p>血色病是遗传性疾病。它可能因几种不同的基因突变引起。</p>
+<p><strong>最常见的突变</strong> 可导致</p>
+<ul>
+<li>1 型血色病</li>
+</ul>
+<p>1 型血色病与 <em>HFE</em> （稳态铁调节剂）基因突变有关。它最常见于北欧血统的人。患者必须从受累的父母双亲各继承一个突变基因。 <em>HFE</em>
+基因会生成可感知体内铁含量的蛋白质。基因突变促使身体从饮食中吸收过多的铁。</p>
+<p><strong>其他突变</strong> 可导致类似的疾病</p>
+<ul>
+<li>
+<p>2 型血色病（有时称为幼年血色病）</p>
+</li>
+<li>
+<p>3 型血色病（也称为转铁蛋白受体 2 [<em>TFR2</em>] 突变血色病）</p>
+</li>
+<li>
+<p>4 型血色病（也称为膜铁转运蛋白病）</p>
+</li>
+<li>
+<p>低转铁蛋白血症</p>
+</li>
+<li>
+<p>血浆铜蓝蛋白缺乏症</p>
+</li>
+</ul>
+<p>这些突变影响身体对铁的正常利用，并导致铁在器官中过度积聚。例如，TFR2
+基因突变可损害身体控制铁吸收进入某些细胞的能力。虽然不同类型的血色病和载铁蛋白疾病出现的年龄不同，但铁超负荷的症状和并发症都是相似的。</p>
+<h5 id="h24-h218">血色病的症状</h5>
+<p>通常，症状会逐步进展，直至铁积聚过多才会发现这种疾病。在中年之前常常无症状。有时，最初症状不明确（如疲劳或虚弱），可能无法注意到，或可能归因于其他某种疾病。女性通常在绝经期后开始出现症状，发病原因是月经出血期间造成铁损失，怀孕期间对铁的需求增加。</p>
+<p>症状可能各不相同，因为铁积聚可损害身体的任何部位，包括脑、肝脏、胰腺、肺或心脏。最初症状（特别是男性）可能为肝硬化的症状（因肝损伤所致）或糖尿病的症状（因胰腺损伤所致）。或者，最初症状（特别是女性）可能不明确并累及全身。疲劳就是一个例子。肝脏疾病是最常见的问题。也会出现以下问题：</p>
+<ul>
+<li>
+<p>青铜色皮肤</p>
+</li>
+<li>
+<p>心力衰竭（偶尔）</p>
+</li>
+<li>
+<p>关节疼痛，特别是手部</p>
+</li>
+<li>
+<p>肝癌风险增加</p>
+</li>
+<li>
+<p>不孕</p>
+</li>
+<li>
+<p>甲状腺活动不足（‬甲状腺功能减退）</p>
+</li>
+<li>
+<p>慢性疲劳</p>
+</li>
+</ul>
+<p>许多男性的雄性激素水平下降。可能会出现勃起功能障碍。</p>
+<p>血色病会使已经存在的神经系统疾病恶化。</p>
+<p>血色素沉着症（皮肤和关节变化）</p>
+<p>这张照片比较了健康人的手(左侧和右侧)与皮肤呈青铜色并有关节炎改变的血色素沉着症患者的手(中心)。</p>
+<p>临床摄影/科学图片库</p>
+<h5 id="h24-h219">血色病的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>基因检测</p>
+</li>
+<li>
+<p>有时进行肝活检或肝脏磁共振成像 (MRI)</p>
+</li>
+</ul>
+<p>可能很难根据症状诊断血色病。但血液检查可确定哪些患者需要进一步评估。这些检查测量以下物质在血液中的含量</p>
+<ul>
+<li>
+<p>铁</p>
+</li>
+<li>
+<p>铁蛋白，储存铁的一种蛋白质</p>
+</li>
+<li>
+<p>转铁蛋白，当铁不在红细胞内时，该蛋白可在血液中运载铁</p>
+</li>
+</ul>
+<p>如果铁蛋白水平和转铁蛋白中铁的百分比均较高，则通常会进行基因检测来确诊。可能需要进行肝活检和/或肝脏磁共振成像
+(MRI)，以确定肝脏是否受损，或在血色病的基因检测呈阴性时区分血色病和继发性铁超负荷。</p>
+<p>建议血色病患者接受基因检测，并且患者所有的一级亲属（兄弟姐妹、父母和子女）都应通过测定铁含量而接受血色病筛查。</p>
+<h5 id="h24-h220">血色病的治疗</h5>
+<ul>
+<li>放血（静脉切开术）</li>
+</ul>
+<p>通常，放血（静脉切开术）是最佳治疗。它可以防止其他的器官损伤，但不会逆转现有的损伤。放血最初每周一次或有时每两周一次。每次去除约 500 毫升（1 品脱或
+1 单位）血液，直至铁水平和转铁蛋白中铁的百分比正常。然后定期放血保持铁贮存量位于正常水平。</p>
+<p>如果患有糖尿病、心力衰竭、勃起功能障碍或其他并发症，则应进行治疗。肝硬化患者应每 6 个月接受一次肝脏超声检查，以进行肝癌筛查。</p>
+<p>患者可以吃正常、健康的饮食，包括含铁食物。医生可能会告知患者需要限制饮酒，因为酒精能增加铁的吸收，同时也增加肝硬化风险。</p>
+<p>如果血色病得到早期诊断和治疗，预计患者可健康生存很长时间。</p>
+<h5 id="h24-h221">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>Hemochromatosis.org：提供关于血色病症状、诊断和治疗的教育和宣传</p>
+</li>
+<li>
+<p>铁疾病研究所：提供有关致铁失衡疾病的信息，包括这些疾病的检测以及带病生活建议</p>
+</li>
+</ol>
+<h3 id="h24-h222">骨髓增生性疾病</h3>
+<h4 id="h24-h223">骨髓增生性肿瘤概述</h4>
+<p class="cap" id="h24-h224">骨髓增生性肿瘤（myeloproliferative neoplasms：myelo = 骨髓；proliferative = 快速增殖；neoplasm</p>
+<p>新出现的异常赘生物，例如癌前病变或癌症）是指骨髓中的造血细胞（前体细胞，也叫做干细胞）过度复制，或因纤维组织生长过快而被挤出。有时，造血细胞在脾脏和肝脏中出现并复制。</p>
+<p>骨髓增生性肿瘤由基因突变所致。一般来说，这些突变是获得性的，而非遗传性的，但在罕见情况下也具有家族性，一个家庭中有几个成员患病。</p>
+<p><strong>骨髓增生性肿瘤</strong> 包括：</p>
+<ul>
+<li>
+<p>真性红细胞增多症</p>
+</li>
+<li>
+<p>原发性骨髓纤维化</p>
+</li>
+<li>
+<p>原发性血小板增多症</p>
+</li>
+<li>
+<p>慢性髓细胞性白血病</p>
+</li>
+</ul>
+<p>骨髓增生性肿瘤可进展或转化为急性白血病。</p>
+<p><strong>不太常见的骨髓增生性肿瘤</strong>
+包括嗜酸性粒细胞增多综合征和慢性中性粒细胞白血病。还有一些罕见的骨髓增生性肿瘤与骨髓增生异常综合征重叠，后者是另一类表现为骨髓中造血细胞异常的疾病。</p>
+<p>每种骨髓增生性肿瘤根据其主要的骨髓和血液特点鉴定。每种疾病都有一些典型的检查发现、检测结果和预期病程；但由于这些疾病共享相同的基因突变，因此在疾病特征方面可能有些重叠。</p>
+<p>作为对另一种基础疾病的反应，骨髓中的造血细胞数目也会增加。例如，缺氧会导致红细胞增多，严重感染可引起白细胞增多，炎症会造成血小板增多。在这些情况下，骨髓中的细胞数目增加不会被认定为出现骨髓增生性肿瘤，此时只是一种良性反应。通过治疗基础疾病可使血细胞生成量恢复正常。</p>
+<p>主要骨髓增生性肿瘤</p>
+<p>主要骨髓增生性肿瘤</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>主要骨髓增生性肿瘤疾病</th>
+<th>骨髓特点</th>
+<th>血液特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>慢性髓细胞性白血病</td>
+<td>成熟和未成熟的白细胞数目增加</td>
+<td>某一类白细胞（粒细胞）的数目增加血小板数目有时增加</td>
+</tr>
+<tr>
+<td>真性红细胞增多症</td>
+<td>造血细胞数目增加</td>
+<td>红细胞数目增加 通常，血小板或白细胞数目增加或者两者同时增加</td>
+</tr>
+<tr>
+<td>原发性骨髓纤维化</td>
+<td>纤维组织过多替代造血细胞</td>
+<td>红细胞数量减少（贫血） 畸形红细胞白细胞和血小板数目变化不定，通常在疾病早期增加，在疾病后期减少。</td>
+</tr>
+<tr>
+<td>原发性血小板增多症</td>
+<td>生成血小板的细胞（巨核细胞）数目增加</td>
+<td>血小板数目增加</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="h24-h225">继发性红细胞增多症</h4>
+<h5 id="h24-h226">（继发性红细胞增多症）</h5>
+<p>红细胞增多症是指红细胞（红血球）的生成量增加。</p>
+<p>（也可参见骨髓增生性肿瘤概述。）</p>
+<p>红细胞增多症可能是：</p>
+<ul>
+<li>
+<p>原发性：由造血细胞病变所致</p>
+</li>
+<li>
+<p>继发性：由可触发正常造血细胞生成更多红细胞的病症所致</p>
+</li>
+</ul>
+<p><strong>原发性红细胞增多症</strong>
+由真性红细胞增多症引起，真性红细胞增多症是一种骨髓增生性肿瘤，在该病中，骨髓的异常细胞会过量生成红细胞，同时也会产生过量的白细胞和血小板。偶尔，只有红细胞生成量增加。</p>
+<p><strong>继发性红细胞增多症</strong>
+通常由导致促红细胞生成素分泌增加的疾病而引起。促红细胞生成素是肾脏分泌的一种激素，可以刺激骨髓生成红细胞。就此而论，继发性红细胞增多症未被认定为骨髓增生性肿瘤。但是，由于原发性和继发性红细胞增多症均会导致红细胞过多，因此医生务必要仔细研究病因。</p>
+<p>继发性红细胞增多症有多种病因。该病可由缺氧引起，举例来说，以下状况均可导致缺氧：</p>
+<ul>
+<li>
+<p>吸烟</p>
+</li>
+<li>
+<p>COPD（慢性阻塞性肺疾病）等重度肺病</p>
+</li>
+<li>
+<p>心脏出生缺陷</p>
+</li>
+<li>
+<p>一氧化碳中毒</p>
+</li>
+<li>
+<p>高海拔</p>
+</li>
+</ul>
+<p>缺氧导致促红细胞生成素增加，这会刺激骨髓生成更多的红细胞，以便增加血液携氧量。长时间处在低氧环境或状况的人，例如高海拔地区的居民，通常会发生足以表现出症状的重度红细胞增多症（参见）。在某些心脏先天缺陷中，血液由于错误地流出心脏而无法获得氧气，导致缺氧（血液中氧气含量较低）并进而引起继发性红细胞增多症。</p>
+<p>继发性红细胞增多症的其他病因包括：</p>
+<ul>
+<li>
+<p>使用睾酮等雄性激素进行治疗</p>
+</li>
+<li>
+<p>肾脏问题，包括肿瘤、囊肿和肾动脉狭窄</p>
+</li>
+<li>
+<p>肝、脑或肾上腺肿瘤</p>
+</li>
+<li>
+<p>影响促红细胞生成素分泌的遗传病（先天性红细胞增多症）</p>
+</li>
+</ul>
+<p>睾酮等雄性激素刺激促红细胞生成素的分泌。</p>
+<p>可减少肾脏血流量的疾病（例如肿瘤、囊肿和肾动脉狭窄）会增加促红细胞生成素的分泌。</p>
+<p><strong>肿瘤相关红细胞增多症</strong> 可在肾、肝、脑或子宫等器官的肿瘤或囊肿分泌促红细胞生成素时发生。</p>
+<p><strong>先天性红细胞增多症</strong>
+在出生时就存在，通常由某种可影响血红蛋白对氧亲和力或缺氧反应的遗传病引起。（血红蛋白是红细胞内携带氧气的分子。缺氧是指血氧水平低。）
+这些遗传性疾病很少见，但当红细胞增多症患者的家庭成员也患有该病时，应怀疑此类疾病。</p>
+<p>在<strong>相对性红细胞增多症</strong>
+中，红细胞数目并不偏多，但由于血流中的液体（血浆）少，导致红细胞的浓度高。血浆减少的原因包括烧伤、呕吐、腹泻、液体饮用量不足，或使用可加快盐和水经肾脏排泄的药物（利尿剂）。</p>
+<h5 id="h24-h227">红细胞增多症的症状</h5>
+<p>继发性红细胞增多症患者可出现：</p>
+<ul>
+<li>
+<p>肌无力</p>
+</li>
+<li>
+<p>疲倦</p>
+</li>
+<li>
+<p>头痛</p>
+</li>
+<li>
+<p>头晕目眩</p>
+</li>
+<li>
+<p>气短</p>
+</li>
+</ul>
+<h5 id="h24-h228">红细胞增多症的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>用于确定病因的检查</p>
+</li>
+</ul>
+<p>医生应问及可能引起红细胞增多症的任何用药。并测定血液中的含氧量和促红细胞生成素水平。通常，医生根据高促红细胞生成素水平就可作出继发性红细胞增多症的诊断。如果促红细胞生成素水平低，则进行有关原发性红细胞增多症（真性红细胞增多症）的其他检查。</p>
+<p>有时还会进行其他专门的检查，特别是当医生需要确定红细胞增多症的某些不常见病因时。这些可能包括旨在寻找可能引起其他症状的激素紊乱或隐藏肿瘤的检查。</p>
+<p>如果患者幼年出现症状或有多名家庭成员也患有红细胞增多症，则通常可诊断为先天性红细胞增多症。除了血液检查之外，医生可进行基因检测以确定具体病因。</p>
+<h5 id="h24-h229">红细胞增多症的治疗</h5>
+<ul>
+<li>
+<p>病因的治疗</p>
+</li>
+<li>
+<p>放血术</p>
+</li>
+</ul>
+<p>对于缺氧引起的继发性红细胞增多症，可进行输氧治疗。建议吸烟者戒烟并为其提供辅助戒烟的治疗。要尽可能有效地治疗导致缺氧和继发性红细胞增多症的任何基础疾病。有些患者可使用放血术（从患者体内放掉一部分血液）降低红细胞数目。需要采用放血术治疗继发性红细胞增多症的情况比较罕见。</p>
+<p>对于肿瘤相关红细胞增多症，切除肿瘤可治愈该病。治疗特定的激素紊乱或停用可引起继发性红细胞增多症的药物也可能治愈该病。</p>
+<p>相对性红细胞增多症，即血液中没有额外的红细胞，但由于血液中的液体（血浆）较少，导致红细胞浓度看起来很高，治疗方法是通过口服补液或静脉输液，并治疗任何导致血浆水平低的潜在疾病。</p>
+<h4 id="h24-h230">原发性血小板增多症</h4>
+<h5 id="h24-h231">（原发性血小板增多症）</h5>
+<p>小知识</p>
+<p>原发性血小板增多症是一种血小板过度生成导致异常凝血或出血的骨髓增生性肿瘤。</p>
+<ul>
+<li>
+<p>可能出现手足灼痛感、发红或变色以及刺痛，指尖发冷。</p>
+</li>
+<li>
+<p>血液检查通常有助于诊断，但是有时需要骨髓活检。</p>
+</li>
+<li>
+<p>可给予缓解症状并减少血小板生成的治疗。</p>
+</li>
+</ul>
+<p>在骨髓增生性肿瘤中，骨髓中的造血细胞（前体细胞，也称为干细胞）过度复制。</p>
+<p>血小板（凝血细胞）是血液中帮助身体凝血的细胞样颗粒。正常情况下，血小板由骨髓中的巨核细胞生成。血小板增多症时巨核细胞数目增加，生成过多血小板。血小板增多症可为：</p>
+<ul>
+<li>
+<p>原发性：由血小板形成细胞病变所致</p>
+</li>
+<li>
+<p>继发性：由触发正常血小板形成细胞生成更多血小板的疾病所致（参见继发性血小板增多症）</p>
+</li>
+</ul>
+<p>原发性血小板增多症通常发生在 50 岁以上人群中。有时年轻人群，尤其是年轻女性会受到影响。</p>
+<p>原发性血小板增多症属于骨髓增生性肿瘤，在该病中，骨髓的某些造血细胞过度复制。发病原因是基因突变，通常是 Janus 激酶 2 (<em>JAK2</em>)
+基因、钙网蛋白 (<em>CALR</em>) 基因或血小板生成素受体 (<em>MPL</em>) 基因发生突变。 <em>JAK2</em> 基因突变导致 JAK2 酶的活性增强，JAK2
+酶是一种导致细胞过度生成的蛋白质。</p>
+<h5 id="h24-h232">并发症</h5>
+<p>严重并发症比较罕见，但可危及生命。</p>
+<p>血栓可在几乎任何血管内形成。大血管内的血栓可影响腿部（引起深静脉血栓形成）、脑（引起中风）、心脏（引起心脏病发作）或肺部（引起肺栓塞）。微小血管中的血栓可影响眼睛、脑和皮肤。</p>
+<p>也可能会<strong>过量出血</strong> 。虽然血小板数目增加始终被认为可能会导致过度凝血，但极大量的血小板实际上可通过影响身体凝血系统的其他部位而导致出血。</p>
+<h5 id="h24-h233">原发性血小板增多症的症状</h5>
+<p>原发性血小板增多症可能有症状，也可能没有症状。如果出现症状，则归因于血栓阻塞血管，具体症状可能包括：</p>
+<ul>
+<li>
+<p>手足发红或变色以及发热，常感觉到灼痛（红斑性肢痛症）</p>
+</li>
+<li>
+<p>指尖、手足刺痛和其他异常感觉</p>
+</li>
+<li>
+<p>胸痛</p>
+</li>
+<li>
+<p>视力下降或可见光点</p>
+</li>
+<li>
+<p>头痛</p>
+</li>
+<li>
+<p>肌无力</p>
+</li>
+<li>
+<p>头晕</p>
+</li>
+<li>
+<p>出血，通常轻微（例如鼻出血、容易瘀伤、轻微牙龈渗血或消化道出血）</p>
+</li>
+</ul>
+<p>脾脏可能肿大，但较为罕见，在女性中更为常见。</p>
+<p>可能已经患有糖尿病、高血压等可导致血管损伤的疾病的老年人由于血栓引起并发症（如短暂性脑缺血发作、中风和心脏病发作）的风险更高。</p>
+<h5 id="h24-h234">原发性血小板增多症的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>基因检测</p>
+</li>
+<li>
+<p>有时进行骨髓活检</p>
+</li>
+</ul>
+<p>医生根据疾病症状以及在血细胞计数中得出的血小板增加结果诊断原发性血小板增多症。可进行其他血液检查，包括针对 <em>JAK2</em> 、 <em>CALR</em> 或 <em>MPL</em>
+基因突变的基因检测。也可进行血液显微镜检查。</p>
+<p>为了将原发性血小板增多症与存在多种已知病因的继发性血小板增多症区别开来，医生要寻找可能导致血小板计数增加的其他疾病征象。显微镜下检查采集的骨髓样本（骨髓活检）并对细胞进行基因检测，有时有助于诊断。</p>
+<h5 id="h24-h235">原发性血小板增多症的治疗</h5>
+<ul>
+<li>
+<p>阿司匹林可缓解症状</p>
+</li>
+<li>
+<p>使用可降低血小板计数的药物</p>
+</li>
+</ul>
+<p>阿司匹林可降低血小板粘性并削弱凝血能力，小剂量用药有助于缓解手足发红发热、头痛等轻微症状，但存在明显出血的患者不应使用阿司匹林。</p>
+<p>血小板增多症治疗也可能需要应用抑制血小板生成的药物。其中包括芦可替尼、阿那格雷、α-干扰素和羟基脲。</p>
+<p>通常在出现凝血或出血并发症时开始使用上述某种药物进行治疗，用药依据不仅仅是血小板计数。</p>
+<p>如果药物治疗不能足够快速地降低血小板生成，可以联用或改用血小板分离术，后者专用于紧急情况。在血小板分离术中，从患者体内抽出血液并分离出血小板，然后将去除了血小板的血液回输。然而，血小板分离术不足以治愈疾病，只是一个临时解决方案。</p>
+<p>原发性血小板增多症患者的寿命大多正常，但有些人会出现真性红细胞增多症（多为女性）或骨髓纤维化（多为男性）。</p>
+<h5 id="h24-h236">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>MPN 研究基金会：原发性血小板增多症：支持研究以及为原发性血小板增多症患者提供宣传和教育</li>
+</ol>
+<h4 id="h24-h237">继发性血小板增多症</h4>
+<h5 id="h24-h238">（反应性血小板增多）</h5>
+<p>继发性血小板增多症是指由于另一种疾病导致血流中的血小板过多，罕见情况下可造成血栓过度形成或出血。</p>
+<p>血小板（凝血细胞）是血液中帮助身体凝血的细胞样颗粒。正常情况下，血小板由骨髓中的巨核细胞生成。发生血小板增多症时，身体会生成过多的血小板。血小板增多症可为：</p>
+<ul>
+<li>
+<p>原发性：由血小板形成细胞病变引起（参见原发性血小板增多症）</p>
+</li>
+<li>
+<p>继发性：由触发正常血小板形成细胞生成更多血小板的病症引起</p>
+</li>
+</ul>
+<p>基础疾病引起的血小板增多症称为继发性血小板增多症（或反应性血小板增多），不属于骨髓增生性肿瘤。</p>
+<p><strong>继发性血小板增多症的病因</strong> 包括：</p>
+<ul>
+<li>
+<p>出血</p>
+</li>
+<li>
+<p>切除脾脏</p>
+</li>
+<li>
+<p>其他外科手术</p>
+</li>
+<li>
+<p>创伤</p>
+</li>
+<li>
+<p>感染</p>
+</li>
+<li>
+<p>类风湿关节炎、炎症性肠病及其他炎症性疾病</p>
+</li>
+<li>
+<p>某些癌症</p>
+</li>
+<li>
+<p>红细胞过早被破坏（溶血）</p>
+</li>
+<li>
+<p>铁缺乏</p>
+</li>
+<li>
+<p>结节病</p>
+</li>
+</ul>
+<p>与原发性血小板增多症患者不同，继发性血小板增多症患者通常没有与血小板数目高相关的症状。而通常以基础疾病引起的症状为主。</p>
+<p>虽然认为血小板数目增加可能会引起血栓过度形成，但继发性血小板增多症患者出现这种状况则较为罕见，除非患者同时患有重度动脉疾病。虽然有些原发性血小板增多症患者的出血风险增大，但继发性血小板增多症不存在这一隐忧。</p>
+<p>如果高血小板计数的患者有导致血小板计数升高的明确基础疾病，则可诊断为继发性血小板增多症，与原发性血小板增多症有效区分。</p>
+<p>为查找可能的病因，医生会进行血液检查，有时包括基因检测，偶尔进行骨髓活检。可能需要进行其他检查（如放射学检查）以确定血小板计数升高的病因。</p>
+<p>针对血小板计数升高的病因实施治疗。如果治疗成功，血小板计数恢复正常。</p>
+<h4 id="h24-h239">真性红细胞增多症</h4>
+<p>真性红细胞增多症是骨髓造血细胞出现的一种骨髓增生性肿瘤，导致各类血细胞过度生成。</p>
+<ul>
+<li>
+<p>真性红细胞增多症由 Janus 激酶 2 (<em>JAK2</em>) 基因发生突变所致，该基因可产生一种能刺激血细胞过度生成的蛋白质（酶）。</p>
+</li>
+<li>
+<p>患者可能感到疲劳和虚弱、头重脚轻或气短，或者出现血栓引起的症状。</p>
+</li>
+<li>
+<p>诊断需要检查血液。</p>
+</li>
+<li>
+<p>进行放血术以去除多余的红细胞。</p>
+</li>
+<li>
+<p>有些人服用阿司匹林，有时使用其他药物。</p>
+</li>
+</ul>
+<p>真性红细胞增多症是一种骨髓增生性肿瘤，骨髓中的造血细胞（前体细胞，也叫做干细胞）过度复制。</p>
+<p>真性红细胞增多症可导致各类血细胞（红细胞、白细胞和血小板）的生成量均增加。红细胞生成量增加称为红细胞增多症。有时，真性红细胞增多症患者仅表现出红细胞生成量增加，但红细胞本身生成量增加的状况大多另有原因。</p>
+<p>真性红细胞增多症生成过多的红细胞，增加了血容量，使血液黏稠，不容易通过小血管。</p>
+<p>真性红细胞增多症发病率大约在 2/100,000。诊断时的平均年龄是 60 岁，但该病也可发生于更年轻人群，其中女性患者多于男性患者。</p>
+<h5 id="h24-h240">真性红细胞增多症的病因</h5>
+<p>超过 95% 的真性红细胞增多症患者在 <em>JAK2</em> 基因中存在一处突变。该突变导致血细胞过度生成。</p>
+<p>此外，现已发现有些真性红细胞增多症患者在钙网蛋白基因 (<em>CALR</em>) 和其他基因中存在突变。这些突变导致促使红细胞过量生成的 JAK2 激酶持续活化。</p>
+<p>血细胞通常在骨髓中生成。有时，脾脏和肝脏也可开始生成血细胞。最终，少数患者发生骨髓纤维化，骨髓出现疤痕，生成血细胞的能力下降。</p>
+<h5 id="h24-h241">真性红细胞增多症的症状</h5>
+<p>通常，真性红细胞增多症患者可以多年无症状。最早出现的症状通常是：</p>
+<ul>
+<li>
+<p>肌无力</p>
+</li>
+<li>
+<p>疲倦</p>
+</li>
+<li>
+<p>头痛</p>
+</li>
+<li>
+<p>头晕目眩</p>
+</li>
+<li>
+<p>气短</p>
+</li>
+<li>
+<p>盗汗</p>
+</li>
+<li>
+<p>淋浴或洗澡后瘙痒</p>
+</li>
+</ul>
+<p>视物可能扭曲，患者可能会有盲点或看到闪光（由眼型偏头痛引起）。</p>
+<p>患者可能会出现消化道或牙龈出血，小切口的出血量超过预期。</p>
+<p>皮肤，特别是面部发红或变色。可能出现全身瘙痒，特别是洗澡或沐浴后。可能出现手足发红和烧灼感（红斑性肢痛病）。更少见的是，可能会感觉到骨痛。</p>
+<p>有时，最先出现的症状是形成<strong>血栓</strong>
+。真性红细胞增多症中的红细胞增加使得血液更粘稠，与正常情况相比更有可能凝固。几乎所有血管都有可能形成血栓，包括上肢或下肢血管（导致深静脉血栓形成）、心脏血管（导致心脏病发作）、脑血管（导致卒中）或肺部血管（导致肺栓塞）。血栓还可阻塞血液流出肝脏的血管（巴德-
+基亚里综合征），这种情况尤其常见于年轻女性。</p>
+<p>有些人的血小板（血液中帮助身体凝血的细胞样颗粒）数目增加（血小板增多症）。虽然血小板数目增加始终被认为可能会导致过度凝血，但在真性红细胞增多症患者中，极大量的血小板实际上可通过影响身体凝血系统的其他部位而导致出血。</p>
+<p>有些人可能会出现铁缺乏。</p>
+<p>肝脏和脾脏开始生成血细胞后可能会肿大（也可参见脾脏肿大）。随着肝脾肿大，可能出现饱腹感。肝脏或脾脏血管内形成血栓可能会引起突然剧痛，进而导致器官部分坏死。</p>
+<p>红细胞过多可能与胃溃疡、痛风和肾结石有关。罕见情况下，真性红细胞增多症会进展为白血病。</p>
+<h5 id="h24-h242">真性红细胞增多症的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>基因检测和其他检查</p>
+</li>
+</ul>
+<p>真性红细胞增多症可在由于其他原因进行血细胞计数时发现，在之前患者甚至没有任何症状。红细胞数目、红细胞中携氧蛋白（血红蛋白）的浓度以及红细胞占总血量的百分比（红细胞比容）异常偏高。血小板和白细胞数目也可能增加。</p>
+<p>如果红细胞比容非常高，医生会考虑存在真性红细胞增多症的可能。然而，诊断不能仅仅根据红细胞比容结果。一旦发现红细胞计数增加（红细胞增多症），医生必须确定其为真性红细胞增多症还是其他疾病引起的红细胞增多症（继发性红细胞增多症）。询问病史和进行检查可能有助于鉴别真性红细胞增多症与继发性红细胞增多症，但通常医生必须进一步探究病因。</p>
+<p>可能也需要测定血液中促红细胞生成素的水平，这种激素可刺激骨髓生成红细胞。真性红细胞增多症患者的促红细胞生成素水平通常极低，而在继发性红细胞增多症患者中则多为（但不总是）正常或偏高。</p>
+<p>确诊真性红细胞增多症之前，需检测 <em>JAK2</em> 基因突变。如果未发现这些突变，医生会寻找 <em>CALR</em> ，有时会寻找有无其他突变，这些也有助于确认诊断。</p>
+<h5 id="h24-h243">真性红细胞增多症的治疗</h5>
+<ul>
+<li>
+<p>实施放血术以减少红细胞数目</p>
+</li>
+<li>
+<p>需要时应用药物降低血小板数量、预防并发症，或缓解症状</p>
+</li>
+</ul>
+<p>经过治疗，大多数真性红细胞增多症患者可生存多年。约 15% 的患者会出现骨髓纤维化，少数患者会发生急性白血病。</p>
+<p>现有疗法无法治愈真性红细胞增多症，但可以控制病情，并降低血栓形成等并发症的发病可能。治疗的目标是降低红细胞数量。通常，需要实施放血术从身体去除部分血液，这种方法与通过献血去除血液类似。隔日放血最多
+1 品脱（半升左右），直至红细胞比容达到正常水平。之后根据需要定期放血，以将红细胞比容维持在正常水平。</p>
+<p>阿司匹林可以帮助缓解与高血小板计数相关的症状，如影响视力的偏头痛、手足烧灼痛和发红。但目前尚未证实阿司匹林可降低真性红细胞增多症患者形成血栓的风险，无症状患者用药也不会获益。</p>
+<p>如果患者在接受放血术后仍然有症状，则可能需要其他治疗。对于这些患者，医生可使用芦可替尼（可抑制 <em>JAK2</em> 活性的药物）或者聚乙二醇化干扰素
+α-2b、阿那格雷或羟基脲等其他药物。</p>
+<p>骨髓移植是唯一可治愈真性红细胞增多症的方法，但建议仅在真性红细胞增多症并发骨髓纤维化和骨髓衰竭时再实施骨髓移植。一旦出现骨髓纤维化的征象，通常建议实施骨髓移植。</p>
+<p>其他药物有助于控制一些症状。例如，抗组胺药、选择性 5-羟色胺再摄取抑制剂 (SSRI) 或 PUVA 光疗有助于缓解瘙痒。</p>
+<h5 id="h24-h244">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>MPN 研究基金会：真性红细胞增多症：支持研究以及对骨髓增生性肿瘤患者的宣传和教育</li>
+</ol>
+<h4 id="h24-h245">骨髓纤维化</h4>
+<p>骨髓纤维化是骨髓中纤维组织替代了造血细胞，导致红细胞形态异常、贫血和脾脏肿大的一种疾病。</p>
+<ul>
+<li>
+<p>骨髓纤维化可以是特定基因突变引起的原发性疾病，也可以由其他血液疾病造成。</p>
+</li>
+<li>
+<p>患者感觉疲劳和虚弱，出现感染并容易出血。</p>
+</li>
+<li>
+<p>诊断依据血液检查和骨髓活检。</p>
+</li>
+<li>
+<p>药物和其他治疗可以减轻贫血的严重程度，增加红细胞生成及控制感染。</p>
+</li>
+<li>
+<p>有时可以应用干细胞移植。</p>
+</li>
+</ul>
+<p>（也可参见骨髓增生性肿瘤概述。）</p>
+<p>在正常骨髓中，成纤维细胞生成纤维（结缔）组织来支撑造血细胞。骨髓纤维化时，成纤维细胞生成的纤维组织过多，占据了造血细胞的位置。如果发生这种情况，一些造血细胞会从骨髓迁移至脾脏和肝脏。总的来说，红细胞生成减少并形成贫血，使病情逐渐变得严重。</p>
+<p>另外，生成的许多红细胞未成熟或者畸形。血液中也可能会出现一些未成熟白细胞和血小板。随着骨髓纤维化进展，白细胞数目可以增加或减少，血小板数目通常减少（血小板减少）。</p>
+<p>骨髓纤维化不常见。该病可以：</p>
+<ul>
+<li>
+<p>自然形成（称为原发性骨髓纤维化）</p>
+</li>
+<li>
+<p>伴发于其他疾病（称为继发性骨髓纤维化）</p>
+</li>
+</ul>
+<p><strong>原发性骨髓纤维化</strong> 是指由于某些基因突变自然形成的骨髓纤维化。最常发病于 50 岁至 70 岁，男性患者占大多数。约半数原发性骨髓纤维化患者在
+Janus 激酶 2 (<em>JAK2</em>) 基因中有一处突变。该基因可调控某些参与细胞生长和免疫应答的酶。其他患者可能存在钙网蛋白 (<em>CALR</em>)
+基因突变，该基因参与制造细胞正常功能所需的蛋白质；或者存在血小板生成素受体基因 (<em>MPL</em>) 突变，该基因参与细胞生长。</p>
+<p><strong>继发性骨髓纤维化</strong> 是由其他疾病引起的，尤其是其他血液疾病，例如：</p>
+<ul>
+<li>
+<p>慢性髓细胞性白血病</p>
+</li>
+<li>
+<p>真性红细胞增多症</p>
+</li>
+<li>
+<p>血小板增多症</p>
+</li>
+<li>
+<p>多发性骨髓瘤</p>
+</li>
+<li>
+<p>淋巴瘤</p>
+</li>
+</ul>
+<p>继发性骨髓纤维化也可能发生在有以下疾病的人中：</p>
+<ul>
+<li>
+<p>结核病</p>
+</li>
+<li>
+<p>肺动脉高压</p>
+</li>
+<li>
+<p>系统性红斑狼疮（狼疮）</p>
+</li>
+<li>
+<p>系统性硬化症</p>
+</li>
+<li>
+<p>人类免疫缺陷病毒 (HIV) 感染</p>
+</li>
+<li>
+<p>转移性骨癌</p>
+</li>
+</ul>
+<h5 id="h24-h246">骨髓纤维化的症状</h5>
+<p>通常，骨髓纤维化可以多年无症状。但在有些人中，骨髓纤维化迅速导致贫血、血液中血小板水平下降（血小板减少）或白血病。最终，贫血加重导致虚弱、疲劳、体重下降和出现生病的一般感觉（萎靡不振）。可能会出现发烧、盗汗和体重下降。如果白细胞数目下降，身体面临感染风险，因此患者可能会频繁感染。随着血小板数目下降，身体出现出血风险。</p>
+<p>根据引起继发性骨髓纤维化的疾病，患者也会表现出相应的症状。</p>
+<p>肝脏和脾脏由于试图接管部分造血工作而出现增大，但这些器官合成血细胞的效率低下，其结果只是导致脾脏肿大。肝脏和脾脏肿大可以导致腹痛以及某些静脉（例如肝脏供血静脉）压力异常增高（门静脉高压）和食管静脉曲张出血（食管静脉曲张）。</p>
+<p>恶性骨髓纤维化（有时称为急性骨髓纤维化）是一种罕见的骨髓纤维化，红细胞、白细胞和血小板数目全部下降。骨髓中某些未成熟白细胞（原始细胞）的数目增加。目前认为恶性骨髓纤维化属于急性白血病。</p>
+<h5 id="h24-h247">骨髓纤维化的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>骨髓活检</p>
+</li>
+<li>
+<p>基因检测</p>
+</li>
+</ul>
+<p>如果出现贫血并在显微镜下观察到血样中存在畸形且未成熟的红细胞，则提示骨髓纤维化。但需要进行一次骨髓活检才能确诊。应检测 <em>JAK2</em> 、 <em>CALR</em> 和
+<em>MPL</em> 基因突变。有时需进行其他检查以确定是否同时存在慢性髓细胞性白血病 (CML) 等其他血液疾病。</p>
+<h5 id="h24-h248">骨髓纤维化的治疗</h5>
+<ul>
+<li>
+<p>有时进行干细胞移植</p>
+</li>
+<li>
+<p>有时使用芦可替尼、菲卓替尼、momelotinib 或帕克替尼</p>
+</li>
+</ul>
+<p>有些人不需治疗。对于大多数人，给予治疗以减轻症状和并发症。</p>
+<p><strong>干细胞移植</strong>
+（骨髓移植）有时可用于原发性骨髓纤维化的高风险人群（根据其年龄、症状、血细胞计数和基因突变情况确定）。干细胞移植是唯一可能治愈骨髓纤维化的方法，但是也有相当的风险。干细胞移植的建议治疗人群通常为没有其他严重疾病并有合适供者的患者。</p>
+<p><strong>芦可替尼</strong> 是抑制 <em>JAK2</em> 突变的药物，通常是首先使用的疗法。该药物也对携带 <em>CALR</em> 或 <em>MPL</em> 突变的患者有效，因为这些突变也会激活
+JAK2
+酶。该药物可有效缩小脾脏并控制症状，可能延长总生存期并减慢纤维化进展速度，但在大多数患者中不能逆转已有纤维化，并会导致贫血和血小板计数低。菲卓替尼、帕克替尼和
+momelotinib 还能抑制 <em>JAK2</em> 突变，可作为芦可替尼的替代药物。</p>
+<p><strong>缩小脾脏</strong>
+可缓解症状。除了芦可替尼之外，化疗药物“羟基脲”也可减小肝脏或脾脏，但可能会导致贫血状况恶化和血小板计数降低。放疗可缩小脾脏，但只是暂时有效，并会导致白细胞计数大幅度降低和感染发生。</p>
+<p>罕见情况下，脾脏极度增大并引起疼痛，可能不得不将其切除，但建议在尝试其他所有治疗措施后再实施脾切除术。在原发性骨髓纤维化患者中，由于存在凝血、感染、造血功能向肝脏等其他重要器官转移等潜在并发症，因此通常不会实施脾切除术。</p>
+<p>一种雄激素药物（具有男性性激素效应的药物）与泼尼松联合用药可以暂时减轻约三分之一骨髓纤维化患者贫血的严重程度，但这种疗法不常使用。促红细胞生成素是一种可刺激红细胞生成的激素，可改善贫血，但也会引起脾脏肿大。有时，促红细胞生成素与
+JAK 抑制剂（如芦可替尼）联合治疗，用于预防脾脏肿大。有些重度贫血患者需要输注红细胞。</p>
+<p>医生有时也会将沙利度胺或来那度胺与泼尼松联用，这可帮助稳定血小板计数并缩小脾脏。</p>
+<p>正在开发其他药物来治疗骨髓纤维化。</p>
+<h5 id="h24-h249">骨髓纤维化的预后</h5>
+<p>约半数原发性骨髓纤维化患者的生存期超过 5 年，但生存期长短差异很大。医生采用可对该病各种特征指定具体分值的量表来帮助确定患者预后并指导治疗决策的作出。</p>
+<p>因为骨髓纤维化通常进展缓慢，患者可以生存 10
+年或更长，但预后取决于骨髓功能。有时，疾病迅速恶化。治疗的目标是延缓疾病进展和减少并发症的发生。然而，仅有干细胞移植可能治愈本病。</p>
+<p>继发性骨髓纤维化的预后在很大程度上取决于其基础疾病。在真性红细胞增多症或原发性血小板增多症之后发生的骨髓纤维化通常预后差。</p>
+<h5 id="h24-h250">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资源的内容不承担责任。</p>
+<ol>
+<li>MPN 研究基金会：原发性骨髓纤维化：支持研究和宣教，包括原发性骨髓纤维化患者的症状、诊断和治疗</li>
+</ol>
+<h3 id="h24-h251">浆细胞疾病</h3>
+<h4 id="h24-h252">浆细胞疾病概述</h4>
+<h5 id="h24-h253">（血内蛋白异常；单克隆丙种球蛋白病；副蛋白血症；浆细胞病）</h5>
+<p>浆细胞疾病较少见。单个浆细胞过度增殖时出现浆细胞疾病。由此产生的一组基因相同的细胞（称为克隆）产生大量的单一类型的抗体（免疫球蛋白）。浆细胞来源于 B
+细胞（B 淋巴细胞），后者是正常情况下产生抗体的一类白细胞。这些蛋白质有助于身体抵抗感染。</p>
+<p>浆细胞主要存在于骨髓和淋巴结。每个浆细胞重复分裂形成克隆。同一克隆的细胞仅产生一种特定类型的抗体。因为存在成千上万的不同克隆，身体可以产生大量不同的抗体来抵御身体常暴露于其中的各种传染性微生物。</p>
+<p>发生浆细胞疾病时，一个克隆的浆细胞增殖失控。因此，这一克隆产生大量单一抗体（单克隆抗体），被称为 M
+蛋白。在有些病例中（例如单克隆丙种球蛋白病），其产生的抗体是不完整的，仅有轻链或仅有重链（有功能的抗体通常由两对不同的链构成，这两对链分别被称为轻链和重链）。</p>
+<p>这种异常的浆细胞和它们产生的抗体仅限于 1
+个类型，而帮助抵御感染的其他类型的抗体水平下降。因此，浆细胞疾病患者通常面临更大的感染风险。不断增加的异常浆细胞也可以侵袭和损害各种组织和器官，浆细胞克隆产生的抗体有时会损害重要器官，特别是肾脏和骨。</p>
+<p>按照从常见到不常见的顺序，浆细胞疾病包括</p>
+<ul>
+<li>
+<p>意义未明的单克隆丙种球蛋白病</p>
+</li>
+<li>
+<p>多发性骨髓瘤</p>
+</li>
+<li>
+<p>巨球蛋白血症（罕见）</p>
+</li>
+<li>
+<p>重链病（罕见）</p>
+</li>
+</ul>
+<p>这些疾病在老年人中更常见。</p>
+<h4 id="h24-h254">意义未明的单克隆丙种球蛋白病 (MGUS)</h4>
+<p>意义未明的单克隆丙种球蛋白病是指异常但非恶性浆细胞生成的单克隆抗体积聚。</p>
+<p>浆细胞来源于 B 细胞（B
+淋巴细胞），后者是正常情况下产生抗体（免疫球蛋白）的一类白细胞。抗体是有助于身体抗击感染的蛋白质。如果单个浆细胞过度增殖，由此产生的一组基因相同的细胞（称为克隆）会产生大量的单一类型的抗体。由于这种抗体由单一克隆生成，因此称为单克隆抗体，也叫做
+M 蛋白。体内有大量 M
+蛋白的人通常会出现其他抗体水平降低，从而使其更容易遭受感染。免疫球蛋白有时被称为丙种球蛋白，因此这种疾病可称作丙种球蛋白病。（也可参见浆细胞疾病概述。）</p>
+<p>总的来说，意义未明的单克隆丙种球蛋白病 (MGUS) 在 70 岁以上的老年人中的发病率超过 5%，但本病在进展至骨髓瘤或相关的严重 B
+细胞疾病之前，不会导致明显的健康问题。</p>
+<p>MGUS
+通常不引起症状，因此它几乎总是在因为其他原因进行实验室检查时偶然发现，例如测定血液中的蛋白质时。然而，单克隆抗体可以与神经结合，导致麻木、刺痛和虚弱。本病患者也更容易发生骨质流失和骨折。</p>
+<p>MGUS 患者的 M 蛋白水平常常可以很多年保持稳定（有些患者可长达 25
+年），而不需治疗。然而，如果评估显示骨密度明显下降（骨质减少或骨质疏松），医生可能会建议使用双膦酸盐治疗（如帕米膦酸盐和唑来膦酸，有助于防止进一步的骨质流失）。</p>
+<p>出于未知原因，本病患者中至多有四分之一左右通常会在多年后进展为癌症，例如多发性骨髓瘤、巨球蛋白血症或 B 细胞淋巴瘤。这种进展尚无预防方法。MGUS
+患者通常需要每年监测两次，包括体格检查和血液检查，有时也进行尿液检查，以确定是否开始进展为癌症。如果提早发现疾病进展，则可及时预防或治疗癌症的症状和并发症。</p>
+<h4 id="h24-h255">多发性骨髓瘤</h4>
+<h5 id="h24-h256">（骨髓性白血病；浆细胞骨髓瘤）</h5>
+<p>小知识</p>
+<p>多发性骨髓瘤是浆细胞的一种恶性肿瘤，表现为骨髓（偶尔也涉及机体其他部分）内的异常浆细胞增殖失控。</p>
+<ul>
+<li>
+<p>患者常有骨痛和骨折，也可能有肾脏问题、免疫功能低下（免疫力低下）、虚弱和意识混乱。</p>
+</li>
+<li>
+<p>通过测定血液和尿液中不同类型抗体的数量可作出诊断，而确诊依赖骨髓活检。</p>
+</li>
+<li>
+<p>治疗方法通常包括以某种方式将常规化疗药、皮质类固醇和以下一种或多种药物联合使用：蛋白酶体抑制剂（例如，硼替佐米、卡非佐米或伊沙佐米）；免疫调节剂（例如，来那度胺、沙利度胺、泊马度胺或维奈克拉）；塞利尼索（一种核输出抑制剂）；或者单克隆抗体（包括达雷妥尤单抗、isatuximab 或 elotuzumab）。</p>
+</li>
+</ul>
+<p>浆细胞来源于 B 细胞（B
+淋巴细胞），后者是正常情况下产生抗体（免疫球蛋白）的一类白细胞。抗体是有助于身体抗击感染的蛋白质。如果单个浆细胞过度增殖，由此产生的一组基因相同的细胞（称为克隆）会产生大量的单一类型的抗体。由于这种抗体由单一克隆生成，因此称为单克隆抗体，也叫做
+M 蛋白。（也可参见浆细胞疾病概述。）</p>
+<p>多发性骨髓瘤患者的平均年龄约为 70
+岁。尽管病因不明，多发性骨髓瘤在近亲中发病率增加提示，遗传对本病的发生有一定的作用。放射暴露、暴露于苯和其他溶剂也被认为是可能病因。</p>
+<p>正常情况下，浆细胞占骨髓细胞的不到
+1%。在多发性骨髓瘤中，通常大部分骨髓成分是恶性浆细胞。骨髓中过多的癌性浆细胞导致蛋白质生成量增加，从而抑制白细胞、红细胞、血小板（帮助身体凝血的细胞样颗粒）等其他正常骨髓成分的发育。除了产生大量单克隆抗体之外，正常防御性抗体的生成量也明显减少。</p>
+<p>通常，恶性浆细胞堆积形成骨内肿瘤。恶性细胞也会分泌一些物质，导致骨质流失，最常发生在骨盆骨、脊柱、肋骨和颅骨。少见情况下，这些肿瘤发生在骨外的部位，特别是肺部、肝脏和肾脏。</p>
+<h5 id="h24-h257">多发性骨髓瘤的症状</h5>
+<p>因为浆细胞肿瘤常侵犯骨骼，可以出现骨痛，特别是背部、肋骨和髋部。其他症状来源于并发症。</p>
+<h6 id="h24-h258">并发症</h6>
+<p>如果浆细胞肿瘤导致骨密度下降（骨质减少或骨质疏松）和骨质脆弱，则可能会出现骨折。</p>
+<p>另外，骨骼释放的钙可使血液中的钙水平异常升高，这可能导致便秘、排尿次数增加、肾脏问题、虚弱和意识错乱。</p>
+<p>红细胞生成减少常会导致贫血（引起疲劳、虚弱和面色苍白），可能也会导致心脏问题。白细胞生成减少导致反复感染，出现发烧和寒颤。血小板生成减少影响血液凝固能力，导致容易淤青或出血。</p>
+<p>单克隆抗体的一部分是轻链，常沉积在肾脏集合系统中，有时通过影响其滤过功能而永久性损害肾脏，甚至导致肾衰竭。尿（或血）中的抗体的轻链部分被称为本周蛋白。生长中的癌细胞数量增加可导致尿酸生成过多，尿液中尿酸排泄过多，从而导致肾结石。某些类型的抗体组分可以沉积在肾脏或者其他器官，导致淀粉样变性，这是发生于少部分多发性骨髓瘤患者的另一种严重疾病。</p>
+<p>罕见情况下，多发性骨髓瘤因为血液黏稠而影响皮肤、手指、脚趾、鼻、肾脏和脑部的血供（高黏滞综合征）。</p>
+<h5 id="h24-h259">多发性骨髓瘤的诊断</h5>
+<ul>
+<li>
+<p>实验室检查</p>
+</li>
+<li>
+<p>骨髓活检</p>
+</li>
+<li>
+<p>X 光检查或其他影像学检查（磁共振成像、正电子发射断层扫描联合计算机断层扫描）</p>
+</li>
+</ul>
+<p>多发性骨髓瘤甚至可在患者有症状前就被发现，例如因其他原因行实验室检查发现血液或者尿液中蛋白水平升高，或者因其他原因行 X
+射线检查发现特定区域骨质流失。骨质流失可以广泛分布，但更常见的是骨内孤立的穿凿样改变。</p>
+<p>有时怀疑多发性骨髓瘤是因为其症状，诸如背痛或其他部位骨痛、疲劳、发烧和淤青。为查明这些症状而进行血液检查时可能会发现患者有贫血、白细胞计数减少、血小板计数减少或肾衰竭。</p>
+<p>最有用的实验室检查是对血清和尿进行蛋白电泳和免疫固定。这些检查通过检测发现，大多数多发性骨髓瘤患者会出现单一类型抗体水平过高。医生还会测定不同类型的抗体水平，特别是
+IgG 和 IgA。IgM、IgD 以及特别是 IgE 型多发性骨髓瘤极为罕见。通常还会同时测定钙水平。</p>
+<p>分析 24 小时尿样中的蛋白质数量和类型。半数多发性骨髓瘤患者的尿液中存在本周蛋白（单克隆抗体的一个组成部分）。</p>
+<p>通过骨髓穿刺和活检可确诊。多发性骨髓瘤患者的骨髓标本显示，大量浆细胞呈片状和簇状的异常排列。单个细胞也可能形态异常。</p>
+<p>此外，可使用其他血液检查确定多发性骨髓瘤的严重程度（分期）。诊断本病时，患者血液中特异性蛋白水平发生的某些变化（如
+β2-微球蛋白水平升高、白蛋白水平降低）通常提示生存期可能缩短，这很可能影响治疗决策。另外，存在特定的染色体异常和血清乳酸脱氢酶水平升高也预示生存期缩短。</p>
+<p>即使 X 线检查结果提示多发性骨髓瘤，仍需要进行其他影像学检查，以确定哪些骨骼受到影响。通常需进行全身 X 射线检查（骨骼检查）。也可以将磁共振成像
+(MRI) 或正电子发射断层扫描 (PET) 与计算机断层扫描 (CT) 相结合，检查具体的骨痛部位。</p>
+<h5 id="h24-h260">多发性骨髓瘤的治疗</h5>
+<ul>
+<li>
+<p>不同类型药物的一些联合治疗（例如，皮质类固醇联合一种免疫调节剂 [沙利度胺、来那度胺或泊马度胺]，和/或蛋白酶体抑制剂硼替佐米、卡非佐米或伊沙佐米，或核输出抑制剂塞利尼索）。另外，传统的化疗药也可以与上述类型的药物联用。</p>
+</li>
+<li>
+<p>单克隆抗体（例如，elotuzumab、isatuximab 和达雷妥尤单抗）最常与皮质类固醇以及一种免疫调节剂或蛋白酶体抑制剂联用</p>
+</li>
+<li>
+<p>可能进行干细胞移植（也称为造血细胞移植）</p>
+</li>
+<li>
+<p>可能通过放疗治疗骨痛</p>
+</li>
+<li>
+<p>治疗并发症</p>
+</li>
+</ul>
+<p>尽管针对多发性骨髓瘤的治疗有重大进展，但是它仍然是不可治愈的疾病。治疗目的是预防或者缓解症状和并发症，破坏异常浆细胞并减缓疾病进展。</p>
+<p>治疗通常在患者出现症状或并发症之后才开始，不过，某些虽无症状和无明显并发症但具有高风险特征的人也可能需要提早开始治疗。这些高风险特征包括疾病范围更广、血液中某些蛋白质的水平，以及肿瘤细胞中的特异性基因异常。</p>
+<p>通常使用几种不同的药物杀死异常浆细胞，以减缓多发性骨髓瘤的进展。医生根据骨髓瘤的特点以及患者是否符合干细胞移植的资格使用不同的药物组合。联合用药可能包括以下多种或每种药物：</p>
+<ul>
+<li>
+<p>一种免疫调节剂（沙利度胺、来那度胺或泊马度胺），和／或蛋白酶体抑制剂（硼替佐米、卡非佐米或艾沙佐米），加用皮质类固醇（如地塞米松、泼尼松或甲基泼尼松龙）</p>
+</li>
+<li>
+<p>多种传统化疗药</p>
+</li>
+<li>
+<p>单克隆抗体依妥组单抗、isatuximab 和达雷妥尤单抗</p>
+</li>
+</ul>
+<p>一些其他靶向 B 细胞或其他白细胞的药物。这些药物包括 idecabtagene
+vicleucel、西达基奥仑赛、elranatamab、talquetamab
+和特立妥单抗；尽管这些药物可能有效，但它们可能会增加严重感染的风险。维奈克拉对有特定基因异常的患者有效。</p>
+<p>传统化疗药包括烷化剂（美法仑、环磷酰胺或苯达莫司汀）和蒽环类抗生素（多柔比星或其聚乙二醇化脂质体制剂）。因为化疗杀伤异常细胞的同时会杀伤正常细胞，所以必须监测血细胞计数，如果正常白细胞和血小板数目下降过多就要调整剂量。</p>
+<p>有时，医生会建议对具有良好的基础健康状况并在几个疗程的药物治疗后反应良好的骨髓瘤患者进行干细胞移植。在大剂量化疗前要采集患者血液中的干细胞（未特化的细胞，会转变为不成熟血细胞，然后最终成熟为红细胞、白细胞和血小板）。在大剂量治疗后再把这些干细胞回输（移植）给患者。一般来说，这种方法仅限于
+70 岁以下的患者。然而，许多药物组合非常有效，所以干细胞移植通常较少使用。</p>
+<p>应用强效止痛药和受累骨骼的局部放疗有助于缓解重度骨痛。放疗还可能会防止骨折发生。然而，放疗可能损害骨髓功能，这可能使抗骨髓瘤药物治疗的风险过大而无法继续进行。</p>
+<p>每月一次静脉给予帕米膦酸盐（双膦酸盐，一种可以减缓骨密度下降的药物）或唑来膦酸，后者更强效，可以减少骨骼并发症的出现，大多数多发性骨髓瘤患者终生使用这些药物作为其治疗的一部分。不耐受唑来膦酸或肾功能较差的患者可以每月使用一次地舒单抗。只要患者的血钙水平不高，医生就鼓励他们服用钙和维生素
+D 的补充剂以减少骨质流失，也鼓励其多活动以帮助预防骨质流失。长期卧床休息往往加速骨质流失，使骨骼更容易发生骨折。大多数患者可以正常生活，从事大多数活动。</p>
+<p>大量饮水可稀释尿液并有助于预防脱水，而脱水更容易引起肾衰竭。有肾脏问题的患者可能会从血浆置换中获益，血浆置换可清除导致肾损伤的异常蛋白质（轻链）。</p>
+<p>如果患者有发烧、寒颤、咳痰或皮肤发红等感染征象，应尽快就医，他们可能需要抗生素治疗。患者也容易发生带状疱疹病毒感染，特别是接受特殊的抗骨髓瘤药物治疗时，例如任何蛋白酶体抑制剂（包括硼替佐米、卡非佐米或伊沙佐米）或单克隆抗体（包括达雷妥尤单抗或
+elotuzumab）。长期口服抗病毒药阿昔洛韦有助于预防疱疹病毒感染。因为患者的感染风险增加，他们应该接种肺炎球菌疫苗、流感疫苗、COVID-19
+疫苗和带状疱疹疫苗。</p>
+<p>重度贫血患者可能需要输注红细胞。促红细胞生成素或 darbepoietin
+是刺激红细胞生成的药物，能有效治疗某些患者的贫血。有些贫血患者也可能会受益于服用铁剂。</p>
+<p>血钙水平高可通过静脉输液治疗，并通常需要静脉注射双膦酸盐。避免维生素 D 和含钙食物也有助于降低过高的钙水平。</p>
+<p>血液中尿酸水平高或者病变广泛的患者可能会在别嘌醇或拉布立海治疗中获益，这些药物可阻止身体生成对肾脏有损害的尿酸。</p>
+<h5 id="h24-h261">多发性骨髓瘤的预后</h5>
+<p>多发性骨髓瘤尚无治愈方法，但大多数患者治疗有效。有效治疗的数量增加，因此，许多人在确诊后生存超过 10
+年。但不同患者的生存时间差异很大，这取决于诊断时的某些疾病特征，其中包括</p>
+<ul>
+<li>
+<p>肾脏问题</p>
+</li>
+<li>
+<p>某些蛋白质的血液水平，包括 β2-微球蛋白、血清白蛋白和乳酸脱氢酶 (LDH)</p>
+</li>
+<li>
+<p>恶性浆细胞的遗传特征，包括特定的染色体异常和基因改变</p>
+</li>
+</ul>
+<p>新型药物延长了多发性骨髓瘤患者的生存期。此外，双膦酸盐每月一次静脉输注可减少骨并发症，使用刺激血细胞生成的物质（生长因子）可增加红细胞和白细胞的数量，应用效果良好的止痛药也可明显改善生活质量。</p>
+<p>偶尔，患者在成功治疗多发性骨髓瘤并生存很多年后，会出现白血病或不可逆的骨髓功能丧失。化疗可引起这些晚期并发症，并常导致重度贫血并容易感染和出血。</p>
+<p>多发性骨髓瘤最终会导致死亡，因此与患者的医生和相关亲友开展临终关怀方面的讨论可能会使患者获益。讨论的要点可能包括预设医疗指示、鼻饲管的应用和缓解疼痛。</p>
+<h4 id="h24-h262">巨球蛋白血症</h4>
+<h5 id="h24-h263">（原发性巨球蛋白血症；瓦尔登斯特伦巨球蛋白血症）</h5>
+<p>巨球蛋白血症是一种浆细胞恶性肿瘤，其单克隆浆细胞产生过多某类大抗体 (IgM)，这种抗体称为巨球蛋白。</p>
+<ul>
+<li>
+<p>尽管许多患者没有症状，但部分患者会出现异常出血、反复细菌感染和重度骨质疏松导致的骨折。</p>
+</li>
+<li>
+<p>诊断本病需要进行血液和骨髓检查。</p>
+</li>
+<li>
+<p>巨球蛋白血症无法治愈，但是化疗可以减缓其进展。</p>
+</li>
+</ul>
+<p>浆细胞来源于 B 细胞（B
+淋巴细胞），后者是正常情况下产生抗体（免疫球蛋白）的一类白细胞。抗体是有助于身体抗击感染的蛋白质。如果单个浆细胞过度增殖，由此产生的一组基因相同的细胞（称为克隆）会产生大量的单一类型的抗体。由于这种抗体由单一克隆生成，因此称为单克隆抗体，也叫做
+M 蛋白。发生巨球蛋白血症时，异常浆细胞克隆产生过多的 IgM 抗体。（也可参见浆细胞疾病概述。）</p>
+<p>男性巨球蛋白血症患者通常多于女性，发病平均年龄是 70 岁。病因不明。</p>
+<h5 id="h24-h264">巨球蛋白血症的症状</h5>
+<p>许多巨球蛋白血症患者没有症状，在常规血液检查时发现血液蛋白水平升高而偶然发现。</p>
+<p>其他患者因为大量巨球蛋白使血液黏稠（高黏滞综合征），影响皮肤、手指、脚趾、鼻和脑部血流而出现症状。这些症状包括皮肤和黏膜（如口腔、鼻和消化道的内壁）出血、疲劳、虚弱、头痛、意识混乱、头晕，甚至昏迷。黏稠的血液也可能会加重心脏病并导致颅内压升高。眼后部的微小血管会充血并可能出血，导致视网膜损伤和视力下降。</p>
+<p>巨球蛋白血症患者也可能由于恶性浆细胞的浸润而导致淋巴结肿大和肝脾肿大。正常抗体生成不足引起的反复细菌感染可能会导致发烧和寒颤。当恶性浆细胞导致骨髓不能生成正常造血细胞时，会出现贫血，导致虚弱和疲劳。恶性浆细胞的骨浸润可能导致骨密度下降（骨质疏松），这使骨骼变脆弱，增加骨折风险。</p>
+<p>有些患者会出现一种称为冷球蛋白血症的疾病。其生成的抗体在低温下可以阻塞血管。</p>
+<p>什么是冷球蛋白血症？</p>
+<p>冷球蛋白是浆细胞产生并溶解于血液的异常抗体。当低于正常体温时，冷球蛋白形成大的固体颗粒（沉淀）。当恢复至正常体温，它们会再溶解。冷球蛋白的形成（冷球蛋白血症）不常见。在大多数情况下，形成冷球蛋白的患者有其基础病因。这些疾病包括巨球蛋白血症和慢性淋巴细胞白血病等恶性肿瘤、系统性红斑狼疮（狼疮）等自身免疫性疾病以及丙型肝炎病毒等病原体引起的感染。罕见情况下，冷球蛋白形成的原因不明。冷球蛋白的沉淀可以导致血管发炎（血管炎），出现淤青、关节痛和虚弱等各种不同症状。血管炎可损害肝脏和肾脏。部分患者可以发展为肝衰竭和肾衰竭，甚至致死。冷球蛋白血症患者也可能对寒冷温度非常敏感或出现雷诺综合征，当寒颤时手足非常疼痛并会变得苍白。避免低温可以防止血管炎。治疗基础疾病可以减少冷球蛋白形成。例如，应用干扰素
+α 治疗丙型病毒性肝炎感染可以减少冷球蛋白形成。去除大量血浆（血液中的液体部分）并输注血浆（血浆置换）可能有效，尤其是在与干扰素联合使用时。</p>
+<h5 id="h24-h265">巨球蛋白血症的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>其他实验室检查</p>
+</li>
+</ul>
+<p>如果怀疑巨球蛋白血症，要进行血液检查。3 种最有用的检查是</p>
+<ul>
+<li>
+<p>血清蛋白质电泳（可测定血浆中的特异性蛋白质，以帮助鉴定某些疾病的一种检查）</p>
+</li>
+<li>
+<p>免疫固定（一种将蛋白质从血浆中分离并根据其产生的可检测免疫反应进行鉴定的过程）</p>
+</li>
+<li>
+<p>免疫球蛋白水平检测</p>
+</li>
+</ul>
+<p>特定基因突变常见于巨球蛋白血症患者。</p>
+<p>医生可能还会做其他实验室检查。例如，医生会检查血液以确定红细胞、白细胞和血小板数目是否正常。另外，通常会测定血清黏度，即检测血液的黏稠情况。</p>
+<p>凝血试验结果可能会有异常，其他检查可能会发现冷球蛋白。尿液检查可能会发现本周蛋白（异常抗体的成分）。</p>
+<p>骨髓活检可能会发现淋巴细胞和浆细胞数目增加，这可帮助确认巨球蛋白血症的诊断，这些细胞的外观有助于将该病与多发性骨髓瘤鉴别开来。</p>
+<p>X 射线检查可能会显示骨密度下降（骨质疏松）。计算机断层扫描 (CT) 可能会发现脾脏、肝脏或淋巴结肿大。</p>
+<h5 id="h24-h266">巨球蛋白血症的治疗</h5>
+<ul>
+<li>
+<p>皮质类固醇</p>
+</li>
+<li>
+<p>化疗</p>
+</li>
+<li>
+<p>其他靶向免疫系统的药物</p>
+</li>
+<li>
+<p>血浆置换</p>
+</li>
+</ul>
+<p>通常，患者无需治疗很多年。但如果需要治疗，皮质类固醇通常有帮助，因为其会改变细胞的蛋白质组成，从而破坏或杀死癌细胞。</p>
+<p>通常使用苯丁酸氮芥或氟达拉滨进行化疗，可以减缓异常浆细胞的生长。有时，也可以使用苯达莫司汀、美法仑或环磷酰胺等其他化疗药和皮质类固醇进行单药治疗或联合治疗。</p>
+<p>有些与化疗药发挥不同作用的药物可能有效。单克隆抗体利妥昔单抗可以有效减缓异常浆细胞的生长。有时使用以不同方式影响免疫系统的其他药物（包括沙利度胺、来那度胺、泊马度胺、硼替佐米、卡非佐米、伊布替尼、阿可替尼、泽布替尼、艾德拉尼、依维莫司和维奈克拉）也取得了一些疗效，特别是其与皮质类固醇和/或化疗联用时。</p>
+<p>血液黏稠的患者必须尽快进行血浆置换，这种治疗是将血液抽出来，将其中的异常抗体清除，然后将红细胞回输给患者。只有少数巨球蛋白血症患者需要采用这种疗法，但患者在接受该治疗后通常需要再次治疗。</p>
+<p>该病仍无法治愈，但患者在被诊断后通常可生存 7 至 10 年。</p>
+<h4 id="h24-h267">重链病</h4>
+<p>重链病是一种浆细胞恶性肿瘤，单克隆的浆细胞产生大量被称为重链的异常抗体成分。</p>
+<p>（也可参见浆细胞疾病概述。）</p>
+<p>浆细胞来源于 B 细胞（B 淋巴细胞），后者是正常情况下产生抗体（免疫球蛋白）的一类白细胞。抗体是有助于身体抗击感染的蛋白质。</p>
+<p>如果单个浆细胞过度增殖，由此产生的一组基因相同的细胞（称为克隆）会产生大量的单一类型的抗体。由于这种抗体由单一克隆生成，因此称为单克隆抗体，也叫做 M
+蛋白。体内有大量 M
+蛋白的人通常会出现其他抗体水平降低。在有些病例中，其产生的抗体是不完整的，仅有轻链或仅有重链（正常情况下，有功能的抗体由两对不同的链构成，这两对链分别被称为轻链和重链）。</p>
+<p>有 5 类抗体——IgM、IgG、IgA、IgE 和 IgD。每类抗体都有自己的重链类型。在重链疾病中，浆细胞克隆产生无相应轻链的单一类型异常重链。</p>
+<p>主要重链病根据产生的重链类型分类：</p>
+<ul>
+<li>
+<p>α（来自 IgA）</p>
+</li>
+<li>
+<p>γ（来自 IgG）</p>
+</li>
+<li>
+<p>μ（来自 IgM）</p>
+</li>
+</ul>
+<h5 id="h24-h268">α 重链病</h5>
+<p>α 重链病（IgA
+重链病）主要发生于中东或地中海后裔的年轻人。恶性浆细胞导致的肠壁浸润常影响食物营养的正常吸收（吸收不良），导致重度腹泻和体重下降。该病的一种罕见类型会影响呼吸道。</p>
+<p>医生怀疑 α 重链病时，会进行血液检查。这些检查项目包括血清蛋白电泳 (SPEP)、免疫电泳和免疫球蛋白水平测定（免疫固定）。SPEP
+检查可测定血浆中的特异性蛋白质，以帮助鉴定某些疾病。免疫固定电泳专门针对本病而设计，该方法分离蛋白质并根据检测到的相应免疫反应而进行鉴定。</p>
+<p>可能还需要进行尿液检查。有时需要切取肠道组织做检查（活检）。</p>
+<p>α 重链病进展迅速，部分患者在一至两年内死亡。在其他患者中，环磷酰胺、泼尼松（一种皮质类固醇）和抗生素治疗可能会延缓疾病进展或带来疾病缓解。</p>
+<h5 id="h24-h269">γ 重链病</h5>
+<p>γ 重链病（IgG 重链病）主要见于老年男性。部分 γ
+重链病患者没有症状。有些患者也患有其他免疫系统疾病，例如类风湿性关节炎、干燥综合征或系统性红斑狼疮（狼疮）。</p>
+<p>还有一些患者由于癌变的浆细胞浸润骨髓而出现反复感染的症状，例如，与白细胞数目减少有关的发烧和寒颤反复发作，以及与重度贫血有关的疲劳和虚弱。恶性浆细胞还可能导致肝脏和脾脏肿大。</p>
+<p>确诊本病需要进行血液和尿液检查。</p>
+<p>有症状的患者使用化疗药、皮质类固醇和放疗可能有效。但 γ 重链病通常进展迅速，约半数患者在约 1 年内死亡。</p>
+<h5 id="h24-h270">μ 重链病</h5>
+<p>μ 重链病（IgM 重链病），是 3 种主要重链病中最少见的一种类型，最常见于 50
+岁以上人群。它可能会导致肝脏和脾脏肿大以及腹部淋巴结肿大。也可发生骨折和淀粉样变性。</p>
+<p>通常进行血液和尿液检查。诊断本病通常需要进行骨髓检查。</p>
+<p>治疗方法通常包括化疗药和皮质类固醇。生存期长短和治疗效果差别很大。</p>
+<h3 id="h24-h271">血小板疾病</h3>
+<h4 id="h24-h272">血小板疾病概述</h4>
+<p>血小板（有时称为凝血细胞）是在骨髓中生成、在血流中循环的细胞，可帮助凝血。促血小板生成素主要在肝脏生成，可刺激骨髓合成大细胞（巨核细胞），继而利用其细胞体（细胞质）内的原料生成血小板。未参与凝血的血小板会循环
+7 到 10 天，随后会被破坏。约有三分之一的血小板始终储存在脾内。</p>
+<p>血小板计数（在血流中循环的血小板数目）通常约为 140,000 至 440,000 个血小板/微升（140 至 440 ×
+109/升）。血小板计数可根据月经周期而变化。血小板计数在临近怀孕期结束时降低（妊娠期血小板减少症），在炎症反应时增加（继发性或反应性血小板增多症）。这些状况均不严重，大多数受影响者不会因此出现问题。</p>
+<p>血小板疾病包括</p>
+<ul>
+<li>
+<p>血小板异常增多（原发性血小板增多症和反应性血小板增多症）</p>
+</li>
+<li>
+<p>血小板减少（血小板减少症）</p>
+</li>
+<li>
+<p>血小板功能障碍</p>
+</li>
+</ul>
+<p>这些疾病都可导致凝血问题。</p>
+<p>在<strong>原发性血小板增多症
+中，</strong>合成血小板的骨髓细胞过度生长，导致血小板生成过多，即使并未发现其他疾病。令人惊奇的是，血小板增多可能导致过度出血，而非血栓形成。如果患者有影响血管的某些疾病（血管疾病）或者心脏病发作风险增大，医生有时会给予阿司匹林以降低血栓异常形成的风险。有时需要使用降低血小板计数的药物。</p>
+<p>在<strong>反应性血小板增多症 中，</strong>另一种疾病会刺激骨髓合成过量血小板（合成血小板是身体对另一种疾病作出的 <em>反应</em>
+）。这类疾病包括感染、慢性炎症（如在类风湿关节炎和炎症性肠病中出现的炎症）、铁缺乏症和某些癌症。血小板增多通常不会导致血栓形成或出血的风险增大。对于血小板计数高不需进行特殊治疗，但需治疗其基础疾病。</p>
+<p>在<strong>血小板减少症 中，</strong>导致血小板数目减少的原因很多。这些原因一般分为两类：一类涉及血小板生成减少，另一类涉及血小板的破坏或损失量增加。</p>
+<p>在<strong>血小板功能障碍 中，</strong>患者的血小板数目正常，但血小板不能正常工作。</p>
+<h5 id="h24-h273">血小板疾病的症状</h5>
+<p>首发征象通常是<strong>血小板计数低</strong> 和<strong>血小板功能障碍</strong>
+引起的皮内出血。小腿皮肤内经常出现许多小红点（瘀点），即使轻微损伤（包括针刺）也可能导致青一块紫一块的瘀伤（瘀斑或紫癜）。还可能出现牙龈出血、便血或尿血。月经出血或鼻出血可能异常量大。血小板计数越低，症状严重程度越高。血小板极少的患者可能会出现消化道大量失血，或者脑内即使没有受伤也可能会发生危及生命的出血。出血一旦开始，就很难止住。</p>
+<p>皮内出血</p>
+<p>瘀斑（瘀伤）</p>
+<p>这里的瘀斑是腿上看到的紫色大块瘀伤。</p>
+<p>这里的瘀斑是腿上看到的紫色大块瘀伤。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>瘀点（皮肤）</p>
+<p>瘀点是皮肤上的红色、紫色或棕色小斑点。</p>
+<p>瘀点是皮肤上的红色、紫色或棕色小斑点。</p>
+<p>经出版商允许。摘自 Deitcher S. <em>临床血液病学图谱</em> 。由 JO Armitage 编辑。费城，《当代医学》，2004 年。</p>
+<p>瘀点（口）</p>
+<p>瘀点是口腔中的红色小斑点。</p>
+<p>瘀点是口腔中的红色小斑点。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>瘀斑（瘀伤）</p>
+<p>这里的瘀斑是腿上看到的紫色大块瘀伤。</p>
+<p>这里的瘀斑是腿上看到的紫色大块瘀伤。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>瘀点（皮肤）</p>
+<p>瘀点是皮肤上的红色、紫色或棕色小斑点。</p>
+<p>瘀点是皮肤上的红色、紫色或棕色小斑点。</p>
+<p>经出版商允许。摘自 Deitcher S. <em>临床血液病学图谱</em> 。由 JO Armitage 编辑。费城，《当代医学》，2004 年。</p>
+<p>瘀点（口）</p>
+<p>瘀点是口腔中的红色小斑点。</p>
+<p>瘀点是口腔中的红色小斑点。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p><strong>血小板过多</strong>
+者的出血症状可能与血小板过少者相同，因为超高数目的血小板可能大量吸收一种重要的凝血因子（血液中可与血小板协作以帮助凝血的蛋白质），从而导致出血。但有些人却会因血栓异常形成引起症状。例如，有人可能会因腿部静脉内有血栓而出现腿部肿胀，或因脑内有血栓并引起中风而可能出现麻木和无力。</p>
+<h5 id="h24-h274">血小板疾病的诊断</h5>
+<ul>
+<li>全血细胞计数</li>
+</ul>
+<p>医生通过一次简单的血液检查（全血细胞计数 [CBC]，其中包括测定血小板数目），就可诊断许多血小板疾病。</p>
+<p>诊断血小板功能障碍也可能需要进行特殊检查。</p>
+<h4 id="h24-h275">血小板减少症概述</h4>
+<p>小知识</p>
+<p>血小板减少症是指血液内的血小板数目较低，这会增加出血风险。</p>
+<ul>
+<li>
+<p>如果骨髓合成的血小板过少或者血小板过多被破坏或积聚在肿大的脾脏内，会发生血小板减少症。</p>
+</li>
+<li>
+<p>可见皮内出血和瘀青。</p>
+</li>
+<li>
+<p>医生利用血液检查作出诊断并确定病因。</p>
+</li>
+<li>
+<p>有时需要治疗（例如血小板输注，使用泼尼松和增加血小板生成量的药物，或者切除脾脏）。</p>
+</li>
+</ul>
+<p>（也可参见血小板疾病概述。）</p>
+<p>血小板是骨髓合成的细胞，在血流中循环，可帮助凝血。通常，血液含有约 140,000 至 440,000 个血小板/微升（140 至 440 ×
+109/升）。如果每微升血液内的血小板计数降至约 50,000（50 ×
+109/升）个血小板以下，甚至较为轻微的损伤也会引起出血。然而，在每微升血液的血小板计数降至 10,000 至 20,000（10 至 20 ×
+109/升）个血小板以下之前，一般不会出现最严重的出血风险。在如此低的血小板水平下，即使没有任何可辨识的损伤也可能会出血。</p>
+<h5 id="h24-h276">血小板减少症的病因</h5>
+<p>许多疾病都会引起血小板减少症，但这些疾病主要可分为 3 类：</p>
+<ul>
+<li>
+<p>血小板生成量过少</p>
+</li>
+<li>
+<p>血小板破坏量过多</p>
+</li>
+<li>
+<p>滞留于脾内的血小板过多</p>
+</li>
+</ul>
+<p>在白血病或其他骨髓疾病中，血小板减少症会在骨髓不能生成足够的血小板时发生。</p>
+<p>感染丙型肝炎病毒、 人类免疫缺陷病毒（HIV，导致获得性免疫缺陷综合征 [AIDS]
+的病毒）、埃-巴二氏病毒（单核细胞增多症的常见病因）以及其他许多病毒可能会导致血小板减少症。</p>
+<p>在肝硬化、骨髓纤维化和戈谢病中，肿大的脾脏会捕获血小板，导致血流中的血小板数目减少。</p>
+<p>大量输注红细胞可稀释血液中的血小板浓度。</p>
+<p>最后，在许多疾病中，身体可能会过多地使用或破坏血小板。其中最值得注意的是三种疾病：免疫性血小板减少症、血栓性血小板减少性紫癜和溶血性尿毒症综合征。</p>
+<p>有些药物（如肝素、某些抗生素、乙醇、抗癌药物和奎宁）也会引起血小板减少症。药物诱导性血小板减少症可能归因为</p>
+<ul>
+<li>
+<p>骨髓毒性导致骨髓生成的血小板减少</p>
+</li>
+<li>
+<p>血小板受破坏量增加（免疫介导性血小板减少症）</p>
+</li>
+</ul>
+<p>血小板减少症的病因</p>
+<p>血小板减少症的病因</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>血小板减少症的病因机制</th>
+<th>举例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>骨髓不能生成足够的血小板</td>
+<td>白血病淋巴瘤再生障碍性贫血大量饮酒维生素缺乏性贫血，包括缺乏维生素 B12 或叶酸引起的贫血某些骨髓疾病某些化疗药物</td>
+</tr>
+<tr>
+<td>血小板滞留于肿大的脾脏内</td>
+<td>肝硬化使得运输血液从肠道进入肝脏的大静脉血压异常升高，进而导致脾脏肿大 骨髓纤维化戈谢病</td>
+</tr>
+<tr>
+<td>血小板被稀释</td>
+<td>大量红细胞置换或换血治疗；库存红细胞不会包含大量血小板</td>
+</tr>
+<tr>
+<td>血小板消耗或破坏增加</td>
+<td>免疫性血小板减少症丙型肝炎病毒感染、HIV</td>
+</tr>
+<tr>
+<td>感染和其他病毒感染肝素、奎宁、多种抗生素（如甲氧苄氨嘧啶/磺胺甲噁唑、利福平、万古霉素）等药物以及某些口服降糖药涉及血管内弥散性血管内凝血的病症，可发生于产科并发症、癌症、革兰氏阴性菌引起的血液中毒（败血症）和创伤性脑损伤体外循环手术血栓性血小板减少性紫癜溶血尿毒综合征有些疫苗，例如麻疹疫苗、腮腺炎和风疹疫苗、流感疫苗、乙肝疫苗、新型冠状病毒</td>
+<td></td>
+</tr>
+<tr>
+<td>(COVID-19) 疫苗</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="h24-h277">血小板减少症的症状</h5>
+<p>皮内出血可能是血小板计数低最先表现出的征象。小腿皮肤内经常出现许多小红点儿（瘀点），并且即使轻微损伤也可能导致瘀青（瘀斑或紫癜）。还可能出现牙龈出血、便血或尿血。月经量可能不寻常的增多。出血难以止住。</p>
+<p>随着血小板数目的减少，出血加重。血小板极少的患者可能会出现消化道大量失血，或者脑内即使没有受伤也可能会发生危及生命的出血。</p>
+<p>症状出现的速度取决于血小板减少症的病因和严重程度。</p>
+<p>皮内出血</p>
+<p>瘀斑（瘀伤）</p>
+<p>这里的瘀斑是腿上看到的紫色大块瘀伤。</p>
+<p>这里的瘀斑是腿上看到的紫色大块瘀伤。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>瘀点（皮肤）</p>
+<p>瘀点是皮肤上的红色、紫色或棕色小斑点。</p>
+<p>瘀点是皮肤上的红色、紫色或棕色小斑点。</p>
+<p>经出版商允许。摘自 Deitcher S. <em>临床血液病学图谱</em> 。由 JO Armitage 编辑。费城，《当代医学》，2004 年。</p>
+<p>瘀点（口）</p>
+<p>瘀点是口腔中的红色小斑点。</p>
+<p>瘀点是口腔中的红色小斑点。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>瘀斑（瘀伤）</p>
+<p>这里的瘀斑是腿上看到的紫色大块瘀伤。</p>
+<p>这里的瘀斑是腿上看到的紫色大块瘀伤。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>瘀点（皮肤）</p>
+<p>瘀点是皮肤上的红色、紫色或棕色小斑点。</p>
+<p>瘀点是皮肤上的红色、紫色或棕色小斑点。</p>
+<p>经出版商允许。摘自 Deitcher S. <em>临床血液病学图谱</em> 。由 JO Armitage 编辑。费城，《当代医学》，2004 年。</p>
+<p>瘀点（口）</p>
+<p>瘀点是口腔中的红色小斑点。</p>
+<p>瘀点是口腔中的红色小斑点。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<h5 id="h24-h278">血小板减少症的诊断</h5>
+<ul>
+<li>
+<p>进行血液检查以检测血小板计数和凝血功能</p>
+</li>
+<li>
+<p>进行其他检查以确定是否患有可能导致血小板计数低的疾病</p>
+</li>
+</ul>
+<p>如果患者出现异常瘀伤和出血或瘀点，医生会怀疑血小板减少症。患有可能导致血小板减少症的疾病的患者需定期接受血小板计数检查。有时，由于其他原因对无瘀青或出血的患者进行血液检查时，可发现血小板减少症。</p>
+<p>确定血小板减少症的病因是治疗的关键。某些症状可能有助于确定病因。例如，如果血小板减少症由于感染引起，则患者通常发烧。与此不同，如果病因是免疫性血小板减少症、血栓性血小板减少性紫癜或溶血性尿毒症综合征，则患者通常不会发热。</p>
+<p>如果医生在体格检查时可触摸到肿大的脾脏，则提示脾脏正在捕获血小板，血小板减少症归因于引起脾肿大的疾病。</p>
+<p>血小板计数可使用自动计数仪测量以确定血小板减少症的严重程度，并可采集一份血样在显微镜下检查，以便为确定病因提供线索。偶尔需要从骨髓取样并在显微镜下检查（骨髓活检和穿刺），以了解血小板生成的情况。</p>
+<h5 id="h24-h279">血小板减少症的治疗</h5>
+<ul>
+<li>
+<p>治疗血小板减少症的病因</p>
+</li>
+<li>
+<p>避免损伤以尽量降低出血风险</p>
+</li>
+<li>
+<p>增加血小板生成或降低血小板破坏的药物</p>
+</li>
+<li>
+<p>有时需要输注血小板</p>
+</li>
+</ul>
+<p>治疗基础病常常可以改善血小板减少症。药物引起的血小板减少症通常在患者停药后得到纠正。对于自身免疫机制所致血小板破坏引起的血小板减少症（如免疫性血小板减少症），可采用泼尼松（一种可抑制免疫系统以减缓血小板破坏的药物）治疗，也可使用刺激骨髓增加血小板生成的药物，有时需切除脾脏（脾切除术）。</p>
+<p>血小板计数低且异常出血的患者通常不应使用可损害血小板功能的药物（如阿司匹林或非甾体类抗炎药）。</p>
+<p>血小板计数极低的患者通常需要住院治疗。如果发生重度出血，可输注血小板，但有时输注的血小板也会被基础疾病破坏。</p>
+<h4 id="h24-h280">溶血性尿毒症综合征 (HUS)</h4>
+<p>溶血性尿毒症综合征 (HUS) 是一种常见于儿童的严重疾病，全身形成小血栓，阻塞血液流向脑、心脏、肾脏等重要器官。</p>
+<ul>
+<li>
+<p>具体症状与体内形成血栓的部位有关。</p>
+</li>
+<li>
+<p>诊断依据是患者的症状和血液检查结果。</p>
+</li>
+<li>
+<p>HUS 的治疗需要支持重要的身体功能，有时需要血液透析，依库珠单抗等药物对有些患者有帮助。</p>
+</li>
+</ul>
+<p>（也可参见血小板疾病概述和血小板减少症概述。）</p>
+<p>HUS 是一种全身突然形成许多小血栓（血凝块）的罕见疾病。 <em>溶血性</em> 是指红细胞分解， <em>尿毒症</em> 意味着肾脏损伤导致尿素（一种废物）积聚在血液中。HUS
+与血栓性血小板减少性紫癜 (TTP) 有关，但 HUS 常见于儿童，经常引起肾衰竭，而 TTP 则常见于成人。</p>
+<p>HUS
+患者体内形成的小血栓可阻塞全身的小血管，尤其是脑、心脏、肾脏的小血管。血管阻塞可损伤器官，血液流经部分受阻的血管时，红细胞会解体。血栓形成也意味着血小板消耗量异常偏高，这导致血流中的血小板数目急剧减少（血小板减少症）。</p>
+<p>血小板是骨髓合成的细胞，在血流中循环，有助于凝血。血小板太少称为血小板减少症。通常，血液含有约 140,000 至 440,000 个血小板/微升（140
+至 440 × 109/升）。如果每微升血液内的血小板计数降至约 50,000（50 ×
+109/升）个血小板以下，甚至较为轻微的损伤也会引起出血。然而，在每微升血液的血小板计数降至 10,000 至 20,000（10 至 20 ×
+109/升）个血小板以下之前，一般不会出现最严重的出血风险。在如此低的血小板水平下，即使没有任何可辨识的损伤也可能会出血。</p>
+<p>由于摄入受大肠杆菌 O157:H7 或其他产毒素细菌污染的食物引起肠道感染后，通常会发生溶血性尿毒症综合征。</p>
+<h5 id="h24-h281">溶血性尿毒症综合征的症状</h5>
+<p>在溶血性尿毒症综合征 (HUS) 中，症状会突然出现。</p>
+<p>HUS 的症状明显不同于大多数其他类型的血小板减少症。</p>
+<p>通常，HUS 患儿首先出现呕吐和腹泻的症状。腹泻物大多带血。HUS
+并发症的主要症状与肾内形成血栓有关，引起的损伤通常达到重度水平，疾病常常会进展至肾衰竭，需要透析。HUS 不常引起脑部症状。</p>
+<h5 id="h24-h282">溶血性尿毒症综合征的诊断</h5>
+<ul>
+<li>
+<p>进行血液检查以检测血小板计数和凝血功能</p>
+</li>
+<li>
+<p>进行血液和尿液检查以评估肾功能</p>
+</li>
+<li>
+<p>进行检查以排除可能引起血小板计数低和出血的其他疾病</p>
+</li>
+</ul>
+<p>如果医生发现生病儿童的血小板计数低，或者有时发现服用某些药物者血小板计数低，则会疑诊溶血性尿毒症综合征 (HUS)。</p>
+<p>虽然尚无血液检查可特异性诊断
+HUS，但医生会进行若干项血液检查，并结合患者的症状，以帮助诊断本病。这些血液检查通常包括：全血细胞计数；证明红细胞正被破坏的检查（如在显微镜下检查血样，即血涂片）；以及确定肾脏是否工作正常的检查。</p>
+<h5 id="h24-h283">溶血性尿毒症综合征的治疗</h5>
+<ul>
+<li>
+<p>通常进行肾透析</p>
+</li>
+<li>
+<p>有时，使用药物依库珠单抗、Ravulizumab 或 Pegcetacoplan</p>
+</li>
+</ul>
+<p>半数左右的溶血性尿毒症综合征患儿需要接受暂时性肾透析，使血液中的废物通过透析机除去。通常，肾脏会恢复，但有些儿童会存在永久性肾损伤。</p>
+<p>依库珠单抗、Ravulizumab 和 Pegcetacoplan
+是可抑制补体（免疫系统的一个组成部分）的药物。这些药物可降低肾损伤发生率，有些患者接受治疗后可迅速恢复肾功能。使用依库珠单抗、Ravulizumab 或
+Pegcetacoplan 的患者发生流行性脑脊髓膜炎的风险高于正常人，因此应接种脑膜炎球菌疫苗以预防脑膜炎球菌感染。</p>
+<h4 id="h24-h284">血栓性血小板减少性紫癜 (TTP)</h4>
+<p>血栓性血小板减少性紫癜 (TTP) 是一种严重疾病，全身形成小血栓，阻塞血液流向脑、心、肾等重要器官。</p>
+<ul>
+<li>
+<p>具体症状与体内形成血栓的部位有关。</p>
+</li>
+<li>
+<p>诊断依据是患者的症状和血液检查结果。</p>
+</li>
+<li>
+<p>TTP 的治疗方法是进行血浆置换，使用皮质类固醇、利妥昔单抗，极少数情况下使用卡普赛珠单抗。</p>
+</li>
+</ul>
+<p>（也可参见血小板疾病概述和血小板减少症概述。）</p>
+<p><em>血栓性</em> 是指血栓形成， <em>血小板减少性</em> 意味着血小板计数低， <em>紫癜</em>
+是指皮肤上出现紫色斑点或瘀青（通常为红色、紫色或黑色）。血栓性血小板减少性紫癜 (TTP) 是一种全身突然形成许多小血栓（血凝块）的罕见疾病。TTP
+与溶血性尿毒症综合征 (HUS) 相关，但 TTP 更常见于成人，而 HUS 则更常见于儿童。</p>
+<p>TTP 中的血栓不是阻塞大血管的大血栓（例如深静脉血栓形成时出现的可阻塞大血管的大血栓）。而与此相反，发生 TTP
+时则会形成许多小血栓，可阻塞全身的小血管，尤其是脑、心脏、肾脏的小血管。血管阻塞可损伤器官，血液流经部分受阻的血管时，红细胞会解体。血栓形成也意味着血小板消耗量异常偏高，血小板逐渐用尽，这导致血流中的血小板数目急剧减少（称为血小板减少症）。</p>
+<p>血小板是骨髓合成的细胞，在血流中循环，有助于凝血。通常，血液含有约 140,000 至 440,000 个血小板/微升（140 至 440 ×
+109/升）。如果每微升血液内的血小板计数降至约 50,000（50 ×
+109/升）个血小板以下，甚至较为轻微的损伤也会引起出血。然而，在每微升血液的血小板计数降至 10,000 至 20,000（10 至 20 ×
+109/升）个血小板以下之前，一般不会出现最严重的出血风险。在如此低的血小板水平下，即使没有任何可辨识的损伤也可能会出血。</p>
+<p>TTP 的病因大多不明，但有些人会在服用某些药物（包括奎宁、环孢菌素和丝裂霉素
+C）之后、发生某些类型的肠道感染后或怀孕期间出现该病，罕见情况下也会表现为遗传性疾病。</p>
+<p>在大多数人中，TTP 是一种自身免疫病，身体免疫系统会产生抗体来破坏酶
+(ADAMTS13)。当这种酶缺乏时，血小板开始在血管内异常凝固，血液中的血小板数目（血小板计数）减少，形成血栓的器官（如脑和肾）会受到损伤。</p>
+<h5 id="h24-h285">血栓性血小板减少性紫癜的症状</h5>
+<p>在血栓性血小板减少性紫癜 (TTP) 中，症状会突然出现。</p>
+<p>TTP 的症状明显不同于大多数其他类型的血小板减少症。</p>
+<p>在 TTP
+中，小血栓形成（耗尽血小板）导致出现各种症状和并发症，其中一些可危及生命。脑部血栓引起的症状可能包括头痛、意识模糊、痫性发作和昏迷。脑部血栓引起的症状可能自然消退，严重程度不定。身体其他部位的血栓引起的症状包括心律失常、血尿和腹痛。</p>
+<h5 id="h24-h286">血栓性血小板减少性紫癜的诊断</h5>
+<ul>
+<li>
+<p>进行血液检查，以测定血小板计数和 ADAMTS13 酶水平</p>
+</li>
+<li>
+<p>检测针对 ADAMTS13 酶的自身抗体</p>
+</li>
+<li>
+<p>进行检查以排除可能引起血小板计数低和出血的其他疾病</p>
+</li>
+</ul>
+<p>如果医生发现生病、服用某些药物或怀孕的患者出现血小板计数低的问题，则会疑诊血栓性血小板减少性紫癜 (TTP)。</p>
+<p>虽然尚无血液检查可特异性诊断
+TTP，但医生会进行若干项血液检查，并结合患者的症状，以帮助诊断本病。这些血液检查通常包括：证明红细胞正被破坏的检查；了解肾脏是否工作正常的检查，通常也会检测
+ADAMTS13 酶水平以及是否存在该酶的抗体。</p>
+<h5 id="h24-h287">血栓性血小板减少性紫癜的治疗</h5>
+<ul>
+<li>
+<p>皮质类固醇和血浆置换</p>
+</li>
+<li>
+<p>有时使用利妥昔单抗</p>
+</li>
+<li>
+<p>卡普赛珠单抗（罕见）</p>
+</li>
+</ul>
+<p>血栓性血小板减少性紫癜 (TTP)
+患者的治疗方法多为使用皮质类固醇和进行血浆置换（输注血浆并实施血浆分离术）。在血浆分离术中，从患者体内抽取血液并输送到一台机器中，该机器可将血细胞与血液的液体部分（血浆）分离开来。丢弃包含致病抗体的血浆并将血细胞回输至患者体内，同时输注采自健康供者的新鲜血浆。</p>
+<p>利妥昔单抗是一种可抑制免疫系统的药物，通常在 TTP 患者中用来预防皮质类固醇和血浆分离术治疗后的疾病复发。</p>
+<p>Caplacizumab 是一种药物，可抑制一种凝血相关蛋白与血小板的相互作用。虽然 Caplacizumab 可降低血浆置换需求并加快 TTP
+患者的恢复，但该药物可能会增加出血风险。</p>
+<h4 id="h24-h288">免疫性血小板减少症 (ITP)</h4>
+<h5 id="h24-h289">（特发性血小板减少性紫癜；免疫性血小板减少症）</h5>
+<p>小知识</p>
+<p>免疫性血小板减少症 (ITP) 是一种由血小板数目减少引起的出血性疾病，并且患者不存在其他可影响血小板的疾病。在 ITP
+中，免疫系统会针对患者自身的血小板产生抗体并破坏它们。</p>
+<ul>
+<li>
+<p>患者的皮肤上可能会有微小的红色或紫色斑点（瘀点），并且容易流血。</p>
+</li>
+<li>
+<p>诊断方法是通过血液检查检测血小板计数。</p>
+</li>
+<li>
+<p>可给予皮质类固醇或其他药物来阻止对血小板的破坏。</p>
+</li>
+<li>
+<p>使用可增加血小板生成量的药物对某些患者有帮助。</p>
+</li>
+<li>
+<p>在成年患者中，医生有时会切除脾脏。</p>
+</li>
+</ul>
+<p>（也可参见血小板疾病概述和血小板减少症概述。）</p>
+<p>血小板是骨髓合成的细胞，在血流中循环，有助于凝血。通常，血液含有约 140,000 至 440,000 个血小板/微升（140 至 440 ×
+109/升）。如果每微升血液内的血小板计数降至约 50,000（低于 50 ×
+109/升）个血小板以下，甚至较为轻微的损伤也会引起出血。然而，在每微升血液的血小板计数降至 10,000 至 20,000（10 至 20 ×
+109/升）个血小板以下之前，一般不会出现最严重的出血风险。在如此低的血小板水平下，即使没有任何可辨识的损伤也可能会出血。</p>
+<p>免疫性血小板减少症是抗体形成并破坏身体血小板的疾病。形成抗体的原因尚不清楚；但在儿童中，ITP
+经常发生在病毒感染之后。尽管骨髓可能会增加血小板生成以代偿其受到的破坏，但血小板通常供不应求。破坏血小板的抗体也会攻击骨髓，导致血小板生成量下降。</p>
+<p>在儿童中，ITP 通常会自行消退，持续时间不如成人长（成为慢性）。在成人中，ITP 更常为慢性，且不能像在儿童中一样自行消退。</p>
+<h5 id="h24-h290">免疫性血小板减少症的症状</h5>
+<p>在有些人中，免疫性血小板减少症不会引起症状。而另一些人则可能突然或逐渐出现出血症状。疲劳在慢性 ITP 患者中常见。</p>
+<p>皮内出血可能是血小板计数低最先表现出的征象。小腿皮肤经常出现许多小点（常为红色或紫色，称为瘀点），并且即使轻微损伤也可能导致青一块紫一块的瘀伤（瘀斑或紫癜）。还可能出现牙龈出血、便血或尿血。月经出血或鼻出血可能异常量大。出血难以止住。</p>
+<p>皮内出血</p>
+<p>瘀斑（瘀伤）</p>
+<p>这里的瘀斑是腿上看到的紫色大块瘀伤。</p>
+<p>这里的瘀斑是腿上看到的紫色大块瘀伤。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>瘀点（皮肤）</p>
+<p>瘀点是皮肤上的红色、紫色或棕色小斑点。</p>
+<p>瘀点是皮肤上的红色、紫色或棕色小斑点。</p>
+<p>经出版商允许。摘自 Deitcher S. <em>临床血液病学图谱</em> 。由 JO Armitage 编辑。费城，《当代医学》，2004 年。</p>
+<p>瘀点（口）</p>
+<p>瘀点是口腔中的红色小斑点。</p>
+<p>瘀点是口腔中的红色小斑点。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>瘀斑（瘀伤）</p>
+<p>这里的瘀斑是腿上看到的紫色大块瘀伤。</p>
+<p>这里的瘀斑是腿上看到的紫色大块瘀伤。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>瘀点（皮肤）</p>
+<p>瘀点是皮肤上的红色、紫色或棕色小斑点。</p>
+<p>瘀点是皮肤上的红色、紫色或棕色小斑点。</p>
+<p>经出版商允许。摘自 Deitcher S. <em>临床血液病学图谱</em> 。由 JO Armitage 编辑。费城，《当代医学》，2004 年。</p>
+<p>瘀点（口）</p>
+<p>瘀点是口腔中的红色小斑点。</p>
+<p>瘀点是口腔中的红色小斑点。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>随着血小板数目的减少，出血加重。血小板极少的患者可能会出现消化道大量失血，或在罕见情况下，即使未受伤也可能发生危及生命的脑内出血。脑内出血时，可出现头痛和其他神经系统症状。</p>
+<h5 id="h24-h291">免疫性血小板减少症的诊断</h5>
+<ul>
+<li>
+<p>进行血液检查以检测血小板计数和凝血功能</p>
+</li>
+<li>
+<p>进行检查以排除可能引起血小板计数低和出血的其他疾病</p>
+</li>
+</ul>
+<p>如果每微升血液的血小板计数低于 100,000（低于 100 ×
+109/升）并且红细胞或白细胞数目没有发生类似下降，此外也不存在可明确解释血小板减少症的其他病因（如感染或使用某些药物），那么医生会诊断为免疫性血小板减少症（ITP；见表）。尚无公认的检查项目可确认某人患有
+ITP。</p>
+<p>血小板计数可使用自动计数仪测量以确定血小板减少症的严重程度，并且必须采集一份血样在显微镜下检查，以便为确定病因提供线索。医生需要在显微镜下检查血样，以将
+ITP 与血栓性血小板减少性紫癜 (TTP) 和溶血性尿毒症综合征 (HUS) 鉴别开来。TTP 和 HUS 也是可通过破坏血小板引起血小板减少症的疾病。</p>
+<p>罕见情况下，需要从骨髓取样并在显微镜下检查（骨髓活检和穿刺），以了解血小板生成的情况。</p>
+<h5 id="h24-h292">免疫性血小板减少症的治疗</h5>
+<ul>
+<li>
+<p>皮质类固醇</p>
+</li>
+<li>
+<p>静脉注射免疫球蛋白、促血小板生成素受体激动剂或免疫抑制剂（例如，利妥昔单抗、硫唑嘌呤或麦考酚酯）</p>
+</li>
+<li>
+<p>有时需切除脾脏</p>
+</li>
+<li>
+<p>罕见情况下需输注血小板</p>
+</li>
+</ul>
+<p>在免疫性血小板减少症 (ITP)
+中，抗体对血小板的破坏效应可以通过应用皮质类固醇（例如泼尼松）或静脉输注免疫球蛋白来暂时阻断，从而使血小板数目增加。经过该治疗后，儿童通常会在几周到几个月内恢复。</p>
+<p>约三分之一的成年患者会在治疗后的第一年内恢复，但大部分患者则不会。对于皮质类固醇疗效不足或依赖于皮质类固醇的成年患者可能需要给予其他药物，以增加血小板生成（促血小板生成素受体激动剂）或抑制免疫系统（包括利妥昔单抗、硫唑嘌呤、环孢菌素或麦考酚酯）。如果其他药物无效，可以使用
+Fostamatinib。</p>
+<p>促血小板生成素受体激动剂（例如罗米司亭、艾曲波帕和阿伐曲泊帕）可加快血小板生成速度，有效性可持续多年。这些药物对于不能接受（或不愿意接受）脾切除术的患者特别有益。</p>
+<p>有些 ITP
+成年患者（但通常不适用于儿童患者）会受益于手术切除脾脏（脾切除术）。脾脏会清除血流中的异常血小板，因此，有时切脾可增加血小板数目。脾切除术的缺点包括形成血栓、发生癌症以及出现某些危及生命的感染（例如肺炎球菌感染）的风险增加。患者在脾切除术后可能需要使用某些抗生素或疫苗，以减小（但不会彻底消除）感染风险。通常使用药物代替脾切除术。</p>
+<p>如果患者发生了危及生命的出血，则可能会在静脉输注皮质类固醇和/或免疫球蛋白的基础上输注血小板。</p>
+<h4 id="h24-h293">血小板功能障碍</h4>
+<p>血小板功能障碍可能是由于血小板自身的问题或改变正常血小板功能的外部因素所导致。</p>
+<p>（也可参见血小板疾病概述和血小板减少症概述。）</p>
+<p>血小板是骨髓合成的细胞，在血流中循环，有助于凝血。通常，血液含有约 140,000 至 440,000 个血小板/微升（140 至 440 ×
+109/升）。如果每微升血液内的血小板计数降至约 50,000（50 ×
+109/升）个血小板以下，甚至较为轻微的损伤也会引起出血。然而，在每微升血液的血小板计数降至 10,000 至 20,000（10 至 20 ×
+109/升）个血小板以下之前，一般不会出现最严重的出血风险。在如此低的血小板水平下，即使没有任何可辨识的损伤也可能会出血。</p>
+<p>血小板工作不正常时，会引起损伤后过度出血的风险，甚至自发流血。血小板功能障碍可能具有</p>
+<ul>
+<li>
+<p>遗传性的</p>
+</li>
+<li>
+<p>获得性的</p>
+</li>
+</ul>
+<h5 id="h24-h294">遗传性血小板疾病</h5>
+<p>血管性血友病是最常见的遗传性血小板相关疾病。还有其他若干种可影响血小板的罕见遗传性疾病，包括 Glanzmann 病、Wiskott-Aldrich
+综合征、Chédiak-Higashi 综合征和 Bernard-Soulier 综合征。其中一些综合征包括皮肤疾病、免疫功能异常和肾功能下降。</p>
+<h5 id="h24-h295">获得性血小板疾病</h5>
+<p>获得性血小板疾病通常由以下原因引起：</p>
+<ul>
+<li>
+<p>药物</p>
+</li>
+<li>
+<p>疾病</p>
+</li>
+</ul>
+<p>影响血小板功能的<strong>最常见药物</strong> 是阿司匹林和其他非甾体类抗炎药 (NSAID)，还有氯吡格雷等抗血小板药物以及用于预防中风和心脏病发作的类似药物。</p>
+<p>影响血小板功能的<strong>疾病</strong> 包括肝硬化、多发性骨髓瘤、肾脏疾病和系统性红斑狼疮（狼疮）。</p>
+<p>有些人会在心脏直视手术期间接受体外循环后出现血小板功能障碍。</p>
+<h5 id="h24-h296">血小板功能障碍的症状</h5>
+<p>具体症状取决于血小板功能障碍的病因和严重程度。</p>
+<p>遗传性血小板功能障碍性疾病的患者可能终生有轻微损伤或小手术（如拔牙）后容易瘀青或出血过多的病史。男童患者在包皮环切术后可能会出血过多。有时，女性患者首先出现的征象是月经期超大量出血。</p>
+<p>血小板疾病的其他症状包括皮肤上有小点（常为红色或紫色，称为瘀点）以及轻微损伤后出现瘀青。</p>
+<p>皮内出血</p>
+<p>瘀斑（瘀伤）</p>
+<p>这里的瘀斑是腿上看到的紫色大块瘀伤。</p>
+<p>这里的瘀斑是腿上看到的紫色大块瘀伤。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>瘀点（皮肤）</p>
+<p>瘀点是皮肤上的红色、紫色或棕色小斑点。</p>
+<p>瘀点是皮肤上的红色、紫色或棕色小斑点。</p>
+<p>经出版商允许。摘自 Deitcher S. <em>临床血液病学图谱</em> 。由 JO Armitage 编辑。费城，《当代医学》，2004 年。</p>
+<p>瘀点（口）</p>
+<p>瘀点是口腔中的红色小斑点。</p>
+<p>瘀点是口腔中的红色小斑点。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>瘀斑（瘀伤）</p>
+<p>这里的瘀斑是腿上看到的紫色大块瘀伤。</p>
+<p>这里的瘀斑是腿上看到的紫色大块瘀伤。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>瘀点（皮肤）</p>
+<p>瘀点是皮肤上的红色、紫色或棕色小斑点。</p>
+<p>瘀点是皮肤上的红色、紫色或棕色小斑点。</p>
+<p>经出版商允许。摘自 Deitcher S. <em>临床血液病学图谱</em> 。由 JO Armitage 编辑。费城，《当代医学》，2004 年。</p>
+<p>瘀点（口）</p>
+<p>瘀点是口腔中的红色小斑点。</p>
+<p>瘀点是口腔中的红色小斑点。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<h5 id="h24-h297">血小板功能障碍的诊断</h5>
+<ul>
+<li>
+<p>进行血液检查以检测血小板计数和凝血功能</p>
+</li>
+<li>
+<p>进行特殊检查以检测血小板功能和出血程度</p>
+</li>
+</ul>
+<p>如果在患者服用可引起血小板功能障碍的药物后出现症状，那么医生怀疑是该药物引起了血小板功能障碍。如果症状早已出现且患者没有任何其他疾病、也未服用可引起血小板功能障碍的任何药物，那么医生怀疑是遗传性因素引起该病。</p>
+<p>医生首先会进行全血细胞计数 (CBC)
+来测量血小板数目，并查明患者的症状是否归因于血小板计数低（血小板减少症）。如果血小板数目正常，医生怀疑可能存在血小板功能障碍。如果病因不明，医生可能需要进行其他血液检查来测定参与凝血的物质（凝血酶原时间
+[PT] 和部分凝血活酶时间
+[PTT]）。这些检查可测定血液凝固所需的时间。进行其他检查（称为血小板功能检查）时，会采集一份血样并通过检测确定血小板是否能与各种血小板刺激物正常反应。血小板功能检查得出异常结果可能提示血小板功能障碍具有遗传性或获得性。</p>
+<h5 id="h24-h298">血小板功能障碍的治疗</h5>
+<ul>
+<li>
+<p>停用或避免使用导致出血的药物</p>
+</li>
+<li>
+<p>治疗相关的基础疾病，例如，对肾衰竭患者进行透析</p>
+</li>
+<li>
+<p>有时使用减少出血的药物，有时输注血小板</p>
+</li>
+</ul>
+<p>如果血小板功能障碍是由药物引起，则通常仅需停用该药物。如果患者存在可引起过多出血的遗传性血小板疾病，则通常不应服用损害血小板功能的药物。</p>
+<p>当遗传性血小板功能障碍的患者发生严重出血时，他们可能需要输注血小板或使用去氨加压素（一种有助于减少出血的药物）。</p>
+<p>小手术或月经期间发生的过量出血可使用另一种药物氨甲环酸加以预防，该药物可促进凝血。</p>
+<h4 id="h24-h299">血管性血友病</h4>
+<h5 id="h24-h300">（血管性血友病）</h5>
+<p>血管性血友病是指血管性血友病因子（血液中可影响血小板功能的蛋白质）存在遗传型缺陷或异常，从而引起过量出血。</p>
+<p>（也可参见血小板疾病概述和血小板减少症概述。）</p>
+<p>血管性血友病因子存在于血浆、血小板和血管壁中。血小板是骨髓合成的细胞，在血流中循环，有助于凝血。当血管性血友病因子缺失或有缺陷时，血小板不能在损伤部位黏附于血管壁。因此，止血速度比正常情况缓慢。</p>
+<p>通常，血液含有约 140,000 至 440,000 个血小板/微升（140 至 440 × 109/升）。如果每微升血液内的血小板计数降至约
+50,000（50 × 109/升）个血小板以下，甚至较为轻微的损伤也会引起出血。然而，在每微升血液的血小板计数降至 10,000 至 20,000（10
+至 20 × 109/升）个血小板以下之前，一般不会出现最严重的出血风险。在如此低的血小板水平下，即使没有任何可辨识的损伤也可能会出血。</p>
+<p>血管性血友病有 3 种主要类型，均具有遗传性。这三种类型的差异在于血管性血友病因子缺陷的程度不同。缺陷程度最高的患者面临的出血风险更高。</p>
+<p>有时，血管性血友病的发生与继承异常基因无关，这种疾病被称为获得性血管性血友病。例如，患有特定癌症或自身免疫病的患者有时会对血管性血友病因子产生抗体。血小板计数升高可能会减少某些形式的血管性血友病因子。在另外一些患有某些心脏和血管疾病的患者中，血管性血友病因子分解，由此出现缺陷。这些情况与遗传性血管性血友病相同，其结果都是导致出血增加。</p>
+<h5 id="h24-h301">血管性血友病的症状</h5>
+<p>通常，血管性血友病患者的父母之一有出血性疾病史。典型情况下，儿童容易出现瘀青，割伤、拔牙或手术后容易出血过多。年轻女性可能月经出血量多。有时出血会加重。另一方面，激素改变、怀孕、炎症和感染可能会刺激身体增加血管性血友病因子的生成，暂时改善血小板黏附于血管壁和止血的能力。</p>
+<h5 id="h24-h302">血管性血友病的诊断</h5>
+<ul>
+<li>
+<p>进行血液检查以检测血小板计数和凝血功能</p>
+</li>
+<li>
+<p>进行其他检查，以排除引起血小板计数低和出血的疾病</p>
+</li>
+</ul>
+<p>在大多数类型的血管性血友病中，实验室检查通常显示血小板计数正常。一项标准凝血检查（凝血酶原时间 [PT]）一般是正常的，而另一项标准检查（部分凝血活酶时间
+[PTT]）则通常会出现延时。</p>
+<p>医生通常会开具几项检查，以测量血液中血管性血友病因子的含量并确定该因子功能是否正常。由于血管性血友病因子是携带血液中某种重要凝血因子（VIII
+因子）的蛋白质，因此该病患者血液中的 VIII 因子水平也会下降（导致 PTT 检查结果延时）。</p>
+<h5 id="h24-h303">血管性血友病的治疗</h5>
+<ul>
+<li>
+<p>有时使用药物去氨加压素</p>
+</li>
+<li>
+<p>有时可输注富含血管性血友病因子的凝血因子</p>
+</li>
+</ul>
+<p>很多轻度血管性血友病患者完全无需治疗。</p>
+<p>如果出血过多，可能需要输注含有血管性血友病因子的浓缩凝血因子（中等纯度的凝血因子 VIII 浓缩物或重组型血管性血友病因子）。</p>
+<p>对于一些轻度血管性血友病因子患者，应用去氨加压素药物治疗可能使血管性血友病因子的数量增加，足以在不输血的情况下实施外科手术或者牙科手术。有时，可单独使用促进凝血的药物（如氨基己酸或氨甲环酸），也可将其与去氨加压素联用。</p>
+<p>对于血管性血友病导致月经期大量出血的女性患者，鼻内使用去氨加压素或口服氨甲环酸进行短期治疗可能会减少出血。</p>
+<h3 id="h24-h304">脾脏疾病</h3>
+<h4 id="h24-h305">脾脏概述</h4>
+<p>脾脏是一个海绵状、柔软的器官，大小类似拳头，位于左上腹，胸廓正下方。来源于心脏的血液通过脾动脉供应脾脏。血液通过脾静脉离开脾脏，汇集到大静脉（门静脉），然后到肝脏。脾脏覆盖有纤维组织（脾包膜）支撑其血管和淋巴管。</p>
+<p>脾脏由两种基本类型的组织构成，各有不同功能：</p>
+<ul>
+<li>
+<p>白髓</p>
+</li>
+<li>
+<p>红髓</p>
+</li>
+</ul>
+<p><strong>白髓</strong> 是抗感染系统（免疫系统）的一部分。它生成一类称为淋巴细胞的白细胞，后者转而产生抗体（保护身体免受异物侵袭的特化蛋白质）。</p>
+<p><strong>红髓</strong>
+过滤血液，清除不需要的物质。红髓也含有其他白细胞，称为吞噬细胞，可吞食细菌、真菌、病毒等微生物。它还监测红细胞，破坏异常的、衰老的或受损后功能异常的红细胞。另外，红髓是血液不同成分的贮存库，特别是白细胞和血小板（参与凝血的细胞样颗粒）。不过，释放这些血液成分并不是红髓的主要功能。</p>
+<p>脾脏示意图</p>
+<h5 id="h24-h306">无脾</h5>
+<p>人可以在没有脾脏（无脾症）的状态下生存。</p>
+<p>无脾是指由于以下原因丧失脾脏功能</p>
+<ul>
+<li>
+<p>出生时体内没有脾脏</p>
+</li>
+<li>
+<p>影响脾脏功能的疾病（功能性无脾）</p>
+</li>
+<li>
+<p>手术切除脾脏（脾切除术）</p>
+</li>
+</ul>
+<p><strong>出生时体内没有脾脏</strong> 是一种罕见疾病。患有该病的婴儿通常也存在心脏缺陷。</p>
+<p><strong>功能性无脾</strong>
+患者的体内有脾脏，但功能不正常。很多疾病都有可能引起功能性无脾。常见病因包括镰状细胞病、乳糜泻病和酒精相关性肝病。脾动脉或脾静脉受伤后也可能会出现功能性无脾。</p>
+<p><strong>脾切除术</strong>
+是指通过外科手术切除脾脏。脾切除术适用于以下情况：其他方面健康的人在遭受脾损伤后（如机动车碰撞事故之后），或者由于存在可引起脾脏肿大的疾病。有时，创伤后遗留的小脾脏残留物或手术操作后意外留下的脾脏残留物会长成一个完整的新脾脏，这一过程称为脾组织植入。</p>
+<p>脾脏被切除或丧失功能后，身体会失去一部分产生保护性抗体并从血液清除有害微生物的能力。因此，身体抵抗感染的能力受损（另见各种脾病和免疫缺陷病）。然而，其他器官（主要是肝脏）可通过增强自身的抗感染能力以及通过监测红细胞并清除异常的、衰老的或受损后的红细胞而对脾脏功能的损失进行代偿。</p>
+<p>脾脏具有抵御某些细菌（诸如 <em>肺炎链球菌</em> 、 <em>脑膜炎奈瑟菌</em> 和 <em>流感嗜血杆菌</em>
+）感染的能力，因此无脾人群的感染风险特别高。考虑到此类风险，这一人群需要接受疫苗接种来帮助预防上述病原体引起的感染。患者还应确保每年接种流感疫苗和新型冠状病毒
+(COVID-19) 疫苗。有些人需要每天服用抗生素预防感染，特别是当他们经常接触儿童时或患有可导致感染风险增大的另一种疾病（如镰状细胞病或癌症）时。</p>
+<h4 id="h24-h307">脾脏肿大</h4>
+<h5 id="h24-h308">（脾肿大）</h5>
+<p>脾脏肿大不是一种自发疾病，而是由基础疾病所造成。许多疾病可以导致脾脏肿大。</p>
+<ul>
+<li>
+<p>感染、贫血、癌症等多种疾病均可引起脾脏肿大。</p>
+</li>
+<li>
+<p>症状特异性通常不明显，但可能包括左上腹部或背部有胀感或疼痛。</p>
+</li>
+<li>
+<p>通常医生可以触摸到肿大的脾脏，但超声和其他影像学检查可用来确定脾脏大小。</p>
+</li>
+<li>
+<p>治疗导致脾脏肿大的基础疾病通常可以解决问题，但是有时必须切除脾脏。</p>
+</li>
+</ul>
+<p>（也可参见脾脏概述。）</p>
+<p>为了精准确定脾脏肿大的原因，医生必须全面考虑从慢性感染到血液恶性肿瘤的各种疾病。</p>
+<p>您知道吗……</p>
+<ul>
+<li>脾脏肿大本身不是一种疾病，而是由基础疾病所造成。</li>
+</ul>
+<p>脾脏肿大可能导致脾脏本身血供不足。当部分脾脏不能得到足够的血液，会受到损伤，导致出血或坏死。</p>
+<p>脾脏肿大的原因</p>
+<p>脾脏肿大的原因</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>脾脏肿大的原因分类</th>
+<th>具体病因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>贫血</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>遗传性椭圆形红细胞增多症</li>
+<li>遗传性球形红细胞增多症</li>
+<li>镰状细胞病（主要见于儿童）</li>
+<li>地中海贫血</li>
+</ul>
+<p>血癌和骨髓增生性肿瘤|</p>
+<ul>
+<li>霍奇金淋巴瘤和其他淋巴瘤</li>
+<li>白血病</li>
+<li>骨髓纤维化</li>
+<li>真性红细胞增多症</li>
+</ul>
+<p>感染|</p>
+<ul>
+<li>布鲁氏菌病</li>
+<li>念珠菌病</li>
+<li>肝炎</li>
+<li>组织胞浆菌病</li>
+<li>感染性单核细胞增多症</li>
+<li>内脏利什曼病（黑热病）</li>
+<li>疟疾</li>
+<li>鹦鹉热</li>
+<li>亚急性细菌性心内膜炎</li>
+<li>梅毒</li>
+<li>结核病</li>
+</ul>
+<p>贮积病|</p>
+<ul>
+<li>戈谢病</li>
+<li>Niemann-Pick 病</li>
+<li>Wolman 病</li>
+</ul>
+<p>其他病因|</p>
+<ul>
+<li>淀粉样变性</li>
+<li>来源于脾脏或者进入肝脏的静脉有血栓</li>
+<li>肝硬化</li>
+<li>脾脏囊肿</li>
+<li>来源于脾脏或者进入肝脏的静脉受到外来压迫</li>
+<li>费尔蒂综合征（类风湿关节炎患者同时出现白细胞计数低和脾脏肿大）</li>
+<li>噬血细胞性淋巴组织细胞增多症</li>
+<li>朗格汉斯细胞组织细胞增生症（以前称为 Hand-Schüller-Christian 病和 Letterer-Siwe 病）</li>
+<li>结节病</li>
+<li>系统性红斑狼疮（狼疮）</li>
+</ul>
+<h5 id="h24-h309">脾功能亢进</h5>
+<p>正常情况下，脾脏会清除血流中衰老的和／或受损的红细胞。但是，当脾脏肿大时，它会捕获并储存过多的红细胞，导致贫血。有时，脾脏也会破坏白细胞和／或血小板，导致白细胞计数低（白细胞减少）和血小板计数低（血小板减少）。这个过程形成了一个恶性循环：脾脏捕获的细胞越多，它就生长的越大，它生长的越大，它所捕获和破坏的血细胞就越多。</p>
+<h5 id="h24-h310">脾脏肿大的症状</h5>
+<p>脾脏肿大通常不会引起很多症状，而它引起的症状可能会被误认为由许多其他疾病所致。由于肿大的脾脏临近胃，有时会压迫胃，患者可能在少量进食后甚至不进食就有饱胀感。患者还可能在左上腹或左侧背部的脾脏区域感到腹痛或背痛。疼痛可以放射到左肩，特别是部分脾脏缺血坏死时。</p>
+<p>如果脾功能亢进引起重度贫血，患者会感到疲倦和气短。由于白细胞过少，患者还会出现频繁感染，同时由于血小板过少导致患者存在出血倾向。</p>
+<h5 id="h24-h311">脾脏肿大的诊断</h5>
+<ul>
+<li>
+<p>腹部影像学检查</p>
+</li>
+<li>
+<p>血液化验</p>
+</li>
+</ul>
+<p>如果患者主诉饱胀感或者左上腹或背部疼痛，医生可能会怀疑脾脏肿大。通常，医生在给患者检查身体时会触摸到肿大的脾脏。</p>
+<p>由于其他原因进行的腹部 X 射线检查也可能会显示脾脏肿大。通常需要做超声或计算机断层扫描 (CT)，以确定脾脏大小及其是否压迫到其他器官。磁共振成像
+(MRI) 能提供类似的信息，也能探测脾脏的血流。其他特殊扫描技术采用轻度放射性颗粒评估脾脏的大小和功能，并确定它是否正在聚集或破坏大量血细胞。</p>
+<p>血液检查可以发现红细胞、白细胞和血小板数目减少。在显微镜下检查血细胞时，它们的形态和大小可能提供有关脾脏肿大原因的线索。骨髓检查可能会显示血细胞恶性肿瘤（如白血病或淋巴瘤）或无用物质出现积聚（例如在贮积病中出现的情况）。血液蛋白质检测可提示其他可引起脾脏肿大的疾病，例如淀粉样变性、结节病、疟疾、内脏利什曼病、布鲁氏菌病和结核病。肝脏检查有助于确定肝脏是否同时患病。</p>
+<p>医生无法轻易取得脾脏标本，因为针刺或切除部分脾脏组织可能会导致无法控制的出血。如果手术切除肿大的脾脏来诊断或治疗某些疾病，会将脾脏送检，通常可以明确其肿大的病因。</p>
+<h5 id="h24-h312">脾脏肿大的治疗</h5>
+<ul>
+<li>
+<p>基础疾病的治疗</p>
+</li>
+<li>
+<p>有时需要切除脾脏</p>
+</li>
+</ul>
+<p>如果可能的话，医生需治疗引起脾脏肿大的基础疾病。脾脏肿大的患者应避免身体接触类体育运动和举重，因为肿大的脾脏更容易撕裂，从而造成无法控制的出血。</p>
+<p>您知道吗……</p>
+<ul>
+<li>脾脏肿大的患者需要避免身体接触类体育运动和举重，因为脾脏存在撕裂风险，从而造成无法控制的出血。</li>
+</ul>
+<p>如果脾功能亢进引起重度疾病，则可能需要手术切除脾脏。应尽可能避免手术切除脾脏（脾切除术），因为这样会带来一些问题，包括更容易感染某些细菌。然而，有些危重情况下这种风险值得承担：</p>
+<ul>
+<li>
+<p>受伤后脾脏严重受损</p>
+</li>
+<li>
+<p>如果脾脏迅速破坏红细胞导致重度贫血</p>
+</li>
+<li>
+<p>如果脾脏导致白细胞储备耗竭而使身体容易感染</p>
+</li>
+<li>
+<p>如果脾脏导致血小板储备耗竭而使身体容易出血</p>
+</li>
+<li>
+<p>如果脾脏过大，引起疼痛或压迫其他器官或仅少量进食后很快出现饱胀感</p>
+</li>
+<li>
+<p>如果脾脏过大导致部分出血或者坏死</p>
+</li>
+</ul>
+<p>手术缩小脾脏的替代方法包括用无线电波、微波或热破坏脾脏组织，并将导管插入脾脏动脉中，以输送阻断其血液供应的微小颗粒。</p>
+<p>脾脏切除者需要接种疫苗，以预防 <em>肺炎链球菌</em> 、 <em>脑膜炎奈瑟菌</em> 和 <em>流感嗜血杆菌</em> 引起的感染。他们还应确保每年接种流感疫苗和 COVID-19
+疫苗。</p>
+<p>接受过脾切除术的患者非常容易发生重度脓毒症，他们可能不得不每天服用抗生素以预防感染，特别是其需要经常接触儿童时。</p>
+<h3 id="h24-h313">卟啉病</h3>
+<h4 id="h24-h314">卟啉病概述</h4>
+<p>卟啉病是与血红素生成有关的酶缺陷（其中一种是活性增加）引起的一组疾病。</p>
+<p><strong>血红素</strong>
+是一种含铁化合物，它使血液呈红色。血红素是机体数种重要蛋白的关键组分。其中一种蛋白质是血红蛋白，它使红细胞能够携带氧气。血红素也由肝脏合成，是某些酶的重要组成部分。酶是细胞生成的蛋白，可加快体内的化学反应。</p>
+<p>血红素主要在骨髓和肝脏中通过一个由 8
+种不同的酶协同工作的复杂过程生成。在使起始基本构成要素通过多种不同的中间化合物的单独步骤中，这些酶相继发挥作用，最终生成血红素。如果其中一种酶存在缺陷，或在一种类型的卟啉病（X
+连锁原卟啉病）中酶太活跃，某些中间化合物（卟啉和卟啉前体）可能会累积。它们可能聚集在</p>
+<ul>
+<li>
+<p>骨髓</p>
+</li>
+<li>
+<p>肝脏</p>
+</li>
+<li>
+<p>皮肤</p>
+</li>
+<li>
+<p>其它组织</p>
+</li>
+</ul>
+<p>血红素前体也可能在血液中过量存在，或者通过尿液或粪便排泄。聚集的血红素前体会引起症状，并且通常可以检测出来，这有助于卟啉病的诊断。特定血红素前体的积聚和症状的出现都取决于哪一种酶异常。</p>
+<p>卟啉病是一组若干不同的疾病，除一种疾病（X
+连锁原卟啉病）外，其他所有疾病都是因为生成血红素所需的其中一种酶缺乏所导致的。每种酶缺乏症都可归因于负责生成相应酶的基因存在异常（突变）。异常基因几乎总是遗传自父母一方，在罕见情况下遗传自父母双方。在
+X 连锁原卟啉病的情况下，异常基因会导致酶活性增加，从而产生过多的卟啉。</p>
+<h5 id="h24-h315">卟啉病分类</h5>
+<p>卟啉病有若干种分类方法。根据其特异性酶的缺乏分类是最准确的。</p>
+<p>使用一种更简单的分类系统可将卟啉病分为急性卟啉病或皮肤卟啉病：</p>
+<ul>
+<li>
+<p><strong>急性卟啉病：</strong> 引起腹部、神经和精神症状的卟啉病</p>
+</li>
+<li>
+<p><strong>皮肤卟啉病：</strong> 可在皮肤受到日晒时引起皮肤症状的卟啉病</p>
+</li>
+</ul>
+<p>第三种分类系统基于过量前体的起源：</p>
+<ul>
+<li>
+<p><strong>肝卟啉病：</strong> 前体主要起源于肝脏</p>
+</li>
+<li>
+<p><strong>红细胞生成性卟啉病：</strong> 前体主要起源于骨髓</p>
+</li>
+</ul>
+<p>某些卟啉症被归类到不只一种的分类系统中。</p>
+<h6 id="h24-h316">急性卟啉病</h6>
+<p>急性卟啉病可引起腹部、神经和精神症状的间歇性发作。这些疾病发作通常是处方药（包括口服避孕药）、饮酒、吸烟以及禁食、感染或应激等其他因素诱发的。在年轻女性中，月经周期的激素变化也是急性发作的典型诱因。</p>
+<p>最常见的急性卟啉病是</p>
+<ul>
+<li>急性间歇性卟啉病</li>
+</ul>
+<p>其他急性卟啉病包括</p>
+<ul>
+<li>
+<p>不定性卟啉病</p>
+</li>
+<li>
+<p>遗传性粪卟啉病</p>
+</li>
+<li>
+<p>δ-氨基乙酰丙酸脱水酶缺乏性卟啉病（极其罕见）</p>
+</li>
+</ul>
+<p>某些急性卟啉病（不定性卟啉病和遗传性粪卟啉病）还会引起皮肤（皮肤型）症状。</p>
+<h6 id="h24-h317">皮肤卟啉病</h6>
+<p>皮肤卟啉病会在皮肤受到日晒后引起累及皮肤的症状。是由于某些特定的卟啉沉淀在皮肤里所致。当暴露在光和氧条件下时，这些卟啉会生成一种能损伤皮肤的非稳态氧。</p>
+<p>皮肤卟啉病可引起皮肤症状。这些卟啉病包括</p>
+<ul>
+<li>
+<p>迟发性皮肤卟啉病（最常见的皮肤卟啉病）</p>
+</li>
+<li>
+<p>先天性红细胞生成性卟啉病</p>
+</li>
+<li>
+<p>肝红细胞生成性卟啉病（极其罕见）</p>
+</li>
+</ul>
+<p>患者皮肤变得脆弱，起疱，通常发生在日晒部位（如面部、颈部、手部和前臂）或受损皮肤上。不定性卟啉病和遗传性粪卟啉病这两种急性卟啉病也会引起相同的皮肤症状。由于在日光照射后症状需要一段时间才会出现，所以患者通常不知道他们的症状与日光照射之间的联系。</p>
+<p>其他皮肤卟啉病在日晒后会更为迅速地引起症状。这些卟啉病是</p>
+<ul>
+<li>
+<p>红细胞生成性原卟啉病</p>
+</li>
+<li>
+<p>X 连锁原卟啉病</p>
+</li>
+</ul>
+<p>日晒后数分钟或数小时内，患者会出现烧灼痛，但不起疱。疼痛可持续数小时或数天。皮肤的外观通常没有变化，但可能会肿胀发红。患有这些疾病的人在出现更严重和持续的皮肤症状之前，通常会出现早期警示症状，例如刺痛或轻度烧灼感，称为前驱症状。出现这些警示症状的人应立即寻求避阳处，以防止更严重症状的发生。</p>
+<h5 id="h24-h318">卟啉病的诊断</h5>
+<ul>
+<li>
+<p>检测尿液或血液中的卟啉和卟啉前体</p>
+</li>
+<li>
+<p>基因检测</p>
+</li>
+</ul>
+<h6 id="h24-h319">血液或尿液检测</h6>
+<p>检测血液和尿液中有无卟啉或其前体形式。许多卟啉病都可能会导致尿液变为红色或红棕色。有时，只有尿液在空气中和光照下静置数分钟到数小时后才会变色。</p>
+<h6 id="h24-h320">继发性卟啉病</h6>
+<p>医生通过检测尿液内的卟啉和卟啉前体来诊断卟啉病。但是，多种与卟啉病无关的疾病（如血液疾病、肝脏疾病以及暴露在某些药物或酒精、苯和铅等毒素下）可能本身会增加尿液中的卟啉含量。这种现象被称为继发性卟啉病。它是导致卟啉恶病质过度诊断的常见原因。</p>
+<h5 id="h24-h321">肺啉病筛查</h5>
+<p>为了避免暴露在可诱发急性卟啉病发作或皮肤卟啉病症状的物质下，人们需要知道自己是否携带某种缺陷酶基因突变。通常会对血样或唾液样本进行基因分析。</p>
+<p>如果父母有已知可导致急性卟啉病的基因异常，孩子最好在青春期前检测是否存在相同的基因突变。然后，该儿童可以提前学习如何避免急性发作（在青春期之前较为罕见）。</p>
+<p>具有已知基因异常的较年长家人也应接受检测，以确认或排除他们是否容易发生急性卟啉病或是否有可能将这种病遗传给子女。</p>
+<h5 id="h24-h322">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国卟啉病基金会：为受卟啉病影响的患者和家庭提供教育和支持，并支持治疗和预防卟啉病的研究</p>
+</li>
+<li>
+<p>卟啉病联合会：为患者及其家庭提供教育和支持；向医疗保健机构提供可靠的信息；促进和支持临床研究，以改善对卟啉病的诊断和管理</p>
+</li>
+<li>
+<p>国际卟啉病网络：促进有关卟啉病的临床研究</p>
+</li>
+<li>
+<p>急性卟啉病药物数据库：提供在欧洲上市药物的最新清单，以帮助医生为卟啉病患者开处方药</p>
+</li>
+</ol>
+<h4 id="h24-h323">急性间歇性卟啉病</h4>
+<p>急性间歇性卟啉病是最常见的急性卟啉病，常常会引起腹痛和神经系统的症状。</p>
+<ul>
+<li>
+<p>许多人基本不出现临床症状。</p>
+</li>
+<li>
+<p>临床表现包括突发的呕吐、腹部或者背痛、手或足无力和精神症状。</p>
+</li>
+<li>
+<p>最常见的症状是持续数小时至数天的泛发性腹痛。</p>
+</li>
+<li>
+<p>最好在疾病发作期间采集尿样进行实验室检查。</p>
+</li>
+<li>
+<p>可以给予亚铁血红素和葡萄糖来治疗突发。</p>
+</li>
+<li>
+<p>吉佛西兰可减少急性发作的次数，并降低严重程度。</p>
+</li>
+<li>
+<p>保持好的营养，避免饮酒和会引起突然发作的药物十分重要。</p>
+</li>
+</ul>
+<p>卟啉病是一组若干不同的疾病，除一种疾病（X
+连锁原卟啉病）外，其他所有疾病都是因为生成血红素所需的其中一种酶缺乏所导致的。血红素是机体数种重要蛋白的关键组分。每种酶缺乏症都可归因于负责生成相应酶的基因存在异常（突变）。异常基因几乎总是遗传自父母一方，在罕见情况下遗传自父母双方。在
+X 连锁原卟啉病的情况下，异常基因会导致酶活性增加，从而产生过多的卟啉。（另见卟啉病概述。）</p>
+<p>所有人种都可以发生急性间歇性卟啉症，但在北欧人群中更常见。在大多数国家，它是最常见的急性卟啉病。其他急性卟啉病包括</p>
+<ul>
+<li>
+<p>不定性卟啉病</p>
+</li>
+<li>
+<p>遗传性粪卟啉病</p>
+</li>
+<li>
+<p>δ-氨基乙酰丙酸脱水酶缺乏性卟啉病（极其罕见）</p>
+</li>
+</ul>
+<p>不定性卟啉病和遗传性粪卟啉病还可能会引起皮肤症状。</p>
+<p>急性间歇性卟啉病的发病原因是胆色素原脱氨酶（也称羟甲基胆素合酶）缺乏导致卟啉前体 δ-氨基乙酰丙酸和胆色素原开始在肝内积聚。</p>
+<p>急性间歇性卟啉病遗传自父母一方的单个异常基因。这种水平的酶活性，就足以产生正常量的血红素。</p>
+<p>大多数缺乏胆色素原脱氨酶的人从不出现症状。但有些人可能由某些因素而诱发症状的出现，并导致疾病发作。可能导致急性卟啉病发作的因素包括</p>
+<ul>
+<li>
+<p>许多药物（包括性激素、巴比妥酸盐、抗癫痫药和磺胺类抗生素）</p>
+</li>
+<li>
+<p>女性激素变化（孕酮升高，每月在排卵后几天内发生）</p>
+</li>
+<li>
+<p>低热量、低碳水化合物饮食</p>
+</li>
+<li>
+<p>严重且长期的饮食限制</p>
+</li>
+<li>
+<p>饮酒</p>
+</li>
+<li>
+<p>接触有机溶剂（例如，干洗液或油漆）</p>
+</li>
+<li>
+<p>情绪紧张</p>
+</li>
+<li>
+<p>感染和其他疾病</p>
+</li>
+<li>
+<p>手术，包括减肥手术</p>
+</li>
+<li>
+<p>吸烟</p>
+</li>
+</ul>
+<p>通常，一次发作是许多因素综合导致的。有时不能确定引起发病的因素。</p>
+<p>女性比男性更容易受到影响，且极少在青春期前发作。本病从父母双方遗传而来（存在两个异常基因）的情况非常罕见。这种情况下，在儿童期就可出现症状，并有发育异常。</p>
+<p>很多药物都可引起急性卟啉病发作。可访问网站卟啉病药物了解药物风险。</p>
+<h5 id="h24-h324">急性间歇性卟啉病的症状</h5>
+<p>许多患者从未出现急性间歇性卟啉病的症状。其他人在有生之年只会出现几次发作。但有些人会反复发作。许多患者在两次发作之间有疼痛或其他症状。</p>
+<p>发作时，症状通常持续几天，偶尔会持续更久。第一次发作通常是在青春期后。有些女性在月经周期的后半段发作，这可能是那时孕酮水平升高触发的。</p>
+<p>持续数小时至数天的<strong>腹痛</strong>
+是最常见的症状。疼痛可以很严重，以致被误认为是需要进行腹部的外科手术治疗。其他消化道症状包括恶心、呕吐、重度便秘或腹泻（罕见）。</p>
+<p><strong>精神症状</strong> ，例如易怒、躁动、失眠、烦乱、谵妄、疲倦和抑郁，比较常见。</p>
+<p><strong>神经系统症状</strong> 很多。控制肌肉的神经受累，导致肌无力，通常从肩部和手臂开始。肌无力可以发展到所有的肌肉，包括与呼吸有关的肌肉。也有可能出现震颤和癫痫。</p>
+<p>其他常见症状包括</p>
+<ul>
+<li>
+<p>心跳加快</p>
+</li>
+<li>
+<p>血压升高</p>
+</li>
+<li>
+<p>出汗</p>
+</li>
+<li>
+<p>躁动</p>
+</li>
+<li>
+<p>睡眠困难</p>
+</li>
+</ul>
+<p>大多数这类症状（包括消化道症状）是神经系统受到影响所致。</p>
+<p>在发作期间，心律失常是一种危险的并发症。</p>
+<p>症状可在几天内得到缓解，但严重的肌无力要完全恢复，往往需要几个月甚至是几年的时间。在有些人中，疲劳、头痛、背痛或大腿痛、失眠、抑郁或焦虑等程度较轻的症状会持续存在。这些发作很少致命。然而，少数患者会由于该病发作而致残。</p>
+<p>急性间歇性卟啉病的长期并发症可能包括持续性肌无力、高血压、慢性肾病、肝硬化和肝瘤。</p>
+<h5 id="h24-h325">急性间歇性卟啉病的诊断</h5>
+<ul>
+<li>
+<p>尿液化验</p>
+</li>
+<li>
+<p>基因检测</p>
+</li>
+</ul>
+<p>急性间歇性卟啉病的重度消化道和神经系统症状类似于许多更常见疾病的症状。在疾病发作期间采集尿样进行实验室检查，结果表明，两种卟啉前体（δ-氨基乙酰丙酸和胆色素原）水平升高。在疾病发作期间，这些前体水平很高，反复发作者仍会保持高水平。</p>
+<p>这些前体可以形成粉红色的卟啉。这些卟啉使尿液由红色变为棕红色。尿样接触日光和空气后，这种变色尤为明显。</p>
+<p>通过测定红细胞内缺陷酶胆色素原脱氨酶的水平，或采用最准确的基因检测，可确定无症状亲属是否携带这种疾病。也可以进行生前诊断，但通常是没有必要，因为大多数受到影响的人都从未出现过症状。</p>
+<h5 id="h24-h326">急性间歇性卟啉病的治疗</h5>
+<p>所有急性卟啉病的急性发作治疗都是相同的。</p>
+<ul>
+<li>
+<p>静脉给予血红素</p>
+</li>
+<li>
+<p>葡萄糖</p>
+</li>
+</ul>
+<p>急性间歇性卟啉症发作的患者通常需要住院治疗其严重的症状。</p>
+<h6 id="h24-h327">急性发作的治疗</h6>
+<p>病情严重者应当静脉输入血红素。血和尿中的
+ð-氨基乙酰丙酸和胆色素原水平会迅速下降，症状通常也会在数天内消失。如果延误治疗，恢复就需要花费更长的时间，还可能导致某些永久性的神经损害。</p>
+<p>口服葡萄糖（如患者呕吐，则静脉输注）可能也有好处，特别是对低热量、低碳水化合物饮食诱发发病的患者，但这些措施的疗效不及血红素。</p>
+<p>可使用药物（如对乙酰氨基酚、阿片类药物）控制疼痛。</p>
+<p>可用吩噻嗪类药物暂时治疗恶心、呕吐、焦虑和烦躁。昂丹司琼也用来治疗恶心。</p>
+<p>失眠可以用水合氯醛或低剂量的苯二氮卓类药物治疗，但不可用巴比妥进行治疗。膀胱过度充盈可以通过导管引流尿液进行处理。</p>
+<p>医生要确保患者不再使用任何已知诱发发作的药物，如果有可能还应当处理其他可能引起发作的因素。</p>
+<p>癫痫发作很难治疗，因为许多常用的抗癫痫药都会加重疾病发作。左乙拉西坦是一种抗癫痫药，使用安全。</p>
+<p>ß-受体阻滞剂可用来治疗心动过速和高血压。</p>
+<h6 id="h24-h328">其他治疗</h6>
+<p>有肾损伤证据的患者通常会被转诊给肾脏专科医生（肾内科医生）。</p>
+<p>急性间歇性卟啉病患者的肝癌风险高，因此 50 岁以上患者每年接受至少一次肝癌筛查。</p>
+<p>肝移植可治愈急性间歇性卟啉病。对于生活质量差且由于重度反复发作引起肾脏或神经系统永久性损伤风险的患者，医生会考虑移植。有些患者可能还需要肾移植。</p>
+<h5 id="h24-h329">预防急性发作</h5>
+<p>可以通过下述措施防止急性间歇性卟啉病的发作</p>
+<ul>
+<li>
+<p>保持良好的营养，包括进食足够的碳水化合物</p>
+</li>
+<li>
+<p>戒酒</p>
+</li>
+<li>
+<p>避免使用可导致该病发作的药物</p>
+</li>
+<li>
+<p>戒烟</p>
+</li>
+<li>
+<p>避免身体和精神应激和疲惫</p>
+</li>
+<li>
+<p>避免禁食或过度节食的快速减肥法</p>
+</li>
+</ul>
+<p>该病在预计时间段发作的患者（例如疾病发作与月经周期相关的女性患者）可以通过血红素静脉给药来预防发作。经前发作的女性可以使用一种治疗子宫内膜异位症的促性腺激素释放激素激动剂进行预防，但这种疗法只应在擅长卟啉病治疗的医生的指导下应用。</p>
+<p>吉佛西兰有时可每月皮下注射一次，以预防急性发作。</p>
+<h5 id="h24-h330">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国卟啉病基金会：旨在对受卟啉病影响的患者及其家人进行教育并提供支持</p>
+</li>
+<li>
+<p>美国卟啉病基金会： 安全/不安全药物数据库：提供在美国上市药物的最新清单，以帮助医生为卟啉病患者开处方药</p>
+</li>
+<li>
+<p>急性卟啉病药物数据库：提供在欧洲上市药物的最新清单，以帮助医生为卟啉病患者开处方药</p>
+</li>
+<li>
+<p>啉病药物清单：提供可搜索的数据库，其中包括已知或疑似为卟啉症患者开具的药物</p>
+</li>
+<li>
+<p>卟啉病联合会：为患者及其家庭提供教育和支持；向医疗保健机构提供可靠的信息；促进和支持临床研究，以改善对卟啉病的诊断和管理</p>
+</li>
+</ol>
+<h4 id="h24-h331">红细胞生成性原卟啉病和 X 连锁原卟啉病</h4>
+<p>红细胞生成性原卟啉病和 X 连锁原卟啉病是与参与血红素生成的酶存在缺陷相关的疾病，表现为对日光敏感。</p>
+<ul>
+<li>
+<p>血红素前体原卟啉积聚在骨髓、红细胞和其他组织（包括皮肤）中。</p>
+</li>
+<li>
+<p>患者在曝露于日光会迅速出现严重的皮肤疼痛和水肿。</p>
+</li>
+<li>
+<p>医生检查血液以发现升高的原卟啉水平。</p>
+</li>
+<li>
+<p>患者应当避免曝露于日光下。</p>
+</li>
+<li>
+<p>阿法诺肽（一种可刺激生成更多黑色素的药物）能降低对日光的敏感性，并改善生活质量。</p>
+</li>
+</ul>
+<p>卟啉病是与血红素生成有关的酶异常引起的一组疾病。血红素是一种含铁化合物，它使血液呈红色。血红素是机体数种重要蛋白的关键组分。（另见卟啉病概述。）</p>
+<p>原卟啉在皮肤内积聚导致患者对日光极度敏感以及日照后剧痛。日光激活的原卟啉分子，损害周围组织。</p>
+<p>积聚在肝内的原卟啉可引起肝脏损伤。排到胆汁的原卟啉通常会引起胆结石。</p>
+<h5 id="h24-h332">红细胞生成性原卟啉病</h5>
+<p>红细胞生成性原卟啉病很罕见。它通常出现在童年。</p>
+<p>在大多数红细胞生成性原卟啉病患者中，亚铁螯合酶缺乏会导致血红素前体原卟啉在骨髓、红细胞、血浆（血液的液体组分）和皮肤中蓄积，并最终在肝内蓄积。</p>
+<p>这种酶缺乏症遗传自父母双方。</p>
+<h5 id="h24-h333">X 连锁原卟啉病</h5>
+<p>大约 10% 有红细胞生成性原卟啉病症状的患者事实上存在另一种酶活性 <em>增强</em>
+的情况。酶活性增加导致同一血红素前体的积聚。但这类红细胞生成性原卟啉病的异常基因位于 X 染色体上，因此被称为 X 连锁原卟啉病。</p>
+<p>X 连锁原卟啉病与红细胞生成性原卟啉病非常相似，因此有时会被视为红细胞生成性原卟啉病的变体。</p>
+<h5 id="h24-h334">症状</h5>
+<p>症状常常始于儿童期。皮肤暴露于日光后可迅速出现剧烈疼痛和肿胀。长时间日晒后，嘴唇周围和手背可能结痂。由于不会出现水疱和瘢痕，医生可能难以辨别出该种疾病。</p>
+<p>红细胞生成性原卟啉病的皮肤症状</p>
+<p>红细胞生成性原卟啉病（日光敏感）</p>
+<p>这些患有红细胞生成性原卟啉病的儿童在暴露于日光后面部发红、色素沉着过度（肤色变黑）、结痂，并且手部红肿。</p>
+<p>这些患有红细胞生成性原卟啉病的儿童在暴露于日光后面部发红、色素沉着过度（肤色变黑）、结痂，并且手部红肿。</p>
+<p>© Springer Science+Business Media</p>
+<p>红细胞生成性原卟啉病</p>
+<p>这张照片显示一名红细胞生成性原卟啉病患者手部皮肤粗糙、变厚、呈皮革样。</p>
+<p>这张照片显示一名红细胞生成性原卟啉病患者手部皮肤粗糙、变厚、呈皮革样。</p>
+<p>经出版商允许。来自 Bloomer J、Risheg H 所著《 <em>胃肠病学和肝病学</em> ：肝脏》，由 M Feldman（丛书编辑）和 WC Maddrey
+编辑。费城，《当代医学》，2004 年。</p>
+<p>红细胞生成性原卟啉病（鲤鱼嘴）</p>
+<p>这张照片显示一名红细胞生成性原卟啉病患者口腔周围出现深沟（鲤鱼嘴）。</p>
+<p>这张照片显示一名红细胞生成性原卟啉病患者口腔周围出现深沟（鲤鱼嘴）。</p>
+<p>© Springer Science+Business Media</p>
+<p>红细胞生成性原卟啉病（日光敏感）</p>
+<p>这些患有红细胞生成性原卟啉病的儿童在暴露于日光后面部发红、色素沉着过度（肤色变黑）、结痂，并且手部红肿。</p>
+<p>这些患有红细胞生成性原卟啉病的儿童在暴露于日光后面部发红、色素沉着过度（肤色变黑）、结痂，并且手部红肿。</p>
+<p>© Springer Science+Business Media</p>
+<p>红细胞生成性原卟啉病</p>
+<p>这张照片显示一名红细胞生成性原卟啉病患者手部皮肤粗糙、变厚、呈皮革样。</p>
+<p>这张照片显示一名红细胞生成性原卟啉病患者手部皮肤粗糙、变厚、呈皮革样。</p>
+<p>经出版商允许。来自 Bloomer J、Risheg H 所著《 <em>胃肠病学和肝病学</em> ：肝脏》，由 M Feldman（丛书编辑）和 WC Maddrey
+编辑。费城，《当代医学》，2004 年。</p>
+<p>红细胞生成性原卟啉病（鲤鱼嘴）</p>
+<p>这张照片显示一名红细胞生成性原卟啉病患者口腔周围出现深沟（鲤鱼嘴）。</p>
+<p>这张照片显示一名红细胞生成性原卟啉病患者口腔周围出现深沟（鲤鱼嘴）。</p>
+<p>© Springer Science+Business Media</p>
+<p>胆结石会引起特征性腹痛。肝损伤可能导致肝衰恶化，并伴有黄疸、腹痛和脾脏肿大。</p>
+<p>如果长期忽视皮肤保护，可能会使皮肤粗糙、增厚、呈皮革样（苔藓样变），尤其是指关节上方。口腔周围可能会出现深沟（鲤鱼嘴）。</p>
+<p>与红细胞生成性原卟啉病患者相比，X 连锁原卟啉病患者红细胞、血浆和其他组织中的原卟啉水平往往更高，因此对日光的反应以及肝病的程度往往更严重。</p>
+<p>患红细胞生成性原卟啉病或 X
+连锁原卟啉病但未被识别的患儿可能会出现心理社会问题，因为他们无法明确表达自己拒绝去户外的想法。他们常被误诊多年，认为其是对阳光“过敏”。对疼痛的恐惧或预期可能非常令人苦恼，儿童可能会神经紧张、忐忑不安、挑衅好斗，或对周围环境有冷漠情绪，甚至有自杀想法。</p>
+<p>您知道吗……</p>
+<ul>
+<li>年幼的儿童通常无法描述他们的症状，因此医生和家长可能很难将他们的不适和日光照射联系起来。</li>
+</ul>
+<h5 id="h24-h335">诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>当检测到红细胞和血浆（血液的液体部分）中的原卟啉水平升高时，才能作出诊断。</p>
+<p>尿检不能确诊，因为过量的原卟啉不会排入尿液。</p>
+<p>可以进行基因检测。家庭成员也可进行检测，以确定他们是否也有基因突变。</p>
+<h5 id="h24-h336">治疗</h5>
+<ul>
+<li>
+<p>缓解发作时的症状</p>
+</li>
+<li>
+<p>治疗胆结石和肝脏问题</p>
+</li>
+</ul>
+<p>急性皮肤症状可以通过冷水浴或湿毛巾、止痛药以及外用和/或口服皮质类固醇来缓解。症状可能需要长达一周的时间才能消退。如果这些措施都无效，医生有时会输注血红素和/或血液。多种其他药物（例如阿法诺肽）、胆汁酸、消胆胺树脂、木炭、dersimelagon
+和 β-胡萝卜素也是有效的。血浆分离术可能有助于降低血浆原卟啉水平，从而减轻肝损伤的严重程度。</p>
+<p>出现含原卟啉的胆结石以及出现胆囊炎（胆囊壁的炎症）症状的患者可能需要手术切除胆囊。</p>
+<p>应当每年通过血液、尿液和大便样本检查，监测卟啉在红细胞中的蓄积情况以及肝脏情况。抗甲肝和乙肝病毒疫苗的接种有助于预防肝癌。若肝脏严重损伤，则可能有必要进行肝移植。</p>
+<p>由于日光可提供所需的维生素 D，而红细胞生成性原卟啉病或 X 连锁原卟啉病需要避免日光，因此他们可能需要服用维生素 D 补充剂，以防止维生素 D 缺乏。</p>
+<p>干细胞移植可治愈红细胞生成性原卟啉病，但通常不会进行，因为移植风险通常大于获益。</p>
+<h5 id="h24-h337">预防发作</h5>
+<p>应采取特别的防护措施以避免日光曝露。患者应穿戴防护服、帽子，并涂上含二氧化钛或氧化锌的不透光防晒霜。意外日光暴露的治疗方法与晒伤相同。</p>
+<p>阿法诺肽有助于增加患者对日光的耐受度。然而，仍应避免阳光照射。</p>
+<p>引发急性卟啉病的药物不会导致红细胞生成性原卟啉病，因此可使用该类药物。</p>
+<h5 id="h24-h338">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国卟啉病基金会：旨在对受卟啉病影响的患者及其家人进行教育并提供支持</p>
+</li>
+<li>
+<p>卟啉病联合会：为患者及其家庭提供教育和支持；向医疗保健机构提供可靠的信息；促进和支持临床研究，以改善对卟啉病的诊断和管理</p>
+</li>
+</ol>
+<h4 id="h24-h339">迟发性皮肤卟啉病</h4>
+<p>迟发性皮肤卟啉病是最常见的卟啉病，导致受到日晒的皮肤起疱，变得脆弱。</p>
+<ul>
+<li>
+<p>患者暴露于阳光下的部位可出现慢性复发性水疱。</p>
+</li>
+<li>
+<p>过多的铁会积聚在肝脏，引起肝损害。</p>
+</li>
+<li>
+<p>医学检查会发现尿和粪便样品中高含量的卟啉。</p>
+</li>
+<li>
+<p>放血（静脉切开术）、给予氯喹（或羟氯喹）或两者都是有帮助的。</p>
+</li>
+</ul>
+<p>卟啉病是与血红素生成有关的酶异常引起的一组疾病。血红素是一种含铁化合物，它使血液呈红色。血红素是机体数种重要蛋白的关键组分。（另见卟啉病概述。）</p>
+<p>迟发性皮肤卟啉症在世界各地都有发生。两种主要类型是：</p>
+<ul>
+<li>
+<p>1 型：获得性或散发性（约 75% 至 80% 的患者）</p>
+</li>
+<li>
+<p>2 型：遗传性或家族性（约 20% 至 25% 的患者）</p>
+</li>
+</ul>
+<p>有一种非常罕见的 3 型，发生率不到 1%。</p>
+<p>就目前所知，偶发性卟啉病是唯一一种在没有遗传性血红素生成酶缺陷的人中发生的卟啉病。</p>
+<p>迟发型皮肤卟啉症是由尿卟啉原脱羧酶活性降低引起的，导致了卟啉在肝内的聚集。肝脏疾病很常见。约 35% 的患者会出现肝硬化，而 7%-24%
+的患者会发生肝癌。患者还出现皮肤损伤，因为在肝脏中产生的过量的卟啉经血液转移到皮肤。</p>
+<p>迟发型皮肤卟啉症有一些共同的诱发因素。这些因素包括</p>
+<ul>
+<li>
+<p>肝内铁过量</p>
+</li>
+<li>
+<p>中度或重度饮酒</p>
+</li>
+<li>
+<p>吸烟</p>
+</li>
+<li>
+<p>服用雌激素</p>
+</li>
+<li>
+<p>感染丙肝病毒</p>
+</li>
+</ul>
+<p>丙型肝炎感染是迟发性皮肤卟啉病的主要风险因素，应在所有患有此病的患者中筛查。如果存在丙型肝炎感染，首选治疗是用直接作用抗病毒药物来治愈丙型肝炎病毒感染，这几乎总是会缓解迟发性皮肤卟啉病。</p>
+<p>感染人体免疫缺损病毒 (HIV) 是一个不太常见的诱发因素。</p>
+<p>这些因素都被认为是在肝中和铁以及氧相互作用的，因而能够抑制或者损害尿卟啉原脱羧酶活性。</p>
+<p>某些长期接受血液透析的人会出现类似于迟发性皮肤卟啉病的皮肤病，因为透析不能充分去除卟啉。这种病被称为终末期肾病的迟发性皮肤卟啉病。</p>
+<h5 id="h24-h340">假性卟啉病</h5>
+<p>肾衰竭、紫外线辐射 (UVA) 和某些药物可引起类似于迟发性皮肤卟啉病的症状，但肝内卟啉水平没有升高，这种状况被称为假性卟啉病。</p>
+<h5 id="h24-h341">迟发性皮肤卟啉病的症状</h5>
+<p>偶发型患者在进入中年前可能不会出现症状。家族型患者可能在儿童期出现症状。</p>
+<p>在阳光照射后，症状可能不会立即开始，以致于患者可能没有意识到阳光照射可引起症状。</p>
+<p>患有迟发性皮肤卟啉病的患者通常在受阳光照射部位的皮肤（如胳膊、脸，尤其是手掌背面）上出现大小不等的慢性的、反复发作的水疱。水疱之后结痂，产生瘢痕，很长时间才能愈合。皮肤，特别是手部皮肤对很小的外伤都很敏感。</p>
+<p>迟发性皮肤卟啉病伴瘢痕</p>
+<p>迟发性皮肤卟啉病引起的水疱（有些水疱可见充血）破裂，导致开放性疮口。水疱愈合后结痂，形成瘢痕，皮肤会变脆变薄。</p>
+<p>© Springer Science+Business Media</p>
+<p>有时，阳光照射会引起肿胀、瘙痒或发红。生长在面部和其他曝露于光的部位的毛发有可能增多。有时皮肤会形成深色或浅色斑块。</p>
+<h5 id="h24-h342">迟发性皮肤卟啉病的诊断</h5>
+<ul>
+<li>检测血液、尿液和粪便中的卟啉</li>
+</ul>
+<p>为了诊断迟发型皮肤卟啉病，医生需要从尿液和粪便中检测出异常升高的卟啉。这种升高的特异性卟啉使医生可以区分迟发性皮肤卟啉病以及其他卟啉病。</p>
+<p>医生通常进行检测，以确定导致迟发性皮肤卟啉病的因素，以及明确是否有过多的铁存在于肝脏。如果尚未清楚患者是否患丙型肝炎或HIV感染，医生也会对这些疾病进行检测。</p>
+<h5 id="h24-h343">迟发性皮肤卟啉病的治疗</h5>
+<ul>
+<li>
+<p>放血（静脉切开术）</p>
+</li>
+<li>
+<p>尿中排泄的卟啉增多</p>
+</li>
+<li>
+<p>治疗和治愈丙型肝炎感染（如果存在）</p>
+</li>
+</ul>
+<p>迟发型皮肤卟啉症是最容易治疗的一类卟啉症。避免酒精和其他一些诱导因素是有益的。患者应尽量避免日晒，并应戴帽子、穿好衣服，以防日光暴露。含有氧化锌或氧化钛的防晒霜可能有帮助。阻断紫外线的常见防晒霜无效，但是可吸收紫外线
+A 的防晒霜（如含二苯甲酰甲烷的防晒霜）可能有效。</p>
+<p>对于感染丙型肝炎病毒或 HIV 的患者，使用抗病毒药物治疗这些疾病有助于缓解卟啉病。</p>
+<h6 id="h24-h344">放血术</h6>
+<p>静脉切开放血术是最广泛推荐的一种治疗方法，手术要放出1品脱（约半公升）的血。医生通常进行 6-10 次静脉切开术，每两次间隔 2-4
+周。通过放血让过量的铁逐渐排出体外，肝内的卟啉原脱羧酶的活性恢复正常，肝和血中的卟啉水平也逐渐下降。皮肤的症状得到改善，逐渐恢复正常。</p>
+<p>患者有轻度缺铁时，停止放血。如果次数过多或者过于频繁，可能会引起贫血。</p>
+<p>如果患者正在服用雌激素，医生在静脉切开术完成且卟啉水平恢复正常之前，会停止雌激素治疗（因为雌激素是卟啉病的一个诱因）。</p>
+<h6 id="h24-h345">增加卟啉排泄的药物</h6>
+<p>极低剂量的氯喹或羟氯喹在治疗迟发型皮肤卟啉症时也是有效的。这些药物可增加卟啉通过尿液的排泄，从而清除肝脏中的过多卟啉。然而过高的剂量会导致卟啉排泄过快而引起疾病暂时恶化并且损伤肝脏。</p>
+<h6 id="h24-h346">治疗慢性丙型肝炎的药物</h6>
+<p>几种对慢性丙型肝炎的治疗和治愈非常有效的药物和药物组合，称为直接作用抗病毒药物，正广泛使用。使用这些药物并减少饮酒和戒烟，通常可以同时治疗并治愈肝炎和迟发性皮肤卟啉病。</p>
+<h5 id="h24-h347">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>美国卟啉病基金会：旨在对受卟啉病影响的患者及其家人进行教育并提供支持</p>
+</li>
+<li>
+<p>卟啉病联合会：为患者及其家庭提供教育和支持；向医疗保健机构提供可靠的信息；促进和支持临床研究，以改善对卟啉病的诊断和管理</p>
+</li>
+</ol>
+<h3 id="h24-h348">白细胞疾病</h3>
+<h4 id="h24-h349">白细胞疾病概述</h4>
+<p>白细胞是身体防御传染性病原体和异物的重要组成部分（免疫系统）。为了有效保护身体，当传染性病原体或外来物质侵袭身体时，必须有充足的白细胞接到信号，到达需要它们的部位，然后杀伤和消化有害的病原体或物质（见图）。</p>
+<p>像所有血细胞一样，白细胞主要在骨髓产生。它们源自干细胞（前体细胞），随后发育成熟为五种主要类型的白细胞之一：</p>
+<ul>
+<li>
+<p>嗜碱性粒细胞</p>
+</li>
+<li>
+<p>嗜酸性粒细胞</p>
+</li>
+<li>
+<p>淋巴细胞</p>
+</li>
+<li>
+<p>单核细胞</p>
+</li>
+<li>
+<p>中性粒细胞</p>
+</li>
+</ul>
+<p>正常情况下，人体每天产生大约一千亿个白细胞。单位血液容量中白细胞的数目表示为每微升血液的细胞数。正常情况下，白细胞总数为 4000 至 11000
+个细胞/微升（4 至 11 × 109 个细胞/升）。在给定体积的血液中，白细胞五种主要类型各自的占比以及每类细胞的总数可通过实验室检查确定。</p>
+<p>白细胞数目过低或者过高都提示存在某种疾病。</p>
+<p><strong>白细胞减少症</strong> 是指血液中的白细胞数目低于 4000 个细胞/微升（4 × 109 个细胞/升），这通常会使患者更容易感染。</p>
+<p><strong>白细胞增多症</strong> 是指血液中的白细胞数目增至 11000 个细胞/微升（11 × 109
+个细胞/升）以上，常见原因是身体为帮助抵抗感染作出的正常应答或者使用了皮质类固醇等药物。然而，白细胞数目增加也由骨髓癌（如白血病）引起，其中受累细胞不受控制地繁殖。</p>
+<p>有些白细胞疾病仅影响白细胞五种类型之一。</p>
+<ul>
+<li>
+<p>淋巴细胞性白细胞增多症是指淋巴细胞数目异常升高</p>
+</li>
+<li>
+<p>淋巴细胞减少症是指淋巴细胞数目异常降低</p>
+</li>
+<li>
+<p>中性粒细胞减少症是指中性粒细胞数目异常降低</p>
+</li>
+<li>
+<p>中性粒细胞性白细胞增多症是指中性粒细胞数目异常升高</p>
+</li>
+</ul>
+<p>另一些疾病累及几种或全部五种白细胞类型。中性粒细胞疾病和淋巴细胞疾病最常见。单核细胞和嗜酸性粒细胞疾病相对少见，而嗜碱性粒细胞疾病罕见。</p>
+<h4 id="h24-h350">白细胞计数高</h4>
+<h5 id="h24-h351">（白细胞增多症）</h5>
+<p>白细胞是身体防御传染性病原体和异物的重要组成部分（免疫系统）。正常情况下，血液中的白细胞数目（白细胞计数）低于 11000 个细胞/微升（11 × 109
+个细胞/升）。</p>
+<p>白细胞计数增加的<strong>最常见病因</strong> 是</p>
+<ul>
+<li>身体对感染作出的正常应答</li>
+</ul>
+<p>其他病因包括</p>
+<ul>
+<li>
+<p>某些药物，如皮质类固醇</p>
+</li>
+<li>
+<p>骨髓癌（如白血病）</p>
+</li>
+<li>
+<p>未成熟或异常的白细胞从骨髓释放入血</p>
+</li>
+</ul>
+<p>白细胞有多个类型（参见白细胞疾病概述），每类白细胞均有可能增多。但患者最常出现的是</p>
+<ul>
+<li>
+<p>中性粒细胞增多</p>
+</li>
+<li>
+<p>淋巴细胞增多</p>
+</li>
+</ul>
+<h4 id="h24-h352">嗜碱性粒细胞疾病</h4>
+<p>嗜碱性粒细胞是一类在免疫监视（例如发现并破坏极早期癌细胞）和伤口修复方面发挥作用的白细胞。嗜碱性粒细胞可以释放组织胺和其他介质，在过敏反应的启动方面发挥作用。</p>
+<p>嗜碱性粒细胞在循环白细胞中的占比不足 3%（每微升血液含 0 至 300 个嗜碱性粒细胞 [0 至 0.3 × 109 个细胞/升]）。</p>
+<p><strong>嗜碱性粒细胞数目减少</strong> （嗜碱性粒细胞减少症）可能是身体对甲状腺中毒症、急性过敏反应和感染作出的应答。</p>
+<p><strong>嗜碱性粒细胞数目增加</strong>
+（嗜碱性粒细胞增多症）可见于甲状腺功能减退症的患者。在骨髓增生性肿瘤（例如，真性红细胞增多症和骨髓纤维化）中，嗜碱性粒细胞数目会明显增加。</p>
+<p>具体症状通常取决于引起嗜碱性粒细胞数目变化的疾病，但嗜碱性粒细胞数目增加可引起瘙痒和其他过敏反应。</p>
+<p>嗜碱性粒细胞数目变化通常因为其他原因检查全血细胞计数时偶然发现。</p>
+<p>治疗方法是针对导致嗜碱性粒细胞数目改变的疾病。</p>
+<h4 id="h24-h353">嗜酸性粒细胞疾病</h4>
+<p>嗜酸性粒细胞是一类白细胞，在身体对过敏反应、哮喘和寄生虫感染作出应答方面起到重要作用。这些细胞在对抗某些寄生虫的保护性免疫中发挥作用，也在过敏性疾病的炎症中发挥作用。</p>
+<p>有时，嗜酸性粒细胞会引起某些器官发炎并由此出现症状。</p>
+<p>嗜酸性粒细胞通常占循环白细胞的 7% 以下（每微升血液含 100 至 500 个嗜酸性粒细胞 [0.1 至 0.5 × 109 个细胞/升]）。</p>
+<h5 id="h24-h354">嗜酸性粒细胞数目低</h5>
+<p>血液中嗜酸性粒细胞数目低（嗜酸性粒细胞减少症）可伴随库欣综合征、血流感染（脓毒症）和皮质类固醇治疗而发生。然而，嗜酸性粒细胞数目低通常不会引起问题，因为免疫系统的其他部分可进行适当的代偿。</p>
+<p>嗜酸性粒细胞数目低通常因为其他原因检查全血细胞计数时偶然发现。</p>
+<p>对因治疗可使嗜酸性粒细胞数目恢复正常。</p>
+<h5 id="h24-h355">嗜酸性粒细胞数目高</h5>
+<p>嗜酸性粒细胞数目高（称为嗜酸粒细胞增多症或嗜酸粒细胞增多）的<strong>最常见原因</strong> 是</p>
+<ul>
+<li>
+<p>过敏性疾病</p>
+</li>
+<li>
+<p>寄生虫感染</p>
+</li>
+<li>
+<p>某些癌症</p>
+</li>
+</ul>
+<p>药物过敏、哮喘（包括嗜酸性粒细胞性哮喘）、过敏性鼻炎、特应性皮炎等过敏性疾病通常会使嗜酸性粒细胞数目增加。许多寄生虫，尤其是侵入组织的寄生虫，会导致嗜酸粒细胞增多症。引起嗜酸粒细胞增多症的癌症包括霍奇金淋巴瘤、白血病和某些骨髓增生性肿瘤。</p>
+<p>如果嗜酸性粒细胞数目只是略微升高，人们通常没有症状，血液中嗜酸性粒细胞数目高在因为其他原因进行全血计数检查时才被发现。但有时，特别是当嗜酸性粒细胞计数非常高时，嗜酸性粒细胞数目增加会使组织发炎并引起器官损伤。心脏、肺、皮肤、食管和神经系统最常受到影响，但任何器官都可能受损。</p>
+<p>具体症状与受影响器官有关。例如，当皮肤受影响时，会出现皮疹；当肺受影响时，会出现喘息和气短；当心脏受影响时，会出现气短和疲劳（心力衰竭的症状）；或者当食管或胃受影响时，会出现喉咙和胃部疼痛。因此，嗜酸性粒细胞疾病可根据嗜酸性粒细胞水平升高的位置进行诊断：</p>
+<ul>
+<li>
+<p>嗜酸性粒细胞性心肌病（心脏）</p>
+</li>
+<li>
+<p>嗜酸性粒细胞性结肠炎（大肠）</p>
+</li>
+<li>
+<p>嗜酸性粒细胞性肠炎（小肠）</p>
+</li>
+<li>
+<p>嗜酸性粒细胞性食管炎（食管）</p>
+</li>
+<li>
+<p>嗜酸性粒细胞性胃炎（胃）</p>
+</li>
+<li>
+<p>嗜酸性粒细胞性肺炎（肺）</p>
+</li>
+</ul>
+<p>通常，首先会针对患者症状的最常见病因进行检查和治疗。例如，患者可能会接受感染检查，甚至在未发现感染的情况下也需使用抗生素。如果患者在治疗后仍有症状，医生通常会采集一份组织样本进行检查（活检），这会显示受影响器官内嗜酸性粒细胞的情况。</p>
+<p>这些疾病的治疗方案大多包括口服皮质类固醇。</p>
+<h5 id="h24-h356">高嗜酸性粒细胞综合征</h5>
+<p>高嗜酸性粒细胞综合征是一种不常见的疾病，嗜酸性粒细胞数目在无明确原因的情况下增至 1500 个细胞/微升以上（1.5 × 109
+个细胞/升以上），并持续超过 6 个月。有些人存在某种罕见的染色体疾病。</p>
+<p>高嗜酸性粒细胞综合征可以在任何年龄发病，但更常见于 50 岁以上的男性。嗜酸性粒细胞数目增多可以损害心脏、肺、肝脏、皮肤和神经系统。例如，在发生
+Löffler 心内膜炎时，心脏会发炎，导致血栓形成、心力衰竭、心脏病发作或心脏瓣膜功能障碍。</p>
+<p>症状可包括体重下降、发烧、盗汗、疲劳、咳嗽、胸痛、肿胀、胃痛、皮疹、疼痛、虚弱、意识模糊和昏迷。该综合征的其他症状取决于受损的器官。</p>
+<p>如果对存在这些症状的患者反复进行血液检查均提示嗜酸性粒细胞数目持续增加，则要怀疑该综合征。如果医生确定嗜酸性粒细胞增多症不是由寄生虫感染、过敏反应或其他可诊断的疾病所致并且活检显示器官内有嗜酸性粒细胞，则可以确诊。</p>
+<p>如果不治疗，本综合征的患者一般有 80% 以上在两年内死亡，如果治疗，80% 以上能够生存。心脏损害是死亡的主要原因。部分患者不需要治疗，只需密切观察 3
+至 6 个月即可，但大多数患者需要接受泼尼松、羟基脲或化疗药物治疗。</p>
+<p>有些高嗜酸性粒细胞综合征患者的某个细胞生长调控基因存在获得性异常。抗癌药物伊马替尼对这类嗜酸性粒细胞增多症有效。</p>
+<p>如果使用这些药物治疗不成功，可以使用各种其他药物，或者联合应用一种将嗜酸性粒细胞从血液中去除的操作（白细胞分离术）。</p>
+<h4 id="h24-h357">淋巴细胞性白细胞增多症</h4>
+<p>淋巴细胞性白细胞增多症是指血液中淋巴细胞（一类白细胞）的数目异常升高。</p>
+<p>淋巴细胞是一类在免疫系统中起到若干作用的白细胞，包括防御细菌、病毒、真菌和寄生虫。</p>
+<p>淋巴细胞有三种类型</p>
+<ul>
+<li>
+<p>B 细胞（B 淋巴细胞）</p>
+</li>
+<li>
+<p>T 细胞（T 淋巴细胞）</p>
+</li>
+<li>
+<p>自然杀伤细胞</p>
+</li>
+</ul>
+<p>这三类淋巴细胞都会由于发生感染或癌症而增加。但在有些情况下，只有某一类淋巴细胞增加。</p>
+<p>淋巴细胞数目增加的<strong>最常见原因</strong> 是</p>
+<ul>
+<li>病毒感染（如单核细胞增多症）</li>
+</ul>
+<p>有些细菌感染（如结核病）也可使淋巴细胞数目增加。某些类型的癌症（如淋巴瘤和急性或慢性淋巴细胞白血病）可使淋巴细胞数目增加，其中部分原因是未成熟淋巴细胞（淋巴母细胞）或淋巴瘤细胞释放至血流中。格雷夫斯病和克罗恩病也可以导致血流中的淋巴细胞数目增加。</p>
+<p>淋巴细胞数目增加通常不会引起症状。然而，在淋巴瘤和某些白血病患者中，淋巴细胞的增加可能会导致发烧、盗汗和体重下降。此外，具体症状可能来自于感染或者其他导致淋巴细胞数目增加的疾病，而非淋巴细胞本身增多。</p>
+<p>当怀疑感染时，医生会检查血液。如果医生发现淋巴细胞数目增加，会在显微镜下检查血样，以确定血液中的淋巴细胞是否激活（如身体对病毒感染作出的应答）或者是否淋巴细胞不成熟或异常（如在某些白血病或淋巴瘤中所见）。血液检查还可鉴定具体哪一类淋巴细胞（T
+细胞、B 细胞、自然杀伤细胞）增多，以帮助确定潜在的问题。</p>
+<p>淋巴细胞性白细胞增多症的治疗取决于其病因。</p>
+<h4 id="h24-h358">淋巴细胞减少症</h4>
+<p>淋巴细胞减少症是指血液中淋巴细胞（一类白细胞）的数目异常降低。</p>
+<ul>
+<li>
+<p>许多疾病可以导致血液中淋巴细胞数目下降，其中病毒感染（包括 HIV 感染）和营养不良最为常见。</p>
+</li>
+<li>
+<p>患者可以没有症状，或仅有发烧和其他感染症状。</p>
+</li>
+<li>
+<p>淋巴细胞减少症的诊断依赖血液检查，但有时可能需要骨髓或淋巴结检查来确定病因。</p>
+</li>
+<li>
+<p>对于患有持续性淋巴细胞减少症和低丙种球蛋白血症（免疫系统不能生成足够抗体的疾病）的新生儿和婴儿，需要进行基因检测。</p>
+</li>
+<li>
+<p>医生针对淋巴细胞减少症的病因实施治疗。</p>
+</li>
+<li>
+<p>有些患者需要应用丙种球蛋白，有些患者获益于干细胞移植。</p>
+</li>
+</ul>
+<p>淋巴细胞是一类在免疫系统中起到若干作用的白细胞，包括防御细菌、病毒、真菌和寄生虫。淋巴细胞通常占血流中所有白细胞的
+20%～40%。成人的淋巴细胞计数通常高于每微升血液 1500 个细胞（1.5 × 109 个细胞/升），而儿童的淋巴细胞计数则高于每微升血液 3000
+个细胞（3 × 109 个细胞/升）。淋巴细胞数目减少可能不会导致白细胞总数明显下降。</p>
+<h5 id="h24-h359">淋巴细胞的类型</h5>
+<p>淋巴细胞有三种类型：</p>
+<ul>
+<li>
+<p>B 淋巴细胞（B 细胞）</p>
+</li>
+<li>
+<p>T 淋巴细胞（T 细胞）</p>
+</li>
+<li>
+<p>自然杀伤细胞（NK 细胞）</p>
+</li>
+</ul>
+<p>这三类淋巴细胞都在免疫系统中发挥重要功能。B 淋巴细胞过少可以导致生成抗体的浆细胞数目下降。抗体生成减少可导致细菌感染增加。</p>
+<p>T 淋巴细胞或自然杀伤细胞过少可以造成某些感染难以控制，特别是病毒、真菌和寄生虫感染。重度淋巴细胞缺乏可以导致感染难以控制，甚至致命。</p>
+<h5 id="h24-h360">淋巴细胞减少症的病因</h5>
+<p>各种疾病和不良状况，包括人类免疫缺陷病毒（HIV，即晚期 HIV 感染的致病病毒）、流感病毒、SARS-CoV-2（导致 COVID-19
+的病毒）等病毒引起的感染，均可导致血液中淋巴细胞数目减少。淋巴细胞减少症可为：</p>
+<ul>
+<li>
+<p>急性：在特定条件下短暂发生，然后通常消退</p>
+</li>
+<li>
+<p>慢性：由于长期病症而发生较长时期</p>
+</li>
+</ul>
+<p>您知道吗……</p>
+<ul>
+<li>晚期 HIV 感染和营养不良是慢性淋巴细胞减少症的最常见病因。</li>
+</ul>
+<h6 id="h24-h361">急性淋巴细胞减少症的病因</h6>
+<p>淋巴细胞数目在以下时期短暂减少</p>
+<ul>
+<li>
+<p>某些病毒感染（如流感、肝炎和 COVID-19）</p>
+</li>
+<li>
+<p>节食</p>
+</li>
+<li>
+<p>身体压力严重的时期</p>
+</li>
+<li>
+<p>使用皮质类固醇（如泼尼松）</p>
+</li>
+<li>
+<p>针对癌症实施化疗和/或放疗</p>
+</li>
+</ul>
+<h6 id="h24-h362">慢性淋巴细胞减少症的病因</h6>
+<p>如果存在以下状况，淋巴细胞数目可能长时间偏低</p>
+<ul>
+<li>
+<p>营养不良</p>
+</li>
+<li>
+<p>某些自身免疫疾病，例如系统性红斑狼疮（狼疮）、类风湿关节炎和重症肌无力</p>
+</li>
+<li>
+<p>某些慢性感染，例如 HIV 感染和粟粒性结核病</p>
+</li>
+<li>
+<p>某些癌症，例如白血病和淋巴瘤</p>
+</li>
+<li>
+<p>长期糖皮质激素治疗或库欣病</p>
+</li>
+<li>
+<p>结节病</p>
+</li>
+</ul>
+<p>在某些遗传性免疫缺陷疾病（例如迪格奥尔格综合征、Wiskott-Aldrich 综合征、重度联合免疫缺陷病 (SCID)、共济失调-毛细血管扩张症、WHIM
+[疣、低丙种球蛋白血症、感染、先天性骨髓粒细胞缺乏] 综合征）中，淋巴细胞数目可能始终非常低。</p>
+<h5 id="h24-h363">淋巴细胞减少症的症状</h5>
+<p>轻度淋巴细胞减少症可无症状。有时，导致淋巴细胞减少症的疾病可能会有一些症状。例如，人们可能出现</p>
+<ul>
+<li>
+<p>淋巴结肿大和脾脏肿大，提示癌症或 HIV 感染</p>
+</li>
+<li>
+<p>咳嗽、流鼻涕和发烧，提示呼吸道病毒感染</p>
+</li>
+<li>
+<p>小扁桃体或淋巴结，提示遗传性免疫系统疾病</p>
+</li>
+<li>
+<p>关节肿胀疼痛和皮疹，提示类风湿关节炎或系统性红斑狼疮</p>
+</li>
+</ul>
+<p>淋巴细胞急剧减少导致细菌、病毒、真菌和寄生虫重复感染并出现感染相关症状，感染症状根据感染部位和特定微生物而有很大变化。</p>
+<h5 id="h24-h364">淋巴细胞减少症的诊断</h5>
+<ul>
+<li>全血细胞计数</li>
+</ul>
+<p>轻度淋巴细胞减少症通常因为其他原因检查全血细胞计数时偶然发现。如果患者出现复发性或重度感染，或者由通常不会引起感染的微生物导致感染，则也会检查全血细胞计数。此项检查可显示重度淋巴细胞减少症，从而可以解释患者为何出现复发性或罕见感染。</p>
+<p>当淋巴细胞数目急剧下降时，医生通常会血液检查，以确定是否存在人类免疫缺陷病毒 (HIV) 或其他感染，有时还需要采集骨髓样本在显微镜下检查（骨髓检查）。</p>
+<p>对于患有持续性淋巴细胞减少症和低丙种球蛋白血症（免疫系统不能生成足够抗体的疾病）的新生儿和婴儿，需要进行基因检测。</p>
+<p>也可以测定血液中各类淋巴细胞（T 细胞、B 细胞和自然杀伤细胞）的数目。某些类型的淋巴细胞数目减少可能有助于医生诊断一些疾病，例如晚期 HIV
+或某些遗传性免疫缺陷疾病。</p>
+<h5 id="h24-h365">淋巴细胞减少症的治疗</h5>
+<ul>
+<li>病因治疗</li>
+</ul>
+<p>淋巴细胞减少症的治疗主要取决于其病因。药物导致的淋巴细胞减少症通常在停药后几天内开始消退。如果淋巴细胞减少症由 HIV
+感染造成，那么使用至少三种不同类型的抗病毒药物联合治疗可以增加 T 细胞的数目，并延长生存期。</p>
+<p>B 细胞过少（导致抗体生成量不足）的患者可使用丙种球蛋白（富含抗体的物质）以帮助预防感染。</p>
+<p>遗传性免疫缺陷疾病的患者可能会获益于干细胞移植。</p>
+<p>如果发生感染，需专门针对病原体采用合适的抗生素、抗真菌药、抗病毒药或抗寄生虫药。</p>
+<h4 id="h24-h366">单核细胞疾病</h4>
+<p>单核细胞是一类白细胞，可抵抗某些感染，帮助其他白细胞清除坏死或受损的组织，破坏癌细胞并调节身体对异物的免疫力。</p>
+<p>单核细胞在骨髓中产生，然后进入血液，在循环白细胞中的占比约为 1% 至 10%（每微升血液 200 至 600 个单核细胞 [0.2 至 0.6 × 109
+个细胞/升]）。进入血液几小时后，单核细胞移入组织内（如脾、肝、肺和骨髓组织），并在此成熟为巨噬细胞。</p>
+<p>巨噬细胞是免疫系统的主要清道夫细胞。某些基因异常可影响单核细胞和巨噬细胞的功能，造成脂肪（脂质）碎片在细胞内堆积。由此引起的疾病是脂质贮积病（如戈谢病和尼曼-
+匹克氏病）。</p>
+<p>单核细胞计数偏低或偏高通常都不会引起症状。但是，导致单核细胞数目变化的疾病可能会有症状。</p>
+<p>当某人有感染或自身免疫疾病的体征或症状时，可通过血液检查（全血细胞计数）进行诊断。有时，该病在常规体格检查期间或者为评估其他疾病而检查全血细胞计数时被偶然发现。</p>
+<p>单核细胞疾病的治疗取决于其病因。</p>
+<h5 id="h24-h367">单核细胞数目增加</h5>
+<p>血液中单核细胞数目增加（单核细胞增多症）可见于慢性感染、自身免疫疾病、血液疾病和某些癌症。作为身体对感染、结节病和朗格汉斯细胞组织细胞增生症作出的应答，除血液外的身体其他部分（如肺、皮肤和其他器官）会出现巨噬细胞数目增加。</p>
+<h5 id="h24-h368">单核细胞数目低</h5>
+<p>血液中单核细胞数目低（单核细胞减少症）可归因于引起白细胞总数下降的任何因素（也可参见中性粒细胞减少症和淋巴细胞减少症），例如血流感染、化疗或骨髓疾病。</p>
+<h5 id="h24-h369">MonoMAC 综合征</h5>
+<p>这种影响骨髓的罕见遗传性疾病（也称为 GATA2
+缺乏症），可导致单核细胞计数非常低，并且也会降低某些类型淋巴细胞的数目。该病可增加感染某些微生物的风险，包括与结核病相关的称为鸟型分支杆菌复合体 (MAC)
+的一组细菌、人乳头瘤病毒 (HPV) 和某些真菌。患者也面临发生某些类型的白血病的风险。</p>
+<p>具体症状根据引起感染的特定微生物而有所不同，但经常累及肺或皮肤。</p>
+<p>诊断依据是血液检查显示无单核细胞以及基因检测结果。</p>
+<p>抗生素可用来治疗感染，干细胞移植可能会治愈本病。未接种过疫苗的患者应接受 HPV 疫苗接种。</p>
+<h4 id="h24-h370">中性粒细胞减少症</h4>
+<h5 id="h24-h371">（粒细胞缺乏症；粒细胞减少症）</h5>
+<p>小知识</p>
+<p>中性粒细胞减少症是指血液中的中性粒细胞（一类白细胞）数目异常降低。</p>
+<ul>
+<li>
+<p>重度中性粒细胞减少症会使危及生命的感染风险显著增大。</p>
+</li>
+<li>
+<p>中性粒细胞减少症多为化疗或放疗法治疗癌症的一种副作用。</p>
+</li>
+<li>
+<p>对于反复感染或异常感染的患者，医生会怀疑中性粒细胞减少症。</p>
+</li>
+<li>
+<p>中性粒细胞减少症的诊断依赖血液检查，如果病因不明确，还需要骨髓检查。</p>
+</li>
+<li>
+<p>治疗方法取决于该病的原因和严重程度，可包括用药刺激身体生成中性粒细胞。</p>
+</li>
+<li>
+<p>如果患者有中性粒细胞减少症、发烧或其他感染特征，则给予抗生素。</p>
+</li>
+</ul>
+<p>中性粒细胞是一类白细胞，作为身体抵御急性细菌感染和某些真菌感染的主要防线。中性粒细胞通常占血流中全部白细胞的 45% 至 75%
+左右。如果没有中性粒细胞提供的重要防御作用，人体在控制感染方面就会出现问题，一旦感染就有致死风险。</p>
+<p>当感染消退或暴露停止时，中性粒细胞减少症可能会很快消退。</p>
+<p>慢性中性粒细胞减少症可持续数月或数年。</p>
+<h5 id="h24-h372">中性粒细胞减少症的严重程度</h5>
+<p>中性粒细胞计数的下限通常约为每微升血液 1500 个细胞（1.5 × 109 个细胞/升）。如果计数低于下限，感染风险增大。中性粒细胞减少症的严重程度分为：</p>
+<ul>
+<li>
+<p>轻度：1000 至 1500/微升（1 至 1.5 × 109/升）</p>
+</li>
+<li>
+<p>中度：500 至 1000/微升（0.5 至 1 × 109/升）</p>
+</li>
+<li>
+<p>重度：低于 500/微升（低于 0.5 × 109/升）</p>
+</li>
+</ul>
+<p>当中性粒细胞计数低于 500/μL（重度中性粒细胞减少症），感染风险大幅增加。患者甚至会因口腔和肠道内的正常无害的活细菌而发生感染。</p>
+<h5 id="h24-h373">中性粒细胞减少症的病因</h5>
+<p>中性粒细胞减少症有许多病因，但可分为两大类：</p>
+<ul>
+<li>
+<p>消耗或破坏中性粒细胞的速度超过了骨髓生成新的中性粒细胞的速度</p>
+</li>
+<li>
+<p>骨髓生成的中性粒细胞减少</p>
+</li>
+</ul>
+<h6 id="h24-h374">大量中性粒细胞被消耗或破坏</h6>
+<p>许多疾病会引起中性粒细胞被耗尽或破坏。这些疾病包括某些细菌感染、有些过敏性疾病以及某些药物治疗（如用来治疗甲状腺功能亢进的药物）。自身免疫疾病患者体内可以合成破坏中性粒细胞的抗体，并导致中性粒细胞减少症。脾脏肿大的患者可能会因为肿大的脾脏扣留和破坏中性粒细胞而致中性粒细胞计数低。</p>
+<h6 id="h24-h375">中性粒细胞生成减少</h6>
+<p>中性粒细胞在骨髓中生成减少可归因于癌症、流感等病毒感染、结核病等细菌感染、骨髓纤维化或者维生素 B12
+或叶酸缺乏。放疗影响骨髓时也可以导致中性粒细胞减少症。</p>
+<p>许多药物——包括（但不限于）吩噻嗪、磺胺类药、多种抗癌药（化疗），以及某些毒素（苯和杀虫剂）——也可损害骨髓生成中性粒细胞的能力。</p>
+<p>一种称为再生障碍性贫血的疾病（骨髓停止生成所有血细胞）也会影响中性粒细胞在骨髓的生成。</p>
+<p>某些罕见的<strong>遗传性疾病</strong>
+也导致中性粒细胞数目减少。在周期性中性粒细胞减少症中，中性粒细胞数目以几周为一个周期经常升降。在慢性良性中性粒细胞减少症中，中性粒细胞计数低，但很少发生感染，这可能是因为患者体内产生的中性粒细胞足以对感染作出应答。重度先天性中性粒细胞减少症是一组可使中性粒细胞成熟受阻的疾病，患者从婴儿期开始就会发生严重感染。</p>
+<h5 id="h24-h376">中性粒细胞减少症的症状</h5>
+<p>中性粒细胞减少症可能</p>
+<ul>
+<li>
+<p>由于发生某些感染或暴露而在数小时或数天之内突然出现</p>
+</li>
+<li>
+<p>逐渐发病</p>
+</li>
+</ul>
+<p>中性粒细胞减少症本身没有特殊症状，因此多在感染发生后得以诊断。患者可能出现发烧以及口周和肛周痛性溃疡。可能会发生细菌性肺炎和其他重度感染。</p>
+<p>在慢性中性粒细胞减少症中，如果中性粒细胞数目不是非常低，则表现出的症状可能较少。</p>
+<p>当中性粒细胞减少症是由药物引起时，患者可能会出现发热、皮疹和淋巴结肿大。</p>
+<p>在周期性中性粒细胞减少症中，患者的症状会根据白细胞计数随时间的升降变化而出现和消退。</p>
+<p>您知道吗……</p>
+<ul>
+<li>中性粒细胞减少症没有特殊症状，因此除非患者反复感染或出现罕见感染，否则医生一般不会怀疑本病。</li>
+</ul>
+<h5 id="h24-h377">中性粒细胞减少症的诊断</h5>
+<ul>
+<li>
+<p>全血细胞计数</p>
+</li>
+<li>
+<p>骨髓检查</p>
+</li>
+</ul>
+<p>如果患者反复感染或者出现罕见感染，或者患者正在使用已知可导致中性粒细胞减少症的药物，则医生会进行一次血液检查（全血细胞计数）来作出诊断。中性粒细胞计数低提示中性粒细胞减少症。</p>
+<p>在很多病例中，例如患者正在接受化疗或放疗，中性粒细胞减少症是可预见的，病因已明确。病因未知时必须明确病因。不论病因明确与否，医生通常都会查找中性白细胞减少症可能引起的隐性感染。</p>
+<h6 id="h24-h378">明确病因</h6>
+<p>医生询问药物或毒物暴露史，并查找可引起中性粒细胞减少症的感染或其他疾病。医生通常会通过针刺采集骨髓样本。在显微镜下检查骨髓样本，以确定其是否正常，中性粒细胞的干细胞（前体细胞）数目是否正常，以及中性粒细胞的发育是否正常。通过检查干细胞数目是否减少以及这些细胞成熟过程是否正常，医生可以判定问题出在细胞的成熟障碍还是血液中细胞过度消耗或破坏。有时，骨髓检查提示是否有其他疾病（如白血病或其他癌症，或者结核病等感染）影响骨髓。</p>
+<p>如果怀疑某种遗传性疾病，医生可进行基因检测。</p>
+<h6 id="h24-h379">感染评估</h6>
+<p>因为中性白细胞减少症患者可能并无感染相关的全部典型症状和检查结果，医生会询问患者与其症状相关的详细问题，并对他们进行从头到脚的检查。对任何相关结果进行某些检查，例如，如果患者腹部不适，可进行腹部计算机断层扫描
+(CT)。</p>
+<p>如果患者发烧，即使没有其他症状，医生通常也会进行尿分析和尿培养、血培养以及胸部 X
+光检查。当医生采用培养检查时，他们会采集一份检材（在这种情况下，为尿液或血液）的样本，并将其送至实验室以培养可能存在的细菌或其他病原体。</p>
+<h5 id="h24-h380">中性粒细胞减少症的治疗</h5>
+<ul>
+<li>
+<p>抗生素</p>
+</li>
+<li>
+<p>用药刺激中性粒细胞生成</p>
+</li>
+</ul>
+<p>最重要的是要治疗任何已发现的感染。在重度中性粒细胞减少症患者中，感染可能会很快变得严重或致命。即使医生不能诊断出特定的感染，也会假定有发烧症状的中性粒细胞减少症患者已出现感染。这类患者会被给予抗生素，以有效抵抗常见的传染性病原体。</p>
+<p>中性粒细胞减少症的治疗取决于病因和严重程度。可能导致中性粒细胞减少症的药物尽可能停用，可疑的毒素要避免接触。</p>
+<p>有时不需要治疗骨髓即可自行恢复。病毒感染（诸如流感）导致的中性粒细胞减少症可能是一过性的，一旦感染清除后即可恢复。轻度中性粒细胞减少症患者一般没有症状，可能不需要治疗。</p>
+<p>重度中性粒细胞减少症患者由于其身体缺乏抵御病原体侵袭的能力，容易因感染而迅速死亡。这样的患者一旦出现感染，通常需要住院并立即应用强力抗生素，即使感染的病因和确切部位还不明确。发烧对于中性粒细胞减少症患者来说通常提示感染，同时它是提示需要立刻实施医疗处理的重要征象。</p>
+<p>粒细胞集落刺激因子 (G-CSF)
+是一种生长因子，它能够刺激骨髓产生中性粒细胞，增加嗜血中性粒细胞，并预防严重中性粒细胞减少症患者出现发热、口腔溃疡和细菌感染。它以注射方式给药（皮下或静脉）。</p>
+<p>如果存在再生障碍性贫血等疾病，可以静脉给予抗胸腺细胞球蛋白或其他抑制免疫系统活性的治疗药物。</p>
+<p>如果中性粒细胞减少症是由其他疾病（例如结核病、白血病或其他癌症）造成，那么治疗基础疾病可能会消除中性粒细胞减少症。骨髓（或干细胞）移植可能建议用于治疗某些严重疾病（如再生障碍性贫血或白血病）引起的中性粒细胞减少症。</p>
+<h4 id="h24-h381">中性粒细胞性白细胞增多症</h4>
+<p>中性粒细胞性白细胞增多症是指血液内中性粒细胞（一类白细胞）的数目异常升高。</p>
+<p>中性粒细胞是一类可帮助身体抵抗感染、愈合损伤的白细胞。在对许多不良状况或疾病作出应答时，中性粒细胞可能会增多，这包括</p>
+<ul>
+<li>
+<p>感染</p>
+</li>
+<li>
+<p>损伤</p>
+</li>
+<li>
+<p>炎性疾病</p>
+</li>
+<li>
+<p>某些药物</p>
+</li>
+<li>
+<p>某些白血病</p>
+</li>
+</ul>
+<p>中性粒细胞数目增加的<strong>最常见原因</strong> 是</p>
+<ul>
+<li>身体对感染作出的正常应答</li>
+</ul>
+<p>很多情况下，中性粒细胞数目增加是身体在尝试愈合或防御微生物或异物侵袭时的必要反应。细菌、病毒、真菌和寄生虫感染都可以使血液内的中性粒细胞数目增加。</p>
+<p>患者在受到损伤（如髋骨骨折或烧伤）时，中性粒细胞数目也可能会升高。炎症性疾病，包括类风湿关节炎等自身免疫疾病，可导致中性粒细胞数目和活性增加。皮质类固醇等药物也可导致血液内的中性粒细胞数目增加。骨髓性白血病可导致血液中未成熟或成熟的中性粒细胞数目增加。</p>
+<p>中性粒细胞计数高可能不引起症状。但引起中性粒细胞数目增加的疾病通常会表现出症状。</p>
+<h5 id="h24-h382">高粘滞综合征</h5>
+<p>在非常罕见的情况下，白血病患者体内极大量的未成熟中性粒细胞（每微升血液超过 10 万个细胞 [100 × 109
+个细胞/升]）会使血液变得过于黏稠，导致呼吸问题、中风和死亡。这是紧急医疗状况，需要住院治疗，进行静脉补液并给予可降低白细胞计数的药物（羟基脲和化疗药物）。有时，可使用一种血液过滤治疗（白细胞分离术）去除血液中的白细胞。</p>
+<h5 id="h24-h383">中性粒细胞性白细胞增多症的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>医生通常会进行一项称为全血细胞计数的血液检查。针对许多不同症状均可进行这项检查，包括感染征象（如发烧、咳嗽或腹痛）或慢性疾病征象（如体重下降或疲劳）。</p>
+<p>如果医生发现中性粒细胞数目增加且无明确原因（如明显的感染），就会采集血样并在显微镜下检查，以确定是否有未成熟的中性粒细胞（髓母细胞）离开骨髓进入血液。血液中未成熟的中性粒细胞可能提示存在骨髓疾病，如白血病。</p>
+<p>在血样中发现未成熟的中性粒细胞后，医生通常会从骨髓取样检查（骨髓活检）。</p>
+<h5 id="h24-h384">中性粒细胞白细胞增多症的治疗</h5>
+<ul>
+<li>基础疾病的治疗</li>
+</ul>
+<p>血液中成熟中性粒细胞数目增加本身通常不会成为问题。因此，医生会集中精力治疗造成中性粒细胞数目升高的不良状况或疾病。</p></div>
+<div class="pager"><a href="section_23.html"><span class="dir">上一节</span>营养</a><a href="section_25.html" style="text-align:right"><span class="dir">下一节</span>过敏和免疫障碍</a></div>
+</div>
+<button class="totop" id="totop" onclick="scrollTo(0,0)" title="回到顶部">↑</button>
+<script>
+(function(){
+  // 跨页锚点：直接定位，不要从顶部缓慢滑下来
+  if(location.hash){
+    var hit=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(hit){
+      var sb=document.documentElement.style.scrollBehavior;
+      document.documentElement.style.scrollBehavior='auto';
+      hit.scrollIntoView();
+      setTimeout(function(){document.documentElement.style.scrollBehavior=sb||'';},0);
+    }
+  }
+  var bar=document.getElementById('bar'),totop=document.getElementById('totop');
+  function onScroll(){
+    var h=document.documentElement;
+    var top=h.scrollTop||document.body.scrollTop;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(top/max*100):0)+'%';
+    totop.classList.toggle('show',top>600);
+    spy();
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // 字号
+  function setFs(d){
+    var cur=parseFloat(getComputedStyle(document.body).fontSize);
+    var n=Math.min(22,Math.max(14,cur+d*0.5));
+    document.body.style.fontSize=n+'px';
+    localStorage.setItem('docfs',n);
+  }
+  window.setFs=setFs;
+  var saved=localStorage.getItem('docfs');
+  if(saved) document.body.style.fontSize=saved+'px';
+
+  // 页码
+  var pgOn=localStorage.getItem('showpg')==='1';
+  function applyPg(){
+    document.body.classList.toggle('hide-pg',!pgOn);
+    document.getElementById('pgBtn').classList.toggle('on',pgOn);
+  }
+  window.togglePg=function(){pgOn=!pgOn;localStorage.setItem('showpg',pgOn?'1':'0');applyPg();};
+  applyPg();
+
+  // 目录筛选
+  var f=document.getElementById('olFilter');
+  f.addEventListener('input',function(){
+    var v=f.value.trim();
+    document.querySelectorAll('#outline details').forEach(function(d){
+      d.classList.toggle('hidden', v && d.textContent.indexOf(v)<0);
+      if(v) d.open=true;
+    });
+    document.querySelectorAll('#outline .leaf').forEach(function(a){
+      a.classList.toggle('hidden', v && a.textContent.indexOf(v)<0);
+    });
+  });
+
+  // 滚动高亮
+  var links={},ids=[];
+  document.querySelectorAll('#outline a[href^="#"]').forEach(function(a){
+    var id=a.getAttribute('href').slice(1); links[id]=a; ids.push(id);
+  });
+  var current=null;
+  function spy(){
+    var best=null;
+    for(var i=0;i<ids.length;i++){
+      var el=document.getElementById(ids[i]);
+      if(!el) continue;
+      if(el.getBoundingClientRect().top<120) best=ids[i]; else break;
+    }
+    if(best===current) return; current=best;
+    document.querySelectorAll('#outline a.active').forEach(function(a){a.classList.remove('active');});
+    if(best&&links[best]){
+      links[best].classList.add('active');
+      var d=links[best].closest('details'); if(d&&!d.open) d.open=true;
+    }
+  }
+
+  // 移动端点目录后关闭
+  document.querySelectorAll('#outline a').forEach(function(a){
+    a.addEventListener('click',function(){document.body.classList.remove('nav-open');});
+  });
+})();
+</script>
+</body></html>

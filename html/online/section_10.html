@@ -1,0 +1,4920 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>默沙东诊疗手册 · 专业版 · 泌尿外科学</title><style>
+:root{
+  --bg:#f5f6f8; --paper:#ffffff; --ink:#1b1f24; --ink2:#454c54; --muted:#8b929b;
+  --line:#e9ebef; --accent:#0b6b62; --accent-soft:#e9f4f1; --warn:#b42318; --warn-soft:#fff5f4;
+  --shadow:0 1px 2px rgba(16,24,40,.04), 0 10px 30px rgba(16,24,40,.05);
+  --fs:17px; --lh:1.9; --sw:304px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:var(--fs);line-height:var(--lh);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* 顶栏 */
+.topbar{position:fixed;inset:0 0 auto 0;height:56px;z-index:60;display:flex;align-items:center;gap:12px;
+  padding:0 18px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tb-back{font-size:13.5px;color:var(--ink2);white-space:nowrap;padding:6px 10px;border-radius:8px}
+.tb-back:hover{background:#f0f2f5;text-decoration:none}
+.tb-title{font-size:14.5px;font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+.tb-tools{display:flex;align-items:center;gap:4px}
+.tb-btn{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;height:30px;min-width:30px;
+  padding:0 8px;font-size:13px;cursor:pointer;line-height:1}
+.tb-btn:hover{background:#f4f6f8;border-color:#dfe3e8}
+.tb-btn.on{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:transparent}
+.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .1s linear}
+
+/* 侧栏 */
+.sidebar{position:fixed;top:56px;left:0;bottom:0;width:var(--sw);padding:16px 12px 48px;overflow-y:auto;
+  border-right:1px solid var(--line);background:var(--bg);z-index:40}
+.sidebar::-webkit-scrollbar{width:8px}
+.sidebar::-webkit-scrollbar-thumb{background:#d8dce1;border-radius:8px}
+.ol-head{font-size:12px;letter-spacing:.12em;color:var(--muted);margin:4px 0 8px 10px}
+.ol-filter{width:100%;padding:8px 11px;border:1px solid var(--line);border-radius:9px;margin-bottom:12px;
+  font-size:13px;background:#fff;color:var(--ink);outline:none}
+.ol-filter:focus{border-color:#bfe0d8;box-shadow:0 0 0 3px var(--accent-soft)}
+.outline{font-size:13.5px;line-height:1.55}
+.outline details{margin:0}
+.outline summary{list-style:none;cursor:pointer;padding:7px 10px;border-radius:8px;font-weight:600;color:#2b3238;
+  display:flex;gap:7px;align-items:flex-start}
+.outline summary::-webkit-details-marker{display:none}
+.outline summary:before{content:"▸";font-size:10px;color:#aab1b9;line-height:1.9;flex:none;display:inline-block;transition:transform .15s}
+.outline details[open]>summary:before{transform:rotate(90deg)}
+.outline summary:hover{background:#eceff2}
+.outline .leaf{display:block;padding:7px 10px;border-radius:8px;color:var(--ink2);font-weight:600}
+.outline .leaf:hover{background:#eceff2;text-decoration:none}
+.outline .sub{padding:2px 0 8px 0}
+.outline .sub a{display:block;padding:5px 10px 5px 22px;border-radius:8px;color:#3d444c;font-size:13px;
+  line-height:1.5;font-weight:600}
+.outline .sub a.lv4{padding-left:34px;font-size:12.5px;color:#6f777f;font-weight:400}
+.outline .sub a.lv4:hover{color:#2b3238}
+.outline .sub a.lv5,.outline .sub a.lv6{display:none}
+.outline .sub a:hover{background:#eceff2;text-decoration:none}
+.outline a.active{background:var(--accent-soft)!important;color:var(--accent)!important;font-weight:600}
+.outline .hidden{display:none}
+
+/* 正文 */
+.main{margin-left:var(--sw);padding:78px 32px 120px}
+.doc{width:100%;max-width:860px;margin:0 auto;word-wrap:break-word;overflow-wrap:break-word;background:var(--paper);border-radius:16px;padding:56px 64px 88px;box-shadow:var(--shadow)}
+.doc>:first-child{margin-top:0}
+.doc h1{font-size:31px;line-height:1.32;font-weight:700;letter-spacing:-.01em;margin:0 0 10px}
+.doc h2{font-size:23px;line-height:1.45;font-weight:700;margin:2.4em 0 .7em;padding-bottom:.45em;border-bottom:1px solid var(--line)}
+.doc h3{font-size:19.5px;line-height:1.5;font-weight:700;margin:2.1em 0 .5em;scroll-margin-top:72px}
+.doc h4{font-size:17.5px;line-height:1.55;font-weight:600;margin:1.8em 0 .4em;color:#20272e;scroll-margin-top:72px}
+.doc h5{font-size:16px;line-height:1.6;font-weight:600;margin:1.6em 0 .3em;color:#586470}
+.doc p.cap{font-size:15px;line-height:1.85;color:#59636d;margin:1.2em 0 .2em;font-weight:600}
+.doc p.cap+ p{margin-top:.2em}
+.doc h6{font-size:14px;line-height:1.6;font-weight:600;margin:1.4em 0 .2em;color:#7d8791}
+.doc h2:first-of-type{margin-top:1.4em}
+.doc [id]{scroll-margin-top:74px}
+.doc p:has(> a[id]:only-child){margin:0}
+.doc p{margin:0 0 1.05em}
+.doc ul,.doc ol{margin:0 0 1.15em;padding-left:1.45em}
+.doc li{margin:.28em 0}
+.doc li>p{margin:0 0 .3em}
+.doc strong{font-weight:600;color:#101418}
+.doc em{font-style:normal;color:#2a3138;background:#fbf7ea;padding:0 .1em;border-radius:2px}
+.doc blockquote{margin:1.4em 0;padding:14px 18px;background:#f7faf9;border-left:3px solid #9dd0c5;
+  border-radius:0 10px 10px 0;color:var(--ink2);font-size:15.5px;line-height:1.8}
+.doc blockquote p:last-child{margin-bottom:0}
+.doc h1+blockquote{margin:14px 0 30px;padding:14px 18px;background:#fafbfc;border:1px solid var(--line);
+  border-left:3px solid #e2e6ea;border-radius:10px;font-size:13px;line-height:2.05;color:var(--muted)}
+.doc code{background:#f1f3f5;padding:.12em .38em;border-radius:4px;font-size:.9em;font-family:ui-monospace,Consolas,monospace}
+.doc hr{border:none;border-top:1px solid var(--line);margin:2.2em 0}
+.doc img{max-width:100%;height:auto;border-radius:10px}
+.table-wrap{overflow-x:auto;margin:1.4em 0;border:1px solid var(--line);border-radius:10px;-webkit-overflow-scrolling:touch}
+.doc table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.7}
+.doc th,.doc td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.doc th{background:#f7f9fa;font-weight:600;white-space:nowrap}
+.doc tr:last-child td{border-bottom:none}
+
+/* 页码标记 */
+.pgmark{display:flex;align-items:center;gap:14px;margin:26px 0 18px;color:#c2c8cf;
+  font-size:11px;letter-spacing:.14em;user-select:none;font-variant-numeric:tabular-nums}
+.pgmark:before,.pgmark:after{content:"";flex:1;height:1px;background:var(--line)}
+body.hide-pg .pgmark{display:none}
+
+/* 前置页折叠 */
+.front{background:#fafbfc;border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin:18px 0 26px}
+.front summary{cursor:pointer;font-size:13.5px;color:var(--muted);list-style:none}
+.front summary::-webkit-details-marker{display:none}
+.front summary:before{content:"▸ "}
+.front[open] summary:before{content:"▾ "}
+.front .inner{margin-top:14px;font-size:14px;color:var(--muted);line-height:1.8}
+.front .inner h1,.front .inner h2,.front .inner h3{font-size:15px;margin:.8em 0 .3em;border:none;padding:0}
+.front .inner .pgmark{margin:12px 0 10px}
+
+/* 翻页 */
+.pager{max-width:860px;margin:22px auto 0;display:flex;gap:12px;justify-content:space-between}
+.pager a{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 18px;
+  font-size:14px;box-shadow:var(--shadow)}
+.pager a:hover{border-color:#bfe0d8;text-decoration:none}
+.pager .dir{display:block;font-size:12px;color:var(--muted);margin-bottom:2px}
+
+.totop{position:fixed;right:26px;bottom:26px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--ink2);font-size:17px;cursor:pointer;box-shadow:var(--shadow);z-index:50;display:none}
+.totop.show{display:block}
+
+/* 导航首页 */
+.nav{max-width:1080px;margin:0 auto;padding:52px 24px 96px}
+.hero{padding:8px 4px 26px}
+.hero .kicker{font-size:12.5px;letter-spacing:.16em;color:var(--accent);margin-bottom:10px}
+.hero h1{margin:0 0 10px;font-size:34px;line-height:1.3;letter-spacing:-.015em}
+.hero p{margin:0;color:var(--ink2);font-size:15.5px;max-width:640px}
+.searchbox{margin-top:22px;display:flex;gap:10px;max-width:720px}
+.searchbox input{flex:1;padding:15px 18px;border:1px solid var(--line);border-radius:12px;font-size:16px;
+  background:#fff;box-shadow:var(--shadow);outline:none;color:var(--ink)}
+.searchbox input:focus{border-color:#bfe0d8;box-shadow:0 0 0 4px var(--accent-soft)}
+.searchbox button{padding:15px 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer}
+.results{margin-top:14px;max-width:720px}
+.result{display:block;background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 15px;margin:7px 0;font-size:14.5px}
+.result:hover{border-color:#bfe0d8;text-decoration:none}
+.result .meta{color:var(--muted);font-size:12.5px;margin-left:8px}
+
+.danger{background:var(--warn-soft);border:1px solid #f6d5d2;border-radius:14px;padding:18px 22px;margin:8px 0 4px}
+.danger h3{color:var(--warn);margin:0 0 8px;font-size:15.5px}
+.danger ul{margin:0;padding-left:20px;font-size:14.5px;color:#5d3430;line-height:1.85}
+
+.sec{margin-top:44px}
+.sec h2{font-size:19px;margin:0 0 4px;font-weight:700}
+.sec .hint{font-size:13.5px;color:var(--muted);margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;color:var(--ink2);border:1px solid var(--line);border-radius:20px;padding:7px 15px;
+  font-size:13.5px;cursor:pointer}
+.chip:hover{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+.tile h3{margin:0 0 4px;font-size:15.5px;display:flex;align-items:center;gap:8px;font-weight:600}
+.tile h3 .ico{font-size:15px;opacity:.9}
+.tile p{margin:0;font-size:13px;color:var(--muted);line-height:1.65}
+.tile-link{display:block;position:relative;transition:border-color .15s,transform .15s}
+.tile-link:after{content:"→";position:absolute;right:16px;top:14px;color:#c8d0d4;font-size:15px}
+.tile-link:hover:after{color:var(--accent)}
+.tile-link:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px)}
+.tile-link h3{margin-bottom:6px}
+.crow{display:flex;gap:14px;padding:9px 2px;border-bottom:1px solid var(--line);font-size:14px;align-items:baseline}
+.crow:last-child{border-bottom:none}
+.cname{width:112px;flex:none;color:var(--ink);font-weight:600;font-size:13.5px}
+.clinks{display:flex;flex-wrap:wrap;gap:5px 7px}
+.clinks a{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;line-height:1.7;
+  background:#eff2f4;color:#5c656d;transition:background .12s,color .12s}
+.clinks a.l{background:#f6f1ea;color:#7b6a54}
+.clinks a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.catlist{background:#fff;border:1px solid var(--line);border-radius:13px;padding:6px 20px;box-shadow:var(--shadow)}
+.tile .links{display:flex;flex-wrap:wrap;gap:6px 12px}
+.tile .links a{font-size:13px;color:var(--ink2)}
+.tile .links a:hover{color:var(--accent)}
+
+/* 首页核心关注九宫格 */
+.coregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.core{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 16px 14px;
+  position:relative;transition:border-color .15s,transform .15s,box-shadow .15s}
+.core:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px);
+  box-shadow:0 6px 18px rgba(16,24,40,.06)}
+.core .n{display:block;font-size:11px;letter-spacing:.12em;color:#b0b7bf;margin-bottom:7px;
+  font-variant-numeric:tabular-nums}
+.core b{display:block;font-size:15.5px;font-weight:600;color:var(--ink)}
+.core em{display:block;font-style:normal;font-size:13px;color:var(--muted);line-height:1.6;margin-top:4px}
+.core:after{content:"→";position:absolute;right:14px;top:14px;color:#d2d8dd;font-size:13px}
+.core:hover:after{color:var(--accent)}
+.tailnote{margin:14px 0 0;font-size:13px;color:var(--muted);line-height:1.7}
+.tailnote a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+@media (max-width:760px){
+  .coregrid{grid-template-columns:repeat(2,1fr)}
+  .core{padding:13px 14px}
+}
+@media (max-width:470px){
+  .coregrid{grid-template-columns:1fr}
+}
+.bookrow{display:flex;align-items:flex-start;gap:16px;background:#fff;border:1px solid var(--line);
+  border-radius:13px;padding:18px 20px;margin-bottom:10px;box-shadow:var(--shadow)}
+.bookrow .num{font-size:12px;color:var(--muted);letter-spacing:.1em;padding-top:3px;width:26px;flex:none}
+.bookrow h3{margin:0 0 4px;font-size:16px}
+.bookrow p{margin:0 0 8px;font-size:13.5px;color:var(--muted);line-height:1.65}
+.bookrow .tag{color:#9aa2ab!important;font-size:12.5px!important;margin-top:6px!important}
+.bookrow .open{font-size:13.5px;white-space:nowrap;padding-top:2px}
+.steps{counter-reset:s}
+.steps li{margin:.5em 0;font-size:14.5px;color:var(--ink2)}
+.foot{margin-top:52px;font-size:12.5px;color:var(--muted);line-height:1.9;border-top:1px solid var(--line);padding-top:20px}
+.notice{font-size:13px;color:var(--muted);margin-top:8px}
+
+.menu-btn{display:none}
+@media (max-width:1000px){
+  :root{--sw:0px}
+  .sidebar{transform:translateX(-100%);transition:transform .22s ease;width:290px;background:#fff}
+  body.nav-open .sidebar{transform:none;box-shadow:0 10px 40px rgba(0,0,0,.14)}
+  .main{margin-left:0;padding:74px 14px 100px}
+  .doc{padding:30px 22px 56px;border-radius:12px}
+  .doc h1{font-size:25px}.doc h2{font-size:20px}.doc h3{font-size:18px}.doc h4{font-size:16.5px}
+  .tb-title{display:none}
+  .menu-btn{display:inline-block}
+  .nav{padding:34px 16px 80px}
+  .hero h1{font-size:26px}
+  .searchbox{flex-direction:column}
+  .bookrow{flex-direction:column;gap:10px}
+}
+@media print{
+  .topbar,.sidebar,.pager,.totop,.front{display:none}
+  .main{margin:0;padding:0}
+  .doc{box-shadow:none;padding:0;max-width:none}
+  .pgmark{color:#999}
+}
+</style></head><body class="hide-pg">
+<div class="topbar">
+  <button class="tb-btn menu-btn" onclick="document.body.classList.toggle('nav-open')" title="目录">☰</button>
+  <a class="tb-back" href="../index.html">← 首页</a>
+  <div class="tb-title">默沙东诊疗手册 · 专业版 · 泌尿外科学</div>
+  <div class="tb-tools">
+    <button class="tb-btn" onclick="setFs(-1)" title="缩小字号">A－</button>
+    <button class="tb-btn" onclick="setFs(1)" title="放大字号">A＋</button>
+    <button class="tb-btn" id="pgBtn" onclick="togglePg()" title="显示/隐藏原书页码">页码</button>
+  </div>
+  <div class="progress"><i id="bar"></i></div>
+</div>
+<aside class="sidebar" id="sidebar">
+  <div class="ol-head">本页目录</div>
+  <input id="olFilter" class="ol-filter" placeholder="筛选标题…">
+  <nav class="outline" id="outline"><details open><summary>泌尿外科学</summary><div class="sub"><a class="lv3" href="#s10-h2">泌尿系统疾病患者诊疗方法</a><a class="lv4" href="#s10-h3">泌尿系统疾病患者的评估</a><a class="lv4" href="#s10-h12">膀胱置管</a><a class="lv4" href="#s10-h17">膀胱镜</a><a class="lv4" href="#s10-h18">泌尿系统影像学检查</a><a class="lv4" href="#s10-h30">尿道扩张术</a><a class="lv3" href="#s10-h37">泌尿生殖系统疾病的症状</a><a class="lv4" href="#s10-h38">排尿困难</a><a class="lv4" href="#s10-h51">血性精液</a><a class="lv4" href="#s10-h62">无痛性阴囊肿块</a><a class="lv4" href="#s10-h73">阴囊疼痛</a><a class="lv4" href="#s10-h85">尿频</a><a class="lv3" href="#s10-h98">良性前列腺疾病</a><a class="lv4" href="#s10-h99">良性前列腺增生</a><a class="lv4" href="#s10-h121">前列腺脓肿</a><a class="lv4" href="#s10-h126">前列腺炎</a><a class="lv3" href="#s10-h139">如何进行泌尿生殖器手术</a><a class="lv4" href="#s10-h140">如何在不采用背侧切开的情况下进行嵌顿包茎复位</a><a class="lv4" href="#s10-h152">女性如何导尿</a><a class="lv4" href="#s10-h165">男性如何经尿道插管</a><a class="lv4" href="#s10-h177">如何从阴茎上取下拉链</a><a class="lv3" href="#s10-h189">男性性功能和功能障碍</a><a class="lv4" href="#s10-h190">男性性功能与功能障碍综述</a><a class="lv4" href="#s10-h196">勃起功能障碍</a><a class="lv3" href="#s10-h211">梗阻性尿路病</a><a class="lv4" href="#s10-h212">梗阻性尿路病</a><a class="lv3" href="#s10-h228">阴茎和阴囊疾病</a><a class="lv4" href="#s10-h235">阴茎皮肤病变</a><a class="lv4" href="#s10-h243">附睾炎</a><a class="lv4" href="#s10-h254">睾丸炎</a><a class="lv4" href="#s10-h259">阴茎纤维性海绵体炎</a><a class="lv4" href="#s10-h264">包茎和嵌顿性包茎</a><a class="lv4" href="#s10-h268">睾丸扭转</a><a class="lv4" href="#s10-h278">尿道狭窄</a><a class="lv3" href="#s10-h283">尿路结石</a><a class="lv4" href="#s10-h284">泌尿系结石</a><a class="lv3" href="#s10-h307">排尿异常</a><a class="lv4" href="#s10-h308">排尿概要</a><a class="lv4" href="#s10-h310">间质性膀胱炎</a><a class="lv4" href="#s10-h323">成人尿失禁</a><a class="lv4" href="#s10-h349">神经源性膀胱</a><a class="lv4" href="#s10-h358">尿潴留</a></div></details></nav>
+</aside>
+<div class="main">
+
+<div class="doc" id="doc"><h2 id="s10-h1">泌尿外科学</h2>
+<h3 id="s10-h2">泌尿系统疾病患者诊疗方法</h3>
+<h4 id="s10-h3">泌尿系统疾病患者的评估</h4>
+<p>泌尿系统疾病患者可能出现肾脏以及泌尿生殖道其他部位的症状。（参见 肾脏疾病患者的评估。）</p>
+<h5 id="s10-h4">泌尿系统疾病患者的病史</h5>
+<p>起源于肾脏或输尿管的疼痛常模糊定位于腰部或低背部，可放射至同侧髂窝、大腿上部、睾丸或阴唇。典型结石导致的疼痛可表现为绞痛，卧床不起。如果是感染引起的疼痛则更为持续。膀胱远端急性尿潴留导致剧烈耻骨上疼痛；慢性尿潴留疼痛可能较轻，也可以没有症状。排尿困难是膀胱或尿道刺激的症状。前列腺疼痛表现为会阴、直肠或耻骨上部位的隐约不适或胀满感。</p>
+<p>男性膀胱梗阻的症状包括排尿不畅、排尿费力、尿流力减弱或尿流变细、尿末淋漓不尽。尿失禁有多种形式。3岁或4岁后发生尿床，在女孩可以是尿道狭窄所致，在男孩可以是后尿道瓣膜、心理障碍所致，若是新发有感染可能。</p>
+<p>气尿（尿中有空气）提示膀胱阴道瘘、膀胱肠道瘘、输尿管肠道瘘。后两者可能由于憩室、克隆病、脓肿、结肠癌引起。气尿也可由气肿性的肾盂肾炎引起。</p>
+<h5 id="s10-h5">泌尿系统疾病患者的体格检查</h5>
+<p>体格检查集中于肋脊角、腹部、直肠、腹股沟、生殖器。女性有泌尿系统症状，应进行盆腔检查。</p>
+<h6 id="s10-h6">肋脊角</h6>
+<p>腰背部、侧腹部、第12肋与腰椎的夹角（肋脊角）钝性叩击痛提示肾盂肾炎、结石或尿路梗阻可能。</p>
+<h6 id="s10-h7">腹部</h6>
+<p>上腹部视觉饱胀是肾脏或腹部肿块的一种极其罕见且非特异性的表现。下腹部叩诊浊音提示膀胱扩张；正常情况下，即使充盈的膀胱在耻骨联合上也不能叩及。膀胱触诊可用于诊断膀胱扩张及尿潴留。</p>
+<h6 id="s10-h8">直肠</h6>
+<p>直肠指检能发现前列腺炎 ，表现为前列腺肿痛。局部结节或不连续的硬质区域必须与前列腺癌鉴别。良性前列腺增生时，前列腺表现为对称性增大，质地坚韧、无触痛。</p>
+<h6 id="s10-h9">腹股沟及生殖器</h6>
+<p>在病人站立情况下行腹股沟及生殖器检查。腹股沟疝或腺病可以解释阴囊或腹股沟疼痛。睾丸严重的不对称、肿胀、红斑、变色提示感染、扭转、肿瘤或其他肿块。水平位的睾丸（钟锤畸形）表明睾丸扭转风险增加。一侧睾丸升高（正常情况下左侧较低）可能是睾丸扭转的征兆。阴茎检查时，应在包皮回缩和未回缩状态下分别进行。阴茎视诊可以发现：</p>
+<ul>
+<li>
+<p>年轻男孩尿道下裂或尿道上裂</p>
+</li>
+<li>
+<p>成人Peyronie病</p>
+</li>
+<li>
+<p>两组均可出现阴茎异常勃起、溃疡和分泌物。</p>
+</li>
+</ul>
+<p>触诊可能发现腹股沟疝。睾丸扭转时提睾反射消失。
+睾丸肿块的位置及触痛的程度和部位有助鉴别睾丸肿块性质（例如：精液囊肿、附睾炎、鞘膜积液、肿瘤）。如果存在肿胀，可以对该区域进行透照，以帮助确定肿胀是囊性还是实性。阴茎体可触及的纤维斑块是Peyronie病的体征。</p>
+<h5 id="s10-h10">泌尿系统疾病患者的实验室检查</h5>
+<p>尿液分析（含镜检）对泌尿系统疾病的评估至关重要。对于疑似感染的患者，需进行尿培养及性传播感染检测。血尿患者需完善泌尿系统评估，包括恶性肿瘤及肾结石筛查。存在下尿路症状（LUTS），如尿频或排尿困难，伴肾功能恶化者需通过膀胱排空后扫描及影像学检查（如超声、CT、MRI）评估尿路梗阻。部分患者需行尿动力学检查、静脉肾盂造影或膀胱尿道造影以进一步评估引起尿潴留的收集系统及膀胱异常。精液检查（参见精子异常）。</p>
+<p>尿细胞学检查敏感度低，分子标志物特异性不足，不能替代膀胱镜对于血尿患者的膀胱癌诊断评估。可作为膀胱镜的辅助手段，对高级别肿瘤灵敏度较高（84%），总体灵敏度范围28-100%（1）。不推荐常规膀胱癌筛查，但可能对高危人群有益（2）。膀胱肿瘤抗原检测对低级别膀胱肿瘤随访的灵敏度优于细胞学（3,
+4）。</p>
+<p>前列腺特异性抗原（PSA）是一种由前列腺上皮细胞产生、功能未知的糖蛋白。PSA水平在前列腺癌和一些常见非癌性疾病（如良性前列腺增生、感染、创伤）中可升高。测量
+PSA 可以检测癌症治疗后的复发情况；其广泛用于 癌症筛查 的情况已在其他地方讨论过。</p>
+<h6 id="s10-h11">检测参考</h6>
+<ol>
+<li>
+<p>1.Babjuk M, Burger M, Capoun O, et al.European Association of Urology Guidelines on Non-muscle-invasive Bladder Cancer (Ta, T1, and Carcinoma in Situ). <em>Eur Urol</em> 2022;81(1):75-94.doi:10.1016/j.eururo.2021.08.010</p>
+</li>
+<li>
+<p>2.Lobo N, Afferi L, Moschini M, et al.Epidemiology, Screening, and Prevention of Bladder Cancer. <em>Eur Urol Oncol</em> 2022;5(6):628-639.doi:10.1016/j.euo.2022.10.003</p>
+</li>
+<li>
+<p>3.Lotan Y, Roehrborn CG.Sensitivity and specificity of commonly available bladder tumor markers versus cytology: results of a comprehensive literature review and meta-analyses. <em>Urology</em> 2003;61(1):109-118.doi:10.1016/s0090-4295(02)02136-2</p>
+</li>
+<li>
+<p>4.Yafi FA, Brimo F, Steinberg J, Aprikian AG, Tanguay S, Kassouf W.Prospective analysis of sensitivity and specificity of urinary cytology and other urinary biomarkers for bladder cancer. <em>Urol Oncol</em> 2015;33(2):66.e25-66.e6.6E31.doi:10.1016/j.urolonc.2014.06.008</p>
+</li>
+</ol>
+<h4 id="s10-h12">膀胱置管</h4>
+<p>膀胱置管用于以下情况：</p>
+<ul>
+<li>
+<p>获取尿液检查</p>
+</li>
+<li>
+<p>测量残余尿</p>
+</li>
+<li>
+<p>缓解尿潴留或尿失禁</p>
+</li>
+<li>
+<p>直接注射造影剂或药物到膀胱</p>
+</li>
+<li>
+<p>膀胱冲洗</p>
+</li>
+</ul>
+<p>置管的方式可经尿道也可以在耻骨上。</p>
+<h5 id="s10-h13">导管</h5>
+<p>不同的导管有不同的口径、顶端构型、孔数、球囊尺寸、材料的类型和长度。</p>
+<p><strong>口径</strong>
+标准导管口径用French单位（F）—也称Charriere（Ch）单位。每个单位为0.33毫米，所以14-F导管的直径为4.6毫米。尺寸范围从12到24F用于成人，8至12
+F用于儿童。小导管通常足以用于简单尿液引流，并对尿道狭窄及膀胱颈梗阻有用；大导管适用于膀胱冲洗和某些出血情况（例如，术后或出血性膀胱炎）和脓尿，因为血块可能会堵塞小口径导管。</p>
+<p>大部分导管（如Robinson、whistle-tip导管）的<strong>顶端</strong>
+是直的，用于间歇性尿道插管（即膀胱引流后立即拔除导管）。Foley（双腔乳胶）导管有一个直的尖端和一个可充气球囊用于自行固定。其他可留置导管可具有扩大的尖端形似蘑菇（德Pezzer导管）或4-翅穿孔蘑菇（马勒科特导管）;用于耻骨上导尿或肾造口术。肘形（coudé）导管可能带有用于自行固定的球囊，其尖端弯曲，便于通过狭窄或梗阻（如前列腺梗阻）。Council尖端导尿管在尖端有一个孔，当置管困难时，可使导管沿导丝引导进入膀胱。</p>
+<p><strong>端口</strong> 存在于所有用于持续尿液引流的导管中。很多导管的端口可用于球囊充气、冲洗，或两者兼用（如三通Foley导管）。</p>
+<p><strong>球囊大小</strong>
+供自由留置的导管，其球囊有不同的容积，儿童导管2.5～5mL，成人导管10～30mL。大球囊和大口径的导管用于控制出血；牵引球囊使之顶住膀胱底部，压迫血管，可以减少出血但可能导致缺血。建议球囊仅用纯水充盈。</p>
+<p><strong>管芯</strong> 是可弯曲的金属导引件，插入导管内赋予其一定强度，从而便于将其穿过狭窄或梗阻部位。管芯仅应由掌握该技术的医生使用。</p>
+<p><strong>导管材料</strong>
+根据用途选择导管材料。塑料，乳胶或聚氯乙烯导管用于间断性使用。带硅酮涂层的乳胶导管、水凝胶导管或包被银合金的聚合物导管（以减少细菌定植）供连续使用。硅胶导管用于对乳胶过敏的患者。</p>
+<h5 id="s10-h14">经尿道插管</h5>
+<p>尿道插管可由医护工作者完成，有时候患者自己也可以操作。除非有尿道途径禁忌，否则膀胱通过尿道插入导管。</p>
+<p><strong>相对禁忌证</strong> 包括：</p>
+<ul>
+<li>
+<p>尿道狭窄</p>
+</li>
+<li>
+<p>尿路感染 （UTI）</p>
+</li>
+<li>
+<p>尿道重建、前列腺手术或膀胱手术</p>
+</li>
+<li>
+<p>尿道外伤</p>
+</li>
+</ul>
+<p>尿道插管首先用抗菌溶液仔细清洁尿道口。然后，使用严格的无菌技术，用无菌凝胶润滑导管，并轻轻通过尿道进入膀胱。在置管之前，可将利多卡因凝胶注入男性尿道以减少不适。（参见
+如何为女性导尿和男性尿道插管的方法。)</p>
+<p>如何在女性尿道插管</p>
+<p>视频</p>
+<p>男性如何经尿道插管</p>
+<p>视频</p>
+<p>膀胱插管<strong>并发症</strong> 包括：</p>
+<ul>
+<li>
+<p>尿道或膀胱创伤导致的出血或镜下血尿（常见）</p>
+</li>
+<li>
+<p>尿路感染（常见）</p>
+</li>
+<li>
+<p>造成假性通道</p>
+</li>
+<li>
+<p>结瘢或狭窄</p>
+</li>
+<li>
+<p>膀胱穿孔（少见）</p>
+</li>
+<li>
+<p>未行包皮环切术男性若包皮未复位，可发生嵌顿包茎。</p>
+</li>
+</ul>
+<p>导管相关尿路感染往往会增加发病率、死亡率、医疗费用和住院时间。它们是向国家医疗保健安全网络报告的最常见的医疗保健相关感染，并且一直是疾病控制和预防中心
+(CDC) 改进的重点 (1）。推荐减少尿路感染发生率的方法有：</p>
+<ul>
+<li>
+<p>将尿道插管的使用限制在明确有医疗必要的适应证上（例如，不能仅仅为了减少医务人员到床边倒尿壶的次数）。</p>
+</li>
+<li>
+<p>尽快拔管</p>
+</li>
+<li>
+<p>导管插入过程中严格执行无菌操作技术</p>
+</li>
+<li>
+<p>维护集尿系统的无菌和封闭</p>
+</li>
+</ul>
+<h5 id="s10-h15">耻骨上置管</h5>
+<p>经皮耻骨上膀胱造瘘置管术由泌尿科医师或其他有经验的医师进行。一般适应症包括需要长期膀胱引流但无法通过尿道置管，或当需要膀胱置管时存在尿道导管使用禁忌。</p>
+<p><strong>禁忌证</strong> 包括：</p>
+<ul>
+<li>
+<p>临床或超声下无法定位膀胱</p>
+</li>
+<li>
+<p>空虚膀胱</p>
+</li>
+<li>
+<p>可疑的盆腔或下腹部粘连（如盆腔或下腹部手术或放疗后）</p>
+</li>
+</ul>
+<p>先对下腹部耻骨上区域局麻，然后将穿刺针插入充盈的膀胱，如果可行，可使用超声引导。最后将导管沿特殊的套管针或导丝（导丝穿过穿刺针）插入膀胱。既往下腹部手术和放疗患者禁忌盲插。并发症包括尿路感染，肠道损伤，出血等。</p>
+<h5 id="s10-h16">参考文献</h5>
+<ol>
+<li>1.Centers for Disease Control and Prevention: National Healthcare Safety Network.Urinary Tract Infection (Catheter-Associated Urinary Tract Infection [CAUTI] and Non-Catheter-Associated Urinary Tract Infection [UTI]) Events.January 2026.Accessed January 12, 2026.</li>
+</ol>
+<h4 id="s10-h17">膀胱镜</h4>
+<p>膀胱镜检查是将硬性或可弯曲的纤维光学仪器插入膀胱的操作。</p>
+<p>适应证包括：</p>
+<ul>
+<li>
+<p>帮助诊断泌尿外科疾病（如膀胱肿瘤、膀胱结石、良性前列腺增生）</p>
+</li>
+<li>
+<p>治疗尿道狭窄</p>
+</li>
+<li>
+<p>进入膀胱进行输尿管造影或放置JJ（双J）支架（支架末端卷曲，分别置于肾盂和膀胱内）</p>
+</li>
+</ul>
+<p>主要禁忌证为活动性尿路感染。</p>
+<p>膀胱镜检查通常在门诊进行，采用局麻（尿道应用2%利多卡因凝胶），必要时采用清醒镇静或全身麻醉。并发症包括尿路感染、出血、膀胱和/或尿道损伤。</p>
+<p>使用光学性能更好、通道更大的硬性膀胱镜进行操作，可获取更大的组织样本进行活检，但需在区域麻醉或全身麻醉下进行。使用软性膀胱镜的操作侵入性较小，可在门诊局部麻醉下进行，常用于初步诊断和持续监测。</p>
+<p>膀胱镜检查（膀胱结石）</p>
+<p>隐藏详情</p>
+<p>该图像显示了几个膀胱结石（黄色球体）的膀胱镜视图。</p>
+<p>Dr. Arnold Rivera/SCIENCE PHOTO LIBRARY</p>
+<p>膀胱镜检查（膀胱癌）</p>
+<p>隐藏详情</p>
+<p>男性移行细胞癌患者的膀胱镜检查可见膀胱壁肿瘤（中心）。</p>
+<p>DR P.MARAZZI/SCIENCE PHOTO LIBRARY</p>
+<h4 id="s10-h18">泌尿系统影像学检查</h4>
+<p>影像学检查常用于肾脏和泌尿外科疾病病人评估。</p>
+<h5 id="s10-h19">X线平片（无造影剂）</h5>
+<p>腹部平片用于检测输尿管支架的位置、观察肾脏结石的位置和生长。然而，对于尿石症的初步诊断，普通X线平片比CT的敏感性和特异性更低，且缺乏解剖细节，因此它们不是首选检查。</p>
+<h5 id="s10-h20">使用造影剂的X线</h5>
+<p>注射水溶性造影剂后X线摄片能凸显肾脏和尿路集合系统。现广泛使用非离子型等渗造影剂（如碘海醇、碘帕醇），它们较之以前的高渗造影剂副作用更少，但仍存在急性肾损伤的风险（造影剂肾病）。</p>
+<p>在尿路造影术中，在静脉注射、经皮顺行或逆行、或经膀胱镜逆行给予不透射线造影剂后，拍摄X线片。所有患者的主要禁忌症是碘过敏和造影剂肾病的风险因素。</p>
+<h6 id="s10-h21">静脉尿路造影 (IVU)</h6>
+<p>IVU（有时称为IVP，即静脉肾盂造影）在很大程度上已被快速多维CT和MRI（使用或不使用造影剂）所取代。进行IVU时，需精确计时拍摄腹部X光片，以捕捉静脉注射的不透射线造影剂流经肾脏、输尿管和膀胱的过程。压迫腹部能改善肾盂、近端输尿管（压迫时）和远端输尿管（释放后）的显像。为检测肾后梗阻或肾积水，可能需要在给予造影剂后12小时和24小时加拍X线片。</p>
+<h6 id="s10-h22">经皮顺行性尿路造影</h6>
+<p>经皮顺行尿路造影是通过现有的肾造口管，或者较少见地在荧光镜引导下经皮穿刺肾盂，来引入不透射线造影剂。有时也能用输尿管造口或回肠膀胱造瘘术。顺行尿路造影在以下情况下使用：</p>
+<ul>
+<li>
+<p>逆行性尿路造影不成功时（如膀胱水平的肿瘤梗阻）</p>
+</li>
+<li>
+<p>巨大结石需做经皮手术的术前评估</p>
+</li>
+<li>
+<p>怀疑存在集合系统上段的移行细胞肿瘤</p>
+</li>
+<li>
+<p>病人无法耐受逆行性尿路造影需要的全身麻醉或其他程度的镇静</p>
+</li>
+</ul>
+<p>并发症与泌尿生殖道的穿刺和导管放置有关，包括出血、感染、肺或结肠损伤、血尿、疼痛和长期尿外渗。</p>
+<h6 id="s10-h23">逆行性尿路造影</h6>
+<p>逆行尿路造影使用膀胱镜和输尿管导管将不透射线造影剂直接引入输尿管和肾收集系统。需要使用镇静剂或全身麻醉。当使用静脉造影剂的CT和MRI存在禁忌（例如，在慢性肾病中）或不可用时，或者当结果模棱两可时（例如，在终末期肾病中），可以使用该技术。</p>
+<p>它也可以用于详细检查肾盂肾盏集合系统、输尿管判断有无损伤、狭窄及瘘。过度扩张以及从肾脏向静脉系统的反流会产生背压，可能扭曲肾盏并掩盖细节。感染的危险高于其他类型的尿路造影。急性输尿管水肿和继发性狭窄形成是罕见的并发症。</p>
+<h6 id="s10-h24">膀胱造影与膀胱尿道造影</h6>
+<p>在膀胱造影和膀胱尿道造影中，通过导管将不透射线造影剂直接注入尿道和膀胱。在膀胱造影中，获取充盈期及排尿后图像，可提供关于膀胱结构异常及膀胱漏尿的信息。膀胱尿道造影能评估膀胱与尿道，并提供比其他影像学检查更详细的评估信息，用于评估以下情况：</p>
+<ul>
+<li>
+<p>膀胱输尿管返流</p>
+</li>
+<li>
+<p>尿失禁</p>
+</li>
+<li>
+<p>复发性 尿路感染 (UTIs)</p>
+</li>
+<li>
+<p>尿道狭窄</p>
+</li>
+<li>
+<p>怀疑尿道或膀胱创伤（如穿孔）</p>
+</li>
+</ul>
+<p>排泄性膀胱尿路造影是在排尿时进行摄片，用于显示后尿道（如狭窄或瓣膜）。副作用包括尿路感染和尿脓毒症。</p>
+<h6 id="s10-h25">血管造影</h6>
+<p>传统的导管血管造影术已在很大程度上被无创血管成像技术（如磁共振血管成像、CT血管成像、超声、放射性核素扫描）所取代。剩余的适应证包括肾静脉肾素显像，以及在肾动脉狭窄患者中进行血管成形术和支架植入术。动脉造影较少用于评价和治疗肾出血以及保肾术前的评价。当有快速序列多维CT或螺旋CT时，不使用数字减影血管造影。</p>
+<h5 id="s10-h26">超声检查</h5>
+<p>超声检查可以提供许多泌尿生殖器结构有用的图像，而使患者避免电离辐射。图像获取时被解读，因此，技术人员可以聚焦关注区域，获得更多的信息。它的主要缺点是需要熟练的操作者和检查时间。膀胱充盈有助于提供某些结构的更好图像，但无需其他准备。</p>
+<p>可成像的结构及常见的适应证包括：</p>
+<ul>
+<li>
+<p>肾：肾积水、结石和肿瘤</p>
+</li>
+<li>
+<p>膀胱：膀胱容量（例如，排尿后尿量，排尿后立即进行评估;疑似由于膀胱出口梗阻致尿潴留），憩室，和结石。</p>
+</li>
+<li>
+<p>阴囊：对于鞘膜积液，精液囊肿，睾丸肿瘤，精索静脉曲张，以及（多普勒血流测定）用于睾丸扭转。</p>
+</li>
+<li>
+<p>前列腺：测量前列腺体积（例如，以帮助评估良性前列腺增生或解释前列腺特异抗原的结果），并引导针吸活检</p>
+</li>
+<li>
+<p>阴茎：为了帮助评估阴茎硬结病;多普勒检测血流（评估勃起功能障碍时）</p>
+</li>
+<li>
+<p>尿道：测量尿道狭窄的长度和口径</p>
+</li>
+</ul>
+<p>对于急性睾丸疼痛患者，多普勒超声比放射性核素扫描更常用，因其速度更快。</p>
+<h5 id="s10-h27">CT</h5>
+<p>计算机断层扫描能广泛显示泌尿道及其周围的结构。常规或螺旋扫描仪用于大多数用途，可使用或不使用静脉造影剂。常规或螺旋CT增强检查类似于静脉尿路造影术（IVU），但可提供更具体的信息。过去，对于创伤患者，曾担心使用造影剂会使区分腹腔出血与尿路损伤变得困难，但利用现有的成像技术和方案可以做出这种区分。无造影剂螺旋CT是结石检查的首选;双能扫描仪可提供额外的信息帮助确定结石成分。</p>
+<p>CT的主要缺点是使患者暴露于相当大剂量的电离辐射。</p>
+<p>CT血管成像是传统血管成像之外的创伤性更小的备选方法。</p>
+<h5 id="s10-h28">磁共振成像</h5>
+<p>与CT相比，磁共振成像（MRI）检查对于有造影剂肾病风险的患者更安全，不会使患者暴露于电离辐射，并能提供更优越的软组织细节（但对骨骼和结石成像效果较差）。MRI禁用于体内有铁磁性金属（即含铁）植入物以及某些磁性激活或电子控制设备（例如心脏起搏器）的患者。尽管一些较新的设备被认为是“MRI条件性兼容”，仅允许在特定条件下进行成像，但仍建议谨慎操作。参见MRI
+safety web site.</p>
+<p>肾小球滤过率（GFR）
+30毫升/分钟的患者禁用含钆造影剂的磁共振成像，因其存在引发肾源性系统性纤维化的风险，这是一种罕见但危及生命的疾病，涉及皮肤、血管及内脏器官的纤维化。</p>
+<p>MRI 的泌尿系统应用包括评估肾囊肿和小肾肿块。
+磁共振尿路造影（MRU）采用专门的成像方案对集合系统进行成像。MR血管造影有助于血管成像（如，用于评估肾动脉狭窄与肾静脉血栓形成）。一个</p>
+<p>多参数MRI是前列腺癌分期及主动监测患者连续影像学研究的首选方法。多参数 MRI 检查包括顺磁对比，由 3 种独立的成像技术（参数）组成：T2
+加权成像、弥散加权成像和动态对比增强成像。前列腺活检有时会在检查过程中使用一种称为 MRI 融合活检的技术。在超声引导下的前列腺活检之前获得前列腺的
+MRI，在此期间 MRI 图像与超声图像进行数字组合（融合）以更好地识别需要活检的病变。</p>
+<h5 id="s10-h29">放射性核素扫描</h5>
+<p>与近端肾小管细胞结合的皮质示踪剂（如99m锝二巯基琥珀酸[99mTc
+DMSA]）用于肾实质显像。能被快速滤过并排泄到尿液中的排泄性示踪剂（例如，碘-125碘酞酸盐、99mTc二亚乙三胺五乙酸[DTPA]、99mTc巯基乙酰三甘氨酸-3[MAG3]）用于评估肾小球滤过率（GFR）及整体肾灌注和功能。它还具有不需要静脉注射造影剂的好处，可安全用于有造影剂肾病风险的患者。放射性核素扫描与静脉尿路造影或横截面成像（cross
+sectional imaging）相比，在以下方面提供更多的信息：</p>
+<ul>
+<li>
+<p>节段性肾栓塞</p>
+</li>
+<li>
+<p>膀胱输尿管反流导致的肾实质瘢痕</p>
+</li>
+<li>
+<p>肾动脉狭窄的功能性意义</p>
+</li>
+<li>
+<p>移植前活体供体的肾功能</p>
+</li>
+</ul>
+<p>尽管多普勒超声因其快捷更为常用，但99mTc高锝酸盐可用于睾丸血流显像，并在急性睾丸疼痛患者中区分扭转和附睾炎。放射性核素扫描无需患者特殊准备，但应询问患者是否对示踪剂有已知过敏史。</p>
+<p>核正电子发射断层扫描 (PET) 显像剂可以检测转移性前列腺癌。常规 FDG PET
+扫描对大多数前列腺癌病例不是很有用，但可用于其他泌尿生殖系统肿瘤，如肾癌或睾丸癌。PET 成像包括靶向前列腺癌细胞表面的
+PSMA（前列腺特异性膜抗原）。这些前列腺特异性膜抗原（PSMA）PET
+扫描通常可以在非常低的前列腺特异性抗原（PSA）水平检测到转移性病灶，包括手术后局部复发的肿瘤，以及淋巴结、骨骼和其他转移部位的肿瘤。</p>
+<h4 id="s10-h30">尿道扩张术</h4>
+<p>尿道扩张用于治疗：</p>
+<ul>
+<li>
+<p>尿道狭窄</p>
+</li>
+<li>
+<p>尿道口狭窄</p>
+</li>
+</ul>
+<p>禁忌症包括未经处理的感染和出血倾向。扩张可通过多种技术完成，例如通过气囊充气扩张或插入逐渐增大的器械（称为尿道探子）。通常，首先将利多卡因凝胶（一种局部麻醉剂）引入阴茎。通常情况下，扩张后导尿管短暂临时留置，以促进愈合。有时，病人会被要求在家中定期自行插入尿道扩张器以保持管腔的通畅。</p>
+<h4 id="s10-h31">肾脏，膀胱和前列腺活检</h4>
+<p>泌尿道活检需要接受过训练的专科医生（肾脏科医生、泌尿外科医生或放射介入医生）完成。</p>
+<h5 id="s10-h32">肾脏组织活检</h5>
+<p>诊断性活检的适应症包括不明原因的肾炎综合征或肾病综合征或急性肾损伤或疑诊肾脏恶性肿瘤。偶尔进行活检以评估对治疗的反应。相对禁忌证包括出血倾向，未控制的高血压。可能需要使用苯二氮卓类药物进行轻度术前镇静。操作前应停用抗凝药与抗血小板药。</p>
+<p>活检时，患者取俯卧位进行自体肾活检，或取仰卧位进行移植肾活检。清洁并麻醉操作部位皮肤。在超声或CT引导下，将活检针经皮肤插入肾脏，通常采集2至3份样本。活检后，对穿刺部位施加压力以尽量减少出血。并发症罕见，但可能包括肾出血，需要输血或介入放射或手术干预。</p>
+<h5 id="s10-h33">膀胱活检</h5>
+<p>膀胱活检适用于诊断某些疾病（例如，膀胱癌，有时是间质性膀胱炎或血吸虫病），偶尔也用于评估治疗反应。禁忌症包括出血倾向和急性结核性膀胱炎。只有当存在活动性尿路感染（UTI）时，才需要术前使用抗生素。操作前应暂停使用抗凝药与抗血小板药。</p>
+<p>活检器械通过膀胱镜插入膀胱;刚性或柔性的器械都可以使用。使用光学性能更佳、通道更大的硬性膀胱镜进行手术，可以获取更大的组织样本进行活检，但需要在区域麻醉或全身麻醉下进行。使用软性膀胱镜的操作侵入性较小，可在门诊局部麻醉下进行，常用于初步诊断和持续监测。烧灼活检部位，以防止出血。根据活检的范围，可将引流导管留在原位，以促进血栓的愈合和引流。并发症包括出血过多、尿潴留、尿路感染和膀胱穿孔。</p>
+<h5 id="s10-h34">前列腺活检</h5>
+<p>主要用于诊断前列腺癌。禁忌证包括出血倾向、急性前列腺炎和尿路感染。患者准备包括活检前停用阿司匹林、抗血小板药、抗凝剂；术前使用抗生素；灌肠以清洁直肠。患者取侧卧位或截石位时，通过触诊或经直肠超声定位（插入直肠的超声探头）提供图像以帮助引导活检针的放置。针头通常通过超声探头插入，或者可以通过会阴插入。通常采集多个样本（10
+到 20 个）。如果可以，将多参数 MRI 图像与超声图像进行数字组合（融合），以更好地识别需要活检的病变。多参数MRI结果根据MRI PI-
+RADS系统进行评分，该系统将病灶的恶性潜能以1（低风险）到5（最高风险）的等级表示，用于识别侵袭性癌症（1，2）。</p>
+<p>先对覆盖的结构（会阴或直肠）进行麻醉，然后将上了弹簧的活检针插入前列腺，再取组织芯。包括下列并发症：</p>
+<ul>
+<li>
+<p>尿脓毒症</p>
+</li>
+<li>
+<p>出血（包括血尿和直肠出血）</p>
+</li>
+<li>
+<p>尿潴留</p>
+</li>
+<li>
+<p>血尿</p>
+</li>
+<li>
+<p>血性精液（常发生于活检后3～6个月）</p>
+</li>
+</ul>
+<h5 id="s10-h35">尿细胞学检查</h5>
+<p>尿液细胞学检查有时有助于诊断肾脏和泌尿系统癌症。对于高危人群——例如吸烟者、从事石化行业工作者以及有无痛性出血症状者——可采用尿液细胞学检查进行癌症筛查。对于已切除膀胱或肾脏肿瘤的患者，该技术可用于后续评估。尿液细胞学的敏感性因肿瘤的组织学分级而异，但特异性较高，这表明阳性结果是尿路癌症的可靠指标。肿瘤标志物分析提高了检测的灵敏度，有助于风险分层和治疗计划（3）。</p>
+<h5 id="s10-h36">参考文献</h5>
+<ol>
+<li>
+<p>1.Barentsz JO, Richenberg J, Clements R, et al.ESUR prostate MR guidelines 2012. <em>Eur Radiol.</em> 2012;22(4):746-757.doi:10.1007/s00330-011-2377-y</p>
+</li>
+<li>
+<p>2.American College of Radiology® Committee on PI-RADS®.PI-RADS 2019 v2.1.Available at: https://www.acr.org/-/media/ACR/Files/RADS/PI-RADS/PIRADS-V2-1.pdf.American College of Radiology.Accessed on January 12, 2026.</p>
+</li>
+<li>
+<p>3.Sullivan PS, Chan JB, Levin MR, Rao J.Urine cytology and adjunct markers for detection and surveillance of bladder cancer. <em>Am J Transl Res.</em> 2010;2(4):412-440.</p>
+</li>
+</ol>
+<h3 id="s10-h37">泌尿生殖系统疾病的症状</h3>
+<h4 id="s10-h38">排尿困难</h4>
+<p>排尿困难是指排尿疼痛或不舒适，典型表现为尖锐的烧灼感。一些疾病可出现膀胱上或会阴部疼痛。排尿不适在女性最为常见，但男性也同样受影响，可发生于任何年龄。</p>
+<h5 id="s10-h39">排尿困难的病理生理学</h5>
+<p>排尿不适由膀胱三角或尿道受刺激引起。尿道炎症或尿道狭窄导致排尿启动障碍及排尿时烧灼感。膀胱三角受激惹后引起膀胱收缩，导致尿频及尿痛。排尿困难最常见的原因是下尿路感染和炎症，但也可由上尿路感染（UTI）和肾结石所致。</p>
+<h5 id="s10-h40">排尿困难的病因</h5>
+<p>典型情况下，排尿不适由尿道或膀胱炎症引起，尽管会阴病变（如外阴阴道炎或单纯疱疹病毒感染）受尿液刺激后也可产生疼痛。大多数病例由感染引起，但有时非感染性炎症疾病也可引起（见表）。有些患者在食用某些食物或饮料后会出现排尿困难。常见的刺激物包括酒精、咖啡因，以及辛辣或酸性食物（例如，柑橘类水果）。</p>
+<p>整体来讲，<strong>最常见</strong> 排尿不适的原因是：</p>
+<ul>
+<li>
+<p>膀胱炎</p>
+</li>
+<li>
+<p>性传播感染疾病（STI）引起的尿道炎</p>
+</li>
+</ul>
+<p>表格</p>
+<p>排尿不适的原因</p>
+<p>表格</p>
+<h3 id="s10-h41"></h3>
+<p>排尿不适的原因</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>排尿不适的原因病因</th>
+<th>有提示意义的临床表现</th>
+<th>诊断方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>感染性疾病*</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>宫颈炎</td>
+<td>宫颈分泌物不安全性行为史</td>
+<td>STI检查</td>
+</tr>
+<tr>
+<td>膀胱炎</td>
+<td>典型尿频、尿急有时血性或恶臭性尿液膀胱触痛</td>
+<td>临床评估，可做或不做尿液分析，除非有红色报警†发现</td>
+</tr>
+<tr>
+<td>附睾炎</td>
+<td>附睾触痛、肿胀</td>
+<td>临床评估</td>
+</tr>
+<tr>
+<td>前列腺炎</td>
+<td>前列腺增大、触痛常有梗阻性症状病史</td>
+<td>临床评估</td>
+</tr>
+<tr>
+<td>尿道炎</td>
+<td>可见尿道分泌物不安全性行为史</td>
+<td>STI检查</td>
+</tr>
+<tr>
+<td>阴道炎</td>
+<td>阴道分泌物阴唇及阴道口红斑</td>
+<td>临床评估、尿液分析、尿培养以除外尿路感染置管收集尿液以减少标本污染</td>
+</tr>
+<tr>
+<td>炎症疾病</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>接触刺激剂或过敏原（如杀精剂、润滑剂、橡胶避孕套）、膀胱异物、寄生虫、结石、化疗（环磷酰胺）及放疗</td>
+<td>外部炎症临床病史家族史</td>
+<td></td>
+</tr>
+<tr>
+<td>临床评估尿液分析泌尿道及盆腔影像学检查</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>间质性膀胱炎/膀胱疼痛综合征</td>
+<td>慢性症状无其他常见病因</td>
+<td>膀胱镜检查</td>
+</tr>
+<tr>
+<td>脊柱关节病（如，反应性关节炎或白塞综合征）</td>
+<td>前驱消化系或关节症状、或两者均有皮肤、黏膜病变</td>
+<td>临床评估STI检查</td>
+</tr>
+<tr>
+<td>其他</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>萎缩性阴道炎</td>
+<td>绝经后的（包括药物、手术或放射线所致的雌激素不足）性交困难阴道皱褶萎缩或红斑阴道分泌物</td>
+<td>临床评估</td>
+</tr>
+<tr>
+<td>肿瘤（膀胱癌或前列腺癌或尿道癌）</td>
+<td>长期症状通常有血尿，无脓尿或感染</td>
+<td>膀胱镜检查、尿液细胞学检查可能进行前列腺活检或膀胱活检</td>
+</tr>
+<tr>
+<td>*常见病原包括非性传播细菌（通常为 <em>Escherichia coli（大肠埃希菌）</em> 、 <em>Staphylococcus saphrophyticus（腐生葡萄球菌）</em> 、 <em>Enterococcus（肠球菌）</em> 、 <em>Klebsiella（克雷伯菌）</em> 和 <em>Proteus（变形杆菌）</em> ）及性传播病原体（如 <em>Neisseria gonorrhoeae（淋病奈瑟菌）</em> 、 <em>Chlamydia trachomatis（沙眼衣原体）</em> 、 <em>Ureaplasma urealyticum（解脲支原体）</em> 、 <em>Trichomonas vaginalis（阴道毛滴虫）</em> 和herpes simplex virus（单纯疱疹病毒））。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>†红色警报指发热、侧腹疼痛或压痛、近期泌尿生殖器器械置入、免疫缺陷患者、反复发作、已知的泌尿系异常及男性。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>GI=胃肠道；STI=性传播感染疾病；UTI=尿路感染。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>*常见病原包括非性传播细菌（通常为 <em>Escherichia coli（大肠埃希菌）</em> 、 <em>Staphylococcus saphrophyticus（腐生葡萄球菌）</em> 、 <em>Enterococcus（肠球菌）</em> 、 <em>Klebsiella（克雷伯菌）</em> 和 <em>Proteus（变形杆菌）</em> ）及性传播病原体（如 <em>Neisseria gonorrhoeae（淋病奈瑟菌）</em> 、 <em>Chlamydia trachomatis（沙眼衣原体）</em> 、 <em>Ureaplasma urealyticum（解脲支原体）</em> 、 <em>Trichomonas vaginalis（阴道毛滴虫）</em> 和herpes simplex virus（单纯疱疹病毒））。
+†红色警报指发热、侧腹疼痛或压痛、近期泌尿生殖器器械置入、免疫缺陷患者、反复发作、已知的泌尿系异常及男性。
+GI=胃肠道；STI=性传播感染疾病；UTI=尿路感染。</p>
+<h5 id="s10-h42">排尿困难的评估</h5>
+<h6 id="s10-h43">病史</h6>
+<p><strong>现病史</strong>
+应包括症状的持续时间及既往有无类似病史。重要的伴随症状包括发热、腰痛、尿道或阴道分泌物及膀胱激惹征（尿频、尿急）或梗阻（排尿踌躇、排尿滴沥）。
+还应询问病人尿液是否为血样、云絮状、恶臭性及任何分泌物的性质（如稀薄如水样或脓性黏稠样）。医生还应询问病人最近是否有不安全性行为、是否使用了可能有会阴刺激的物品、是否有尿路器械使用史（如膀胱镜检查、尿道置管、手术）及是否怀孕。</p>
+<p><strong>系统回顾</strong>
+需排查可能病因相关的症状，包括背痛、关节痛、眼刺激（结缔组织疾病）及消化系统症状，如腹泻（反应性关节炎）。也有必要检查可能引起症状的食物或饮料。</p>
+<p><strong>既往史</strong>
+需注意既往泌尿系感染（包括儿童期）及任何已知的泌尿系异常，包括先天性泌尿道异常或肾结石病史。对任何潜在的感染性疾病，免疫缺陷病史（包括HIV感染）或近期住院史都是很重要的。</p>
+<h6 id="s10-h44">体格检查</h6>
+<p>体格检查始于观察生命体征，尤其注意有无发热。</p>
+<p>检查皮肤、黏膜及关节以发现反应性关节炎病变（如结膜炎、口腔溃疡、手掌、足底或甲周水疱样或硬皮样变，关节压痛）。腰部叩诊以发现有无肾区叩痛。腹部触诊以发现有无膀胱触痛。</p>
+<p>对女性，需做盆腔检查以发现会阴炎症或病变及阴道或宫颈分泌物（参见宫颈炎）。此时应采集标本进行性传播感染（STI）检测和湿片检查，避免二次检查。</p>
+<p>对男性，外部视诊以发现阴茎病变或异常分泌物。包皮下也需要检查。触诊附睾和睾丸以检查是否有压痛或肿胀。直肠指检来检查前列腺大小、硬度及触痛。</p>
+<h6 id="s10-h45">危险信号</h6>
+<p>要特别注意以下情况：</p>
+<ul>
+<li>
+<p>发热</p>
+</li>
+<li>
+<p>腰痛或腰部触痛</p>
+</li>
+<li>
+<p>最近的器械使用史</p>
+</li>
+<li>
+<p>免疫功能低下状态</p>
+</li>
+<li>
+<p>反复的发作（包括频繁的儿童期的感染）</p>
+</li>
+<li>
+<p>已知的泌尿系异常</p>
+</li>
+<li>
+<p>男性</p>
+</li>
+</ul>
+<h6 id="s10-h46">临床表现解析</h6>
+<p>一些发现极有提示性（见表）。年轻、健康女性出现排尿不适及明显的膀胱刺激征，膀胱炎是最可能的原因。可见的尿道或宫颈分泌物提示STI。脓性黏稠分泌物提示淋病奈瑟菌感染。稀薄水样分泌物提示非淋病奈瑟菌感染。视诊即可见到阴道炎及单纯疱疹病毒感染引起的溃疡。对于男性，有前列腺触痛提示前列腺炎，附睾触痛、肿胀提示附睾炎。</p>
+<p>其他发现也有帮助，但往往无法确诊。例如，有外阴阴道炎的女性可能同时合并泌尿系感染（UTI）或其他原因的排尿困难。根据症状诊断UTI对中老年人不太准确。</p>
+<p>在有警示症状的病人中，提示感染的发现往往更令人担忧。发热、腰痛或两者都有提示伴随的肾盂肾炎。频繁的泌尿系感染应怀疑有无潜在的解剖学异常或免疫缺陷状态。住院或器械置入后的感染往往提示非典型的或耐药的病原菌感染。</p>
+<h6 id="s10-h47">检查</h6>
+<p>无单一的检查方法被一致接受。很多临床医生不做任何检查（甚至不做尿液分析）就对有排尿不适、尿频、尿急但无报警发现的健康女性按推定的设想使用抗生素治疗膀胱炎。其他医生对每人收集清洁中段尿标本做尿液分析和尿培养检查。建议对具有多重耐药菌感染危险因素的患者进行尿培养。有些医生在试纸法检查发现白细胞（WBCs）时才予以尿培养检查。在育龄妇女，需做尿妊娠试验（妊娠期的尿路感染需引起注意，因为它可增加早产或胎膜早破的风险）。出现阴道分泌物需行湿涂片检查。许多临床医生定期获取宫颈（女性）或尿道（男性）分泌物样本进行STI检测（淋球菌和衣原体培养或聚合酶链式反应[PCR]），因为许多感染患者没有典型的表现。</p>
+<p>尿培养结果&gt;105细菌集落形成单位（CFU）/mL，提示细菌感染。在有症状的病人中，有时低至102～103CFU/ml也提示感染。培养结果阴性但存在白细胞是非特异性的，可提示性传播疾病感染、外阴阴道炎、前列腺炎、结核（TB）、肿瘤、间质性肾炎或其他原因。尿白细胞阴性、尿培养阴性，但尿红细胞阳性，可能由于癌症、结石、异物、肾小球疾病或近期泌尿系器械置入。</p>
+<p>膀胱镜及泌尿系影像学检查适用于梗阻、解剖学异常、癌及对抗生素治疗无反应的、有反复发作症状的及非感染性血尿的病人。反复发生下尿路感染或多重细菌感染的男性应考虑直肠膀胱瘘。妊娠病人、男性、老年病人及有长期或反复发作表现的病人需要密切关注及更详细的探查。</p>
+<h5 id="s10-h48">治疗排尿困难</h5>
+<p>治疗针对病因。如果检查结果及尿液分析未提示明确原因，许多医师对没有警示表现的排尿困难的女性不予治疗。如果决定对膀胱炎进行经验性治疗，建议使用为期三天的甲氧苄啶/磺胺甲噁唑、呋喃妥因或磷霉素治疗。
+因为喹诺酮类药物可引起肌腱病变，所以在此种情况下，氟喹诺酮不用于非复杂性尿路感染（UTIs）;为避免耐药，只有在不能使用其他药物或严重感染时才应使用氟喹诺酮类药物。
+部分临床医生会对表现不典型的男性患者进行性传播感染（STI）经验性治疗；另一些医生则会等待 STI 检测结果，尤其是依从性良好的患者。</p>
+<p>间质性膀胱炎/膀胱疼痛综合征的治疗 包括非药物行为干预、口服药物、膀胱灌注、泌尿外科手术和大型手术（1）。</p>
+<p>由膀胱炎引起的急性、难以忍受的尿痛，在最初的24-48小时内口服非那吡啶100至200mg
+tid，可得到一定程度的缓解。该药能使尿液变成橘红色，使内裤染色；因此患者应该注意不要与感染或血尿加重相混淆。复杂性尿路感染需要10～14天的抗生素治疗，尤其是对革兰氏阴性菌（特别是
+<em>大肠埃希杆菌</em> ）有效的抗生素。</p>
+<h6 id="s10-h49">治疗参考文献</h6>
+<ol>
+<li>1.Clemens JQ, Erickson DR, Varela NP, et al: Diagnosis and treatment of interstitial cystitis/bladder pain syndrome.<em>J Urol</em> 208(1):34-42, 2022.doi: 10.1097/JU.0000000000002756</li>
+</ol>
+<h5 id="s10-h50">关键点</h5>
+<ul>
+<li>
+<p>排尿不适并不总是由膀胱感染引起。</p>
+</li>
+<li>
+<p>还应考虑STIs和癌症。</p>
+</li>
+</ul>
+<h4 id="s10-h51">血性精液</h4>
+<p>血性精液是精液中带血。虽然听起来有些可怕，但几乎都是良性病变。男人有时误以为来源于性伴侣的血尿或血为血精。</p>
+<h5 id="s10-h52">血性精液的病理生理</h5>
+<p>精液由来自附睾远端的精子、来自精囊、前列腺、尿道球腺的液体等组成。因此，这一通路的任何部位病变均可使得精液中带血。</p>
+<h5 id="s10-h53">血精症的病因</h5>
+<p>血性精液大部分情况下为</p>
+<ul>
+<li>特发性和良性</li>
+</ul>
+<p>这些病人可在数天或数月后自行缓解。</p>
+<p>最常见的已知病因为</p>
+<ul>
+<li>前列腺活检</li>
+</ul>
+<p>较为少见的病因包括其他器械操作或外伤、良性前列腺增生、感染（如前列腺炎、尿道炎、附睾炎）以及前列腺癌（见于&gt;35-40岁的男性）。偶然情况下，血性精液可能与精囊或睾丸肿瘤有关。前列腺尿道部或输精管的血管瘤可能致严重的血性精液。</p>
+<p><em>Schistosoma haematobium（埃及血吸虫）</em>
+，一种在非洲、部分中东和东南亚地区可引起严重疾病的寄生性吸虫，可以侵入泌尿系统，引起血尿，血性精液不少见。只有在疫区逗留的男性才会考虑血吸虫病。结核也是血精的一种罕见病因。</p>
+<h5 id="s10-h54">血精的评估</h5>
+<h6 id="s10-h55">病史</h6>
+<p><strong>现病史</strong>
+应注意症状持续时间。对于未主动提供信息的患者，应专门询问其近期是否接受过前列腺活检或遭受任何创伤（例如泌尿系统器械操作、阴茎注射、与性活动相关的创伤）。重要的伴随症状可有血尿、排尿起始或终止困难、夜尿、排尿烧灼感及阴茎分泌物。应注意与性行为的关系。</p>
+<p><strong>系统回顾</strong>
+应注意寻找病因性疾病的症状，包括容易擦伤、频繁流鼻血、刷牙或牙科操作时牙龈大量出血（血液系统疾病）、发热、寒战、盗汗、骨痛或体重下降（前列腺感染或癌症）。</p>
+<p><strong>既往史</strong>
+应特别注意询问已知的前列腺疾病、前列腺癌的放射治疗、结核（TB）或HIV的病史或接触史、性传播疾病（STIs——例如无保护性交、多性伴侣）的危险因素、已知的出血性疾病以及易致出血的疾病（如肝硬化）。应注意有无抗凝药或抗血小板药物服用史。还应询问患者有无前列腺癌家族史及血吸虫病疫区旅居史。</p>
+<h6 id="s10-h56">体格检查</h6>
+<p>视诊及触诊外生殖器以发现有无炎症（如红斑、触痛、肿块），尤其注意沿附睾的走行检查。进行直肠指检以检查前列腺有无增大、压痛或肿块。</p>
+<h6 id="s10-h57">危险信号</h6>
+<p>要特别注意以下情况：</p>
+<ul>
+<li>
+<p>症状持续&gt;1个月，且近期无前列腺活检史</p>
+</li>
+<li>
+<p>附睾处或前列腺可触及的病变</p>
+</li>
+<li>
+<p>血吸虫病流行区旅游史</p>
+</li>
+<li>
+<p>全身症状（如发热、体重下降、盗汗）</p>
+</li>
+</ul>
+<h6 id="s10-h58">临床表现解析</h6>
+<p>症状在前列腺活检后出现的患者可以放心，血精是无害的，会自行消失，尽管它通常会持续数周。</p>
+<p>健康年轻患者，血性精液持续时间短，其他病史和检查正常，且无旅居史，可能为特发性疾病。</p>
+<p>前列腺检查异常的患者可能存在前列腺癌、良性前列腺增生及前列腺炎。尿道分泌物提示 性传播感染。</p>
+<p>附睾压痛提示性传播感染或罕见的结核病（更可能发生在有暴露危险因素或免疫功能受损的患者中）。</p>
+<p>有出血性疾病特征性表现或使用可增加出血风险的药物是血性精液直接的原因，但不能除外其他潜在的疾病。</p>
+<h6 id="s10-h59">检查</h6>
+<p>在多数情况下，尤其是在35-40岁的男性中，血性精液几乎总是良性的。如果体检（包括直肠指检）未发现明显异常，则进行尿液分析、尿液培养和性传播感染检测，但无需进一步检查。</p>
+<p>对于有严重潜在疾病或有以下表现者需进一步检查：</p>
+<ul>
+<li>
+<p>症状持续时间较长（&gt;1个月）</p>
+</li>
+<li>
+<p>血尿</p>
+</li>
+<li>
+<p>泌尿系梗阻症状</p>
+</li>
+<li>
+<p>异常的检查发现</p>
+</li>
+<li>
+<p>发烧，体重减轻，或盗汗</p>
+</li>
+</ul>
+<p>这些发现在&gt;40岁的男性中需引起特别注意。检查包括尿液分析、尿培养、PSA及经直肠超声。必要时需要做MRI及膀胱镜检查很少进行精液检查和分析，但当旅居史表明可能接触过
+<em>S. haematobium（埃及血吸虫）</em> 时，该检查可能会有用。</p>
+<h5 id="s10-h60">血精症的治疗</h5>
+<p>若已知病因，对因治疗。对几乎所有男性，唯一需要的干预是让其确信血性精液不是恶性肿瘤的表现，也不影响性功能。若怀疑前列腺炎，可给予4~6周的甲氧苄啶/磺胺甲噁唑治疗。氟喹诺酮类药物可能导致肌腱病变，因此单纯性尿路感染应尽可能避免使用此类药物。</p>
+<h5 id="s10-h61">关键点</h5>
+<ul>
+<li>
+<p>大多数病例是特发性的，或者是在前列腺活检后出现的，可能需要几周时间才能完全消退。</p>
+</li>
+<li>
+<p>对症状持续时间长或有异常发现的患者进行进一步检查。</p>
+</li>
+<li>
+<p>若患者有血吸虫疫区旅游史，需考虑该病。</p>
+</li>
+</ul>
+<h4 id="s10-h62">无痛性阴囊肿块</h4>
+<p>无痛性阴囊肿块可由病人自己发现，也可在常规体检中意外发现。</p>
+<p>阴囊疼痛及痛性阴囊肿块或肿胀可由睾丸扭转、睾丸附件扭转、附睾炎、附睾睾丸炎、阴囊脓肿、外伤、绞窄性腹股沟疝、睾丸炎及Fournier坏疽引起。</p>
+<h5 id="s10-h63">无痛性阴囊肿块的原因</h5>
+<p>无痛性阴囊肿块可由许多原因引起（见表 ），但最常见的原因包括：</p>
+<ul>
+<li>
+<p>鞘膜积液</p>
+</li>
+<li>
+<p>非嵌顿性腹股沟疝</p>
+</li>
+<li>
+<p>精索静脉曲张（见于约20%的成年男性）</p>
+</li>
+</ul>
+<p>不太常见的原因包括精液囊肿、积血、液体过多及睾丸癌。睾丸癌是无痛性阴囊肿块最需注意的原因。尽管与其他原因相比，睾丸癌更少见，但它是40岁男性中最常见的实质性癌。由于睾丸癌对治疗反应好，及时的诊断是非常重要的。</p>
+<p>表格</p>
+<p>无痛性阴囊肿块的原因</p>
+<p>表格</p>
+<h3 id="s10-h64"></h3>
+<p>无痛性阴囊肿块的原因</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>无痛性阴囊肿块的原因病因</th>
+<th>有提示意义的临床表现</th>
+<th>诊断方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>鞘膜积液（交通性）通常发生于腹股沟疝患者</td>
+<td>囊性肿胀直立位或腹内压增高时，肿块变大通常为先天性透照试验</td>
+<td>临床评估诊断不明时超声检查</td>
+</tr>
+<tr>
+<td>鞘膜积液（非交通性）</td>
+<td>囊性肿胀体位或腹内压改变时，肿块大小无变化 同时合并阴囊异常（如肿瘤、附睾炎）透照试验</td>
+<td>临床评估通常超声检查</td>
+</tr>
+<tr>
+<td>精液囊肿</td>
+<td>睾丸上极、靠近附睾的囊性肿块透照试验</td>
+<td>临床评估诊断不明时超声检查</td>
+</tr>
+<tr>
+<td>腹股沟疝</td>
+<td>直立位或腹内压增大时，肿块变大侧卧位时可能消失、复位或被压缩可能存在肠鸣音肿块上方正常精索结构消失在腹股沟管可触及</td>
+<td>临床评估</td>
+</tr>
+<tr>
+<td>精索静脉曲张</td>
+<td>直立位可触及（随Valsalva动作增强），呈团蚯蚓状通常在左侧站立时可有疼痛或肿胀感可能有睾丸萎缩</td>
+<td>临床评估</td>
+</tr>
+<tr>
+<td>积血</td>
+<td>肿痛感 危险因素（如外伤、手术、出血性疾病或使用抗凝药物）</td>
+<td>通常超声检查</td>
+</tr>
+<tr>
+<td>液体过多</td>
+<td>弥散、双侧阴囊增大经常出现下肢凹陷性水肿常伴有明显的致病性疾病（例如，心力衰竭、腹水、肾病综合征）透照试验</td>
+<td>临床评估诊断不明时超声检查</td>
+</tr>
+<tr>
+<td>淋巴水肿（丝虫病、先天性或特发性因素、盆腔放疗或肿瘤（如前列腺、膀胱、睾丸）</td>
+<td>弥散性阴囊肿胀非凹陷性</td>
+<td>临床评估诊断不明时采用影像学检查（CT/超声检查）</td>
+</tr>
+<tr>
+<td>睾丸癌 以及其他恶性肿瘤，如 淋巴瘤</td>
+<td>肿块贴附睾丸或是睾丸的部分实性或透照试验阴性可为钝痛，或出血引起的急性疼痛</td>
+<td>阴囊超声检查 甲胎蛋白 beta-</td>
+</tr>
+<tr>
+<td>人绒毛膜促性腺激素乳酸脱氢酶腹部CT</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="s10-h65">无痛性阴囊肿块的评估</h5>
+<h6 id="s10-h66">病史</h6>
+<p><strong>现病史</strong> 应明确症状持续时间、是否与直立位或腹内压升高有关，以及相关症状（如疼痛）的存在与否及其特征。</p>
+<p><strong>系统回顾</strong>
+应寻找可提示病因的症状，包括腹痛、厌食或呕吐（间断绞窄性的腹股沟疝）；呼吸困难及下肢水肿（提示右心衰竭）；腹部膨隆（腹水）；性欲减退、女性化及不育（睾丸萎缩伴双侧精索静脉曲张）。</p>
+<p><strong>既往史</strong>
+应明确有无可导致肿块的疾病（如右心衰竭，导致双侧淋巴水肿的腹水），已知的阴囊疾病（如睾丸肿瘤或引起鞘膜积液的附睾炎），既往盆腔手术或放疗史及腹股沟疝。</p>
+<h6 id="s10-h67">体格检查</h6>
+<p>体格检查包括可导致水肿的系统性疾病评估（如心力衰竭、腹水）及详细的腹股沟及生殖器检查。</p>
+<p>腹股沟及生殖器检查时，病人取站立位及侧卧位。进行腹股沟区视诊及触诊，尤其注意有无可复位性肿块。进行睾丸、附睾及精索触诊，以发现有无肿胀、肿块及触痛。仔细触诊可以发现这些结构上不连续的肿块。非复位性的肿块需行透照试验以明确为囊性还是实性。</p>
+<h6 id="s10-h68">危险信号</h6>
+<p>要特别注意以下情况：</p>
+<ul>
+<li>
+<p>非复位性肿块引起精索结构不清</p>
+</li>
+<li>
+<p>位于睾丸或睾丸周围的不能被透照的肿块</p>
+</li>
+</ul>
+<h6 id="s10-h69">临床表现解析</h6>
+<p>发现非复位性的可引起精索结构不清的肿块提示嵌顿性腹股沟疝。若肿块位于睾丸或贴附于睾丸，且透照试验阴性，可能为睾丸癌。</p>
+<p>其他临床表现可提供重要线索（见表
+。例如，肿块透照试验阳性，则多为囊性（如鞘膜积液、精液囊肿）。若侧卧位时肿块变小或消失，则提示精索静脉曲张、腹股沟疝或交通性鞘膜积液。鞘膜积液存在，不易通过检查发现其他肿块。少见的是，当病人侧卧位时，仍可看到精索静脉曲张，或精索静脉曲张出现在右侧时，均提示存在下腔静脉梗阻。</p>
+<h6 id="s10-h70">检查</h6>
+<p>临床评价可以明确诊断（如精索静脉曲张、淋巴水肿、腹股沟疝）。否则，需行进一步检查。在以下情况下进行多普勒超声检查：</p>
+<ul>
+<li>
+<p>诊断不明确时</p>
+</li>
+<li>
+<p>鞘膜积液存在（用于诊断引起阴囊肿块的病因）</p>
+</li>
+<li>
+<p>透照试验阴性</p>
+</li>
+</ul>
+<p>若超声证实肿块为睾丸实性肿块，需行进一步检查来排除睾丸癌（见睾丸癌:诊断），包括：</p>
+<ul>
+<li>
+<p>beta-人绒毛膜促性腺激素水平（hCG）</p>
+</li>
+<li>
+<p>甲胎蛋白</p>
+</li>
+<li>
+<p>乳酸脱氢酶水平</p>
+</li>
+<li>
+<p>腹部CT</p>
+</li>
+</ul>
+<h5 id="s10-h71">无痛性阴囊肿块的治疗</h5>
+<p>针对不同病因进行治疗。不是所有肿块均需要接受治疗。 如怀疑腹股沟疝可行复位术(见腹壁疝)。</p>
+<h5 id="s10-h72">关键点</h5>
+<ul>
+<li>
+<p>非复位性的可引起精索结构不清的肿块提示嵌顿性腹股沟疝。</p>
+</li>
+<li>
+<p>实性肿块、不透光肿块或同时存在这两种肿块均要求对睾丸癌进行评估。</p>
+</li>
+<li>
+<p>发现鞘膜积液，需明确病因。</p>
+</li>
+</ul>
+<h4 id="s10-h73">阴囊疼痛</h4>
+<p>阴囊疼痛可发生在从新生儿到老年的任何年龄的男性。</p>
+<h5 id="s10-h74">阴囊疼痛的病因</h5>
+<p>阴囊疼痛最<strong>常见的病因</strong> 包括：</p>
+<ul>
+<li>
+<p>睾丸扭转</p>
+</li>
+<li>
+<p>睾丸附件扭转</p>
+</li>
+<li>
+<p>附睾炎/附睾-睾丸炎</p>
+</li>
+</ul>
+<p>还有一些不太常见的病因（见表）。年龄、症状及其他发现可帮助确定病因。</p>
+<p>表格</p>
+<p>阴囊疼痛的原因</p>
+<p>表格</p>
+<h3 id="s10-h75"></h3>
+<p>阴囊疼痛的原因</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>阴囊疼痛的原因病因</th>
+<th>有提示意义的临床表现</th>
+<th>诊断方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>睾丸扭转</td>
+<td>突发的单侧、持续性的剧痛提睾反射消失患侧非对称性的、横向的高位睾丸主要发现在新生儿及青春期后男孩，但也可见于成年男性</td>
+<td>彩色多普勒超声</td>
+</tr>
+<tr>
+<td>附件扭转（贴附于睾丸头部的囊状无蒂结构）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>数天内亚急性疼痛睾丸上极疼痛提睾反射存在反应性鞘膜积液，蓝斑征（睾丸或附睾上部皮下可见蓝色或黑色斑点）主要见于7～14岁的男孩</td>
+<td>彩色多普勒超声</td>
+<td></td>
+</tr>
+<tr>
+<td>附睾炎或附睾睾丸炎，通常具有传染性，在青春期前男孩和老年男性中具有革兰氏阴性菌，或在性活跃男性中则为性传播感染也可为非感染性，由尿液反流入射精管引起</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>附睾或睾丸的急性或亚急性疼痛尿频、排尿困难、近期的抬举或用力提睾反射存在阴囊硬结、肿胀、红斑阴茎排泄物主要见于青春期后男孩及成年人</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>尿常规和尿培养核酸扩增试验检测 <em>淋病奈瑟菌</em> 及 <em>沙眼衣原体</em></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>输精管切除术后、急性或慢性疼痛（输精管切除术后疼痛综合征）</td>
+<td>输精管切除术史性交、射精时疼痛用力时疼痛附睾触痛、饱满</td>
+<td>临床评估</td>
+</tr>
+<tr>
+<td>外伤</td>
+<td>明确的生殖器外伤史多有肿胀、可能有睾丸内血肿或积血</td>
+<td>彩色多普勒超声</td>
+</tr>
+<tr>
+<td>腹股沟疝（绞窄性）</td>
+<td>长期无痛性肿胀病史（疝的诊断明确）出现急性或亚急性疼痛阴囊肿块、通常较大、可压缩可闻及肠鸣音非可复性</td>
+<td>临床评估</td>
+</tr>
+<tr>
+<td>免疫球蛋白A相关性血管炎（过敏性紫癜）</td>
+<td>可触及的紫癜（主要见于小腿、臀部）、关节痛、关节炎、腹痛、肾脏疾病主要见于3～15岁的男孩</td>
+<td>临床评估皮肤活检</td>
+</tr>
+<tr>
+<td>结节性多动脉炎</td>
+<td>发热、体重下降、腹痛、高血压、水肿皮肤病变包括可触及的紫癜及皮下结节可为急性或慢性可导致睾丸缺血或梗死多见于40～50岁的男性</td>
+<td></td>
+</tr>
+<tr>
+<td>血管造影受累器官活检</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>放射痛（腹主动脉瘤、尿路结石、下腰部或骶神经根撞击、盲肠后位阑尾炎、腹膜后肿瘤、疝修补术后疼痛）</td>
+<td>阴囊检查正常有时可有腹部压痛</td>
+<td></td>
+</tr>
+<tr>
+<td>根据检查结果及可疑病因而定</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>睾丸炎（多为病毒性，如流行性腮腺炎病毒、风疹病毒、柯萨奇病毒、埃可病毒、细小病毒）</td>
+<td>阴囊和腹部疼痛、恶心、发热阴囊单侧或双侧肿胀、红斑</td>
+<td></td>
+</tr>
+<tr>
+<td>急性期和恢复期病毒滴度</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Fournier坏疽（坏死性会阴筋膜炎）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>剧烈的疼痛、发热、中毒性表现、红斑、疱疹性或坏死性病变可触及的皮下积气有时有近期腹部手术史多见于有糖尿病或外周血管疾病的老年男性</td>
+<td>临床评估</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="s10-h76">阴囊疼痛的评估</h5>
+<p>由于未处理的睾丸扭转可能导致睾丸丧失，因此需要迅速进行评估、诊断和治疗。</p>
+<h6 id="s10-h77">病史</h6>
+<p><strong>现病史</strong>
+应明确疼痛部位（单侧或双侧）、起病表现（急性或亚急性）及持续时间。重要的伴随症状包括发热、排尿困难、阴茎分泌物及阴囊肿块。还应询问起病前的情况，包括外伤、用力或抬举及性接触。</p>
+<p><strong>系统回顾</strong> 应寻找可能的病因，包括紫癜样皮疹、腹痛及关节痛（IgA相关血管炎（过敏性紫癜）
+，间断性阴囊肿块、腹股沟肿胀或两者兼有（腹股沟疝），发热及腮腺肿大（流行性腮腺炎性睾丸炎），腰痛或血尿（肾结石）。</p>
+<p><strong>既往史</strong> 应明确有无已知可引起疼痛的疾病，包括疝、腹主动脉瘤、肾结石及一些严重疾病的危险因素，包括糖尿病及外周血管疾病（Fournier坏疽）。</p>
+<h6 id="s10-h78">体格检查</h6>
+<p>首先进行生命体征检查并评估疼痛程度。检查重点在腹部、腹股沟区及生殖器。</p>
+<p>进行腹部检查，明确有无触痛、肿块（包括膀胱膨胀），检查腰部有无肋脊角叩痛。</p>
+<p>病人取站立位进行腹股沟及生殖器检查。进行腹股沟区视诊及触诊，明确有无腺病、肿胀或红斑。阴茎检查应注意有无溃疡、尿道分泌物、穿孔和文身（细菌感染的来源）。阴囊检查应注意不对称性、肿胀、红斑或颜色变化、睾丸位置（水平或垂直、高位或低位）。检查双侧提睾反射。检查睾丸、附睾及精索有无肿胀及触痛。如有肿胀，行透照试验以明确肿块为囊性或实性。</p>
+<h6 id="s10-h79">危险信号</h6>
+<p>要特别注意以下情况：</p>
+<ul>
+<li>
+<p>突发的疼痛、剧痛及高位、水平方向的睾丸（睾丸扭转）</p>
+</li>
+<li>
+<p>有严重疼痛、呕吐、便秘的腹股沟区或阴囊非可复性肿块（嵌顿性腹股沟疝）</p>
+</li>
+<li>
+<p>阴囊或会阴部红斑、坏死性或水疱性皮肤病变及中毒性表现（Fournier坏疽）</p>
+</li>
+<li>
+<p>突发的疼痛、低血压、脉弱、苍白、头晕及意识障碍（腹主动脉瘤破裂）</p>
+</li>
+</ul>
+<h6 id="s10-h80">临床表现解析</h6>
+<p>重点是识别需要马上治疗的疾病。临床发现可提供重要的线索（见表）。</p>
+<p>主动脉病变及Fournier坏疽一般见于&gt;50岁的人群。其他需要紧急处理的情况可发生在任何年龄。睾丸扭转多见于新生儿及青春期后男孩，睾丸附件扭转多见于青春期前男孩（7～14岁），附睾炎多见于青少年及成人。</p>
+<p>突发的剧烈疼痛提示睾丸扭转或肾结石。附睾炎、嵌顿性疝或阑尾炎疼痛多呈渐进性。睾丸附件扭转疼痛多为中度，可持续数天，疼痛局限在上极。
+双侧疼痛提示感染（如睾丸炎、尤其是伴随发热及病毒性症状）或相关的原因。腰痛伴阴囊放射痛提示肾结石，在年龄&gt;55岁的男性，则提示腹主动脉瘤。</p>
+<p>阴囊和会阴部检查结果正常提示有牵涉痛。然后，必须对阴囊外的疾病引起注意，尤其是阑尾炎、肾结石，年龄&gt;55岁的男性患者还需要考虑腹主动脉瘤。</p>
+<p>异常的阴囊及会阴部检查发现可提示病因。有时，在附睾炎早期，触痛及硬结可局限在附睾。睾丸扭转早期，睾丸可处于高位、呈水平方向，附睾可无触痛。但是，通常睾丸和附睾都有肿胀及触痛，阴囊有水肿，通过触诊无法鉴别附睾炎和扭转。但是，睾丸扭转时提睾反射消失，也无性传播疾病症状（如STI，化脓性尿道分泌物），而两者在附睾炎时可存在。</p>
+<p>有时，腹股沟疝可在腹股沟管触及。而其他情况下，腹股沟疝与睾丸肿胀较难区分。</p>
+<p>阴囊痛性红斑不伴睾丸或附睾触痛需怀疑感染，可为 蜂窝织炎 或Fournier坏疽早期。</p>
+<p>血管炎性皮疹、腹痛及关节痛提示系统性血管炎综合征如IgA相关性血管炎或结节性多动脉炎。</p>
+<h6 id="s10-h81">检查</h6>
+<p>通常需做检查：</p>
+<ul>
+<li>
+<p>尿液分析及尿培养（所有患者）</p>
+</li>
+<li>
+<p>性传播感染（STI）检测（所有尿常规异常、有分泌物或排尿困难的患者）</p>
+</li>
+<li>
+<p>彩色多普勒超声以排除睾丸扭转（无明确的其他病因时）</p>
+</li>
+<li>
+<p>根据检查发现完善其他检查（见表）</p>
+</li>
+</ul>
+<p>尿液分析及尿培养均需检查。
+泌尿系感染（UTI）相关发现（如脓尿、细菌尿）提示附睾炎。发现提示UTI的患者和尿道分泌物或排尿困难的患者应进行STI以及UTI的其他细菌原因的检测。</p>
+<p>及时诊断睾丸扭转非常重要。若相关发现高度提示睾丸扭转，及时的手术探查比进一步检查更有价值。若无明确发现、无其他原因引起急性阴囊疼痛，可行彩色多普勒超声。若无彩色多普勒超声，可行放射性核素扫描，但敏感性及特异性较差。</p>
+<h5 id="s10-h82">阴囊疼痛的治疗</h5>
+<p>治疗因病因而异，可能需急诊手术（睾丸扭转），也可能需卧床休息（睾丸附件扭转）。若存在睾丸扭转，及时手术（发生后12小时内）很有必要。延迟手术可能导致睾丸梗死、长期睾丸损伤或睾丸丧失。手术校正睾丸位置可迅速缓解疼痛，同时行双侧睾丸固定术可避免再次扭转。</p>
+<p>镇痛剂如吗啡或其他阿片类药物可用于缓解急性疼痛。对于细菌性附睾炎或睾丸炎，需要抗生素治疗。</p>
+<h5 id="s10-h83">老年病学要点：阴囊疼痛</h5>
+<p>睾丸扭转在老年男性中并不常见，通常表现不典型，因此诊断常被延误。
+附睾炎、睾丸炎及外伤在老年男性更为常见。偶尔情况下，在老年男性，腹股沟疝、结肠穿孔或肾绞痛可引起阴囊疼痛。</p>
+<h5 id="s10-h84">关键点</h5>
+<ul>
+<li>
+<p>对于急性阴囊疼痛的病因，尤其是儿童和青少年，要想到睾丸扭转。迅速、准确的诊断很有必要。</p>
+</li>
+<li>
+<p>阴囊疼痛其他常见的原因为睾丸附件扭转及附睾炎。</p>
+</li>
+<li>
+<p>诊断不明时，可行彩色多普勒超声。</p>
+</li>
+<li>
+<p>阴囊及会阴部无异常发现时提示疼痛为牵涉痛。</p>
+</li>
+</ul>
+<h4 id="s10-h85">尿频</h4>
+<p>尿频指每天白天或晚上解尿次数很多，但尿量正常甚至少于正常。尿频可伴有尿急（即急于排尿的感觉）。尿频与多尿不同，后者指每天尿量&gt; 3L。</p>
+<h5 id="s10-h86">尿频的病理生理学</h5>
+<p>尿频多由下尿路异常引起。膀胱或尿道炎症产生尿意。但膀胱排空后，尿意并不能缓解。因此，排空膀胱后，患者仍试图排尿，但每次尿量很少。</p>
+<h5 id="s10-h87">尿频的病因</h5>
+<p>尿频有很多病因（见表），但最常见的病因包括：</p>
+<ul>
+<li>
+<p>尿路感染(UTIs)</p>
+</li>
+<li>
+<p>尿失禁</p>
+</li>
+<li>
+<p>良性前列腺增生</p>
+</li>
+<li>
+<p>尿路结石</p>
+</li>
+</ul>
+<p>表格</p>
+<p>尿频的原因</p>
+<p>表格</p>
+<h3 id="s10-h88"></h3>
+<p>尿频的原因</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>尿频的原因病因</th>
+<th>有提示意义的临床表现</th>
+<th>诊断方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>良性前列腺增生或前列腺癌</td>
+<td>进展性的排尿踌躇、尿失禁、尿流慢、尿不尽感</td>
+<td>直肠指检超声检查膀胱测压</td>
+</tr>
+<tr>
+<td>膀胱膨出</td>
+<td>尿失禁阴道胀感性交时疼痛或尿溢</td>
+<td>盆腔检查排泄性膀胱尿道造影</td>
+</tr>
+<tr>
+<td>妊娠</td>
+<td>妊娠晚期</td>
+<td>临床评估</td>
+</tr>
+<tr>
+<td>前列腺炎</td>
+<td>尿急、排尿困难、夜尿、脓性尿道分泌物伴发热、寒战、下背痛、肌痛、关节痛及会阴胀感前列腺触诊时疼痛</td>
+<td>直肠指检前列腺按摩后分泌物培养</td>
+</tr>
+<tr>
+<td>放射性膀胱炎</td>
+<td>下腹部、前列腺或会阴部癌症放疗史</td>
+<td>临床评估膀胱镜检查和活检</td>
+</tr>
+<tr>
+<td>反应性关节炎</td>
+<td>非对称的膝关节、踝关节及跖趾关节炎单侧或双侧结膜炎性接触后1～2周口唇、舌、阴茎头、手掌、足底小的无痛溃疡</td>
+<td>STI检查</td>
+</tr>
+<tr>
+<td>脊髓外伤或疾病</td>
+<td>下肢无力、肛门括约肌张力减低、肛门收缩反射消失节段性感觉丧失损伤通常临床表现明显</td>
+<td>脊柱MRI</td>
+</tr>
+<tr>
+<td>物质和药物</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>酒精</li>
+<li>咖啡因</li>
+<li>利尿剂</li>
+</ul>
+<p>| 健康人中尿频| 经验性停用致病物质（以确认尿频缓解）
+尿道狭窄| 排尿踌躇、里急后重、尿流细、无力| 尿道造影
+尿失禁| 弯腰、咳嗽或喷嚏时，不自主排尿| 膀胱测压
+尿路结石| 腰部或腹股沟绞痛| 尿液分析检查有无血尿肾脏、输尿管、膀胱超声或CT检查
+尿路感染| 排尿困难、恶臭性尿液、有时有发热、意识障碍、腰痛尤其是妇女及女童年轻性活跃男性的排尿困难和尿频（提示性传播感染）| 尿常规和尿培养STI检查
+膀胱逼尿肌过度活跃| 夜尿症、急迫性尿失禁、尿流无力，有时伴尿潴留| 膀胱测压
+STI=性传播感染。</p>
+<p>STI=性传播感染。</p>
+<h5 id="s10-h89">尿频的评估</h5>
+<h6 id="s10-h90">病史</h6>
+<p><strong>现病史</strong> 首先应询问摄入水量及尿量，以区别尿频及多尿。
+如有尿频，应询问患者症状出现的具体时间，有无刺激症状（如尿急、排尿困难）、梗阻症状（如排尿踌躇、尿流慢、排尿不尽感、夜尿）及近期的性接触。</p>
+<p><strong>系统回顾</strong> 应注意提示某些原因的症状，如发热、腰部或腹股沟痛及血尿（感染）、过期月经、乳腺肿胀、晨起恶心（妊娠）、关节炎及结膜炎（反应性关节炎）。</p>
+<p><strong>既往史</strong>
+应询问已知的病因如前列腺疾病、既往盆腔放疗或手术史。审查药物（处方药和消遣性药物）和饮食，以了解是否使用增加尿量的药剂（例如，利尿剂、酒精、含咖啡因的饮料）。</p>
+<h6 id="s10-h91">体格检查</h6>
+<p>检查重点在泌尿系统。</p>
+<p>注意任何尿道分泌物或与性传播疾病关联的病变。男性直肠指检注意前列腺大小及硬度、直肠张力。女性盆腔检查注意膀胱膨出。嘱患者咳嗽观察尿道有无尿液溢出。</p>
+<p>肋脊角触诊检查有无触痛，腹部检查有无肿块或耻骨上压痛。</p>
+<p>神经系统检查下肢肌无力及感觉丧失。</p>
+<h6 id="s10-h92">危险信号</h6>
+<p>要特别注意以下情况：</p>
+<ul>
+<li>
+<p>下肢无力或脊髓损伤的迹象（例如，横断性感觉丧失，肛门括约肌张力和肛门收缩反射消失）</p>
+</li>
+<li>
+<p>发热和背痛</p>
+</li>
+</ul>
+<h6 id="s10-h93">临床表现解析</h6>
+<p>排尿困难提示尿频由泌尿系感染（UTI）或结石所致。既往盆腔手术提示
+尿失禁。尿流无力、夜尿或两者兼有提示良性前列腺增生（BPH）。在健康年轻人，尿频可能由过度饮酒或咖啡因饮料引起。
+肉眼血尿在年轻患者提示UTI和结石，在老年患者则提示泌尿生殖系统癌。</p>
+<h6 id="s10-h94">检查</h6>
+<p>所有病人需行尿液分析及尿培养，两种检查均很方便，可发现感染或血尿。</p>
+<p>膀胱镜、膀胱测压及尿道造影可用于诊断膀胱炎、膀胱出口梗阻及膀胱膨出。前列腺特异性抗原水平测定、超声检查以及前列腺活检可能是必要的，尤其是在老年男性中，以区分良性前列腺增生与前列腺癌。</p>
+<h5 id="s10-h95">尿频的治疗</h5>
+<p>治疗因病因不同而异。</p>
+<h5 id="s10-h96">老年医学精要: 尿频</h5>
+<p>在老年男性，尿频通常由继发于前列腺增大或前列腺癌的膀胱颈梗阻引起。这些患者通常需要进行膀胱超声扫描，以确定排尿后残余尿量。尿路感染或使用利尿剂在男女两性中都可能是原因。</p>
+<h5 id="s10-h97">关键点</h5>
+<ul>
+<li>
+<p>泌尿系感染是儿童或妇女尿频最常见的原因。</p>
+</li>
+<li>
+<p>在&gt;50岁及以上的男性中，前列腺疾病是常见原因。</p>
+</li>
+<li>
+<p>在健康人中，过多摄入咖啡因可导致尿频。</p>
+</li>
+</ul>
+<h3 id="s10-h98">良性前列腺疾病</h3>
+<h4 id="s10-h99">良性前列腺增生</h4>
+<h5 id="s10-h100">(良性前列腺肥大)</h5>
+<p>良性前列腺增生是尿道周围前列腺的良性腺瘤样增生。症状为膀胱出口梗阻的表现——尿流细弱、排尿不畅、尿频、夜尿、排尿不尽、终末滴沥、溢出性尿失禁和完全尿潴留。有时，由于长期膀胱变化，可能会出现尿频或急迫性尿失禁等其他症状。诊断主要基于症状；需结合膀胱镜、经直肠超声或其他影像学检查。尿动力学检查有助于评估BPH的严重程度并指导治疗。治疗方案包括
+5α-还原酶抑制剂、α-受体阻滞剂、他达拉非、微创手术和外科手术。</p>
+<p>症状是根据国际前列腺症状评分（也称为美国泌尿外科协会症状评分；参见表）确定的。使用前列腺体积&gt;35mL和中重度 IPSS/AUASS
+的标准，55至74岁无前列腺癌男性中
+BPH的患病率为19%。若将最大尿流率10mL/s和排尿后残余尿容量&gt;50mL的标准也纳入在内，则患病率仅4%。根据尸检研究，良性前列腺增生（BPH）的患病率从31至40岁男性的8%增加到51至60岁男性的40至50%，再到年龄&gt;80岁的男性的&gt;80%
+(1)。</p>
+<p>表格</p>
+<p>美国泌尿科协会良性前列腺增生症状评分</p>
+<p>表格</p>
+<h3 id="s10-h101"></h3>
+<p>美国泌尿科协会良性前列腺增生症状评分</p>
+<p>美国泌尿科协会良性前列腺增生症状评分| 评分|
+---|---|---
+过去一个月| 从未有| 20％的时候| &lt;&gt;50％的时候| 约50％的时候| &gt; 50%的时候| 总是有此情况
+是否经常有尿不尽感？| 0| 1| 2| 3| 4| 5
+排尿后2小时内是否又想排尿？| 0| 1| 2| 3| 4| 5
+是否经常有间断性排尿？| 0| 1| 2| 3| 4| 5
+是否经常有憋尿困难？| 0| 1| 2| 3| 4| 5
+是否经常有尿线变细现象？| 0| 1| 2| 3| 4| 5
+是否经常需要用力使劲才能开始排尿？| 0| 1| 2| 3| 4| 5
+从入睡到早起一般需要起来排几次尿？| 无=0| 1次=1| 2次=2| 3次=3| 4次=4| ≥5次= 5
+美国泌尿科协会症状评分=总分______
+症状评分:</p>
+<ul>
+<li>症状轻微：1~7分</li>
+<li>症状中等：8~19分</li>
+<li>症状严重：20~35分</li>
+</ul>
+<p>Adapted from Barry MJ, Fowler FJ, O’Leary MP, et al: The American Urological
+Association symptom index for benign prostatic hyperplasia.J Urol
+197(2S):S189-S197, 2017.doi: 10.1016/j.juro.2016.10.071</p>
+<p>症状评分:</p>
+<ul>
+<li>症状轻微：1~7分</li>
+<li>症状中等：8~19分</li>
+<li>症状严重：20~35分</li>
+</ul>
+<p>Adapted from Barry MJ, Fowler FJ, O’Leary MP, et al: The American Urological
+Association symptom index for benign prostatic hyperplasia.J Urol
+197(2S):S189-S197, 2017.doi: 10.1016/j.juro.2016.10.071</p>
+<p>病因不明，可能与随年龄增长引起的激素改变有关。</p>
+<p>临床计算器</p>
+<h5 id="s10-h102">参考文献</h5>
+<ol>
+<li>1.Berry SJ, Coffey DS, Walsh PC, Ewing LL.The development of human benign prostatic hyperplasia with age. <em>J Urol</em> 1984;132(3):474-479.doi:10.1016/s0022-5347(17)49698-4</li>
+</ol>
+<h5 id="s10-h103">BPH的病理生理</h5>
+<p>前列腺尿道周围区域内出现的多发性纤维腺瘤样结节，可能源自尿道周围腺体，而不是发生在真正的纤维肌性前列腺（外科包膜），后者被不断生长的结节挤到一旁。</p>
+<p>当前列腺部的尿道管腔狭窄并延长时，尿液流出逐渐受阻。排尿压力增加和膀胱扩张，使膀胱逼尿肌肥大、小梁形成、小房形成和憩室。膀胱排空不完全引起尿淤积，易形成结石和感染。长期尿路梗阻，即使是不完全性梗阻，也可能导致肾盂积水并损害肾功能。</p>
+<h5 id="s10-h104">BPH的症状和体征</h5>
+<h6 id="s10-h105">下尿路症状</h6>
+<p>良性前列腺增生(BPH)的症状包括一系列渐进性症状，统称为下尿路症状（LUTS）：</p>
+<ul>
+<li>
+<p>尿频</p>
+</li>
+<li>
+<p>尿急</p>
+</li>
+<li>
+<p>夜尿</p>
+</li>
+<li>
+<p>踌躇</p>
+</li>
+<li>
+<p>间歇性</p>
+</li>
+</ul>
+<p>症状分为与储尿相关的症状和与排尿相关的症状。</p>
+<p>储尿期症状包括夜尿、尿急、尿频及尿失禁。储存症状源于膀胱排空不完全和快速充盈，以及膀胱壁的变化刺激膀胱产生排空欲望。</p>
+<p>排尿症状包括尿流微弱或间断、用力、迟疑、排尿末期或排尿后滴尿、排尿不尽和尿液喷溅/分叉。排尿症状是由于膀胱阻塞导致尿流减少和无力。</p>
+<p>通常不会出现疼痛和排尿痛，但膀胱过度活动可能会导致排尿时不适，这种不适常常在阴茎尖端感觉到。尽力排尿可引起前列腺尿道和膀胱三角的表浅静脉充血，血管破裂可出现血尿。尽力排尿也可引起血管迷走神经性晕厥，长时间可引起痔静脉扩张或腹股沟疝。</p>
+<h6 id="s10-h106">尿潴留</h6>
+<p>部分患者可出现急性完全性尿潴留，出现明显腹部不适感和膀胱扩张。以下原因可导致尿潴留：</p>
+<ul>
+<li>
+<p>长期憋尿</p>
+</li>
+<li>
+<p>制动</p>
+</li>
+<li>
+<p>受寒</p>
+</li>
+<li>
+<p>使用麻醉药、抗胆碱能药、拟交感神经药、阿片类药或饮酒</p>
+</li>
+<li>
+<p>泌尿道感染引起前列腺肿大</p>
+</li>
+</ul>
+<p>如果膀胱扩张，可以在腹部检查时触诊或叩诊检查。</p>
+<h6 id="s10-h107">症状评分</h6>
+<p>症状可以通过评分来量化，如美国泌尿科协会的7个问题症状评分（见表）。该评分还允许临床医生监测症状的进展情况：</p>
+<ul>
+<li>
+<p>症状轻微：1~7分</p>
+</li>
+<li>
+<p>症状中等：8~19分</p>
+</li>
+<li>
+<p>症状严重：20~35分</p>
+</li>
+</ul>
+<p>生活质量评分（QOL）有助于将症状与患者的困扰程度联系起来。国际前列腺症状评分（IPSS）生活质量评分可以推动治疗决策（1）。</p>
+<p>国际前列腺症状评分（IPSS）中的单个“困扰问题”已被发现是预测下尿路症状（如前列腺增生症患者所经历的症状）患者生活质量（QOL）的一个特别有用的指标（2）：</p>
+<p>如果你余生都要继续忍受你现在这种泌尿系统疾病，你会有什么感觉？</p>
+<ul>
+<li>
+<p>0 = 欣喜</p>
+</li>
+<li>
+<p>1 = 满意</p>
+</li>
+<li>
+<p>2 = 大多满意</p>
+</li>
+<li>
+<p>3 = 满意与不满意各占一半</p>
+</li>
+<li>
+<p>4 = 大多不满意</p>
+</li>
+<li>
+<p>5 = 不高兴</p>
+</li>
+<li>
+<p>6 = 糟糕</p>
+</li>
+</ul>
+<h6 id="s10-h108">直肠指检</h6>
+<p>直肠指检前列腺常肥大、无触痛，橡皮样质地，许多情况下中沟往往消失。但直肠指检（DRE）判断的前列腺大小可能具有误导性：看似小的前列腺可能引起梗阻，而大的前列腺可能无症状。前列腺的内部结构，如前列腺膀胱内突出，无法通过直肠指检发现。然而，直肠指检可以提供一些前列腺大小的信息，并指导评估下一步的决定。前列腺中坚硬或硬化的部位可能提示前列腺癌。</p>
+<h6 id="s10-h109">症状参考资料</h6>
+<ol>
+<li>
+<p>1.Pinto JD, He HG, Chan SW, Wang W.Health-related quality of life and psychological well-being in men with benign prostatic hyperplasia: An integrative review. <em>Jpn J Nurs Sci</em> 2016;13(3):309-323.doi:10.1111/jjns.12115</p>
+</li>
+<li>
+<p>2.Hopland-Nechita FV, Andersen JR, Beisland C.IPSS "bother question" score predicts health-related quality of life better than total IPSS score. <em>World J Urol</em> 2022;40(3):765-772.doi:10.1007/s00345-021-03911-2</p>
+</li>
+</ol>
+<h5 id="s10-h110">良性前列腺增生（BPH）的诊断</h5>
+<ul>
+<li>
+<p>良性前列腺增生（BPH）的下尿路症状</p>
+</li>
+<li>
+<p>直肠指检（DRE）</p>
+</li>
+<li>
+<p>尿检与尿液培养</p>
+</li>
+<li>
+<p>前列腺特异性抗原水平</p>
+</li>
+<li>
+<p>尿流速计与膀胱超声</p>
+</li>
+</ul>
+<p>良性前列腺增生（BPH）的诊断依据定义应基于组织学证据。然而，通常情况下，如果患者出现与BPH相符的下尿路症状，临床医生会诊断为"BPH"。良性前列腺增生(BPH)的下尿路症状同样可由其他疾病所引起，包括感染、前列腺癌和膀胱过度活动症。此外，BPH和前列腺癌可共存。</p>
+<p>由于许多疗法都取决于前列腺的大小，因此直肠指检有助于确认前列腺增大和发现其他异常。虽然前列腺触痛明显提示存在感染，但良性前列腺增生（BPH）和前列腺癌患者的直肠指检（DRE）结果常常存在重叠现象。虽然癌症可能导致坚硬、结节状、不规则增大的前列腺，但大多数癌症、BPH或两者兼有的患者的前列腺触感为良性增大。因此，对于出现症状或可触及前列腺异常的患者，应考虑进行进一步检查。</p>
+<p>通常会进行尿液分析和尿培养以排除血尿和感染，并检测血清前列腺特异性抗原 (PSA) 水平。前列腺增生可能导致 PSA
+水平升高，但应及时评估是否存在前列腺癌。</p>
+<p>中度或重度梗阻症状的男性也可能接受尿流率测定（一项客观测量尿量和尿流率的检查）以及通过膀胱超声测量排尿后残余尿量。尿流速15mL/秒提示尿道梗阻，残余尿量&gt;100mL提示尿潴留。</p>
+<h6 id="s10-h111">前列腺特异性抗原（PSA）水平</h6>
+<p>评价血前列腺特异性抗原（PSA）水平往往较复杂。前列腺特异抗原水平受多种因素影响，包括年龄、前列腺大小、炎症、感染、尿潴留、近期器械检查、前列腺梗塞和癌症。因此，对于因良性前列腺增生症而出现下尿路症状的男性，发现前列腺特异性抗原（PSA）升高并不罕见，此数值应结合整个临床情况进行解读（1）。一般来说，如果PSA水平</p>
+<blockquote>
+<p>4 ng/mL (4 mcg/L），建议进一步讨论/共同协商决定做其他检查或活检。</p>
+</blockquote>
+<p>对年龄50岁男性或前列腺癌高危人群，可能使用较低的截断值（PSA&gt;2.5ng/mL[2.5
+mcg/L]）。其他指标如PSA升高速率、游离与结合PSA比值及其他标志物可能有助诊断（另见前列腺癌筛查与诊断）。</p>
+<h6 id="s10-h112">其他检查</h6>
+<p>必须根据临床判断来评估是否需要进一步检查。最新的美国泌尿科协会指南（2）建议在进行手术干预之前评估前列腺的大小和形态。评估前列腺解剖结构有多种方法可供选择。可能包括</p>
+<ul>
+<li>
+<p>包括前列腺的CT、超声或MRI成像（即骨盆视图）</p>
+</li>
+<li>
+<p>为其他原因而进行的检查，包括前列腺，例如在评估前列腺癌时进行前列腺活检时的经直肠超声检查。</p>
+</li>
+<li>
+<p>膀胱镜</p>
+</li>
+</ul>
+<p>当可用时，CT和MRI可以提供有关前列腺大小和形状的信息，以及任何与出口梗阻相关的膀胱改变信息，如膀胱壁增厚和/或存在膀胱结石或憩室。膀胱出口梗阻导致的上尿路异常包括输尿管末端上移（鱼钩征）、输尿管扩张和肾盂积水。已知对比剂过敏或血肌酐升高的患者可优先选择超声检查，因其避免了辐射和静脉注射对比剂暴露。</p>
+<p>膀胱镜检查（无论是否配合尿动力学检查）对于寻找尿道狭窄等其他梗阻原因以及在需要手术时确定最佳手术方案都很有帮助。有创或无创尿动力学检查可以在有或没有荧光镜引导下进行。这些测试测量膀胱在充盈和排空过程中的压力，可以显示排空所需的压力大小。他们还可以区分由梗阻引起的储尿期症状与由原发性膀胱过度活动症引起的储尿期症状，例如神经系统疾病引起的储尿期症状。</p>
+<h6 id="s10-h113">诊断参考</h6>
+<ol>
+<li>
+<p>1.Oesterling JE, Jacobsen SJ, Chute CG, et al.Serum prostate-specific antigen in a community-based population of healthy men.Establishment of age-specific reference ranges. <em>JAMA</em> 1993;270(7):860-864.</p>
+</li>
+<li>
+<p>2.Sandhu JS, Bixler BR, Dahm P, et al.Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia (BPH): AUA Guideline Amendment 2023. <em>J Urol</em> 2024;211(1):11-19.doi:10.1097/JU.0000000000003698</p>
+</li>
+</ol>
+<h5 id="s10-h114">BPH的治疗</h5>
+<ul>
+<li>
+<p>致病药物的识别和去除（例如，抗胆碱能药、交感神经兴奋药、阿片类药物）</p>
+</li>
+<li>
+<p>药物试验包括α-肾上腺素能阻滞剂（如特拉唑嗪、多沙唑嗪、坦索罗辛、阿夫唑嗪、西洛多辛）、5α-还原酶抑制剂（非那雄胺、度他雄胺）或磷酸二酯酶5抑制剂他达拉非（尤其合并勃起功能障碍时）；也可联用5α-还原酶抑制剂与α受体阻滞剂等药物。</p>
+</li>
+<li>
+<p>程序性干预手段，涵盖从微创门诊操作到外科治疗</p>
+</li>
+<li>
+<p>有时对于正在接受BPH药物治疗的患者，可使用β3激动剂维贝格隆治疗膀胱过度活动症状</p>
+</li>
+</ul>
+<h6 id="s10-h115">尿潴留</h6>
+<p>明显的尿潴留应当迅速减压。首先尝试插入标准导尿管；如果标准导尿管无法插入，可使用带coudé尖头的导尿管。若该导管无法通过，则需行柔性膀胱镜检查。插入丝状探条和扩张器（用于逐步开放尿道的导引器和扩张器）并不常见，但如果需要，只能由泌尿科医生或经过培训的人员进行操作。经尿道操作失败者也可应用经皮耻骨上膀胱减压。</p>
+<h6 id="s10-h116">药物治疗</h6>
+<p>对部分梗阻症状明显的患者，应停用所有抗胆碱能药、拟交感神经药（大多可从非处方药获得）和阿片样物质，用抗生素治疗感染。有时在泌尿科医生的指导下，可能会使用一些抗胆碱能药物。</p>
+<p>对于轻度至中度梗阻症状的患者，alpha-
+肾上腺素能阻滞剂（如特拉唑嗪，多沙唑嗪，坦索罗辛，阿夫唑嗪）可减少排尿问题。5α-还原酶抑制剂（如非那雄胺、度他雄胺）可在数月内减小前列腺体积，缓解排尿问题，尤其适用于前列腺体积较大（&gt;30mL）的患者。两种药物联合应用效果优于单药使用
+(1)。对于男性同时伴发勃起功能障碍，每日他达拉非可能有助于缓解这两个情况。许多OTC补充剂和传统替代制剂被推广用于治疗BPH，但没有任何一种，包括经过彻底研究的锯棕榈，被证明比安慰剂更有效。</p>
+<p>对于接受良性前列腺增生症（BPH）药物治疗且伴有膀胱过度活动症（OAB）症状的男性，β3激动剂维比格隆可能会有所帮助。</p>
+<h6 id="s10-h117">手术治疗</h6>
+<p>若患者对药物治疗无效，或出现并发症，如复发性尿路感染、尿路结石、严重膀胱功能障碍或上尿路扩张等，可考虑手术治疗(1)。经尿道前列腺电切术（TURP）是历史标准（2、3）。勃起功能和节制能力通常保持不变，尽管约5%至10%的患者经历了一些急性术后问题，最常见的是逆行射精。TURP术后勃起功能障碍的发生率为1%～35%，尿失禁的发生率为1%～3%。然而，技术进步如双极电切镜的使用，允许使用盐水灌洗，可避免溶血和低钠血症发生，已大大提高了TURP的安全性。TURP术后大约10%的男性由于前列腺持续增生，在10年内需要再次手术
+(1)。</p>
+<p>TURP 的手术替代方案包括各种激光消融技术和机器人方法，包括单纯前列腺切除术和水刀治疗。较大的前列腺（通常&gt;
+75克）通常采用单纯开放或机器人辅助前列腺切除术、内镜剜除术（钬激光前列腺剜除术[HoLEP]或二极管激光前列腺内镜剜除术[DiLEP]）、其他激光消融疗法、高压水射流或其他替代手术进行治疗。所有手术方法通常都要求术后导尿管引流1～7天。</p>
+<h6 id="s10-h118">其他疗法</h6>
+<p>前列腺切除手术的替代方案，通常被称为MIST（微创手术技术），包括激光消融治疗、微波热疗、高强度聚焦超声、经尿道针消融、射频汽化、加压水射流治疗、加热蒸汽注射治疗、尿道提升术、临时植入装置、尿道内支架和前列腺动脉栓塞术（PAE）。</p>
+<p>所有这些治疗方法都会破坏组织或血液供应，通常在手术后30天或更长时间内随着组织被吸收而实现改善，从而形成一个更通畅的通道。这些方法通常比切除组织的手术效果更为有限。然而，虽然它们在提高尿流率和减小前列腺大小方面的效果较弱，但它们产生的负面影响较少，如尿失禁和逆行射精。对某些男性来说，其中某些治疗方法可能比药物治疗更可取。对于难治性血尿患者，前列腺动脉栓塞术（PAE）可能是理想的首选治疗方法（4）。</p>
+<p>在医生的办公室或门诊手术中心使用局部麻醉或镇静进行许多这些手术的选择使它们成为有吸引力的选择，特别是对于那些不适合麻醉和/或手术的患者。接受其中任何一种手术并不能避免将来症状持续时需要进行更具侵入性的手术。</p>
+<h6 id="s10-h119">治疗参考文献</h6>
+<ol>
+<li>
+<p>1.Sandhu JS, Bixler BR, Dahm P, et al.Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia (BPH): AUA Guideline Amendment 2023. <em>J Urol</em> 211(1):11-19, 2024.doi:10.1097/JU.0000000000003698</p>
+</li>
+<li>
+<p>2.Lerner LB, McVary KT, Barry MJ, et al: Management of benign prostatic hyperplasia/lower urinary tract symptoms: AUA Guideline part I, initial work-up and medical management.<em>J Urol</em> 206:806, 2021.</p>
+</li>
+<li>
+<p>3.Lerner LB, McVary KT, Barry MJ, et al: Management of lower urinary tract symptoms attributed to benign prostatic hyperplasia: AUA Guideline part II — Surgical evaluation and treatment.<em>J Urol</em> 206(4):818-826, 2021.doi: 10.1097/JU.0000000000002184</p>
+</li>
+<li>
+<p>4.Dias US, Liberato de Moura MR, Viana PCC, et al: Prostatic artery embolization: Indications, preparation, techniques, imaging evaluation, reporting, and complications.<em>RadioGraphics</em> Published online: August 20, 2021.https://doi.org/10.1148/rg.2021200144</p>
+</li>
+</ol>
+<h5 id="s10-h120">关键点</h5>
+<ul>
+<li>
+<p>良性前列腺增生（BPH）在老龄中极为常见，但仅有时引起症状。</p>
+</li>
+<li>
+<p>急性尿潴留可因长期憋尿、固定、尿路感染或使用麻醉剂、抗胆碱药、拟交感药、阿片类或酒精而引发。</p>
+</li>
+<li>
+<p>有症状的患者应该进行尿液分析，以确定是否需要治疗感染或评估血尿。</p>
+</li>
+<li>
+<p>直肠指检和前列腺特异性抗原测定可提供前列腺大小和解剖异常的信息，并有助于确定是否需要影像学检查。</p>
+</li>
+<li>
+<p>考虑使用α-肾上腺素能受体阻断剂（如特拉唑嗪、多沙唑嗪、坦索罗辛、阿夫唑嗪）、5α-还原酶抑制剂（如非那雄胺、度他雄胺），或他达拉非来缓解令人烦恼的梗阻症状，尤其是如果伴有勃起功能障碍。</p>
+</li>
+<li>
+<p>如果症状在药物治疗后仍然持续，患者不希望使用药物，或BPH导致并发症（例如，反复出现的结石或感染、膀胱功能障碍、上尿路扩张），考虑转诊至泌尿科医生进行手术干预。</p>
+</li>
+<li>
+<p>对于患有前列腺增生症的男性需谨慎使用抗胆碱药、拟交感神经药和阿片类药物。</p>
+</li>
+</ul>
+<h4 id="s10-h121">前列腺脓肿</h4>
+<p>前列腺脓肿为 急性细菌性前列腺炎的并发症，表现为前列腺局部的脓肿。</p>
+<p>常见的病原体为需氧革兰氏阴性杆菌，其次为 <em>Staphylococcus aureus</em> （金黄色葡萄球菌）。</p>
+<p>接受过放射治疗（包括近距离放射治疗即放射性种子植入）的前列腺癌患者，可能会有较高的脓肿形成风险。钠-葡萄糖协同转运蛋白-2 (SGLT2)
+抑制剂的广泛使用已被证明会增加尿路感染和生殖器感染的风险，并可能增加前列腺脓肿的风险（1）。</p>
+<h5 id="s10-h122">参考文献</h5>
+<ol>
+<li>1.Liu J, Li L, Li S, et al.Effects of SGLT2 inhibitors on UTIs and genital infections in type 2 diabetes mellitus: a systematic review and meta-analysis. <em>Sci Rep</em> 2017;7(1):2824.doi:10.1038/s41598-017-02733-w</li>
+</ol>
+<h5 id="s10-h123">前列腺脓肿的症状</h5>
+<p>常见症状可能与尿路感染的症状相似，包括</p>
+<ul>
+<li>
+<p>尿频</p>
+</li>
+<li>
+<p>排尿困难</p>
+</li>
+<li>
+<p>尿潴留</p>
+</li>
+<li>
+<p>会阴部压迫感或疼痛</p>
+</li>
+</ul>
+<p>急性附睾炎的表现、血尿和脓性尿道分泌物很少见。发热有时存在。</p>
+<p>直肠检查可披露前列腺压痛及波动感，但前列腺肿大往往是唯一的异常，有时感觉正常。</p>
+<h5 id="s10-h124">前列腺脓肿的诊断</h5>
+<ul>
+<li>前列腺超声、膀胱镜</li>
+</ul>
+<p>对持续性会阴部疼痛、已接受抗感染治疗仍有持续性或再发性泌尿道感染患者，应怀疑脓肿的可能。这些患者应行前列腺超声检查，可能的话，行膀胱镜检查。</p>
+<p>然而，许多脓肿是在因其他原因进行的计算机断层扫描（CT）成像、前列腺手术或内窥镜检查中意外发现的；侧叶突出至前列腺尿道或在器械操作中破裂时，脓肿就会显现出来。虽然脓尿和菌尿常见，但尿检也可能是正常的。某些患者血培养阳性。</p>
+<h5 id="s10-h125">治疗前列腺脓肿</h5>
+<ul>
+<li>
+<p>抗生素</p>
+</li>
+<li>
+<p>引流</p>
+</li>
+</ul>
+<p>治疗包括适当的抗生素治疗和经尿道分泌物引流，或经会阴吸引和引流。在等待培养结果期间，经验性抗生素治疗开始使用氟喹诺酮类药物（例如，环丙沙星），这种药物对前列腺有高组织渗透性。</p>
+<h4 id="s10-h126">前列腺炎</h4>
+<p>前列腺炎是一系列表现为刺激性或梗阻性尿路症状和会阴部疼痛的前列腺疾病。有些是前列腺的细菌感染所致，有些是机制不清的某些非感染性炎症因素，或是由于泌尿生殖器隔膜痉挛，或是共同作用的结果。主要根据临床症状诊断，结合前列腺按摩前后尿液的镜检和培养。若是由细菌感染引起，则用抗生素治疗。非细菌性原因的治疗方法包括温水坐浴、肌肉松弛剂、抗炎药、包括选择性血清素再摄取抑制剂
+(SSRI) 在内的抗焦虑药以及盆底物理治疗。</p>
+<h5 id="s10-h127">前列腺炎的病因</h5>
+<p>前列腺炎可为细菌性或更常见的非细菌性。但鉴别细菌性或非细菌性前列腺炎比较困难，特别是慢性前列腺炎患者。</p>
+<p><strong>细菌性前列腺炎</strong> 可为急性或慢性，通常由典型的尿道病原体（如 <em>Klebsiella</em> [克雷伯杆菌]、 <em>Proteus</em>[变形杆菌]、
+<em>Escherichia coli</em>[大肠杆菌]）以及
+<em>Chlamydia</em>[衣原体]引起。但这些病原体如何进入并感染前列腺目前仍不明确。慢性感染可能是由抗生素未能清除的隐匿细菌引起的，例如在前列腺钙化患者中可能发生这种情况。</p>
+<p><strong>非细菌性前列腺炎</strong>
+可为炎性或非炎性。机制不明，可能与尿道括约肌不完全舒张和排尿协同失调有关。其造成的尿路压力增加，导致尿液反流入前列腺（触发炎症反应）或骨盆自主活动增加引起非炎症性慢性疼痛。</p>
+<h5 id="s10-h128">前列腺炎的分类</h5>
+<p>前列腺炎可分为四大类
+(见表)。主要根据临床表现与2次尿液标本是否有感染和炎症分类。第一次留取中段尿。然后对患者进行前列腺指检后迅速排尿，前10mL尿液作为第二次尿液标本。尿培养中有细菌生长定义为感染，尿液分析中出现白细胞为炎症。不使用前列腺痛名称指代无炎症的前列腺炎。</p>
+<p>表格</p>
+<p>前列腺炎NIH共识分类系统</p>
+<p>表格</p>
+<h3 id="s10-h129"></h3>
+<p>前列腺炎NIH共识分类系统</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>前列腺炎NIH共识分类系统数字编码</th>
+<th>分类</th>
+<th>特征</th>
+<th>尿检发现</th>
+<th>前列腺按摩前</th>
+<th>前列腺按摩后</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>I</td>
+<td>急性细菌性前列腺炎</td>
+<td>急性尿路感染的症状</td>
+<td>WBC</td>
+<td>+/−</td>
+<td>+</td>
+</tr>
+<tr>
+<td>细菌</td>
+<td>+/−</td>
+<td>+</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>II</td>
+<td>慢性细菌性前列腺炎</td>
+<td>同样病原体的再发尿路感染</td>
+<td>WBC</td>
+<td>+/−</td>
+<td>+</td>
+</tr>
+<tr>
+<td>细菌</td>
+<td>+/−</td>
+<td>+</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>III</td>
+<td>慢性前列腺炎/慢性盆腔疼痛综合征</td>
+<td>主要症状疼痛、排尿和性功能障碍</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>IIIa</td>
+<td>炎症</td>
+<td>WBC</td>
+<td>−</td>
+<td>+</td>
+<td></td>
+</tr>
+<tr>
+<td>细菌</td>
+<td>−</td>
+<td>−</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>IIIb</td>
+<td>非炎症性的*</td>
+<td>WBC</td>
+<td>−</td>
+<td>−</td>
+<td></td>
+</tr>
+<tr>
+<td>细菌</td>
+<td>−</td>
+<td>−</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>IV</td>
+<td>无症状炎症性前列腺炎</td>
+<td>因其他原因行泌尿道检查（如前列腺活检、精液分析）时偶然发现</td>
+<td>WBC</td>
+<td>−</td>
+<td>+</td>
+</tr>
+<tr>
+<td>细菌</td>
+<td>−</td>
+<td>−</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>*以往叫做前列腺痛。</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>+/−意味着可能有；+意味着有；−意味着无。</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>NIH ＝ 美国国立卫生研究院；WBC=白细胞。</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Data from Krieger JN, Nyberg L, Nickel JC: NIH consensus definition and</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>classification of prostatitis.<em>JAMA</em> 282:236–237, 1999.</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>*以往叫做前列腺痛。
++/−意味着可能有；+意味着有；−意味着无。
+NIH ＝ 美国国立卫生研究院；WBC=白细胞。
+Data from Krieger JN, Nyberg L, Nickel JC: NIH consensus definition and
+classification of prostatitis.<em>JAMA</em> 282:236–237, 1999.</p>
+<h5 id="s10-h130">前列腺炎的症状和体征</h5>
+<p>不同类型的前列腺炎症状不一，但典型的症状都包括不同程度的尿路刺激症状或梗阻及疼痛。尿路刺激症状表现为频率和紧迫感、膀胱排空不完全的感觉、排尿后不久需要再次排空或夜尿。典型的表现为会阴部疼痛，阴茎顶端、下背部或睾丸部也可感觉疼痛。有些患者主诉射精疼痛。</p>
+<p><strong>急性细菌性前列腺炎</strong>
+常引起全身表现，如发热、寒战、不适、肌痛。前列腺有触痛，局部或弥漫性肿胀、变软和（或）变硬。可出现全身脓毒血症的表现，伴心动过速、呼吸急促和有时有低血压。</p>
+<p><strong>慢性细菌性前列腺炎</strong> 是反复的前列腺感染，伴或不伴每次感染的完全缓解。慢性细菌性前列腺炎的症状和体征轻于急性前列腺炎。</p>
+<p><strong>慢性前列腺炎/慢性盆腔疼痛综合征</strong>
+通常以疼痛为主要症状，包括排尿和射精时的疼痛。不适感常非常明显而影响生活质量。也可出现尿路刺激或梗阻的症状。指检发现前列腺可有触痛但通常无变软或肿胀。临床上炎症和非炎症性慢性前列腺炎/慢性盆腔疼痛综合征很相似。</p>
+<p><strong>无症状炎症性前列腺炎</strong> 无临床症状，常因评估其他前列腺疾病时在尿液中发现白细胞或前列腺活检/术后组织学检查而偶然发现。</p>
+<h5 id="s10-h131">前列腺炎的诊断</h5>
+<ul>
+<li>
+<p>尿液分析</p>
+</li>
+<li>
+<p>除非急性细菌性前列腺炎，进行前列腺按摩</p>
+</li>
+<li>
+<p>通常是排除性诊断</p>
+</li>
+</ul>
+<p>Ⅰ、Ⅱ、Ⅲ型前列腺炎可根据临床疑诊。尿道炎、直肠周围脓肿或尿路感染也可有相似的症状。直肠指检对前列腺的触诊仅有助于1型（急性细菌性前列腺炎）的诊断。然而，对于II型、III型或IV型患者进行直肠检查可能会发现直肠张力增加，肛门括约肌无法放松。对于这些患者，会阴部受压可能引起压痛和疼痛。</p>
+<p>伴急性细菌性前列腺炎典型症状和体征的发热患者，中段尿样本中通常有白细胞和细菌。一般不必再进行前列腺按摩以获取按摩后的尿液标本，对患者可能有危险（虽然尚未证实）。可能导致菌血症。同样道理，直肠检查必须轻巧。对有毒性症状表现（如发热、严重乏力、意识障碍和定向障碍、低血压、四肢冰凉）的患者应行血培养。对于没有这些发现的患者，按摩前后的尿样足以进行诊断。</p>
+<p>对于对抗生素治疗反应不佳的急性或慢性细菌性前列腺炎患者，可能需要通过经直肠超声、增强盆腔计算机断层扫描（CT），有时还需进行膀胱镜检查来排除前列腺脓肿或精囊破坏及炎症。</p>
+<p>对于Ⅱ、Ⅲ、Ⅳ（非急性前列腺炎）型的患者，可考虑进行膀胱镜、尿细胞学（如存在血尿）与尿动力学检测（如怀疑存在神经性异常或逼尿肌-括约肌协同失调）。</p>
+<h5 id="s10-h132">治疗前列腺炎</h5>
+<ul>
+<li>治疗因病因而异。</li>
+</ul>
+<h6 id="s10-h133">急性细菌性前列腺炎</h6>
+<p>无毒性症状的患者可在家里接受抗生素、卧床休息、止痛药、大便软化剂及水化治疗。
+在尿培养和药敏结果出来之前，予氟喹诺酮类药物（环丙沙星500mg，口服，一日2次或氧氟沙星300mg，口服，一日2次）通常有效。若治疗反应良好，可继续治疗约30天以防止慢性细菌性前列腺炎。</p>
+<p>如怀疑有菌血症或脓毒血症，患者应住院治疗并静脉注射广谱抗生素（如，氨苄西林加庆大霉素）。培养标本送检后，立即开始抗生素治疗，直到细菌药敏结果出来。如果临床疗效满意，可继续静脉给药直到病人24～48小时无发热，随后改口服治疗4周。</p>
+<p>辅助治疗包括非甾体抗炎药以及潜在的alpha-受体阻断剂（如存在膀胱排空障碍）和坐浴等支持疗法。罕见发生的前列腺脓肿，需要手术引流。</p>
+<h6 id="s10-h134">慢性细菌性前列腺炎</h6>
+<p>慢性细菌性前列腺炎应接受口服抗生素，如氟喹诺酮类药物至少6周。根据细菌培养结果治疗，培养结果可疑或阴性的患者，应用经验性抗菌药物治疗的成功率较低。其他治疗包括抗炎药物、肌松剂（如环苯扎林可能缓解盆底肌肉痉挛）、α-肾上腺素能阻滞剂、镇痛药物（阿米替林或加巴喷丁、SSRIs）及其他对症措施如盆底物理治疗或坐浴。</p>
+<h6 id="s10-h135">慢性前列腺炎/慢性盆腔疼痛综合征</h6>
+<p>治疗困难，通常价值不大。已经开发出治疗算法（1），类似于用于间质性膀胱炎/膀胱疼痛综合征的算法（2）。除考虑上述疗法外，还可尝试抗焦虑药物（如SSRIs、苯二氮䓬类）、骶神经刺激、生物反馈、前列腺按摩、针灸、盆底物理治疗及微创前列腺手术（如微波热疗），但疗效各异。许多患者都能获得缓解，但是找到有效的治疗方法必须因人而异，在找到合适的解决方案之前需要时间和反复尝试。</p>
+<h6 id="s10-h136">无症状炎症性前列腺炎</h6>
+<p>无症状前列腺炎不需要治疗。</p>
+<h6 id="s10-h137">治疗参考文献</h6>
+<ol>
+<li>
+<p>1.Clemens JQ, Mullins C, Ackerman AL, et al.Urologic chronic pelvic pain syndrome: insights from the MAPP Research Network. <em>Nat Rev Urol</em> 2019;16(3):187-200.doi:10.1038/s41585-018-0135-5</p>
+</li>
+<li>
+<p>2.Clemens JQ, Erickson DR, Varela NP, Lai HH.Diagnosis and Treatment of Interstitial Cystitis/Bladder Pain Syndrome. <em>J Urol</em> 2022;208(1):34-42.doi:10.1097/JU.0000000000002756</p>
+</li>
+</ol>
+<h5 id="s10-h138">关键点</h5>
+<ul>
+<li>
+<p>前列腺炎可以是急性或慢性细菌感染或更知之甚少的一组病症，典型特征是刺激性和阻塞性尿路症状，泌尿生殖器隔膜肌肉痉挛，和会阴疼痛。</p>
+</li>
+<li>
+<p>对慢性细菌性前列腺炎和急性细菌性前列腺炎无毒性症状患者，给与氟喹诺酮类药物及对症措施。</p>
+</li>
+<li>
+<p>对于患有急性细菌性前列腺炎且有提示脓毒症全身症状的患者，应予以住院治疗并给予广谱抗生素如氨苄青霉素加庆大霉素。</p>
+</li>
+<li>
+<p>对于患有慢性前列腺炎或慢性盆腔疼痛综合征的男性应遵循慢性盆腔疼痛诊疗流程，包括使用抗焦虑药物（如SSRIs、苯二氮䓬类）、骶神经刺激、生物反馈、盆底物理治疗、加巴喷丁或阿米替林镇痛、前列腺按摩及微创前列腺手术（如微波热疗）。</p>
+</li>
+</ul>
+<h3 id="s10-h139">如何进行泌尿生殖器手术</h3>
+<h4 id="s10-h140">如何在不采用背侧切开的情况下进行嵌顿包茎复位</h4>
+<p>嵌顿包茎（即包皮卡在回缩位置）是一种泌尿外科急症，需要将包皮复位到包裹阴茎头的正常远端位置，以防止阴茎头坏死。</p>
+<p>（参见包茎和嵌顿性包茎。）</p>
+<p>嵌顿包茎可能发生在未割包皮的男性身上，通常是由于在泌尿科检查或操作（如导尿）期间牵开包皮后未能将其复位所致。</p>
+<p>在更具侵入性的方法（例如背侧切开术）之前尝试手法复位方法，包括</p>
+<ul>
+<li>
+<p>压迫水肿的龟头和包皮，然后通过收缩的包皮环（包茎环）将龟头推回</p>
+</li>
+<li>
+<p>在包皮周围放置多个 Babcock 夹（非挤压性），施加牵引以将包皮拉回龟头上</p>
+</li>
+</ul>
+<h5 id="s10-h141">嵌顿包茎复位术的适应症</h5>
+<ul>
+<li>嵌顿包茎需要立即复位。</li>
+</ul>
+<p>嵌顿包茎 (1)</p>
+<p>图片</p>
+<p>这张照片显示阴茎头包皮嵌顿伴阴茎头水肿。</p>
+<p>SCIENCE PHOTO LIBRARY</p>
+<h5 id="s10-h142">嵌顿包茎复位的禁忌证</h5>
+<p><strong>绝对禁忌证</strong></p>
+<ul>
+<li>嵌顿包茎复位没有绝对禁忌证。</li>
+</ul>
+<p><strong>相对禁忌证</strong></p>
+<ul>
+<li>如果局部存在感染、溃疡或阴茎癌，应避免使用有创辅助手段来消散包皮水肿（例如针刺包皮）。</li>
+</ul>
+<h5 id="s10-h143">嵌顿包茎复位的并发症</h5>
+<p>并发症包括</p>
+<ul>
+<li>
+<p>阴茎皮肤或包皮裂伤或撕裂</p>
+</li>
+<li>
+<p>包皮损伤引起的包茎</p>
+</li>
+</ul>
+<h5 id="s10-h144">嵌顿包茎复位的设备</h5>
+<p>** <em>常规</em>**</p>
+<ul>
+<li>
+<p>无菌铺巾和手套</p>
+</li>
+<li>
+<p>聚维酮碘</p>
+</li>
+<li>
+<p>无菌纱布（10 cm × 10 cm [4" × 4"] 的方块）</p>
+</li>
+<li>
+<p>水溶性润滑剂</p>
+</li>
+<li>
+<p>2% 利多卡因凝胶</p>
+</li>
+<li>
+<p>局部麻醉剂（例如，1% 利多卡因或 0.5% 布比卡因不含肾上腺素）</p>
+</li>
+</ul>
+<p>** <em>辅助（有时使用）</em>**</p>
+<ul>
+<li>
+<p>一卷弹性绷带（5cm【2英寸】宽）</p>
+</li>
+<li>
+<p>Babcock夹子（6 到 8 个）</p>
+</li>
+<li>
+<p>冰，压碎，放入手术手套内</p>
+</li>
+<li>
+<p>小针头（21 至 27 号），在水肿的包皮处穿刺</p>
+</li>
+<li>
+<p>透明质酸酶，1 mL (150 U)，27 号针头，结核菌素注射器</p>
+</li>
+<li>
+<p>用于渗透处理的盐或糖（1)</p>
+</li>
+</ul>
+<h5 id="s10-h145">嵌顿包茎复位的其他注意事项</h5>
+<ul>
+<li>
+<p>如果担心龟头坏死或阴茎癌，请紧急咨询泌尿科医生。</p>
+</li>
+<li>
+<p>尽管大多数成年人仅通过安抚和局部麻醉即可耐受非侵入性复位方法，但在某些情况下（例如，激进的手法复位、使用Babcock夹或将针头插入包皮）可能需要阴茎麻醉——例如阴茎环阻滞（围绕阴茎根部皮下注射利多卡因）和/或背侧阻滞。</p>
+</li>
+<li>
+<p>在某些情况下（如儿童），可能需要进行操作性镇静或全身麻醉。</p>
+</li>
+</ul>
+<h5 id="s10-h146">嵌顿包茎复位的体位</h5>
+<ul>
+<li>
+<p>使患者仰卧。</p>
+</li>
+<li>
+<p>将您自己（操作员）放在担架旁边，高度使您的肘部舒适地搁在担架上。</p>
+</li>
+</ul>
+<h5 id="s10-h147">嵌顿包茎复位的分步说明</h5>
+<ul>
+<li>
+<p>将所有设备放在床头托盘上，触手可及。</p>
+</li>
+<li>
+<p>将麻醉凝胶涂在龟头和包皮上，并用封闭性敷料（如保鲜膜或纱布）或一次性手套剪下的指尖端包裹压迫。等待 20 到 30 分钟让麻醉剂生效。</p>
+</li>
+<li>
+<p>清除受影响区域的任何异物。</p>
+</li>
+<li>
+<p>净化区域。使用聚维酮碘从阴茎尖端到其根部及几厘米外，以同心圆方式擦拭。</p>
+</li>
+<li>
+<p>提供适当的疼痛控制以允许患者合作。如果预计出现以下任何情况，请使用环或背块麻醉阴茎：积极的手法复位、针刺或透明质酸酶注射包皮，或使用 Babcock 钳方法回缩包皮。如果需要，也可以口服或静脉注射 止痛药、镇静剂或其他麻醉剂。</p>
+</li>
+<li>
+<p>通过压缩龟头和包皮减轻局部水肿。用戴手套的手掌抓住阴茎远端，紧贴地挤压 5 到 10 分钟或更长时间。或者，在成人中，在该区域周围缠绕一条纱布或弹性绷带，从远侧开始，在远侧包裹得最紧，在近端包裹得更紧。要有耐心;水肿逐渐减轻。在进行手法复位之前取下所有绷带。</p>
+</li>
+<li>
+<p>通过包茎环向近端推动龟头。 用双手，在双侧食指和中指之间牢牢握住阴茎，就在包茎环的近端。 然后，用拇指缓慢、稳定地用力推动龟头向近端穿过环，同时向远端挤压包皮，使其完全覆盖龟头。或者，在成人中，用一只手抓住并牵引阴茎轴，同时用另一只手的拇指推动龟头穿过包茎环。</p>
+</li>
+<li>
+<p>成功的复位将表现为在肿胀的龟头上复位包皮。</p>
+</li>
+</ul>
+<p>减轻龟头及包皮水肿并促进手法复位的其他方法包括</p>
+<ul>
+<li>
+<p>冰的应用：将水和冰片放入手术手套中，然后除去所有空气并系好手套。将手套的拇指内陷，将阴茎放入其中，然后将手套固定到位并压缩 5 至 10 分钟。为防止阴茎受冷伤，请在 10 分钟后取下包装。</p>
+</li>
+<li>
+<p>水肿包皮的圆周针穿刺：首先，麻醉阴茎。然后使用 21 到 27 号针在水肿的包皮上进行多次穿刺（大约 10 到 20 次），以便在手动按压该区域时让水肿渗出。在挤压过程中，在包皮周围使用纱布吸收渗出的液体和血液。</p>
+</li>
+<li>
+<p>向包皮注射透明质酸酶：使用结核菌素注射器在 1 或 2 次皮下注射中总共注射 1 mL (150 U)（避免血管内注射，这会导致 过敏反应）。透明质酸酶导致水肿迅速扩散到周围组织中。在挤压过程中，在包皮周围使用纱布吸收任何渗出的液体和血液。</p>
+</li>
+<li>
+<p>渗透剂在包皮上的应用：糖和盐是高渗剂，当应用到龟头和包皮上时，会引出低渗性水肿。这个过程可能需要几个小时，不应用于急性嵌顿包茎（1）。</p>
+</li>
+</ul>
+<p>完成任何这些操作后，如上所述手法复位包皮。</p>
+<p>** <em>Babcock钳复位法</em>**</p>
+<ul>
+<li>
+<p>将4到8个Babcock（非挤压式）夹子放在包茎环的外边缘，沿圆周方向均匀间隔。</p>
+</li>
+<li>
+<p>同时抓住夹子并应用缓慢的远端牵引力将包茎环拉过龟头。 小心不要撕裂包皮。</p>
+</li>
+</ul>
+<h5 id="s10-h148">嵌顿包茎复位后的护理</h5>
+<ul>
+<li>
+<p>如果手法复位尝试失败，请立即咨询泌尿科医生。</p>
+</li>
+<li>
+<p>手法复位成功后安排泌尿科医生随访，以评估是否需要手术治疗（包皮环切术或背侧切开术）。</p>
+</li>
+<li>
+<p>大多数皮肤损伤在手法复位后不需要缝合。</p>
+</li>
+<li>
+<p>可给予口服或外用抗生素以帮助降低感染风险，尤其是在高危患者（例如，免疫功能低下、糖尿病）中。</p>
+</li>
+<li>
+<p>要求患者在重新评估之前不要缩回包皮，届时可以在医生的监督下进行缩回。</p>
+</li>
+</ul>
+<h5 id="s10-h149">嵌顿包茎复位的警告和常见错误</h5>
+<ul>
+<li>不耐烦可能导致在尝试复位之前未能压缩包皮和龟头足够的时间。</li>
+</ul>
+<h5 id="s10-h150">嵌顿包茎复位的提示和技巧</h5>
+<ul>
+<li>为了成功复位包茎，患者的合作是必不可少的。儿童甚至焦虑的成年人可能需要局部麻醉，有时还需要镇静才能接受治疗。</li>
+</ul>
+<h5 id="s10-h151">参考文献</h5>
+<ol>
+<li>1.Kerwat R, Shandall A Stephenson B: Reduction of paraphimosis with granulated sugar.<em>Br J Urol</em> 82(5):755, 1998.doi: 10.1046/j.1464-410x.1998.00902.x</li>
+</ol>
+<h4 id="s10-h152">女性如何导尿</h4>
+<p>导尿管插入术是进入膀胱的标准方法。一根柔性导管通过尿道逆行进入膀胱。有几种类型的导管可供选择。如果尿道无法通行，则需要对膀胱进行耻骨上导管插入术。</p>
+<p>（另请参阅膀胱导尿术，了解关于尿道导尿术的设备和问题的一般讨论。关于女童导尿术的讨论，请参阅如何为女童进行膀胱导尿和如何为儿童进行膀胱耻骨上穿刺抽吸。）</p>
+<h5 id="s10-h153">女性导尿的指征</h5>
+<ul>
+<li>
+<p>缓解急性或慢性尿潴留，例如由于尿道梗阻（梗阻性尿路病） 或者 神经源性膀胱</p>
+</li>
+<li>
+<p>尿失禁的治疗</p>
+</li>
+<li>
+<p>尿量监测</p>
+</li>
+<li>
+<p>残余尿检查</p>
+</li>
+<li>
+<p>收集无菌尿液进行培养</p>
+</li>
+<li>
+<p>下泌尿生殖道的诊断研究</p>
+</li>
+<li>
+<p>膀胱冲洗或药物滴注</p>
+</li>
+</ul>
+<h5 id="s10-h154">女性导尿的禁忌症</h5>
+<p><strong>绝对禁忌证</strong></p>
+<ul>
+<li>无</li>
+</ul>
+<p><strong>相对禁忌证</strong></p>
+<ul>
+<li>
+<p>有尿道狭窄病史</p>
+</li>
+<li>
+<p>尿路感染 （UTI）</p>
+</li>
+<li>
+<p>既往尿道重建</p>
+</li>
+<li>
+<p>疑似 尿道损伤*</p>
+</li>
+<li>
+<p>近期泌尿外科手术</p>
+</li>
+<li>
+<p>导管放置困难的历史</p>
+</li>
+</ul>
+<p>*如果患者在钝性创伤后出现尿道口流血（最重要的体征）、无法排尿，或会阴/阴唇瘀斑和/或水肿，应怀疑尿道损伤。在这种情况下，在进行导尿前，应通过影像学检查（例如逆行尿道造影，有时也需要膀胱镜检查）排除尿道破裂。</p>
+<h5 id="s10-h155">女性导尿的并发症</h5>
+<p>并发症包括</p>
+<ul>
+<li>
+<p>尿道或膀胱创伤导致的出血或镜下血尿（常见）</p>
+</li>
+<li>
+<p>尿路感染（常见）</p>
+</li>
+<li>
+<p>造成假性通道</p>
+</li>
+<li>
+<p>结瘢或狭窄</p>
+</li>
+</ul>
+<h5 id="s10-h156">女性导尿设备</h5>
+<p>通常使用预先包装好的套件，但需要的单个物品包括</p>
+<ul>
+<li>
+<p>无菌手术单（最好是有孔的）和手套</p>
+</li>
+<li>
+<p>聚维酮碘</p>
+</li>
+<li>
+<p>涂抹器拭子、无菌纱布或棉球</p>
+</li>
+<li>
+<p>水溶性润滑剂</p>
+</li>
+<li>
+<p>尿道导尿管（16号French Foley导尿管适用于大多数成年女性）*</p>
+</li>
+<li>
+<p>带水的 10 毫升注射器（用于导管球囊充气）</p>
+</li>
+<li>
+<p>带管的无菌收集装置</p>
+</li>
+<li>
+<p>封闭的导管系统最大限度地减少 导管相关性尿路感染。</p>
+</li>
+</ul>
+<p>Foley导尿管</p>
+<p>图片</p>
+<p>这张照片显示了 Foley 导管远端和近端的特写。远端有球囊充气，近端有尿液引流口和球囊口。导管尺寸和球囊容量标注在球囊端口上。</p>
+<p>SHERRY YATES YOUNG/SCIENCE PHOTO LIBRARY</p>
+<h5 id="s10-h157">女性导尿的其他注意事项</h5>
+<ul>
+<li>无菌技术是必要的，以防止 尿路感染。</li>
+</ul>
+<h5 id="s10-h158">女性导尿的相关解剖</h5>
+<ul>
+<li>女性尿道口表现为位于阴道口前方、阴蒂龟头后方约 2.5 cm 处的前后狭缝。如果尿道向上后退到阴道内，就像老年妇女可能发生的那样，通常可以在中线触诊它，就像一个被坚固的尿道周围组织包围的软丘。</li>
+</ul>
+<h3 id="s10-h159"></h3>
+<p>女性外生殖器</p>
+<hr />
+<h5 id="s10-h160">女性导尿的定位</h5>
+<ul>
+<li>为了暴露外阴，患者仰卧取截石位或蛙位（臀部和膝盖部分弯曲，脚后跟放在床上，臀部舒适地外展）。</li>
+</ul>
+<h5 id="s10-h161">女性尿道插管的分步描述</h5>
+<ul>
+<li>
+<p>将所有器械置于床旁托盘上的无污染无菌区域，便于取用。可考虑将包含导管及引流装置的盒子放置于患者双腿之间，以便在操作过程中随时取用。</p>
+</li>
+<li>
+<p>若未完成，将导管连接至收集系统，除非需更换导管本身，否则勿破坏密封。</p>
+</li>
+<li>
+<p>用水给固定气球充气以测试其是否泄漏。</p>
+</li>
+<li>
+<p>在导管尖端涂抹润滑剂。</p>
+</li>
+<li>
+<p>用聚维酮碘浸透涂抹器拭子、棉球或纱布。</p>
+</li>
+<li>
+<p>将无菌洞巾放在骨盆上，使外阴暴露在外。</p>
+</li>
+<li>
+<p>使用非惯用手轻轻展开阴唇并暴露尿道口。这只手现在被污染了，在接下来的手术过程中，不得将其从阴唇上移开或接触任何设备。</p>
+</li>
+<li>
+<p>用每个浸有聚维酮碘的棉球清洁尿道口周围区域。以圆周动作从尿道口开始向外擦拭。丢弃或搁置新污染的纱布或棉球。</p>
+</li>
+<li>
+<p>握住润滑过的导管，用另一只手轻轻地将其穿过尿道。尿液应自由流入收集管。如果导管不小心进入阴道，应将其丢弃并使用新导管。</p>
+</li>
+<li>
+<p>用推荐体积的水给气球充气，通常为 10 毫升。阻力或疼痛可能表明球囊在尿道而不是膀胱中。如果是这样，请给气球放气，然后在重新充气之前将其完全插入。</p>
+</li>
+<li>
+<p>在球囊膨胀后，通过缓慢抽出导管直到感觉到阻力，将球囊紧贴膀胱颈部拉起。</p>
+</li>
+</ul>
+<p>如何在女性尿道插管</p>
+<p>视频</p>
+<h5 id="s10-h162">女性导尿术后护理</h5>
+<ul>
+<li>
+<p>拿掉洞巾。</p>
+</li>
+<li>
+<p>用粘性绷带或胶带将导管固定在大腿上。</p>
+</li>
+<li>
+<p>将袋子挂在低位，以便尿液可以通过重力排出。</p>
+</li>
+</ul>
+<h5 id="s10-h163">女性导尿的警告和常见错误</h5>
+<ul>
+<li>手术过程中一定要保持严格的无菌技术，以避免 尿路感染。</li>
+</ul>
+<h5 id="s10-h164">女性导尿的提示和技巧</h5>
+<ul>
+<li>有一个助手来暴露女性的尿道口通常是有帮助的，尤其是那些肥胖或盆腔器官脱垂的女性。轻轻地收缩阴唇是有帮助的。</li>
+</ul>
+<h4 id="s10-h165">男性如何经尿道插管</h4>
+<p>导尿管插入术是进入膀胱的标准方法。一根柔性导管通过尿道逆行进入膀胱。有几种类型的导管可用。有时尿道无法通行，需要对膀胱进行耻骨上导管插入术。</p>
+<p>（另见膀胱导尿术，了解关于尿道导尿术设备及相关问题的一般讨论。关于男童导尿术的讨论，请参见如何为男童进行膀胱导尿和如何为儿童进行膀胱耻骨上穿刺术。）</p>
+<h5 id="s10-h166">男性导尿的指征</h5>
+<ul>
+<li>
+<p>缓解急性或慢性尿潴留，例如由于尿道或前列腺梗阻（梗阻性尿路病） 或者 神经源性膀胱</p>
+</li>
+<li>
+<p>治疗尿失禁</p>
+</li>
+<li>
+<p>尿量监测</p>
+</li>
+<li>
+<p>测量排尿后残余尿量</p>
+</li>
+<li>
+<p>收集无菌尿液进行培养（通常仅适用于婴儿和女性）</p>
+</li>
+<li>
+<p>下泌尿生殖道的诊断研究</p>
+</li>
+<li>
+<p>膀胱冲洗或药物滴注</p>
+</li>
+</ul>
+<h5 id="s10-h167">男性导尿术的禁忌症</h5>
+<p><strong>绝对禁忌证</strong></p>
+<ul>
+<li>疑似 尿道损伤*</li>
+</ul>
+<p>*如果患者在尿道口有血（最重要的体征），无法排尿，或会阴部、阴囊或阴茎瘀斑和/或水肿，则在钝性创伤后可能怀疑尿道损伤。在这种情况下，在尝试导尿前应通过影像学（如逆行尿道造影）排除尿道断裂。</p>
+<p><strong>相对禁忌证</strong></p>
+<ul>
+<li>
+<p>尿道狭窄史</p>
+</li>
+<li>
+<p>尿路感染 （UTI）</p>
+</li>
+<li>
+<p>既往尿道重建</p>
+</li>
+<li>
+<p>近期泌尿外科手术</p>
+</li>
+<li>
+<p>导管放置困难史</p>
+</li>
+</ul>
+<h5 id="s10-h168">男性导尿术的并发症</h5>
+<p>并发症包括</p>
+<ul>
+<li>
+<p>尿道、前列腺或膀胱损伤伴出血（常见）</p>
+</li>
+<li>
+<p>尿路感染（常见）</p>
+</li>
+<li>
+<p>造成假性通道</p>
+</li>
+<li>
+<p>疤痕和 尿道狭窄</p>
+</li>
+<li>
+<p>包皮嵌顿（如果在操作后包皮未复位）</p>
+</li>
+</ul>
+<h5 id="s10-h169">男性导尿设备</h5>
+<p>通常使用预先包装好的套件，但需要的单个物品包括</p>
+<ul>
+<li>
+<p>无菌铺巾和手套</p>
+</li>
+<li>
+<p>聚维酮碘与应用棉签、棉球或纱布</p>
+</li>
+<li>
+<p>水溶性润滑剂</p>
+</li>
+<li>
+<p>导尿管*（16 F Foley 导尿管适用于大多数男性；在 前列腺肥大 或 尿道狭窄的情况下，可能需要其他尺寸或类型的导管†）</p>
+</li>
+<li>
+<p>装有无菌水的 10 毫升注射器（用于导管球囊充气）</p>
+</li>
+<li>
+<p>用于男性尿道扩张和麻醉的局部麻醉剂（例如，注射器中 5 至 10 毫升的 2% 利多卡因果冻 [无针]）</p>
+</li>
+<li>
+<p>带管的无菌收集装置</p>
+</li>
+</ul>
+<p>*一个封闭的导管系统最大限度地减少 导管相关性尿路感染。</p>
+<p>† coudé 导管末端弯曲，可能有助于在患有明显前列腺肥大的男性中置入。</p>
+<p>Foley导尿管</p>
+<p>图片</p>
+<p>这张照片显示了 Foley 导管远端和近端的特写。远端有球囊充气，近端有尿液引流口和球囊口。导管尺寸和球囊容量标注在球囊端口上。</p>
+<p>SHERRY YATES YOUNG/SCIENCE PHOTO LIBRARY</p>
+<h5 id="s10-h170">男性导尿的其他注意事项</h5>
+<ul>
+<li>无菌技术是必要的，以防止 下尿路感染。</li>
+</ul>
+<h5 id="s10-h171">男性导尿术的相关解剖</h5>
+<ul>
+<li>男性尿道在耻骨处急剧弯曲。在将导管穿过尿道时，始终握住阴茎使其笔直向上，以消除弯曲。</li>
+</ul>
+<h5 id="s10-h172">男性导尿的定位</h5>
+<ul>
+<li>使患者仰卧，髋关节舒适外展。</li>
+</ul>
+<h5 id="s10-h173">男性导尿术的逐步描述</h5>
+<ul>
+<li>
+<p>将所有器械置于床旁托盘上的清洁无菌区域，方便取用。可考虑将装有导管及引流系统的盒子放置于患者双腿之间，以便在操作过程中随时取用。</p>
+</li>
+<li>
+<p>如果尚未完成，请将导管连接到收集系统并且不要破坏密封，除非需要使用不同类型或尺寸的导管或冲洗导管。</p>
+</li>
+<li>
+<p>通过注水测试保留球囊的完整性，并在导管尖端涂抹润滑剂。</p>
+</li>
+<li>
+<p>用聚维酮碘浸透涂抹器拭子、棉球或纱布。</p>
+</li>
+<li>
+<p>将无菌的有孔盖布放在骨盆上，使阴茎保持暴露。</p>
+</li>
+<li>
+<p>用非惯用手抓住阴茎体，如果患者未受割礼，则缩回包皮。 <em>这只手现在是未消毒的，在剩下的手术过程中不得从阴茎上移开或接触任何设备。</em></p>
+</li>
+<li>
+<p>用浸有聚维酮碘的涂抹器拭子、纱布或棉球清洁龟头。以圆周动作从尿道口开始向外擦拭。丢弃或搁置新污染的物品。</p>
+</li>
+<li>
+<p>将粘性利多卡因注入尿道。将含利多卡因的注射器接口插入尿道口，注入约5 mL。捏紧尿道口，将利多卡因保留在尿道内至少1分钟。利多卡因扩张尿道并提供麻醉，从而使导管更容易通过。</p>
+</li>
+<li>
+<p>用另一只手握住导管。如果使用 coudé 导管，尖端应朝上，以便在插入过程中跟踪上尿道壁。</p>
+</li>
+<li>
+<p>将导管缓慢穿过尿道并进入膀胱。患者不适是常见的。要求患者放松并缓慢深呼吸，同时在导管上施加稳定的压力，直到导管完全推进到侧孔的水平。尿液应自由流入收集管。</p>
+</li>
+<li>
+<p>用5到10毫升的水慢慢地给球囊注水。明显的阻力或患者不适表明放置位置不正确。如果发生这种情况，请给球囊放气，稍微抽出导管，然后在尝试重新注水之前将导管完全重新插入。</p>
+</li>
+<li>
+<p>球囊注水成功后，将球囊放置在膀胱颈部，慢慢抽出导管，直到感觉到阻力为止。</p>
+</li>
+<li>
+<p>为避免包皮嵌顿，操作后应将包皮复位。</p>
+</li>
+</ul>
+<p>男性如何经尿道插管</p>
+<p>视频</p>
+<h5 id="s10-h174">男性导尿术后护理</h5>
+<ul>
+<li>
+<p>拿掉洞巾。</p>
+</li>
+<li>
+<p>用粘性绷带、胶带或带子将导管固定在大腿上。一些人主张将导管贴在下腹壁上，以尽量减少对后尿道的压力。</p>
+</li>
+<li>
+<p>将袋子放在患者水平下方，以确保尿液可以通过重力排出。</p>
+</li>
+</ul>
+<h5 id="s10-h175">男性导尿的警告和常见错误</h5>
+<ul>
+<li>
+<p>手术过程中一定要保持严格的无菌技术，以避免 尿路感染。</p>
+</li>
+<li>
+<p>操作后一定要将包皮复位。</p>
+</li>
+<li>
+<p>插入时注意不要过度用力，这可能会导致尿道损伤。</p>
+</li>
+<li>
+<p>如果遇到明显阻力或感觉导管在尿道内弯曲而不前进，请勿继续尝试放置导管。</p>
+</li>
+<li>
+<p>在球囊超出前列腺之前，尿液会出现在导管中。在给球囊充气之前，继续将导管完全推进到导管末端，以避免在前列腺或尿道腔内给球囊充气，这会导致大量出血。</p>
+</li>
+<li>
+<p>若球囊难以充盈或在充盈过程中球囊端口膨出，则导管近端可能未处于正确位置。将球囊放气并将导管进一步推进到膀胱中。</p>
+</li>
+</ul>
+<h5 id="s10-h176">男性导尿的提示和技巧</h5>
+<ul>
+<li>
+<p>如果导管看起来处于正确位置，但尿液没有回流，则润滑剂可能会阻碍尿液排出。用生理盐水冲洗导管以去除润滑剂并观察尿液是否回流。</p>
+</li>
+<li>
+<p>如果对正确定位有疑问，请用 30 至 60 毫升生理盐水冲洗导管。如果液体可以很容易地冲洗和抽吸，那么导管就在正确的位置。不能冲洗的导管位置不正确。</p>
+</li>
+<li>
+<p>有关导管尺寸和样式或放置导管困难的任何问题，请咨询泌尿科医生。</p>
+</li>
+</ul>
+<h4 id="s10-h177">如何从阴茎上取下拉链</h4>
+<p>阴茎皮肤卡在拉链内（滑动结构内或拉链齿之间或两者之间）可通过使用钢丝切割机或骨切割机将滑动结构切成两半，或通过隔离并轻轻分离相关的拉链部分来缓解。试图拉开拉链可能会损坏被夹住的皮肤。有时可能需要手术切除受影响的皮肤。</p>
+<p>（参见生殖器创伤。)</p>
+<h5 id="s10-h178">从阴茎上取下拉链的适应证</h5>
+<ul>
+<li>包皮、阴茎皮肤或阴囊皮肤被拉链卡住</li>
+</ul>
+<h5 id="s10-h179">从阴茎上取下拉链的禁忌症</h5>
+<p><strong>绝对禁忌证</strong></p>
+<ul>
+<li>无</li>
+</ul>
+<p><strong>相对禁忌证</strong></p>
+<ul>
+<li>无</li>
+</ul>
+<h5 id="s10-h180">从阴茎上取下拉链的并发症</h5>
+<p>并发症包括</p>
+<ul>
+<li>
+<p>对皮肤的伤害</p>
+</li>
+<li>
+<p>阴茎撕裂伤</p>
+</li>
+</ul>
+<p>由于治疗延迟，水肿可能会使手术更加困难并增加组织损伤和坏死的风险。</p>
+<p>阴茎损伤应由泌尿科医生评估，特别是如果临床表现提示尿道损伤.</p>
+<h5 id="s10-h181">用于从阴茎上取下拉链的设备</h5>
+<ul>
+<li>
+<p>杀菌清洁剂（如聚维酮碘）</p>
+</li>
+<li>
+<p>重型线切割机或骨切割机（如有）</p>
+</li>
+<li>
+<p>矿物油</p>
+</li>
+<li>
+<p>坚固的剪刀，用于剪断裤子材料和拉链</p>
+</li>
+<li>
+<p>小剪刀（例如虹膜），用于剪断特定拉链齿之间的拉链布，如有必要，将它们单独移除</p>
+</li>
+<li>
+<p>局部麻醉霜或不含肾上腺素的局部麻醉剂（例如，1% 或 2% 利多卡因和 25 或 27 号针头和约 3 毫升注射器）</p>
+</li>
+</ul>
+<h5 id="s10-h182">从阴茎上取下拉链的其他注意事项</h5>
+<ul>
+<li>这种情况是痛苦的，患者也可能会感到害怕和尴尬。安抚通常足以让操作得以完成。偶尔轻度镇静可能会有帮助。</li>
+</ul>
+<h5 id="s10-h183">从阴茎上取下拉链的姿势</h5>
+<ul>
+<li>患者取仰卧位。为便于定位，如有必要，首先使用绷带剪刀在拉链周围切开裤子，这将减轻该部位的疼痛牵引力并允许裤子脱掉。</li>
+</ul>
+<h5 id="s10-h184">从阴茎上取下拉链的分步说明</h5>
+<ul>
+<li>
+<p>使用 25 号或 27 号针头将局部麻醉剂注入该区域，或涂抹麻醉膏。</p>
+</li>
+<li>
+<p>使用坚固的剪线钳（斜口钳）或骨剪，切断拉链滑块宽端处连接滑块前后板的中间条。 滑块将脱落 2 块，从而可以取下拉链。</p>
+</li>
+<li>
+<p>或者，如果没有可用的刀具，请使用大量矿物油润滑受影响区域的拉链和组织。</p>
+</li>
+<li>
+<p>等待 10 分钟，让矿物油扩散到滑动机构、拉链齿和皮肤的表面。</p>
+</li>
+<li>
+<p>轻轻尝试拉开拉链。如果认为此策略不太可能成功或不成功，则继续下一步。不要反复尝试拉开拉链而损坏夹住的组织。</p>
+</li>
+<li>
+<p>作为另一种选择，如果没有可用的切割工具，请尝试使用小剪刀（例如虹膜剪）剪断拉链齿之间的布料来分开拉链齿。</p>
+</li>
+</ul>
+<h3 id="s10-h185"></h3>
+<p>从阴茎皮肤上去除拉链</p>
+<hr />
+<p>如果这些措施失败或不可行：</p>
+<ul>
+<li>为可能的椭圆形皮肤切除术或紧急包皮环切术请泌尿科会诊。</li>
+</ul>
+<h5 id="s10-h186">去除阴茎拉链后的护理</h5>
+<ul>
+<li>
+<p>用温和的局部压力控制出血。</p>
+</li>
+<li>
+<p>用温水和肥皂清洁该部位。</p>
+</li>
+<li>
+<p>涂抹抗生素软膏（例如杆菌肽）并用无菌纱布松散包裹。</p>
+</li>
+</ul>
+<h5 id="s10-h187">从阴茎上取下拉链的警告和常见错误</h5>
+<ul>
+<li>若单次尝试未能成功拉开拉链，请勿再次强行操作。</li>
+</ul>
+<h5 id="s10-h188">从阴茎上取下拉链的提示和技巧</h5>
+<ul>
+<li>提前获得合适的坚固刀具并将其存放在方便的位置，否则它们可能不容易获得。</li>
+</ul>
+<h3 id="s10-h189">男性性功能和功能障碍</h3>
+<h4 id="s10-h190">男性性功能与功能障碍综述</h4>
+<p>男性性功能主要有4个组成部分：</p>
+<ul>
+<li>
+<p>性欲</p>
+</li>
+<li>
+<p>勃起</p>
+</li>
+<li>
+<p>排精/射精</p>
+</li>
+<li>
+<p>性高潮</p>
+</li>
+</ul>
+<p>性功能障碍是指这些组成部分中的任何一个出现问题，从而影响对性交的兴趣或进行性交的能力。很多药物和身体、心理疾病都能影响性功能。</p>
+<h5 id="s10-h191">性欲</h5>
+<p>性欲是性功能中的意识层面成分。性欲减退表现为对性兴趣的缺乏，或者性想法的频率和强度降低，无论这些想法是自发产生还是对色情刺激的反应。性欲对睾酮水平和总体营养，健康状况和药物都很敏感。</p>
+<p>性欲下降的常见原因包括性腺功能低下（睾酮不足）， 慢性肾病、关系问题、沮丧、压力和糖尿病等等。Testosterone deficiency is very
+common in older men, with a prevalence of between 40 and 50% (1,
+2).然而，这种情况可以通过使用睾酮替代疗法轻松治疗（3）。</p>
+<p>可能降低性欲的药物包括：弱雄激素受体拮抗剂（如螺内酯、西咪替丁）；用于治疗前列腺癌的黄体生成素释放激素激动剂（如亮丙瑞林、戈舍瑞林、布舍瑞林）及拮抗剂（如地加瑞克）；用于治疗前列腺癌的抗雄激素药物（如氟他胺、比卡鲁胺）；用于治疗良性前列腺增生症的5-α还原酶抑制剂（如非那雄胺、度他雄胺）；部分抗高血压药物；以及几乎所有作用于中枢神经系统的药物（如选择性5-羟色胺再摄取抑制剂[SSRIs]、三环类抗抑郁药、抗精神病药）(4)。由SSRIs或三环类抗抑郁药引起的性欲减退，加用安非他酮或曲唑酮后可能可逆。</p>
+<h5 id="s10-h192">勃起</h5>
+<p>勃起是对特定心理和/或触觉刺激的神经血管反应。高级皮层输入和骶段副交感神经反射弧介导勃起反应。神经输出通过海绵体神经传递，该神经走行于前列腺的后外侧。终止于阴茎血管，这些非肾上腺素，非胆碱能神经释放一氧化氮气体。一氧化氮扩散到阴茎动脉平滑肌细胞，增加生产环鸟苷酸
+(cGMP)，放松动脉平滑肌，使更多的血液进入海绵体。随着海绵体充满血液，阴茎海绵体内压力升高，压缩周围的静脉，造成静脉闭塞和减少静脉流出。血液流入增加和流出减少进一步增加海绵体内压，促进勃起。很多因素影响勃起的能力（参见勃起功能障碍）。</p>
+<p>男性可能经历两种类型的勃起：心因性和反射性。心因性勃起是由于患者大脑受到视觉/听觉输入和幻想的唤醒而发生的。反射性勃起是物理生殖器刺激的直接结果。尽管大多数男性两种勃起类型共存且同时发生，但在没有生殖器刺激的情况下也可能出现心因性勃起，而在没有大脑刺激的情况下也可能出现反射性勃起。这两种类型的勃起由不同的神经通路介导。心因性勃起依赖于脊髓T11至L2水平的完整神经功能，而反射性勃起依赖于脊髓S2至S4水平的功能。因此，特定的脊髓损伤可能会影响勃起（5）。例如，T11以上脊髓完全损伤的男性通常不会出现心因性勃起，但在直接生殖器刺激后仍会出现反射性勃起。</p>
+<h5 id="s10-h193">排精、射精和性高潮</h5>
+<p><strong>排精</strong> 指射精前液体沉积于前列腺尿道。</p>
+<p><strong>射精</strong> 指精液实际从尿道口排出。</p>
+<p>男性附件（如阴茎、睾丸、会阴、前列腺、精囊）中的 α-
+肾上腺素能受体受到神经刺激，引起附睾、输精管、精囊和前列腺收缩，从而运输精液至后尿道（排精）。然后，盆底肌肉的节律性收缩导致积聚的精液脉冲式排出（射精）。同时，膀胱颈关闭，阻止逆行性射精入膀胱。</p>
+<p><strong>性高潮</strong>
+是大脑产生高度愉悦的感觉，一般与射精同时出现。这也与骨盆区域内有节奏的、不自主的肌肉收缩有关。性高潮缺失可能是阴茎感觉下降（如神经病变）导致的器质性现象，或是精神障碍或精神药物引起的神经精神现象。</p>
+<h6 id="s10-h194">射精功能障碍</h6>
+<p>射精功能障碍大致可分为两类：</p>
+<ul>
+<li>
+<p>射精能力下降（逆行射精、不射精）</p>
+</li>
+<li>
+<p>射精时间异常（早泄、延迟射精）</p>
+</li>
+</ul>
+<p>射精能力下降通常是由于年龄增长、病理或医源性原因造成的，而射精时间异常则更多地与心理因素有关。</p>
+<p>逆行射精可能有多种原因。糖尿病引起的神经病变和某些药物（如α受体阻滞剂，例如用于治疗良性前列腺增生[BPH]的坦索罗辛）可能会导致尿道括约肌松弛受损，而BPH手术，例如经尿道前列腺切除术（TURP）可导致永久性医源性逆行射精。</p>
+<p><strong>不射精</strong> 可能是由精道阻塞、神经功能障碍、损伤、放射或手术引起的。无射精的典型原因是前列腺癌根治性切除术，该手术切除了精囊，从而导致精液生成消失。</p>
+<p><strong>早泄</strong>
+是指射精时间早于男性或其伴侣所期望的时间，并给双方带来困扰。一般是由无性经验、焦虑和其他心理因素导致，而不是疾病。可以通过局部麻醉剂、性疗法、三环抗抑郁剂和选择性5-HT再摄取抑制剂成功治疗。</p>
+<p><strong>射精延迟</strong>
+通常与心理因素有关，但是勃起功能障碍和某些药物（例如血清素再摄取抑制剂）也会导致上述情况。治疗潜在的勃起功能障碍和性心理治疗是治疗的主要手段。一些药物可用于治疗延迟射精（例如卡麦角林和安非他酮）（6）。</p>
+<h5 id="s10-h195">参考文献</h5>
+<ol>
+<li>
+<p>1.Mulligan T, Frick MF, Zuraw QC, et al: Prevalence of hypogonadism in males aged at least 45 years: The HIM study.<em>Int J Clin Pract</em> 60(7):762-769, 2006.doi: 10.1111/j.1742-1241.2006.00992.x</p>
+</li>
+<li>
+<p>2.Harman SM, Metter EJ, Tobin JD, et al; Baltimore Longitudinal Study of Aging.Longitudinal effects of aging on serum total and free testosterone levels in healthy men.<em>J Clin Endocrinol Metab</em> 86(2):724-731, 2001.doi: 10.1210/jcem.86.2.7219</p>
+</li>
+<li>
+<p>3.Rastrelli G, Guaraldi F, Reismann Y, et al: Testosterone replacement therapy for sexual symptoms.<em>Sex Med Rev</em> 7(3):464-475, 2019.doi: 10.1016/j.sxmr.2018.11.005</p>
+</li>
+<li>
+<p>4.Balon R: Medications and sexual function and dysfunction.<em>J Lifelong Learning Psychiatry</em> 7(4).Published online.October 2009.</p>
+</li>
+<li>
+<p>5.Stoffel JT, Van der Aa F, Wittmann D, et al: Fertility and sexuality in the spinal cord injury patient.<em>World J Urol</em> 36(10):1577-1585, 2018.doi: 10.1007/s00345-018-2347-y</p>
+</li>
+<li>
+<p>6.Sadowski DJ, Butcher MJ, Köhler TS: A review of pathophysiology and management options for delayed ejaculation.<em>Sex Med Rev</em> 4(2):167-1676, 2016.doi: 10.1016/j.sxmr.2015.10.006</p>
+</li>
+</ol>
+<h4 id="s10-h196">勃起功能障碍</h4>
+<h5 id="s10-h197">(阳痿；ED)</h5>
+<p>勃起功能障碍是指无法达到或维持足以进行满意性交的勃起。大多数勃起功能障碍与血管、神经、心理和激素紊乱有关；使用药物也可能是原因之一。评价包括筛查基础疾病和检测睾酮水平。治疗选项包括口服磷酸二酯酶抑制剂、尿道内栓剂、海绵体内注射、真空勃起装置和外科植入物。</p>
+<p>(参见男性性功能和功能障碍概述。)</p>
+<p>勃起功能障碍 (ED)
+是指无法达到或维持足以进行性活动的勃起。勃起功能障碍的患病率随年龄增长而增加，影响大多数＞50岁的男性（1）。勃起功能障碍严重损害患者的心理健康和人际关系。</p>
+<h5 id="s10-h198">参考文献</h5>
+<ol>
+<li>1.Mark KO, Arenella K, Girard A, et al: Erectile dysfunction prevalence in the United States: Report from the 2021 National Survey of Sexual Wellbeing.<em>J Sex Medicine</em> 21(4):296-303, 2024.https://doi.org/10.1093/jsxmed/qdae008</li>
+</ol>
+<h5 id="s10-h199">勃起功能障碍的病因</h5>
+<p>有两种类型的勃起功能障碍 (ED)：</p>
+<ul>
+<li>
+<p>原发性ED：男子从未能够达到或维持勃起</p>
+</li>
+<li>
+<p>继发性ED：后天发生，患者以前能够达到勃起</p>
+</li>
+</ul>
+<p><strong>原发性ED</strong> 罕见，几乎总是因心理因素或临床明显的解剖异常所致。</p>
+<p><strong>继发性ED</strong> 更常见，且&gt;90%的病例有器质性病因。许多继发性ED患者产生反应性心理障碍，加重问题严重性(1)。</p>
+<p><strong>心理因素</strong>
+在每例ED病例中都必须考虑到。原发性ED的心理原因包括内疚，害怕亲密关系，抑郁或焦虑。继发性ED的原因与表现焦虑、压力或抑郁相关。心理性ED可能有情境性，包括特殊的地点、时间或对象。</p>
+<p><strong>勃起功能障碍（ED）的主要病因</strong> 是生理性（器质性）的。</p>
+<ul>
+<li>
+<p>血管病变</p>
+</li>
+<li>
+<p>神经系统疾病</p>
+</li>
+</ul>
+<p>最常见的<strong>血管性原因</strong>
+是阴茎海绵体动脉粥样硬化，通常由吸烟、血管内皮功能障碍和糖尿病引起。动脉硬化和衰老使动脉的扩张能力和平滑肌的松弛能力减退，限制了进入阴茎的血流量
+(参见男性性功能和功能障碍概述：勃起)。内皮功能障碍是小动脉内皮衬里的一种疾病，当需要增加血流量时，它会降低血管舒张能力。内皮功能障碍似乎是由一氧化氮水平降低介导的，可能由吸烟、糖尿病和/或低睾酮水平引起。静脉闭塞功能障碍使静脉泄漏，导致无法维持勃起。</p>
+<p>异常勃起通常与曲唑酮的使用、可卡因使用障碍、镰状细胞病以及用于治疗勃起功能障碍的阴茎海绵体内注射有关，可能会导致阴茎纤维化，并导致阴茎海绵体纤维化，从而损害勃起所需的阴茎血流，从而导致
+ED。</p>
+<p><strong>神经系统病因</strong> 包括中风、复杂部分性癫痫发作、多发性硬化、周围和自主神经病变以及脊髓损伤。糖尿病神经病变和手术损伤是尤其常见的原因。</p>
+<p>盆腔手术并发症（如前列腺癌根治术[甚至神经保留技术]、根治性膀胱切除、直肠癌手术）是其他常见原因。偶尔，经尿道电切前列腺也是一个原因。其他原因包括激素紊乱（原发性或继发性性腺功能低下）、药物、盆腔放射和阴茎结构性疾病（例如，佩罗尼病）。长期压迫会阴部（骑自行车期间发生时）或盆腔或会阴外伤可引起ED。</p>
+<p>任何与睾酮缺乏（性腺机能减退）相关的内分泌疾病或衰老可引起性欲下降并导致ED。但是勃起功能在血浆睾酮水平正常后却很少好转，因为大部分患者还有神经血管异常。</p>
+<p>许多药物可能是罪魁祸首（参见表格）。酒精能造成暂时性ED。</p>
+<h6 id="s10-h200">病因参考文献</h6>
+<ol>
+<li>1.Allen MS, Wood AM, Sheffield D: The psychology of erectile dysfunction.<em>Current Directions Psychol Sci</em> 32(5), 2023.doi: 10.1177/09637214231192269</li>
+</ol>
+<h5 id="s10-h201">勃起功能障碍的诊断</h5>
+<ul>
+<li>
+<p>临床评价</p>
+</li>
+<li>
+<p>筛查抑郁</p>
+</li>
+<li>
+<p>睾酮水平测定</p>
+</li>
+</ul>
+<p>评价应包括药物（包括处方药和草药制剂）、酒精、盆腔手术和外伤、吸烟、糖尿病、高血压、动脉硬化和血管性、激素性、神经性、和心理性疾病症状。应探索对性关系的满意度，包括评估伴侣互动和伴侣性功能障碍（如外阴阴道萎缩，性交困难，抑郁症）。</p>
+<p>筛查抑郁很重要，虽然其表现不总是很明显。贝克抑郁量表或，在老年男性中，耶萨维奇老年抑郁量表（见表）易于实施且可能有用。</p>
+<p>检查重点是生殖器和生殖器外的如激素性、神经性、血管性疾病的体征。应检查生殖器的异常，性腺功能减退的体征（例如睾丸萎缩）和纤维条带或斑点（阴茎硬结症）。直肠张力差、会阴感觉下降、或球海绵体肌反射异常可能提示神经性疾病。周围血管搏动减弱提示血管性疾病。</p>
+<p>年轻健康男性突然发生勃起功能障碍
+(ED)，尤其是起病与特殊的情感事件相关或勃起障碍仅发生在特定情境下，应怀疑心理原因。伴自行好转的勃起功能障碍病史也提示心理性起源（心因性勃起功能障碍）。精神性ED的男性患者通常夜间勃起或醒来时勃起功能正常，而患有器质性ED的男性通常无法做到。</p>
+<p>值得注意的是，血管源性勃起功能障碍通常是心血管疾病的第一个征兆。因此，患有新发血管源性勃起功能障碍的男性应转诊至心内科医生处，以评估之前未确诊的心血管疾病。</p>
+<p>表格</p>
+<p>引起勃起功能障碍的常见药物</p>
+<p>表格</p>
+<h3 id="s10-h202"></h3>
+<p>引起勃起功能障碍的常见药物</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>引起勃起功能障碍的常见药物类别</th>
+<th>药物</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>抗高血压药</td>
+<td>beta-受体阻断剂、可乐定、袢利尿剂（有可能）、安体舒通、噻嗪类利尿剂</td>
+</tr>
+<tr>
+<td>中枢神经系统药物</td>
+<td>酒精、安非他明、抗胆碱能药、抗焦虑药、可卡因、单胺氧化酶抑制剂、阿片类药物、选择性血清素再摄取抑制剂、三环类抗抑郁药</td>
+</tr>
+<tr>
+<td>激素类药物</td>
+<td>5-α还原酶抑制剂、抗雄激素、雌激素、促黄体激素释放激素激动剂和拮抗剂</td>
+</tr>
+<tr>
+<td>其他</td>
+<td>癌症化疗剂、西咪替丁</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="s10-h203">检查</h5>
+<p>实验室检查应包括清晨睾酮水平的检测；如果水平低或处于正常低值，应检测泌乳素和促黄体生成激素（LH）。对于临床怀疑有隐匿性糖尿病、血脂异常、高泌乳素血症、甲状腺疾病和库欣综合征的患者，应进行相关检查。</p>
+<p>目前，在海绵体内注射血管舒张药物（如前列腺素E1、罂粟碱和酚妥拉明的混合物）后，通常使用双功能超声来评估阴茎血管。正常值包括收缩期峰值流速&gt;25厘米/秒，舒张末期速度5厘米/秒，阻力指数&gt;0.8。阻力指数是收缩期峰值速度和舒张末期速度差除以收缩期峰值速度。</p>
+<p>少数情况下，对于特定的盆腔外伤后考虑行阴茎血运重建术的患者，可能需要进行盆腔动脉造影、动态灌注海绵体造影和海绵体测压。</p>
+<p>健康男性会发生几次睡眠中的勃起事件。 通过夜间阴茎勃起监测仪测量这些勃起事件，可能有助于区分勃起功能障碍的器质性和心理性病因。</p>
+<h5 id="s10-h204">勃起功能障碍的治疗</h5>
+<ul>
+<li>
+<p>潜在病因治疗</p>
+</li>
+<li>
+<p>药物，通常是口服磷酸二酯酶抑制剂（参见表）</p>
+</li>
+<li>
+<p>真空勃起装置或自行海绵体内注射（ICI）或尿道内前列腺素E1（二线治疗）</p>
+</li>
+<li>
+<p>如果其他治疗失败，行阴茎假体植入手术。</p>
+</li>
+<li>
+<p>根据需要进行性治疗</p>
+</li>
+</ul>
+<p>基础器质性疾病（如糖尿病、泌乳素分泌性垂体腺瘤、性腺功能低下、佩罗尼病）需要适当的治疗。应停用或替换那些在时间上与勃起功能障碍（ED）发病相关的药物。抑郁可能需要治疗。对所有患者来说，安慰和教育（可能的话包括对患者伴侣的教育）都很重要。
+临床医生应该利用这次会面来讨论行为改变（例如，饮食改变和体重减轻）。</p>
+<p>对于进一步的治疗，通常首先尝试口服磷酸二酯酶
+（PDE）抑制剂，因为它易于使用且具有良好的安全性。如果PDE抑制剂治疗无效和/或由于副作用而耐受性差，则可以使用其他治疗方法（包括真空勃起装置
+[VEDs]、尿道内前列腺素和海绵体内注射）。</p>
+<p>对于轻度勃起功能障碍病例，低强度冲击波疗法（Li-SWT）是一种新兴技术。理论上，它通过限制纤维化和刺激海绵体内的血管生成发挥作用。</p>
+<p>对于患有心因性勃起功能障碍的男性，性治疗应作为治疗的主要手段。</p>
+<h6 id="s10-h205">治疗勃起功能障碍的药物</h6>
+<p>勃起功能障碍的一线治疗通常是口服磷酸二酯酶（PDE）抑制剂。使用的其他药物包括尿道内注射前列腺素E1或海绵体内注射罂粟碱和酚妥拉明的组合或前列腺素E1、罂粟碱和酚妥拉明的组合。然而，由于几乎所有的患者都更倾向于口服治疗，所以除非有禁忌或不能耐受，否则应使用口服药物。</p>
+<p><strong>口服磷酸二酯酶抑制剂</strong>
+选择性抑制环鸟苷单磷酸（cGMP）特异性磷酸二酯酶5型（PDE5），它是阴茎中主要的磷酸二酯酶同工酶。这些药物包括西地那非、伐地那非、阿伐那非和他达拉非（见表）。通过抑制cGMP的水解，这些药物增强cGMP依赖的平滑肌舒张，使勃起功能正常。尽管伐地那非和他达拉非对阴茎血管的选择性比西地那非更强，但临床反应和不良反应是相似的。在临床试验中，这些药物显示同等的疗效（60~75％）
+(1) 。</p>
+<p>表格</p>
+<p>勃起功能障碍的口服磷酸二酯酶5抑制剂</p>
+<p>表格</p>
+<h3 id="s10-h206"></h3>
+<p>勃起功能障碍的口服磷酸二酯酶5抑制剂</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>勃起功能障碍的口服磷酸二酯酶5抑制剂药物治疗</th>
+<th>起效时间</th>
+<th>注释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>阿伐那非</td>
+<td>30分钟</td>
+<td>可在性交前15分钟服用油腻食物会降低吸收率</td>
+</tr>
+<tr>
+<td>西地那非</td>
+<td>60分钟</td>
+<td>作用持续时间：≈4小时油腻食物会降低吸收率</td>
+</tr>
+<tr>
+<td>他达拉非</td>
+<td>60分钟</td>
+<td></td>
+</tr>
+<tr>
+<td>作用持续时间：24-36小时低剂量的他达拉非可以作为每日药物服用，以提供勃起功能的基础改善低剂量每日服用他达拉非也用于治疗BPH相关泌尿症状可以与油腻食物一起服用</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>伐地那非</td>
+<td>60分钟</td>
+<td>作用持续时间：≈4小时油腻食物会降低吸收率</td>
+</tr>
+</tbody>
+</table></div>
+<p>所有PDE5抑制剂引起直接冠状动脉血管舒张并增强其他硝酸盐的降血压作用，包括用于治疗冠状动脉疾病的硝酸盐。同时使用硝酸盐和5型磷酸二酯酶抑制剂可能是危险的，并且是禁忌的。
+患者只是偶尔使用硝酸盐（例如，偶尔发作的心绞痛），应该与心脏科医师讨论风险、药物选择及PDE5抑制剂使用适当的时机。</p>
+<p>PDE5抑制剂的副作用包括潮红，视觉异常，听力丧失，消化不良和头痛。西地那非和伐地那非可能会导致不正常的颜色感知（蓝视）。他达拉非的使用与肌痛有关。
+非动脉缺血性视神经病变（NAION）很少与PDE5抑制剂的使用有关，但是因果关系尚未建立。
+由于存在低血压的风险，所有PDE5抑制剂都应谨慎使用，并以较低的初始剂量用于接受alpha受体阻滞剂（如哌唑嗪、特拉唑嗪、多沙唑嗪、坦索罗辛）的患者。
+患者服用alpha受体阻滞剂后应至少等待4小时再使用PDE5抑制剂。PDE5抑制剂引起阴茎异常勃起很罕见。</p>
+<p><strong>前列地尔</strong>
+（前列腺素E1）：自行尿道内或海绵体内注射，能导致勃起并持续平均约30～60分钟。前列地尔海绵体内注射必要时可复合罂粟碱和酚妥拉明，可提高疗效。过量服药可能在≤1%的患者中引起
+阴茎异常勃起，并在约10%的患者中引起生殖器或骨盆疼痛。医生的诊室教学和监控有助于实现最佳和安全使用，包括最大限度地降低阴茎异常勃起的风险，阴茎异常勃起是一种泌尿科急症，需要及时干预以降低不可逆的海绵体纤维化和完全性勃起功能障碍的风险。尿道内治疗效果
+比海绵体内注射 效果要差。PDE5抑制剂和尿道内前列地尔的联合治疗对单用PDE5抑制剂无效的患者可能有一定作用。</p>
+<h6 id="s10-h207">机械装置和操作</h6>
+<p>能够勃起但无法维持勃起的男性（例如，由于静脉闭塞功能障碍）可以使用收缩环来帮助维持勃起；一个弹性环被放置在勃起的阴茎根部周围，防止勃起过早消失。对于无法勃起的男性，可首先使用真空装置，可以将血液吸引到阴茎，然后将弹力环置于阴茎根部保持勃起。阴茎瘀伤、阴茎尖端发冷以及缺乏自发性是该方式的一些缺点。如果需要，这些装置还可以与PDE5抑制剂疗法组合。</p>
+<p>低强度体外冲击波疗法（Li-SWT）理论上可以限制阴茎海绵体纤维化，目前正在研究将其作为治疗勃起功能障碍的方法（2）。</p>
+<h6 id="s10-h208">治疗勃起功能障碍的手术</h6>
+<p>目前有许多非手术性勃起功能障碍治疗方法；然而，对于患有中度至重度勃起功能障碍的男性来说，这些治疗方法可能无效或不切实际。对于这些男性来说，阴茎假体手术是一种有效的选择，在所有勃起功能障碍治疗中，其患者和伴侣的满意率最高（3）。假体包括半刚性硅胶棒或盐水填充的多组分充气装置。两种模型的植入都具有相同的风险（例如，与使用全身麻醉相关的风险、术后感染的可能性以及假体的腐蚀或故障）。在经验丰富的外科医生手中，初次阴茎假体手术的长期感染率远低于
+5%，即使有实习医生参与手术（4）。</p>
+<p>手术假体植入的优点显而易见：勃起立即自发产生，勃起持续直到患者给他的设备放气，并且性行为可以如夫妇所愿频繁发生。然而，在进行阴茎假体手术之前，应该仔细考虑其主要缺点（需要侵入性手术、其不可逆性、可能出现机械故障而需要进行更换手术、潜在的术后并发症，如感染和装置腐蚀）。</p>
+<h6 id="s10-h209">治疗参考文献</h6>
+<ol>
+<li>
+<p>1.Tsertsvadze A, Fink HA, Yazdi F, et al: Oral phosphodiesterase-5 inhibitors and hormonal treatments for erectile dysfunction: A systematic review and meta-analysis.<em>Ann Intern Med</em> 151(9):650-661, 2009.doi: 10.7326/0003-4819-151-9-200911030-00150</p>
+</li>
+<li>
+<p>2.Chung E, Cartmill R: Evaluation of long-term clinical outcomes and patient satisfaction rate following low intensity shock wave therapy in men with erectile dysfunction: A minimum 5-year follow-up on a prospective open-label single-arm clinical study.<em>Sex Med</em> 9(4):100384, 2021.doi: 10.1016/j.esxm.2021.100384.</p>
+</li>
+<li>
+<p>3.Bettocchi C, Palumbo F, Spilotros M, et al: Patient and partner satisfaction after AMS inflatable penile prosthesis implant.<em>J Sex Med</em> 7(1 Pt 1):304-309, 2010.doi: 10.1111/j.1743-6109.2009.01499.x</p>
+</li>
+<li>
+<p>4.McAbee KE, Pearlman AM, Terlecki RP: Infection following penile prosthesis placement at an academic training center remains low despite involvement of surgeons-in-training.<em>Investig Clin Urol</em> 59(5):342-347, 2018.doi: 10.4111/icu.2018.59.5.342</p>
+</li>
+</ol>
+<h5 id="s10-h210">关键点</h5>
+<ul>
+<li>
+<p>血管，神经，心理和激素失调，有时药物的使用可能会损害满意勃起。</p>
+</li>
+<li>
+<p>评估所有ED患者是否存在激素、神经和血管疾病以及抑郁症。</p>
+</li>
+<li>
+<p>测量 睾酮 水平，并根据临床表现考虑其它检测。</p>
+</li>
+<li>
+<p>治疗潜在疾病，如果需要，可以使用口服PDE5抑制剂。</p>
+</li>
+<li>
+<p>如果口服PDE5抑制剂无效或无法耐受，治疗勃起功能障碍的其他选择包括真空勃起装置、尿道内栓剂、阴茎海绵体内注射和阴茎假体手术。</p>
+</li>
+</ul>
+<h3 id="s10-h211">梗阻性尿路病</h3>
+<h4 id="s10-h212">梗阻性尿路病</h4>
+<h5 id="s10-h213">（尿路梗阻）</h5>
+<p>梗阻性尿路病是正常尿流的结构或功能性阻碍，有时会导致肾功能障碍（梗阻性肾病）。
+症状有T11和T12皮肤区域的放射痛和排尿异常（如排尿困难、无尿、夜尿或多尿），但较少见于慢性梗阻。
+诊断基于膀胱插管、膀胱尿道镜、和影像（如超声、CT、肾盂造影），根据梗阻程度选择。
+依照不同病因需要采取即时引流、器械操作、手术（如内镜、碎石术）和（或）激素疗法，或联合应用这些治疗手段。</p>
+<p>梗阻性尿路病的发病率因研究人群的不同而有很大差异。梗阻性尿路疾病呈现双峰分布。在儿童期主要因先天性尿路畸形所致。之后发病率下降，直至60岁时又有所升高，这在男性患者中表现得尤为显著，因其良性前列腺增生（BPH）和前列腺癌发病率增高。总体而言，阻塞性尿路疾病是导致终末期肾病的罕见原因。</p>
+<h5 id="s10-h214">梗阻性尿路疾病的病因</h5>
+<p>很多因素可导致梗阻性尿路疾病，可表现为急性或慢性、部分性或完全性、单侧或双侧（见表）。</p>
+<p><strong>最常见病因</strong> ：不同年龄而异</p>
+<ul>
+<li>
+<p>儿童：解剖异常(包括后尿道瓣膜[仅发生于男孩]或输尿管膀胱或肾盂输尿管连接处狭窄)</p>
+</li>
+<li>
+<p>青壮年： 结石</p>
+</li>
+<li>
+<p>老年患者：良性前列腺增生(BPH) 、前列腺癌、尿道狭窄、腹膜后或盆腔肿瘤（包括转移癌）以及结石</p>
+</li>
+</ul>
+<p>梗阻可以发生在从肾小管（管型、结晶）至尿道外口的任何部位。在梗阻部位近端，其影响可能包括腔内压升高、尿流淤滞、尿路感染（UTI）或结石形成（结石也可加重或引起梗阻）。该组疾病在男性中更常见，但获得性或先天性尿道缩窄和尿道口狭窄在男性和女性中均可发生。女性的尿道梗阻可继发于原发或转移肿瘤或放疗、手术或泌尿系统器械操作（通常为反复扩张）引起狭窄。</p>
+<p>表格</p>
+<p>梗阻性尿路疾病的病因</p>
+<p>表格</p>
+<h3 id="s10-h215"></h3>
+<p>梗阻性尿路疾病的病因</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>梗阻性尿路疾病的病因部位</th>
+<th>示例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>解剖结构异常</td>
+<td></td>
+</tr>
+<tr>
+<td>膀胱</td>
+<td>膀胱颈挛缩</td>
+</tr>
+<tr>
+<td>输尿管</td>
+<td>息肉狭窄</td>
+</tr>
+<tr>
+<td>尿道</td>
+<td>前瓣膜或后瓣膜异常憩室 损伤：（如 骨盆骨折，骑跨伤）尿道口狭窄嵌顿包茎包茎狭窄 （炎症性、外伤性或恶性）</td>
+</tr>
+<tr>
+<td>外源性肿块或突起的压迫</td>
+<td></td>
+</tr>
+<tr>
+<td>女性生殖系统</td>
+<td>盆腔脓肿卵巢冠纵管囊肿妊娠输卵管卵巢脓肿肿瘤（宫颈，卵巢）子宫脱垂</td>
+</tr>
+<tr>
+<td>胃肠道</td>
+<td>阑尾脓肿克隆病（炎症或脓肿）包囊憩室脓肿肿瘤</td>
+</tr>
+<tr>
+<td>泌尿生殖道</td>
+<td>良性前列腺增生尿道周围或前列腺脓肿前列腺癌膀胱癌</td>
+</tr>
+<tr>
+<td>血管</td>
+<td>异常血管 动脉瘤产后卵巢静脉血栓性静脉炎输尿管位于腔静脉后</td>
+</tr>
+<tr>
+<td>腹膜后</td>
+<td>纤维化（特发性、外科性、药物诱导性）血肿淋巴囊肿淋巴瘤 转移性肿瘤（例如，乳腺癌，前列腺癌，睾丸癌）盆腔脂肪过多症结节病结核病</td>
+</tr>
+<tr>
+<td>功能异常</td>
+<td></td>
+</tr>
+<tr>
+<td>膀胱</td>
+<td>膀胱颈功能异常 药物所致膀胱功能异常（如抗胆碱能药物）神经系统功能障碍引起的 神经源性膀胱</td>
+</tr>
+<tr>
+<td>输尿管</td>
+<td>输尿管肾盂或输尿管膀胱连接处功能异常</td>
+</tr>
+<tr>
+<td>尿道腔内机械性梗阻</td>
+<td></td>
+</tr>
+<tr>
+<td>肾盂或输尿管</td>
+<td>血凝块真菌团肾乳头脱落尿路结石尿路上皮癌</td>
+</tr>
+<tr>
+<td>肾小管</td>
+<td>急性尿酸盐肾病 （由尿酸结晶引起）</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="s10-h216">梗阻性尿道疾病的病理生理学</h5>
+<p>病理所见包括集合管和远端小管扩张及慢性肾小管萎缩，而肾小球损害较少。扩张在梗阻性尿路病起病3天后出现；在此之前，集合系统顺应性相对较差，不易扩张。没有扩张的梗阻性尿路病也可见于纤维化或腹膜后肿瘤包裹集合系统时、梗阻性尿路病轻微且肾功能未受损时，以及存在肾内肾盂时。</p>
+<h6 id="s10-h217">梗阻性肾病</h6>
+<p>梗阻性肾病是尿路梗阻导致的肾功能障碍（肾功能不全、肾衰竭或肾小管间质损害）。发病机制涉及许多因素，包括肾小管内压升高、局部缺血以及常伴有的尿路感染（UTI）。如果梗阻是双侧的，则可导致肾功能不全。单侧梗阻很少发生肾功能不全，因为自主神经介导的血管和输尿管痉挛可以影响有功能的肾脏。</p>
+<p>因为影响因素很多，很难预测尿路梗阻后肾脏不可逆损害的发生时间和速度。为了防止不可逆损伤，应尽早对尿路梗阻进行诊断和治疗。</p>
+<h5 id="s10-h218">梗阻性尿道疾病的症状和体征</h5>
+<p>症状和体征因梗阻性尿路病发病的部位、程度和急性程度而异。</p>
+<p>疼痛症状常见，因梗阻致膨胀膀胱、集合系统（输尿管、肾盂、和肾盏）或肾包囊结构急性膨胀所致。输尿管上段或肾盂损害可引起腰痛或触痛，而输尿管下段梗阻可导致放射至同侧睾丸或阴唇的疼痛。肾脏和输尿管疼痛可沿T11～T12分布。急性完全性输尿管梗阻（例如，阻塞性输尿管结石）可能引起剧烈疼痛，并伴有恶心和呕吐。
+若尿量增加水平超过梗阻区域的尿流量，大量水负荷（如由于饮酒或咖啡饮料，静脉用放射造影剂导致的渗透性利尿）造成尿道扩张和疼痛。</p>
+<p>部分性或缓慢进展性梗阻性尿路疾病（如先天性输尿管肾盂连接部梗阻、盆腔肿瘤）的疼痛常很轻微或缺如。肾盂积水偶尔可形成能触及的腰部肿块，尤其是在婴幼儿和儿童大量肾盂积水情况下。</p>
+<p>单侧梗阻时尿量并不减少，除非仅一侧有功能的肾（孤立肾）被累及时才会发生。膀胱和尿道的完全梗阻出现绝对无尿。该水平的部分性梗阻可引起尿排空困难或尿流异常。部分性梗阻时，尿量通常正常，很少增多。如果随后的肾病造成肾浓缩功能和钠重吸收功能损害，则会出现尿量增多伴多尿与夜尿增多。长期存在的肾病也可导致高血压。</p>
+<p>感染合并梗阻可引起排尿困难、脓尿、尿频和尿急及肾脏输尿管牵涉痛、肋脊角压痛、发热，偶可发生败血症。</p>
+<h5 id="s10-h219">梗阻性尿道疾病的诊断</h5>
+<ul>
+<li>
+<p>尿液分析和血清电解质，血尿素氮（BUN），肌酐</p>
+</li>
+<li>
+<p>膀胱内留置导管，床旁排尿后超声测定膀胱容积，有时行膀胱尿道镜和排泄性膀胱尿道造影，诊断尿道梗阻。</p>
+</li>
+<li>
+<p>对可能存在的输尿管或更近端的梗阻或无明显梗阻而引起的肾盂积水，应行影像学检查</p>
+</li>
+</ul>
+<p>患者有下列症状时都应考虑梗阻性尿道疾病的可能：</p>
+<ul>
+<li>
+<p>尿量减少、无尿液排出</p>
+</li>
+<li>
+<p>不能解释的肾功能不全</p>
+</li>
+<li>
+<p>尿道扩张性疼痛</p>
+</li>
+<li>
+<p>少尿或无尿与多尿交替出现</p>
+</li>
+</ul>
+<p>病史可能提示有良性前列腺增生（BPH）的症状、既往患有癌症（例如前列腺、肾脏、输尿管、膀胱、妇科、结直肠）或尿路结石。应尽早诊断，因为早期解除梗阻可以获得最好的预后。</p>
+<p>应进行尿液分析和血清生化检查（电解质、血尿素氮、肌酐）并根据症状和疑似梗阻部位来确定是否进行其他检验。尿道梗阻相关感染需要立即进行评估和治疗。</p>
+<p>在无症状的长期梗阻性尿道疾病患者中，尿液分析可正常或仅发现少量管型、白细胞（WBCs）或红细胞（RBCs）。对于尿液分析正常的急性肾损伤患者，应考虑双侧梗阻性肾病。</p>
+<p>如果血清生化提示肾功能不全，则梗阻可能是严重的或完全的、双侧性的。在双侧梗阻性肾病中还可见高钾血症。高钾血症继发于因远端肾小管氢和钾分泌减少引起的I型肾小管酸中毒。</p>
+<h6 id="s10-h220">可疑尿道梗阻的评估</h6>
+<p>如果尿量减少，或出现膀胱胀满、耻骨上疼痛，则需进行膀胱导尿术。如果导尿时尿液流出正常或导管通过困难，则怀疑存在尿道梗阻（如前列腺增生、尿道瓣膜或尿道狭窄）。在没有可触及的膀胱膨胀且能排尿的情况下，可以通过床旁超声检查确定排尿后的膀胱容量来确认梗阻；容量&gt;50
+mL（老年人稍高）提示梗阻。患者有这样的结果应进行膀胱尿道镜检查，儿童患者通常应该进行排泄性膀胱输尿管造影 (见泌尿生殖器的影像检查)。</p>
+<p><strong>排泄性膀胱输尿管造影</strong>
+（VCUG）检查几乎可以诊断所有的膀胱颈部和尿道梗阻，还可诊断膀胱输尿管反流，能够充分显示解剖结构和残余尿。该检查最常用于儿童，以诊断解剖或先天性异常。但是如果成人患者怀疑尿道狭窄，也可以使用该检查。</p>
+<p>如果尿道梗阻的症状缺乏，膀胱尿道镜和排泄性膀胱尿道造影没有显示梗阻，则梗阻部位可能在输尿管或接近输尿管部位。</p>
+<h6 id="s10-h221">输尿管或更近端梗阻的评估</h6>
+<p>患者应行影像学检查确定梗阻的存在和部位。应根据临床症状选择相应影像学检查和检查顺序。</p>
+<p><strong>腹部超声</strong>
+是多数无尿道畸形患者的首选检查，因其可避免放射学造影剂潜在的过敏或中毒并发症，并能评估相关的肾实质萎缩。超声检查针对发现肾积水。然而按照最低判断标准（可见集合系统）会有25%的假阳性率，诊断时应予以考虑。同时，在梗阻早期（最初几天）或梗阻较轻，或腹膜后纤维化或肿瘤浸润集合管系统时，阻止输尿管的扩张，肾盂积水可以不显示（假阴性结果）。</p>
+<p><strong>CT</strong> 对诊断梗阻性肾病很敏感，在超声或静脉尿路造影不能显示梗阻时采用。非增强CT是诊断输尿管结石所致梗阻的首选方法。使用或不使用造影剂进行 CT
+尿路造影对于评估血尿至关重要，可能有助于评估尿路上皮恶性肿瘤和其他泌尿道病变；造影剂可增加对癌症等异常的敏感性，但降低对结石的敏感性。对比CT对于评估阻塞的程度和病因也很有价值。肾实质变薄表明更慢性的梗阻。</p>
+<p><strong>双功多普勒超声</strong>
+通常可在急性梗阻起病数日内，即在集合系统扩张之前，通过检测受累肾脏的阻力指数升高（肾血管阻力增高的反映）来诊断单侧梗阻性尿路病。这种检查手段在肥胖患者和双侧梗阻患者中应用价值较小，因为无法将其与肾脏实质疾病区分。</p>
+<p><strong>排泄性尿路造影</strong>
+（增强尿路造影、静脉肾盂造影[IVP]、静脉尿路造影[IVU]）大多已被CT和MRI（伴或不伴增强）取代。但是，当CT无法识别梗阻性尿路病的梗阻平面，且考虑急性梗阻性尿路病是由结石、脱落的肾乳头或血凝块引起时，可能有指征进行静脉尿路造影（IVU）或逆行肾盂造影。</p>
+<p><strong>顺行性或逆行性肾盂造影</strong>
+在氮质血症患者中优于经血管给予造影剂的检查。逆行性检查通过膀胱镜进行，而顺行性检查则需留置经皮至肾盂内的导管。有间断性梗阻的患者应在其有症状时进行检查，否则易漏诊梗阻。</p>
+<p><strong>放射性核素扫描</strong>
+也需要一定的肾功能，但可在不使用造影剂的情况下检测梗阻。当评估一侧肾脏无功能时，放射性核素扫描可确定其灌注情况并识别有功能的肾实质。由于该项检查不能检测梗阻的特定区域，因此主要与利尿性肾图联合应用来评估无明显梗阻的肾盂积水
+(1)。</p>
+<p><strong>MRI</strong> （伴或不伴增强）适用于需避免电离辐射的患者（例如，幼儿或孕妇）。然而，其准确性低于超声或CT，尤其是在检测结石方面。</p>
+<h6 id="s10-h222">无明显梗阻的肾盂积水的评估</h6>
+<p>对于有肾盂积水但其他影像学检查未发现明显梗阻的患者，可能需要进行检查以确定背部或胁腹部疼痛是否由梗阻引起。在偶然发现肾盂积水的患者，也应做检测找寻可能未被发现的梗阻。</p>
+<p>在<strong>利尿性肾图检查中，</strong> 需在进行放射性核素肾扫描前给予袢利尿剂（如呋塞米0.5
+mg/kg静脉注射）。患者必须有足够的肾功能，利尿剂才能更好地发挥作用。如果存在梗阻，放射性核素（或造影剂）从肾盂出现至清除的时间会延长，其半衰期可达&gt;20分钟（正常值为&lt;&gt;15分钟）。在极少数情况下，若肾图呈阴性或不确定而患者有症状，可通过经皮穿刺将导管置入扩张的肾盂，随后以10
+mL/min的速度向肾盂内灌注液体，进行灌注压流量研究。</p>
+<p>此时患者应采取俯卧位。如果尿路梗阻存在，尽管尿流显著增加，肾扫描期间放射性核素的洗脱速率延迟，并且会有集合系统的进一步扩张，灌注期间肾盂压力升高至&gt;22mmHg。</p>
+<p>肾图或灌注试验出现与患者最初主诉相似的疼痛时，应判读为阳性。如果灌注试验为阴性，疼痛可能为非肾脏原因。这两项检查常出现假阳性和假阴性结果。</p>
+<h6 id="s10-h223">诊断参考文献</h6>
+<ol>
+<li>1.Taylor AT, Brandon DC, de Palma D, et al: SNMMI Procedure Standard/EANM Practice Guideline for Diuretic Renal Scintigraphy in Adults With Suspected Upper Urinary Tract Obstruction 1.0.<em>Semin Nucl Med</em> 48(4):377-390, 2018.doi:10.1053/j.semnuclmed.2018.02.010</li>
+</ol>
+<h5 id="s10-h224">梗阻性尿路病的治疗</h5>
+<ul>
+<li>解除梗阻</li>
+</ul>
+<p>确切的治疗方案取决于病因，包括通过手术、器械（例如，内窥镜、碎石术）或药物治疗（例如，针对前列腺癌的激素疗法）来消除梗阻。如果肾功能受损、尿路感染（UTI）持续存在，或疼痛无法控制或持续存在，则需对肾积水进行及时引流。如果梗阻伴有感染立即予引流。下尿路梗阻性尿路病的初步处理包括评估尿道通畅性，并通过导尿或更近端的引流迅速、完全地进行膀胱减压（1）。可在所选患者中放置留置导尿管做短期或长期引流。</p>
+<p>对于严重的梗阻性尿路病、尿路感染或结石，可能需要使用经皮肾造瘘术进行临时引流，特别是当输尿管支架无法放入集合系统时。</p>
+<p>UTI和肾衰竭的强化治疗也是必要的。</p>
+<p>在无明确梗阻的肾盂积水病例中，若患者有疼痛症状且利尿性肾图检查呈阳性结果应考虑手术。然而，对利尿性肾图检查结果阴性、或结果虽为阳性但肾功能正常的无症状患者而言，治疗并非必需。</p>
+<h6 id="s10-h225">治疗参考文献</h6>
+<ol>
+<li>1.Serlin DC, Heidelbaugh JJ, Stoffel JT: Urinary retention in adults: Evaluation and initial management.<em>Am Fam Physician</em> 98(8):496-503, 2018.PMID: 30277739</li>
+</ol>
+<h5 id="s10-h226">梗阻性尿路病的预后</h5>
+<p>多数梗阻可被纠正，但治疗上的延误可能导致不可逆性肾损害。肾病发展时间以及肾病的可逆程度取决于潜在病理、是否有尿路感染（UTI）以及梗阻的程度和持续时间。一般来说，输尿管结石引起的急性肾损伤是可逆的，肾功能恢复良好。慢性进展性梗阻性尿路病时，肾功能不全可能部分或完全不可逆。若尿路感染未治疗则预后较差。</p>
+<h5 id="s10-h227">关键点</h5>
+<ul>
+<li>
+<p>儿童常见病因包括先天性畸形；年轻成人则为结石；而老年男性中常见的是良性前列腺增生。</p>
+</li>
+<li>
+<p>结局可能包括肾功能不全和感染。</p>
+</li>
+<li>
+<p>当上泌尿生殖道（通常在胁腹部感受到）或膀胱（通常在睾丸、耻骨上区域或阴唇感受到）急性扩张时，疼痛很常见。</p>
+</li>
+<li>
+<p>当患者有不明原因的肾功能不全、尿量减少、提示梗阻的疼痛，或少尿或无尿与多尿交替时，应怀疑梗阻性尿路病。</p>
+</li>
+<li>
+<p>对于怀疑下尿路梗阻的患者，先导尿，然后考虑膀胱尿道镜检查，并在特定病例中进行排尿性膀胱尿道造影。</p>
+</li>
+<li>
+<p>对于怀疑上尿路梗阻的患者，进行影像学检查（例如，腹部超声、CT、双功多普勒超声、静脉肾盂造影、MRI）。</p>
+</li>
+<li>
+<p>及时解除梗阻，特别是如果患者同时伴有尿路感染、肾功能受损或疼痛时。</p>
+</li>
+</ul>
+<h3 id="s10-h228">阴茎和阴囊疾病</h3>
+<h4 id="s10-h229">龟头炎、包皮炎和龟头包皮炎</h4>
+<p><strong>龟头炎</strong> 是龟头的炎症；<strong>包皮炎</strong> 是包皮的炎症；<strong>龟头包皮炎</strong> 是二者的炎症。</p>
+<p>阴茎头炎最常见于个人卫生状况不佳的患者。它有感染性和非感染性原因（见表 ）。通常，找不到原因。</p>
+<p>龟头炎常导致包皮炎，包皮环切患者除外。</p>
+<p>以下情况易患龟头包皮炎：</p>
+<ul>
+<li>
+<p>糖尿病</p>
+</li>
+<li>
+<p>包茎（包皮紧，无法上翻）</p>
+</li>
+</ul>
+<p>包茎会影响卫生。包皮下分泌物可能感染厌氧菌，导致炎症。</p>
+<p>慢性龟头包皮炎会增加以下风险：</p>
+<ul>
+<li>
+<p>干燥性闭塞性龟头炎</p>
+</li>
+<li>
+<p>包茎</p>
+</li>
+<li>
+<p>嵌顿包茎</p>
+</li>
+<li>
+<p>癌症</p>
+</li>
+</ul>
+<p>表格</p>
+<p>阴茎炎症的原因</p>
+<p>表格</p>
+<h3 id="s10-h230"></h3>
+<p>阴茎炎症的原因</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>阴茎炎症的原因分类</th>
+<th>示例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>感染</td>
+<td>念珠菌病软下疳衣原体性尿道炎淋球菌性尿道炎单纯疱疹病毒感染传染性软疣疥疮梅毒，原发或继发滴虫病</td>
+</tr>
+<tr>
+<td>非感染性</td>
+<td>干燥性闭塞性龟头炎接触性皮炎固定型药疹扁平苔藓慢性单纯性苔藓银屑病反应性关节炎*脂溢性皮炎</td>
+</tr>
+<tr>
+<td>* 反应性关节炎可导致龟头浅表无痛性溃疡（环状龟头炎）。</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>反应性关节炎可导致龟头浅表无痛性溃疡（环状龟头炎）。</li>
+</ul>
+<h5 id="s10-h231">龟头炎、包皮炎和龟头包皮炎的症状和体征</h5>
+<p>疼痛、刺激感及包皮下分泌物常在性活动后 2～3 天出现。随之可出现包茎、浅表溃疡和腹股沟淋巴结病。</p>
+<h5 id="s10-h232">龟头炎、包皮炎和龟头包皮炎的诊断</h5>
+<ul>
+<li>
+<p>病史和体格检查</p>
+</li>
+<li>
+<p>选择性检查（例如，针对感染性病因的微生物学检测）</p>
+</li>
+</ul>
+<p>应询问乳胶避孕套使用史。应进行全面的皮肤检查，以识别可能累及生殖器的皮肤病变。应检查感染性和非感染性原因，特别是念珠菌病。应检测血液的空腹血糖和糖化血红蛋白
+(HbA1C)。</p>
+<h5 id="s10-h233">龟头炎、包皮炎和龟头包皮炎的治疗</h5>
+<ul>
+<li>
+<p>注意卫生和治疗特殊病因。</p>
+</li>
+<li>
+<p>有时包皮下冲洗</p>
+</li>
+<li>
+<p>有时包皮环切术</p>
+</li>
+</ul>
+<p>应实施卫生措施并治疗特定病因。可能需每日用生理盐水进行包皮下冲洗以清除分泌物和碎屑。如果炎症消退后仍存在包茎，应考虑行包皮环切术。包皮环切术可降低龟头炎的发生风险（1），并且在与
+HIV 阳性女性发生性行为的男性中，可使HIV 感染风险降低约 50%～60%（2）。</p>
+<h6 id="s10-h234">治疗参考文献</h6>
+<ol>
+<li>
+<p>1.Edwards SK, Bunker CB, van der Snoek EM, van der Meijden WI.2022 European guideline for the management of balanoposthitis. <em>J Eur Acad Dermatol Venereol.</em> 2023;37(6):1104-1117.doi:10.1111/jdv.18954</p>
+</li>
+<li>
+<p>2.Auvert B, Taljaard D, Lagarde E, et al.Randomized, controlled intervention trial of male circumcision for reduction of HIV infection risk: The ANRS 1265 Trial.<em>PLoS Med .</em> 2005;2(11):e298. doi: 10.1371/journal.pmed.0020298</p>
+</li>
+</ol>
+<h4 id="s10-h235">阴茎皮肤病变</h4>
+<p>常见皮肤疾病及感染可导致阴茎皮肤病变（见表）。</p>
+<p>表格</p>
+<p>导致阴茎皮肤病变的病因</p>
+<p>表格</p>
+<h3 id="s10-h236"></h3>
+<p>导致阴茎皮肤病变的病因</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>导致阴茎皮肤病变的病因分类</th>
+<th>病因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>常见皮肤疾病</td>
+<td></td>
+</tr>
+<tr>
+<td>过敏性和刺激性接触性皮炎干燥性闭塞性龟头炎（又称硬化性萎缩性苔藓）原位癌（Queyrat增殖性红斑，Bowen病）固定型药疹丘疹鳞屑性疾病，包括银屑病和扁平苔藓鳞状细胞癌</td>
+<td></td>
+</tr>
+<tr>
+<td>性传播感染*</td>
+<td>软下疳生殖器疱疹生殖器疣（尖锐湿疣）腹股沟肉芽肿梅毒</td>
+</tr>
+<tr>
+<td>其他感染性病因</td>
+<td>真菌感染带状疱疹性病性淋巴肉芽肿结核病</td>
+</tr>
+<tr>
+<td>* 另见性传播疾病：序言。</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>另见性传播疾病：序言。</li>
+</ul>
+<h5 id="s10-h237">干燥性闭塞性龟头炎</h5>
+<p>该病变在男性中也称为硬化性萎缩性苔藓，是龟头尖端附近环绕并常导致尿道口缩窄的硬化、变白区域。本病由慢性炎症所致，可导致包茎、嵌顿包茎或尿道狭窄。对于未行包皮环切的患者，每日
+2
+次使用生理盐水清洁阴茎可能是一种有效的治疗措施。局部用药，包括皮质类固醇、他克莫司、抗生素和抗炎药物（如氯倍他索），可以使用，但其疗效有限。顽固性严重病例需手术治疗（包皮环切术）。</p>
+<p>阴茎皮肤病变</p>
+<p>干燥性闭塞性龟头炎</p>
+<p>尿道口周围区域变硬变白。抓挠和摩擦会导致刺激和瘀点。</p>
+<p>尿道口周围区域变硬变白。抓挠和摩擦会导致刺激和瘀点。</p>
+<p>© Springer Science+Business Media</p>
+<p>干燥性闭塞性龟头炎伴尿道口闭塞</p>
+<p>© Springer Science+Business Media</p>
+<p>阴茎癌患者Queyrat增殖性红斑</p>
+<p>图片显示Queyrat增殖性红斑。</p>
+<p>图片显示Queyrat增殖性红斑。</p>
+<p>© Springer Science+Business Media</p>
+<p>原位癌患者Queyrat增殖性红斑</p>
+<p>这张照片显示了龟头原位鳞状细胞癌，有一个边界清晰、鲜红色、天鹅绒般的斑块。</p>
+<p>这张照片显示了龟头原位鳞状细胞癌，有一个边界清晰、鲜红色、天鹅绒般的斑块。</p>
+<p>© Springer Science+Business Media</p>
+<p>扁平苔藓 （阴茎）</p>
+<p>阴茎龟头环状病变符合扁平苔藓。</p>
+<p>阴茎龟头环状病变符合扁平苔藓。</p>
+<p>DR P.MARAZZI/SCIENCE PHOTO LIBRARY</p>
+<p>珍珠状阴茎丘疹和阴茎疣</p>
+<p>该患者的龟头冠（从左到右下）有一圈珍珠状病变，与珍珠状阴茎丘疹一致。他还患有由人乳头瘤病毒 (HPV) 引起的阴茎疣（中）。</p>
+<p>该患者的龟头冠（从左到右下）有一圈珍珠状病变，与珍珠状阴茎丘疹一致。他还患有由人乳头瘤病毒 (HPV) 引起的阴茎疣（中）。</p>
+<p>DR P.MARAZZI/SCIENCE PHOTO LIBRARY</p>
+<p>干燥性闭塞性龟头炎</p>
+<p>尿道口周围区域变硬变白。抓挠和摩擦会导致刺激和瘀点。</p>
+<p>尿道口周围区域变硬变白。抓挠和摩擦会导致刺激和瘀点。</p>
+<p>© Springer Science+Business Media</p>
+<p>干燥性闭塞性龟头炎伴尿道口闭塞</p>
+<p>© Springer Science+Business Media</p>
+<p>阴茎癌患者Queyrat增殖性红斑</p>
+<p>图片显示Queyrat增殖性红斑。</p>
+<p>图片显示Queyrat增殖性红斑。</p>
+<p>© Springer Science+Business Media</p>
+<p>原位癌患者Queyrat增殖性红斑</p>
+<p>这张照片显示了龟头原位鳞状细胞癌，有一个边界清晰、鲜红色、天鹅绒般的斑块。</p>
+<p>这张照片显示了龟头原位鳞状细胞癌，有一个边界清晰、鲜红色、天鹅绒般的斑块。</p>
+<p>© Springer Science+Business Media</p>
+<p>扁平苔藓 （阴茎）</p>
+<p>阴茎龟头环状病变符合扁平苔藓。</p>
+<p>阴茎龟头环状病变符合扁平苔藓。</p>
+<p>DR P.MARAZZI/SCIENCE PHOTO LIBRARY</p>
+<p>珍珠状阴茎丘疹和阴茎疣</p>
+<p>该患者的龟头冠（从左到右下）有一圈珍珠状病变，与珍珠状阴茎丘疹一致。他还患有由人乳头瘤病毒 (HPV) 引起的阴茎疣（中）。</p>
+<p>该患者的龟头冠（从左到右下）有一圈珍珠状病变，与珍珠状阴茎丘疹一致。他还患有由人乳头瘤病毒 (HPV) 引起的阴茎疣（中）。</p>
+<p>DR P.MARAZZI/SCIENCE PHOTO LIBRARY</p>
+<h5 id="s10-h238">原位癌</h5>
+<p>原位癌可包括:</p>
+<ul>
+<li>
+<p>奎拉特红斑增生：龟头或包皮原位鳞状细胞癌</p>
+</li>
+<li>
+<p>阴茎鲍文病: 阴茎皮肤原位鳞状细胞癌</p>
+</li>
+<li>
+<p>乳房外佩吉特病</p>
+</li>
+<li>
+<p>鲍文样丘疹病：与人乳头瘤病毒（特别是 HPV 16 和 18 型）相关</p>
+</li>
+</ul>
+<p>Queyrat增殖性红斑和阴茎鲍温病是生殖器部位边界清楚的淡红色、丝绒状色素沉着区域，通常位于龟头或冠状沟，主要见于未行包皮环切的男性。</p>
+<p>乳房外佩吉特病（不同于骨佩吉特病）是一种罕见的上皮内腺癌，可发生于乳房外部位，包括阴茎、阴囊及腹股沟区域。</p>
+<p>鲍温样丘疹病表现为阴茎体上较小的、常为多发的丘疹。</p>
+<p>这些疾病被认为是上皮内瘤变或原位癌，需要进行活检。</p>
+<p>治疗为5%氟尿嘧啶乳膏、局部切除、冷冻治疗或激光治疗。由于存在进展为浸润性鳞状细胞癌的风险，建议进行密切随访观察。</p>
+<h5 id="s10-h239">阴茎扁平苔癣</h5>
+<p>这种病变表现为小斑块、丘疹或斑疹，有时为环状，见于龟头或阴茎体，可能被误认为类天疱疮或多形性红斑。瘙痒常见。</p>
+<p>男性阴茎牙龈综合征（女性外阴阴道牙龈综合征）是糜烂性扁平苔藓的更严重形式。病变可同时发生于口腔和生殖器黏膜。溃疡可能发生而引起疼痛。</p>
+<p>扁平苔藓通常会自行消退。若无症状，则可能无需治疗。局部皮质类固醇治疗有助于缓解症状。</p>
+<h5 id="s10-h240">阴茎珍珠丘疹</h5>
+<p>这些丘疹为小型、良性的血管纤维瘤，表现为位于阴茎冠状沟处的圆顶状或丝状突起，颜色多与患者肤色相近。它们也可能出现在阴茎远侧。其较为常见，在不同人群中的发生率约为15%～50%（1）。本病和人乳头瘤病毒无关，但常被误认为生殖器疣。本病无需治疗。</p>
+<h5 id="s10-h241">阴茎接触性皮炎</h5>
+<p>接触性皮炎可因使用乳胶安全套而发生于阴茎部位。皮炎表现为红色、瘙痒性皮损，有时伴有渗出或裂隙。治疗包括局部外用糖皮质激素，并建议使用非乳胶避孕套（但不要使用天然避孕套，其无法针对
+HIV 提供充分的保护）。可先试用温和的非处方糖皮质激素，必要时可选用中效或强效处方制剂。</p>
+<h5 id="s10-h242">参考文献</h5>
+<ol>
+<li>1.Aldahan AS, Brah TK, Nouri K.Diagnosis and Management of Pearly Penile Papules. <em>Am J Mens Health.</em> 2018;12(3):624-627.doi:10.1177/1557988316654138</li>
+</ol>
+<h4 id="s10-h243">附睾炎</h4>
+<p>附睾炎是附睾的炎症，偶可伴有睾丸的炎症（附睾-睾丸炎）。通常发生单侧阴囊疼痛和肿胀。根据体格检查可诊断。治疗包括抗生素、镇痛药和阴囊支托。</p>
+<h5 id="s10-h244">附睾炎的病因</h5>
+<h6 id="s10-h245">细菌性附睾炎</h6>
+<p>大多数附睾炎（和睾丸－附睾炎）是由细菌感染引起。当炎症累及输精管，则引起输精管炎。当整个精索都被累及，就诊断为精索炎。附睾脓肿、阴囊附睾外脓肿，脓囊肿（鞘膜内积脓）或睾丸梗死罕见。</p>
+<p>附睾睾丸炎</p>
+<p>图片</p>
+<p>附睾睾丸炎可导致睾丸和附睾疼痛、肿胀、发红，如这张照片所示。</p>
+<p>DR P.MARAZZI/SCIENCE PHOTO LIBRARY</p>
+<p>在35岁的男性中，大多数病例由性传播病原体引起，尤其是 <em>Neisseria gonorrhoeae</em> （淋病奈瑟菌）或 <em>Chlamydia
+trachomatis</em> （沙眼衣原体）。感染可能以尿道炎开始。</p>
+<p>在年龄&gt;35岁的男性中，大多数情况下是由于革兰阴性大肠杆菌，且通常发生于有泌尿系统异常、留置导管或近期泌尿外科手术的患者。</p>
+<p>在美国结核性附睾炎、梅毒瘤现已罕见，除非是免疫功能受损（如HIV感染）的患者。</p>
+<h6 id="s10-h246">非细菌性附睾炎</h6>
+<p>病毒（如巨细胞病毒感染）及真菌（如放线菌病、芽生菌病）引起的附睾炎在美国比较罕见，除非在免疫功能低下（如HIV感染）的患者中。
+非感染性附睾炎和睾丸－附睾炎可由尿液逆行反流入附睾的化学性刺激引起，可发生于Valsalva动作（如提举重物）或局部外伤后。</p>
+<h5 id="s10-h247">附睾炎的症状和体征</h5>
+<p>细菌性和非细菌性附睾炎都可表现为阴囊疼痛。疼痛可较严重，有时放射至腹部。细菌性附睾炎患者还会出现发热、恶心或尿路症状。若由尿道炎引起，则可能存在尿道分泌物。</p>
+<p>体检发现患侧附睾整个或部分肿胀、变硬、红斑及明显触痛，有时会累及邻近的睾丸。脓毒症可通过发热、心动过速、低血压和中毒样外观来提示。</p>
+<h5 id="s10-h248">附睾炎的诊断</h5>
+<ul>
+<li>
+<p>病史和体格检查</p>
+</li>
+<li>
+<p>尿道拭子、尿培养</p>
+</li>
+<li>
+<p>对30岁以下患者进行多普勒超声检查以评估睾丸扭转</p>
+</li>
+</ul>
+<p>通过发现附睾肿胀和压痛即可确诊附睾炎。然而，除非检查结果明确局限于附睾，否则还应考虑睾丸扭转的可能，特别是在30岁的患者中；应立即进行彩色多普勒超声检查。当病因不明确或疾病反复发作时，建议进行泌尿外科会诊评估。</p>
+<h3 id="s10-h249"></h3>
+<p>经验与提示</p>
+<ul>
+<li>急性阴囊疼痛的男性，应排除睾丸扭转，除非确实局限于附睾。</li>
+</ul>
+<hr />
+<p>尿道炎提示附睾炎的病因是性传播病原体，应送尿道拭子进行淋球菌和衣原体核酸扩增检测（NAAT）或培养。另外，还可行尿培养以明确病原体。对非细菌性附睾炎，尿液分析和尿液培养为阴性。</p>
+<h5 id="s10-h250">附睾炎的治疗</h5>
+<ul>
+<li>
+<p>抗生素</p>
+</li>
+<li>
+<p>支持治疗</p>
+</li>
+</ul>
+<p>附睾炎的治疗包括抬高阴囊（如站立时使用阴囊托带以减少反复轻微碰撞）、阴囊冰敷、抗炎镇痛药以及广谱抗生素（如左氧氟沙星）；多西环素或复方磺胺甲噁唑/甲氧苄啶（双倍剂量）是替代选择。对于有肛交行为或附睾炎可能由肠道微生物引起的患者，首选左氧氟沙星联合单剂量头孢曲松。对于疑似淋病或衣原体急性附睾炎的患者，优选多西环素。对于进行插入性肛交的男性，或怀疑衣原体感染或淋病时，应在口服抗生素基础上加用单剂量头孢曲松（1）。头孢曲松治疗还适用于革兰氏阴性菌（例如，
+<em>大肠杆菌</em> ）。</p>
+<p>如果怀疑是脓毒症，氨基糖苷类药物如妥布霉素或第三代头孢菌素如头孢曲松可能有用，直到感染生物体及其敏感性已知。</p>
+<p>脓肿和脓囊肿通常需要外科引流。</p>
+<p>继发于慢性尿道炎或前列腺炎的复发性细菌性附睾炎，偶尔可通过输精管结扎术进行预防。有时慢性附睾炎行附睾切除术，但不能缓解症状。</p>
+<p>持续留置导尿的患者，容易发生复发性附睾炎和睾丸-附睾炎。耻骨上膀胱造口或制定自行导尿方案可能有效。</p>
+<p>非细菌性附睾炎的治疗包括上述一般措施，但不需使用抗生素治疗。局麻下作精索神经阻滞，可缓解严重的持续发作患者的症状。</p>
+<h6 id="s10-h251">治疗参考文献</h6>
+<ol>
+<li>1.Workowski KA, Bachmann LH, Chan PA, et al.Sexually transmitted infections treatment guidelines, 2021.<em>MMWR Recomm Rep.</em> 2021;23;70(4):1-187.doi: 10.15585/mmwr.rr7004a1</li>
+</ol>
+<h5 id="s10-h252">关键点</h5>
+<ul>
+<li>
+<p>附睾炎的最常见原因是细菌：在年轻男性和青少年中是 <em>Neisseria gonorrhoeae</em> （淋病奈瑟菌）和 <em>Chlamydia trachomatis</em> （沙眼衣原体），而在老年男性中为革兰氏阴性大肠杆菌类细菌。</p>
+</li>
+<li>
+<p>触痛累及附睾，通常也影响睾丸。</p>
+</li>
+<li>
+<p>临床诊断附睾炎，并通过临床发现或必要时通过彩色多普勒超声排除睾丸扭转。</p>
+</li>
+<li>
+<p>对于大多数病例，给予抗生素（例如，门诊治疗，氟喹诺酮类，强力霉素，或磺胺甲恶唑/甲氧苄啶，头孢曲松）并治疗疼痛。</p>
+</li>
+</ul>
+<h5 id="s10-h253">更多信息</h5>
+<p>以下英语资源可能会有用。请注意，本手册对这些资源的内容不承担任何责任。</p>
+<ol>
+<li>American Urological Association Curriculum on Acute Scrotum: This case-study offering from the association's medical school curriculum covers the differential diagnosis of acute scrotum with a concentration on 6 conditions: epididymitis, hernia, scrotal trauma, testicular torsion, testicular tumor, and torsion of testicular appendices.</li>
+</ol>
+<h4 id="s10-h254">睾丸炎</h4>
+<p>睾丸炎是睾丸的感染，通常是由腮腺炎病毒引起。症状为睾丸疼痛和肿胀。诊断基于病史和体格检查。主要是对症治疗。只有在发现细菌感染时才使用抗生素。</p>
+<p>孤立性睾丸炎（如感染仅局限于睾丸）基本上都是病毒感染，大多数为腮腺炎病毒引起。其他少见的原因包括先天性梅毒、结核、麻风病、埃可病毒感染、淋巴细胞性脉络丛脑膜炎、柯萨奇病毒感染、感染性单核细胞增多症、水痘和B族虫媒病毒感染。大多数细菌性睾丸炎是严重的细菌性
+附睾炎 延伸到睾丸（附睾睾丸炎）的结果。</p>
+<p>腮腺炎患者中约 20%～25% 的男性可并发睾丸炎，且主要发生于青春期后男性（1）。双侧睾丸炎发生率约为
+10%～30%（2）。60%的腮腺炎性睾丸炎患者会发生至少一侧睾丸萎缩。睾丸萎缩与生育力或睾丸炎的严重程度无关。肿瘤的发病率似乎没有增加。单侧腮腺炎睾丸炎后，四分之一的男性和三分之二患有双侧腮腺炎的男性生育能力下降
+(3)。</p>
+<p>附睾睾丸炎</p>
+<p>图片</p>
+<p>附睾睾丸炎可导致睾丸和附睾疼痛、肿胀、发红，如这张照片所示。</p>
+<p>DR P.MARAZZI/SCIENCE PHOTO LIBRARY</p>
+<h5 id="s10-h255">参考文献</h5>
+<ol>
+<li>
+<p>1.Hviid A, Rubin S, Mühlemann K.Mumps. <em>Lancet.</em> 2008;371(9616):932-944.doi:10.1016/S0140-6736(08)60419-5</p>
+</li>
+<li>
+<p>2.Berhrman RE, Kliegman RM, Jenson HB, eds.<em>Nelson Textbook of Pediatrics</em> , 17th ed.Philadelphia, W.B.Saunders, 2004</p>
+</li>
+<li>
+<p>3.Barták V.Sperm count, morphology and motility after unilateral mumps orchitis. <em>J Reprod Fertil.</em> 1973;32(3):491-494.doi:10.1530/jrf.0.0320491</p>
+</li>
+</ol>
+<h5 id="s10-h256">睾丸炎的症状和体征</h5>
+<p>腮腺肿胀后4至7天内，可急性发生单侧腮腺炎性睾丸炎。在30%的病例中，对侧睾丸会在1至9天内发生睾丸炎。睾丸炎可在无腮腺炎的情况下发生。会出现不同程度的疼痛。除了睾丸疼痛和肿胀外，还会出现全身性症状，如全身不适、发热、恶心、头痛和肌痛。睾丸检查可发现睾丸触痛、肿大、硬结和阴囊皮肤水肿和红斑。</p>
+<p>其他感染性病原体所致睾丸炎亦可表现为类似的睾丸症状，其起病速度及症状严重程度与病原体的致病力相关。</p>
+<h5 id="s10-h257">睾丸炎的诊断</h5>
+<ul>
+<li>
+<p>病史、体格检查及选择性检测</p>
+</li>
+<li>
+<p>彩色多普勒超声检查排除急性阴囊疼痛和肿胀的其他原因</p>
+</li>
+</ul>
+<p>病史和体格检查有助于睾丸炎的诊断通过彩色多普勒超声，可以实现对睾丸炎与睾丸扭转以及其他引起急性阴囊肿胀和疼痛的原因的紧急鉴别。</p>
+<p>腮腺炎可通过血清免疫荧光抗体检测确诊。其他病原感染可用尿培养或血清学检查明确。</p>
+<h5 id="s10-h258">治疗睾丸炎</h5>
+<ul>
+<li>
+<p>止痛措施</p>
+</li>
+<li>
+<p>如果细菌感染予抗生素</p>
+</li>
+</ul>
+<p>若已排除细菌感染，通常给予支持治疗即可，包括镇痛药、休息、阴囊托举（如使用阴囊托带）、局部冷敷（用布包裹以避免直接接触皮肤）等。若是细菌感染（一般引起附睾-
+睾丸炎），应选用合适的抗生素治疗。</p>
+<p>建议泌尿外科随访。</p>
+<h4 id="s10-h259">阴茎纤维性海绵体炎</h4>
+<h5 id="s10-h260">（佩罗尼病；阴茎弯曲）</h5>
+<p>阴茎纤维性海绵体炎是海绵体鞘的纤维化引起包绕海绵体的筋膜挛缩，导致阴茎弯曲和有时勃起疼痛。</p>
+<p>本病见于成年人。病因不明，但似乎与杜普伊特伦挛缩相似，可能与以往外伤有关，可能发生在性交过程中(1)。挛缩往往造成勃起阴茎弯向患侧，有时造成勃起疼痛，可能妨碍性交插入。纤维化可扩展到海绵体，影响远端勃起。</p>
+<p>诊断基于病史和体格检查。勃起的阴茎超声等其他检查可用于记录纤维化。</p>
+<p>经过数月病情可能会自行缓解。对于不引起性功能障碍的轻度阴茎纤维性海绵体炎，无需治疗。</p>
+<h5 id="s10-h261">参考文献</h5>
+<ol>
+<li>1.Nehra A, Alterowitz R, Culkin DJ, et al: Peyronie's disease.American Urological Association clinical guideline.<em>J Urol</em> 194(3):745-753, 2015.doi: 10.1016/j.juro.2015.05.098</li>
+</ol>
+<h5 id="s10-h262">佩罗尼病的治疗</h5>
+<ul>
+<li>
+<p>手术切除纤维化病变并进行补片移植</p>
+</li>
+<li>
+<p>局部注射维拉帕米、强效糖皮质激素或胶原酶。</p>
+</li>
+<li>
+<p>超声波或放射治疗</p>
+</li>
+<li>
+<p>反复使用外部牵引装置（以拉直阴茎）</p>
+</li>
+</ul>
+<p>治疗效果具有一定不可预测性，口服治疗（如维生素 E 或对氨基苯甲酸钾）尚未被证实有效（1）。</p>
+<p>手术切除纤维组织和代之以补片可能有效，也可能会导致进一步瘢痕形成和缺陷加重。移植补片可以使用自体移植物（真皮、鞘膜或颊粘膜）、同种异体移植物（通常是尸体心包）、异种移植物（牛心包或肠粘膜下层）和合成移植物来制作。</p>
+<p>局部注射维拉帕米或强效皮质类固醇可能有效，但口服皮质类固醇无效。对于阴茎弯曲 &gt; 30° 且伴有可触及斑块者，向斑块内注射 胶原酶（产气荚膜梭菌胶原酶）
+1～4 个疗程已被证实有效（2）。治疗通常每6周左右进行1个疗程；每个疗程包括2次注射，随后配合居家手法阴茎重塑训练（包括牵伸及矫直练习）。</p>
+<p>超声治疗可加速血运，从而预防进一步的瘢痕形成。放射治疗虽可减轻疼痛，但常常会进一步加重组织损伤。为协助性交插入，可植入阴茎假体，但可能需要补片手术来矫直阴茎。</p>
+<p>阴茎外部牵引以拉直阴茎通常与药物治疗相结合。</p>
+<p>手术阴茎折叠术可通过使用缝合线缩短斑块对面的一侧来治疗佩罗尼病。它通常能成功地矫正阴茎，但通常会导致阴茎轻微缩短。</p>
+<h6 id="s10-h263">治疗参考文献</h6>
+<ol>
+<li>
+<p>1.Yousif A, Natale C, Hellstrom WJG.Conservative Therapy for Peyronie's Disease: a Contemporary Review of the Literature. <em>Curr Urol Rep.</em> 2021;22(2):6.doi:10.1007/s11934-020-01024-8</p>
+</li>
+<li>
+<p>2.Peak TC, Mitchell GC, Yafi FA, Hellstrom WJ.Role of collagenase clostridium histolyticum in Peyronie's disease. <em>Biologics.</em> 2015;9:107-116.doi:10.2147/BTT.S65619</p>
+</li>
+</ol>
+<h4 id="s10-h264">包茎和嵌顿性包茎</h4>
+<p><strong>包茎</strong> 是包皮不能缩回。当包皮回缩至龟头和阴茎后可出现<strong>嵌顿包茎</strong> ，需急症处理。</p>
+<h5 id="s10-h265">包茎</h5>
+<p>包茎在儿童期是正常现象，通常在5岁左右缓解。在没有并发症如龟头炎、尿路感染（UTIs）、尿道口梗阻、无反应的皮肤病或怀疑肿瘤时可不必治疗。</p>
+<p>包茎和嵌顿性包茎</p>
+<p>包茎</p>
+<p>这张照片显示了一名小男孩的阴茎包茎。</p>
+<p>这张照片显示了一名小男孩的阴茎包茎。</p>
+<p>DR P.MARAZZI/SCIENCE PHOTO LIBRARY</p>
+<p>嵌顿包茎</p>
+<p>包皮嵌顿时，缩回的包皮被困住，导致龟头肿胀。</p>
+<p>包皮嵌顿时，缩回的包皮被困住，导致龟头肿胀。</p>
+<p>© Springer Science+Business Media</p>
+<p>包茎</p>
+<p>这张照片显示了一名小男孩的阴茎包茎。</p>
+<p>这张照片显示了一名小男孩的阴茎包茎。</p>
+<p>DR P.MARAZZI/SCIENCE PHOTO LIBRARY</p>
+<p>嵌顿包茎</p>
+<p>包皮嵌顿时，缩回的包皮被困住，导致龟头肿胀。</p>
+<p>包皮嵌顿时，缩回的包皮被困住，导致龟头肿胀。</p>
+<p>© Springer Science+Business Media</p>
+<p>0.05％倍他米松软膏每天2次或3次涂抹于包皮顶部和与龟头接触的区域为期3个月，通常是有效的。用两个手指轻轻地伸展包皮，或将其套在勃起的阴茎上伸展2～3周，注意防止发生嵌顿包茎，此法也有效。若保守治疗无效，建议行包皮环切术。</p>
+<p>在成人中，包茎可能由龟头包皮炎或长期刺激引起。UTI、阴茎癌、HIV和性传播感染的风险增加。包皮环切是最常用的治疗方法。</p>
+<h5 id="s10-h266">嵌顿包茎</h5>
+<p>当包皮回缩至龟头和阴茎后可出现嵌顿包茎。包皮回缩可能由于插导尿管或行体格检查所致。若回缩的包皮较紧，就像止血带一样引起龟头肿胀，既阻止包皮回到其正常位置，又加重了收缩。</p>
+<h3 id="s10-h267"></h3>
+<p>经验与提示</p>
+<ul>
+<li>一定要记住，尿道插管后回复包皮。</li>
+</ul>
+<hr />
+<p>包茎嵌顿应被视为急症，因为嵌顿会迅速导致血管受损和龟头坏死。用手对龟头周围进行紧密压缩有助于缓解水肿，并能使包皮回复至其正常位置。若无效，在局麻下背部纵切有助于暂时缓解症状。当水肿缓解后，进行包皮环切术。</p>
+<h4 id="s10-h268">睾丸扭转</h4>
+<p>睾丸扭转是由于睾丸旋转而使其血供受压引起的急症。症状包括急性阴囊疼痛和肿胀、恶心和呕吐。根据体格检查可诊断，彩色多普勒超声可确诊。治疗为迅速手法扭转矫正，然后手术干预。</p>
+<p>睾丸鞘膜和精索的发育异常可导致睾丸未完全固定于睾丸鞘膜（钟锤样畸形—见图）。这种异常使睾丸易于自发或在创伤后发生旋转。这些异常出现于约5%至16%的男性（1）。</p>
+<p>扭转最常发生于12～18岁，婴儿是第二个发病高峰。18 岁以下男性睾丸扭转的年发病率为每 100,000 人 3.8
+例（2）。在&gt;30岁的男性中不常见。左侧睾丸发生扭转较多。</p>
+<h3 id="s10-h269"></h3>
+<p>睾丸固定异常导致的扭转</p>
+<p class="cap" id="s10-h270">通常，睾丸的前2/3被鞘膜所包绕，其中液体可聚集。睾丸鞘膜与睾丸的后外侧面相连，从而限制其在阴囊内运动。当固定点过高（前部或头侧），睾丸可自由运动，并可能发生扭转。A：固定点正常。B：固定过高，允许睾丸横向旋转，导致扭转。</p>
+<h5 id="s10-h271">参考文献</h5>
+<ol>
+<li>
+<p>1.Taghavi K, Dumble C, Hutson JM, Mushtaq I, Mirjalili SA.The bell-clapper deformity of the testis: The definitive pathological anatomy. <em>J Pediatr Surg.</em> 2021;56(8):1405-1410.doi:10.1016/j.jpedsurg.2020.06.023</p>
+</li>
+<li>
+<p>2.Sharp VJ, Kieran K, Arlen AM.Testicular torsion: diagnosis, evaluation, and management. <em>Am Fam Physician.</em> 2013;88(12):835-840.</p>
+</li>
+</ol>
+<h5 id="s10-h272">睾丸扭转的症状和体征</h5>
+<p>即刻出现的症状包括迅速发生的局部疼痛、恶心和呕吐，然后是阴囊水肿和硬结。可出现发热和尿频。睾丸有触痛，可提升并呈横位。对侧睾丸也可呈横位，因为解剖异常通常是双侧。患侧通常提睾反射消失。有时睾丸扭转可自行缓解，然后复发，这可能预示着一种不那么急性的起病
+(1)。通常情况下，每次发作疼痛的出现与消失都非常迅速。</p>
+<h6 id="s10-h273">症状和体征参考</h6>
+<ol>
+<li>1.Mellick LB, Sinex JE, Gibson RW, et al.A systematic review of testicle survival time after a torsion event.<em>Pediatr Emerg Care.</em> 2019;35(12):821-825. doi: 10.1097/PEC.0000000000001287</li>
+</ol>
+<h5 id="s10-h274">睾丸扭转的诊断</h5>
+<ul>
+<li>
+<p>病史和体格检查</p>
+</li>
+<li>
+<p>常采用彩色多普勒超声检查</p>
+</li>
+</ul>
+<p>必须马上识别扭转。附睾炎也可出现相似的症状。附睾炎疼痛和肿胀不很急，开始就位于附睾。但是，两种情况下都会出现肿胀与压痛，使得扭转与附睾炎难以鉴别。睾丸扭转通常仅凭临床诊断即可立即进入治疗流程。</p>
+<p>若条件允许，可通过即时影像学检查明确不确定的诊断。首选阴囊彩色多普勒超声检查。放射性核素阴囊扫描亦可用于诊断，但检查耗时较长，因此临床应用价值相对有限。</p>
+<h5 id="s10-h275">睾丸扭转的治疗</h5>
+<ul>
+<li>
+<p>手法扭转矫正</p>
+</li>
+<li>
+<p>手术治疗：若扭转矫正失败，应迅速进行手术；否则择期进行。</p>
+</li>
+</ul>
+<p>在初次检查期间，可以尝试立即进行手法扭转矫正，无需影像学检查；其成功率不一。由于睾丸通常向内扭转，为了矫正应向外旋转睾丸（例如，对于左侧睾丸，从前方（睾丸下方）看时，扭转矫正方向为顺时针；助记符是“站在脚端，打开书本”。）为了矫正扭转，可能需要进行不止一次的旋转，根据疼痛的缓解情况进行操作。</p>
+<p>若扭转矫正失败，应迅速进行手术，因为只有在几个小时内进行探查才能挽救睾丸。睾丸的存活率在6～8小时可为80%～100％，而在12小时则迅速降至0。对侧睾丸也进行固定，以防止该侧发生扭转。当手动复位成功后，择期行双侧睾丸固定术。</p>
+<h5 id="s10-h276">关键点</h5>
+<ul>
+<li>
+<p>睾丸扭转通常导致迅速出现的严重阴囊疼痛、恶心和呕吐，随后出现阴囊水肿和硬结。</p>
+</li>
+<li>
+<p>尿频、发烧都不能排除睾丸扭转，但提睾反射通常不存在。</p>
+</li>
+<li>
+<p>治疗病人基于临床发现;对于模棱两可的情况应行影像学检查。</p>
+</li>
+<li>
+<p>向外旋转受累睾丸，如果没有成功，安排立即手术。</p>
+</li>
+</ul>
+<h5 id="s10-h277">更多信息</h5>
+<p>以下英语资源可能会有用。请注意，本手册对这些资源的内容不承担任何责任。</p>
+<ol>
+<li>American Urological Association Curriculum on Acute Scrotum: This case-study offering from the association's medical school curriculum covers the differential diagnosis of acute scrotum with a concentration on 6 conditions: epididymitis, hernia, scrotal trauma, testicular torsion, testicular tumor, and torsion of testicular appendices.</li>
+</ol>
+<h4 id="s10-h278">尿道狭窄</h4>
+<p>尿道狭窄是指阻碍前尿道的瘢痕形成。</p>
+<p>尿道狭窄可以是:</p>
+<ul>
+<li>
+<p>先天性</p>
+</li>
+<li>
+<p>获得性</p>
+</li>
+</ul>
+<p>任何造成尿道上皮细胞或海绵体损伤的因素均能导致获得性尿道狭窄(1)。在许多情况下,诱发原因不明（特发性狭窄）。</p>
+<p><strong>常见原因</strong> 包括:</p>
+<ul>
+<li>
+<p>外伤</p>
+</li>
+<li>
+<p>性传播疾病，如淋病</p>
+</li>
+</ul>
+<p>其中，最常见的病因为外伤，如骑跨伤与偶然的医源性损伤（创伤性内镜检查或置管后）。</p>
+<p>不太常见的原因包括:</p>
+<ul>
+<li>
+<p>硬化性苔藓</p>
+</li>
+<li>
+<p>尿道炎（常为慢性的或未经治疗的）</p>
+</li>
+<li>
+<p>恶性（尿道癌)</p>
+</li>
+</ul>
+<h5 id="s10-h279">参考文献</h5>
+<ol>
+<li>1.Wessells H, Angemermeier KW, Elliott S, et al.Male urethral stricture: American Urological Association guideline.<em>J Urol.</em> 2017;197(1):182-190.doi: 10.1016/j.juro.2016.07.087</li>
+</ol>
+<h5 id="s10-h280">尿道狭窄的症状和体征</h5>
+<p>在尿道腔明显变窄之前，症状可能尚未出现。。尿道狭窄可导致双股尿流、排尿梗阻症状（如尿线细弱、排尿踌躇、排空不尽感）、反复 尿路感染 或 前列腺炎。</p>
+<p>尿道憩室有可能出现，有时伴有脓肿形成，偶尔形成瘘道，尿外渗至阴囊及会阴。</p>
+<h5 id="s10-h281">尿道狭窄的诊断</h5>
+<ul>
+<li>逆行尿路造影或膀胱镜检查</li>
+</ul>
+<p>当导尿困难时，往往首先怀疑存在尿道狭窄。男性逐渐出现尿路梗阻症状或反复的尿路感染时，尤其对伴有高危因素或年龄＜60岁的患者，也应考虑尿道狭窄。</p>
+<p>尿道狭窄的诊断通过逆行尿道造影或膀胱镜检查予以确诊。</p>
+<h5 id="s10-h282">尿道狭窄的治疗</h5>
+<ul>
+<li>
+<p>扩张或尿道内切开术</p>
+</li>
+<li>
+<p>自我导尿</p>
+</li>
+<li>
+<p>开放尿道成形术</p>
+</li>
+</ul>
+<p>根据尿路梗阻的类型选择治疗方法。通常采用尿道扩张与内镜治疗（尿道内切开术）。
+但是，某些类型的狭窄（复杂性狭窄如长时间、反复发作或开始治疗后仍持续存在），应避免尿道扩张与内镜治疗，可指导其自行进行每日的导尿。</p>
+<p>如果狭窄位于局部且是引起疾病反复发作的病因可行开放式尿道成形术。该类手术通常需要使用口腔黏膜移植物或无毛皮肤移植物进行修复重建。</p>
+<h3 id="s10-h283">尿路结石</h3>
+<h4 id="s10-h284">泌尿系结石</h4>
+<h5 id="s10-h285">(肾石症；结石病；尿石症)</h5>
+<p>泌尿系结石是泌尿系统中的固体颗粒。它们可引起疼痛、恶心、呕吐、血尿，以及因继发感染而出现的寒战和发热。诊断依据放射影像，一般是非增强CT。治疗方法包括镇痛药、治疗感染的抗生素、药物排出疗法，有时还包括微创外科手术（冲击波碎石术或内窥镜取石术）。</p>
+<p>美国成年人肾结石的年发病率约为 1% 至 2% (1–3)；美国每年约有千分之一 (4)
+的成年人因尿路结石住院。在70岁时，高达19％的男性与10％的女性将患有泌尿系结石（2）。结石的大小可从显微镜下的晶体灶到直径达数厘米的结石不等。称作鹿角样结石的大型结石可填满整个肾盏系统。</p>
+<p>鹿角状结石</p>
+<p>图片</p>
+<p>这张照片显示的是一个被切开的人类肾脏，其中有2个结石，包括一个占据肾盂和下极肾盏的大鹿角结石，以及一个在上极肾盏（右侧）中的较小结石。</p>
+<p>DR. E.WALKER / SCIENCE PHOTO LIBRARY</p>
+<h5 id="s10-h286">参考文献</h5>
+<ol>
+<li>
+<p>1.Hill AJ, Basourakos SP, Lewicki P, et al.Incidence of Kidney Stones in the United States: The Continuous National Health and Nutrition Examination Survey. <em>J Urol.</em> 2022;207(4):851-856.doi:10.1097/JU.0000000000002331</p>
+</li>
+<li>
+<p>2.Tundo G, Vollstedt A, Meeks W, Pais V.Beyond Prevalence: Annual Cumulative Incidence of Kidney Stones in the United States. <em>J Urol.</em> 2021;205(6):1704-1709.doi:10.1097/JU.0000000000001629</p>
+</li>
+<li>
+<p>3.Ghani KR, Roghmann F, Sammon JD, et al.Emergency department visits in the United States for upper urinary tract stones: trends in hospitalization and charges. <em>J Urol.</em> 2014;191(1):90-96.doi:10.1016/j.juro.2013.07.098</p>
+</li>
+<li>
+<p>4.Scales CD Jr, Curtis LH, Norris RD, et al.Changing gender prevalence of stone disease. <em>J Urol</em>.2007;177(3):979-982.doi:10.1016/j.juro.2006.10.069</p>
+</li>
+</ol>
+<h5 id="s10-h287">尿路结石的病因</h5>
+<p>危险因素包括代谢疾病，这些疾病通过增加钙或尿酸盐的排泄，或减少尿中柠檬酸盐的排泄，从而增加尿盐浓度。此类疾病的例子包括甲状旁腺功能亢进症（导致高钙尿症）、肾小管酸中毒、痛风和2型糖尿病。饮食因素，如高钠摄入或液体摄入不足导致尿液浓度增加，也会促进结石形成。</p>
+<p>在美国，约85%的结石由钙组成，主要是草酸钙（参见表格）；5%-10%由尿酸组成，1%-2%由胱氨酸组成；5%-15%由磷酸铵镁（鸟粪石）组成。</p>
+<p>表格</p>
+<p>尿路结石的成分</p>
+<p>表格</p>
+<h3 id="s10-h288"></h3>
+<p>尿路结石的成分</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>尿路结石的成分结石组分</th>
+<th>所有结石的百分比*</th>
+<th>常见病因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>草酸钙</td>
+<td>40–80</td>
+<td>高尿钙症甲状旁腺功能亢进低枸橼酸尿肾小管酸中毒</td>
+</tr>
+<tr>
+<td>磷酸钙</td>
+<td>18–24</td>
+<td>高尿钙症甲状旁腺功能亢进低枸橼酸尿肾小管酸中毒</td>
+</tr>
+<tr>
+<td>胱氨酸</td>
+<td>1–2</td>
+<td>胱氨酸尿症</td>
+</tr>
+<tr>
+<td>磷酸铵镁（鸟粪石）</td>
+<td>5–15</td>
+<td>尿素分解细菌引起的尿路感染</td>
+</tr>
+<tr>
+<td>尿酸</td>
+<td>5–10</td>
+<td>尿pH5.5高尿酸尿症（偶见）</td>
+</tr>
+<tr>
+<td>*总百分比加起来超过100%，因为大约40%的结石成分是混合的。数据改编自以下来源：Singh P, Enders FT, Vaughan LE, et al.Stone Composition Among First-Time Symptomatic Kidney Stone Formers in the Community. <em>Mayo Clin Proc.</em> 2015;90(10):1356-1365.doi:10.1016/j.mayocp.2015.07.016;Moe OW.Kidney stones: pathophysiology and medical management. <em>Lancet.</em> 2006;367(9507):333-344.doi:10.1016/S0140-6736(06)68071-9Zreik R, Pilosov Solomon I, Saliba W, et al.The relationship between patients' kidney stone type and demographics in Israel: analysis of 10 K patients. <em>World J Urol.</em> 2023;41(6):1641-1646.doi:10.1007/s00345-023-04424-wZhang D, Li S, Zhang Z, et al.Urinary stone composition analysis and clinical characterization of 1520 patients in central <em>China. Sci Rep.</em> 2021;11(1):6467.Published 2021 Mar 19.doi:10.1038/s41598-021-85723-3Scales CD Jr, Curtis LH, Norris RD, et al.Changing gender prevalence of stone disease. <em>J Urol.</em> 2007;177(3):979-982.doi:10.1016/j.juro.2006.10.069Tundo G, Vollstedt A, Meeks W, Pais V.Beyond Prevalence: Annual Cumulative Incidence of Kidney Stones in the United States. <em>J Urol.</em> 2021;205(6):1704-1709.doi:10.1097/JU.0000000000001629</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>*总百分比加起来超过100%，因为大约40%的结石成分是混合的。数据改编自以下来源：Singh P, Enders FT, Vaughan LE, et al.Stone Composition Among First-Time Symptomatic Kidney Stone Formers in the Community. <em>Mayo Clin Proc.</em> 2015;90(10):1356-1365.doi:10.1016/j.mayocp.2015.07.016;Moe OW.Kidney stones: pathophysiology and medical management. <em>Lancet.</em> 2006;367(9507):333-344.doi:10.1016/S0140-6736(06)68071-9Zreik R, Pilosov Solomon I, Saliba W, et al.The relationship between patients' kidney stone type and demographics in Israel: analysis of 10 K patients. <em>World J Urol.</em> 2023;41(6):1641-1646.doi:10.1007/s00345-023-04424-wZhang D, Li S, Zhang Z, et al.Urinary stone composition analysis and clinical characterization of 1520 patients in central <em>China. Sci Rep.</em> 2021;11(1):6467.Published 2021 Mar 19.doi:10.1038/s41598-021-85723-3Scales CD Jr, Curtis LH, Norris RD, et al.Changing gender prevalence of stone disease. <em>J Urol.</em> 2007;177(3):979-982.doi:10.1016/j.juro.2006.10.069Tundo G, Vollstedt A, Meeks W, Pais V.Beyond Prevalence: Annual Cumulative Incidence of Kidney Stones in the United States. <em>J Urol.</em> 2021;205(6):1704-1709.doi:10.1097/JU.0000000000001629</p>
+<p><strong>钙结石</strong> 的危险因素因人群而异。美国的主要危险因素是高尿钙，有钙结石的50%的男性患者和75%的女性患者存在遗传性因素
+(1)；因此有结石家族史的患者结石复发风险升高。患者血清钙水平正常而尿钙增高，男性&gt;250mg/d（&gt;6.2mmol/d），女性&gt;200mg/d（&gt;5.0mmol/d）。</p>
+<p>尿枸橼酸盐过少（尿枸橼酸盐 350 mg/d [1820
+μmol/d]）存在于约40%～50%的钙结石形成患者中，由于枸橼酸盐通常与尿钙结合并抑制钙盐结晶形成，因而尿枸橼酸盐减少可促进钙结石形成。</p>
+<p>超过10%的含钙结石可能由肾小管酸中毒（2）引起。高达5%的钙结石患者可能患有原发性甲状旁腺功能亢进症（3）。高钙尿症的罕见病因包括结节病、维生素D中毒、甲状腺功能亢进、多发性骨髓瘤、转移性癌症以及原发性高草酸尿症。</p>
+<p>尿草酸盐水平升高（高草酸尿症，尿草酸盐 &gt; 40 mg/天 [&gt; 440
+微摩尔/天]）可能导致草酸钙结石形成（高尿酸尿性草酸钙肾结石）。高草酸尿症可为原发性，或因过多摄取含草酸盐食物（如大黄、菠菜、可可、坚果、胡椒粉、茶），或由于多种肠道疾病（如细菌过度生长综合征、克罗恩病、溃疡性结肠炎、慢性胰腺或胆道疾病）或空回肠手术（如减肥手术）引起的草酸盐过多吸收所致。</p>
+<p>其他危险因素包括摄入过多维生素C（如&gt;
+2000mg/天）、限制钙饮食（可能由于饮食中的钙与饮食中的草酸盐结合）和轻度高尿酸尿症。轻度高尿酸尿症，定义为男性尿尿酸&gt;800 mg/d（&gt; 5
+mmol/d）或女性尿尿酸&gt;750 mg/d（&gt;4 mmol/d），几乎均因嘌呤（蛋白质中，通常来自肉类、鱼类和家禽）摄入过量引起。</p>
+<p><strong>尿酸结石</strong> 的形成最常由尿液酸度增高（尿pH5.5）引起，或在极少情况下由严重高尿酸尿症（尿尿酸&gt;1500mg/d
+[&gt;9mmol/d]）引起，从而使未解离的尿酸发生结晶。 尿酸晶体可构成整个结石，或者更常见的是提供一个使钙或混合钙与尿酸结石形成的场所。</p>
+<p><strong>胱氨酸结石</strong> 仅发生于胱氨酸尿症。</p>
+<p><strong>磷酸铵镁结石</strong> （鸟粪石、感染性结石）表明存在由分解尿素的细菌（如 <em>Proteus（变形杆菌）</em> 属、 <em>Klebsiella（克雷伯菌）</em>
+属）引起的尿路感染。结石必须以处理感染性异物和完全清除的方法来治疗。 与其他类型的结石不同，磷酸铵镁结石在女性患者中的发生率是男性的3倍之多。</p>
+<p>泌尿系结石的罕见原因包括茚地那韦、三聚氰胺、氨苯蝶啶和黄嘌呤。</p>
+<p>泌尿系结石</p>
+<p>图片</p>
+<p>此图展示肾结石和输尿管结石。左上图显示了一种鹿角状结石，这种结石几乎完全填满了肾脏中空部分（集合系统）的大部分区域。右上方图像显示结石正通过输尿管。底部图像显示上部肾盏内的小肾结石。</p>
+<p>ANDREW BEZEAR, REED BUSINESS PUBLISHING / SCIENCE PHOTO LIBRARY</p>
+<h6 id="s10-h289">病因参考文献</h6>
+<ol>
+<li>
+<p>1.Coe FL, Evan A, Worcester E.Kidney stone disease. <em>J Clin Invest.</em> 2005;115(10):2598-2608.doi:10.1172/JCI26662</p>
+</li>
+<li>
+<p>2.Dessombz A, Letavernier E, Haymann JP, Bazin D, Daudon M.Calcium phosphate stone morphology can reliably predict distal renal tubular acidosis. <em>J Urol.</em> 2015;193(5):1564-1569.doi:10.1016/j.juro.2014.12.017</p>
+</li>
+<li>
+<p>3.Sharma S, Rastogi A, Bhadada SK, et al.Prevalence and predictors of primary hyperparathyroidism among patients with urolithiasis. <em>Endocr Pract.</em> 2017;23(11):1311-1315.doi:10.4158/EP171759.OR</p>
+</li>
+</ol>
+<h5 id="s10-h290">尿路结石的病理生理学</h5>
+<p>泌尿系结石可持续存在于肾实质或肾集合系统中，或被排入输尿管和膀胱。排出过程中结石可刺激输尿管并可能嵌顿，阻塞尿流并引起输尿管积水，有时会造成肾盂积水。常见的滞留部位包括：</p>
+<ul>
+<li>
+<p>肾盂输尿管移行部</p>
+</li>
+<li>
+<p>远端输尿管（在髂血管的水平）</p>
+</li>
+<li>
+<p>输尿管膀胱连接部</p>
+</li>
+</ul>
+<p>较大的结石更容易嵌顿。通常，卡住的结石直径为 &gt; 5 毫米，而直径为 ≤ 5 毫米的结石更有可能自行排出。</p>
+<p>即使部分梗阻也可引起肾小球滤过率下降，且在结石通过后仍可短暂持续。伴发肾盂积水和肾小球内压力增高时，肾血流量下降，使肾功能进一步恶化。但通常没有感染，仅在完全性梗阻约28天后发生永久性肾功能不全。</p>
+<p>伴有长期梗阻时可发生继发性感染，但大多数含钙结石患者的尿液并未显示感染。</p>
+<h5 id="s10-h291">尿路结石的症状和体征</h5>
+<p>存留在肾实质或肾集合系统中的大型结石通常无症状，除非引起梗阻和/或感染。
+在结石进入输尿管并引起急性梗阻时，通常出现剧烈疼痛，常伴有恶心和呕吐。肉眼血尿也会发生，但并非所有尿路结石患者都会出现肉眼血尿。</p>
+<p>可有不同程度的疼痛症状（肾绞痛），典型的疼痛症状呈间歇性、难以忍受，周期性发作，持续20～60分钟。恶心和呕吐常见。腰部或肾区疼痛，放射至腹部，提示上尿路或肾盂梗阻。疼痛沿输尿管走行放射至生殖器区域，提示下输尿管梗阻。
+远端输尿管、输尿管膀胱移行部或膀胱内的结石可引起耻骨上区域疼痛，伴有尿频、尿急（见尿路梗阻的症状和体征）。</p>
+<p>检查时可发现患者可能处于明显极度不适状态，常有面色苍白和出汗。肾绞痛患者可能无法安静平卧，可能踱步、辗转或不断变换体位。触诊时，患侧腹部可能略有压痛，因增加压力使已肿胀的肾脏受压加重（肋脊角压痛），但无腹膜刺激征（腹肌紧张、反跳痛、板状腹）。</p>
+<p>一些患者，最早可出现血尿或尿中出现碎石、结石。另一些患者则可能出现 尿路感染 的症状，如发热、排尿困难，或出现浑浊或有异味的尿液。</p>
+<h5 id="s10-h292">尿路结石的诊断</h5>
+<ul>
+<li>
+<p>临床鉴别诊断</p>
+</li>
+<li>
+<p>尿液分析</p>
+</li>
+<li>
+<p>影像学检查</p>
+</li>
+<li>
+<p>寻找病因</p>
+</li>
+</ul>
+<p>症状和体征可能提示其他诊断，如</p>
+<ul>
+<li>
+<p><strong>腹膜炎</strong> （例如，由 阑尾炎、憩室病、异位妊娠或 盆腔炎 引起）：疼痛通常为持续性，患者因移动加剧疼痛而保持静止；患者通常也有反跳痛或腹肌紧张。</p>
+</li>
+<li>
+<p><strong>胆囊炎 :</strong> 可引起腹部绞痛，通常在上腹部或右上腹部，常伴 Murphy 征。</p>
+</li>
+<li>
+<p><strong>肠梗阻 :</strong>可引起腹部绞痛和呕吐，疼痛通常位于两侧腹部，并不位于侧腹部或沿输尿管分布。顽固性便秘或便秘和排气减少很常见。</p>
+</li>
+<li>
+<p><strong>胰腺炎 :</strong> 可能引起上腹部疼痛和呕吐，但疼痛通常为持续性，可能为双侧，常放射至背部，通常不沿侧腹部或输尿管分布。</p>
+</li>
+</ul>
+<p>伴随以上这些异常，而泌尿系统症状很少见，其他症状可能提示相应器官系统病变（例如，女性阴道分泌物或出血提示盆腔病变）。必须考虑主动脉夹层动脉瘤，尤其是在老年患者中，因为如果肾动脉受累，可能导致血尿、沿输尿管分布区域的放射痛，或两者兼有。急腹症的总体评估详见其他部分（见急性腹痛：评估）。</p>
+<p>疑似结石引起绞痛的患者需行尿液分析，且通常需要进行影像学检查。若已确定为结石，则需评估原发病，包括结石成分测定。</p>
+<h6 id="s10-h293">尿液分析</h6>
+<p>肉眼血尿或显微镜下血尿较为常见，但尽管有多发结石存在，尿液检查仍可能在正常范围。尿液分析中可出现伴或不伴细菌的脓尿。脓尿常提示感染，尤其是合并相应临床症状如发热或有异味的尿液。尿沉渣中可发现结石和多种结晶物质。如果是这样，通常需要通过
+24 小时尿液收集进一步检测以确定原因，因为无法通过显微镜确定结石和晶体的成分。唯一例外的是在浓缩酸化标本中发现典型的胱氨酸六角形晶体时提示为胱氨酸尿症。</p>
+<h6 id="s10-h294">影像学检查</h6>
+<p>非增强CT是大多数患者首选的初步影像学检查。此项检查可发现结石的位置以及梗阻程度。另外，CT也可发现疼痛的其他病因（如主动脉瘤）。对于有复发性结石的患者，应关注多次CT扫描的累积辐射暴露。然而，常规使用低剂量肾脏CT可以有效地降低累积辐射剂量，但灵敏度几乎不受影响（1）。对于有典型症状的患者，超声检查或腹部X线片通常可以在极少或无辐射暴露的情况下确认是否存在结石。MRI可能无法识别结石。</p>
+<p>虽然大多数尿路结石可以在X光片上看到，但无论是否存在结石仍需更明确的影像学检查，因此除了某些疑似复发结石的患者外，可以避免进行X光片检查。肾超声检查与排泄性尿路造影（旧称静脉尿路造影或静脉肾盂造影）均可识别结石与肾积水。然而，对于无肾积水患者中较小或位于输尿管内的结石，超声检查的敏感性较低，而排泄性尿路造影耗时较长，且使患者面临静脉注射造影剂的风险。这些检查通常在无法进行CT扫描时使用。</p>
+<h6 id="s10-h295">确定原发病</h6>
+<p>通过过滤尿液（或在必要时于手术取石时）获得结石，并送至实验室进行结石分析。某些结石标本由患者自带。显示有显微镜下晶体的尿液标本应送检行晶体学分析。</p>
+<p>只有单枚钙结石且无其他结石危险因素的患者，评估以排除甲状旁腺功能亢进便已足够。
+评估需要检测2个独立时间点的血钙浓度和尿液分析。潜在诱发因素，如反复发作性结石、高动物蛋白饮食或过多补充维生素C或D应进行筛查。</p>
+<p>在有明显结石家族史的患者中，相关结石诱发形成因素（如结节病、骨转移瘤、多发性骨髓瘤），或者某些状况使结石难以治疗（如孤立肾、尿路畸形），应对所有可能的病因和危险因素进行评估。此评估应包括血清电解质、尿酸和钙。如果需要，应复查甲状旁腺激素水平。尿液检查应包括常规尿液分析以及患者在日常饮食下进行的两次独立的
+24 小时尿液收集，以确定尿量、PH值、尿钙、尿酸、枸橼酸、草酸、钠和肌酐的排泄量。有关肾结石内科治疗的更多信息，请参阅美国泌尿外科协会指南（2）。</p>
+<h6 id="s10-h296">诊断参考</h6>
+<ol>
+<li>
+<p>1.Zilberman DE, Tsivian M, Lipkin ME, et al.Low dose computerized tomography for detection of urolithiasis—its effectiveness in the setting of the urology clinic.<em>J Urol.</em> 185(3):910-914, 2011.doi: 10.1016/j.juro.2010.10.052</p>
+</li>
+<li>
+<p>2.Pearle MS, Goldfarb DS, Assimos DG, et al.Medical management of kidney stones—AUA guideline.doi: 10.1016/j.juro.2014.05.006 <em>J Urology.</em> 92(2):316-24, 2014.doi: 10.1016/j.juro.2014.05.006</p>
+</li>
+</ol>
+<h5 id="s10-h297">尿路结石的治疗</h5>
+<p>另见</p>
+<ul>
+<li>
+<p>镇痛</p>
+</li>
+<li>
+<p>促进结石排出，如alpha受体阻断剂坦索罗辛（又称药物排石疗法）</p>
+</li>
+<li>
+<p>对于持续性或引发感染的结石，主要采用内镜技术进行完全清除</p>
+</li>
+</ul>
+<h6 id="s10-h298">镇痛</h6>
+<p>肾绞痛可通过阿片类药物缓解，如吗啡，以及起效快的芬太尼。酮咯酸起效迅速且无镇静作用。呕吐常随疼痛减轻而缓解，但若持续呕吐可用止吐剂治疗（如昂丹司琼）。</p>
+<h6 id="s10-h299">排石疗法</h6>
+<p>虽然传统建议增加液体摄入（口服或静脉），但补液似乎并不能加速结石排出（1）。对于直径&lt;&gt;1cm、无感染或梗阻、疼痛可通过镇痛药控制且能耐受液体的患者，可在家里使用镇痛药和α受体阻滞剂（如坦索罗辛）以促进结石排出。那些无法在6~8周内排出的结石需要取出。
+对于疑似感染和梗阻的患者，初始治疗是通过膀胱镜置入输尿管支架或经皮肾造瘘管尽快解除梗阻，治疗感染后尽快清除结石。</p>
+<h3 id="s10-h300"></h3>
+<p>经验与提示</p>
+<ul>
+<li>因为给予大量液体不会加速结石通过，所以应使用正常容量的静脉或口服补液。</li>
+</ul>
+<hr />
+<h6 id="s10-h301">结石清除</h6>
+<p>取石技术取决于结石的位置和大小。这些技术包括体外冲击波碎石术，为确保完全清除或对大的结石用内镜技术。内镜技术可能涉及使用硬质或软质输尿管镜（内窥镜），并且可能包括直接视野下取出（用取石篮）、用几种类型的碎石设备之一（如气压式、超声式、激光式）进行碎石或者两者兼用。通常使用短期输尿管支架置入术（例如，4-7天），直到由结石或手术引起的任何炎症或水肿消退。因阻塞性结石或取石过程中导致输尿管损伤的患者，可能需要置入支架1到2周。</p>
+<p>对于肾集合系统或近端输尿管中直径 1cm的<strong>有症状的结石</strong> ，冲击波碎石术是合理的首选疗法。</p>
+<p>对 <strong>较大结石</strong> 或体外冲击波碎石无效者，通常使用输尿管镜（逆行方式）配合钬激光或铥激光碎石。有时可行经皮肾内镜顺行性取石。 对于直径&gt;
+2cm的肾结石，采用经皮肾镜直接进入肾脏取石是首选的治疗方法。</p>
+<p>对 <strong>输尿管中段结石</strong> ，输尿管镜钬激光碎石通常是首选。震波碎石为备选。</p>
+<p>对<strong>远端输尿管结石</strong> ，内镜直视取石和体内碎石术（如钬激光、气压）被认为是首选。震波碎石也可应用。</p>
+<p>（参见美国泌尿外科学会 / 腔内泌尿外科学会指南，第一部分。）</p>
+<h6 id="s10-h302">结石溶解</h6>
+<p>经长期碱化尿液治疗（枸橼酸钾20mEq (20
+mmol/L)口服，每日2～3次）后，上尿路或下尿路的尿酸结石偶可溶解，但钙结石则不可能发生化学溶解，胱氨酸结石也很难溶解。</p>
+<h6 id="s10-h303">治疗参考文献</h6>
+<ol>
+<li>1.Springhart WP, Marguet CG, Sur RL, et al.Forced versus minimal intravenous hydration in the management of acute renal colic: a randomized trial.<em>J Endourol.</em> 2006;20(10):713-716.doi:10.1089/end.2006.20.713</li>
+</ol>
+<h5 id="s10-h304">尿路结石的预防</h5>
+<p>对于首次排出尿路结石的患者，再次形成结石的概率为2年内11%到15年内39%（1）。推荐每日饮用大量液体--8-10杯（300mL），预防所有结石。
+形成结石的患者（有复发性结石病史和影像学检查新诊断的结石患者）应饮用足够的液体，每天至少产生 2.5 升尿液。
+结石的发现和分析、尿液中结石形成物质的测定和临床病史有助制定预防计划。</p>
+<p>在3%的患者中，未发现代谢异常。这些患者似乎不能耐受尿液中正常数量的结石形成盐，而会发生结晶。噻嗪类利尿剂、枸橼酸钾和增加液体摄入均可能降低结石的生成率。</p>
+<p>对于<strong>高钙尿症</strong> 患者，可使用长效噻嗪类利尿剂（如氯噻酮或吲达帕胺）降低尿钙排泄，从而防止尿液中草酸钙过饱和。应鼓励患者增加液体摄入至≥3L/d。
+建议低钠高钾饮食。 即使高钾饮食，仍推荐补充枸橼酸钾来预防低钾血症。限制动物蛋白的摄入 (2)。</p>
+<p>对<strong>低枸橼酸尿症</strong> 患者采用枸橼酸钾可增加枸橼酸盐的排泄。
+建议正常钙摄入量（例如，每日1000mg或约2～3份乳制品），避免限钙。如果不能耐受枸橼酸钾，可选用其他碱性药物（如碳酸氢钠或碳酸氢钾）来增加枸橼酸盐的排泄。</p>
+<p><strong>高尿草酸盐</strong>
+的预防手段差异较大。小肠疾病患者可采用联合治疗，包括增加液体摄入、钙负荷（通常以枸橼酸钙形式）、消胆胺及低草酸低脂饮食。高草酸尿症可能对吡哆醇有反应，这可能是通过增加转氨酶活性来实现的，因为转氨酶活性负责将草酸的前体乙醛酸转化为甘氨酸。</p>
+<p>在<strong>高尿酸尿症</strong>
+的情况下，应减少动物蛋白的摄入。若无法调整饮食，别嘌呤醇可减少尿酸生成。对于尿酸结石，通过服用含钾的碱化药物（如枸橼酸钾）和增加液体摄入，来使尿pH值升高至6～6.5。</p>
+<p><strong>尿素分解性细菌感染</strong>
+需用培养结果特异性抗生素及完全结石清除治疗。若感染已不可能根除，则需应用长期抑菌疗法（如呋喃妥因）。此外，可应用醋羟胺酸减少鸟粪石样结石的复发。</p>
+<p>对于<strong>胱氨酸结石</strong> ，必须使尿胱氨酸水平降低至250 mg/L才能预防复发。任何能增加尿量并减少胱氨酸排泄（如采用alpha-巯基丙酰-
+甘氨酸[硫普罗宁]或D-青霉胺）的疗法均可降低尿液中胱氨酸的浓度。</p>
+<h6 id="s10-h305">预防参考文献</h6>
+<ol>
+<li>1.Rule AD, Lieske JC, Li X, Melton LJ 3rd, Krambeck AE, Bergstralh EJ.The ROKS nomogram for predicting a second symptomatic stone episode. <em>J Am Soc Nephrol.</em> 2014;25(12):2878-2886.doi:10.1681/ASN.2013091011</li>
+</ol>
+<p>2.Ferraro PM, Bargagli M, Trinchieri A, et al.Risk of kidney stones: Influence
+of dietary factors, dietary patterns, and vegetarian–vegan diets.<em>Nutrients.</em>
+12(3): 779, 2020.doi: 10.3390/nu12030779</p>
+<h5 id="s10-h306">关键点</h5>
+<ul>
+<li>
+<p>85%的尿路结石含钙，主要为草酸钙（参见表格）；5%至10%由尿酸构成；1%至2%由胱氨酸构成；5%至15%由磷酸铵镁（鸟粪石）构成。</p>
+</li>
+<li>
+<p>较大的结石更容易阻塞；然而，即使很小的输尿管结石（即2〜5mm）也可发生梗阻。</p>
+</li>
+<li>
+<p>症状包括血尿、感染的症状和肾绞痛。</p>
+</li>
+<li>
+<p>通常通过尿检、CT扫描进行检测，如果之后能取出结石，还需测定结石成分。</p>
+</li>
+<li>
+<p>急性期给予止痛药和其他药物（如α受体阻滞剂）以促进结石排出，并通过内镜取出引起感染或持续存在的结石。</p>
+</li>
+<li>
+<p>根据结石成分不同，可采用噻嗪类利尿剂、枸橼酸钾、增加液体摄入量、减少饮食中动物性蛋白质，以降低后续形成结石的风险。</p>
+</li>
+</ul>
+<h3 id="s10-h307">排尿异常</h3>
+<h4 id="s10-h308">排尿概要</h4>
+<p>排尿障碍影响尿液的储存或排出，因为两者受相同的神经和泌尿道机制控制。排尿异常表现为尿失禁或尿潴留。</p>
+<p>正常的排尿功能需要完整的自主和随意神经系统，以及有功能的泌尿道肌肉。正常情况下，膀胱充盈刺激膀胱壁的牵张感受器，通过脊神经S2～S4释放冲动至脊髓，然后传导至感觉皮层产生想排尿的感觉。因人而异的阈值容量会触发排尿意识。然而，膀胱出口处的尿道外括约肌受随意控制，通常保持收缩状态，直到一个人决定排尿。</p>
+<p>额叶排尿抑制中枢同样能控制排尿。当决定排尿时，运动皮层的随意信号启动排尿过程。这些冲动被传递到脑桥排尿中枢，它协调同步信号以收缩整个膀胱的逼尿肌平滑肌（通过副交感胆碱能神经纤维），并放松内括约肌（通过α交感神经纤维）以及外括约肌和盆底的横纹肌（见图）。除了正常的排尿功能外，控尿和正常排尿还需要正常的认知功能（包括主动性）、行动能力、能到达厕所或其他排尿场所，以及手部灵活性。</p>
+<p>排尿过程中的任何一部分受损或功能障碍都能导致尿失禁或尿潴留。</p>
+<h3 id="s10-h309"></h3>
+<p>正常排尿：协调膀胱收缩和尿道括约肌松弛</p>
+<p>中枢神经系统会抑制排尿，直至合适时机，并协调、促进下尿路的传入信号，启动并完成排尿过程。交感神经系统收缩平滑肌括约肌。副交感神经系统通过胆碱能纤维收缩膀胱逼尿肌。躯体神经系统通过来自阴部神经的胆碱能纤维收缩横纹肌括约肌。(Adapted
+from DuBeau CE, Resnick NM with the Massachusetts Department of Health EDUCATE
+project collaborators: <em>Urinary Incontinence in the Older Adult: An Annotated
+Speaker/Teacher Kit,</em> 1993; used with permission of the authors.)</p>
+<hr />
+<h4 id="s10-h310">间质性膀胱炎</h4>
+<h5 id="s10-h311">(膀胱疼痛综合征)</h5>
+<p>间质性膀胱炎，也称为膀胱疼痛综合征，是一种非感染性膀胱炎症，导致疼痛（耻骨上、盆腔和腹部）、尿频以及尿急伴尿失禁。诊断主要结合病史、临床检查并根据需要辅以相关检查以排除其他疾病。经过治疗多数患者能改善症状但很少治愈。治疗多样，包括饮食调整、膀胱训练、口服药物（例如，阿米替林、戊聚糖、非甾体抗炎药）和膀胱内治疗。</p>
+<p>间质性膀胱炎的发病率尚不清楚，但该病似乎比以前认为的更常见，并且可能构成其他临床综合征（如慢性盆腔疼痛）的基础。白人更易感，90%病例为女性（1）。然而，这些人口统计学模式可能反映了在医疗可及性、转诊转介做法以及诊断识别方面的差异，而非真正的生物学易感性。</p>
+<p>病因不清楚，但病理生理学机制可能与保护性尿路上皮黏蛋白的丢失，尿钾和其他物质渗透入膀胱壁，感觉神经激活以及平滑肌损伤相关。肥大细胞可能起介导作用但其机制不明确。(参见排尿概要。）</p>
+<h5 id="s10-h312">参考文献</h5>
+<ol>
+<li>1.Propert KJ, Schaeffer AJ, Brensinger CM, Kusek JW, Nyberg LM, Landis JR.A prospective study of interstitial cystitis: results of longitudinal followup of the interstitial cystitis data base cohort.The Interstitial Cystitis Data Base Study Group. <em>J Urol.</em> 2000;163(5):1434-1439.doi:10.1016/s0022-5347(05)67637-9</li>
+</ol>
+<h5 id="s10-h313">间质性膀胱炎的症状和体征</h5>
+<p>间质性膀胱炎起初没有症状，但经过数年膀胱壁的损伤后，症状逐渐出现并加重。出现耻骨上和盆腔的压迫感或疼痛，通常伴有尿频（每天多达60次）或尿急。这些症状随着膀胱充盈而加重，随排尿而减轻；一些患者在排卵期、经期、季节性过敏、身体或精神压力、性交时症状加重。含钾量高的食物（如柑橘类水果、巧克力、含咖啡因的饮料、西红柿）可能导致病情加重。烟草、酒精和辛辣食物也可加重症状。如果膀胱壁瘢痕化，会造成膀胱的顺应性和容量下降，导致尿急和尿频。</p>
+<h5 id="s10-h314">间质性膀胱炎的诊断</h5>
+<ul>
+<li>
+<p>病史和体格检查</p>
+</li>
+<li>
+<p>额外检查以排除其他病症（例如，尿液分析、尿培养）</p>
+</li>
+<li>
+<p>对特定患者进行膀胱镜检查及必要时的活检，以排除具有相似症状的其他疾病</p>
+</li>
+</ul>
+<p>诊断可由症状提示，但要先通过检查（如尿液分析）排除其他引起相似症状的常见疾病（如尿路感染、盆腔炎性疾病、慢性前列腺炎或前列腺痛、憩室炎）（1）。使用标准化症状量表（如泌尿生殖疼痛指数（GUPI）（2）、间质性膀胱炎症状指数（ICS）（3）或视觉模拟量表（VAS））评估症状有助于建立基线值并评价治疗效果。</p>
+<p>膀胱镜检查在无并发症的间质性膀胱炎诊断中并非必需，但若诊断不明确时应予以考虑（1）。膀胱镜检查有助于排除与间质性膀胱炎具有相似体征和症状的泌尿系统疾病，有时可发现良性膀胱（Hunner）溃疡；若发现亨纳溃疡，需进行活检以排除膀胱癌。尿动力学检查也并非常规指征，但若怀疑存在出口梗阻，或患者对行为疗法或药物治疗无反应，则应考虑进行此项检查。</p>
+<h6 id="s10-h315">诊断参考</h6>
+<ol>
+<li>
+<p>1.Clemens JQ, Erickson DR, Varela NP, Lai HH.Diagnosis and Treatment of Interstitial Cystitis/Bladder Pain Syndrome. <em>J Urol.</em> 2022;208(1):34-42.doi:10.1097/JU.0000000000002756</p>
+</li>
+<li>
+<p>2.Clemens JQ, Calhoun EA, Litwin MS, et al.Validation of a modified National Institutes of Health chronic prostatitis symptom index to assess genitourinary pain in both men and women. <em>Urology.</em> 2009;74(5):983-987.e9873.doi:10.1016/j.urology.2009.06.078</p>
+</li>
+<li>
+<p>3.O'Leary MP, Sant GR, Fowler FJ Jr, Whitmore KE, Spolarich-Kroll J.The interstitial cystitis symptom index and problem index. <em>Urology.</em> 1997;49(5A Suppl):58-63.doi:10.1016/s0090-4295(99)80333-1</p>
+</li>
+</ol>
+<h5 id="s10-h316">间质性膀胱炎的治疗</h5>
+<ul>
+<li>
+<p>非药物干预（行为干预、教育、压力管理、手法物理治疗技术</p>
+</li>
+<li>
+<p>药物（例如阿米替林、戊聚糖多硫酸钠、非甾体抗炎药[NSAIDs]、西咪替丁、羟嗪）</p>
+</li>
+<li>
+<p>膀胱内灌注（二甲基亚砜、肝素、利多卡因）</p>
+</li>
+<li>
+<p>医疗操作（例如，膀胱镜检查配合水扩张术）</p>
+</li>
+<li>
+<p>针对难治性症状的手术治疗</p>
+</li>
+</ul>
+<h6 id="s10-h317">治疗的选择</h6>
+<p>治疗是个体化的，通常采用多模式方法。治疗选择包括生活方式或行为调整、口服药物、膀胱内灌注、操作（如伴有水扩张的膀胱镜检查），极少情况下需进行手术（1）。仅在已用尽所有其他治疗选择的特定患者中考虑手术治疗。</p>
+<h6 id="s10-h318">非药物（或行为）干预</h6>
+<p>虽然大多数患者治疗后症状有所改善，但治愈可能性很小。治疗过程中应包括对正常膀胱功能的教育，鼓励患者了解间质性膀胱炎的相关已知情况和未知情况，并避免可能的诱因，如烟草、酒精、高钾含量的食物以及辛辣食物。压力管理技术有助于制定应对策略，以将压力诱发的症状加重降至最低。</p>
+<p>对于伴有骨盆底肌肉压痛的患者，按摩和激痛点松解等手法物理治疗技术可能会有所帮助。不推荐进行盆底肌强化锻炼（例如凯格尔运动）。</p>
+<h6 id="s10-h319">药物治疗</h6>
+<p>可用的<strong>口服药物</strong>
+包括阿米替林、戊聚糖多硫酸钠、西咪替丁和羟嗪。尚无任何一种单一药物被证明优于其他药物，治疗选择主要基于患者的耐受性、偏好及合并症（2）。阿米替林在症状改善方面显示出优于安慰剂的效果，但其使用常因镇静和恶心等不良反应而受限。戊聚糖多硫酸钠作为一种合成的糖胺聚糖类似物，其作用机制在理论上可能有助于补充膀胱的保护性表层，但这一点尚未得到证实。可能在2至4个月内不会注意到改善，并且有黄斑损伤的风险。患者在开始服用戊聚糖多硫酸钠前应进行眼科病史采集，并建议定期进行视网膜检查（1）。抗组胺药可能通过直接抑制肥大细胞或阻止过敏触发因素而有所帮助。西咪替丁可能通过影响膀胱内的组胺H2受体发挥作用，从而帮助减轻炎症和疼痛。</p>
+<p>口服止痛药，如非甾体抗炎药（标准剂量），可能有助于缓解疼痛。</p>
+<p>对口服药物无效的患者，<strong>膀胱内灌注</strong>
+15毫升含戊聚糖、肝素和利多卡因的溶液可能有益。通过导管将二甲基亚砜注入膀胱并保留15分钟，可消耗P物质并触发肥大细胞颗粒化。</p>
+<p>膀胱内透明质酸正在研究中。</p>
+<h6 id="s10-h320">手术与大型手术</h6>
+<p>通过膀胱镜检查并进行膀胱水压扩张术、对赫纳溃疡进行膀胱镜下切除手术，以及对骶神经根（S3）进行刺激治疗，可能对部分患者有所帮助。</p>
+<p>手术（例如部分膀胱切除术、膀胱扩大术、新膀胱重建术以及尿路分流术）仅适用于那些对所有其他治疗方法均无效且疼痛难以忍受的患者。结果不能预测，部分患者症状持续存在。</p>
+<h6 id="s10-h321">治疗参考文献</h6>
+<ol>
+<li>
+<p>1.Clemens JQ, Erickson DR, Varela NP, Lai HH.Diagnosis and Treatment of Interstitial Cystitis/Bladder Pain Syndrome. <em>J Urol.</em> 2022;208(1):34-42.doi:10.1097/JU.0000000000002756</p>
+</li>
+<li>
+<p>2.Imamura M, Scott NW, Wallace SA, et al.Interventions for treating people with symptoms of bladder pain syndrome: a network meta-analysis. <em>Cochrane Database Syst Rev.</em> 2020;7(7):CD013325.doi:10.1002/14651858.CD013325.pub2</p>
+</li>
+</ol>
+<h5 id="s10-h322">关键点</h5>
+<ul>
+<li>
+<p>间质性膀胱炎是膀胱非感染性炎症，可能导致慢性盆腔疼痛和尿频。</p>
+</li>
+<li>
+<p>诊断需要排除引起症状的其他病因（如尿路感染、盆腔炎、慢性前列腺炎或前列腺痛症、憩室炎）。</p>
+</li>
+<li>
+<p>膀胱镜检查和活检可能有助于排除表现类似间质性膀胱炎的其他疾病。</p>
+</li>
+<li>
+<p>很少能治愈，但大多数患者治疗后可以改善症状。</p>
+</li>
+<li>
+<p>治疗可包括饮食调整、物理治疗和药物（例如阿米替林、戊聚糖多硫酸钠、抗组胺药如羟嗪、西咪替丁、二甲基亚砜灌注、非甾体抗炎药）。</p>
+</li>
+<li>
+<p>手术仅适用于那些对所有其他治疗方法均无效且疼痛难以忍受的患者。</p>
+</li>
+</ul>
+<h4 id="s10-h323">成人尿失禁</h4>
+<p>尿失禁是不自主的尿液漏出；部分专家仅在患者认为构成问题时才认定存在尿失禁。这种障碍在很大程度上未被充分认识和报告。许多病人不向医生陈述该病、许多医生也不特别问及尿失禁问题。尿失禁可发生在任何年龄，但在老年人和女性中更常见，影响全球约37%的老年女性
+(1) 和美国约15%的老年男性 (2)。</p>
+<p>尿失禁会引起尴尬、污名化、孤立和抑郁，从而大大降低生活质量。因为尿失禁对其照料者是一种负担，所以很多老年人被送到专门机构照料。卧床的患者，尿液会浸湿并刺激皮肤造成骶骨部褥疮。老年人因为尿急导致跌倒和骨折的危险性也增加。</p>
+<p>（参见儿童尿失禁和排尿概要。）</p>
+<h5 id="s10-h324">类型</h5>
+<p>尿失禁可以表现为近乎持续的滴尿，或有意识或无意识的间歇性排尿。一些患者表现为突然极度尿急（抑制不住的排尿欲望），很少或无警告，没到达厕所就已经排尿。尿失禁可以在腹内压增加时出现或加重。尿后淋漓非常常见，可能是男性的正常变化。明确临床类型有时会有帮助，但多数情况下病因重叠出现，大部分治疗方法也相同。</p>
+<p><strong>急迫性尿失禁</strong>
+指急迫的无法抑制的排尿欲望，紧接着出现不受控制的尿液漏出（中至大量）；夜尿和夜间尿失禁很常见。急迫性尿失禁是老年人最常见的尿失禁类型，但也可以影响年轻人。常在使用利尿剂后突然出现并因无法快速赶到厕所而加重。在女性，随年龄增长而出现的萎缩性阴道炎可导致尿道壁变薄及受激惹，引起尿急。</p>
+<p><strong>压力性尿失禁</strong>
+指因为突然增加的腹内压（如咳嗽、打喷嚏、大笑、弯腰或举重物）引起的尿液漏出。漏出的尿量呈小到中量，压力性尿失禁是女性尿失禁第二常见的类型，大部分是因为生育时的并发症和萎缩性尿道炎的进展所致。男性可在手术如前列腺根治术后出现压力性尿失禁。压力性尿失禁在肥胖人群中更严重，因为腹部内容物对膀胱顶部的压力更大。</p>
+<p><strong>溢出性尿失禁</strong> 指尿液从过度充盈的膀胱中滴出。尿失禁的量可以很小，但常持续滴漏，致使漏出的总量较大。溢出性尿失禁是男性尿失禁第二常见的原因。</p>
+<p><strong>功能性尿失禁</strong>
+指认知功能或身体损伤（如痴呆或中风）或环境因素阻碍了控制排尿。例如，病人可能没有意识到排尿需要，不知道厕所在哪里，或可能不能走到一个离所在地较远的厕所处。维持控尿功能的神经通路和尿路机制可能是正常的。</p>
+<p><strong>混合型尿失禁</strong> 指以上任意类型的组合。最常见的组合是急迫性合并压力性尿失禁；或功能性尿失禁合并急迫性或压力性尿失禁。</p>
+<h5 id="s10-h325">参考文献</h5>
+<ol>
+<li>
+<p>1.Batmani S, Jalali R, Mohammadi M, Bokaee S.Prevalence and factors related to urinary incontinence in older adults women worldwide: a comprehensive systematic review and meta-analysis of observational studies. <em>BMC Geriatr.</em> 2021;21(1):212.doi:10.1186/s12877-021-02135-8</p>
+</li>
+<li>
+<p>2.Cao C, Zhang C, Sriskandarajah C, et al.Trends and Racial Disparities in the Prevalence of Urinary Incontinence Among Men in the USA, 2001-2020. <em>Eur Urol Focus.</em> 2022;8(6):1758-1767.doi:10.1016/j.euf.2022.04.015</p>
+</li>
+</ol>
+<h5 id="s10-h326">成人尿失禁的病因学</h5>
+<p>尿失禁的病因在不同年龄组中往往不同。老年人更常出现膀胱容量减少，抑制排尿的能力减退和不自主的膀胱收缩（膀胱逼尿肌过度活跃），膀胱的伸缩力受损。容易造成延缓排尿困难和排尿不完全。膀胱残余尿增加至约≤100mL（正常50mL）。骨盆内筋膜减弱。</p>
+<p><strong>绝经后妇女</strong> ，雌激素水平降低导致萎缩性尿道炎和萎缩性阴道炎，以及尿道阻力、长度及最大关闭压下降。</p>
+<p><strong>男性</strong>
+前列腺增大，部分阻塞尿道，导致膀胱排空不完全，膀胱逼尿肌紧张。这些变化在许多排尿控制能力正常的老年人中都会出现，但可能促使由其他原因引起的失禁发生。仅前列腺增大本身并不会导致尿失禁。</p>
+<p><strong>在年轻患者中，</strong>
+自限性疾病，如尿路感染或阴道炎，可能会导致暂时性尿失禁。在这种情况下，尿失禁往往会突然发作，可能仅有少量尿液漏出，并且通常在无需治疗的情况下很快就会痊愈。通常，年轻患者的失禁有单一原因，但老年人的失禁可能有多种原因。</p>
+<p>在概念上将尿失禁划分为可逆性（暂时性）尿失禁或长期尿失禁可能有所帮助。但尿失禁的原因和机制常互相重叠或合并出现。</p>
+<h6 id="s10-h327">暂时性尿失禁</h6>
+<p>很多原因可导致暂时性尿失禁（见表）许多暂时性病因可以用助记符DIAPPERS（带一个额外的P）来帮助记忆： <em>D</em> 谵妄、 <em>I</em>
+感染（常见，有症状的尿路感染）、 <em>A</em> 萎缩性尿道炎和阴道炎、 <em>P</em> 药物（如alpha-肾上腺素能、胆碱能或抗胆碱能药物；非噻嗪类利尿剂；镇静药）、
+<em>P</em> 精神疾病（尤其是抑郁）、 <em>E</em> 尿量过多（多尿）、 <em>R</em> 活动受限和 <em>S</em> 粪便嵌塞。</p>
+<p>表格</p>
+<p>暂时性尿失禁的病因</p>
+<p>表格</p>
+<h3 id="s10-h328"></h3>
+<p>暂时性尿失禁的病因</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>暂时性尿失禁的病因病因</th>
+<th>注释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>消化道疾病</td>
+<td></td>
+</tr>
+<tr>
+<td>粪便嵌塞</td>
+<td>发病机制包括膀胱或尿道的机械障碍。常表现为急迫性或溢出性尿失禁，典型的还伴有大便失禁</td>
+</tr>
+<tr>
+<td>泌尿生殖系统疾病</td>
+<td></td>
+</tr>
+<tr>
+<td>萎缩性尿道炎萎缩性阴道炎</td>
+<td></td>
+</tr>
+<tr>
+<td>尿道和阴道上皮及黏膜下层变薄可以导致局部激惹和尿道阻力、长度和最大闭合压降低及黏膜屏障功能丧失。这些疾病通常以尿急为特征，偶尔伴有烧灼性排尿困难。</td>
+<td></td>
+</tr>
+<tr>
+<td>尿路结石异物</td>
+<td>膀胱激惹引起痉挛</td>
+</tr>
+<tr>
+<td>尿路感染(UTIs)</td>
+<td>只有有症状的尿路感染能引起尿失禁。排尿困难和尿急可使患者在到达厕所前就发生排尿。</td>
+</tr>
+<tr>
+<td>神经精神疾病</td>
+<td></td>
+</tr>
+<tr>
+<td>谵妄抑郁精神病</td>
+<td>排尿欲望或能力受损</td>
+</tr>
+<tr>
+<td>运动能力受限</td>
+<td></td>
+</tr>
+<tr>
+<td>虚弱外伤活动限制</td>
+<td>到达厕所的过程受阻</td>
+</tr>
+<tr>
+<td>全身性疾病</td>
+<td></td>
+</tr>
+<tr>
+<td>多种疾病导致的尿量过多（例如，治疗不充分的精氨酸加压素缺乏症、糖尿病）</td>
+<td>能引起尿频、尿急、夜尿</td>
+</tr>
+<tr>
+<td>药物或其他物质</td>
+<td></td>
+</tr>
+<tr>
+<td>酒精</td>
+<td>酒精有利尿效应，还能导致镇静、谵妄或行动障碍，这些都能引起功能性尿失禁</td>
+</tr>
+<tr>
+<td>咖啡因（如咖啡、茶、可乐和其它软饮料、可可、巧克力、和运动饮料）</td>
+<td>尿量产生和排出增加，导致多尿、尿频、尿急和夜尿</td>
+</tr>
+<tr>
+<td>α-肾上腺素能拮抗剂（如阿夫唑嗪、多沙唑嗪、哌唑嗪、坦索罗辛、特拉唑嗪）</td>
+<td>女性膀胱颈肌和男性前列腺平滑肌松弛有时能引起压力性尿失禁</td>
+</tr>
+<tr>
+<td>抗胆碱能药物（如抗组胺药、抗精神病药、苯托品）</td>
+<td>膀胱收缩力受损有时能引起尿潴留和溢出性尿失禁这些药物同样能引起谵妄、便秘和粪便嵌塞。</td>
+</tr>
+<tr>
+<td>钙通道阻滞剂（如地尔硫䓬、硝苯地平、维拉帕米）</td>
+<td>逼尿肌收缩力减弱有时引起尿潴留和溢出性尿失禁、因外周水肿导致的夜尿、便秘和粪便嵌塞。</td>
+</tr>
+<tr>
+<td>利尿剂（如布美他尼、呋塞米，[非噻嗪类]）</td>
+<td>尿量产生和排出增加，导致多尿、尿频、尿急和夜尿</td>
+</tr>
+<tr>
+<td>激素治疗（系统性的雌激素/孕激素联合疗法）</td>
+<td>尿道周围结缔组织中的胶原蛋白被降解，导致尿道闭合不全。</td>
+</tr>
+<tr>
+<td>米索前列醇</td>
+<td>米索前列醇松弛尿道，从而可能引起压力性尿失禁。</td>
+</tr>
+<tr>
+<td>阿片类</td>
+<td>阿片类药物引起尿潴留、便秘、粪便嵌顿、镇静和谵妄</td>
+</tr>
+<tr>
+<td>精神药物（如抗精神病药、苯二氮䓬类药物、镇静催眠药、三环类抗抑郁药）</td>
+<td></td>
+</tr>
+<tr>
+<td>排尿欲望减退，且手部灵巧性和活动能力可能下降。三环类抗抑郁药物具有抗胆碱能特性。部分此类药物可能诱发谵妄。</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h6 id="s10-h329">持续性尿失禁</h6>
+<p>持续性尿失禁是由影响神经或肌肉的持续性问题引起的。发病机制常为膀胱出口闭合不全或阻塞，逼尿肌过度活跃或活动低下，逼尿肌括约肌协同失调，或上述原因的任意组合（见表）。然而这些机制也涉及一些暂时性的原因。</p>
+<p>突发性尿失禁，特别是伴随下背部疼痛时，可能是由于椎间盘突出、脊柱感染、硬膜外血肿或严重椎管狭窄导致下段脊柱神经根受压所致。</p>
+<p>表格</p>
+<p>持续性尿失禁的病因</p>
+<p>表格</p>
+<h3 id="s10-h330"></h3>
+<p>持续性尿失禁的病因</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>持续性尿失禁的病因尿动力学诊断</th>
+<th>神经性原因</th>
+<th>非神经性原因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>膀胱流出道功能不全</td>
+<td>下运动神经元病变（罕见）在男性中，根治性前列腺切除术*</td>
+<td>内括约肌缺陷尿道活动过度</td>
+</tr>
+<tr>
+<td>女性，多次阴道分娩，盆腔手术（如子宫切除术）或年龄相关性病变（如萎缩性尿道炎）男性，前列腺手术</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>膀胱流出道梗阻</td>
+<td>脊髓病变导致逼尿肌-括约肌协同失调（罕见）</td>
+<td></td>
+</tr>
+<tr>
+<td>前尿道狭窄尿道憩室（很少）或大膀胱憩室（非常少）膀胱颈悬吊术在女性中，膀胱膨出（如果较大）男性，良性前列腺增生或前列腺癌</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>逼尿肌过度活跃</td>
+<td>阿尔茨海默病或其他痴呆症脊髓损伤/功能障碍多发性硬化中风</td>
+<td>膀胱癌特发性流出道梗阻或功能不全</td>
+</tr>
+<tr>
+<td>逼尿肌活动低下</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>自主神经病变（如由糖尿病、酗酒或维生素B12缺乏引起）椎间盘压迫神经丛病、椎间盘突出脊髓神经管缺陷（较少见，导致过度活动）手术损伤（例如，直肠癌的腹会阴联合切除术）肿瘤</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>慢性膀胱流出道梗阻特发性（女性常见）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>逼尿肌--括约肌协同失调</td>
+<td>脊髓损伤大脑的病变影响脑桥排尿中枢的传递通路</td>
+<td>儿童排尿功能障碍（因害怕尿床或弄脏衣物，可导致膀胱收缩时括约肌松弛不良）</td>
+</tr>
+<tr>
+<td>*其他前列腺手术很少引起持续性尿失禁。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>*其他前列腺手术很少引起持续性尿失禁。</p>
+<p><strong>尿道出口功能不全</strong>
+是压力性尿失禁的常见原因。在女性中，这通常是由于盆底肌或盆内筋膜薄弱所致。这种薄弱通常源于多次阴道分娩、盆腔手术（包括子宫切除术）、年龄相关的变化（包括萎缩性尿道炎），或其综合作用。最终，膀胱尿道连接处下移，膀胱颈和尿道变得过度活动，尿道压力低于膀胱内压力。在男性中，常见原因是根治性前列腺切除术后括约肌或膀胱颈及后尿道受损。</p>
+<p><strong>流出道梗阻</strong>
+是男性尿失禁的常见原因，但大部分有梗阻的男性不一定发生尿失禁。梗阻原因包括良性前列腺增生、前列腺癌或尿道狭窄。粪便嵌顿也能导致梗阻。对于女性而言，尿路出口梗阻可能源于既往的尿失禁手术，或由脱垂的膀胱膨出导致排尿时尿道成角扭曲。</p>
+<p>流出道梗阻导致慢性的膀胱过度扩张和收缩能力丢失；然后膀胱不能完全排空而导致尿液溢出。 梗阻也可导致逼尿肌过度活跃和急迫性尿失禁。
+如果逼尿肌失去收缩能力，可能会出现溢出性尿失禁。 流出道梗阻有部分可逆性原因（如膀胱巨大憩室、膀胱膨出、膀胱感染、结石、肿瘤）。</p>
+<p><strong>逼尿肌过度活跃</strong>
+是老年人和年轻人急迫性尿失禁的常见原因。逼尿肌常在膀胱部分或接近充盈时出现不明原因的间歇性收缩。逼尿肌过度活跃可以是特发性也可以是由额叶排尿抑制中枢功能障碍（通常因为年龄相关性病变、痴呆或中风引起）或流出道梗阻造成。急迫性尿失禁的另一种表现是逼尿肌过度活跃伴收缩力受损，表现为尿急、尿频、尿流率低、尿潴留、膀胱小梁形成和残余尿量&gt;
+50 mL。男性可有类似前列腺疾病的表现而女性类似压力性尿失禁的表现。</p>
+<p><strong>膀胱过度活动症</strong> ，有时表现为尿急（含或不含尿失禁），通常伴有尿频和夜尿。</p>
+<p><strong>逼尿肌活动低下</strong>
+导致的尿潴留和溢出性尿失禁在所有尿失禁患者中占约5%。它可能由脊髓损伤或供应膀胱的神经根受损（如椎间盘压迫、肿瘤或手术）、周围神经或自主神经病变或其他神经系统疾病引起（见表
+）。抗胆碱能和阿片类药物显著降低逼尿肌的收缩性，这些药物是常见的可逆性原因。在慢性尿道出口梗阻的男性患者中，逼尿肌可能因纤维化和结缔组织替代而变得功能减退，即使解除梗阻后，膀胱仍无法正常排空。女性的逼尿肌活动低下通常是特发性的。老年女性常有轻度的逼尿肌功能减退，该异常不会引起尿失禁，但如果同时存在其他尿失禁的原因，就会使治疗复杂化。</p>
+<p><strong>逼尿肌-括约肌协同失调</strong>
+即膀胱收缩和尿道外括约肌松弛的协调性丧失可以导致流出道梗阻伴溢出性尿失禁。协同失调常因脊髓病变造成，因为它阻断了与脑桥排尿中枢之间的传递通路，而脑桥排尿中枢起协调括约肌松弛和膀胱收缩的作用。膀胱收缩时，括约肌不松弛反而收缩就会造成膀胱流出道梗阻。逼尿肌-
+括约肌协同失调会导致严重的膀胱小梁形成、憩室、膀胱造影中可见“圣诞树”状变形、肾积水以及需要透析的慢性肾病。</p>
+<p><strong>功能性损伤</strong> 尤其对老年人，功能性损伤（如认知损伤、活动力减退、灵敏度下降、并存疾病、动力缺乏）可以对长期尿失禁起作用但很少导致尿失禁。</p>
+<h5 id="s10-h331">成人尿失禁的评估</h5>
+<p>多数患者对尿失禁难以启齿，所以尽管他们可能提及相关症状（如尿频、夜尿和排尿踌躇）但不会主动提供尿失禁主诉。因此应该询问每个成年人“你有尿液漏出吗？”作为筛查提问。</p>
+<p>临床医生不要认为尿失禁长期存在就一定不可逆。同样，在治疗逼尿肌活动过度前还必须排除尿潴留。</p>
+<h3 id="s10-h332"></h3>
+<p>经验与提示</p>
+<ul>
+<li>大多数患者都不好意思提到尿失禁，所以主动询问所有成年人关于尿失禁的问题。</li>
+</ul>
+<hr />
+<h6 id="s10-h333">病史</h6>
+<p>该检查主要关注排尿持续时间及模式、排便情况、药物使用情况、产科及盆腔手术史，并对脊柱疾病症状进行评估。排尿记录能提供病因线索；
+患者或照料者记录48～72小时内患者每次排尿的尿量，排尿时间，与每次尿失禁发作相关的活动（如吃、喝或服用药物）和睡觉时出现的尿失禁。尿液漏出的总量可以用“滴，小量，中量或浸透”估计；或用护垫估计（用女性护垫或尿失禁护垫吸收尿液，从而检测24小时的漏尿的重量）。</p>
+<p>如果夜间排尿量明显小于膀胱容量（定义为排尿日记中记录的单次排尿的最大量）提示睡眠相关障碍（因为患者醒着而老是排尿）或膀胱异常（没有膀胱功能障碍或睡眠相关疾病的人，只在膀胱充盈的时候才排尿）。</p>
+<p>三分之一有排尿障碍症状（如排尿迟缓、尿流无力、间歇性排尿、感觉膀胱未完全排空）的男性存在逼尿肌过度活动的情况，但并未伴有实际的梗阻现象。</p>
+<p>尿急或突然大量排尿，在没有明显征兆且腹压未增加的情况下，通常表明是逼尿肌过度活跃（也被称为反射性或无意识性尿失禁）。</p>
+<h6 id="s10-h334">体格检查</h6>
+<p>神经系统、盆腔和直肠是检查重点。</p>
+<p>神经系统检查包括评价精神状态、步态和下肢功能并检查外周或自主神经病变的体征（包括体位性低血压）。应评估颈部活动度、上肢活动度以及力量情况，以发现颈椎疾病的迹象（例如，脊椎退行性病变、椎管狭窄）。检查脊柱了解有无先前手术和脊柱畸形、凹陷或毛发丛等提示神经管缺陷。</p>
+<p>可通过以下检查来评价尿道外括约肌的神经支配，与肛门括约肌一样，都来自骶神经根：</p>
+<ul>
+<li>
+<p>会阴感觉</p>
+</li>
+<li>
+<p>意念引起的肛门括约肌收缩（S2～S4）</p>
+</li>
+<li>
+<p>肛门眨动反射（S4至S5），表现为轻划肛周皮肤时引发的肛门括约肌收缩</p>
+</li>
+<li>
+<p>球海绵体反射（S2至S4节段，表现为肛门括约肌收缩）也可能受到影响。然而，除评估脊髓损伤患者外，该反射很少被检测，因其需通过按压阴茎龟头或阴蒂来诱发。</p>
+</li>
+</ul>
+<p>然而缺乏这些反射并非都是病态。</p>
+<p><strong>女性盆腔检查</strong>
+能明确萎缩性阴道炎和尿道炎、尿道活动过度、盆底无力伴或不伴盆腔器官脱垂。阴道黏膜苍白、变薄、皱襞消失提示萎缩性阴道炎。咳嗽时，当用窥器固定阴道后壁，可观察到尿道活动过度。膀胱膨出或肠疝、直肠疝或子宫脱垂提示盆底无力。当用窥器固定对侧壁时，前壁膨出提示膀胱膨出，后壁膨出提示直肠疝或肠疝。除非存在巨大的膀胱膨出，否则盆底无力不一定是病因。</p>
+<p><strong>直肠检查</strong>
+能明确粪便嵌顿、直肠肿块以及男性前列腺结节或肿块。应注意前列腺大小，但与尿道出口梗阻的相关性差。除非急性尿潴留，否则耻骨上触诊和叩诊对检测膀胱扩张的价值很小。</p>
+<p>若怀疑压力性尿失禁，可在检查床上进行<strong>尿失禁压力测试</strong>
+，其对压力性尿失禁的敏感度为88%，特异度为77%（1）。膀胱必须充盈；患者两腿分开坐直或接近坐直，放松会阴区，剧烈咳嗽一下：</p>
+<ul>
+<li>
+<p>漏尿随咳嗽开始和停止，可确认压力性尿失禁。</p>
+</li>
+<li>
+<p>尿液的漏出延迟或持续漏尿提示咳嗽引起逼尿肌过度活跃。</p>
+</li>
+</ul>
+<p>若咳嗽会引发尿失禁，检查者可将1或2个手指放入阴道内抬高尿道（Marshall-Bonney试验）；通过该操作可纠正的尿失禁可能对手术治疗有效。</p>
+<ul>
+<li>
+<p>若患者在试验过程中突然有尿急感，结果可能呈假阳性。</p>
+</li>
+<li>
+<p>如果患者不能放松，膀胱没有充盈，咳嗽不够有力，或存在巨大的膀胱膨出，结果可能为假阴性。对于有巨大膀胱突出的女性，应让患者取仰卧位在膀胱突出减轻的情况下重复试验。</p>
+</li>
+</ul>
+<h6 id="s10-h335">检查</h6>
+<ul>
+<li>
+<p>尿液分析，尿培养</p>
+</li>
+<li>
+<p>血清尿素氮（BUN）、肌酐及估算肾小球滤过率（GFR）</p>
+</li>
+<li>
+<p>残余尿量</p>
+</li>
+<li>
+<p>有时进行尿动力学检查</p>
+</li>
+</ul>
+<p>需要进行尿液分析、尿液培养以及肾功能评估（包括血清肌酐水平和估算的肾小球滤过率）。其他检查可能包括血清葡萄糖和钙（使用白蛋白用于估计无蛋白钙水平），如果排尿日记提示多尿，如果患者意识模糊，则进行电解质检查，如果临床表现提示神经病变，则检查维生素
+B12 水平。</p>
+<p>应通过超声（优选）或导尿测定<strong>排尿后残余尿量</strong>
+。总的膀胱容量可以用残余尿量加上排出的尿量估计，有助于评价膀胱的本体感觉。排尿后残余尿量50mL为正常；残余尿量100mL对于年龄&gt;65岁者通常可以接受，但在年轻患者中是不正常的；残余尿量&gt;100mL可能提示逼尿肌收缩能力低下或流出道梗阻。</p>
+<p>当临床发现和上述检查不能明确诊断或手术前必须明确异常特征时可以进行<strong>尿动力学检查</strong> 。</p>
+<ul>
+<li>
+<p><strong>膀胱测压</strong> 有助于诊断急迫性尿失禁。用12-F或14-F导尿管插入膀胱，然后用50mL的注射器将无菌水注入膀胱并以50mL逐渐加量，当尿急或膀胱收缩时（通过观察注射器的液平发现）停止，如果注入液量300mL就引起尿急或膀胱收缩，提示逼尿肌过度活跃和急迫性尿失禁的可能性大。</p>
+</li>
+<li>
+<p><strong>流量计测尿流率峰值</strong> 用于明确或排除男性的尿道流出道梗阻。虽然检查结果依赖膀胱的初始容量，但流率峰值12mL/s伴尿量≥200mL和排空延迟提示尿道流出道梗阻或逼尿肌活动低下。若≥12mL/s可排除梗阻并提示逼尿肌过度活跃。要检查排尿是否费力，尤其是怀疑压力性尿失禁或打算手术时，可要求患者在排尿时将手放在腹部；排尿费力提示逼尿肌无力，可能引起术后尿潴留。</p>
+</li>
+<li>
+<p><strong>膀胱内压测定</strong> 是用无菌水充盈膀胱的同时记录压力-容量曲线和膀胱感知；激发试验（氨甲酰甲胆碱或冰水）可以刺激膀胱收缩。</p>
+</li>
+<li>
+<p><strong>会阴肌的肌电图</strong> 用于评价括约肌的神经支配和功能。还可以检测尿道、腹部和直肠压力。</p>
+</li>
+<li>
+<p><strong>压力-流率影像学研究，</strong> 通常结合排尿期膀胱尿道造影进行，可评估膀胱收缩功能、膀胱颈完整性及逼尿肌-括约肌协同性，但相关设备尚未广泛普及。</p>
+</li>
+</ul>
+<h6 id="s10-h336">评估参考文献</h6>
+<ol>
+<li>1.Wall LL, Wiskind AK, Taylor PA.Simple bladder filling with a cough stress test compared with subtracted cystometry for the diagnosis of urinary incontinence. <em>Am J Obstet Gynecol.</em> 1994;171(6):1472-1479.doi:10.1016/0002-9378(94)90390-5</li>
+</ol>
+<h5 id="s10-h337">成人尿失禁的治疗</h5>
+<ul>
+<li>
+<p>膀胱训练</p>
+</li>
+<li>
+<p>凯格尔训练法</p>
+</li>
+<li>
+<p>药物</p>
+</li>
+</ul>
+<p>针对具体病因进行治疗，停用能导致或加重尿失禁的药物或改变用药的时间安排（如服用利尿剂后估计起效时附近正好有洗手间）。其他治疗取决于不同的尿失禁类型。但无论尿失禁的类型和原因如何，一些常用措施经常有效。</p>
+<h6 id="s10-h338">一般措施</h6>
+<p>指导患者在具体时间段限制液体摄入（如外出前、睡前3～4小时），避免摄入有膀胱刺激作用的液体（如含咖啡因的液体），每天摄入液体量48～64oz（1500～2000mL）（因为浓缩的尿液会刺激膀胱）。</p>
+<p>对一部分患者尤其是活动受限或认知障碍的患者，可以用可携带式便桶。其它的用可吸收护垫或特殊填充的内衣。这些产品可大大提高患者和看护者的生活质量。但不能替代控制或纠正尿失禁的措施，且需要经常替换防止皮肤刺激和尿路感染。</p>
+<h6 id="s10-h339">膀胱训练</h6>
+<p>患者受益于膀胱训练（改变排尿习惯）和液体摄入习惯的改变。 膀胱训练包括定时排尿（醒着时每2～3小时排尿1次）。
+随着时间的推移，清醒时的时间间隔可以增加至每3至4小时一次。对认知受损的患者需采取督促排尿，即大约每2小时询问他们是否需要排尿或是否尿湿或干燥。排尿日记有助于建立排尿频率和时间，以及了解患者是否有膀胱充盈感。</p>
+<h6 id="s10-h340">凯格尔训练法</h6>
+<p>骨盆肌训练（如Kegel训练）常有效，尤其是压力性尿失禁。患者必须收缩骨盆肌（如耻尾肌和阴道旁肌）而不是大腿、腹部或臀部肌肉；持续收缩10秒然后放松10秒，每天3次，重复10-15次。反复指导和生物反馈同样有用。，为期8周的凯格尔运动使70%的压力性尿失禁女性和40%的混合性尿失禁女性症状得到改善（1）。凯格尔运动的效果最佳体现在那些积极主动、严格按照指导进行锻炼、能获得书面指导、定期接受鼓励性回访（或两者兼而有之）的患者身上。薄弱或功能失调的盆底肌肉通常可以通过专业的物理治疗项目得到加强，这些项目由在这方面具有专业知识的医生指导。</p>
+<p>骨盆电刺激是Kegel训练的自动模式，它是用电流抑制逼尿肌过度活跃并收缩骨盆肌。优点是改善依从性收缩正确的骨盆肌，但是否优于单独的行为改变尚不清楚。</p>
+<h6 id="s10-h341">药物</h6>
+<p>药物通常是有用的(见表)，包括能放松逼尿肌的抗胆碱能药、抗毒蕈碱药，以及增加括约肌张力的alpha激动剂。在老年人使用强效抗胆碱药需慎重。alpha拮抗剂和5alpha还原酶抑制剂用于治疗男性尿道流出道梗阻伴急迫性或溢出性尿失禁。S</p>
+<p>表格</p>
+<p>治疗尿失禁的药物</p>
+<p>表格</p>
+<h3 id="s10-h342"></h3>
+<p>治疗尿失禁的药物</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>治疗尿失禁的药物药物</th>
+<th>机制</th>
+<th>注释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>压力性尿失禁中的膀胱出口功能障碍</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>度洛西汀</td>
+<td>中枢5羟色胺和去甲肾上腺素再摄取抑制剂</td>
+<td>度洛西汀可增加尿道括约肌横纹肌张力。看似有效但使用经验有限。</td>
+</tr>
+<tr>
+<td>丙米嗪</td>
+<td>三环类抗抑郁药、抗胆碱能药和alpha-受体激动剂的作用</td>
+<td></td>
+</tr>
+<tr>
+<td>丙咪嗪对于夜尿和逼尿肌过度活动和膀胱出口功能不全引起的混合性尿失禁有效。作为临时辅助疗法，可用于减少6岁以上儿童的遗尿症。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>伪麻黄碱</td>
+<td>alpha-激动剂作用</td>
+<td></td>
+</tr>
+<tr>
+<td>伪麻黄碱刺激尿道平滑肌收缩。副作用包括失眠、焦虑和男性尿潴留。不推荐有心脏疾病、高血压、青光眼、糖尿病、甲状腺功能亢进症及良性前列腺增生的患者使用。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>男性急迫性或溢出性尿失禁中的膀胱出口梗阻</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>阿夫唑嗪</td>
+<td>α-肾上腺素能阻滞作用</td>
+<td></td>
+</tr>
+<tr>
+<td>在男性中，α-肾上腺素能阻滞剂可缓解出口梗阻的症状，可减少排尿后残余尿量和出口阻力，并可能增加尿流率。数天至数周起效。副作用包括低血压、疲乏、虚弱和眩晕。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>多沙唑嗪</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>哌唑嗪</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>西罗多辛</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>坦索罗辛</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>特拉唑嗪</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>度他雄胺</td>
+<td>5α-还原酶抑制作用</td>
+<td></td>
+</tr>
+<tr>
+<td>度他雄胺和非那雄胺能缩小前列腺体积并减轻梗阻症状，并降低经尿道切除&gt;50g前列腺的必要性。副作用很小，包括性功能障碍（如性欲减退、勃起障碍）。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>非那雄胺</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>他达拉非</td>
+<td>未确定</td>
+<td>他达拉非还可用于治疗勃起功能障碍。 如果有可能，服用硝酸盐或alpha-肾上腺素能受体阻滞剂的患者不应使用。</td>
+</tr>
+<tr>
+<td>逼尿肌过度活跃（急迫性或压力性尿失禁）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>达非那新</td>
+<td>抗胆碱能作用M3 选择性毒蕈碱拮抗作用</td>
+<td>不良反应与奥昔布宁相似，但由于膀胱选择性，可能不那么严重。</td>
+</tr>
+<tr>
+<td>双环胺</td>
+<td>平滑肌松弛、抗胆碱能（抗毒蕈碱）作用</td>
+<td>双环胺尚未得到充分研究。</td>
+</tr>
+<tr>
+<td>非索罗定</td>
+<td>抗胆碱能作用M3选择性毒蕈碱拮抗作用</td>
+<td></td>
+</tr>
+<tr>
+<td>此前药与托特罗定具有相同的活性代谢产物。肾功能不全的患者，剂量不应超过每日一次4mg。不良反应与奥昔布宁类似。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>黄酮哌酯</td>
+<td>平滑肌松弛抗胆碱能（抗毒蕈碱）效应</td>
+<td>黄酮哌酯常无效。副作用包括恶心、呕吐、口干、视力模糊。最大剂量1200mg/d时副作用仍可耐受。</td>
+</tr>
+<tr>
+<td>莨菪碱</td>
+<td>抗胆碱能作用</td>
+<td>莨菪碱尚未很好研究。</td>
+</tr>
+<tr>
+<td>丙米嗪</td>
+<td>三环类抗抑郁药、抗胆碱能药和alpha-受体激动剂的作用</td>
+<td>丙咪嗪可用于治疗因逼尿肌过度活动及膀胱出口功能不全引起的夜尿症和混合性尿失禁。</td>
+</tr>
+<tr>
+<td>米拉贝隆</td>
+<td>beta3肾上腺素能激动剂</td>
+<td>米拉贝隆可以用于治疗膀胱过度活动症（尿急伴或不伴有急迫性尿失禁，通常伴有尿频）。 它可能会增加血压。</td>
+</tr>
+<tr>
+<td>Vibegron</td>
+<td>β-3肾上腺素能激动剂</td>
+<td>维贝格龙用于治疗膀胱过度活动症（尿急伴或不伴急迫性尿失禁，通常伴有尿频）。如果出现尿潴留，应停用维贝格龙。</td>
+</tr>
+<tr>
+<td>肉毒杆菌素A（肉毒素产品）</td>
+<td>通过结合神经末梢的受体结合位点，抑制乙酰胆碱的释放，阻止神经肌肉传递</td>
+<td></td>
+</tr>
+<tr>
+<td>通过膀胱镜注射肉毒杆菌素A。用于治疗对抗胆碱能药物反应不足或不能耐受的成人膀胱过度活动症或神经源性急迫性尿失禁。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>奥昔布宁</td>
+<td>平滑肌松弛剂，抗胆碱能、非选择性抗毒蕈碱、局部麻醉作用</td>
+<td></td>
+</tr>
+<tr>
+<td>奥昔布宁是用于治疗逼尿肌过度活跃引起的急迫性或压力性尿失禁最有效的药物。疗效可能随时间增加。副作用包括抗胆碱能效应（如口干、便秘），可影响依从性、加重尿失禁。长效和经皮制剂的副作用较轻。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>丙胺太林</td>
+<td>抗胆碱能作用</td>
+<td>丙胺太林已被副作用更小的药物广泛替代。此药必须空腹服用。</td>
+</tr>
+<tr>
+<td>索利那辛</td>
+<td>抗胆碱能作用选择性M1与M3毒蕈碱拮抗作用</td>
+<td>不良反应与奥昔布宁相似，但由于膀胱选择性，可能不那么严重。</td>
+</tr>
+<tr>
+<td>托特罗定</td>
+<td>抗胆碱能作用选择性M3毒蕈碱拮抗作用</td>
+<td></td>
+</tr>
+<tr>
+<td>有效性和副作用与奥昔布宁相似，长期使用的经验不足。由于M3受体的靶向选择性，所以副作用比奥昔布宁更小。肾功能严重受损的患者需减量。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>曲司氯铵</td>
+<td>抗胆碱能作用</td>
+<td>不良反应与奥昔布宁类似。肾功能严重受损的患者需减量。</td>
+</tr>
+<tr>
+<td>逼尿肌活动低下（溢出性尿失禁）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>乌拉胆碱</td>
+<td>胆碱能效应</td>
+<td>氨甲酰甲胆碱通常无效。副作用包括皮肤潮红、心动过速、腹部痉挛和不适。</td>
+</tr>
+</tbody>
+</table></div>
+<h6 id="s10-h343">急迫性尿失禁</h6>
+<p>治疗目标是减轻逼尿肌过度活跃，首先是膀胱训练、Kegel训练和放松技术 (2)。生物反馈可以运用于这些治疗。
+有时还需要药物和间歇性自行导尿（如残余尿量很大时）。骶神经刺激、膀胱内疗法及手术应用较少。</p>
+<p><strong>膀胱训练</strong> 帮助患者耐受并最终抑制逼尿肌的收缩。
+逐渐延长规律排尿的间期（如在排尿受控的情况下，每3天延长30分钟），增加对逼尿肌收缩的耐受力。<strong>放松技术</strong>
+能改善对排尿冲动的情绪反应和身体反应。放松（站在原地或坐下而不是冲到厕所）和收紧盆底肌能帮助患者抑制排尿的冲动。</p>
+<p><strong>药物</strong>
+（见表）是行为改变的辅助治疗而不是替代治疗。最常用的药物是奥昔布宁和托特罗定；都是抗胆碱能药物和抗毒蕈碱药物，均有缓释制剂，可每天口服1次。奥昔布宁有皮肤贴剂，每周换2次，以及每日涂抹的局部凝胶。</p>
+<p>具有抗胆碱能和抗毒蕈碱作用的其他药物包括索利那新和达利那新，这两种药物需每日口服一次；而曲司氯铵则需每日服用一次或两次。有时需要药物抑制因逼尿肌过度活跃伴收缩力受损引起的尿急症状。
+快速起效的药物（如立即释放的奥昔布宁）能预防预期时段内发生尿失禁。药物联合治疗能同时增加有效性和副作用，因此限制了其在老年人中的应用。肉毒杆菌毒素A通过膀胱镜注射入逼尿肌，用于治疗由神经系统原因（如多发性硬化症、脊髓功能障碍）引起的、其他治疗无效的急迫性尿失禁。Vibegron是一种β-3肾上腺素能激动剂，用于治疗伴有急迫性尿失禁、尿急和尿频症状的膀胱过度活动症(3)。</p>
+<p><strong>骶神经调节</strong>
+适用于对其他治疗无效的严重急迫性尿失禁患者。其作用机制被认为是通过中枢抑制膀胱感觉传入。开始时先经皮S3神经刺激至少3天；如果有反应在臀部皮下再植入永久性神经刺激器。</p>
+<p><strong>胫后神经刺激</strong>
+（PTNS）是一种用于治疗排尿功能障碍的电神经调节技术，是传统骶神经刺激的一种微创替代方法。将一根针插入胫骨后神经附近的内踝上方，然后在 10 至 12
+周内每周进行 30 分钟的低电压刺激。经皮胫神经刺激（PTNS）的长期疗效尚不明确。</p>
+<p><strong>手术</strong>
+通常仅用于其他治疗无效的严重急迫性尿失禁的年轻患者。膀胱扩大成形术（用一段小肠缝入膀胱增加膀胱容量）最常使用。如果膀胱扩大成形术导致膀胱收缩力弱，或不能协调腹内压力（瓦尔萨尔瓦动作）和括约肌松弛的关系，可以进行间歇性自行导尿。还可行逼尿肌切除减少不希望发生的膀胱收缩。作为最后手段，可进行尿流改道术将尿液引流至膀胱外。应根据其他基础疾病，身体限制和患者要求选择不同的方法。</p>
+<h6 id="s10-h344">压力性尿失禁</h6>
+<p>治疗包括膀胱训练和凯格尔运动。同样还有药物、手术
+(4)、其他方法或闭合装置（女性用）供选择。治疗主要针对尿道出口闭合不全，但如果同时伴有逼尿肌活动过度还要治疗急迫性尿失禁。避免诱发尿失禁的身体活动有所助益。肥胖患者减轻体重可能有助于减轻尿失禁。</p>
+<p><strong>药物</strong>
+（见表）包括伪麻黄碱（对女性尿道出口闭合不全可能有用）、丙咪嗪（对压力性尿失禁，急迫性尿失禁或两者混合的类型可能有效）、度洛西汀。如果压力性尿失禁是由于萎缩性尿道炎引起的，局部使用雌激素（雌二醇）通常有效。</p>
+<p>当非创伤性治疗无效时，<strong>手术或其他操作</strong>
+可能是治愈的最佳选择。膀胱颈悬吊术用于纠正尿道的过度活动；尿道下悬吊，尿道周围注射膨胀剂，或手术植入人工括约肌用于治疗括约肌缺陷。方法的选择基于患者耐受手术的能力，和需要其他手术（如子宫切除术、膀胱疝修补术）和医生的个人经验(3)。</p>
+<p><strong>闭合装置</strong>
+用于老年女性伴或不伴膀胱或子宫脱垂（在手术危险大或之前手术治疗压力性尿失禁无效的情况下）。可使用多种网状吊带。子宫托可能有效；它们抬高膀胱颈及膀胱尿道结合处，并通过将尿道压迫至耻骨联合来增加尿道阻力。其他可能更可接受的替代方案包括：在尿道口处使用硅胶吸盘式封堵器、用推杆插入式装置进行尿道内封堵，以及阴道内膀胱颈支撑假体。</p>
+<p><strong>阴道锥体锻炼方案</strong>
+——将渐增重量的锥体置入阴道，每日两次通过收缩盆底肌肉维持15分钟——与无治疗相比可能具有一定效果，但疗效与盆底肌肉治疗相近（5）。</p>
+<h6 id="s10-h345">充溢性尿失禁</h6>
+<p>治疗针对原因——流出道梗阻，逼尿肌活动低下或两者都有。</p>
+<p>因为良性前列腺增生或前列腺癌引起的流出道梗阻用药物或手术治疗；因为尿道狭窄导致的流出道梗阻用扩张或支架治疗。女性膀胱膨出用手术治疗或者可以用子宫托)减轻症状；单侧缝合切除或尿道粘连松解术对手术造成的膀胱膨出可能有效。如果尿道过度活动同时存在应行膀胱颈悬吊术。</p>
+<p>逼尿肌活动低下需要膀胱减压（减少残余尿量），可以通过间歇性自行导尿或临时留置导管（少用）完成。膀胱减压需要数周时间以恢复膀胱功能。
+如果膀胱功能没有完全恢复，则进行增强排尿的动作训练。例如:</p>
+<ul>
+<li>
+<p>两次排尿（在离开洗手间之前试图第二次排空膀胱）</p>
+</li>
+<li>
+<p>瓦尔萨尔瓦动作</p>
+</li>
+<li>
+<p>耻骨上压力[Credé法]在排尿中的应用</p>
+</li>
+</ul>
+<p>逼尿肌完全无收缩需要间歇性自我导尿或使用留置导尿管。对于需要间歇性自行导尿的患者，使用抗生素或扁桃酸乌洛托品预防尿路感染（UTI）尚存争议，但对于伴有频繁症状性尿路感染或存在瓣膜假体或骨科假体的患者，可能仍需考虑应用。此类预防措施对留置导尿无效。</p>
+<p>其他用于诱导膀胱收缩和促进膀胱排空的治疗包括电刺激和使用胆碱能激动剂氨甲酰甲胆碱。但后者通常无效而且副作用多（见表）。</p>
+<h6 id="s10-h346">难治性尿失禁</h6>
+<p>需要吸水性护垫、特殊内衣和间歇性自行导尿。对于无法自行如厕或存在尿潴留且无法自行导尿的患者，留置导尿管是一种选择；此类导管不推荐用于急迫性尿失禁，因其可能加重逼尿肌收缩。如果必须使用导管（例如，为治疗难治性逼尿肌过度活动患者的压疮），应选用球囊小的细导管，以最大限度减少刺激性；刺激性可导致尿液外漏，甚至沿导管周围渗出。</p>
+<p>依从性好的男性患者更适合使用阴茎套导尿管，因为它们可以减少发生尿路感染的风险；但是此类导管可能造成皮肤破损并减弱患者摆脱尿湿的欲求。使用低压抽吸将尿液从患者体表'吸除'并收集到容器中的外部收集设备，可能对尿失禁女性有效。奥昔布宁或托特罗定可以用于无意识的持续膀胱收缩。如果患者活动受限，则必须使用预防尿液引起皮肤刺激破损的措施（见预防）。</p>
+<h5 id="s10-h347">治疗参考文献</h5>
+<ol>
+<li>
+<p>1.Cavkaytar S, Kokanali MK, Topcu HO, Aksakal OS, Doğanay M.Effect of home-based Kegel exercises on quality of life in women with stress and mixed urinary incontinence. <em>J Obstet Gynaecol.</em> 2015;35(4):407-410.doi:10.3109/01443615.2014.960831</p>
+</li>
+<li>
+<p>2.Lightner DJ, Gomelsky A, Souter L, et al.Diagnosis and treatment of overactive bladder (non-neurogenic) in adults: AUA/SUFU Guideline Amendment 2019.<em>J Urol.</em> 2019;202(3):558-563.doi: 10.1097/JU.0000000000000309</p>
+</li>
+<li>
+<p>3.Staskin D, Frankel J, Varano S, et al.International phase III, randomized, double-blind, placebo and active controlled study to evaluate the safety and efficacy of vibegron in patients with symptoms of overactive bladder: EMPOWUR.<em>J Urol.</em> 2020;204(2):316-324.doi: 10.1097/JU.0000000000000807</p>
+</li>
+<li>
+<p>4.Kobashi KC, Albo ME, Dmochowski RR, et al.Surgical treatment of female stress urinary incontinence: AUA/SUFU guideline.<em>J Urol.</em> 2017;198(4):875-883.doi: 10.1016/j.juro.2017.06.061</p>
+</li>
+<li>
+<p>5.Herbison P, Plevnik S, Mantle J. Weighted vaginal cones for urinary incontinence. <em>Cochrane Database Syst Rev.</em> 2002;(1):CD002114.doi:10.1002/14651858.CD002114</p>
+</li>
+</ol>
+<h5 id="s10-h348">关键点</h5>
+<ul>
+<li>
+<p>因为患者不会主动提及他们患有尿失禁，所以需要明确的询问。</p>
+</li>
+<li>
+<p>尿失禁并不是正常老化的结果，应当进行检查。</p>
+</li>
+<li>
+<p>有4种类型尿失禁：急迫性、压力性、溢出性和功能性。这些类型的任意组合都可能发生（混合性尿失禁）。</p>
+</li>
+<li>
+<p>甚至一些长期存在的尿失禁原因也是可逆的。</p>
+</li>
+<li>
+<p>对于所有出现尿失禁症状的患者，至少应进行尿液分析、尿液培养、血清尿素氮和肌酐检测，以及排尿后残余尿量的测量。</p>
+</li>
+<li>
+<p>考虑进行膀胱训练和凯格尔训练。</p>
+</li>
+<li>
+<p>进行纠正膀胱功能障碍机制的直接药物治疗。</p>
+</li>
+</ul>
+<h4 id="s10-h349">神经源性膀胱</h4>
+<p>神经源性膀胱是指因为神经损伤导致的膀胱功能障碍（无力或痉挛）。症状包括充溢性尿失禁、尿频、尿急、急迫性尿失禁和尿潴留。
+严重并发症（复发性感染、膀胱输尿管反流、自主反射异常）的危险性高。诊断包括影像学、膀胱镜或尿动力学检查。治疗包括置导尿管或促进排尿的措施。</p>
+<p>任何导致膀胱受损或膀胱出口传入传出信号损伤的情况都会导致神经源性膀胱。原因可以涉及中枢神经系统（如中风、脊髓损伤、脊髓脊膜膨出、肌萎缩性脊髓侧索硬化）、周围神经（如糖尿病、酒精使用障碍或维生素B12缺乏引起的神经病变；椎间盘突出；骨盆手术导致的损伤），或两者都有（如帕金森病、多发性硬化、梅毒）。
+膀胱出口梗阻（如良性前列腺增生、前列腺癌、粪便嵌塞或尿道狭窄）常同时存在，加重症状。(参见排尿概要。）</p>
+<p><strong>无力（张力低下）的神经源性膀胱</strong>
+表现为容量大，压力小，收缩力缺乏。可能因为外周神经损伤或脊髓S2～S4节段损伤所致。急性脊髓损伤初期的膀胱无力以后可能会衍变为长期的无力或膀胱痉挛，但膀胱功能也可能在数天数周或数月后得到改善。</p>
+<h3 id="s10-h350"></h3>
+<p>正常排尿：协调膀胱收缩和尿道括约肌松弛</p>
+<p>中枢神经系统会抑制排尿，直至合适时机，并协调、促进下尿路的传入信号，启动并完成排尿过程。交感神经系统收缩平滑肌括约肌。副交感神经系统通过胆碱能纤维收缩膀胱逼尿肌。躯体神经系统通过来自阴部神经的胆碱能纤维收缩横纹肌括约肌。(Adapted
+from DuBeau CE, Resnick NM with the Massachusetts Department of Health EDUCATE
+project collaborators: <em>Urinary Incontinence in the Older Adult: An Annotated
+Speaker/Teacher Kit,</em> 1993; used with permission of the authors.)</p>
+<hr />
+<p><strong>痉挛膀胱</strong>
+表现为容量正常或缩小伴不自主收缩。通常由大脑损伤或脊髓T12以上节段的损伤引起。更详细的症状取决于病变的部位和严重程度。膀胱收缩和尿道外括约肌的松弛常不同步（逼尿肌-
+括约肌协同失调）。</p>
+<p><strong>混合类型</strong>
+（弛缓性膀胱和痉挛性膀胱）可能由多种疾病引起，包括梅毒、糖尿病、大脑或脊髓肿瘤、中风、椎间盘破裂，以及脱髓鞘或退行性疾病（例如多发性硬化、肌萎缩性侧索硬化）。</p>
+<h5 id="s10-h351">神经源性膀胱的症状和体征</h5>
+<p>溢出性尿失禁是弛缓性膀胱患者的主要症状。患者尿液潴留，持续出现溢尿滴漏。男性通常还伴有勃起功能障碍，而在脊髓损伤的女性中，无性高潮很常见。</p>
+<p>痉挛性膀胱患者可有尿频、夜尿、痉挛性麻痹伴感觉缺失；大多数患者有间歇性膀胱收缩导致漏尿，并且除非感觉缺失，否则会有尿急。逼尿肌-
+括约肌协同失调患者，排尿时括约肌痉挛可防碍完全排空膀胱。</p>
+<p>常见并发症包括复发性尿路感染和尿路结石。肾积水伴膀胱输尿管反流可发生，因为尿量大造成膀胱输尿管接口处压力增大，导致功能障碍伴反流，严重时引起肾病。高位胸段或颈段脊髓病变的患者发生自主反射异常（交感神经不受控制的过度兴奋导致的威胁生命的恶性高血压、心动过缓或心动过速、头痛、竖毛和出汗）的危险高。此类患者的自主神经反射异常可能由急性膀胱扩张（由于尿潴留）或肠道扩张（由于便秘或粪便嵌塞）触发。</p>
+<h5 id="s10-h352">神经源性膀胱的诊断</h5>
+<ul>
+<li>
+<p>排尿后残余尿</p>
+</li>
+<li>
+<p>肾脏超声</p>
+</li>
+<li>
+<p>血肌酐水平</p>
+</li>
+<li>
+<p>膀胱造影、膀胱镜、膀胱内压测定仪、尿动力学检查</p>
+</li>
+</ul>
+<p>根据临床表现可疑诊。常可通过测膀胱残余尿，肾脏超声发现肾积水，血肌酐检测评价肾功能。</p>
+<p>对于有肾积水或肾病但并非严重衰弱的患者，通常建议进行膀胱造影、膀胱镜以及结合尿动力学检查的膀胱测压术，并可指导进一步治疗。对于无法自行导尿或无法识别排尿需求的严重衰弱患者，这些检查可能没有指征。</p>
+<ul>
+<li>
+<p><strong>膀胱造影</strong> 用于评价膀胱的容量并发现输尿管反流。</p>
+</li>
+<li>
+<p><strong>膀胱镜</strong> 用于评价潴留的持续时间和严重程度（通过检测膀胱小梁程度）以及寻找膀胱流出道梗阻。</p>
+</li>
+<li>
+<p><strong>膀胱内压力测定</strong> 可以确定膀胱体积和压力是高还是低；如果在脊髓损伤后松弛膀胱的恢复阶段进行，它可以帮助评估逼尿肌功能能力并预测康复前景。</p>
+</li>
+</ul>
+<p>尿流率检测结合括约肌肌电图的尿动力学检查，能显示膀胱收缩和括约肌松弛是否同步。</p>
+<h5 id="s10-h353">神经源性膀胱的治疗</h5>
+<ul>
+<li>
+<p>尿道置管</p>
+</li>
+<li>
+<p>增加饮水量</p>
+</li>
+<li>
+<p>药物治疗</p>
+</li>
+<li>
+<p>如果保守治疗失败予手术</p>
+</li>
+</ul>
+<p>具体治疗包括插管导尿或促进排尿的措施。在可能的情况下，间歇置管优于连续置管。一般治疗包括肾功能监测、控制尿路感染、大量饮水减少尿路感染和尿路结石的危险（尽管这样可能加重尿失禁）、早期活动、多改变体位和限制钙饮食抑制结石形成。</p>
+<p>通过早期恰当治疗，通常预后良好，可保留肾功能。</p>
+<h6 id="s10-h354">尿道置管</h6>
+<p>无力型膀胱，尤其病因为急性脊髓损伤，需要立即进行持续性或间歇性导尿。间歇性自行导尿优于留置导尿，因为后者发生复发性尿路感染以及男性尿道炎、尿道周炎、前列腺脓肿和尿道瘘的危险大。耻骨上膀胱穿刺置管导尿可以用于无法自行导尿的患者。</p>
+<p>如何在女性尿道插管</p>
+<p>视频</p>
+<p>男性如何经尿道插管</p>
+<p>视频</p>
+<h6 id="s10-h355">药物和其他疗法</h6>
+<p>痉挛性膀胱的治疗取决于患者潴留尿液的能力。
+能保持正常尿量的患者可以使用促使排尿的技术（如应用耻骨上压力、刮擦大腿）；抗胆碱能药物或许有效。不能保持正常尿量的患者，治疗方法同急迫性尿失禁，包括药物（见表）和骶神经刺激法。</p>
+<h6 id="s10-h356">手术治疗</h6>
+<p>手术是最后的手段。如果患者曾出现或面临严重的急性或慢性后遗症（例如肾功能恶化、反复尿路感染、结石等），或者如果社会环境、痉挛或四肢瘫痪阻碍了持续或间歇性膀胱引流的使用，通常建议进行该治疗（或具有该治疗指征）。男性括约肌切除后将膀胱变为开放的排尿管道。骶神经根切断术（S3-S4）将痉挛型膀胱转变为无力型膀胱。尿流改道包括回肠膀胱术或输尿管造口术。</p>
+<p>对于那些膀胱容量充足、能够充分排空膀胱、上肢运动功能良好且能够遵循使用设备相关指示的患者，可以采用一种人工、机械控制的尿道括约肌植入手术方式；但如果患者不遵守使用该设备的指示，可能会导致生命危险的情况（例如慢性肾病、尿脓毒症）。</p>
+<h5 id="s10-h357">关键点</h5>
+<ul>
+<li>
+<p>控制排尿的神经通路损伤可使膀胱过于无力或痉挛。</p>
+</li>
+<li>
+<p>膀胱松弛容易引起溢尿失禁。</p>
+</li>
+<li>
+<p>痉挛性膀胱易于导致尿频、急迫性尿失禁，尤其是在逼尿肌-括约肌协同失调时，还会导致尿潴留。</p>
+</li>
+<li>
+<p>测量残余尿量，做肾脏B超和血清肌酐检查，很多患者可做膀胱造影、膀胱镜、膀胱内压测定与尿动力学测试。</p>
+</li>
+<li>
+<p>弛缓性膀胱的治疗包括增加液体摄入量和间歇性自我导尿。</p>
+</li>
+<li>
+<p>痉挛性膀胱的治疗包括促进排尿的措施和/或用于治疗急迫性尿失禁（包括药物）的措施。</p>
+</li>
+</ul>
+<h4 id="s10-h358">尿潴留</h4>
+<p>尿潴留是指膀胱排空不完全或停止排尿。</p>
+<p>尿潴留可能是：</p>
+<ul>
+<li>
+<p>急性</p>
+</li>
+<li>
+<p>慢性</p>
+</li>
+</ul>
+<p>病因包括膀胱收缩力受损，膀胱流出道梗阻，逼尿肌-括约肌协同失调（膀胱收缩和括约肌松弛不同步）或上述原因的联合作用。(参见排尿概要。）</p>
+<p>尿潴留在有前列腺异常或尿道狭窄导致流出道梗阻的男性中常见。无论男女，尿潴留都可能是由于药物（特别是具有抗胆碱能作用的药物，包括许多非处方药）、严重的粪便嵌顿（增加膀胱三角区的压力）、或患有糖尿病、多发性硬化症、帕金森病患者的神经源性膀胱，或之前的盆腔手术导致膀胱去神经支配。</p>
+<p>尿潴留可无症状或能造成尿频、排尿不尽、急迫性或溢出性尿失禁。可能导致腹部膨胀和疼痛。当尿潴留进展缓慢时可以缺乏疼痛。长期尿潴留易诱发尿路感染，还能引起膀胱压力增加，导致梗阻性尿路病。</p>
+<h5 id="s10-h359">尿潴留的诊断</h5>
+<ul>
+<li>排尿后残余尿量测定</li>
+</ul>
+<p>对于不能排尿的患者诊断很明确。对于能排尿的患者，膀胱排空不全的诊断标准为排尿后插导尿管或超声检查显示残余尿量增加。尿量50mL为正常；100mL对于&gt;65岁的患者通常可以接受，但对于年轻患者则为异常。
+其他检查（如尿液分析、血液学检查、超声、尿动力学检查、膀胱镜、膀胱造影）则根据不同的临床情况决定。</p>
+<h5 id="s10-h360">尿潴留的治疗</h5>
+<ul>
+<li>
+<p>尿道置管及病因治疗</p>
+</li>
+<li>
+<p>有时骶神经调节用于非梗阻性尿潴留</p>
+</li>
+</ul>
+<p>急性尿潴留的缓解需要尿道置管。后续治疗针对病因。对于患有良性前列腺增生的男性，药物（通常为α-
+肾上腺素能阻断剂或5α-还原酶抑制剂）或手术可能有助于降低膀胱出口阻力。</p>
+<p>目前尚无一种治疗方法能对膀胱收缩力受损的情况起到持续有效的治疗作用；不过，使用α-
+肾上腺素能阻滞剂来降低排尿阻力可能会改善膀胱的排空情况。骶神经调控是一种基于电刺激骶3（S3）和骶4（S4）神经根的微创疗法，可用于恢复非梗阻性尿潴留患者的自主排尿功能（1）。尽管具体机制尚不明确，但骶神经调控似乎通过阻断可能抑制正常膀胱收缩的不恰当尿道传入信号而发挥作用。</p>
+<p>如何在女性尿道插管</p>
+<p>视频</p>
+<p>男性如何经尿道插管</p>
+<p>视频</p>
+<p>常需要间歇性自行导尿或留置导尿。耻骨上置管或尿流改道是最后的手段。</p>
+<h6 id="s10-h361">治疗参考</h6>
+<ol>
+<li>1.Tilborghs S, De Wachter S.Sacral neuromodulation for the treatment of overactive bladder: systematic review and future prospects. <em>Expert Rev Med Devices.</em> 2022;19(2):161-187.doi:10.1080/17434440.2022.2032655</li>
+</ol>
+<h5 id="s10-h362">关键点</h5>
+<ul>
+<li>
+<p>机制包括：膀胱收缩受损、膀胱流出道梗阻、逼尿肌-括约肌协同失调。</p>
+</li>
+<li>
+<p>排空不全依据残余尿量&gt; 50mL（在&gt;65岁的患者中为&gt;100mL）进行诊断。</p>
+</li>
+<li>
+<p>建议进行尿道插管并治疗尿潴留的病因。</p>
+</li>
+</ul></div>
+<div class="pager"><a href="section_09.html"><span class="dir">上一节</span>损伤; 中毒</a><a href="section_11.html" style="text-align:right"><span class="dir">下一节</span>特殊问题</a></div>
+</div>
+<button class="totop" id="totop" onclick="scrollTo(0,0)" title="回到顶部">↑</button>
+<script>
+(function(){
+  // 跨页锚点：直接定位，不要从顶部缓慢滑下来
+  if(location.hash){
+    var hit=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(hit){
+      var sb=document.documentElement.style.scrollBehavior;
+      document.documentElement.style.scrollBehavior='auto';
+      hit.scrollIntoView();
+      setTimeout(function(){document.documentElement.style.scrollBehavior=sb||'';},0);
+    }
+  }
+  var bar=document.getElementById('bar'),totop=document.getElementById('totop');
+  function onScroll(){
+    var h=document.documentElement;
+    var top=h.scrollTop||document.body.scrollTop;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(top/max*100):0)+'%';
+    totop.classList.toggle('show',top>600);
+    spy();
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // 字号
+  function setFs(d){
+    var cur=parseFloat(getComputedStyle(document.body).fontSize);
+    var n=Math.min(22,Math.max(14,cur+d*0.5));
+    document.body.style.fontSize=n+'px';
+    localStorage.setItem('docfs',n);
+  }
+  window.setFs=setFs;
+  var saved=localStorage.getItem('docfs');
+  if(saved) document.body.style.fontSize=saved+'px';
+
+  // 页码
+  var pgOn=localStorage.getItem('showpg')==='1';
+  function applyPg(){
+    document.body.classList.toggle('hide-pg',!pgOn);
+    document.getElementById('pgBtn').classList.toggle('on',pgOn);
+  }
+  window.togglePg=function(){pgOn=!pgOn;localStorage.setItem('showpg',pgOn?'1':'0');applyPg();};
+  applyPg();
+
+  // 目录筛选
+  var f=document.getElementById('olFilter');
+  f.addEventListener('input',function(){
+    var v=f.value.trim();
+    document.querySelectorAll('#outline details').forEach(function(d){
+      d.classList.toggle('hidden', v && d.textContent.indexOf(v)<0);
+      if(v) d.open=true;
+    });
+    document.querySelectorAll('#outline .leaf').forEach(function(a){
+      a.classList.toggle('hidden', v && a.textContent.indexOf(v)<0);
+    });
+  });
+
+  // 滚动高亮
+  var links={},ids=[];
+  document.querySelectorAll('#outline a[href^="#"]').forEach(function(a){
+    var id=a.getAttribute('href').slice(1); links[id]=a; ids.push(id);
+  });
+  var current=null;
+  function spy(){
+    var best=null;
+    for(var i=0;i<ids.length;i++){
+      var el=document.getElementById(ids[i]);
+      if(!el) continue;
+      if(el.getBoundingClientRect().top<120) best=ids[i]; else break;
+    }
+    if(best===current) return; current=best;
+    document.querySelectorAll('#outline a.active').forEach(function(a){a.classList.remove('active');});
+    if(best&&links[best]){
+      links[best].classList.add('active');
+      var d=links[best].closest('details'); if(d&&!d.open) d.open=true;
+    }
+  }
+
+  // 移动端点目录后关闭
+  document.querySelectorAll('#outline a').forEach(function(a){
+    a.addEventListener('click',function(){document.body.classList.remove('nav-open');});
+  });
+})();
+</script>
+</body></html>

@@ -1,0 +1,2952 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>默沙东诊疗手册 · 家庭版 · 口腔和牙齿疾病</title><style>
+:root{
+  --bg:#f5f6f8; --paper:#ffffff; --ink:#1b1f24; --ink2:#454c54; --muted:#8b929b;
+  --line:#e9ebef; --accent:#0b6b62; --accent-soft:#e9f4f1; --warn:#b42318; --warn-soft:#fff5f4;
+  --shadow:0 1px 2px rgba(16,24,40,.04), 0 10px 30px rgba(16,24,40,.05);
+  --fs:17px; --lh:1.9; --sw:304px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:var(--fs);line-height:var(--lh);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* 顶栏 */
+.topbar{position:fixed;inset:0 0 auto 0;height:56px;z-index:60;display:flex;align-items:center;gap:12px;
+  padding:0 18px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tb-back{font-size:13.5px;color:var(--ink2);white-space:nowrap;padding:6px 10px;border-radius:8px}
+.tb-back:hover{background:#f0f2f5;text-decoration:none}
+.tb-title{font-size:14.5px;font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+.tb-tools{display:flex;align-items:center;gap:4px}
+.tb-btn{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;height:30px;min-width:30px;
+  padding:0 8px;font-size:13px;cursor:pointer;line-height:1}
+.tb-btn:hover{background:#f4f6f8;border-color:#dfe3e8}
+.tb-btn.on{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:transparent}
+.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .1s linear}
+
+/* 侧栏 */
+.sidebar{position:fixed;top:56px;left:0;bottom:0;width:var(--sw);padding:16px 12px 48px;overflow-y:auto;
+  border-right:1px solid var(--line);background:var(--bg);z-index:40}
+.sidebar::-webkit-scrollbar{width:8px}
+.sidebar::-webkit-scrollbar-thumb{background:#d8dce1;border-radius:8px}
+.ol-head{font-size:12px;letter-spacing:.12em;color:var(--muted);margin:4px 0 8px 10px}
+.ol-filter{width:100%;padding:8px 11px;border:1px solid var(--line);border-radius:9px;margin-bottom:12px;
+  font-size:13px;background:#fff;color:var(--ink);outline:none}
+.ol-filter:focus{border-color:#bfe0d8;box-shadow:0 0 0 3px var(--accent-soft)}
+.outline{font-size:13.5px;line-height:1.55}
+.outline details{margin:0}
+.outline summary{list-style:none;cursor:pointer;padding:7px 10px;border-radius:8px;font-weight:600;color:#2b3238;
+  display:flex;gap:7px;align-items:flex-start}
+.outline summary::-webkit-details-marker{display:none}
+.outline summary:before{content:"▸";font-size:10px;color:#aab1b9;line-height:1.9;flex:none;display:inline-block;transition:transform .15s}
+.outline details[open]>summary:before{transform:rotate(90deg)}
+.outline summary:hover{background:#eceff2}
+.outline .leaf{display:block;padding:7px 10px;border-radius:8px;color:var(--ink2);font-weight:600}
+.outline .leaf:hover{background:#eceff2;text-decoration:none}
+.outline .sub{padding:2px 0 8px 0}
+.outline .sub a{display:block;padding:5px 10px 5px 22px;border-radius:8px;color:#3d444c;font-size:13px;
+  line-height:1.5;font-weight:600}
+.outline .sub a.lv4{padding-left:34px;font-size:12.5px;color:#6f777f;font-weight:400}
+.outline .sub a.lv4:hover{color:#2b3238}
+.outline .sub a.lv5,.outline .sub a.lv6{display:none}
+.outline .sub a:hover{background:#eceff2;text-decoration:none}
+.outline a.active{background:var(--accent-soft)!important;color:var(--accent)!important;font-weight:600}
+.outline .hidden{display:none}
+
+/* 正文 */
+.main{margin-left:var(--sw);padding:78px 32px 120px}
+.doc{width:100%;max-width:860px;margin:0 auto;word-wrap:break-word;overflow-wrap:break-word;background:var(--paper);border-radius:16px;padding:56px 64px 88px;box-shadow:var(--shadow)}
+.doc>:first-child{margin-top:0}
+.doc h1{font-size:31px;line-height:1.32;font-weight:700;letter-spacing:-.01em;margin:0 0 10px}
+.doc h2{font-size:23px;line-height:1.45;font-weight:700;margin:2.4em 0 .7em;padding-bottom:.45em;border-bottom:1px solid var(--line)}
+.doc h3{font-size:19.5px;line-height:1.5;font-weight:700;margin:2.1em 0 .5em;scroll-margin-top:72px}
+.doc h4{font-size:17.5px;line-height:1.55;font-weight:600;margin:1.8em 0 .4em;color:#20272e;scroll-margin-top:72px}
+.doc h5{font-size:16px;line-height:1.6;font-weight:600;margin:1.6em 0 .3em;color:#586470}
+.doc p.cap{font-size:15px;line-height:1.85;color:#59636d;margin:1.2em 0 .2em;font-weight:600}
+.doc p.cap+ p{margin-top:.2em}
+.doc h6{font-size:14px;line-height:1.6;font-weight:600;margin:1.4em 0 .2em;color:#7d8791}
+.doc h2:first-of-type{margin-top:1.4em}
+.doc [id]{scroll-margin-top:74px}
+.doc p:has(> a[id]:only-child){margin:0}
+.doc p{margin:0 0 1.05em}
+.doc ul,.doc ol{margin:0 0 1.15em;padding-left:1.45em}
+.doc li{margin:.28em 0}
+.doc li>p{margin:0 0 .3em}
+.doc strong{font-weight:600;color:#101418}
+.doc em{font-style:normal;color:#2a3138;background:#fbf7ea;padding:0 .1em;border-radius:2px}
+.doc blockquote{margin:1.4em 0;padding:14px 18px;background:#f7faf9;border-left:3px solid #9dd0c5;
+  border-radius:0 10px 10px 0;color:var(--ink2);font-size:15.5px;line-height:1.8}
+.doc blockquote p:last-child{margin-bottom:0}
+.doc h1+blockquote{margin:14px 0 30px;padding:14px 18px;background:#fafbfc;border:1px solid var(--line);
+  border-left:3px solid #e2e6ea;border-radius:10px;font-size:13px;line-height:2.05;color:var(--muted)}
+.doc code{background:#f1f3f5;padding:.12em .38em;border-radius:4px;font-size:.9em;font-family:ui-monospace,Consolas,monospace}
+.doc hr{border:none;border-top:1px solid var(--line);margin:2.2em 0}
+.doc img{max-width:100%;height:auto;border-radius:10px}
+.table-wrap{overflow-x:auto;margin:1.4em 0;border:1px solid var(--line);border-radius:10px;-webkit-overflow-scrolling:touch}
+.doc table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.7}
+.doc th,.doc td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.doc th{background:#f7f9fa;font-weight:600;white-space:nowrap}
+.doc tr:last-child td{border-bottom:none}
+
+/* 页码标记 */
+.pgmark{display:flex;align-items:center;gap:14px;margin:26px 0 18px;color:#c2c8cf;
+  font-size:11px;letter-spacing:.14em;user-select:none;font-variant-numeric:tabular-nums}
+.pgmark:before,.pgmark:after{content:"";flex:1;height:1px;background:var(--line)}
+body.hide-pg .pgmark{display:none}
+
+/* 前置页折叠 */
+.front{background:#fafbfc;border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin:18px 0 26px}
+.front summary{cursor:pointer;font-size:13.5px;color:var(--muted);list-style:none}
+.front summary::-webkit-details-marker{display:none}
+.front summary:before{content:"▸ "}
+.front[open] summary:before{content:"▾ "}
+.front .inner{margin-top:14px;font-size:14px;color:var(--muted);line-height:1.8}
+.front .inner h1,.front .inner h2,.front .inner h3{font-size:15px;margin:.8em 0 .3em;border:none;padding:0}
+.front .inner .pgmark{margin:12px 0 10px}
+
+/* 翻页 */
+.pager{max-width:860px;margin:22px auto 0;display:flex;gap:12px;justify-content:space-between}
+.pager a{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 18px;
+  font-size:14px;box-shadow:var(--shadow)}
+.pager a:hover{border-color:#bfe0d8;text-decoration:none}
+.pager .dir{display:block;font-size:12px;color:var(--muted);margin-bottom:2px}
+
+.totop{position:fixed;right:26px;bottom:26px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--ink2);font-size:17px;cursor:pointer;box-shadow:var(--shadow);z-index:50;display:none}
+.totop.show{display:block}
+
+/* 导航首页 */
+.nav{max-width:1080px;margin:0 auto;padding:52px 24px 96px}
+.hero{padding:8px 4px 26px}
+.hero .kicker{font-size:12.5px;letter-spacing:.16em;color:var(--accent);margin-bottom:10px}
+.hero h1{margin:0 0 10px;font-size:34px;line-height:1.3;letter-spacing:-.015em}
+.hero p{margin:0;color:var(--ink2);font-size:15.5px;max-width:640px}
+.searchbox{margin-top:22px;display:flex;gap:10px;max-width:720px}
+.searchbox input{flex:1;padding:15px 18px;border:1px solid var(--line);border-radius:12px;font-size:16px;
+  background:#fff;box-shadow:var(--shadow);outline:none;color:var(--ink)}
+.searchbox input:focus{border-color:#bfe0d8;box-shadow:0 0 0 4px var(--accent-soft)}
+.searchbox button{padding:15px 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer}
+.results{margin-top:14px;max-width:720px}
+.result{display:block;background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 15px;margin:7px 0;font-size:14.5px}
+.result:hover{border-color:#bfe0d8;text-decoration:none}
+.result .meta{color:var(--muted);font-size:12.5px;margin-left:8px}
+
+.danger{background:var(--warn-soft);border:1px solid #f6d5d2;border-radius:14px;padding:18px 22px;margin:8px 0 4px}
+.danger h3{color:var(--warn);margin:0 0 8px;font-size:15.5px}
+.danger ul{margin:0;padding-left:20px;font-size:14.5px;color:#5d3430;line-height:1.85}
+
+.sec{margin-top:44px}
+.sec h2{font-size:19px;margin:0 0 4px;font-weight:700}
+.sec .hint{font-size:13.5px;color:var(--muted);margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;color:var(--ink2);border:1px solid var(--line);border-radius:20px;padding:7px 15px;
+  font-size:13.5px;cursor:pointer}
+.chip:hover{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+.tile h3{margin:0 0 4px;font-size:15.5px;display:flex;align-items:center;gap:8px;font-weight:600}
+.tile h3 .ico{font-size:15px;opacity:.9}
+.tile p{margin:0;font-size:13px;color:var(--muted);line-height:1.65}
+.tile-link{display:block;position:relative;transition:border-color .15s,transform .15s}
+.tile-link:after{content:"→";position:absolute;right:16px;top:14px;color:#c8d0d4;font-size:15px}
+.tile-link:hover:after{color:var(--accent)}
+.tile-link:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px)}
+.tile-link h3{margin-bottom:6px}
+.crow{display:flex;gap:14px;padding:9px 2px;border-bottom:1px solid var(--line);font-size:14px;align-items:baseline}
+.crow:last-child{border-bottom:none}
+.cname{width:112px;flex:none;color:var(--ink);font-weight:600;font-size:13.5px}
+.clinks{display:flex;flex-wrap:wrap;gap:5px 7px}
+.clinks a{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;line-height:1.7;
+  background:#eff2f4;color:#5c656d;transition:background .12s,color .12s}
+.clinks a.l{background:#f6f1ea;color:#7b6a54}
+.clinks a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.catlist{background:#fff;border:1px solid var(--line);border-radius:13px;padding:6px 20px;box-shadow:var(--shadow)}
+.tile .links{display:flex;flex-wrap:wrap;gap:6px 12px}
+.tile .links a{font-size:13px;color:var(--ink2)}
+.tile .links a:hover{color:var(--accent)}
+
+/* 首页核心关注九宫格 */
+.coregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.core{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 16px 14px;
+  position:relative;transition:border-color .15s,transform .15s,box-shadow .15s}
+.core:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px);
+  box-shadow:0 6px 18px rgba(16,24,40,.06)}
+.core .n{display:block;font-size:11px;letter-spacing:.12em;color:#b0b7bf;margin-bottom:7px;
+  font-variant-numeric:tabular-nums}
+.core b{display:block;font-size:15.5px;font-weight:600;color:var(--ink)}
+.core em{display:block;font-style:normal;font-size:13px;color:var(--muted);line-height:1.6;margin-top:4px}
+.core:after{content:"→";position:absolute;right:14px;top:14px;color:#d2d8dd;font-size:13px}
+.core:hover:after{color:var(--accent)}
+.tailnote{margin:14px 0 0;font-size:13px;color:var(--muted);line-height:1.7}
+.tailnote a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+@media (max-width:760px){
+  .coregrid{grid-template-columns:repeat(2,1fr)}
+  .core{padding:13px 14px}
+}
+@media (max-width:470px){
+  .coregrid{grid-template-columns:1fr}
+}
+.bookrow{display:flex;align-items:flex-start;gap:16px;background:#fff;border:1px solid var(--line);
+  border-radius:13px;padding:18px 20px;margin-bottom:10px;box-shadow:var(--shadow)}
+.bookrow .num{font-size:12px;color:var(--muted);letter-spacing:.1em;padding-top:3px;width:26px;flex:none}
+.bookrow h3{margin:0 0 4px;font-size:16px}
+.bookrow p{margin:0 0 8px;font-size:13.5px;color:var(--muted);line-height:1.65}
+.bookrow .tag{color:#9aa2ab!important;font-size:12.5px!important;margin-top:6px!important}
+.bookrow .open{font-size:13.5px;white-space:nowrap;padding-top:2px}
+.steps{counter-reset:s}
+.steps li{margin:.5em 0;font-size:14.5px;color:var(--ink2)}
+.foot{margin-top:52px;font-size:12.5px;color:var(--muted);line-height:1.9;border-top:1px solid var(--line);padding-top:20px}
+.notice{font-size:13px;color:var(--muted);margin-top:8px}
+
+.menu-btn{display:none}
+@media (max-width:1000px){
+  :root{--sw:0px}
+  .sidebar{transform:translateX(-100%);transition:transform .22s ease;width:290px;background:#fff}
+  body.nav-open .sidebar{transform:none;box-shadow:0 10px 40px rgba(0,0,0,.14)}
+  .main{margin-left:0;padding:74px 14px 100px}
+  .doc{padding:30px 22px 56px;border-radius:12px}
+  .doc h1{font-size:25px}.doc h2{font-size:20px}.doc h3{font-size:18px}.doc h4{font-size:16.5px}
+  .tb-title{display:none}
+  .menu-btn{display:inline-block}
+  .nav{padding:34px 16px 80px}
+  .hero h1{font-size:26px}
+  .searchbox{flex-direction:column}
+  .bookrow{flex-direction:column;gap:10px}
+}
+@media print{
+  .topbar,.sidebar,.pager,.totop,.front{display:none}
+  .main{margin:0;padding:0}
+  .doc{box-shadow:none;padding:0;max-width:none}
+  .pgmark{color:#999}
+}
+</style></head><body class="hide-pg">
+<div class="topbar">
+  <button class="tb-btn menu-btn" onclick="document.body.classList.toggle('nav-open')" title="目录">☰</button>
+  <a class="tb-back" href="../index.html">← 首页</a>
+  <div class="tb-title">默沙东诊疗手册 · 家庭版 · 口腔和牙齿疾病</div>
+  <div class="tb-tools">
+    <button class="tb-btn" onclick="setFs(-1)" title="缩小字号">A－</button>
+    <button class="tb-btn" onclick="setFs(1)" title="放大字号">A＋</button>
+    <button class="tb-btn" id="pgBtn" onclick="togglePg()" title="显示/隐藏原书页码">页码</button>
+  </div>
+  <div class="progress"><i id="bar"></i></div>
+</div>
+<aside class="sidebar" id="sidebar">
+  <div class="ol-head">本页目录</div>
+  <input id="olFilter" class="ol-filter" placeholder="筛选标题…">
+  <nav class="outline" id="outline"><details open><summary>口腔和牙齿疾病</summary><div class="sub"><a class="lv3" href="#h02-h2">口腔和牙齿生物学</a><a class="lv4" href="#h02-h3">口腔生物学</a><a class="lv4" href="#h02-h4">牙齿生物学</a><a class="lv4" href="#h02-h6">年龄对口腔和牙齿的影响</a><a class="lv3" href="#h02-h7">口腔和齿科疾病的症状</a><a class="lv4" href="#h02-h8">口臭</a><a class="lv4" href="#h02-h23">口腔中的颜色变化和斑点</a><a class="lv4" href="#h02-h24">口干</a><a class="lv4" href="#h02-h37">错位咬合</a><a class="lv4" href="#h02-h42">口腔增生物</a><a class="lv4" href="#h02-h55">口腔溃疡和炎症</a><a class="lv4" href="#h02-h73">复发性阿弗他口炎</a><a class="lv4" href="#h02-h79">磨牙</a><a class="lv4" href="#h02-h83">牙痛</a><a class="lv3" href="#h02-h95">唇部和舌部疾病</a><a class="lv4" href="#h02-h96">灼口综合征</a><a class="lv4" href="#h02-h106">唇部和晒伤</a><a class="lv4" href="#h02-h107">唇和舌肿胀</a><a class="lv4" href="#h02-h108">舌的变色和其他变化</a><a class="lv4" href="#h02-h111">舌部不适</a><a class="lv4" href="#h02-h112">舌部受伤</a><a class="lv4" href="#h02-h113">舌部溃疡和包块</a><a class="lv3" href="#h02-h114">牙周疾病</a><a class="lv4" href="#h02-h115">牙周炎</a><a class="lv4" href="#h02-h122">牙龈炎</a><a class="lv4" href="#h02-h138">牙龈退缩</a><a class="lv4" href="#h02-h141">牙科植入物相关的疾病</a><a class="lv3" href="#h02-h145">颞下颌关节疾病</a><a class="lv3" href="#h02-h168">牙齿疾病</a><a class="lv4" href="#h02-h169">牙齿疾病概述</a><a class="lv4" href="#h02-h173">龋洞</a><a class="lv4" href="#h02-h189">口腔矫治器</a><a class="lv4" href="#h02-h195">阻生牙</a><a class="lv4" href="#h02-h197">根尖周脓肿</a><a class="lv4" href="#h02-h199">牙髓炎</a><a class="lv3" href="#h02-h204">口腔急症</a><a class="lv4" href="#h02-h205">口腔急症简介</a><a class="lv4" href="#h02-h212">颌骨脱位</a><a class="lv4" href="#h02-h213">口腔治疗后的并发症</a></div></details></nav>
+</aside>
+<div class="main">
+
+<div class="doc" id="doc"><h2 id="h02-h1">口腔和牙齿疾病</h2>
+<h3 id="h02-h2">口腔和牙齿生物学</h3>
+<h4 id="h02-h3">口腔生物学</h4>
+<p>口腔是消化系统和呼吸系统的共同入口。在口腔内部内衬以黏膜。健康时，口腔内壁（口腔黏膜）的颜色为红粉色至不同程度的棕色或黑色。深色皮肤个体的口腔黏膜往往颜色更暗，因为黑素细胞（产生黑色素的细胞，黑色素是一种给头发、皮肤和眼睛赋予色素以使其呈现相应的颜色）更活跃。相比之下，牙龈（齿龈）通常色淡，并紧贴牙周。</p>
+<p><strong>颚</strong> 是口腔的顶部，分为两个部分。前部呈脊状，较为坚硬（硬腭）。后部相对光滑，较为柔软（软腭）。</p>
+<p>湿润的<strong>口腔黏膜</strong> 向外延续，形成唇部富有光泽的粉红色部分，并在唇红缘处与面部皮肤汇合。唇部黏膜尽管有涎腺湿润，仍易于干燥。</p>
+<p>口腔后部上方有一悬垂的狭窄肌肉结构，发“啊”音时可见，这就是<strong>悬雍垂</strong>
+。鼻腔后部和口腔后部有软腭分隔，悬雍垂悬挂于软腭的后部。正常情况下，悬雍垂竖直悬垂。</p>
+<p>口腔底部有<strong>舌</strong> ，用于感受味觉并混合食物。正常的舌体并不光滑。其表面有许多微小的突起（舌乳头），内含味蕾，可以感知味觉。</p>
+<p><strong>味觉</strong> 相对简单，区分甜、酸、咸、苦和鲜（也称为鲜味，即调味剂谷氨酸钠 [味精]
+的味道）。整个舌头都可检测这些味道，但是某些区域对某种味道更加敏感。甜味探测组织位于舌尖。咸味探测组织位于舌头前端。酸味探测组织位于舌头两侧。苦味探测组织位于舌头后三分之一处。</p>
+<p>位于鼻子较高的位置的<strong>嗅觉</strong> 受体可感知气味。嗅觉比味觉更加复杂，可分辨许多细微变化。味觉和嗅觉的共同作用使人们能够识别和领略各种味道（见图）。</p>
+<p>口腔的结构</p>
+<p><strong>涎腺</strong> 产生唾液。人类共有腮腺、颌下腺和舌下腺 3 对大涎腺。除了大涎腺外还有为数众多的小涎腺遍布口腔。唾液经由细小的管道（导管）从腺体流入口腔。</p>
+<p><strong>唾液</strong>
+有很多作用。比如，唾液可使食物粘成食团，便于吞咽；唾液可以溶解食物以使味蕾更容易感受到食物的味道。唾液中含有消化酶，可以对食物颗粒进行初步消化。进食后，唾液的流动可以冲刷掉能够导致牙齿龋坏（龋洞）和其他牙齿疾病的口腔病菌。唾液还有助于保持口腔黏膜的健康，并且并且防止矿物质从牙齿中丢失。此外，唾液不仅可以中和细菌产生的酸性物质，还含有许多重要的抗体和酶，有助于杀死细菌、酵母和病毒。</p>
+<p>主要唾液腺</p>
+<p>3D 模型</p>
+<h4 id="h02-h4">牙齿生物学</h4>
+<p>牙齿分为<strong>牙冠</strong> （牙龈线上方部分）和<strong>牙根</strong> （牙龈线下方部分）。</p>
+<p>牙冠覆盖着白色的<strong>牙釉质</strong> ，对牙齿起保护作用。牙釉质是人体内最坚硬的的物质，但一旦损坏，很难自行修复。</p>
+<p><strong>牙本质</strong> 位于牙釉质的下方，与骨骼相似但质地更坚硬。牙本质包绕着位于牙齿中心位置的髓室，髓室内含有神经、血管以及结缔组织。牙本质对触碰和温度变化敏感。</p>
+<p>牙根部的牙本质包绕形成牙根管，血管和神经通过牙根管进入髓室。牙根部牙本质的外层是一薄层类骨样的物质，即<strong>牙骨质</strong>
+。牙骨质被膜（牙周韧带）所包围，该膜为牙齿提供缓冲，并将牙骨质层（与整个牙齿）牢固地附着在颌骨上。</p>
+<p>牙内视图</p>
+<p>人类有两套天然牙齿：</p>
+<ul>
+<li>
+<p>乳牙（婴儿的牙）：最先出现的牙齿，随后被恒牙取代</p>
+</li>
+<li>
+<p>恒牙（成人的牙）：替代乳牙的牙齿</p>
+</li>
+</ul>
+<p>乳牙有 20 颗：左右成对，包括上下颌中（前）切牙、侧切牙、尖牙（犬齿）、第一磨牙和第二磨牙。</p>
+<p>恒牙有 32
+颗：左右成对，包括上下颌中切牙、侧切牙、尖牙、第一前磨牙、第二前磨牙和第一、第二、第三磨牙（智齿）。但是，智齿变数很大，并非所有人都能够长出全部 4
+颗智齿，有的人甚至没有智齿。</p>
+<p>口腔的结构</p>
+<p>牙齿内</p>
+<p>3D 模型</p>
+<h5 id="h02-h5">牙齿萌出</h5>
+<p>牙齿通过牙龈组织（萌出）进入口腔中的时间范围十分广泛。对于乳牙，中切牙是在约 6
+个月大时萌出的第一对牙齿。随后是侧切牙、第一乳磨牙、尖牙，最后是第二乳磨牙。到大约两岁半时，通常可以在儿童口腔中看到所有乳牙。</p>
+<p>从大约 6 岁开始，恒牙将向外推压每颗乳牙。第一恒磨牙（6
+岁时）在最后一对乳磨牙后长出，因此，不替代任何牙齿。同样，第二和第三恒磨牙也不替代任何牙齿。第三恒磨牙（智齿）是最晚长出的恒牙，通常在 17 至 21
+岁之间。</p>
+<p><strong>阻生齿</strong> 是由于缺乏空间或牙齿的位置而不能萌出的牙齿。最常见的阻生齿是智齿。</p>
+<p>在罕见情况下，婴儿 <em>出生时</em>
+带有牙齿（胎生牙），或乳牙在出生后第一个月内萌出（新生牙）。这些牙齿通常是下乳切牙，但也可能是多生（多余的）牙。仅当这些牙齿干扰哺乳或变得非常松动时，才会拔除。</p>
+<p>在许多儿童中，下恒切牙彼此紧靠在一起。空间不足（由于拥挤、恒牙旋转或骨骼发育异常）可能造成问题，因此可能需要早期正畸治疗（牙套）。有时，不良的吮指（拇指或其他的指头）习惯也会影响到牙齿的排列，也需要进行早期的正畸治疗来矫正。</p>
+<p>疾病</p>
+<h4 id="h02-h6">年龄对口腔和牙齿的影响</h4>
+<p>随着年龄增长，味觉可能减退。老年人往往感到食物平淡无味，因此，为了让食物更有味道，他们可能会添加大量的佐料（尤其是盐，这对一些人有害），或者他们可能会想吃的很烫的食物，这可能会灼伤牙龈。</p>
+<p>患有一些疾病或服用某些药物也可能会影响老年人的味觉。这些疾患包括</p>
+<ul>
+<li>
+<p>口腔、鼻或鼻窦感染</p>
+</li>
+<li>
+<p>牙龈病</p>
+</li>
+<li>
+<p>口腔癌</p>
+</li>
+<li>
+<p>慢性肝病或肾病</p>
+</li>
+</ul>
+<p>影响味觉的药物包括一些治疗高血压的药物（如卡托普利）、治疗高胆固醇的药物（如他汀类药物）以及治疗抑郁症的药物。</p>
+<p>牙釉质往往会随年龄的增加而磨损，使牙齿容易受到伤害和龋坏。牙齿脱落也是老年人无法咀嚼的主要原因，因此可能无法摄入足够的营养。当老年人失去牙齿时，先前将这些牙齿固定在适当位置的颌骨部分逐渐退缩，并且不再保持先前的高度。</p>
+<p>随着年龄的增长，唾液分泌逐渐减少，并且由于某些药物，可进一步减少。唾液减少会导致口干（口干症）。牙龈可能会变薄，开始退缩。口干和牙龈退缩会增加形成龋洞的可能性。有些专家也认为，口干可能会使食管内壁更容易受伤。</p>
+<p>尽管有口干和牙龈退缩的影响，许多老年人仍保留着牙齿，尤其是未出现龋洞或牙周病的人。一些老年人的牙齿部分或全部脱落，需要使用局部或全部义齿和/或植牙。</p>
+<p>牙周病是造成成人失牙的主要原因。牙周疾病是由细菌的长期蓄积引起的牙龈和支持结构的破坏性疾病。它更可能发生在口腔卫生不良的人、吸烟的人以及患某些疾病（例如糖尿病、营养不良、白血病或
+HIV 感染）的人群中。虽然很少见，由细菌引起的牙齿感染也可能导致脑脓肿、海绵窦血栓形成、不明原因的发烧和严重心脏异常患者的心内膜炎。</p>
+<p>（另见口腔生物学和牙齿生物学。）</p>
+<h3 id="h02-h7">口腔和齿科疾病的症状</h3>
+<h4 id="h02-h8">口臭</h4>
+<h5 id="h02-h9">（口臭）</h5>
+<p>口臭是呼气时经常性或持续性的令人不愉快的气味。</p>
+<h5 id="h02-h10">其他口气味</h5>
+<p>某些疾病可产生一些物质，这些物质可通过呼吸而检测到，但这些气味通常是轻微的，并不被认为是口臭。例如：</p>
+<ul>
+<li>
+<p>肝功能衰竭时，呼出的气体有独特的鼠样气味（发霉、有甜味，有时是微弱的臭鸡蛋样 [亚硫酸] 气味）。</p>
+</li>
+<li>
+<p>肾功能衰竭可使口气闻起来像尿或氨。</p>
+</li>
+<li>
+<p>严重的控制不佳的糖尿病可使口气闻起来像指甲油清洗剂（丙酮）。</p>
+</li>
+</ul>
+<h5 id="h02-h11">口臭的病因</h5>
+<p>大多数口臭由口腔问题引起，如舌上积聚食物和细菌、牙齿上菌斑积聚、牙龈炎（牙龈发炎）和牙周炎。导致口臭的原因列在表格中。</p>
+<h6 id="h02-h12">常见原因</h6>
+<p>口臭最常见的病因是</p>
+<ul>
+<li>
+<p>牙周疾病</p>
+</li>
+<li>
+<p>在舌头上产生异味的细菌</p>
+</li>
+<li>
+<p>某些食物和酒精饮料</p>
+</li>
+<li>
+<p>使用烟草</p>
+</li>
+</ul>
+<p>口臭经常是由某些口腔细菌作用于口中的食物残渣而引起的。这些细菌可分解（降解）食物残渣而产生恶臭物质。这些细菌更常见于牙周疾病患者（如牙龈炎和牙周炎）以及口腔卫生不良者。</p>
+<p>牙周疾病可使牙齿周围及支撑牙齿的结构如牙龈和齿根的外层发炎并被破坏，它主要由某些细菌的积聚而引起。这些细菌可在牙齿周围大量生长。此类细菌也可以生长在舌头的背部，甚至没有牙周疾病的人也会有这些细菌生长。这些细菌也可能由于人唾液流量减少（某些疾病或某些药物的使用引起——参见口干）或唾液酸度下降而过度生长。</p>
+<p>A Quick Guide to Bad Breath (Halitosis)</p>
+<p>Copyright © 2025 Merck &amp; Co., Inc., Rahway, NJ, USA and its affiliates. All
+rights reserved.</p>
+<p>消化后，某些食物或调料（如洋葱或大蒜）可引起气味异常，气味可从血液进入肺部。而后这些气味可呼出，并可能使人感到不愉快。例如，大蒜的气味可以在食用后 2 或
+3 小时通过呼吸而闻到，在其离开嘴和胃之后很久气味还会保留。口腔清洁无法去除这些气味。</p>
+<p>口臭在吸烟者中比不吸烟者更常见。</p>
+<h6 id="h02-h13">不常见原因</h6>
+<p>口臭不太常见的病因包括：</p>
+<ul>
+<li>
+<p>鼻窦（鼻窦炎）或肺部感染</p>
+</li>
+<li>
+<p>鼻道 （另见鼻窦癌）、口腔或咽喉癌症</p>
+</li>
+<li>
+<p>鼻中异物（通常见于儿童）</p>
+</li>
+<li>
+<p>想象性口臭（精神性口臭）</p>
+</li>
+</ul>
+<p>虽然人们普遍认为，胃肠道疾病引起口臭，但胃肠道疾病很少引起口臭，这是因为连接胃（食道）与咽喉的肌肉通道通常是收缩的。口臭也不是消化不良引起的，也并不能说明一个人的消化系统和肠道的功能如何。然而，在罕见情况下，某些人在出生时就有食管中的小袋（岑克尔憩室），可以积聚食物残渣。食物残渣可被分解，从而产生难闻的气味。胃食管反流病
+(GERD) 和胃癌也可引起口臭。</p>
+<p>想象的口臭被称为精神性口臭（假性口臭）。人们认为他们的口气闻起来不好，而实际上并非如此。倾向于夸大正常的身体感觉的人或有严重精神障碍如精神分裂症的人可能会发生这一问题。一些有强迫性思维的人会强烈地感到自己很脏，并认为自己的口气闻起来不好。</p>
+<p>口臭的一些病因和特点</p>
+<p>口臭的一些病因和特点</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>口臭的一些病因和特点病因</th>
+<th>临床特征*</th>
+<th>检查</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>口腔疾病</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>舌背部的细菌</td>
+<td>难闻的气味刮舌 健康的牙龈和牙齿</td>
+<td>医生或牙医检查</td>
+</tr>
+<tr>
+<td>牙周疾病，如牙龈炎和牙周炎</td>
+<td>检查时受影响的牙龈和牙齿比较明显有口腔卫生不良病史的人群</td>
+<td>牙医检查</td>
+</tr>
+<tr>
+<td>口腔癌（大多数是在引起不良气味之前经医生或牙医的检查而确定）</td>
+<td>通常在检查过程中发现在那些有酒精和/或烟草使用史的老年人中更为常见</td>
+<td>活检、CT或MRI</td>
+</tr>
+<tr>
+<td>口腔外疾病</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>鼻异物†</td>
+<td>常见脓性或出血性鼻分泌物在检查中被发现通常见于儿童</td>
+<td>医生的检查有时影像学检查</td>
+</tr>
+<tr>
+<td>腔和咽喉上部的癌症†</td>
+<td>吞咽时不适</td>
+<td>医生的检查</td>
+</tr>
+<tr>
+<td>肺部感染，如肺脓肿支气管扩张症或由于吸入异物而引起的感染</td>
+<td>带血或痰（粘液）的咳嗽发烧</td>
+<td>胸部 X 线检查痰培养有时 CT 或支气管镜检查</td>
+</tr>
+<tr>
+<td>想象性口臭（精神性口臭）</td>
+<td>不被别人察觉的难闻的气味通常见于已知夸大其他正常身体感觉的人</td>
+<td>医生的检查有时需咨询心理专家</td>
+</tr>
+<tr>
+<td>鼻窦感染†</td>
+<td>从鼻子中流出大量脓涕面部疼痛，头痛，或两者均有</td>
+<td>医生的检查有时 CT 检查</td>
+</tr>
+<tr>
+<td>岑克尔憩室胃食管反流病 (GERD)</td>
+<td>躺下或弯腰时未消化的食物反出（返流）</td>
+<td>经口给予钡剂（钡餐）之后进行上消化道成像</td>
+</tr>
+<tr>
+<td>吞食或吸入物质</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>酒精饮料、大蒜、洋葱、烟草</td>
+<td>有明确的应用史医生检查排除了其他原因后确诊</td>
+<td>医生的检查回避此物质看症状是否消失</td>
+</tr>
+<tr>
+<td>* 特征包括症状和医生或牙医的检查结果。提到的特点是典型的，但并不总会出现。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>† 气味更多从鼻而不是口闻到。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>CT=计算机断层扫描；MRI=磁共振成像。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>特征包括症状和医生或牙医的检查结果。提到的特点是典型的，但并不总会出现。
+† 气味更多从鼻而不是口闻到。
+CT=计算机断层扫描；MRI=磁共振成像。</li>
+</ul>
+<h5 id="h02-h14">口臭的评估</h5>
+<p>口臭很少需要由医生或牙医立即进行评价。下面的信息可以帮助人们决定是否需要评估，并帮助他们了解在评估过程中会发生什么。</p>
+<h6 id="h02-h15">警示体征</h6>
+<p>某些症状和特征应引起关注。它们包括</p>
+<ul>
+<li>
+<p>发热</p>
+</li>
+<li>
+<p>鼻腔脓性分泌物或痰</p>
+</li>
+<li>
+<p>口腔中可见或可触及的异常斑点</p>
+</li>
+</ul>
+<h6 id="h02-h16">何时就医</h6>
+<p>有发烧或脓性痰或流鼻涕或可能已经吸入异物者应该立即去看医生。发现口腔中有异常斑点的人应在几天之内去看牙医。</p>
+<p>患有口臭但没有警示征象以及其他方面感觉尚好的人应在方便时去看牙医。</p>
+<h6 id="h02-h17">医生会怎么做</h6>
+<p>牙医和医生首先询问症状和病史。医生接下来进行体格检查。他们在病史和体检时的发现通常会提示口臭的原因和可能需要进行的检查（见表格）。</p>
+<p><strong>鼻测法</strong> 可以帮助判断不好的气味是来自于鼻腔或鼻窦疾病还是口或肺部疾病。理想情况下，患者应在检查前约 48
+小时内避免食用辛辣或可能导致口臭的食物。患者还会被告知在即将检查前避免进食、咀嚼、喝东西、用任何东西漱口或涮洗口腔、或吸烟。在距离医生鼻子约4英寸（约10厘米）处进行呼气，首先将鼻孔捏闭通过口腔呼气，然后再将嘴闭起通过鼻子呼气。如果通过口腔呼出的气味较差，其原因很可能起源于口中。如果通过鼻子出的气味较差，其原因很可能起源于鼻或鼻窦。如果从鼻子和口发出的气味相似，其原因很可能源于人体的其他部位或肺。如果检查者无法分辨病因来源，可用塑料勺刮舌背。然后闻勺子。勺子上有难闻的气味则表明，可能的问题是舌头上的细菌。</p>
+<h6 id="h02-h18">检查</h6>
+<p>是否需要检查取决于医生在病史和体检时的发现，尤其是是否存在警示征象。一些关注口臭的专家有一些不常见的检测设备，如便携式硫监测器、气相色谱仪以及用于舌刮碎屑化学测试的设备。除外医学研究，这些测试是很少用到。</p>
+<p>对于那些症状似乎与摄入或吸入物质有关的患者，医生可能会建议在一段时期内避免接触可疑物质，以观察症状是否消失（回避试验）。</p>
+<h5 id="h02-h19">口臭的治疗</h5>
+<ul>
+<li>
+<p>病因治疗</p>
+</li>
+<li>
+<p>保持口腔卫生和定期的牙齿保健</p>
+</li>
+</ul>
+<p>一旦确诊，口臭的任何原因均需进行治疗。</p>
+<p>身体原因可以被去除或纠正。例如，人们可以停止进食大蒜、洋葱和其他产生气味的食物，并停止吸烟。如果原因来自于口腔，人们应该看牙医进行专业清洗并治疗牙周病和龋洞。在家中，人们应该改善他们的日常口腔清洁程序，包括全面彻底地使用牙线，刷牙，使用牙刷或刮舌器清洁舌的顶部和背部。含有氯己定、西吡氯铵或锌的漱口水可能有帮助。然而，大部分产品的效果不会持续超过
+20 分钟。建议咨询口腔保健专业人员，以获得关于漱口液的建议。氯己定漱口液需要处方才能购买。</p>
+<p>精神性口臭患者可能需要精神病学评估。</p>
+<h5 id="h02-h20">老年人须知：口臭</h5>
+<p>老年人更有可能服用引起口干的药物，从而导致口腔卫生问题，并可出现口臭。口腔癌是口臭的另一个原因，老年人也更常见。除此之外，老年人出现口臭的可能性并不见得更高。</p>
+<h5 id="h02-h21">关键点</h5>
+<ul>
+<li>
+<p>多数口臭是由口腔中细菌引起的食物残渣的降解而导致的。</p>
+</li>
+<li>
+<p>家庭治疗包括加强牙刷刷牙、用牙线剔牙，以及刷舌或刮舌。</p>
+</li>
+<li>
+<p>漱口水的效果应不能持续很长时间。</p>
+</li>
+<li>
+<p>口腔外的疾病可能会导致口臭，但这往往要基于医生或牙医的检查结果才能识别。</p>
+</li>
+</ul>
+<h5 id="h02-h22">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>MouthHealthy.org</li>
+</ol>
+<h4 id="h02-h23">口腔中的颜色变化和斑点</h4>
+<p>口腔颜色改变可能由以下原因引起：</p>
+<ul>
+<li>
+<p>全身（系统性）疾病</p>
+</li>
+<li>
+<p>口腔疾病</p>
+</li>
+</ul>
+<p>可能导致口腔颜色改变的<strong>全身疾病</strong> 包括：</p>
+<ul>
+<li>
+<p>贫血（低血细胞计数）可能会导致口腔粘膜呈苍白色，而非正常健康的微红色。</p>
+</li>
+<li>
+<p>麻疹是一种病毒性疾病，可导致两颊内侧形成斑点。这些斑点称为 Koplik 斑点，像是被红圈包围的微小灰白色颗粒。</p>
+</li>
+<li>
+<p>艾迪生病及某些癌症（如恶性黑素瘤）可引起深色改变。</p>
+</li>
+<li>
+<p>在晚期 HIV 感染患者中，由卡波西肉瘤引起的紫色斑块可能会出现在上颚。</p>
+</li>
+<li>
+<p>腭部（口腔顶部）的红色小斑点（称为瘀点）可能是发生血液疾病或传染性单核细胞增多症的一个征象。</p>
+</li>
+</ul>
+<p>导致颜色变化的<strong>口腔疾病</strong>
+可能代表存在问题，但并非一定如此。例如，白色区域可能出现在嘴中的任何地方，通常只是可以被擦去的食物残渣。白色区域也可能是由于颊部咬伤或在牙齿或牙齿填充物的锋利部分上摩擦颊部或舌头而引起的。有许多疾病都可能导致出现白色区域（例如酵母菌感染
+[念珠菌病]）、白色厚褶皱（一种被称为白色海绵痣的遗传性疾病）、沿着牙齿对面的颊内侧延伸的白线（颊白线），或者脸颊内侧灰白色区域（白色水肿）。</p>
+<p>持续性白色区域可能是口腔癌的早期征象之一，因此应始终由牙医或医生进行评估。持续性红色区域（称为红斑）也可能是发生口腔癌的一个征象。</p>
+<p>口腔颜色变化的示例包括：</p>
+<ul>
+<li>
+<p>由于补牙时使用的银汞合金、铅笔含入口腔中残留的石墨或痣，口腔中可能会出现深蓝色或黑色区域。</p>
+</li>
+<li>
+<p>大量吸烟会导致黑褐色或黑色（通常是牙龈）变化，称为吸烟者的黑变病。</p>
+</li>
+<li>
+<p>口腔中的棕色区域可以遗传。例如，在肤色较深的人和地中海人中，深色素区域特别常见。</p>
+</li>
+<li>
+<p>食物色素、衰老和吸烟可导致牙齿颜色变深或变黄。</p>
+</li>
+<li>
+<p>抗生素米诺环素可导致骨头变色，此现象可能会通过牙齿附近变为灰色或棕色显示。母亲在怀孕后期或者儿童在牙齿的发育阶段（尤其是在牙冠的钙化阶段，该阶段可以持续到 9 岁）短期服用四环素（抗生素的一种），可能导致儿童的牙齿出现明显的永久性变黑。</p>
+</li>
+</ul>
+<h4 id="h02-h24">口干</h4>
+<h5 id="h02-h25">（口干症）</h5>
+<p>口干是唾液流量下降或完全消失所致。这种情况会导致不适、干扰言语和吞咽、使假牙难戴，并通过使口腔酸度下降和细菌生长增加而造成口臭和口腔卫生恶化，从而促进龋洞发生。长期的口干症，可能引起严重的龋齿和口腔念珠菌病。口干是老年人常见的不良主诉。</p>
+<h5 id="h02-h26">口干症的病因</h5>
+<p>当唾液腺（口中的腺体，可产生唾液）出现功能障碍时，唾液分泌会减少，此时可出现口干。口干的某些病因）。</p>
+<p>口干症的<strong>最常见病因</strong> 是</p>
+<ul>
+<li>
+<p>药物和其他物质</p>
+</li>
+<li>
+<p>头颈部放疗（癌症治疗）</p>
+</li>
+</ul>
+<p><strong>药物</strong> 是最常见的病因。大约有 400 种处方药和很多非处方药（柜台有售）可导致唾液分泌减少。最常见的药物类型包括以下：</p>
+<ul>
+<li>
+<p>具有抗胆碱能作用的药物（阻断乙酰胆碱的药物）</p>
+</li>
+<li>
+<p>抗帕金森病药物（用来治疗帕金森病的药物）</p>
+</li>
+<li>
+<p>癌症化疗药物</p>
+</li>
+</ul>
+<p>许多常用药物具有抗胆碱能作用。口干是众多抗胆碱能副作用中的 1 个。</p>
+<p>许多化疗药物在服用期间引起严重的干燥和口腔溃疡（口腔炎）。通常在停药后这些问题会消失。</p>
+<p>其他导致口干的常用药物包括某些抗高血压药（用于降低高血压的药物）、抗焦虑药（用于治疗焦虑症的药物）以及抗抑郁药（用于治疗抑郁症的药物）。</p>
+<p>非法使用甲基苯丙胺可导致一种被称为“冰毒嘴”的疾病，这是一种由甲基苯丙胺导致的口干而引起的严重龋齿。药物引起的磨牙和咬牙、吸入的蒸气的热度、含糖饮料摄入量可能增加，以及使用该药物时口腔卫生差，可使损害更加严重。这种组合因素会导致牙齿非常迅速的破坏，并且对年轻人而言会导致终生的牙齿问题。</p>
+<p>烟草使用通常会降低唾液分泌。</p>
+<p>头颈部癌的<strong>放疗</strong> 会严重损害涎腺，常造成永久性口干。即使很低剂量的照射也可能引起暂时性口干。</p>
+<p>口干<strong>不常见的原因</strong> 包括全身性（系统性）疾病。干燥综合征患者口干非常常见。有些糖尿病患者或 HIV 感染患者会有口干的问题。</p>
+<h5 id="h02-h27">口干症的评估</h5>
+<p>并不是所有有口干的人都需要由医生立即进行评估。下面的信息可以帮助患者决定是否需要医生的评价和帮助他们知道如何期待预期。</p>
+<h6 id="h02-h28">警示体征</h6>
+<p>在口干的人中，某些症状和特征都应引起关注。它们包括</p>
+<ul>
+<li>
+<p>广泛的龋齿</p>
+</li>
+<li>
+<p>眼干、皮肤干燥、皮疹或关节疼痛</p>
+</li>
+<li>
+<p>HIV的易感性</p>
+</li>
+</ul>
+<h6 id="h02-h29">何时就医</h6>
+<p>有警示特征的人应该立即去看医生。有广泛龋齿的人应该进行牙科检查。有口干但没有警示征象及其他方面感觉尚好的人可在一个星期内去看他们的医生。</p>
+<h6 id="h02-h30">医生会怎么做</h6>
+<p>医生首先会询问症状和病史的问题。眼睛干燥或刺激感、皮肤干燥、皮疹和/或关节疼痛的症状提示有很高的干燥综合征可能性。医生还会询问过去或现在的放射性治疗、头颈部外伤史，有无HIV感染的诊断或危险因素。医生需要知道患者正在服用的所有药物或使用的物质以查明它们是否会引起口干。</p>
+<p>医生接下来进行体检。体检检查主要关注口腔，观察干燥的程度。如果干燥的程度不清楚，医生可使用压舌板压住脸颊内部10秒。如果松开压舌板立即脱落，则唾液流动是正常的。如果难以移动压舌板，则唾液流动是不正常的。唇膏印，即唇膏粘到前牙，这可能是口干的一个有用指标。</p>
+<p>医生还会检查口腔以发现是否存在任何由 <em>白色念珠菌</em>
+引起的溃疡，并检查牙齿的疾病（例如，在不寻常的地方是否有龋洞）。意料外严重而快速发展的龋齿可能是使用娱乐性和非法药物（尤其是甲基苯丙胺）的迹象。</p>
+<p>医生在病史采集和体检中的发现往往提示口干的病因以及接下来可能需要做的检查（参见表）。如果口干在开始服用一种新的药物之后不久发生，医生常会尝试停药，观察症状是否消失。</p>
+<p>口干症的一些病因</p>
+<p>口干症的一些病因</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>口干症的一些病因病因</th>
+<th>举例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>药品</td>
+<td></td>
+</tr>
+<tr>
+<td>抗胆碱能药物</td>
+<td>抗焦虑药物抗抑郁药镇吐药抗组织胺药抗精神病药物解痉药</td>
+</tr>
+<tr>
+<td>娱乐性/非法物质</td>
+<td>大麻甲基苯丙胺吸烟</td>
+</tr>
+<tr>
+<td>其他</td>
+<td>降压药抗帕金森病药物支气管扩张药化疗药物减轻充血剂利尿剂哌替啶、美沙酮和其他阿片类制剂</td>
+</tr>
+<tr>
+<td>系统性疾病</td>
+<td></td>
+</tr>
+<tr>
+<td>―</td>
+<td>淀粉样变性人类免疫缺陷病毒 (HIV) 感染麻风结节病干燥综合征结核病*</td>
+</tr>
+<tr>
+<td>其他</td>
+<td></td>
+</tr>
+<tr>
+<td>―</td>
+<td>日间或夜间经口呼吸头颈创伤（导致神经损伤）脱水头颈区域放射疗法病毒感染</td>
+</tr>
+</tbody>
+</table></div>
+<h6 id="h02-h31">检查</h6>
+<p>有时，医生会通过测量唾液流量（一种称为唾液流率检查的测试）来检测唾液腺的功能状况。人可咀嚼石蜡或将柠檬酸涂抹在舌上以刺激唾液的流动，然后医生收集唾液。测量唾液的流量可以帮助医生确定口干好转还是恶化。</p>
+<p>如果医生不能确定口干的原因，患者通常应接受下唇小唾液腺活检（切除组织样本在显微镜下进行检查），以确定是否患有干燥综合征、结节病、淀粉样变性病、结核或癌症。也可以考虑
+HIV 检测。</p>
+<h5 id="h02-h32">口干症的治疗</h5>
+<ul>
+<li>
+<p>治疗原因，包括尽可能停用致病药物</p>
+</li>
+<li>
+<p>有时使用增加唾液分泌的药物</p>
+</li>
+<li>
+<p>唾液替代品</p>
+</li>
+<li>
+<p>保持口腔卫生和定期的牙齿保健</p>
+</li>
+</ul>
+<p>如果可能，可针对口干的原因进行治疗。对于药物相关的口干，如果其当前的药物不能停用或不能更换，应当在早晨用药，而非在夜间，因为夜间口干更容易导致龋洞。对于所有药物，应考虑易于服用的制剂，例如液体。应该避免使用需要被放置在舌下的药物。人们在吞咽胶囊和片剂之前或将硝酸甘油放在舌下之前，应多喝水。人们也应避免使用解充血剂和抗组胺药。</p>
+<h6 id="h02-h33">症状控制</h6>
+<p>有助于控制口干症状的治疗措施包括</p>
+<ul>
+<li>
+<p>促进唾液分泌</p>
+</li>
+<li>
+<p>唾液和其他液体的替代</p>
+</li>
+<li>
+<p>控制龋洞</p>
+</li>
+</ul>
+<p>可增加唾液分泌的药物包括西维美林和毛果芸香碱。西维美林的主要副作用是恶心。毛果芸香碱的主要副作用包括出汗、潮红并排除大量的稀释尿液（多尿症）。</p>
+<p>经常喝无糖液体和嚼含有木糖醇的口香糖有助于刺激唾液流动。使用含有羧甲基纤维素、羟乙基纤维素或甘油的非处方唾液替代品，可能也有帮助。</p>
+<p>可将凡士林涂在嘴唇上和假牙下以缓解口腔内部的干燥、龟裂、疼痛和创伤。冷空气加湿器可以帮助口腔呼吸者，这些人的症状通常在晚上最严重。</p>
+<p>细致的口腔卫生是必不可少的。人们应该定期刷牙（使用市售或处方氟化物牙膏）和使用牙线（包括就寝前），并每天使用氟化物冲洗液或凝胶。添加了钙和磷的新牙膏也可以帮助防止龋洞。人们应该更频繁地看自己的牙医以进行预防性牙科护理和去除菌斑。预防龋洞的最有效方法是使用定制的，装有处方牙膏的牙托，用于在家里使用氟化物，尤其是在晚上。但人们可能更喜欢在不使用牙托的情况下将处方氟化物牙膏涂抹在牙齿上。此外，牙医可以每年使用氟化钠涂剂
+2〜4 次。</p>
+<p>人们应避免含糖或酸性食物和饮料，以及任何干燥，辛辣或过热或过冷的刺激性食物。人们应该特别避免睡前吃糖。</p>
+<h5 id="h02-h34">老年人须知：口干</h5>
+<p>口干在老年人中更普遍，可能因为老年人常用的许多药物，而不是年龄本身的因素。</p>
+<h5 id="h02-h35">关键点</h5>
+<ul>
+<li>
+<p>药物是最常见的病因，但某些疾病（最常见的是干燥综合征或 HIV 感染）和放射疗法也可导致口干。</p>
+</li>
+<li>
+<p>可通过嚼含有木糖醇的口香糖或吮吸无糖糖果，服用某些药物，以及使用人工唾液替代品来增加唾液。</p>
+</li>
+<li>
+<p>因为口干者龋齿的风险高，细致的口腔卫生、在家中的额外预防措施（包括每日使用非处方氟化物冲洗液或牙医开具的氟化物牙膏）以及牙医使用的氟化物是必不可少的。</p>
+</li>
+</ul>
+<h5 id="h02-h36">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>MouthHealthy.org</li>
+</ol>
+<h4 id="h02-h37">错位咬合</h4>
+<h5 id="h02-h38">（牙齿错位）</h5>
+<p>错位咬合是指牙齿对齐和上下牙组合的方式异常。</p>
+<p>在通常情况下，上齿轻微重叠于下齿外侧。这种重叠可使得每个牙齿的凸出部（尖）可适应对面牙齿的相应凹陷。适当的排列可产生最有效的咀嚼，并可使咀嚼力均匀分布。咀嚼对磨牙产生超过
+150 磅（1,000 千帕斯卡）的力，而在睡眠期间咬紧牙时则产生 250 磅（1,700
+千帕斯卡）的力。如果咬合不正导致力量分布不均，牙齿可能异常磨损，牙冠部分可能断裂，牙齿最终可能会松动。</p>
+<p>识别恒牙（成人牙）</p>
+<p>恒牙（成人牙）用数字 1–32 标识。牙齿从口腔后部向前编号，从右上方开始，数字为
+1。虽然有几种牙齿编号系统，但所示的是通用编号系统，也是美国最常用的系统。恒牙有 32 颗，以下各有 1 对：上第三磨牙（1 和
+16），有时也称为智齿；上第二磨牙（2 和 15）；上第一磨牙（3 和 14）；上第二前磨牙（4 和 13）；上第一前磨牙（5 和 12）；上犬齿（6 和
+11）；上侧切牙（7 和 10）；上中切牙（8 和 9）；下第三磨牙（32 和 17），有时也称为智齿；下第二磨牙（31 和 18）；下第一磨牙（30 和
+19）；下第二前磨牙（29 和 20）；下犬齿（27 和 22）；下侧切牙（26 和 23）；下中切牙（25 和 24）。</p>
+<p>错位咬合</p>
+<p>当下颌闭合时，上下齿发生错位。</p>
+<p>ARMEN TARANYAN 博士/科学图片库</p>
+<h5 id="h02-h39">错位咬合的病因</h5>
+<p>牙齿错位的一些原因：</p>
+<ul>
+<li>
+<p>颌骨与牙齿之间大小不匹配</p>
+</li>
+<li>
+<p>习惯性吮吸拇指和/或舌头前顶</p>
+</li>
+<li>
+<p>牙齿脱落</p>
+</li>
+<li>
+<p>颌骨的某些先天缺陷</p>
+</li>
+</ul>
+<p>牙齿错位<strong>最常见的原因</strong> 是颌骨相对于牙齿的尺寸而言过小。轻微的大小不匹配会导致牙齿过于拥挤，因此就会错位。</p>
+<p>习惯性地吸吮自己的拇指或推动舌尖抵住自己的门牙可能会导致上牙突出。</p>
+<p>一个恒牙缺失会导致一个缺口，附近的牙齿就会移位，从而造成错位，除非牙医在这个缺口放置一个支架、植入物、或者局部义齿。在通常情况下，缺失的乳牙很快就会被恒牙取代。但是，如果儿童过早缺失乳牙（例如由于损伤），附近的牙齿同样可以移位，造成错位。</p>
+<p>颌骨先天缺陷和颌骨骨折经常导致错位。</p>
+<h5 id="h02-h40">错位咬合的治疗</h5>
+<ul>
+<li>
+<p>牙套或牙齿矫正器</p>
+</li>
+<li>
+<p>有时需要拔牙</p>
+</li>
+<li>
+<p>有时需要进行手术</p>
+</li>
+</ul>
+<p>在大多数情况下，矫正错位的主要原因是为了改善外观。然而，为防止牙齿损坏及改善说话和咀嚼，严重错位也需要治疗。</p>
+<p>矫正错位需要牙套，或者某些人需要牙医开具的牙齿矫正器。</p>
+<p>对于<strong>牙套</strong>
+，牙医可将支架附着于牙齿上。支架通过金属丝和橡皮圈彼此连接，这样可施加压力缓慢和逐步地将牙齿拉伸至合适的位置。通过缓慢拉伸，牙槽下面的骨骼实际上会发生重塑，从而导致牙齿的永久移位。有时必须首先移除牙齿，以允许空间重新组合。有时需要稍微打磨
+1 个或多个牙齿，以便它们更好地咬合。在牙齿正确排列之后，可去掉牙套，人们可戴一种塑料和金属固位器以防止牙齿再移位回去。最初固位器每天需戴 24
+小时，然后可仅在夜间配戴 2 或 3 年。</p>
+<p><strong>牙齿矫正器</strong> 有时被称为透明牙套或隐形牙套。牙齿矫正器是一套透明塑料器具（类似于固定器），以特定顺序使用，以便逐渐移动牙齿（每个矫正器最多 0.3
+毫米）。每个矫正器佩戴约 2 周，然后改为新的一个矫正器，直到错位得到纠正。与传统牙套一样，使用固定器保持牙齿不再移位。</p>
+<p>有时下颌先天缺陷和不当愈合的下颌骨折必须通过手术来矫正。</p>
+<h5 id="h02-h41">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>MouthHealthy.org</li>
+</ol>
+<h4 id="h02-h42">口腔增生物</h4>
+<p>增生物可发生于口腔周围任何类型的组织，包括结缔组织、骨、肌肉和神经。增生物最常发生于</p>
+<ul>
+<li>
+<p>嘴唇</p>
+</li>
+<li>
+<p>舌头两侧</p>
+</li>
+<li>
+<p>口腔底部</p>
+</li>
+<li>
+<p>口腔上腭的后部（软腭）</p>
+</li>
+</ul>
+<p>一些增生物可引起疼痛或不适。</p>
+<h5 id="h02-h43">口腔增生物的病因</h5>
+<p>口腔增生物可以是</p>
+<ul>
+<li>
+<p>非癌性的（良性的）</p>
+</li>
+<li>
+<p>癌前期的（不典型增生）</p>
+</li>
+<li>
+<p>癌性的（恶性的）</p>
+</li>
+</ul>
+<p>大多数口腔增生是非癌性的。</p>
+<h6 id="h02-h44">非癌性口腔增生物</h6>
+<p>在口腔内和口腔周围可发生各种非癌性增生物。牙龈上的持久性肿块或凸起区域应该由牙医进行评估。这种肿块可能是由牙龈或牙齿脓肿或刺激而引起。但是，因为任何口腔内或口腔周围不正常的增生物都有可能是癌症，医生或牙医不应拖延对其进行检查。</p>
+<p><strong>由于刺激而产生的非癌性增生</strong>
+相对常见，如果有必要的话，可通过外科手术去除。有10〜40％的人，由于刺激仍然存在，牙龈上的非癌性增生可重现。在偶然的情况下，这样的刺激，尤其是持续较长时间的，可能会导致癌前病变。</p>
+<p>如果吸或者咬了生长在手指上的<strong>普通疣</strong>
+（寻常疣），则可感染口腔。人类乳头瘤病毒也引起的另一种疣——生殖器疣——可能会通过口交传播到口腔。在几种除疣方法中（请参见疣：治疗），手术切除是口腔疣的首选疗法。</p>
+<p><strong>鹅口疮</strong>
+是一种发生在皮肤潮湿区域和其他潮湿部位（例如口腔和阴道）的酵母菌感染。在口腔中常表现为白色干酪状斑块。鹅口疮紧紧附着黏膜，被擦除后留下红色创面。鹅口疮最常见于糖尿病患者或免疫系统抑制者，以及服用抗生素者。</p>
+<p><strong>隆凸</strong>
+是骨的单个圆形突起，生长缓慢，可以形成于上腭中部（腭隆凸）或舌侧的下颚（下颌隆凸）。这种硬的增生物是常见和无害的。即使是一个很大的增生物，也可不予理会，除非在进食时被刮掉或需要安装覆盖该区域的义齿。多发性骨赘生物，特别是沿着下颌角出现时，可能提示加德纳综合征，一种消化道遗传性疾病，患者在结肠中有许多息肉，通常会癌变。</p>
+<p><strong>角化棘皮瘤</strong>
+是形成于嘴唇和其他暴露于阳光的部位（例如面部、前臂和手）的非癌性增生物。1或2个月内，一个角化棘皮瘤的直径通常可达到半至1英寸（约1-3厘米）或更大，在几个月后开始收缩，并可能最终消失，无需治疗。应切除不能自行消退的赘生物，并进行活检，以确保它们是非癌性的。</p>
+<p>很多类型的<strong>囊肿</strong>
+（空心的，充满液体的肿块）可引起下颌疼痛和肿胀。通常它们紧挨着阻生智齿，并随着扩大破坏相当大面积的下颚骨。手术切除后，某些类型的囊肿更容易复发。很多类型的囊肿可能在口腔底部生长。通常会手术切除囊肿，因为囊肿会导致吞咽不适或影响美观。到目前为止，最常见的囊肿发生在唇部，称为黏液囊肿或黏液潴留囊肿。通常是由于意外咬到（下）嘴唇所致，并在唾液从小唾液腺排入口腔受阻时发生。大部分黏液囊肿在
+1 到 2 周内消失，但如果令人不适，可手术摘除。</p>
+<p><strong>牙瘤</strong>
+是牙齿形成细胞过度生长而形成的，看起来就像小的、畸形的牙齿或大量的牙齿材料。对儿童来说，它们可能会阻碍正常牙齿的生长。而对于成人，它们可能会推动牙齿导致错位。如果牙瘤增大，可能也会导致上下颌肿大。它们通常可经手术切除。</p>
+<p>大多数（75％～80％）<strong>涎腺肿瘤</strong>
+是非癌性的，生长缓慢，无痛。它们通常以单个，柔软，可移动的肿块的形式出现在正常外观的皮肤下或口腔内膜（粘膜）下。偶然的情况下，它们是空心的并充满液体，且是牢固的。最常见的类型（称为混合瘤或多形性腺瘤）主要发生于年龄超过40的女性。这种类型可发生癌变，并可手术切除。除非完全去除，这种类型的肿瘤有可能重新生长出来。其他类型的非癌性肿瘤也可手术切除，但不太可能发生癌变或重新生长出来。</p>
+<p>非癌性口腔增生物</p>
+<p>口腔纤维瘤</p>
+<p>此处显示的口腔增生物称为纤维瘤，是由慢性刺激引起的。在这种情况下，它是由于正畸牙套的持续摩擦而形成的。</p>
+<p>此处显示的口腔增生物称为纤维瘤，是由慢性刺激引起的。在这种情况下，它是由于正畸牙套的持续摩擦而形成的。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>口腔内的寻常疣</p>
+<p>这张照片显示舌头表面的普通疣（隆起、圆形、肉色增生物）。</p>
+<p>这张照片显示舌头表面的普通疣（隆起、圆形、肉色增生物）。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>口腔内感染的生殖器疣</p>
+<p>这张照片显示一种人乳头状瘤病毒引起的疣，通常导致生殖器疣。</p>
+<p>这张照片显示一种人乳头状瘤病毒引起的疣，通常导致生殖器疣。</p>
+<p>CLINICA CLAROS／科学图片库</p>
+<p>腭隆凸</p>
+<p>口腔顶部正中线（硬腭）上显示的骨质硬块很常见，称为腭隆凸。</p>
+<p>口腔顶部正中线（硬腭）上显示的骨质硬块很常见，称为腭隆凸。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>口腔纤维瘤</p>
+<p>此处显示的口腔增生物称为纤维瘤，是由慢性刺激引起的。在这种情况下，它是由于正畸牙套的持续摩擦而形成的。</p>
+<p>此处显示的口腔增生物称为纤维瘤，是由慢性刺激引起的。在这种情况下，它是由于正畸牙套的持续摩擦而形成的。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>口腔内的寻常疣</p>
+<p>这张照片显示舌头表面的普通疣（隆起、圆形、肉色增生物）。</p>
+<p>这张照片显示舌头表面的普通疣（隆起、圆形、肉色增生物）。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>口腔内感染的生殖器疣</p>
+<p>这张照片显示一种人乳头状瘤病毒引起的疣，通常导致生殖器疣。</p>
+<p>这张照片显示一种人乳头状瘤病毒引起的疣，通常导致生殖器疣。</p>
+<p>CLINICA CLAROS／科学图片库</p>
+<p>腭隆凸</p>
+<p>口腔顶部正中线（硬腭）上显示的骨质硬块很常见，称为腭隆凸。</p>
+<p>口腔顶部正中线（硬腭）上显示的骨质硬块很常见，称为腭隆凸。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<h6 id="h02-h45">口腔的癌前病变</h6>
+<p>白色、红色或白-红混合的区域，难以擦掉，持续超过 2
+周，且不能解释为一些其他疾病，则可能是癌前病变。与癌细胞生长一样，同样的危险因子也参与癌前病变，并且如果癌前不去除则可能发生癌变。</p>
+<p><strong>黏膜白斑病</strong>
+是平坦的白色斑点，当口腔湿润内膜（口腔粘膜）长时间受到刺激时，则白色斑点就会生长。刺激点呈现白色，这是因为它具有的角蛋白的加厚层—与覆盖在皮肤上的那层相同，而在正常情况下，口腔粘膜上的应比较薄。不能自行消退的白斑必须切除并进行活检，因为它可能会癌变。</p>
+<p>此外，一种侵袭性、快速生长的白斑，称为增生性疣状白斑，通常累及牙龈，在女性中更常见。它通常与烟草使用无关，但可能比普通白斑更常见癌变</p>
+<p>白斑和鳞状细胞癌</p>
+<p>黏膜白斑病是表示口腔内生长的白色斑点的通用术语。大部分斑点是非癌性的。但是，在此照片中，舌头背面的其中一个斑点中存在鳞状细胞癌（箭头所示）。</p>
+<p>照片由 Jonathan A. Ship 牙科医学博士提供。</p>
+<p><strong>黏膜红斑病</strong>
+是一种红色且平坦或磨损的区域，当口腔粘膜变薄时会产生。该区域显示为红色是因为底层的毛细血管更加可见。相对于黏膜白斑病，黏膜红斑病是一种更为不祥的口腔癌预测信号。</p>
+<p>红斑和鳞状细胞癌</p>
+<p>红斑是对口腔中形成的红色、扁平或磨损的天鹅绒状疮口的总称 在此图像中，鳞状细胞癌四周环绕的是红斑的边缘。</p>
+<p>图片由 Jonathan A. Ship 牙科医学博士提供。</p>
+<p><strong>白-红混合的区域</strong> 包含黏膜白斑病和黏膜红斑病，随时间推移，可能演变为癌症。</p>
+<h6 id="h02-h46">口腔癌</h6>
+<p>使用烟草、酒精，或两者都用的人群患口腔癌风险更大。对于那些使用嚼烟和鼻烟的人，脸颊和唇的内侧是口腔癌的常见部位。在其他人来说，口腔癌最常见的部位包括舌的两侧、口腔的底部以及咽喉。口腔人乳头瘤病毒
+(HPV)，特别是 16 型，感染引起的癌症感染通常发生在咽喉后、舌底和扁桃体。与烟草相比，HPV
+感染现在是这些部位更常见的癌症原因。在极少数情况下，口腔内的癌症是从身体的其他部位扩散而来，如肺、乳腺或前列腺。</p>
+<p>口腔癌可以有很多不同的表现，但通常类似于癌前病变（例如，白色、红色或红-白混合区域，且难以擦掉）。</p>
+<h5 id="h02-h47">口腔增生物的评估</h5>
+<p>下面的信息可以帮助患者决定何时就诊并且从医生那里了解到评估过程中的预期。</p>
+<h6 id="h02-h48">警示体征</h6>
+<p>某些症状和特征应引起关注。它们包括</p>
+<ul>
+<li>
+<p>体重减轻</p>
+</li>
+<li>
+<p>颈部的坚硬肿块</p>
+</li>
+<li>
+<p>不消失的咽喉痛</p>
+</li>
+<li>
+<p>吞咽困难</p>
+</li>
+</ul>
+<h6 id="h02-h49">何时就医</h6>
+<p>口腔增生物在 1 或 2 个星期内未消失的人，应在方便时看医生或牙医。警示征象提示患癌风险较高，因此有警示征象者（尤其是使用烟草的人）应立即接受评估。</p>
+<p>因为口腔癌早期通常不引起症状，因此人们每年做一次口腔检查是很重要的。这样的检查可以在每年的牙科检查时完成。</p>
+<h6 id="h02-h50">医生会怎么做</h6>
+<p>医生首先询问有关患者症状和病史的问题。医生接下来进行体检。他们在病史和体格检查时的发现可以帮助明确增生物的原因。</p>
+<p>医生会询问增生物出现了多长时间，无论是否疼痛，以及该区域是否存在任何损伤（例如，咬到颊部或被锋利的齿边刮伤或牙齿修复）。他们询问的其他事情包括</p>
+<ul>
+<li>
+<p>使用酒精和烟草的量及持续时间</p>
+</li>
+<li>
+<p>鹅口疮（由真菌 <em>白色念珠菌</em> 引起）的风险因素，包括使用抗生素、糖尿病或 HIV 感染史</p>
+</li>
+<li>
+<p>该人是否体重减轻或总体感觉不适</p>
+</li>
+<li>
+<p>该人进行口交的频率以及与其进行口交的性伴侣数目</p>
+</li>
+</ul>
+<p>查体的重点是口腔和颈部。医生仔细查看口腔和咽喉，包括舌下的所有部位。他们会触摸颈部两侧以检查淋巴结，其可表明可能的癌症或慢性感染。</p>
+<h6 id="h02-h51">检查</h6>
+<p>如果增生物呈现鹅口疮的外观，医生可在显微镜下检查刮屑。对于其他已经持续超过数周的增生物，大多数医生会建议切除全部或部分的增生物以进行实验室检查（活检）。对于确定增生物是非癌性的，活检往往是必需的。</p>
+<h5 id="h02-h52">口腔增生物的治疗</h5>
+<ul>
+<li>治疗取决于病因</li>
+</ul>
+<p>治疗取决于病因、美观效果或其他症状以及赘生物的癌变可能性。</p>
+<h5 id="h02-h53">关键点</h5>
+<ul>
+<li>
+<p>大多数口腔增生是非癌性的。</p>
+</li>
+<li>
+<p>疣、酵母菌感染及反复创伤（例如咬伤或锋利齿边刮伤）是非癌性增生的常见原因。</p>
+</li>
+<li>
+<p>饮酒、使用烟草以及口腔人类乳头瘤病毒 (HPV) 感染是口腔癌的危险因素。</p>
+</li>
+<li>
+<p>由于癌性的增生很难通过外观识别，医生常建议进行活检。</p>
+</li>
+</ul>
+<h5 id="h02-h54">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>MouthHealthy.org</li>
+</ol>
+<h4 id="h02-h55">口腔溃疡和炎症</h4>
+<h5 id="h02-h56">（口腔炎）</h5>
+<p>口腔溃疡和炎症的外观和大小不同，可累及口腔的任何部位，包括嘴唇（见唇溃疡和炎症）。</p>
+<p>人们可能有口腔黏膜的红肿或疼痛性溃疡。一个溃疡就是口腔黏膜表层细胞脱落而形成的一个孔。许多溃疡呈现红色，但有些因为死细胞和中心部内的食物残渣而呈现白色。一些溃疡是凸起的并填充有液体，类似水疱，在这种情况下它们被称为囊泡或大疱，取决于尺寸。在少数情况下，即使有口腔炎症的症状（灼口综合征），口腔看起来也正常。</p>
+<p>非癌性（良性）溃疡直到顺利愈合前，通常都会疼痛。疼痛可使进食困难，这有时会导致脱水和营养不良。有些溃疡消失后会复发。</p>
+<h5 id="h02-h57">口腔溃疡和炎症的病因</h5>
+<p>口腔溃疡有许多种类及病因。口腔溃疡可能是由感染、全身性疾病、物理或化学刺激或过敏反应所引起（见表格）。通常原因是未知的。在一般情况下，由于唾液的正常流动有助于保护口腔粘膜，减少唾液分泌的任何疾病可使口腔溃疡的发生可能性增大（参见口干）。</p>
+<p>口疮的<strong>最常见病因</strong> 是</p>
+<ul>
+<li>
+<p>复发性阿弗他口炎（口疮）</p>
+</li>
+<li>
+<p>病毒感染（特别是单纯疱疹和带状疱疹）</p>
+</li>
+<li>
+<p>其他感染（由真菌或细菌引起）</p>
+</li>
+<li>
+<p>损害或刺激性食物或化学物质</p>
+</li>
+<li>
+<p>使用烟草</p>
+</li>
+<li>
+<p>药物（尤其是化疗药物）和放疗</p>
+</li>
+<li>
+<p>系统性疾病</p>
+</li>
+</ul>
+<h6 id="h02-h58">病毒感染</h6>
+<p>病毒是导致口腔溃疡最常见的病原体。唇部的唇疱疹和不太常见的由单纯疱疹病毒引起的上腭溃疡可能是最众所周知的。然而，许多其他病毒也可引起口腔溃疡。水痘带状疱疹病毒是引起水痘以及被称为带状疱疹的疼痛性皮肤疾病的病毒，可引起口腔一侧的多个溃疡。疱疹病毒潜伏在人体内，受到激惹时骤然发作导致带状疱疹。在偶然的情况下，溃疡愈合后口腔可疼痛达数月或数年，甚至是永久性的。</p>
+<p>唇疱疹</p>
+<p>3D 模型</p>
+<h6 id="h02-h59">其它感染</h6>
+<p>细菌感染会导致口腔溃疡和肿胀。感染可能是由正常存在于口腔的病原体过度生长或新入侵的病原体引起，如引起梅毒或淋病的细菌。来源于牙齿或牙龈的细菌感染扩展后可能形成蓄积脓液的囊袋（脓肿），也可能导致局部炎症（蜂窝织炎）。</p>
+<p>梅毒感染的早期阶段，口腔内或者唇部可出现红色无痛的溃疡（下疳）。通常情况下，几周后溃疡愈合。如果梅毒没有得到治疗，4～10周后，唇或者口腔内部会形成一个白色区域（黏膜白斑）。下疳和黏膜白斑具有高度的传染性，在该阶段通过接吻也可导致疾病传染。梅毒的晚期，上腭或舌可出现树胶肿，梅毒在该阶段不具有传染性。在这个阶段，此病不会传染。</p>
+<p>酵母 <em>白色念珠菌</em> 通常存在于口腔中。然而，在使用抗生素或类固醇（有时称为皮质类固醇或糖皮质激素）的人或免疫系统较弱的人（例如晚期 HIV
+感染）中，其可能会过度生长。 <em>念珠菌</em> 可引起白色的干酪样斑块，当这些斑块被擦去会导致口腔粘膜上层的破坏（鹅口疮）。有时只出现平坦的红色区域。</p>
+<p><em>念珠菌</em> 引起的口腔炎</p>
+<p>此照片中白色的干酪样斑块是因酵母 <em>白色念珠菌</em> （鹅口疮）引起的。</p>
+<p>照片由 Jonathan A. Ship 牙科医学博士提供。</p>
+<h6 id="h02-h60">损伤或刺激</h6>
+<p>任何类型的口腔损害或损伤，例如，脸颊内侧被意外咬伤或被开裂或锋利的牙齿或不合适的假牙而刮伤，都可在口腔内形成水泡（囊泡或大疱）或溃疡。通常情况下，疱的表面或很快破裂形成溃疡。</p>
+<p>许多食品和化学品可刺激或触发一种过敏反应，引起口腔溃疡。酸性食品、肉桂调味剂或收敛剂可能更具有刺激性，常见物质如牙膏、漱口液、糖果和口香糖的某些成分也具有刺激性。</p>
+<h6 id="h02-h61">吸烟</h6>
+<p>烟草使用会导致口腔溃疡。溃疡最有可能是由于暴露于在烟草制品中发现的天然的刺激物，毒素和致癌物而产生，但也有可能是由于口腔黏膜的干燥、口腔内高温、口腔内酸度的变化，或对病毒，细菌和真菌感染抵抗力降低。</p>
+<h6 id="h02-h62">药物和放疗</h6>
+<p>导致口腔溃疡最常见的药物包括某些癌症化疗药。放射疗法也是口腔溃疡的常见原因。曾经用于治疗类风湿性关节炎和其他一些自身免疫性疾病的含金药物也会引起口腔溃疡，但由于现在可获得更安全、更有效的药物，因此很少使用这些药物。在罕见的情况下，服用抗生素后可能会产生口腔溃疡。</p>
+<h6 id="h02-h63">系统性疾病</h6>
+<p>许多疾病影响身体的其他部位的同时也会影响到口腔。白塞氏综合征是一种可影响许多器官，包括眼、生殖器、皮肤、关节、血管、脑、胃肠道的炎症性疾病，可引起反复发作的痛性口腔溃疡。Stevens-
+Johnson
+综合征是一种引起皮肤水疱和口腔溃疡的过敏反应性疾病。某些炎症性肠病患者也可能伴发口腔溃疡。严重乳糜泻是由于对麸质不耐受（小麦和其他一些谷物的成分）而引起的，该病患者常发生口腔溃疡。扁平苔藓是一种皮肤疾病，在极少数情况下可引起口腔溃疡，虽然这些溃疡并不像皮肤上的溃疡那样不舒服。寻常天疱疮和大疱性类天疱疮都属于皮肤病，两者都可以导致口腔内形成水疱。</p>
+<p>铁、烟酸（维生素 B3）、维生素 B6、维生素 B12 和维生素 C 的营养缺乏也可能引起口疮。</p>
+<h5 id="h02-h64">口腔溃疡和炎症的评估</h5>
+<p>并非所有的口腔溃疡均需要医生立即进行评估。下面的信息可以帮助患者决定是否需要医生的评价和帮助他们知道如何期待预期。</p>
+<h6 id="h02-h65">警示体征</h6>
+<p>在口腔溃疡的人中，某些症状和特征需要引起关注，因为可能代表着全身性疾病。它们包括</p>
+<ul>
+<li>
+<p>发热</p>
+</li>
+<li>
+<p>皮肤上的水疱</p>
+</li>
+<li>
+<p>眼睛炎症</p>
+</li>
+<li>
+<p>免疫系统虚弱的人的任何溃疡（如 HIV 感染者）</p>
+</li>
+</ul>
+<h6 id="h02-h66">何时就医</h6>
+<p>有警示特征的人应该立即去看医生。没有警示征象，但有明显疼痛、感觉不适和/或有进食困难的人应在几天内去看医生。溃疡持续10天或以上的人，必须由牙医或医生进行检查，以确定溃疡并非癌变或癌前病变。</p>
+<h6 id="h02-h67">医生会怎么做</h6>
+<p>医生首先询问有关患者症状和病史的问题。医生会询问患者关于食物、药物和其他物质（例如烟草、化学品、牙膏、漱口液、金属、烟雾或粉尘）的摄入或暴露情况。医生需要知道所有目前已知的可能会导致口腔溃疡（如单纯疱疹、白塞氏综合征或炎症性肠病）的疾病、是口腔溃疡风险因素的疾病（如免疫系统虚弱、癌症或
+HIV 感染）以及性行为史。</p>
+<p>医生接下来进行体检。对口腔进行检查，并记录任何溃疡的部位和性质。然后医生会进行一般检查，以寻找可能会影响口腔的全身性疾病的迹象。对皮肤、眼睛和生殖器进行检查以发现任何溃疡、水疱或皮疹。</p>
+<p>医生在病史和体格检查中的发现往往提示口腔溃疡的病因以及可能需要进行的检查。</p>
+<p>口腔溃疡的一些病因</p>
+<p>口腔溃疡的一些病因</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>口腔溃疡的一些病因分类</th>
+<th>举例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>细菌感染</td>
+<td>淋病梅毒战壕口炎（急性坏死性溃疡性龈炎）</td>
+</tr>
+<tr>
+<td>真菌感染</td>
+<td>念珠菌感染（最常见）</td>
+</tr>
+<tr>
+<td>病毒感染</td>
+<td>水痘（水痘带状疱疹）单纯疱疹感染（原发性或继发性）带状疱疹（水痘带状疱疹再激活）*其他（如柯萨奇病毒、巨细胞病毒、Epstein-Barr</td>
+</tr>
+<tr>
+<td>病毒或 HIV 感染以及生殖器疣、流感、麻疹）</td>
+<td></td>
+</tr>
+<tr>
+<td>系统性疾病</td>
+<td>贝赫切特综合征类天疱疮或寻常型天疱疮乳糜泻周期性中性粒细胞减少症*多形红斑叶酸缺乏炎症性肠病铁缺乏川崎病白血病血小板疾病Stevens-</td>
+</tr>
+<tr>
+<td>Johnson 综合征血栓性血小板减少性紫癜*维生素 B3（烟酸）缺乏症（糙皮病）维生素 B6 缺乏维生素 C 缺乏（坏血病）维生素 B12 缺乏</td>
+<td></td>
+</tr>
+<tr>
+<td>药物</td>
+<td>抗生素<em>抗癫痫药</em>巴比妥类<em>化疗药物金</em>碘化物<em>非甾体类抗炎药 (NSAID)</em></td>
+</tr>
+<tr>
+<td>身体刺激</td>
+<td>咬颊或咬嘴唇的习惯不合适的假牙锋利或开裂的牙齿</td>
+</tr>
+<tr>
+<td>刺激物和过敏</td>
+<td>酸性食物对牙膏、漱口液、糖果、口香糖、染料或口红中成分的过敏反应当阿司匹林被用于口腔内组织含镍或钯的牙科器械</td>
+</tr>
+<tr>
+<td>染料、重金属、酸性气体或金属或矿物粉尘的职业暴露烟草（咀嚼和/或吸烟）</td>
+<td></td>
+</tr>
+<tr>
+<td>其他</td>
+<td>灼口综合征口疮（复发性阿弗他口炎）扁平苔藓头颈部放射治疗</td>
+</tr>
+<tr>
+<td>* 口腔溃疡的罕见病因</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>口腔溃疡的罕见病因</li>
+</ul>
+<h6 id="h02-h68">检查</h6>
+<ul>
+<li>有时需要培养、验血或活检</li>
+</ul>
+<p>需要进行什么检查取决于医生在询问病史和进行体格检查时的发现，尤其是是否存在警示征象。仅有口腔溃疡短暂发作，以及没有全身性疾病症状或危险因素的人可能不需要进行检查。对口腔溃疡反复发作的人，可进行病毒和细菌培养及各种血液检查。对于没有明显原因的持续性溃疡可进行活检。</p>
+<p>每次从饮食中去除一种食物，或更换牙膏、口香糖或漱口液的品牌，可帮助确定溃疡是否是因特定食物或口腔护理产品引起的。</p>
+<h5 id="h02-h69">口腔溃疡和炎症的治疗</h5>
+<ul>
+<li>
+<p>病因治疗</p>
+</li>
+<li>
+<p>避免刺激性食物和物质</p>
+</li>
+<li>
+<p>局部治疗</p>
+</li>
+</ul>
+<p>若病因明确，可以对应病因进行治疗。例如，针对细菌感染可给予抗生素。避免任何可导致口腔溃疡的物质或药物。经常使用软毛刷温柔地刷牙和用盐水冲洗可能有助于防止溃疡受到感染。</p>
+<p>避免食用酸性或者高盐以及其他刺激性的食物有助于缓解疼痛症状。</p>
+<h6 id="h02-h70">局部治疗</h6>
+<p>局部治疗是将物质直接用于身体的患部。对于口腔溃疡的局部治疗可能包括</p>
+<ul>
+<li>
+<p>麻醉药</p>
+</li>
+<li>
+<p>保护膜</p>
+</li>
+<li>
+<p>类固醇</p>
+</li>
+<li>
+<p>用激光或化学物质进行烧灼</p>
+</li>
+</ul>
+<p>使用达克罗宁或利多卡因之类的麻醉剂漱口也可以缓解症状。由于这些麻醉剂会麻痹口腔和喉部造成吞咽困难，当儿童使用时应有成人监护以防止出现窒息。利多卡因进行增稠处理后可以直接涂抹于口疮上。使用这些冲洗液的人应仅使用推荐剂量，以避免毒性作用。</p>
+<p>当使用含有硫糖铝和铝-
+镁抗酸剂的保护涂料作为冲洗液使用时可以缓解症状。许多医生会添加其他成分，例如利多卡因和/或苯海拉明（一种抗组胺剂）。有时也可以使用氨来呫诺糊剂。这些涂层可能有助于缓解不适，但不能治疗溃疡的病因。应避免含有酒精（乙醇）的漱口液，因为此类漱口液可能会使口腔溃疡加重。</p>
+<p>一旦医生确定溃疡不是由感染引起的，他们可能会开具类固醇漱口液或凝胶，将其用于每一个患处。</p>
+<p>一些口腔溃疡可以使用低功率激光进行治疗，它可立即缓解疼痛并可防止溃疡的复发。使用硝化银烧灼也可以减缓疼痛，但是效果不如激光。</p>
+<h5 id="h02-h71">关键点</h5>
+<ul>
+<li>
+<p>持续超过10天的口腔溃疡应由医生或牙医进行评估。</p>
+</li>
+<li>
+<p>没有其他症状或全身性疾病危险因素的孤立口腔溃疡通常是由病毒感染或复发性阿弗他口炎引起的。</p>
+</li>
+<li>
+<p>口腔外的症状、皮疹或两者兼有提示需尽快进行评估。</p>
+</li>
+</ul>
+<h5 id="h02-h72">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>MouthHealthy.org</li>
+</ol>
+<h4 id="h02-h73">复发性阿弗他口炎</h4>
+<h5 id="h02-h74">（口疮；阿弗他溃疡）</h5>
+<p>复发性阿弗他口炎（口疮或阿弗他溃疡）是一种口腔内较小的，疼痛性的溃疡，通常开始于童年，并会频繁复发。</p>
+<ul>
+<li>
+<p>口腔创伤、压力以及一些食物可能促使疾病发作。</p>
+</li>
+<li>
+<p>人们会感到灼痛，一天左右之后，一个口腔溃疡会在口腔的软组织上出现。</p>
+</li>
+<li>
+<p>医生或牙医会基于疼痛和口腔溃疡的表现而做出诊断。</p>
+</li>
+<li>
+<p>治疗方法是使用漱口液，有时也使用类固醇（有时称为皮质类固醇或糖皮质激素）。</p>
+</li>
+</ul>
+<p>（另请参见口腔溃疡和炎症。）</p>
+<p>复发性阿弗他口炎（RAS）非常多见。原因尚不清楚，但可能涉及多种因素，包括免疫系统疾病或功能异常，接触防腐剂和牙膏成分以及遗传易感性。RAS
+通常始于儿童期，大多数 RAS 患者 30 岁。</p>
+<p>复发性阿弗他口炎（RAS）患者会反复出现口腔溃疡。有的人仅有 1 或 2
+个溃疡，一年发作数次。其他人几乎连续发作。发作的频率和严重程度通常随着年龄增长而降低。</p>
+<p>许多因素似乎会诱发或引发发作，但似乎并未涉及过敏反应。这些因素包括口腔损伤、应激（例如，大学生在期末考试期间可能会出现口腔溃疡）以及某些食物（尤其是巧克力、花生和鸡蛋），这些都可能加重
+RAS 的症状。晚期 HIV 感染患者口内经常出现较大的口疮，并且持续数周。</p>
+<p>口疮</p>
+<p>此照片显示唇内部的一处轻微阿弗他溃疡（通常称为口疮）。显示的溃疡大于典型口疮。</p>
+<p>R P. MARAZZI/科学图片库</p>
+<h5 id="h02-h75">RAS 的症状</h5>
+<p>开始时的症状通常有疼痛或烧灼感，接着在1〜2天内会出现口腔溃疡。不会出现水泡。溃疡性口疮的主要症状是与其病损大小不相符合的剧烈疼痛，疼痛可持续4～7天。口腔溃疡几乎总是形成于柔软，松散的组织如在唇部或脸颊的内侧，在舌头上，在口腔底部、软腭上或在咽喉。溃疡表现为表浅，圆形或椭圆形的斑点，有黄灰色的中心和红色的边界。通常溃疡较小，直径约
+1/8 至 3/8 英寸（小于 1 厘米），并且通常以 2 到 3 簇出现。它们通常 10 天之内会自行消失，不留疤痕。直径约 ½ 至 1½ 英寸（小于 3
+厘米）的较大溃疡比较少见。这些较大的溃疡形状不规则，在多周之后才能痊愈，并经常留下疤痕。</p>
+<p>重型溃疡还可导致发烧、颈部淋巴结肿大和全身不适。</p>
+<h5 id="h02-h76">RAS 的诊断</h5>
+<p>医生或牙医根据外观及其引起的疼痛来识别复发性阿弗他口炎。</p>
+<h5 id="h02-h77">RAS 的治疗</h5>
+<ul>
+<li>
+<p>止痛药</p>
+</li>
+<li>
+<p>漱口液</p>
+</li>
+<li>
+<p>口服类固醇</p>
+</li>
+</ul>
+<p>治疗包括对其他口腔溃疡采取相同的一般措施来缓解疼痛（参见外用治疗)，通常是以牙膏或乳膏形式的类固醇直接涂抹在受累部位。如果有很多口腔溃疡，医生有时也建议使用类固醇，如地塞米松漱口液。如果只有较少的口腔溃疡，医生会建议其他类固醇，如醋酸肤轻松或氯倍他索作为软膏使用，或混合在保护性羧甲基纤维素糊剂中使用。氯己定漱口水可用于减少
+RAS 的发生频率，但并非主要治疗方法。由于使用这些类固醇的人可能会出现由 <em>白色念珠菌</em> 引起的口腔炎，医生会仔细监测他们（参见念珠菌病的症状)。</p>
+<p>如果直接涂抹于患处的类固醇不起作用，可以口服泼尼松片剂。然而，在开具类固醇处方之前，医生应确保患者没有口腔单纯疱疹病毒感染，这种疾病可因为使用类固醇而情况恶化。身体对类固醇漱口水和片剂的吸收要多于凝胶形式的类固醇，所以其副作用可能令人担忧（请参见侧栏皮质类固醇：用途和副作用）。</p>
+<h5 id="h02-h78">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>MouthHealthy.org</li>
+</ol>
+<h4 id="h02-h79">磨牙</h4>
+<h5 id="h02-h80">（磨牙症）</h5>
+<p>磨牙（磨牙症）是指咬紧或碾磨牙齿。</p>
+<p>磨牙是一种有节律的行为，可能发生在睡眠（称为睡眠磨牙症）和清醒（清醒磨牙症）期间。患阻塞性睡眠呼吸暂停和/或应激和焦虑相关疾病的患者可能有磨牙的风险。磨牙最终会磨损并损伤牙齿，导致其中一些牙齿松动。人造牙冠（由金，瓷，或两者而制成）可破裂、穿孔并损坏，但如果瓷是在咀嚼面，与其相对的牙齿可被磨损。部分患者（但并非所有患者）还会出现头痛，颈部和/或下颌疼痛，这是由于反复的肌肉紧缩而导致的。这有时可能与颞下颌肌筋膜疼痛综合征有关。</p>
+<p>人们通常并不是有意地磨牙和咬牙。咬牙是无意识的，通常在睡眠时最为严重。尽管已经睡着了，由于没有主动的保护性反馈机制，人们可能会以高达 250 磅（1,700
+千帕斯卡）的力咬紧牙。人们可能并未意识到自己在咬牙，但家人往往会注意到。</p>
+<p>磨牙</p>
+<p>3D 模型</p>
+<h5 id="h02-h81">磨牙的治疗</h5>
+<ul>
+<li>
+<p>清醒时，避免磨牙，有时需要使用护板</p>
+</li>
+<li>
+<p>睡觉时，佩戴夜用护板</p>
+</li>
+</ul>
+<p>在清醒时，人们必须有意识地尽量不要咬牙。睡觉时，他们可以戴适合牙齿之间的塑料口腔矫治器（夜用护板）。这种夜用护板可防止牙齿磨在一起。严重磨牙和咬牙的患者在白天也需要佩戴护板，既可以保护牙齿，也可提醒患者不要咬牙。通常，这些设备是由牙医制作并可进行调整来符合个人的需求。对于一些人来说，比如那些唯一的问题是牙齿磨损的人，牙医可能会建议使用一种非处方的护板，这种护板可以在家进行热成型（像运动员用的牙护板）。人们在使用这些设备前应经过牙医的评估。</p>
+<h5 id="h02-h82">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>MouthHealthy.org</li>
+</ol>
+<h4 id="h02-h83">牙痛</h4>
+<p>牙痛是牙齿内和牙齿周围的疼痛，这是一个普遍的问题，尤其是在口腔卫生较差的人群中。疼痛可以是恒定的，或刺激（由热、冷、甜的食物或饮料，咀嚼或刷牙）后感到疼痛，或两者兼而有之。</p>
+<h5 id="h02-h84">牙痛的病因</h5>
+<p>牙痛<strong>最常见的病因</strong> 有</p>
+<ul>
+<li>
+<p>龋洞</p>
+</li>
+<li>
+<p>牙髓炎</p>
+</li>
+<li>
+<p>根尖周脓肿</p>
+</li>
+<li>
+<p>创伤</p>
+</li>
+<li>
+<p>智齿挤压牙龈组织（引起冠周炎）</p>
+</li>
+</ul>
+<p>牙痛通常是由龋齿（龋洞）及其后果（如牙髓炎和脓肿）引起的。龋齿在很大程度上可通过良好的口腔卫生进行预防，其有助于清除菌斑。去除菌斑有帮助，是因为菌斑中的细菌可产酸并由此损伤牙釉质和牙本质。</p>
+<p>当<strong>蛀牙</strong> （龋齿）通过牙齿的外表面（釉质）贯穿至釉质下方的硬组织（牙本质）就会造成疼痛。（见图。）
+疼痛通常只发生于有冷、热、甜食物或饮料，或刷牙刺激之后。如果刺激去除后疼痛立刻消失，牙髓（牙齿有活性的中心）很可能并未受到不可逆的影响。</p>
+<p>牙内视图</p>
+<p><strong>牙髓炎</strong>
+（牙髓的炎症）通常是由龋洞进展而引起的，但也可能是由于广泛的或有缺陷的先前牙科手术或外伤造成的牙髓损伤而导致。牙髓炎可能是可逆的或不可逆的。如果热或冷的刺激出现，疼痛可能会持续一会或更长的时间。疼痛也可能在无刺激的时候出现。频繁的牙髓炎症会导致牙髓死亡。一旦牙髓死亡，疼痛会暂时结束（数小时至数周）。然后，当牙根周围组织变红肿时（根尖周炎）或出现脓液聚集（脓肿）时疼痛可能会复发。</p>
+<p>当感染导致牙髓死亡并在牙根周围发炎时，可能就会发生<strong>根尖周脓肿</strong>
+（牙根周围脓液聚集）。牙齿对金属牙科探测器或压舌板的敲击（叩诊）和咀嚼会极为敏感。根尖周脓肿可能会出脓并自行排出或蔓延到邻近组织（蜂窝组织炎）。</p>
+<p><strong>外伤</strong> 包括损坏或松动的牙齿。牙齿外伤可损伤牙髓而引起牙髓炎（一种根尖脓肿），有时会引起牙齿变色，这可能会在损伤后不久发生或直到几十年后才发生。</p>
+<p><strong>冠周炎</strong>
+是牙冠周围牙龈的炎症和感染，通常是一个牙齿突破了牙龈（长出），或者不能突破（阻生）。它通常发生于长出的智齿周围（几乎总是一个较低的），但可以累及到任何牙齿。</p>
+<p>对于年幼的孩子而言，<strong>出牙</strong> 时牙齿长出牙龈往往是不舒服的原因。</p>
+<p>鼻窦感染引起的疼痛通常被误认为是起源于鼻窦附近的上牙——尤其是当患者在感冒期间或近期感冒后牙痛发作时。提示是窦炎的额外症状有头痛、压痛及受影响的窦上方的皮肤红肿。</p>
+<h5 id="h02-h85">并发症</h5>
+<p>引起牙痛的疾病的主要严重并发症包括感染从牙齿临近部位向附近组织的扩散。上牙感染可扩散至鼻窦（导致鼻窦炎）或者脑底部的大静脉（海绵窦），导致海绵窦血栓形成。下牙感染可以扩散至舌下。舌下口腔底部的感染被称为路德维希氏咽峡炎，可引起肿胀以至于关闭患者的气道。海绵窦血栓和路德维希式咽峡炎可危及生命，需要立即进行治疗。</p>
+<h5 id="h02-h86">牙痛的评估</h5>
+<p>患有牙痛的人应当去看牙医。下面的信息可帮助人们决定何时需要牙医的检查，并帮助他们了解评估过程中会发生什么。</p>
+<h6 id="h02-h87">警示体征</h6>
+<p>对于牙痛的人，某些症状和特征应引起关注。这些信号表明，牙齿的感染可能已扩散，包括</p>
+<ul>
+<li>
+<p>头痛和/或混乱</p>
+</li>
+<li>
+<p>发热</p>
+</li>
+<li>
+<p>口腔底部的肿胀或压痛</p>
+</li>
+<li>
+<p>视物困难或复视</p>
+</li>
+</ul>
+<h6 id="h02-h88">何时看医生或牙医</h6>
+<p>有警示征象和那些眼周围浮肿的人应立即去医院。没有警示征象，但有颌部肿胀、非常严重的疼痛，或从牙齿的根部出现排脓的人应尽快去看牙医。其他牙痛的人应在某个时间去看牙医，但数天的延迟不会对人体有害。</p>
+<h6 id="h02-h89">牙医会做什么</h6>
+<p>牙医首先询问症状和病史。然后会检查面部、口腔和牙齿。他们在病史和体检时的发现往往提示牙痛的病因，以及可能需要进行的检查。</p>
+<p>在某些情况下，牙医会在每颗牙齿上短暂地放置冰块或用牙科制冷剂冷却的棉球。一旦感到疼痛，就将其移除。在健康牙齿中，疼痛几乎立即消失。疼痛持续超过几秒钟表明存在牙髓损伤（例如，牙髓炎）。</p>
+<p>牙医会触诊口腔底部是否有异常，如增厚、硬化和/或压痛，以发现肿瘤、唾液腺问题或深处感染（例如脓肿）的迹象。</p>
+<p>牙痛的一些病因和特点</p>
+<p>牙痛的一些病因和特点</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>牙痛的一些病因和特点病因</th>
+<th>临床特征*</th>
+<th>检查</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>根尖周脓肿 （牙齿根部周围积脓，可引起急性或慢性症状）</td>
+<td>疼痛可能最近开始或长期存在持续疼痛，当咀嚼或咬东西时恶化在通常情况下，该人可以准确地识别所累及的牙齿当使用金属探测器或压舌板敲击时（叩诊），牙齿会很敏感 有时在受影响的牙根旁牙龈会明显肿胀，相邻的脸颊和/或唇会肿痛</td>
+<td>牙医检查†</td>
+</tr>
+<tr>
+<td>根尖周炎（牙齿根部周围组织的炎症）</td>
+<td>类似于根尖脓肿，但病情较轻，且没有受影响牙根的肿胀</td>
+<td>牙医检查†</td>
+</tr>
+<tr>
+<td>龋洞</td>
+<td>疼痛</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>主要在刷牙后或咀嚼或吞咽热、冷或甜的食物或饮料后发生</li>
+<li>局限在单个牙齿</li>
+<li>当刺激去除通常会停止</li>
+</ul>
+<p>通常有明显的空洞或由于牙龈萎缩或磨损而暴露的根面| 牙医检查†
+牙齿折断| 咀嚼时剧烈的疼痛对冷非常敏感| 牙医检查†
+冠周炎（通常涉及长出或部分阻生的智齿）| 持续钝痛，尤其在咀嚼时明显的肿胀，发红，有时在受影响牙齿周围可见脓液常可见咀嚼肌痉挛（牙关紧闭症），并限制开口|
+牙医检查†
+牙髓炎（牙髓的炎症） | 疼痛可在无刺激时发生和/或在刺激后持续达几秒钟可能难以识别受累的牙齿 | 牙医检查†
+鼻窦炎| 疼痛位于一侧的几个上齿，尤其是臼齿和前臼齿 当咀嚼或当上牙被敲击时（叩诊）会敏感通常会有流涕，并且窦被敲击时会有压痛当改变体位特别是低头时（如弯下腰系鞋带时）会疼痛 | 医生检查，有时进行窦 CT 检查如果没有检测到窦炎，由牙医进行检查
+出牙| 幼儿出牙期间会有不适和烦躁通常会流口水并嚼东西（例如婴儿床护栏）| 医生的检查
+* 特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。
+† 通常会进行牙科 X 光检查。
+CT=计算机断层扫描。</p>
+<ul>
+<li>特征包括症状和医生的检查结果。提到的特点是典型的，但并不总会出现。
+† 通常会进行牙科 X 光检查。
+CT=计算机断层扫描。</li>
+</ul>
+<h6 id="h02-h90">检查</h6>
+<p>是否需要检查取决于牙医或医生在病史和体格检查时的发现，尤其是警示征象是否存在。然而，通常要进行牙科 X
+光检查。如果怀疑有海绵窦血栓形成或路德维希氏咽峡炎，应进行影像学检查——通常进行计算机断层扫描 (CT) 或磁共振成像 (MRI)。</p>
+<h5 id="h02-h91">牙痛的治疗</h5>
+<ul>
+<li>
+<p>止痛药</p>
+</li>
+<li>
+<p>抗生素</p>
+</li>
+<li>
+<p>特定病因治疗</p>
+</li>
+</ul>
+<p>在等待牙科评价时，可服用<strong>非处方止痛药</strong> （镇痛药），如对乙酰氨基酚或布洛芬。</p>
+<p>可能会实施<strong>局部神经阻滞</strong> 。在患者可以看牙医进行治疗前，注射局部麻醉剂可缓解严重疼痛。</p>
+<p><strong>抗生素</strong>
+（如阿莫西林）可用于治疗脓肿、冠周炎或蜂窝织炎等疾病。如果怀疑蜂窝织炎，医生会开处方给予抗生素。如果怀疑脓肿或冠周炎，则有必要到牙科就诊。如果当天不能安排就诊，医生可能会让患者开始使用抗生素。</p>
+<p>应对具体疾病进行治疗。<strong>脓肿</strong> 通常可通过手术刀片进行切口而排出。可放置一个橡胶管，由缝针进行固定。</p>
+<p><strong>冠周炎</strong>
+可通过杀菌剂氯己定或盐水（1汤匙盐加入一杯热水中，水的热度不超过日常饮用的咖啡或茶）漱口，每日3〜4次而治疗。将盐水含在口腔内的患侧，直至冷却，然后再吐出，并立即更换新的盐水。</p>
+<p>幼儿<strong>出牙疼痛</strong> 可使用对乙酰氨基酚或布洛芬（通过儿童体重计算剂量）进行治疗。其他选择包括咀嚼硬脆饼干（例如意大利硬饼干
+biscotti），以及咀嚼任何冷物体（例如含凝胶的磨牙圈）。含有苯佐卡因的非处方出牙产品对婴儿和儿童构成严重威胁，因此不应使用。</p>
+<p>海绵窦血栓形成或路德维希氏咽峡炎患者较为少见，需要立即住院治疗，去除感染的牙齿，并通过静脉给予抗生素。</p>
+<h5 id="h02-h92">老年人须知：牙痛</h5>
+<p>老年人更容易出现根面龋洞，这通常是由于药物引起的牙龈萎缩和口干导致。牙周炎常常开始于青少年时期。如果不进行治疗，老年期易出现牙齿疼痛和丢失。</p>
+<h5 id="h02-h93">关键点</h5>
+<ul>
+<li>
+<p>大多数牙痛涉及根面龋洞或其导致的并发症（如牙髓炎或脓肿）。</p>
+</li>
+<li>
+<p>对症状的治疗和转诊到牙科通常已足够。</p>
+</li>
+<li>
+<p>如果患者出现脓肿、牙髓坏死（并有发热、发红或肿胀等感染征象）或更严重的疾病，并且当天无法安排牙科诊治，则应给予抗生素。</p>
+</li>
+<li>
+<p>已经扩散到口腔底部或海绵窦的牙科感染是非常罕见但严重的并发症，需要立即就医。</p>
+</li>
+<li>
+<p>牙齿感染极少引起窦炎，但窦感染可引起疼痛，这种疼痛感觉就像来源于牙齿。</p>
+</li>
+</ul>
+<h5 id="h02-h94">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>MouthHealthy.org</li>
+</ol>
+<h3 id="h02-h95">唇部和舌部疾病</h3>
+<h4 id="h02-h96">灼口综合征</h4>
+<h5 id="h02-h97">（口腔感觉迟钝；舌灼症）</h5>
+<p>灼口综合征是指口腔内无明显可见溃疡或异常的人的口腔疼痛，通常累及舌头。</p>
+<ul>
+<li>
+<p>灼口综合征可能代表具备不同病因但症状相同的许多不同疾病。</p>
+</li>
+<li>
+<p>烧灼、刺痛或麻木的感觉可能会影响整个口腔或只影响舌部，可能是持续性或间歇性的。</p>
+</li>
+<li>
+<p>医生会根据患者的症状以及没有其他更常见的舌头不适原因诊断灼口综合征。</p>
+</li>
+<li>
+<p>对任何基础病因进行治疗。</p>
+</li>
+<li>
+<p>保持口腔湿润通常有助于缓解烧灼感。</p>
+</li>
+</ul>
+<p>灼口综合征很少发生在 30 岁之前。绝经后女性的发病率似乎也更高。</p>
+<p>灼口综合征不同于许多人在摄入刺激性或酸性食物后经历的暂时不适。</p>
+<h5 id="h02-h98">灼口综合征的病因</h5>
+<p>许多疾病会导致口腔疼痛。然而，如果患者有口腔疼痛但没有其中一种疾病或任何可见的口腔异常，医生即称其为灼口综合征。医生认为灼口综合征可能涉及控制疼痛和味觉的神经的某种异常情况，目前对其所知甚少。</p>
+<p>可能导致灼口综合征的疾病包括：</p>
+<ul>
+<li>
+<p>维生素 B12 缺乏、叶酸缺乏、缺铁、锌缺乏</p>
+</li>
+<li>
+<p>贫血</p>
+</li>
+<li>
+<p>糖尿病</p>
+</li>
+<li>
+<p>甲状腺疾病</p>
+</li>
+<li>
+<p>念珠菌病（酵母感染）</p>
+</li>
+<li>
+<p>对食物或牙科产品过敏</p>
+</li>
+<li>
+<p>口干（口干症）</p>
+</li>
+<li>
+<p>唾液腺功能障碍</p>
+</li>
+<li>
+<p>与绝经相关的激素变化</p>
+</li>
+<li>
+<p>使用干扰唾液分泌的药物</p>
+</li>
+<li>
+<p>某些经常习惯性（称为功能异常性）的口腔行为（例如吐舌、紧咬牙齿或磨牙 [磨牙症]）</p>
+</li>
+</ul>
+<h5 id="h02-h99">灼口综合征的症状</h5>
+<p>疼痛的烧灼感、刺痛或麻木感可能影响整个口腔（尤其是舌头、嘴唇和口腔顶部）或仅影响舌头。这种感觉可能是连续性的或间歇性的，可能在一天中逐渐增加，并且可以通过进食或饮水来缓解。其他症状包括：</p>
+<ul>
+<li>
+<p>口干（与口渴感增强有关）</p>
+</li>
+<li>
+<p>味觉异常</p>
+</li>
+</ul>
+<p>疼痛的可能后果包括饮食习惯的改变、烦躁不安、沮丧和回避其他人。</p>
+<h5 id="h02-h100">灼口综合征的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>做检查以确定可能病因</p>
+</li>
+</ul>
+<p>医生或牙医回顾患者的病史、饮食习惯并进行口腔检查。诊断需要符合以下标准：通常需要每天出现疼痛，持续约 2 小时或更长时间，且持续 3
+个月以上。医生可能会进行血液检测或其他检测，以检查是否存在已知会引起口腔灼痛的某些其他疾病。例如，他们可能会进行一项唾液流动检测，以查看患者是否有口干。灼口综合征通常难以确诊，因为在特定疾病导致的轻度或早期口腔疼痛病例中口腔组织也可能看上去正常。</p>
+<h5 id="h02-h101">灼口综合征的治疗</h5>
+<ul>
+<li>
+<p>保持口腔湿润和减轻疼痛的措施</p>
+</li>
+<li>
+<p>有时使用抗抑郁药或抗焦虑药</p>
+</li>
+</ul>
+<p>如果医生找到口腔疼痛的原因，他们会加以治疗。</p>
+<p>有些措施有助于减轻症状。唾液替代品、碎冰、经常喝水或使用口香糖（无糖）可能有助于刺激唾液分泌并保持口腔湿润。抗抑郁药或抗焦虑药，例如氯硝西泮，有时有助于缓解可能出现的情绪变化，但这些药物可能会因引起口干而加重疼痛症状。辣椒素乳膏和加巴喷丁也可能有效。当其他治疗方法无效时，认知行为疗法有时可能会有所帮助。有时，本病的症状还可自动消失，但又会重新出现。</p>
+<h5 id="h02-h102">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>美国国立口腔与颅面研究所 - 灼口综合征</li>
+</ol>
+<h4 id="h02-h103">唇部的溃疡、炎症和其他变化</h4>
+<h5 id="h02-h104">（唇疱疹；热病性疱疹）</h5>
+<p>唇部可能会经历大小、颜色和表面变化。一些变化可能指示健康问题。其他变化无不良影响。随着年龄增长，唇部可能会变得越来越薄。</p>
+<p><strong>唇部溃疡</strong>
+有各种原因。边缘坚硬的唇部溃疡可能是皮肤癌的一种形式（见口腔癌类型；另见嘴唇和晒伤）。溃疡还有可能是其他疾病的症状，例如多形红斑、复发性口腔单纯疱疹病毒感染（唇疱疹）或梅毒。</p>
+<p>可能会出现<strong>唇部斑点</strong> 。多个小而分散的棕黑色斑点，可能是一种称为 Peutz-Jeghers
+综合征的遗传性疾病的征象，该病还会在胃和肠道中形成息肉。在极少数情况下，吸烟者叼香烟的唇部附近会长出非癌性棕色斑点。唇周可出现雀斑及不规则的棕色斑（黑色素斑），这种变化十分常见并可持续多年，无不良影响。不必过分担心这些斑。</p>
+<p>川崎病病因不明，通常发生于婴儿和 8 岁或以下的儿童，可导致唇部干燥皲裂与口腔黏膜发红。</p>
+<p>其他常见的唇部变化包括：</p>
+<ul>
+<li>
+<p>晒伤</p>
+</li>
+<li>
+<p>唇部肿胀</p>
+</li>
+</ul>
+<p>唇疱疹</p>
+<p>这是下唇感冒疮（也称为热病性疱疹）的特写图。</p>
+<p>科学来源/科学图库</p>
+<h5 id="h02-h105">唇炎</h5>
+<p>唇部发生炎症时（唇炎），嘴唇可能会变得疼痛、刺激、发红、皴裂和脱屑。</p>
+<p>最常见的现象是涉及嘴唇和嘴角的皮肤褶皱的刺激和炎症（称为口角炎），通常见于有以下情况的患者：</p>
+<ul>
+<li>
+<p>假牙不能充分分离下颌</p>
+</li>
+<li>
+<p>牙齿过度磨损，导致上下牙之间空间减少</p>
+</li>
+<li>
+<p><em>念珠菌</em> 或 <em>金黄色葡萄球菌</em> 感染</p>
+</li>
+<li>
+<p>饮食中缺乏维生素 B2 或铁</p>
+</li>
+</ul>
+<p>治疗方法包括更换义齿，帮助减少口角处的褶皱，或使用局部义齿、牙冠或植入物恢复正常牙齿尺寸。可通过将药物涂在嘴角上来治疗感染。维生素 B2
+缺乏和缺铁可以通过补充这些营养素来治疗。</p>
+<p>其他形式的唇炎通常会影响嘴唇的外表面以及嘴唇与皮肤的交界。病因包括感染、晒伤、药物或刺激物、过敏或基础疾病。治疗方法包括将凡士林涂在嘴唇上并消除或治疗基础疾病。</p>
+<p>口腔内和嘴唇上蓝黑色斑点（佩-吉综合征）</p>
+<p>隐藏详情</p>
+<p>© Springer Science+Business Media</p>
+<p>口角炎</p>
+<p>隐藏详情</p>
+<p>此图片显示由 <em>念珠菌</em> 口角感染导致的口角炎（有时称为 perlèche）。</p>
+<p>© Springer Science+Business Media</p>
+<h4 id="h02-h106">唇部和晒伤</h4>
+<p>晒伤（另见阳光和皮肤损伤概述）可使唇部，特别是下唇，变得坚硬而干燥。45 岁以上的人和长期暴露在太阳下的浅肤色人群，最容易晒伤。</p>
+<p>长期日晒可能导致皮肤出现称为光化性角化病的癌前病变，当这些病变出现在嘴唇上时，则称为光化性唇炎。</p>
+<p>晒伤的嘴唇有时会干燥、脱屑，摸上去像砂纸。这些变化被认为是癌前病变，特别是如果嘴唇表面变薄、变红并形成溃疡。晒伤的嘴唇如果有这样的变化，应由医生或牙医进行评估。</p>
+<p>角化棘皮瘤是一种皮肤增生物，一些专家认为它属于皮肤癌。它们最常发生在暴露于阳光的皮肤上。</p>
+<p>通过涂抹含防晒成分的润唇膏覆盖嘴唇并用宽边帽遮住脸部免受太阳有害辐射的暴露，可最大程度减少唇部晒伤的发生。</p>
+<h4 id="h02-h107">唇和舌肿胀</h4>
+<p>过敏反应可以导致唇部肿胀。这通常是患者对某种食物或饮料、药物、非法药物、物质、唇膏及空气中的刺激物过度敏感所致。但肿胀的原因经常不明。</p>
+<p>遗传性血管水肿可导致唇部肿胀反复发作。非遗传性疾病（例如多形红斑、晒伤、寒冷干燥的天气或创伤）也可能导致唇部肿胀。唇部肿胀本身并不危险。但是，当由血管性水肿引起唇部肿胀时，伴随的口腔、咽喉和/或下呼吸道肿胀会迅速变得严重甚至致命。</p>
+<p>治疗取决于病因。当确定病因，然后消除病因后，唇部通常会恢复正常。有时会使用类固醇（有时也称为糖皮质激素或皮质类固醇）软膏来减轻过敏反应引起的肿胀。有时甚至可行外科手术切除多余唇部组织以改善唇的外形。</p>
+<p>唇部肿胀示例</p>
+<p>血管性水肿</p>
+<p>这张图显示遗传性血管性水肿患者的唇肿胀。</p>
+<p>这张图显示遗传性血管性水肿患者的唇肿胀。</p>
+<p>经出版商允许。摘自Joe E, Soter N.当代皮肤病诊断和治疗，由I Freedberg、IM Freedberg和MR
+Sanchez编辑。费城，《当代医学》，2001年。</p>
+<p>舌血管性水肿</p>
+<p>此人由于血管性水肿导致舌肿胀。</p>
+<p>此人由于血管性水肿导致舌肿胀。</p>
+<p>科学图片库</p>
+<p>唇血管性水肿</p>
+<p>此人由于血管性水肿导致唇肿胀。</p>
+<p>此人由于血管性水肿导致唇肿胀。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<p>血管性水肿</p>
+<p>这张图显示遗传性血管性水肿患者的唇肿胀。</p>
+<p>这张图显示遗传性血管性水肿患者的唇肿胀。</p>
+<p>经出版商允许。摘自Joe E, Soter N.当代皮肤病诊断和治疗，由I Freedberg、IM Freedberg和MR
+Sanchez编辑。费城，《当代医学》，2001年。</p>
+<p>舌血管性水肿</p>
+<p>此人由于血管性水肿导致舌肿胀。</p>
+<p>此人由于血管性水肿导致舌肿胀。</p>
+<p>科学图片库</p>
+<p>唇血管性水肿</p>
+<p>此人由于血管性水肿导致唇肿胀。</p>
+<p>此人由于血管性水肿导致唇肿胀。</p>
+<p>P. MARAZZI 博士／科学图片库</p>
+<h4 id="h02-h108">舌的变色和其他变化</h4>
+<p>舌的颜色和表面可能因损伤、不良口腔卫生、疾病或其他因素导致改变。舌的部分或大部分可能受累。许多变化发生时不会产生疼痛或不适。</p>
+<h5 id="h02-h109">舌的颜色改变</h5>
+<p>如果一个人抽烟或咀嚼烟草、吃某些食物或维生素，或舌头上生长着有色细菌，则舌乳头（小而圆形的凸起）可能会变色。</p>
+<p>如果因胃部不适而服用铋制剂，<strong>舌头顶部可能会变黑</strong> 。用牙刷刷舌头或用刮舌器清洁可去除此类变色。</p>
+<p>舌头下侧的小块<strong>蓝黑变色</strong> 可能是由包含银的牙科汞合金填充材料碎片粘附在舌头而形成的花纹。</p>
+<p><strong>缺铁性贫血</strong> 或因维生素 B12 缺乏导致的恶性贫血可导致舌头发白和光滑。</p>
+<p><strong>草莓舌</strong> 可能是猩红热的首发征象，或在儿童中可能是川崎病的征象，也可能是小儿多系统炎症综合征 (MIS-C) 的征象，而 MIS-C 是新冠病毒感染
+(COVID-19) 的一种少见并发症。</p>
+<p><strong>舌头光滑发红</strong> 和口腔疼痛可提示舌头的一般炎症（舌炎），或是由糙皮病引起，这是一种因为饮食中缺乏烟酸（维生素 B3）造成的营养不良。</p>
+<h5 id="h02-h110">舌的表面变化</h5>
+<p>在<strong>地图舌</strong>
+中，舌的某些区域呈红色且光滑（像是溃疡），常被白色边缘包围。其他区域表现为白色或黄色且粗糙，可能类似银屑病或由银屑病引起。变色区域通常在几周或几年内四处移动。此疾病通常无疼痛感，不需要治疗。地图舌在女性中比男性中更常见，吸烟人群中该病的患病风险较低。</p>
+<p>如果患者出现症状，使用低剂量类固醇（有时也称为糖皮质激素或皮质类固醇）有时会有帮助。</p>
+<p>在<strong>沟纹舌</strong> 中，舌头表面出现深凹槽。病因不明，但沟纹舌可能会与地图舌和其他疾病同时出现。通常来说，没有症状，也不需要任何治疗。</p>
+<p>在<strong>“毛”舌</strong>
+中，角蛋白（一种存在于头发、皮肤和指甲中的正常的身体蛋白质）积聚在舌头上方的正常突起（舌乳头）上，使其具有毛发状外观。如果人们没有充分清洁口腔，食物残渣被卡在乳头中，可能会出现毛舌。发烧后、接受抗生素治疗后、或者过氧化物漱口液使用太频繁时，舌头也可呈现多毛外观。</p>
+<p>舌头顶部的“毛”不应与毛状白斑混淆。<strong>毛状白斑</strong> 是由 Epstein-Barr
+病毒引起的舌侧白色、毛状斑块。它通常发生在患有抑制免疫系统的疾病的人中，尤其是 HIV 感染。</p>
+<p>舌变色和表面变化</p>
+<p>草莓舌</p>
+<p>草莓舌指舌头发红并伴有小“种子”。舌上的微小丝状突起（乳突）脱落或掉落，蘑菇状突起仍然存在，从而形成“草莓的种子”。草莓舌也可能是猩红热的首发症状。</p>
+<p>草莓舌指舌头发红并伴有小“种子”。舌上的微小丝状突起（乳突）脱落或掉落，蘑菇状突起仍然存在，从而形成“草莓的种子”。草莓舌也可能是猩红热的首发症状。</p>
+<p>科学图片库</p>
+<p>地图舌</p>
+<p>舌头表面有较大的不规则斑块，看起来像地图上的国家。</p>
+<p>舌头表面有较大的不规则斑块，看起来像地图上的国家。</p>
+<p>照片由 Casey Campbell（牙科博士、理学硕士）提供。</p>
+<p>地图舌（伴裂纹舌）</p>
+<p>良性游走性舌炎（地图舌），其中舌头表面的正常突起（乳头）消失并被凸起的白黄色区域包围。舌头还表现出裂纹（舌头顶部和两侧的深沟），这往往与地图舌同时出现。</p>
+<p>© Springer Science+Business Media</p>
+<p>良性游走性舌炎（地图舌），其中舌头表面的正常突起（乳头）消失并被凸起的白黄色区域包围。舌头还表现出裂纹（舌头顶部和两侧的深沟），这往往与地图舌同时出现。</p>
+<p>© Springer Science+Business Media</p>
+<p>毛舌</p>
+<p>舌呈棕色，角蛋白积聚在舌头上方的正常突起（舌乳头）上，使其具有毛发状外观。</p>
+<p>舌呈棕色，角蛋白积聚在舌头上方的正常突起（舌乳头）上，使其具有毛发状外观。</p>
+<p>Craig Fowler, DDS 供图。</p>
+<p>鹅口疮（舌）</p>
+<p>如患口腔念珠菌病，舌上可能会形成引起疼痛的白色斑块。</p>
+<p>如患口腔念珠菌病，舌上可能会形成引起疼痛的白色斑块。</p>
+<p>© Springer Science+Business Media</p>
+<p>草莓舌</p>
+<p>草莓舌指舌头发红并伴有小“种子”。舌上的微小丝状突起（乳突）脱落或掉落，蘑菇状突起仍然存在，从而形成“草莓的种子”。草莓舌也可能是猩红热的首发症状。</p>
+<p>草莓舌指舌头发红并伴有小“种子”。舌上的微小丝状突起（乳突）脱落或掉落，蘑菇状突起仍然存在，从而形成“草莓的种子”。草莓舌也可能是猩红热的首发症状。</p>
+<p>科学图片库</p>
+<p>地图舌</p>
+<p>舌头表面有较大的不规则斑块，看起来像地图上的国家。</p>
+<p>舌头表面有较大的不规则斑块，看起来像地图上的国家。</p>
+<p>照片由 Casey Campbell（牙科博士、理学硕士）提供。</p>
+<p>地图舌（伴裂纹舌）</p>
+<p>良性游走性舌炎（地图舌），其中舌头表面的正常突起（乳头）消失并被凸起的白黄色区域包围。舌头还表现出裂纹（舌头顶部和两侧的深沟），这往往与地图舌同时出现。</p>
+<p>© Springer Science+Business Media</p>
+<p>良性游走性舌炎（地图舌），其中舌头表面的正常突起（乳头）消失并被凸起的白黄色区域包围。舌头还表现出裂纹（舌头顶部和两侧的深沟），这往往与地图舌同时出现。</p>
+<p>© Springer Science+Business Media</p>
+<p>毛舌</p>
+<p>舌呈棕色，角蛋白积聚在舌头上方的正常突起（舌乳头）上，使其具有毛发状外观。</p>
+<p>舌呈棕色，角蛋白积聚在舌头上方的正常突起（舌乳头）上，使其具有毛发状外观。</p>
+<p>Craig Fowler, DDS 供图。</p>
+<p>鹅口疮（舌）</p>
+<p>如患口腔念珠菌病，舌上可能会形成引起疼痛的白色斑块。</p>
+<p>如患口腔念珠菌病，舌上可能会形成引起疼痛的白色斑块。</p>
+<p>© Springer Science+Business Media</p>
+<p><strong>舌白斑</strong> 类似于有时在颊内侧出现的斑块，可能由以下情况导致</p>
+<ul>
+<li>
+<p>发热</p>
+</li>
+<li>
+<p>脱水</p>
+</li>
+<li>
+<p>二期梅毒</p>
+</li>
+<li>
+<p>鹅口疮（ <em>念珠菌</em> 感染）</p>
+</li>
+<li>
+<p>扁平苔藓（一种也可影响口腔的皮肤瘙痒疾病）</p>
+</li>
+<li>
+<p>黏膜白斑病（因长期刺激引起的平坦白色斑点）</p>
+</li>
+<li>
+<p>用嘴呼吸</p>
+</li>
+<li>
+<p>锋利的牙齿边缘或破裂的填充物摩擦</p>
+</li>
+</ul>
+<h4 id="h02-h111">舌部不适</h4>
+<p>舌部不适，包括疼痛和烧灼感，通常可由以下原因引起</p>
+<ul>
+<li>
+<p>某些食物，尤其是酸性食物（例如，菠萝）的刺激</p>
+</li>
+<li>
+<p>牙膏（例如，月桂基硫酸钠 [SLS]）、漱口水、糖果或口香糖中某些成分的刺激</p>
+</li>
+<li>
+<p>某些药物</p>
+</li>
+<li>
+<p>鹅口疮（念珠菌病）是造成舌部不适的常见感染性疾病，该病主要表现为覆盖整个舌体的白色薄膜样改变，这主要是由真菌在舌部的过度增殖所引起的</p>
+</li>
+<li>
+<p>舌损伤或舌溃疡</p>
+</li>
+<li>
+<p>乳糜泻</p>
+</li>
+</ul>
+<p>灼口综合征可能引起舌头或全口腔剧烈疼痛。</p>
+<p>一般说来，只需去除病因即可痊愈。通常，我们只有通过逐个排除的方法来确定引起舌不适的诱因。例如，患者可通过更换牙膏品牌（尤其是更换为不含 SLS
+成分的品牌）、停止食用刺激性/酸性/辛辣食物、或由牙医修复边缘锐利或开裂牙齿等方法来避免再次出现上述情况。用温盐水漱口也有助于减缓该症状。而对于鹅口疮的患者，我们则可以使用制霉菌素或氟康唑等抗真菌药来治疗。</p>
+<h4 id="h02-h112">舌部受伤</h4>
+<p>舌部受伤是舌部不适的最常见原因。舌部有着丰富的感觉神经末梢，比身体其他部位对疼痛和触觉更敏感。经常会不小心咬到舌头，但很快就会愈合。尖锐或破损的充填物或牙齿会对该脆弱组织造成严重损伤。穿透伤（如枪伤和刺伤）和钝性损伤会损伤面部和舌头（见面部损伤）。浅层伤口愈合得很快，而深层伤口通常不会持续超过
+3 周。</p>
+<p>在治疗舌头撕裂伤时，医生必须确定是否确实需要缝合，因为许多伤口无需修复即可迅速愈合，而且许多人在缝合过程中无法张开嘴巴和保持舌头静止，因此需要镇静或麻醉。</p>
+<h4 id="h02-h113">舌部溃疡和包块</h4>
+<p>舌头上的溃疡（水疱和溃疡）可能由以下原因引起：</p>
+<ul>
+<li>
+<p>某些食物或化学物质刺激</p>
+</li>
+<li>
+<p>口腔单纯疱疹病毒感染</p>
+</li>
+<li>
+<p>口疮（复发性阿弗他口炎）</p>
+</li>
+<li>
+<p>结核病</p>
+</li>
+<li>
+<p>细菌感染</p>
+</li>
+<li>
+<p>早期梅毒</p>
+</li>
+<li>
+<p>过敏或其他免疫系统紊乱</p>
+</li>
+<li>
+<p>口腔癌</p>
+</li>
+<li>
+<p>舌咬伤</p>
+</li>
+</ul>
+<p>舌头的一侧可能会稍微扩大到缺牙留下的空间。这通常是无害的。尽管舌头两侧的小肿块通常是无害的，但仅存在于单侧的肿块应进行检查，确认是否为癌性。</p>
+<p>红斑和鳞状细胞癌</p>
+<p>红斑是对口腔中形成的红色、扁平或磨损的天鹅绒状疮口的总称 在此图像中，鳞状细胞癌四周环绕的是红斑的边缘。</p>
+<p>图片由 Jonathan A. Ship 牙科医学博士提供。</p>
+<p>舌头上出现无法解释的红色或白色区域、溃疡或肿块（特别是坚硬肿块）——尤其是无痛的情况——可能是癌症的征象，应由医生或牙医进行检查。在大多数情况下，口腔癌多发生在舌侧缘或口底。除非是由梅毒引起的继发性癌症，一般极少见于舌背。</p>
+<h3 id="h02-h114">牙周疾病</h3>
+<h4 id="h02-h115">牙周炎</h4>
+<h5 id="h02-h116">（脓漏）</h5>
+<p>小知识</p>
+<p>牙周炎是一种严重的牙龈炎，其中牙龈的炎症蔓延到牙齿的支撑结构。</p>
+<ul>
+<li>
+<p>菌斑和牙垢在牙齿和牙龈之间积聚，随后扩展到牙齿下方的牙槽骨上。</p>
+</li>
+<li>
+<p>牙龈肿胀出血，呼吸带有臭味，牙齿逐渐松动。</p>
+</li>
+<li>
+<p>牙医进行 X 光检查并测量牙周袋的深度以确定牙周炎的严重程度。</p>
+</li>
+<li>
+<p>重复的专业清洗牙齿，有时牙科手术和抗生素也是需要的。</p>
+</li>
+</ul>
+<p>与单纯牙龈炎症（牙龈炎）相比，更重度牙周炎出现在易患更严重牙周组织（牙齿周围的组织）感染的人群中。多种疾病和功能紊乱都可造成患者对牙周炎的易感，如糖尿病（特别是
+1 型）、唐氏综合征、克罗恩病、白细胞减少症（白细胞计数降低）和 HIV 感染等。HIV/艾滋病患者的牙周炎进展迅速。吸烟、 维生素 C 缺乏
+（坏血病）和情绪困扰也是牙周炎的风险因素。</p>
+<p>牙周炎可影响任何年龄的人，包括幼儿。有些患者长年患有严重牙龈炎，但没有出现牙周炎。其他患者可能出现牙周炎，尤其是在较年轻时（20～30
+岁），而并未首先出现明显的牙龈炎。</p>
+<p>牙周炎是成人失牙的主要原因之一，是老年人牙齿缺失的主要原因。感染会破坏将牙齿固定在适当位置的骨骼。腐蚀会削弱连接，使牙齿松动。受影响的牙齿可能最终会脱落，或需要拔除。</p>
+<h5 id="h02-h117">牙周炎的病因</h5>
+<p>大多数牙周炎是牙菌斑（主要由细菌、唾液、食物残渣和死细胞组成的膜状物质，不断沉积在牙齿上）及牙垢（硬化的菌斑）长期沉积在牙齿和牙龈上引起的牙龈发炎（牙龈炎）。牙周袋在牙齿和牙龈之间形成，并在牙根和下层骨之间向下延伸。这些牙周袋可在缺氧环境下聚集菌斑，从而会在对牙周炎易感的人群中促进攻击性细菌的生长。牙斑和细菌引起慢性炎症，损坏支护牙齿的组织和骨。如果疾病继续存在，最终会导致大量骨质流失，牙齿可能会变得松动，并出现疼痛和牙龈退缩。牙齿脱落通常从
+40 多岁开始。</p>
+<p>您知道吗……</p>
+<ul>
+<li>牙周病是中老年人牙齿缺失的主要原因。</li>
+</ul>
+<p>牙周炎：从菌斑堆积到牙齿松动的过程</p>
+<p>健康的牙龈和牙槽骨将牙齿牢固地固定在牙槽窝内。|
+---|---
+菌斑堆积会刺激牙龈发炎（牙龈炎）。有时，牙龈与牙齿分离，形成牙周袋，其中将堆积更多菌斑。|
+随着牙周袋的加深，菌斑逐渐硬化形成牙垢，更多的菌斑堆积其上。更多菌斑堆积其上。|
+细菌感染会向下移动到牙齿的根部，并最终破坏支撑牙齿的骨骼。如果没有这种支撑，牙齿会松动和脱落，或因牙周脓肿需要拔除。|</p>
+<p>即使是有同样多牙垢的人，其牙周炎的发展速率也有很大的差异。之所以会出现这种差异，是由于每个人菌斑内的细菌种类和数量都不一样，而每个人独特免疫系统对这些细菌的反应也不尽相同。在一段时间的相对无症状期后，牙周炎会突然出现持续时间长达数月的破坏性活动期。</p>
+<h5 id="h02-h118">牙周炎的症状</h5>
+<p>牙周炎</p>
+<p>这张照片显示一个牙周炎患者的牙龈萎缩和牙周脓肿（箭头）。</p>
+<p>CNRI/SCIENCE PHOTO LIBRARY</p>
+<p>牙周炎的早期征象是肿胀、出血、牙龈发红和有口气（口臭）。随着牙槽骨的不断破坏，牙齿会变得越来越松，牙齿的位置也会发生变化，在前牙，牙齿往往会往外倾斜。前牙往往会往外倾斜。牙周炎通常不引起疼痛，除非感染导致牙周袋中积聚脓液（脓肿）、牙齿松动到足以在咀嚼时移动，或者患者感染了
+HIV。</p>
+<h5 id="h02-h119">牙周炎的诊断</h5>
+<ul>
+<li>
+<p>牙医的评估</p>
+</li>
+<li>
+<p>有时行 X 光检查</p>
+</li>
+</ul>
+<p>为了诊断牙周炎，牙医检查牙齿，并用很细的探针探查牙龈内牙周袋的深度。拍摄 X 光片，了解牙槽骨被破坏的程度。</p>
+<h5 id="h02-h120">牙周炎的治疗</h5>
+<ul>
+<li>
+<p>治疗风险因素</p>
+</li>
+<li>
+<p>专业清洁</p>
+</li>
+<li>
+<p>有时做手术和拔牙</p>
+</li>
+<li>
+<p>有时使用抗生素</p>
+</li>
+</ul>
+<p>改变风险因素，如口腔卫生状况差和吸烟，可改善预后。对于糖尿病患者来说，充分控制血糖水平很重要。</p>
+<p>牙龈炎通常伴随良好口腔卫生（日常刷牙及用牙线清洁牙齿）而消失，与此不同，牙周炎需要反复的专业护理。口腔清洁做得很好的人只能够清洁到牙龈线以下 2-3
+毫米（不到 1/8 英寸）的部位。但是，牙医可以使用洗牙和根面平整技术清洁深度达 6 至 7 毫米（¼
+英寸）的牙周袋，该技术可以彻底清除菌斑和牙垢以及患病的牙根表面。</p>
+<p>对于 5 毫米（约 3/16
+英寸）或更深的牙周袋，通常需要进行手术。牙医或牙周科医生可通过手术打开龈袋组织（牙周翻瓣手术），接触到牙龈缘以下的牙齿。通过牙周翻瓣手术，口腔医生和牙周科医生可以在直视下彻底的清洁牙面并纠正感染所造成的骨质破坏（有时进行植骨）。有时还可切除多余的感染牙龈，以便于剩余牙龈在牙面上重新附着和患者在家中做自我清洁。有时去掉牙齿（拔除）。如若患者在术后出现疼痛，则可暂时以每日
+2 次用氯己定含漱1分钟来代替刷牙和使用牙线。</p>
+<p>牙医可能开抗生素药（例如阿莫西林或甲硝唑），尤其是在脓液积聚（脓肿）形成后。牙医还可以将含有抗生素的材料（细丝或凝胶）插入牙龈牙周袋深处，以便高浓度的药物可以到达患病区域。牙周脓肿可导致短期内骨的大量吸收，但是只要及时使用抗生素及进行手术治疗，大部分吸收的骨质可以再生。</p>
+<h5 id="h02-h121">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>口腔健康：该资料提供有关口腔健康的信息，包括营养和选择美国牙科协会批准印章产品的指南。它还提供寻找牙医、如何以及何时去看牙医的建议。</p>
+</li>
+<li>
+<p>美国国立口腔与颅面研究所：该政府网站涵盖与口腔和牙齿健康相关的多种主题（英语和西班牙语），包括常见术语的定义以及与口腔和牙齿疾病相关的临床试验的最新信息。</p>
+</li>
+</ol>
+<h4 id="h02-h122">牙龈炎</h4>
+<p>小知识</p>
+<p>牙龈炎是一种轻度的牙周病形式，特征为牙龈炎症。</p>
+<ul>
+<li>
+<p>牙龈炎最常见的原因是刷牙不当和使用牙线不当，但也可能是由疾病或使用某些药物引起的。</p>
+</li>
+<li>
+<p>牙龈发红、肿胀，容易出血。</p>
+</li>
+<li>
+<p>该诊断通常基于牙医对牙龈的检查。</p>
+</li>
+<li>
+<p>良好的口腔卫生、经常的专业清洗、充分的营养供应以及用漱口液漱口，有助于牙龈炎的治疗。</p>
+</li>
+</ul>
+<p>牙龈炎是一种极为常见的疾病，其中牙龈变红、肿胀和容易流血。牙龈炎在其早期阶段几乎不会引起疼痛，因此可能不会引起注意。但是，未经治疗的牙龈炎可能会发展为牙周炎，这是一种更严重的牙龈疾病，可能导致牙齿脱落。</p>
+<p>牙龈炎</p>
+<p>牙龈炎引起牙龈发红和肿胀。</p>
+<p>图片由 Jonathan A. Ship 牙科医学博士提供。</p>
+<p>牙龈炎分为两个类别：</p>
+<ul>
+<li>
+<p>菌斑引起的牙龈炎</p>
+</li>
+<li>
+<p>非菌斑引起的牙龈炎</p>
+</li>
+</ul>
+<h5 id="h02-h123">菌斑引起的牙龈炎</h5>
+<p>几乎所有的牙龈炎都是由于牙菌斑引起的，菌斑是一种薄膜状物质，主要由细菌、唾液、食物残渣和死细胞组成，并不断沉积在牙齿上。到目前为止，最常见的原因是</p>
+<ul>
+<li>刷牙和使用牙线的不彻底</li>
+</ul>
+<p>刷牙不彻底的时候，菌斑会残留在牙龈线上，并在牙龈和牙齿之间积聚（在缺少牙齿的地方不会发生牙龈炎）。菌斑也会在不良充填物及与清洁较差的局部假牙、烤瓷桥和正畸矫治器相邻近的牙齿周围积聚。当牙菌斑在牙齿上停留超过
+72 小时时，它会硬化成牙垢（牙结石），无法通过刷牙和使用牙线将其完全清除。</p>
+<p>菌斑刺激牙龈并在牙齿与牙龈之间产生牙周袋。生活在这些牙周袋中的细菌可能会导致牙龈炎，以及牙根部的龋洞
+。牙龈发红、肿胀，变得可活动，而不是紧致并与牙齿紧贴。牙龈可能容易出血，尤其在刷牙和进食的时候。患者通常没有疼痛。</p>
+<p>菌斑引发的牙龈炎可以通过良好的口腔卫生——每日使用牙刷和牙线进行预防。有的漱口液也有助于控制菌斑。牙垢一旦形成，只能由口腔医生或牙科保健人员来将其去除。人们通常每
+6 到 12
+个月需要进行一次专业清洁（称为刮治和预防）。然而，口腔卫生状况差、存在可能导致牙龈炎的疾病及菌斑比平常更快形成的人群需要更为频繁的专业口腔清洁。只要继续认真地刷牙和使用牙线，一旦菌斑和牙垢被清除干净，丰富的血供可使牙龈迅速的恢复健康。</p>
+<p>除了口腔卫生不良之外，菌斑引起的牙龈炎也可能由以下原因发生或恶化</p>
+<ul>
+<li>
+<p>药物</p>
+</li>
+<li>
+<p>维生素缺乏</p>
+</li>
+<li>
+<p>激素变化</p>
+</li>
+<li>
+<p>白血病和白细胞减少症（白细胞计数低）</p>
+</li>
+<li>
+<p>糖尿病</p>
+</li>
+<li>
+<p>人类免疫缺陷病毒 (HIV) 感染</p>
+</li>
+</ul>
+<h6 id="h02-h124">药物引起的牙龈炎</h6>
+<p>有些药物会导致牙龈组织增生，因而去除菌斑变得更加困难，牙龈炎往往相伴发生。例如，用于治疗癫痫的苯妥英钠、器官移植病人服用的环孢霉素、用于高血压、心律失常病人的钙通道阻滞剂（如硝苯地平），都可造成牙龈的增生。此外，口服或注射式避孕药、化妆品中的铅和铋以及珠宝中的镍等重金属也会起到类似的作用。</p>
+<p>必须处理可能导致或加重牙龈炎的疾病。如果患者由于病情需要而不得不服用会造成牙龈过度增生的药物时，可以手术切除增生的牙龈。保持良好的口腔卫生和由牙医或洁牙师频繁的清洗可以减慢组织增生的速度并在最大限度上避免手术的必要性。</p>
+<h6 id="h02-h125">维生素缺乏引发的牙龈炎</h6>
+<p>在极少数情况下，缺乏维生素也可导致牙龈炎。维生素 C 缺乏症（坏血病）可引发牙龈发炎出血（参见牙周炎）。口腔内可能出现红色或紫色的小圆点和瘀伤。</p>
+<p>烟酸缺乏症（糙皮病）还会引起牙龈发炎、流血，并易患某些口腔感染，例如鹅口疮或舌头发炎（舌炎）。此外，唇部发红和开裂，舌头光滑鲜红，舌头和口腔内壁可能有溃疡。</p>
+<p>此类缺乏在美国非常罕见。</p>
+<p>维生素 C 和烟酸缺乏可通过补充维生素 C 和烟酸以及食用更多新鲜水果和蔬菜进行治疗。</p>
+<h6 id="h02-h126">激素变化引起的牙龈炎</h6>
+<p><strong>怀孕</strong>
+可以使轻度的牙龈炎恶化，这主要是由于激素的变化。有的妇女在早晨起床的时候感觉很恶心，因而往往会忽视了口腔卫生的保持，其牙龈的炎症就会恶化。另外在怀孕期间，轻微的刺激（通常是牙垢的堆积或边缘粗糙的修复的牙齿）可能会引起牙龈组织的柔软、微红、肿块状的过度生长，称为妊娠肿瘤（化脓性肉芽肿）。如果受伤，肿胀的组织容易出血，可能会妨碍进食。</p>
+<p>如果孕妇由于晨吐和/或疲劳而忽视了口腔卫生，牙医可以建议保持牙齿和牙龈清洁而不致恶心的方法。不用牙膏轻轻刷牙或者甚至在刷牙后用盐水冲洗，会有所帮助。较大的妊娠性牙龈瘤可以手术切除。但该病容易复发，甚至在妊娠结束后还可能重新出现。</p>
+<p><strong>更年期</strong>
+可引起剥脱性牙龈炎，这是一种知之甚少但痛苦的疾病，最常发生在绝经后妇女中。在这种情况下，牙龈的外层很容易流血并与下面的组织分开（剥脱），露出神经末梢。牙龈组织的外层可以用棉签擦掉，也可以用牙医的空气注射器吹掉。</p>
+<p>如果在更年期出现剥脱性牙龈炎，激素疗法可能有所帮助。否则，牙医可能会开皮质类固醇冲洗液或直接用于牙龈的皮质类固醇膏剂处方。</p>
+<h6 id="h02-h127">白血病引起的牙龈炎</h6>
+<p>白血病可引起牙龈炎。事实上，牙龈炎是约 25%
+白血病儿童患者的首发症状。白血病细胞浸润牙龈引起炎症，而抗感染能力的降低则会使病情更为严重。牙龈肿胀、疼痛、发红并容易流血。本病表现为牙龈发红并易于出血，有时出血可持续数分钟甚至更长的时间，这是由于白血病患者的凝血功能不及正常人。较少见情况下，癌症可以在牙龈组织中形成。</p>
+<p>患牙龈炎的白血病患者可用纱托或海绵代替刷牙和牙线来止血。另外，牙医可以使用氯己定漱口液来控制菌斑和预防口腔感染。当白血病进人消退期后（癌症的征象消失后），良好的口腔卫生可使牙龈恢复正常。</p>
+<h5 id="h02-h128">非菌斑引起的牙龈炎</h5>
+<p>一小部分人的牙龈炎不是由菌斑引起的。原因包括感染、过敏、其他疾病和损伤。</p>
+<h6 id="h02-h129">感染引发的牙龈炎</h6>
+<p><strong>病毒感染</strong>
+可引发牙龈炎。急性疱疹性牙龈炎是由疱疹病毒引起的牙龈和口腔其他部位的病毒性感染。发病时，牙龈颜色变为鲜红色，口腔内出现大量白色或黄色的小溃疡。</p>
+<p>急性单纯性疱疹性口炎，一般无需治疗即可在2周内自行缓解。过度的口腔清洁对本病并没有什么帮助，因此，患病时并不需要过分用力的刷牙。牙医还可使用含麻醉药的漱口液来帮助缓解饮食时的疼痛不适。</p>
+<p><strong>真菌感染</strong>
+也可导致牙龈炎。在通常情况下，真菌在口腔中的数量极少。在使用抗生素或全身健康状况发生很大的改变时，口腔内的真菌就会增加。鹅口疮（念珠菌病）是一种真菌感染，其中真菌（尤其是
+<em>白色念珠菌</em> ）的过度生长形成刺激牙龈的白色或红色斑块。斑块还会覆盖舌头和嘴角，如果被擦掉，会留下流血的表面。</p>
+<p>鹅口疮可用抗真菌药（如制霉菌素）来进行治疗，用药方式有漱口液或在口中缓慢释放药物的锭剂。还应在夜间用制霉菌素溶液浸泡假牙。使用牙刷牙线来保持良好的口腔卫生以及处理不良修复体等潜在的口腔疾患对病情也有帮助。</p>
+<h6 id="h02-h130">阻生牙引起的牙龈炎（冠周炎）</h6>
+<p>在阻生牙附近的牙龈也可发生炎症，我们称之为冠周炎，也就是在未完全萌出的牙齿之上的牙龈发生的炎症。这种疾病称为冠周炎，未完全萌出的牙齿之上的牙龈发生肿胀。部分萌出的牙齿上方的龈袋可套住液体、少量食物和细菌。</p>
+<p>冠周炎最常见于智齿（第三磨牙），尤其是下颌的智齿。如果上颌的智齿比下颌的先萌出，则其可咬在该龈袋之上，从而加重刺激。此外，感染还可向脸部和喉部扩散。一旦牙齿完全显现，皮瓣就会消失。</p>
+<p>对冠周炎患者，牙医可用盐水进行龈袋冲洗，将食物残渣和细菌冲洗干净。有时，人们需要在家里用盐水、过氧化氢或杀菌剂氯己定进行冲洗。如果 X
+光检查显示下颌智齿不能萌出，则可将上颌智齿拔除，使用抗生素几天后再拔除下颌智齿。有时牙医也可直接拔除下颌智齿。</p>
+<h5 id="h02-h131">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>口腔健康：该资料提供有关口腔健康的信息，包括营养和选择美国牙科协会批准印章产品的指南。它还提供寻找牙医、如何以及何时去看牙医的建议。</p>
+</li>
+<li>
+<p>美国国立口腔与颅面研究所：该政府网站涵盖与口腔和牙齿健康相关的多种主题（英语和西班牙语），包括常见术语的定义以及与口腔和牙齿疾病相关的临床试验的最新信息。</p>
+</li>
+</ol>
+<h4 id="h02-h132">急性坏死性溃疡性牙龈炎 (ANUG)</h4>
+<h5 id="h02-h133">（战壕口炎；奋森咽峡炎）</h5>
+<p>急性坏死性溃疡性牙龈炎 (ANUG) 是牙龈出现的一种疼痛性感染，可引起发热，有时口气恶臭、感觉不适。</p>
+<ul>
+<li>
+<p>如果口腔中的正常细菌过度生长，牙龈会感染。</p>
+</li>
+<li>
+<p>牙龈疼痛，患者有特别糟糕的口臭。</p>
+</li>
+<li>
+<p>保持良好的口腔卫生、过氧化氢溶液冲洗、使用抗生素、专业的清洗都是有效的治疗方法。</p>
+</li>
+</ul>
+<p>急性坏死性溃疡性牙龈炎现在罕见，但仅涉及少数牙齿的轻微牙龈感染可能相对较常见。重度牙龈炎通常只影响免疫系统受损的患者（例如，由于
+HIV/艾滋病或免疫抑制药物）。急性坏死性溃疡性牙龈炎不传染。</p>
+<p>您知道吗……</p>
+<ul>
+<li>急性坏死性溃疡性牙龈炎 (ANUG) 曾被称为战壕口，这个术语来自第一次世界大战，当时战壕中的许多士兵发生了这种感染。</li>
+</ul>
+<p>感染是由口腔中正常细菌的异常过度生长所引起的，口腔卫生状况差、身体劳累、精神压力、饮食差和睡眠缺乏等都可加重本病的病情。不良的口腔卫生通常会导致 ANUG
+的发生，而身体或情绪上的压力、不良的饮食和缺乏睡眠也会导致这种情况。感染通常最常发生在患有牙龈炎、然后经历应激事件（如期末考试或军事基础训练）的人群中。相比不吸烟者，急性坏死性溃疡性牙龈炎在吸烟者中更为常见。</p>
+<h5 id="h02-h134">ANUG 的症状</h5>
+<p>急性坏死性溃疡性牙龈炎</p>
+<p>急性坏死性溃疡性龈炎（ANUG）的特征是牙龈疼痛，容易出血，牙齿之间的牙龈组织糜烂和死亡以及口臭。在这张照片中，牙龈组织呈热焰红色。前下方的龈线最为明显，还有一条灰色死亡组织形成的细线（伪膜），容易出血。</p>
+<p>Craig Fowler, DDS供图。</p>
+<p>通常，ANUG突然发病，伴有牙龈疼痛和出血、唾液分泌过多，有时还有恶臭的口气。患者也可能出现发烧和感觉不适。牙齿之间的牙龈尖端出现穿孔，并形成覆盖有灰色死亡组织的疮（溃疡）。牙龈容易出血，讲话、进食及吞咽都可引起疼痛。下颌下淋巴结常常肿大，患者可有轻度的发烧。</p>
+<h5 id="h02-h135">ANUG 的诊断</h5>
+<ul>
+<li>牙医的评估</li>
+</ul>
+<p>当口气中有恶臭气味时，牙医有时会在与患者接触后立即疑诊为急性坏死性溃疡性牙龈炎 (ANUG)。其他情况下，从口腔和牙龈的外观可以明确诊断。</p>
+<p>如果牙龈对治疗的反应不迅速，牙医可能会做其他检查以排除其他原因。</p>
+<h5 id="h02-h136">ANUG 的治疗</h5>
+<ul>
+<li>
+<p>专业清洁</p>
+</li>
+<li>
+<p>漱口液</p>
+</li>
+<li>
+<p>有时使用抗生素</p>
+</li>
+<li>
+<p>良好的口腔卫生状况</p>
+</li>
+</ul>
+<p>急性坏死性溃疡性牙龈炎 (ANUG) 的治疗首先是数天的轻柔、彻底、专业的清洁。</p>
+<p>在家里，指示患者用盐水、过氧化氢溶液（普通的药店过氧化氢与水等比例混合）或氯己定（一种消毒剂）冲洗。由于牙龈敏感，建议在头几天冲洗而不是刷牙。人们可使用软牙刷或毛巾擦拭牙齿。</p>
+<p>如果必须延迟清洁（例如，如果没有牙医或适当的工具），则医生应给予口服抗生素（例如甲硝唑、阿莫西林、克林霉素、红霉素或四环素）。</p>
+<p>良好口腔卫生（日常刷牙及用牙线清洁牙齿）可使感染快速消失。牙医还建议人们休息、多喝水、多吃营养丰富的食物和服用止痛药。牙医还建议人们避免吸烟或吃热或辛辣食物。</p>
+<h5 id="h02-h137">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>口腔健康：该资料提供有关口腔健康的信息，包括营养和选择美国牙科协会批准印章产品的指南。它还提供寻找牙医、如何以及何时去看牙医的建议。</p>
+</li>
+<li>
+<p>美国国立口腔与颅面研究所：该政府网站涵盖与口腔和牙齿健康相关的多种主题（英语和西班牙语），包括常见术语的定义以及与口腔和牙齿疾病相关的临床试验的最新信息。</p>
+</li>
+</ol>
+<h4 id="h02-h138">牙龈退缩</h4>
+<p>牙龈退缩是牙龈线组织的丧失，伴随牙根暴露。</p>
+<p>退缩通常发生在薄而脆弱的牙龈组织或对过度刷牙或刺激性牙膏（如美白和控制牙垢的牙膏）的反应。它也可能是由于受伤或自然老化过程造成的，后者更为常见。绝大多数人都或多或少的有点牙龈退缩。</p>
+<p>牙龈退缩</p>
+<p>在这张照片中，牙根显露是因为牙龈组织丢失。</p>
+<p>照片由 Jonathan A. Ship 牙科医学博士提供。</p>
+<p>退缩也可使牙齿对冷、甜、或触碰非常敏感。该病有时还伴有骨质的丢失，并可能使牙齿更容易出现牙根龋洞。</p>
+<h5 id="h02-h139">牙龈退缩的治疗</h5>
+<ul>
+<li>
+<p>Desensitizing 用于敏感性牙齿的牙膏</p>
+</li>
+<li>
+<p>特殊的刷牙技巧</p>
+</li>
+<li>
+<p>有时进行移植</p>
+</li>
+</ul>
+<p>当牙龈或牙齿失去帮助保护下方骨骼的厚组织带时，就需要治疗牙龈退缩。当菌斑（主要由细菌构成的薄膜状物质）积聚，导致牙龈出血肿胀，难以清除时，也需要进行治疗。</p>
+<p>对于有<strong>轻度退缩或敏感性</strong>
+的人，牙医可使用一种物质使牙齿降低敏感性。他们建议人们使用脱敏牙膏或不含常见用于控制牙垢或美白牙齿的研磨剂的温和牙膏。还可指导人们使用软毛牙刷和一种特殊的刷牙技巧，帮助在牙龈线清洁牙齿。该技巧包括与牙齿呈
+45 度角，轻轻来回移动刷毛。这些措施可防止退缩恶化，但不能治愈。</p>
+<p>对于牙龈更<strong>严重退缩</strong> 的患者，治疗包括移植操作，将来自口腔顶部的软组织或经商业加工的供体皮肤组织缝合到问题部位。</p>
+<h5 id="h02-h140">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>
+<p>口腔健康：该资料提供有关口腔健康的信息，包括营养和选择美国牙科协会批准印章产品的指南。它还提供寻找牙医、如何以及何时去看牙医的建议。</p>
+</li>
+<li>
+<p>美国国立口腔与颅面研究所：该政府网站涵盖与口腔和牙齿健康相关的多种主题（英语和西班牙语），包括常见术语的定义以及与口腔和牙齿疾病相关的临床试验的最新信息。</p>
+</li>
+</ol>
+<h4 id="h02-h141">牙科植入物相关的疾病</h4>
+<p>带有牙科植入物的人可能会由于细菌在植入物底部积聚而在植入物锚固的软组织和硬组织中形成病症。轻度表现为牙龈发红、肿胀和压痛、探查时有时会流血，和/或脓液积聚。更晚期的疾病会导致支撑性骨骼丧失。</p>
+<p>植入物相关的疾病有 3 种类型：</p>
+<ul>
+<li>
+<p>植入物相关的粘膜炎</p>
+</li>
+<li>
+<p>植入物周围炎</p>
+</li>
+<li>
+<p>植入物周围的牙龈组织和/或颌骨缺陷</p>
+</li>
+</ul>
+<h5 id="h02-h142">植入物相关的粘膜炎</h5>
+<p>植入物相关的粘膜炎会影响到植入物周围的软牙龈组织。这种炎症是由菌斑引起的，其特征是牙龈肿胀，探查时会流血。牙医治疗这种疾病的方式与治疗菌斑相同。</p>
+<h5 id="h02-h143">植入物周围炎</h5>
+<p>在植入物周围炎中，植入物周围软组织炎症伴随支撑骨的进行性丧失。植入物周围炎与菌斑控制不佳相关，发生于有严重牙周炎病史的患者。牙医治疗方法与治疗牙周炎相同。</p>
+<h5 id="h02-h144">植入物周围软组织和/或硬组织缺陷</h5>
+<p>失去牙齿后的正常愈合可能导致颌骨缺陷，或缺少足以支撑植入物的足够健康厚实的牙龈组织。牙医通过移植硬组织或软组织来纠正这些异常。</p>
+<h3 id="h02-h145">颞下颌关节疾病</h3>
+<h4 id="h02-h146">颞下颌关节疾病 (TMD)</h4>
+<p>小知识</p>
+<p>在面部双侧耳前各有一关节，称为颞下颌关节。颞下颌关节将颅骨两侧的颞骨与下颌骨相连。韧带、肌腱和肌肉将此关节固定住并决定下颌的运动。</p>
+<ul>
+<li>
+<p>颞下颌关节疾病 (TMD) 是由于颌骨肌肉或者关节或者连接它们的纤维结缔组织存在问题所致。</p>
+</li>
+<li>
+<p>患者可出现头痛、咀嚼肌触痛或者可听到颌骨关节的咔嗒响。</p>
+</li>
+<li>
+<p>医生或牙医通常可通过询问病史和体格检查来诊断这些疾病，但有时需要进行影像学检查。</p>
+</li>
+<li>
+<p>治疗通常包括自助和医生指导的措施、口腔矫治器（咬合垫）疗法和疼痛缓解。</p>
+</li>
+</ul>
+<p>颞下颌关节 (TMJ)
+是人体内最复杂的关节之一：它像铰链一样打开和关闭，并向前，向下，向后以及侧方滑动。在咀嚼时，关节承受着巨大的咀嚼压力，压力的大小取决于上下牙齿的位置和健康状况，关节闭合时，牙齿所起的作用很像制门器。TMJ
+内含有一块致密的纤维组织，称为关节盘。关节盘在颅骨与下颌骨之间起到缓冲或减震的作用，防止它们过度摩擦。</p>
+<p>TMD 之前称为 TMJ 紊乱症，最常见于 20 岁出头和 40～50 岁女性。在极其罕见的情况下，婴儿一出生便有 TMJ 异常。TMD
+包括骨骼、关节、肌肉以及连接二者的纤维组织束带（筋膜）的问题。</p>
+<p>颌骨脱位是一种口腔急症，其特征是嘴巴大张和疼痛，使患者难以恢复闭口位置（牙齿合在一起）。</p>
+<h5 id="h02-h147">颞下颌关节疾病的病因</h5>
+<p>在大多数情况下，颞下颌关节疾病 (TMD)
+是肌肉张力和关节解剖结构异常共同作用的结果。有时存在心理因素以及其他因素。紧咬牙和磨牙（磨牙症）或反复紧咬牙关、将下颌推至异常位置的行为、全身性疾病（如骨质减少、自身免疫性疾病、系统性风湿病或遗传性骨病）、感染、外伤、牙齿错位，甚至持续咀嚼口香糖都可能引发相关症状。具体原因包括：</p>
+<ul>
+<li>
+<p>肌肉疲劳和过度使用，引起颞下颌肌筋膜疼痛综合征</p>
+</li>
+<li>
+<p>颞下颌关节 (TMJ) 内紊乱</p>
+</li>
+<li>
+<p>关节炎</p>
+</li>
+<li>
+<p>关节强直</p>
+</li>
+<li>
+<p>动度过大</p>
+</li>
+<li>
+<p>颌骨发育异常</p>
+</li>
+</ul>
+<h6 id="h02-h148">颞下颌肌筋膜疼痛综合征</h6>
+<p>颞下颌肌筋膜疼痛综合征是累及颞下颌区的最常见疾病。患者会出现下颌周围肌肉疼痛、紧绷、张口受限、头痛以及头颈部其他部位疼痛。疼痛主要由肌肉疲劳或使用过度引起，有时也归因于心理因素或睡眠相关紧张导致的清醒或睡着时紧咬牙或磨牙。睡觉时紧咬牙和磨牙所施加的力量远远超过清醒时紧咬牙和磨牙。疼痛也可由头部或颈部受伤、睡眠障碍、上下牙齿错位问题，甚至牙痛引起。TMJ
+可能正常。颞下颌关节肌筋膜疼痛综合征在女性中的发病率高于男性，且多见于年轻人群。</p>
+<p>颞下颌关节</p>
+<h6 id="h02-h149">颞下颌关节内紊乱</h6>
+<p>在最常见的 TMJ 内紊乱中，关节内的关节盘位于其正常位置前方（前位）。当固定关节盘的韧带因关节损伤（韧带扭伤）而延长或拉伸时，关节盘可能会移位。</p>
+<p>会出现可复位性或不可复位性 TMJ
+内紊乱。可复位性是指，关节部位能够回到正常位置。可复位性关节盘移位比不可复位性关节盘移位更加常见，大约三分之一的成人都会出现此情况。在可复位性移位中，仅当嘴巴闭合时，关节盘的位置比正常时往前移。当嘴巴张开且下颌向前移动时，关节盘回到正常位置，通常会发出弹响或咔哒声。当嘴巴闭合时，关节盘再次向前移。在不可复位性
+TMJ 内紊乱中，关节盘始终不会回到正常位置，同时还有不同程度的开口受限。颞下颌关节紊乱可导致关节周围发生炎症（囊炎）。关节内紊乱可能会或可能不会引起疼痛。</p>
+<h6 id="h02-h150">关节炎</h6>
+<p>骨关节炎、风湿性关节炎、感染性关节炎和创伤（尤其在创伤造成关节内出血时）都可导致颞下颌关节的炎症。这种损伤在下巴或下巴侧方受到直接撞击的儿童中相当普遍。</p>
+<p><strong>骨关节炎</strong> 是一种关节炎，可使人体关节软骨发生退行性变，在 50
+岁以上人群中最常见。当关节内的纤维软骨盘移位或形成孔洞、导致关节骨发生退行性变而改变形状时，可能会发生 TMJ 骨关节炎。</p>
+<p><strong>风湿性关节炎</strong>
+是身体出现对自身细胞的攻击（自体免疫反应）而引发炎症的疾病，这种疾病常影响颞下颌关节。颞下颌关节通常是受类风湿关节炎影响的最后关节之一。</p>
+<p><strong>感染性关节炎</strong> 的感染源可由头颈部邻近部位的感染扩散而来，或者是经血流从身体的另一部分传播到关节的。</p>
+<p><strong>创伤性关节炎</strong> 是指因损伤（如，在艰难的拔牙过程中，当下颌过度拉伸时）引起的关节炎。创伤性关节炎很少见。</p>
+<p>继发性退行性关节炎与创伤性关节炎相似，但发生于颌骨旧伤或因系统性风湿性疾病（如类风湿性关节炎、幼年特发性关节炎）导致关节损伤的患者。</p>
+<h6 id="h02-h151">关节强直</h6>
+<p>关节强直是由于关节内纤维化（瘢痕化）或骨融合或周围韧带的钙化（钙沉积到人体组织中）而引起的关节活动度丧失。关节强直通常是由于损伤或感染所致，但也可能为先天性，或是类风湿性关节炎的并发症。</p>
+<h6 id="h02-h152">动度过大</h6>
+<p>动度过大是指连接关节的韧带过度伸长导致的颌骨松动现象。关节动度过大时，关节形态、韧带的松动度和肌张力共同决定了发生关节脱位的可能性。此外，张口过大或者颌骨受到打击也可能导致关节动度过大。</p>
+<h5 id="h02-h153">颞下颌关节疾病的症状</h5>
+<p>颞下颌关节疾病 (TMD)
+的症状有头痛、咀嚼肌压痛、关节发出弹响或爆破音和关节绞锁。有时疼痛不一定出现在关节内而是出现在关节的周围。颞下颌关节紊乱症有可能是常规治疗无效的反复头痛的病因所在。其他症状包括颈部和肩部疼痛并僵硬、眩晕、耳痛或耳闷，以及睡眠中断。</p>
+<p>颞下颌关节紊乱症患者常有张口困难。例如，大多数没有颞下颌关节疾病的人，可以将食指、中指和无名指的指尖并拢，垂直置于上下门牙之间的空隙处，而无需强行张开下颌。对于颞下颌关节紊乱症患者（关节动度过大患者除外），此空间通常明显减小。</p>
+<h6 id="h02-h154">颞下颌肌筋膜疼痛综合征</h6>
+<p>颞下颌肌筋膜疼痛综合征（以前称为颞下颌关节 [TMJ] 综合征或 TMJ
+功能障碍）患者在醒来时或白天紧张时期后可能会感到面部两侧疼痛、疲劳和紧绷。睡眠时紧咬牙和磨牙以及睡眠呼吸障碍，如阻塞性睡眠呼吸暂停，可导致患者因头痛醒来，症状在白天慢慢消失。但是，如果在清醒时持续紧咬牙和磨牙，则某些人会出现清醒时头痛等症状。开口时下颌可关向一侧稍微偏斜。本病的典型表现为咀嚼肌的触痛明显。肌肉中的小点或结（称为触发点）有触痛，按压时可引起头颈部其他部位出现牵涉痛。</p>
+<h6 id="h02-h155">颞下颌关节内紊乱</h6>
+<p>与 <em>可</em>
+复位性关节盘移位相关的关节内紊乱患者在大张口时或下颌向一侧偏斜运动时，关节内会发出弹响或爆裂声。当患者张口或咀嚼时，其下颌可能向患侧方向移动。有时，其他患者能够听到这些声音。对于许多患者而言，这些关节杂音是唯一出现的症状。但是，有些人也会感到疼痛，尤其是当咀嚼硬质的食物时。在少数人中，这些声音进展为关节绞锁。</p>
+<p>与 <em>不可</em>
+复位性关节盘移位相关的关节内紊乱不会发生声音，但会导致张口困难。往往会引起疼痛，并感觉关节移位。通常，这类关节紊乱会突然出现在关节以前始终发出咔哒声的患者中（可复位性关节盘移位）。有时，患者在起床时发现他们无法完全张口。6～12
+个月后，疼痛可减轻，张口受限缓解。</p>
+<h6 id="h02-h156">关节炎</h6>
+<p>对于<strong>骨关节炎</strong>
+，因为它主要发生在关节盘移位或形成孔的情况下，因此在张开或合拢口腔时，患者会感觉到或经常听到颞下颌关节内有摩擦。可出现僵硬、轻度疼痛，或两者兼而有之。在严重的骨关节炎患者，颌骨的顶部形状扁平以至于患者无法大张口。下颌还可能出现向患侧的偏斜且难以纠正。患者可能会注意到在未受影响的一侧上下牙齿的咬合方式发生变化。</p>
+<p><strong>类风湿关节炎</strong> 有时可引起疼痛、颞下颌关节肿胀和下颌活动受限。类风湿关节炎对双侧颞下颌关节的影响大致相同，而这在其他类型的 TMD
+中较为罕见。如果类风湿关节炎严重、尤其是患者为儿童时，下颌骨的顶端可能退化变短，导致面部畸形。这种损伤会很快造成许多或全部上下颌牙齿咬合错位。尽管很少见，但如果受伤严重，该关节的几块骨头可能最终会融合一起（关节强直）。</p>
+<p>在<strong>感染性关节炎</strong> 中，颞下颌关节上方或周围有炎症、下颌活动受限且疼痛。</p>
+<p><strong>创伤性关节炎</strong> 会引起颞下颌关节疼痛和触痛以及下颌活动受限。</p>
+<h6 id="h02-h157">关节强直</h6>
+<p>通常，韧带和骨骼在关节周围融合（关节外关节强直）不会造成疼痛，但是患者的开口距离大约只有 1 英寸（约 2.5
+厘米）或更小。关节内骨融合（关节内关节强直）可引起疼痛，更严重的会限制下颌运动。</p>
+<h6 id="h02-h158">动度过大</h6>
+<p>关节动度过大的患者，其下颌前伸时可完全脱离出关节囊之外（下颌脱位），引发疼痛，患者不能闭口。脱位可反复突然发生。</p>
+<h6 id="h02-h159">颌骨发育异常</h6>
+<p>有时，下颌骨中称为下颌髁突的部分可能出现过度生长（增生）或发育不足（发育不全），且这种情况在一侧比另一侧更为明显。这会导致下颌骨生长不均，进而造成咬合错位。</p>
+<h5 id="h02-h160">颞下颌关节疾病的诊断</h5>
+<ul>
+<li>
+<p>牙医或医生的评估</p>
+</li>
+<li>
+<p>有时需要影像学检查</p>
+</li>
+<li>
+<p>对于感染性关节炎，抽吸积液</p>
+</li>
+<li>
+<p>有时进行多导睡眠图（睡眠研究）</p>
+</li>
+</ul>
+<p>牙医或医生几乎总是仅根据患者的医疗和牙科史和查体来诊断颞下颌关节紊乱症。检查过程中，医生会轻压面部侧面，或将小指放入受检者耳中，在对方张闭下颌时轻柔向前按压，同时用听诊器聆听并感知是否有卡顿、咔嗒或爆裂声。此外，医生会轻轻按压咀嚼肌以检测是否有疼痛或压痛，并观察咬合时下颌是否滑动。患者被要求在舒适程度内尽可能张大嘴巴。中等体型的人的嘴巴至少能张开大约
+1.5 英寸（4 厘米）。</p>
+<p>如果医生怀疑关节内紊乱，则会做进一步检查。磁共振成像 (MRI) 这一检查可帮助医生评估患者是否有关节内紊乱以及患者为什么会对治疗没有反应。</p>
+<p>如果在患者张开嘴巴时听到咯吱咯吱的声音/磨擦音（捻发音），医生会怀疑是骨关节炎。X 光检查和/或计算机断层扫描（CT）可以确诊。</p>
+<p>当患者出现关节上方或周围有炎症、运动时关节疼痛和关节活动受限时，可怀疑感染性关节炎的存在。身体其他部位的感染也是一个线索。为确诊该病，可将一针头刺入关节内抽吸关节内液并做细菌性检查。</p>
+<p>如果关节过度活动是病因，患者的嘴巴可以张得比 3 根手指的宽度更宽。下颌可能长期移位。如果关节强直是病因，下颌的活动范围往往明显减小。</p>
+<p>如果肌肉疼痛和紧张的症状持续存在，医生可安排睡眠障碍测试。该测试称为多导睡眠图。</p>
+<h5 id="h02-h161">颞下颌关节疾病的治疗</h5>
+<ul>
+<li>
+<p>口腔矫治器（护齿套）疗法与止痛药</p>
+</li>
+<li>
+<p>自助措施</p>
+</li>
+<li>
+<p>有时物理疗法</p>
+</li>
+<li>
+<p>有时需要进行手术</p>
+</li>
+<li>
+<p>有时需要其他药物（如肌松剂、安眠药或肉毒杆菌毒素）</p>
+</li>
+</ul>
+<p>治疗措施根据病因不同而变化。两种常见治疗措施是口腔矫治器疗法（也称为咬合垫或护牙套）和镇痛药，如非甾体类抗炎药 (NSAID) 以缓解疼痛。</p>
+<h6 id="h02-h162">颞下颌肌筋膜疼痛综合征</h6>
+<p><strong>口腔矫治器</strong></p>
+<p>口腔矫治器通常是下颌肌肉疼痛和紧绷的主要治疗方法。对于意识到自身患有紧咬牙和磨牙症的患者，口腔矫治器疗法可以帮助其纠正该习惯。牙医用塑料制作薄薄的口腔矫治器，使之适应上或下牙列并安装在上面，并经调整以使患者均匀咬合。口腔矫治器通常在睡眠时佩戴（护齿套），能有效减轻磨牙和咬牙现象，使颌部肌肉得以放松和恢复。对于清醒时的疼痛，口腔矫治器可使下颌肌肉保持放松状态，使咬合稳定，从而减少不适感。口腔矫治器还可以预防牙齿因磨牙和紧咬牙而承受巨大压力所导致的损害。口腔矫治器仅在清醒时使用，直到症状消退，通常少于
+8 周。根据病情需要，可以适当延长使用时间。</p>
+<p><strong>自助措施</strong></p>
+<p>患者应该采取自助措施来缓解疼痛和恢复正常功能。</p>
+<ul>
+<li>
+<p>改为较软食物的饮食、将食物切成小块、慢慢咀嚼、不要张大嘴巴，这些措施可以减轻肌肉紧张和颞下颌关节的压力。</p>
+</li>
+<li>
+<p>在清醒时保持上下牙分离有助于打破咬紧或磨牙的习惯，同时减轻肌肉紧张和对颞下颌关节的压力。</p>
+</li>
+<li>
+<p>开发一些体系以帮助记住纠正不良姿势，将有助于下颌和颈部/肩部肌肉恢复。</p>
+</li>
+<li>
+<p>遵循适当的睡眠行为，包括在安静舒适的环境中每天同一时间入睡，将减轻疼痛并使身体恢复。</p>
+</li>
+<li>
+<p>对疲劳的肌肉进行加湿加热疗法也会有所帮助。</p>
+</li>
+</ul>
+<p><strong>物理疗法</strong></p>
+<p>也可采用物理治疗。物理治疗可能包括超声波治疗（利用声波提供热量和组织刺激以促进愈合）、生物反馈肌电治疗（患者通过学习来放松肌肉）、喷雾和肌伸张训练（使用皮肤制冷剂对疼痛区的皮肤进行喷雾或用冰块使该区的皮肤麻木后，将下颌拉伸张开）。经皮神经电刺激（TENS——请参见侧栏下颌肌肉物理疗法）也可能有帮助。压力管理，有时结合肌电图生物反馈，以及心理咨询，可帮助部分患者。</p>
+<p><strong>药物</strong></p>
+<p>药物也可能有帮助。例如，可以使用放松肌肉的处方药，例如环苯扎林，以缓解紧张和疼痛。有时可在睡前暂时服用苯二氮卓类药物（抗焦虑药物，也可松弛肌肉）以帮助缓解症状。但是，这些药物并不能治愈疾病，并且只能短期使用，如果要使用，也最好不要超过
+1 个月，另外，我们也不推荐老年人使用这些药物。</p>
+<p>对乙酰氨基酚或其他 NSAID
+镇痛药也可能有助于缓解疼痛。因为阿片类镇痛药有成瘾性而治疗又需要一定的时间，一般医生不考虑使用这些药物。对那些因疼痛而无法入睡的患者可偶尔短期用些安眠药（镇静剂）。睡眠障碍（如阻塞性睡眠呼吸暂停）患者在使用任何苯二氮卓类药物或镇静剂（包括非处方安眠药）或肌肉松弛剂之前，应咨询医生，因为此类药物可加重睡眠障碍。</p>
+<p>注射到肌肉中的肉毒杆菌毒素或注射到肌肉触发点的麻醉剂已被用来缓解肌肉痉挛和疼痛。</p>
+<p>对于某些慢性疼痛病例，抗抑郁药可能会有用。</p>
+<p>不管使用的是哪种治疗方法，绝大多数患者的病情在 3 个月内一般都会有很大的改善。如果症状不严重，许多人无需治疗即可康复。</p>
+<p>下颌肌肉的物理治疗</p>
+<ul>
+<li>超声波治疗是一种将热量从深部导入疼痛部位的治疗方法。在超声波的作用下，血管受热舒张，血液会更快地带走可引起疼痛的积聚的肌肉代谢废物。</li>
+<li>肌电图生物反馈可通过量规监测肌肉的活动。患者在观看量规的同时，尝试全身放松或放松特定肌肉。这样一来，患者可以学会控制或放松特定肌肉。</li>
+<li>喷雾和肌伸张训练主要是在疼痛区域喷一些皮肤制冷剂或冰敷，从而使咀嚼肌能够伸展。</li>
+<li>经皮神经电刺激 (TENS) 是用一种设备来刺激神经纤维使之不能传导疼痛。产生的电脉冲可以完全阻断病人感到疼痛的神经冲动。</li>
+</ul>
+<h6 id="h02-h163">颞下颌关节内紊乱</h6>
+<p>可复位性及不可复位性关节内紊乱患者只在有下颌疼痛或下颌运动困难时才需要接受治疗。通常服用 NSAID
+止痛。如果患者在症状出现后立即寻求治疗，牙医或医生或许能够手动将关节盘移回正常位置。</p>
+<p>如果患者患有该疾病不到 3 至 6 个月，可以使用口腔前部复位矫正器。矫正器将下颌保持在前方，将关节盘保持在适当位置，并允许支撑韧带收紧和消除疼痛。在 2
+到 4 个月的时间内，对口腔矫正器进行调整，以使下颌骨回到其正常位置，并期望关节盘能够保持在原位。但是，关节盘错位的时间越长，复位成功的可能性就越小。</p>
+<p>可复位性或不可复位关节内紊乱患者应尽量避免做大张口运动——例如打呵欠和咬又厚又硬的三明治——因为受伤的关节在做这些运动的时候不能像正常时那样受到保护。建议出现该紊乱症状的患者将食物切成小块，并食用易于咀嚼的食物。</p>
+<p>有时，滑脱的关节盘卡在颞下颌关节 (TMJ)
+前，使下颌无法完全张开。这时必须手动将关节盘进一步移出位置，以使关节完全移动。被动式下颌运动设备可拉伸下颌，用于缓慢增加下颌运动。这些装置在一天内使用多次。其中一种是螺旋开口器，放置在前齿之间，并且像汽车千斤顶一样转动，以逐渐缓慢地向前推动关节盘，从而使张口程度更大。如果没有这样的装置，则医生可将一叠压舌板放置在前齿之间，并在该叠压舌板的中间添加一个附加的压舌器，以逐渐增加张口程度。</p>
+<p>如果无法通过非手术方法治疗内部关节紊乱，则可能需要口腔颌面外科医师进行手术。但是，自从关节内镜等技术引入以来，需要做传统手术治疗的情况变得罕见。所有外科手术都与口腔矫治器疗法、自助措施和牙医或医生的监督相结合。</p>
+<h6 id="h02-h164">关节炎</h6>
+<p><strong>颞下颌关节骨关节炎</strong> 患者需要尽可能休息下颌，使用口腔矫治器或其它装置来控制肌肉紧张，并用药物（如对乙酰氨基酚或其他
+NSAID）来缓解疼痛。即使不行治疗，疼痛也可在 6
+个月内自行消失。就算不经治疗，大多数症状也会逐渐消退，这可能是因为关节盘后方的组织带产生瘢痕后可像正常时那样行使功能。下颌的一般运动通常不受影响，但是下颌的开口度可能不如以前。通常在睡觉时佩戴口腔矫治器，但有时也在清醒时佩戴。</p>
+<p>颞下颌关节的<strong>类风湿性关节炎</strong> 可使用治疗任何关节的类风湿性关节炎的药物进行治疗。可给予 NSAID
+缓解剧痛。维持关节的灵活性和防止关节融合尤为重要。通常，实现这些目标的最佳方式是，在物理治疗师的指导下，训练下颌。为缓解症状，尤其是肌肉紧张，患者在睡眠期间佩戴口腔矫治器。如果关节已经出现了融合，则需手术治疗，有时还需要使用人工关节来恢复关节的动度。</p>
+<p><strong>感染性关节炎</strong>
+通常使用抗生素治疗。在感染细菌种类的检查结果明确之前，一般先使用青霉素，之后再有针对性的用药。如果关节内有脓液，可用针头抽吸。一旦感染被控制，患者可进行开颌训练，帮助防止留下疤痕和活动受限。</p>
+<p><strong>创伤性关节炎</strong> 采用 NSAID
+治疗，有时也会使用类固醇（也称为糖皮质激素或皮质类固醇）。类固醇药物可减轻炎症，缓解肿胀、发红和疼痛等症状。治疗还包括热敷、软食饮食以及限制颌部活动。</p>
+<h6 id="h02-h165">关节强直</h6>
+<p>有时候，张口训练会有帮助，但出现骨融合的患者通常需要手术重建下颌运动，然后需要数月至数年的锻炼以维持手术矫正效果。</p>
+<h6 id="h02-h166">动度过大</h6>
+<p>关节动度过大造成的下颌脱位，其预防和治疗方法与其他原因造成的下颌脱位基本相同。发生脱位时，一般需要帮助将下颌推回原位。但对于许多反复发生下颌脱位的患者，他们可学会有意识地放松肌肉并轻轻将下颌往上抬的方法来自行将脱位的关节复位。为了防止复发性脱位，医生可能会在关节中注入某种物质（例如血液），以形成瘢痕并由此降低活动能力。为防止复发性脱位，有时必须进行手术以重塑骨骼或紧固颞下颌关节周围的韧带。</p>
+<h6 id="h02-h167">颌骨发育异常</h6>
+<p>通常需要通过手术延长或缩短一侧颌骨，以使颌骨两侧达到平衡。这有助于矫正颌骨的对位关系。</p>
+<h3 id="h02-h168">牙齿疾病</h3>
+<h4 id="h02-h169">牙齿疾病概述</h4>
+<p>常见牙齿疾病包括</p>
+<ul>
+<li>
+<p>龋洞（由龋齿导致）</p>
+</li>
+<li>
+<p>牙髓炎</p>
+</li>
+<li>
+<p>根尖周脓肿</p>
+</li>
+<li>
+<p>阻生牙</p>
+</li>
+<li>
+<p>错位咬合</p>
+</li>
+</ul>
+<p>牙折、牙松动、牙脱位和某些牙痛属于口腔急症。牙齿的龋病可导致牙痛和牙齿的缺失，但只要我们能够保持良好的口腔卫生，彻底的去除菌斑，防止牙垢的形成，就能够有效地避免龋病的发生。</p>
+<p><strong>菌斑</strong>
+系指在牙齿表面由细菌、唾液、食物残渣和不断沉积的坏死细胞所组成的薄膜状混合物。每个人都会发生。从白天到晚上，菌斑不断在牙齿上堆积。清洁牙齿后，大约 24
+小时内，牙齿表面又会形成菌斑。大约 72 小时后，菌斑开始变硬，成为牙垢。由于菌斑可促进导致牙齿龋坏的细菌滋生，因此需要每天刷牙和使用牙线来去除菌斑。</p>
+<p><strong>牙垢</strong>
+（牙结石）系指位于牙齿基部钙化变硬的菌斑，尤其在下前牙的舌侧和上后牙的颊侧最为明显。因为牙垢是由菌斑钙化而来的，所以，坚持每日去除菌斑可以有效地防止牙垢的产生。然而，一旦牙垢形成，只有牙医或牙科保健人员才能将其完全去除。</p>
+<p>除了仔细刷牙和使用牙线外，减少糖摄量及饮水氟化都有助于保持口腔的健康和减少牙齿的龋坏。</p>
+<p>牙医用语</p>
+<p>牙医用语</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>牙医用语一般用语</th>
+<th>牙医用语</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>成人牙</td>
+<td>恒牙</td>
+</tr>
+<tr>
+<td>矫治器</td>
+<td>矫治器或正畸矫正器</td>
+</tr>
+<tr>
+<td>婴儿牙</td>
+<td>乳牙</td>
+</tr>
+<tr>
+<td>后牙</td>
+<td>磨牙和前磨牙</td>
+</tr>
+<tr>
+<td>咬合</td>
+<td>闭塞</td>
+</tr>
+<tr>
+<td>牙箍</td>
+<td>正畸带环、弓丝、矫治器</td>
+</tr>
+<tr>
+<td>帽</td>
+<td>冠</td>
+</tr>
+<tr>
+<td>龋洞</td>
+<td>龋</td>
+</tr>
+<tr>
+<td>清洁</td>
+<td>口腔预防</td>
+</tr>
+<tr>
+<td>复合牙科充填物</td>
+<td>复合树脂</td>
+</tr>
+<tr>
+<td>眼牙</td>
+<td>尖牙</td>
+</tr>
+<tr>
+<td>填充</td>
+<td>修复</td>
+</tr>
+<tr>
+<td>前牙</td>
+<td>切牙和尖牙</td>
+</tr>
+<tr>
+<td>牙龈</td>
+<td>牙龈</td>
+</tr>
+<tr>
+<td>牙龈病</td>
+<td>牙周病、牙周炎或牙龈炎</td>
+</tr>
+<tr>
+<td>兔唇</td>
+<td>唇裂</td>
+</tr>
+<tr>
+<td>笑气</td>
+<td>一氧化二氮</td>
+</tr>
+<tr>
+<td>下颌</td>
+<td>下颌骨</td>
+</tr>
+<tr>
+<td>假牙床</td>
+<td>全口假牙或局部假牙（可摘）</td>
+</tr>
+<tr>
+<td>口腔顶</td>
+<td>上腭</td>
+</tr>
+<tr>
+<td>侧牙</td>
+<td>双尖牙或前磨牙</td>
+</tr>
+<tr>
+<td>银粉充填</td>
+<td>汞合金修复</td>
+</tr>
+<tr>
+<td>牙垢</td>
+<td>牙结石</td>
+</tr>
+<tr>
+<td>咬合不均匀</td>
+<td>错位咬合</td>
+</tr>
+<tr>
+<td>上颌</td>
+<td>上颌</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="h02-h170">牙齿疾病的症状</h5>
+<p>影响单个牙齿的<strong>疼痛</strong>
+（牙痛）可能是牙齿疾病最为常见的症状。牙痛可为持续性的疼痛，也可只在咀嚼或受牙科器械触探等情况下才发生。牙痛的出现往往提示有牙齿或牙龈的疾病。当然，在牙齿根面暴露、咀嚼用力过大、磨牙及牙折等情况下，也可出现牙痛。此外，窦性充血也可导致上颌牙区出现类似的疼痛症状。</p>
+<p><strong>牙齿磨损或松动</strong>
+可能是牙龈疾病或磨牙症的症状，这种疾病的特征是经常咬牙或磨牙。磨牙症最常于夜间发生，患者本人难以察知，但也可在白天发作。磨牙症患者必须时时注意不要在白天紧咬牙或磨牙。磨牙症可造成磨损。磨损会损耗牙齿的咬合面。磨损是指咀嚼食物所造成的牙齿的表面磨耗。随着牙齿的不断磨损，咀嚼效率会逐渐降低。</p>
+<p><strong>牙齿的形态异常</strong> 可为遗传性疾病、激素分泌紊乱或萌牙前先天性感染的表现。此外，牙折和口腔的外伤也可造成牙齿的形态异常。</p>
+<p><strong>牙齿的颜色异常</strong>
+与随着年龄增加或经常将牙齿暴露在如咖啡、茶及烟草等有色物质之下所造成的牙齿发黑和发黄有所不同。牙齿内部使牙髓（牙齿有活性的中心）遭受严重破坏的感染可使牙齿发灰。在恒牙替换感染的乳牙时也可出现这种情况。儿童
+9 岁之前大剂量地服用四环素以及孕妇在怀孕期间服用四环素都可造成牙齿颜色的永久性改变。摄取氟过量可导致牙外部的硬表面（牙釉质）出现斑块样的改变。</p>
+<p><strong>牙釉质异常</strong> 可能由含维生素 D
+不足的饮食所致，如佝偻病。牙釉质异常也可能是恒牙形成时发生的儿童期感染（例如麻疹或水痘）的结果。牙釉质异常还可能是由于胃食管反流或反复呕吐所致，如神经性贪食症，因为胃酸溶解了牙齿的表面。长期呆在氯化水中的游泳运动员及经常接触氯和酸的特殊职业者甚至会发生牙釉质的缺失。儿童时期过量摄入氟化物（氟中毒）可导致牙釉质斑驳。牙釉质受损可使细菌更易于侵入牙齿内部并造成龋坏。</p>
+<h5 id="h02-h171">美容牙科</h5>
+<p>美容牙科可以在很大程度上改善一个人的外貌。</p>
+<p><strong>粘接</strong>
+粘接是指在最小的牙体预备条件下，使用牙色材料来充填患牙。这种保守性的治疗方法可用于保留折裂牙、关闭牙间隙、覆盖牙齿的表面以改变其色调或形状。牙医使用一种弱酸制剂来清洁牙面并使其表面变粗糙，之后，与牙齿颜色相同的树脂（主要是由一种称为复合树脂的特殊材料构成}就可以粘在这个已经过处理的表面之上。通过这种方法，牙医可以改善牙齿的外形而不必磨除大量的牙体组织。</p>
+<p><strong>烤瓷桩冠</strong>
+与粘接类似，可用于改变牙齿颜色和形态的异常，但这种方法所用的材料不是树脂而是与牙齿颜色相同的烤瓷。此过程需要两次牙医就诊。准备好牙齿后，先制取印模。然后在牙齿假体实验室中制作陶瓷桩冠，有时使用数字扫描和研磨。使用薄树脂粘接剂，将桩冠粘贴到牙齿上。</p>
+<p><strong>漂白</strong>
+或牙齿增白，是使牙齿变亮的过程。漂白的效果受牙齿本来颜色的影响。家用的漂白产品通常包含过氧化氢凝胶，该过氧化氢凝胶放入定制的紧密贴合的护齿状托盘中，用托盘将溶液保持在牙齿附近。将漂白剂放置在口腔中，连续
+2 至 4
+周，时间从每天几小时到过夜不等，具体取决于漂白剂的浓度。也可以在牙医的诊室内完成漂白，此过程更加快速。人们也可以自己使用美白牙贴。这些贴片通常非常有效，可在家安全使用。含有过氧化氢和小苏打等增白剂的牙膏已被证明可以增白牙齿，但通常效果不如专业产品。漂白最常见的不良作用是牙齿过敏。对于龋洞、受药物或疾病副作用影响或死髓牙造成的牙齿变色，进行漂白往往是无效的。</p>
+<h5 id="h02-h172">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>口腔健康：该资料提供有关口腔健康的信息，包括营养和选择美国牙科协会批准印章产品的指南。它还提供寻找牙医、如何以及何时去看牙医的建议。</li>
+</ol>
+<p>疾病</p>
+<h4 id="h02-h173">龋洞</h4>
+<h5 id="h02-h174">（龋齿）</h5>
+<p>小知识</p>
+<p>龋洞是指牙齿上的龋坏区域，是牙齿坚硬的外表面（牙釉质）逐渐溶解并向内发展的过程的结果。</p>
+<p>（另见牙齿疾病概述。）</p>
+<ul>
+<li>
+<p>细菌和食物碎屑在牙齿表面堆积，细菌产酸导致龋病。</p>
+</li>
+<li>
+<p>龋坏深入到牙齿内部后引发牙齿疼痛。</p>
+</li>
+<li>
+<p>牙医通过检查牙齿和定期拍摄 X 光片可以发现龋洞。</p>
+</li>
+<li>
+<p>除健康饮食之外，良好的口腔卫生习惯和有规律的牙齿维护可以预防龋病发生。</p>
+</li>
+<li>
+<p>氟化治疗有助于釉质表面的龋洞的愈合，对于更深的龋洞，牙医必须将腐坏物质去除同时将制备的洞型进行充填。</p>
+</li>
+</ul>
+<p>与普通感冒和牙龈疾病一样，龋洞（由细菌导致）是人类最常见的疾病之一。如果龋洞未得到牙医的适当治疗，则会继续逐渐扩大。最后，未经治疗的龋洞可导致牙齿脱落。儿童龋齿可导致乳牙过早脱落，从而引起邻牙移位，可能干扰恒牙的萌出。</p>
+<h5 id="h02-h175">龋洞的风险因素</h5>
+<p>龋病的危险因素有很多：</p>
+<ul>
+<li>
+<p>菌斑和牙垢控制不足</p>
+</li>
+<li>
+<p>牙齿表面存在的缺陷</p>
+</li>
+<li>
+<p>频繁摄入含糖和/或高酸性食物和液体</p>
+</li>
+<li>
+<p>口服氟化物摄入过少</p>
+</li>
+<li>
+<p>唾液流量减少（例如，由于某些药物、癌症放疗或可导致唾液腺功能障碍的系统性疾病）</p>
+</li>
+<li>
+<p>遗传因素</p>
+</li>
+</ul>
+<p><strong>菌斑</strong> 是由细菌、唾液、食物残渣和死细胞组成的不断沉积在牙齿上的薄膜状物质。</p>
+<p><strong>牙垢</strong> ，也被科学地称为牙结石，是硬化的菌斑。它可能是白色的，但通常是黄色的，在牙齿的根部形成。</p>
+<p>牙齿的易患性、产酸菌的存在和丰富的食物是发生龋病的三个必要条件。牙齿的易患性系指牙釉质中有保护作用的氟含量不足或牙齿有较深的窝沟裂隙使菌斑易于存积。在口腔健康状况差的患者，大量的菌斑和牙垢可促进龋病的发生。虽然口腔内含有大量细菌，但只有某些细菌可产生酸，导致龋坏。</p>
+<p>致龋细菌所需的营养素来自人们的饮食。婴儿含着奶瓶睡觉时，他们的牙齿与婴儿食品或者牛奶接触的时间就会延长，这种情况增加了牙齿龋坏的风险。饮食中含有的大量糖分为细菌提供了食物。</p>
+<p>饮食中的酸会加速牙齿龋坏。（例如，软饮料、运动饮料和能量饮料，都是酸性饮料，往往会促进牙齿龋坏。）</p>
+<p>由于药物或疾病（例如干燥综合征）导致的唾液流量减少，会使得牙齿龋坏的风险增加。老年人经常使用一些导致唾液流量下降的药物，增加了他们牙齿龋坏的风险。</p>
+<p>一些人口腔中的致龋细菌尤其活跃。通过亲吻、品尝儿童食物或共用餐具，父母可将这些细菌传给儿童。第一颗牙齿萌出后，细菌在儿童口腔内大量滋生，然后可引发龋病。因而，对龋病易感的家族史并不一定都是口腔卫生状况差或不良饮食习惯的结果。这些细菌还可以通过与家人以外的人进行社会接触而传播（罕见）。</p>
+<p>牙龈退缩可使牙根暴露在外，而牙根没有牙釉质外层保护，从而更容易产生龋洞。然后，细菌可以更加容易地侵入牙齿内层。牙龈退缩和唾液流量减少使老年人易于出现牙根龋洞。</p>
+<p>老年化专题：牙齿脱落</p>
+<p>只有上一代人中会有大多数人在老年时带假牙或没有牙齿。在过去的几十年里，在大多数有牙科医疗条件的国家，人们的这种期望已经发生了很大的变化。有将近一半的85岁以上老年人老年化现象是稳步下降的。改善营养，更好的获得牙齿护理，和更好的治疗龋齿和牙周病。当失去牙齿，咀嚼会极大地受到限制，说话更是一个挑战。如果没有牙齿支撑嘴唇，脸颊，鼻子和下巴，脸看起来会截然不同。失去部分或全部的牙齿的人也可以吃，但他们往往只能吃软的食物。软的食物往往只有大量碳水化合物而缺少蛋白质，维生素和矿物质。富含蛋白质，维生素，矿物质的食物，如肉类，家禽，谷物，以及新鲜的水果和蔬菜，往往是难以咀嚼的。因此，老年人主要吃软的食物，可能会导致营养不良。</p>
+<h5 id="h02-h176">牙齿龋坏的进展</h5>
+<p>釉质龋坏的发展非常缓慢。牙齿龋病的进展发生在牙釉质的龋病进展缓慢，但是，一旦龋坏穿破釉质进入相对较软的牙本质层，则进展迅速且会很快累及充满神经血管的牙髓腔。龋坏穿破牙釉质往往需要2～3年的时间，但是穿破从牙本质到髓腔这段更长的距离，却只要1年就够了。因而，始于牙本质的根面龋在很短的时间内即可破坏大量的牙体组织。</p>
+<p><strong>平滑面龋</strong>
+发展的速度最慢也最容易预防和逆转。起初，牙齿表面的牙釉质被细菌溶解，出现白色的小点，这即是平滑面龋的早期表现。在牙齿与牙齿之间的平滑面龋一般开始于
+20～30 岁之间。</p>
+<p><strong>窝沟龋指</strong>
+发生在咬合面和后牙颊面的狭窄沟裂的龋，通常见于青少年的恒牙，进展迅速。这些位置的龋坏发展快速。这种沟裂比牙刷的刷头还要窄，因而许多人很难将其清洁干净。</p>
+<p><strong>根面龋</strong>
+是指发生在牙龈退缩后暴露出的牙根表面（牙骨质）的龋，多见于中年以后的人群。根面龋是指发生在牙龈退缩后暴露出的牙根表面（牙骨质）的龋，多见于中年以后的人群，病因很多，其中包括牙根表面清洁困难、唾液量不足、高糖膳食等。在所有的龋中，以根面龋最难预防。</p>
+<p>龋洞的种类</p>
+<p>左图显示没有龋洞的牙齿。右图显示龋洞的 3 种类型。</p>
+<p>您知道吗……</p>
+<ul>
+<li>通过接吻或者共用餐具，父母可将致龋病菌传给孩子。</li>
+</ul>
+<h5 id="h02-h177">龋洞的症状</h5>
+<p>龋齿究竟会不会出现疼痛，这主要取决于牙齿受累的部位以及龋损进展的深度。釉质中的龋洞不会出现疼痛。当龋坏到达牙本质时，开始疼痛。有时，人们只是在进食冷饮或甜食的时候才会感觉到疼痛，这提示牙髓仍然比较健康。这种类型的疼痛通常表明牙髓中的炎症是可逆的。如果在此阶段治疗龋洞，牙医可修复牙齿，几乎不可能出现进一步疼痛或咀嚼困难。</p>
+<p>接近或已经穿通髓腔的龋洞往往会导致不可逆转的破坏。在刺激因素（如冷水）去除之后，疼痛仍会继续存在。即使没有刺激（自发性牙痛），牙齿也可能疼痛。</p>
+<p>龋洞</p>
+<p>该图显示口干症患者的新龋洞和复发性龋洞。</p>
+<p>图片由 Jonathan A. Ship 牙科医学博士提供。</p>
+<p>如果牙髓在受到损伤后失去活力，疼痛会在短期内消失。但是，在咀嚼时或用舌、指头压上去的时候，牙齿会很敏感，其原因主要在于牙根的尖端有炎症或感染引发了脓肿。感染可产生脓液（根尖周脓肿），引起持续疼痛，咀嚼时疼痛加剧。</p>
+<h5 id="h02-h178">龋洞的诊断</h5>
+<ul>
+<li>
+<p>牙医的评估</p>
+</li>
+<li>
+<p>定期进行牙科 X 线检查</p>
+</li>
+<li>
+<p>有时使用特殊检测仪器</p>
+</li>
+</ul>
+<p>在疼痛症状出现之前即对患牙进行治疗不仅可以保留住剩余的牙体组织还可以减少牙髓受损的几率。在诊断一早期龋的时候，口腔医生往往会询问疼痛的情况，检查牙齿，用牙科器械探查，有时还需要照
+X 光片。一些牙医还使用特殊染料、光纤灯和/或通过电导率或激光反射性变化检测龋洞的新装置。</p>
+<p>人们应每 3 到 12 个月进行一次牙科检查，具体取决于他们对龋洞的易感性和牙医的建议。并非每次检查都包括 X 光，但 X
+光对于检测龋洞（即使是在已有修复体下方）和确定龋洞深度仍然很重要。牙医对患者牙齿的评估将决定应该多久进行一次 X
+光检查。（对于新龋洞形成风险低的人群，可减少 X 光检查次数。）</p>
+<p>您知道吗……</p>
+<ul>
+<li>超过一半的美国人的生活饮用水已经包含足够的氟化物来减少龋病。但是，许多人未摄入足够的水，无法显著减少龋齿。</li>
+</ul>
+<h5 id="h02-h179">龋洞的治疗</h5>
+<ul>
+<li>
+<p>氟化物</p>
+</li>
+<li>
+<p>充填物</p>
+</li>
+<li>
+<p>根管治疗或拔牙</p>
+</li>
+</ul>
+<p>如果龋病在牙釉质表面破裂之前停止，则如果人们使用氟化物，牙釉质实际上可以自我修复（再矿化）。氟化治疗需要使用处方强度的较高浓度的氟化钠牙膏，并在口腔医生的诊室应用多次氟化钠。含有钙和磷酸盐的产品也可以直接涂抹在牙齿上，但它们在使牙齿再矿化方面不如氟化物有效。氟化二胺银
+(SDF) 可以阻止龋洞形成并使患牙再矿化。然而，由于 SDF 会使龋齿永久染上黑色，它主要应用于婴儿牙齿。</p>
+<p>一旦龋病到达牙本质，并在牙齿上造成实际的孔洞，牙医会钻出牙齿内部的龋坏物，然后使用充填物填充产生的空间（修复）。在龋病的早期即进行治疗不仅有助于保持牙齿的强度还可减少牙髓受损的可能性。</p>
+<h6 id="h02-h180">充填物</h6>
+<p>充填物的种类繁多，可用于牙齿的内部或周围。填充的选择取决于空腔的位置和大小。</p>
+<p>对后牙而言，我们主要考虑的是牙齿的强度，银色影响相对不是很明显，因此，<strong>银汞合金</strong>
+（为银、汞、铜、锡组成的合金，有时还含有锌、钯和铟）是最常用于后牙的充填物。银汞合金价格相对便宜，平均可使用 14
+年左右。对于口腔卫生情况良好的患者，银汞合金甚至可使用超过 40 年的时间。</p>
+<p>总体而言，汞合金充填物的使用寿命更长，预防再形成龋洞的效果也比复合树脂更好。即便如此，由于以下几个原因，对汞合金的使用逐渐减少：</p>
+<ol>
+<li>
+<p>其美容效果不如复合树脂或玻璃离聚物。</p>
+</li>
+<li>
+<p>复合树脂比以前更耐用。</p>
+</li>
+<li>
+<p>现在，牙科学校会定期讲授汞合金充填物的替代品。</p>
+</li>
+<li>
+<p>现在，人们更多考虑的是汞合金中汞含量的去除和处理对环境的影响。</p>
+</li>
+</ol>
+<p>值得注意的是，血液中的汞含量与汞合金充填物的数量并不相关，因此“汞中毒”的担忧可能被夸大了。从银汞合金中释放出的汞极少，不会影响健康。牙医不建议更换汞合金，因为手术昂贵，会损坏牙齿结构，并且反而会导致人们的汞暴露量增加，并需要使用汞合金分离器来防止将汞内容物释放到环境中。</p>
+<p><strong>金充填物</strong> （嵌体）效果良好，但更加昂贵。而且，至少需要访问两次牙科诊所，才能永久放置。</p>
+<p><strong>复合树脂</strong>
+通常应用于前牙，在这里用银会过分显眼。现在，这些材料也在后牙得到了越来越多的应用。尽管它们具有与牙齿同颜色的优点，并且与银汞合金填充剂相比，它们可以使牙医保存更多的牙齿结构，但复合树脂比银汞合金更昂贵，并且可能更容易在边缘处龋坏。这是因为复合树脂在硬化时会收缩。尽管这些牙色材料十分美观，但是它们比银汞合金的价格要贵得多，而且保持的时间也不如银汞合金长，尤其在承受全部咀嚼压力的后牙更是如此。复合树脂的改进已限制了某些早期版本的材料出现的某些收缩。</p>
+<p><strong>强化玻璃离聚物</strong>
+是一种具有牙齿颜色的填充物，经配制而可以释放氟化物，这对于易患龋齿的患者而言大有好处。此外，在严重磨耗的牙齿也可使用这种材料来进行修复。也可使用树脂改良玻璃离聚物，它能够提供比传统玻璃离聚物更好的美容效果。</p>
+<h6 id="h02-h181">根管治疗和拔牙</h6>
+<p>当龋病进展过深，造成了对牙髓的永久性损害时，唯一可以消除疼痛的方法就是行口腔内科的根管治疗或将患牙拔除。</p>
+<p>将牙齿麻醉，并在牙齿周围放置一个橡皮障，以使其与口腔其余部位的细菌隔离。然后在后牙的咬合面或前牙的舌面钻一个孔。</p>
+<p>接下来，对根管进行清洁并使其从开口至根尖形成锥形。用细小的器械伸入洞中将全部的剩余牙髓组织取出。随后使用一种随时间推移会变硬的柔性材料（马来乳胶）密封根管。</p>
+<p>拔牙后必须尽快行修复治疗。否则，相邻或相对的牙齿可能会发生移位并妨碍患者的咬合。有许多方案可以替代拔除的牙齿（见口腔矫治器）。</p>
+<h5 id="h02-h182">龋洞的预防</h5>
+<p>有几种常用的方法对于预防龋病非常关键：</p>
+<ul>
+<li>
+<p>保持良好的口腔卫生和定期的牙齿保健</p>
+</li>
+<li>
+<p>健康饮食</p>
+</li>
+<li>
+<p>氟化物（水中，牙膏中或者两者中都使用）</p>
+</li>
+<li>
+<p>有时使用氟化物、窝沟封闭剂和抗菌疗法</p>
+</li>
+</ul>
+<h6 id="h02-h183">口腔卫生</h6>
+<p>每日早餐前后、睡前刷牙并使用牙线可以有效的控制平滑面的菌斑，从而保持良好的口腔卫生。刷牙可以预防牙齿咬合面及侧面形成龋洞，牙线则可伸入牙刷达不到的部位。</p>
+<p>虽然电动牙刷和超声波牙刷都很不错，但是一把普通的牙刷只要用得好，效率也是很高的。一般情况下，刷牙只需要 3 到 4
+分钟左右的时间。人们应避免使用过多的牙膏，尤其是磨蚀性的牙膏，这可能会腐蚀牙齿（尤其是在接触酸性饮料后立即刷牙）。牙线在牙齿之间轻轻移动，然后在牙龈线处以“C”形缠绕在牙齿和牙根表面。当牙线以垂直向作滑行运动时，可以去除菌斑和食物碎屑。有许多两端带有刷毛或塑料突起物的类似牙签的小设备（称为牙间隙刷）可用来清洁牙齿中间。这些装置有效，但仅在牙齿之间有足够的空间容纳它们时才能使用。此类设备大小形状不一，可单独使用，或搭配不同牙膏或漱口液一同使用。水牙线设备可能对难以操作传统牙线的患者有效。这些类型的设备被认为是辅助设备，而不是传统牙线的替代设备。</p>
+<p>起初，菌斑很软，每 24 小时至少使用软毛牙刷和牙线一次即可将其有效的去除。但在其形成后约 72 小时，菌斑即开始变硬，要想将其清除就会变得较为困难了。</p>
+<h6 id="h02-h184">饮食</h6>
+<p>尽管所有的碳水化合物都可以引起牙齿不同程度的龋坏，但是，引起龋病的罪魁祸首是糖。所有单糖，包括食糖（蔗糖）和蜂蜜中的糖（左旋糖和右旋糖）、水果中的果糖和牛奶中的乳糖，对牙齿都有相同的影响。只要糖与菌斑相接触，
+<em>变形链球菌</em> 就会产酸。糖的摄入量不如人们吃糖的频率影响大，因为糖与牙齿接触的时间至关重要。因此，花 5 分钟的时间嚼棒棒糖与花 1
+小时的时间喝含糖饮料相比，虽然前者所含的糖分可能比后者要多，但是后者能起到的破坏作用却比前者要大许多。睡觉前嘴里含着奶瓶的婴儿也有产生龋病的风险，即使奶瓶中仅装有奶或配方食物。睡前应该只能饮水。</p>
+<p>容易患龋的人应该减少吃甜食的次数。吃零食后用水冲洗口腔可去除一部分糖，但刷牙更加有效。喝人工增甜的软饮料也有所帮助，尽管健怡可乐包含可促进龋齿的酸。含人造糖的饮料有助于减少龋病的发生，饮用茶和无糖咖啡也有利于防止龋，尤其是根面龋的发生。</p>
+<h6 id="h02-h185">氟化物</h6>
+<p>氟化物可使牙齿，尤其是牙釉质的抗酸能力大大增加。在牙齿发育钙化期间服用氟化物是很有效的。饮水氟化是给儿童提供氟的最有效的手段，目前全美约有半数的人口饮用氟化水以降低牙齿龋坏风险。但是，许多人未摄入足够的水，无法显著减少龋齿。然而，如果水中的氟含量过高，则会使牙齿出现斑点或变色（氟中毒）。变色程度从轻度到重度不等。</p>
+<p>如果儿童通过饮水摄入的氟化物不足，医生或牙医可以开一些氟化钠滴剂、凝胶剂、牙膏或片剂等来进行补充。吞服片剂前，应嚼碎药片或让药片在口内溶解。儿童大约在 6
+个月后开始服用滴剂或片剂，并且可以服用到 16 岁。牙医可对任何年龄易龋人群的牙齿直接涂抹氟化物，或让易龋人群在夜间佩戴定制的含氟化物护牙套。</p>
+<p>此外，含氟牙膏和含氟漱口液对成人和儿童都能有效地起到保护作用。由于幼儿在刷牙时可能会吞咽牙膏，因此他们很容易氟中毒（牙齿上因含氟过多而出现白色或棕色斑点）。为防止这一问题，他们应使用含氟量较低的儿童牙膏。</p>
+<h6 id="h02-h186">窝沟封闭</h6>
+<p>牙医有时使用窝沟封闭来保护难以触及的凹坑和裂缝，特别是在后牙。在需要封闭的区域进行彻底的清洁之后，口腔医生就会用一种酸制剂来使牙釉质表面变粗糙，以利于封闭剂的粘附。然后，牙医用一种液态塑料来涂布窝沟的内外面和牙齿裂隙。之后，用一种液态塑料来涂布窝沟的内外面，等其变硬后，就会形成一层坚硬的保护层，将细菌与食物隔绝开来，阻止细菌产酸。窝沟封闭
+1 年后，约 90% 的封闭剂留存，10 年后约有 60% 留存。定期口腔检查有时还需对封闭剂进行修复或替换。</p>
+<h6 id="h02-h187">抗菌治疗</h6>
+<p>对龋病非常易感的人群需要接受抗菌治疗。牙医首先去除龋洞，封闭所有窝沟和牙齿裂隙。然后，牙医可能开具强力的抗菌漱口液（氯已定），使用 2
+周即可杀死残留在菌斑中的引起龋洞的细菌。牙医也可以应用长效形式的氯已定。目的是希望危害较低的细菌替代致龋细菌。然而，氯己定在成人中预防龋齿的效果并不一致。另一种控制细菌的方式是，易患龋齿的人们可以嚼含有木糖醇（一种可抑制菌斑中导致龋洞的细菌的甜味剂）的口香糖或硬糖。</p>
+<p>具有严重龋洞病史的孕妇可使用抗菌治疗。无法忍受抗菌治疗的孕妇可使用上述提及的木糖醇。从儿童出生开始，直到母亲不再品尝儿童食物的年龄，持续使用木糖醇。木糖醇可能有助于防止母亲的细菌传给儿童。</p>
+<h5 id="h02-h188">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>口腔健康：该资料提供有关口腔健康的信息，包括营养和选择美国牙科协会批准印章产品的指南。它还提供寻找牙医、如何以及何时去看牙医的建议。</li>
+</ol>
+<h4 id="h02-h189">口腔矫治器</h4>
+<p>牙齿可能会因各种疾病而丢失，包括龋洞、牙周疾病或损伤，或者当治疗失败时可能会拔掉牙齿。牙齿缺失可能会导致美观问题、语言问题以及牙齿或上下颌骨错位。缺少牙齿会使周围剩余的牙齿松动。</p>
+<p>可以借助多种类型的口腔矫治器，替换缺少的牙齿。这些矫治器包括桥、冠、种植体和假牙。</p>
+<h5 id="h02-h190">桥、冠和种植体</h5>
+<p>可以使用桥或种植体替换拔除的牙齿。严重受损的牙齿上面可以放置牙冠。</p>
+<p><strong>桥</strong>
+是固定的局部假牙，其中，缺少的牙齿两侧的牙齿均覆盖牙冠。桥由假牙组成，假牙融为一体，然后与牙冠连接，牙冠通过水门汀安装在天然牙上。桥一旦安装，便永久连接，无法去除。可使用多个桥来替换缺少的牙齿。</p>
+<p><strong>冠</strong>
+是安装在牙齿上的小帽（修复）。获得形状合适的冠通常需要访问两次牙科诊所，虽然有时需要更多次访问。第一次，口腔医生对牙齿进行预备并取印模，再用临时冠将其覆盖。在口腔技工室，技工根据印模来制作永久性的烤瓷冠。第二次，医生先将暂时冠取下，再将烤瓷冠永久性地粘在牙齿上。许多牙医现在使用数字扫描仪和牙冠研磨装置，帮助他们设计并研磨牙冠以进行当天放置。</p>
+<p>通常，牙冠由金、陶瓷或与金属结构融合的瓷制成。瓷涂层可用于遮盖金属的颜色。尽管瓷类比牙釉质更硬、更粗糙，并可能导致对对侧牙齿的磨损，但较新的陶瓷不太容易这样。全瓷冠或用类似材料制作的冠比金属冠更容易出现断裂。</p>
+<p><strong>种植体</strong>
+可用于替换缺少的牙齿。如果人们下颌的骨头不够健康，可完成骨移植，为种植体创造合适的基础。种植体是插入颌骨的金属夹具。该金属件是一种骨细胞可连接的特殊合金。一段时间后，通常是2至6个月，种植体获得骨头牢固的固位支持，并连接支撑物。然后，将人工牙（牙冠）或假牙（从部分假牙到完整假牙）附着在支撑物上。种植牙可以承担正常咀嚼的功能。现代人们更倾向于选择种植牙，因为种植牙不会发生龋坏，同时相对于活动假牙而言种植牙提供了一个固定的解决方案。人们必须保证种植体周围的区域非常干净，以防止感染。</p>
+<p>冠、桥和种植体</p>
+<h5 id="h02-h191">义齿</h5>
+<p>完全或局部假牙适用于失去所有或几乎所有牙齿的人。完全假牙可取下，适合没有牙齿的人佩戴。需要更换几颗牙齿但无法接受或不能承担牙桥或种植体的患者可佩戴局部假牙，它们也是可以取下的。</p>
+<p>牙医小心地构建假牙，使假牙完美适合并看起来自然。通常，制作假牙需要几个月时间，包括一系列精心规划的步骤。一旦患者有假牙，就应该每年至少看一次牙医。嘴的形状可能随着体重下降或上升而变化，在这种情况下，可能需要改装假牙。</p>
+<p>假牙可以改善外观和交谈，但它们远非完美。它们不能完全恢复天然牙齿的咀嚼能力，仅能恢复不到 20%。假牙也可能造成不适和味觉干扰。</p>
+<p>假牙必须保持清洁。每次进餐后应将其摘下，并用带有非磨蚀性、非增白性牙膏或小苏打的柔软牙刷或假牙刷清洁。同时，应该清洁口腔以去除食物残渣。假牙应在睡觉之前摘除，仔细清洗，并保存在一个安全的地方。浸泡在假牙清洗液中过夜可能有用，但如果已经用牙刷仔细清洁假牙，就没有必要。</p>
+<h6 id="h02-h192">假牙的问题</h6>
+<p>有时，假牙下方的牙龈变红发炎，呈现光滑外观（假牙性口腔痛）。炎症可能由酵母菌（ <em>念珠菌</em>
+）引起，可能没有疼痛。患有这种炎症的人可能戴有不合适的假牙、口腔卫生不良和/或假牙过度移动。大多数情况下，每天 24 小时佩戴假牙的人发生炎症的风险会增加。
+<em>念珠菌</em>
+过度滋生的人的牙龈上会产生棉花状的斑块或溃疡样的口疮，通常使用药物便可轻松治疗。如果炎症持续存在，牙医可能会要求活检以检测口腔癌和其他检查以寻找糖尿病等全身疾病。</p>
+<p>改装或制作精良的新假牙往往能够改善状况。改善口腔卫生和更有效的假牙清洁也可能有助于减轻组织炎症。有些人可能需要长时间摘除假牙，并使用抗真菌漱口液整夜浸泡假牙。牙医可以开出各种局部用抗真菌药，以治疗导致假牙下方发炎的酵母菌（
+<em>念珠菌</em> ）感染。</p>
+<h5 id="h02-h193">口腔矫治器和手术</h5>
+<p>一般会在全身麻醉或咽喉部手术之前取下所有可拆除的口腔矫治器，以防止口腔矫治器断裂或吞咽或吸入气道。手术过程中，口腔矫治器存放在水中，以防止发生形变。但有时，麻醉师（在手术过程中施麻醉剂的医生）会让患者保留其口腔矫治器，以使他们能够更好地穿过导气管。在手术过程中保留口腔矫治器也可使面部保持更加正常的形状，使麻醉罩更加贴合，并且在没有牙齿存在的区域，防止牙龈被天然牙齿损伤。</p>
+<h5 id="h02-h194">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>口腔健康：该资料提供有关口腔健康的信息，包括营养和选择美国牙科协会批准印章产品的指南。它还提供寻找牙医、如何以及何时去看牙医的建议。</li>
+</ol>
+<h4 id="h02-h195">阻生牙</h4>
+<p>阻生牙是指埋在牙龈下面不能正常萌出的牙齿。</p>
+<p>（另见牙齿疾病概述。）</p>
+<p>牙齿的阻生主要是由牙列过度拥挤以至于新牙的萌出空间不足所致。若乳牙在恒牙发育完成之前即发生脱落，其他的牙齿向该处靠拢，也会造成牙齿的阻生。最常见的阻生牙是智齿，因为智齿萌出的时间最晚，颌骨又往往没有足够的空间来容纳它们。</p>
+<p>阻生牙可能发生感染，对咀嚼的意义不大，因而常常被拔除。通常可以在口腔医生的诊室内完成拔除。在诊室内，患者保持清醒，并进行局部麻醉或注射镇静剂，保持镇静。有时，手术在医院完成。在医院里，对患者进行全身麻醉，使其入睡。</p>
+<h5 id="h02-h196">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>口腔健康：该资料提供有关口腔健康的信息，包括营养和选择美国牙科协会批准印章产品的指南。它还提供寻找牙医、如何以及何时去看牙医的建议。</li>
+</ol>
+<h4 id="h02-h197">根尖周脓肿</h4>
+<p>小知识</p>
+<p>根尖周脓肿是由脓液在根尖部位聚集而成，它往往是感染从牙齿向周围组织扩散所致。</p>
+<p>（另见牙齿疾病概述。）</p>
+<p>感染时，身体内大量的白细胞就会进攻病灶。感染时，身体内大量的白细胞就会进攻病灶，脓液就是由这些白细胞和坏死的组织及细菌一同形成的。有时，牙齿感染产生的脓液从牙根尖扩散到牙龈，使牙根附近的牙龈肿胀。脓液导致的肿胀通常是剧烈持续性疼痛的原因，咀嚼时会疼痛加剧。根据牙齿的位置，感染可能会进一步扩散到软组织（蜂窝组织炎）或其他结构，从而导致颌部、口腔底部或脸颊区域肿胀。最终，组织发生破溃，脓液溢出。扩散并影响气道的感染可能很严重，甚至危及生命。</p>
+<p>牙医应立即通过引流脓液治疗脓肿，这需要口腔外科手术拔除牙齿或根管治疗，以此最大程度地减少感染的危险扩散。抗生素可用于消除感染，但是去除炎症的牙髓和引流脓液则更为重要。</p>
+<h5 id="h02-h198">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>口腔健康：该资料提供有关口腔健康的信息，包括营养和选择美国牙科协会批准印章产品的指南。它还提供寻找牙医、如何以及何时去看牙医的建议。</li>
+</ol>
+<h4 id="h02-h199">牙髓炎</h4>
+<p>小知识</p>
+<p>牙髓炎是发生在牙髓的炎症性疾病，会造成明显的疼痛。</p>
+<p>（另见牙齿疾病概述。）</p>
+<p>牙髓炎最常见的病因是龋齿，第二常见的病因是受伤。轻微炎症，如果缓解，可能不会对牙髓造成永久性伤害。重度炎症可导致牙髓死亡。</p>
+<p>牙髓炎可引起感染，在牙齿根部形成脓液积聚（根尖周脓肿）。如果牙齿感染未得到治疗，可传播至下颌或身体其他部位（如大脑或鼻窦）。</p>
+<p>牙内视图</p>
+<h5 id="h02-h200">牙髓炎的症状</h5>
+<p>牙髓炎可造成牙齿剧烈的疼痛。如果存在脓肿，受到压力或受牙科器械触探时，牙齿会变得极其敏感。</p>
+<h5 id="h02-h201">牙髓炎的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>有时做牙科 X 光检查</p>
+</li>
+<li>
+<p>测试牙齿的敏感性</p>
+</li>
+<li>
+<p>用电动牙髓测试仪检测牙髓的活力</p>
+</li>
+</ul>
+<p>牙医可以使用一些检查方法来判断受损的牙髓是否还可保留。例如，牙医可使用热、甜或冷刺激因素。如果疼痛在刺激因素去除过后的1至2秒内消失，则牙髓可能足够健康，仍可保留（称为可逆性牙髓炎）。当医生对患牙施加冷或热的刺激时，如果疼痛在刺激因素去除过后仍然存在，或者患牙会自发性的疼痛时，牙髓就难以保留了。</p>
+<p>牙髓电测仪可用于判断牙髓是否还有活性，但无法确定牙髓是否是健康的。如果患者能够感知施加在患牙上的微弱电压时，牙髓就还有活力。牙齿如果出现对叩触的敏感，这往往意味着炎症已经扩散到了牙齿周围的组织。医生有时会进行
+X 光检查，以评估与牙髓发炎相关的牙齿周围骨骼的变化（例如囊肿或骨骼本身的炎症）。</p>
+<h5 id="h02-h202">牙髓炎的治疗</h5>
+<ul>
+<li>
+<p>去除龋洞</p>
+</li>
+<li>
+<p>牙齿修复</p>
+</li>
+<li>
+<p>有时根管治疗</p>
+</li>
+<li>
+<p>有时使用抗生素</p>
+</li>
+</ul>
+<p>对因治疗可以终止炎症。</p>
+<p>在<strong>可逆性牙髓炎</strong> 中，牙医去除任何龋病（龋洞）修复牙齿后，疼痛和炎症消失。在牙髓炎的早期，含有麻醉剂的暂时充填物可以缓解疼痛。这种充填物可以一直使用
+6～8 周，之后再进行永久性的充填。最常见的是，牙医会立即放置永久性充填物。</p>
+<p>在<strong>不可逆性牙髓炎</strong>
+中，牙髓的损坏程度广泛，不可逆转。牙医止痛的唯一方法是通过根管治疗或拔牙去除牙髓。如果人们出现其他感染征象（如发烧），牙医可给予口服抗生素。有时，如果症状不消失或恶化，重复根管治疗。</p>
+<h5 id="h02-h203">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>口腔健康：该资料提供有关口腔健康的信息，包括营养和选择美国牙科协会批准印章产品的指南。它还提供寻找牙医、如何以及何时去看牙医的建议。</li>
+</ol>
+<h3 id="h02-h204">口腔急症</h3>
+<h4 id="h02-h205">口腔急症简介</h4>
+<p>有些口腔疾病需要及时治疗以缓解不适症状并在最大限度上减小对其口腔的结构损害。此类口腔急症包括</p>
+<ul>
+<li>
+<p>牙痛</p>
+</li>
+<li>
+<p>牙折、牙齿松动、牙脱位</p>
+</li>
+<li>
+<p>牙折、牙齿松动、牙脱位</p>
+</li>
+<li>
+<p>颌骨脱位</p>
+</li>
+<li>
+<p>颌骨感染（骨髓炎）</p>
+</li>
+<li>
+<p>某些口腔治疗后的并发症</p>
+</li>
+</ul>
+<p>大多数的牙齿疼痛和不适，人们可以口服醋氨酚或非甾体抗炎药（如布洛芬）来缓解。对于剧烈疼痛的缓解，人们可能需要将这些药物与更强效的处方阿片类止痛药联用，如可待因、氢可酮或羟考酮。为缓解因外科手术造成的疼痛，患者可在短时间内每3小时交替服用布洛芬和对乙酰氨基酚。</p>
+<p>为了治疗伴发热和不适（一般感觉不适）的牙科感染、已扩散到周围组织的牙科感染，以及无法立即进行牙科治疗的牙科感染，医生和牙医给予青霉素、阿莫西林、阿奇霉素或克林霉素。</p>
+<p>患有某些心脏疾病的人或某些免疫力低下的人以及接受假体关节手术的患者都应使用抗生素来预防心脏感染（心内膜炎）或可能由某些侵入性牙科手术引起的关节感染。</p>
+<h5 id="h02-h206">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>口腔健康： 该资料提供来自美国牙科协会有关口腔健康的信息，以及有关如何找到牙医和何时看牙医的建议。</li>
+</ol>
+<h4 id="h02-h207">牙折、牙松动和牙脱位</h4>
+<p>牙折、牙松动和牙脱位是需要立即关注的口腔急症。当人们的口腔遭受猛烈打击时，牙齿通常会折断（牙折）、松动或脱位（撕脱）。有时，先前有问题的牙齿咀嚼时会折断或松动。</p>
+<h5 id="h02-h208">牙折</h5>
+<p>上前牙容易受外伤而发生牙折。咀嚼时或进冷食时发生的一过性剧烈疼痛，可能是口腔某处存在牙齿不完全骨折所引起的。只要牙齿只是折裂、而折裂的部位还未撕脱，可以通过简单的修复治疗来保存患牙。更大范围的牙折需要牙冠，不论是否进行根管治疗。</p>
+<p>如果牙齿受伤后并未出现对空气刺激的敏感，这就说明损伤很可能只累及了牙齿最外层的牙釉质。只要牙釉质还留有一部分，都不必急着处理。若牙折累及了牙齿中间的牙本质层，则通常在受到空气刺激和/或进食时会发生疼痛，因此这类患者会很快到口腔诊所来寻求帮助。若牙折累及了最内层牙髓，则可在折裂处观察到一小红点和少量的出血。在牙髓坏死之前应行根管治疗以避免出现疼痛。</p>
+<p>牙齿的分层</p>
+<h5 id="h02-h209">牙松动</h5>
+<p>如果受伤导致牙槽骨内的牙齿松动，或者如果周围的牙龈组织大量出血，应立即就医，因为牙根或者牙槽骨可能发生折断。重新复位并快速稳定的松动牙齿通常可以永久保留。口腔前部的乳牙受损松动后，通常可将其拔除以防危及恒牙。</p>
+<h5 id="h02-h210">牙脱位</h5>
+<p>乳牙或恒牙脱位的患者应立即送往牙医诊所。脱位的乳牙不应重新植入，因为可能会感染，重新植入这些牙齿可能会干扰恒牙的萌出。但是，恒牙脱位需要立即得到治疗。</p>
+<p>如果可能，恒牙应立即放回其牙槽内（不接触根部）。牙齿应在冷水下轻轻冲洗 10
+秒钟，但不得擦洗，因为擦洗会去除牙根上有助于牙齿重新附着的组织。如果患者无法将牙齿重新放回牙槽，应用湿纸巾将牙齿包起来，或放在装有牛奶的玻璃瓶中，拿给牙医。（牛奶可提供滋养牙齿的良好环境。）
+或者，如果患者有意识并且不太可能吸入或吞咽该牙齿，则可在送往牙科诊室的过程中，将牙齿放在患者口腔中。</p>
+<p>如果无法找到脱位的牙齿，牙齿可能已吸入肺部（误吸）或意外吞咽。可进行胸部 X 光检查，寻找肺部的牙齿，但吞咽牙齿没有伤害，通常不需要进行 X
+光检查来寻找消化道中的牙齿。重新植入脱位牙齿的患者通常需要服用多天抗生素。如果牙齿接触到污垢，医生通常会评估患者对破伤风的免疫状态。</p>
+<p>如果在 30 分钟至 1 个小时内重新植入脱位牙齿，则其重新附着在牙槽内的可能性就很大。30
+分钟后，牙齿在牙槽外的时间拖得越久，长期成功存活的希望越小。牙医往往将再植牙与周围的牙齿拴在一起，固定 7～10
+天。如果牙齿周围的牙槽骨也发生骨折，固定的时间则更长，为 6～10 周。再植牙最终都需要做根管治疗。</p>
+<p>您知道吗……</p>
+<ul>
+<li>在将脱位的牙齿交给牙医前，可以使用装有牛奶的容器将脱位的牙齿进行保存运输。</li>
+</ul>
+<h5 id="h02-h211">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>口腔健康： 该资源提供了美国牙科协会关于常见牙科急症的更多信息，以及关于如何找到牙医和何时看牙医的建议。</li>
+</ol>
+<h4 id="h02-h212">颌骨脱位</h4>
+<p>颌骨脱臼（下颌骨脱位）通常是非常疼痛的、需要医生或牙医及时关注的口腔急症。嘴巴无法闭合，下颌可能扭至一边。下颌脱臼有时是由于外伤引起的，但通常是由于过度张大嘴巴造成的（例如，在打呵欠、咬大三明治、呕吐或进行牙科手术期间）。</p>
+<p>颌骨脱位更容易发生在那些有颌骨松弛（过度活动）病史的患者中，这可能是由颞下颌关节紊乱所致。</p>
+<p>医生或者牙医通常用手将脱位的下颌骨复位。</p>
+<p>把脱臼下巴恢复原位</p>
+<p>用纱布包裹好手指后，医生或牙医把大拇指伸进下臼齿。他们把其余四个手指放在下颌底部。他们将后面的牙齿摁下，并将下巴抬起直到颚骨返回到正常的位置。</p>
+<p>巴唐氏包扎法</p>
+<p>巴唐氏包扎法用于骨折或脱位后暂时固定下巴。</p>
+<p>一旦颌骨回到原位，医生有时可使用巴唐氏包扎法（见图）来限制颌骨的活动，以便在下颌关节炎症消退期间防止再次发生错位。同时，患者在至少 6
+周内应注意避免张口太大。当预期要打哈欠，人们应该把自己的拳头放在下颏，防止张口太大。人们必须将减自己的食物切成小块。对于有 1
+个以上脱位的人，可能需要进行手术，以减少将来脱位的风险。例如，可以缩短连接颌骨和颅骨的韧带（位于颞颌关节），从而紧固关节。</p>
+<h4 id="h02-h213">口腔治疗后的并发症</h4>
+<p>牙科手术后的并发症包括肿胀和疼痛、出血、干槽症、骨髓炎和颌骨坏死，是另一组口腔急症，需要立即引起注意。</p>
+<h5 id="h02-h214">肿胀和疼痛</h5>
+<p>一般患者在治疗牙齿之后会出现肿胀症状，尤其在拔牙及牙周手术的病人。用冰块或装有冷冻豌豆或冰冻玉米的塑料袋（可根据脸型改变形状）敷在脸部有利于减轻上述症状。可在头
+18 小时使用冰疗法。应每小时或每两小时在脸颊上冰敷 25 分钟。如果 3 天后肿胀不仅没有消退反而更为加重，则可提示感染的存在，患者应及时与牙医联系。</p>
+<p>牙科手术后疼痛可能是中度至重度。患者可以服用各种止痛药。</p>
+<h5 id="h02-h215">出血</h5>
+<p>拔牙后出血十分常见。由于少量血可能混合唾液，血液看起来比实际更多，因此口腔中的出血现象可能看似更加严重。在第一个小时内，保持手术部位压力稳定通常便可止血，一般做法是让患者咬住一块纱布。患者可能需要重复此过程
+2 或 3
+次。务必使纱布（或茶包）在至少一个小时内保持固定。大部分出血问题的发生是因为患者不停地取下纱布看出血是否已止住。如果数小时后出血仍未停止，则应通知牙医。牙医可能需要清洁出血部位，并进行手术缝合。</p>
+<p>长期服用抗凝药（预防血栓），例如华法林或阿司匹林（就算是每隔几天吃一片）的患者应在手术前的一周内即通知牙医，因为这些药物有增加出血的倾向，可能会造成危险。在咨询牙医后，患者的医生可能在手术前的几天中调整药物的剂量或暂时停用该药物。</p>
+<h5 id="h02-h216">干槽症（牙槽炎）</h5>
+<p>在下后牙被拔除并且牙槽内血凝块消失后，有可能会出现干槽症（牙槽骨面暴露，影响伤口愈合）。其典型表现是，拔牙后两或三天，不适症状逐渐减轻后又突然加重，有时还可出现耳痛。虽说在一到两周内该症状可自行消失，但是，牙医可在牙槽窝内放置麻醉纱条以缓解疼痛。牙医每日至每隔
+1 至 3
+日更换纱条，直到将纱布取下数小时后不再感到疼痛。或者，牙医经常使用不需要移除的商品化敷料，其除了麻醉剂外，还含有抗菌剂和止痛药。如果需要额外的疼痛缓解，可口服非甾体类抗炎药
+(NSAID)。</p>
+<p>干槽症在吸烟者中更为常见。如果有可能，在拔牙完成之前和之后的几天内不应吸烟。女性（尤其是使用口服避孕药的妇女）也有很高的患干槽症的比率。</p>
+<h5 id="h02-h217">骨髓炎</h5>
+<p>骨髓炎是一种通常由细菌引起的骨感染。当骨髓炎发生于口腔时，通常为下颌骨感染。人们通常有发烧，并且受影响区域有触痛和肿胀。医生或牙医可采用
+X-线来作出诊断。骨髓炎患者需较长时间服用抗生素。</p>
+<h5 id="h02-h218">颌骨坏死</h5>
+<p>颌骨坏死是颌骨透过牙龈组织暴露之后，部分区域骨骼坏死的一种疾病。颌骨坏死时通常会伴有牙齿松动、感染或者溢脓。这种疾病通常在以下情况后出现：</p>
+<ul>
+<li>
+<p>拔牙</p>
+</li>
+<li>
+<p>外伤</p>
+</li>
+<li>
+<p>头颈部放疗（放射性骨坏死）</p>
+</li>
+<li>
+<p>长期大剂量使用二膦酸盐</p>
+</li>
+</ul>
+<p>颌骨坏死也可能自发出现。这种疾病在某些使用增强骨骼药物的患者中会出现。最常见的此类药物是双膦酸盐，如阿仑膦酸钠、利塞膦酸盐、伊班膦酸盐、唑来膦酸。在接受下颌口腔手术同时静脉注射双膦酸盐的患者中，或是先前通过静脉已经接受高剂量的双膦酸盐患者中（常见于某些癌症治疗），或是已经长时间服用双磷酸盐患者中，双磷酸盐类药物导致颌骨坏死的风险似乎更高。在较短的时间内服用标准剂量的双膦酸盐治疗骨质疏松症的人，颌骨坏死的风险要低得多（约千分之一）。</p>
+<p>治疗通常包括刮除一些受损的骨头（清创术），口服抗生素以及使用抗菌口腔清洗剂。</p>
+<h4 id="h02-h219">药物相关性颌骨坏死 (MRONJ)</h4>
+<h5 id="h02-h220">（颌骨的药物相关性坏死 (MRON)）</h5>
+<p>药物相关性颌骨坏死 (MRONJ) 是在既往或正在使用某些药物的患者中发生的上下颚骨区域（通过牙龈组织暴露）的骨性死亡。可伴或不伴疼痛。</p>
+<p>MRONJ
+是一种罕见的潜在衰弱性疾病，表现为曾使用或正在使用治疗骨质疏松症或其他骨骼疾病的药物（尤其是二膦酸盐）的患者出现骨不愈合。使用抑制新血管生长的抗癌药物的患者也可能发生
+MRONJ。这种疾病与放射性骨坏死（由头颈部放疗引起的类似疾病）和颌骨坏死 (ONJ) 不同，后者没有药物相关原因。</p>
+<p>MRONJ 可自发发生，也可在拔牙、牙齿或下颌损伤后发生。下颌（下颌骨）最常受到影响，因为其血供较上颌（上颌骨）少。在某些情况下，MRONJ
+可能是一种称为骨髓炎的骨感染，而不是真正的骨坏死，尤其是在使用双膦酸盐后发生。</p>
+<p>大多数 MRONJ 发生在通过静脉接受高剂量双膦酸盐治疗癌症的患者中。口服双膦酸盐治疗绝经后骨质疏松症的患者也报告发生
+MRONJ。在第二类人群中，MRONJ
+的总体患病风险非常低。但是，医生鼓励任何需要口腔手术的患者在开始双磷酸盐治疗前完成口腔手术，并在使用双磷酸盐药物期间，保持良好的口腔卫生、定期做牙科护理。</p>
+<h5 id="h02-h221">MRONJ 的症状和体征</h5>
+<p>药物相关性颌骨坏死可能长期存在而不引起任何症状。典型症状包括疼痛、骨外露处有充满脓液的分泌物，通常见于下颌（下颌骨）或（更少见的）上颌（上颌骨）。牙齿和牙龈可能受累。瘘管是引流脓液的异常通道，有可能发生。</p>
+<h5 id="h02-h222">MRONJ 的诊断</h5>
+<ul>
+<li>医师的评估</li>
+</ul>
+<p>当颌骨中存在暴露的坏死（死亡）骨至少 8 周时，医生诊断为药物相关性颌骨坏死。</p>
+<h5 id="h02-h223">MRONJ 的治疗</h5>
+<ul>
+<li>
+<p>有限清创（清除受损或死亡组织）</p>
+</li>
+<li>
+<p>抗生素</p>
+</li>
+<li>
+<p>抗菌漱口液（如含氯己定的漱口液）</p>
+</li>
+</ul>
+<p>由于药物相关性颌骨坏死 (MRONJ) 的治疗颇具挑战性，因此应该由有 MRONJ 治疗经验的口腔外科医生负责。</p>
+<p>由于手术切除颌骨受累区域可能会使病情恶化，医生通常不会建议将其作为初始治疗。</p></div>
+<div class="pager"><a href="section_01.html"><span class="dir">上一节</span>儿童健康</a><a href="section_03.html" style="text-align:right"><span class="dir">下一节</span>女性健康</a></div>
+</div>
+<button class="totop" id="totop" onclick="scrollTo(0,0)" title="回到顶部">↑</button>
+<script>
+(function(){
+  // 跨页锚点：直接定位，不要从顶部缓慢滑下来
+  if(location.hash){
+    var hit=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(hit){
+      var sb=document.documentElement.style.scrollBehavior;
+      document.documentElement.style.scrollBehavior='auto';
+      hit.scrollIntoView();
+      setTimeout(function(){document.documentElement.style.scrollBehavior=sb||'';},0);
+    }
+  }
+  var bar=document.getElementById('bar'),totop=document.getElementById('totop');
+  function onScroll(){
+    var h=document.documentElement;
+    var top=h.scrollTop||document.body.scrollTop;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(top/max*100):0)+'%';
+    totop.classList.toggle('show',top>600);
+    spy();
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // 字号
+  function setFs(d){
+    var cur=parseFloat(getComputedStyle(document.body).fontSize);
+    var n=Math.min(22,Math.max(14,cur+d*0.5));
+    document.body.style.fontSize=n+'px';
+    localStorage.setItem('docfs',n);
+  }
+  window.setFs=setFs;
+  var saved=localStorage.getItem('docfs');
+  if(saved) document.body.style.fontSize=saved+'px';
+
+  // 页码
+  var pgOn=localStorage.getItem('showpg')==='1';
+  function applyPg(){
+    document.body.classList.toggle('hide-pg',!pgOn);
+    document.getElementById('pgBtn').classList.toggle('on',pgOn);
+  }
+  window.togglePg=function(){pgOn=!pgOn;localStorage.setItem('showpg',pgOn?'1':'0');applyPg();};
+  applyPg();
+
+  // 目录筛选
+  var f=document.getElementById('olFilter');
+  f.addEventListener('input',function(){
+    var v=f.value.trim();
+    document.querySelectorAll('#outline details').forEach(function(d){
+      d.classList.toggle('hidden', v && d.textContent.indexOf(v)<0);
+      if(v) d.open=true;
+    });
+    document.querySelectorAll('#outline .leaf').forEach(function(a){
+      a.classList.toggle('hidden', v && a.textContent.indexOf(v)<0);
+    });
+  });
+
+  // 滚动高亮
+  var links={},ids=[];
+  document.querySelectorAll('#outline a[href^="#"]').forEach(function(a){
+    var id=a.getAttribute('href').slice(1); links[id]=a; ids.push(id);
+  });
+  var current=null;
+  function spy(){
+    var best=null;
+    for(var i=0;i<ids.length;i++){
+      var el=document.getElementById(ids[i]);
+      if(!el) continue;
+      if(el.getBoundingClientRect().top<120) best=ids[i]; else break;
+    }
+    if(best===current) return; current=best;
+    document.querySelectorAll('#outline a.active').forEach(function(a){a.classList.remove('active');});
+    if(best&&links[best]){
+      links[best].classList.add('active');
+      var d=links[best].closest('details'); if(d&&!d.open) d.open=true;
+    }
+  }
+
+  // 移动端点目录后关闭
+  document.querySelectorAll('#outline a').forEach(function(a){
+    a.addEventListener('click',function(){document.body.classList.remove('nav-open');});
+  });
+})();
+</script>
+</body></html>

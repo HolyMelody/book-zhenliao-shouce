@@ -1,0 +1,4102 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>默沙东诊疗手册 · 家庭版 · 营养</title><style>
+:root{
+  --bg:#f5f6f8; --paper:#ffffff; --ink:#1b1f24; --ink2:#454c54; --muted:#8b929b;
+  --line:#e9ebef; --accent:#0b6b62; --accent-soft:#e9f4f1; --warn:#b42318; --warn-soft:#fff5f4;
+  --shadow:0 1px 2px rgba(16,24,40,.04), 0 10px 30px rgba(16,24,40,.05);
+  --fs:17px; --lh:1.9; --sw:304px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:var(--fs);line-height:var(--lh);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* 顶栏 */
+.topbar{position:fixed;inset:0 0 auto 0;height:56px;z-index:60;display:flex;align-items:center;gap:12px;
+  padding:0 18px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tb-back{font-size:13.5px;color:var(--ink2);white-space:nowrap;padding:6px 10px;border-radius:8px}
+.tb-back:hover{background:#f0f2f5;text-decoration:none}
+.tb-title{font-size:14.5px;font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+.tb-tools{display:flex;align-items:center;gap:4px}
+.tb-btn{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:8px;height:30px;min-width:30px;
+  padding:0 8px;font-size:13px;cursor:pointer;line-height:1}
+.tb-btn:hover{background:#f4f6f8;border-color:#dfe3e8}
+.tb-btn.on{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:transparent}
+.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .1s linear}
+
+/* 侧栏 */
+.sidebar{position:fixed;top:56px;left:0;bottom:0;width:var(--sw);padding:16px 12px 48px;overflow-y:auto;
+  border-right:1px solid var(--line);background:var(--bg);z-index:40}
+.sidebar::-webkit-scrollbar{width:8px}
+.sidebar::-webkit-scrollbar-thumb{background:#d8dce1;border-radius:8px}
+.ol-head{font-size:12px;letter-spacing:.12em;color:var(--muted);margin:4px 0 8px 10px}
+.ol-filter{width:100%;padding:8px 11px;border:1px solid var(--line);border-radius:9px;margin-bottom:12px;
+  font-size:13px;background:#fff;color:var(--ink);outline:none}
+.ol-filter:focus{border-color:#bfe0d8;box-shadow:0 0 0 3px var(--accent-soft)}
+.outline{font-size:13.5px;line-height:1.55}
+.outline details{margin:0}
+.outline summary{list-style:none;cursor:pointer;padding:7px 10px;border-radius:8px;font-weight:600;color:#2b3238;
+  display:flex;gap:7px;align-items:flex-start}
+.outline summary::-webkit-details-marker{display:none}
+.outline summary:before{content:"▸";font-size:10px;color:#aab1b9;line-height:1.9;flex:none;display:inline-block;transition:transform .15s}
+.outline details[open]>summary:before{transform:rotate(90deg)}
+.outline summary:hover{background:#eceff2}
+.outline .leaf{display:block;padding:7px 10px;border-radius:8px;color:var(--ink2);font-weight:600}
+.outline .leaf:hover{background:#eceff2;text-decoration:none}
+.outline .sub{padding:2px 0 8px 0}
+.outline .sub a{display:block;padding:5px 10px 5px 22px;border-radius:8px;color:#3d444c;font-size:13px;
+  line-height:1.5;font-weight:600}
+.outline .sub a.lv4{padding-left:34px;font-size:12.5px;color:#6f777f;font-weight:400}
+.outline .sub a.lv4:hover{color:#2b3238}
+.outline .sub a.lv5,.outline .sub a.lv6{display:none}
+.outline .sub a:hover{background:#eceff2;text-decoration:none}
+.outline a.active{background:var(--accent-soft)!important;color:var(--accent)!important;font-weight:600}
+.outline .hidden{display:none}
+
+/* 正文 */
+.main{margin-left:var(--sw);padding:78px 32px 120px}
+.doc{width:100%;max-width:860px;margin:0 auto;word-wrap:break-word;overflow-wrap:break-word;background:var(--paper);border-radius:16px;padding:56px 64px 88px;box-shadow:var(--shadow)}
+.doc>:first-child{margin-top:0}
+.doc h1{font-size:31px;line-height:1.32;font-weight:700;letter-spacing:-.01em;margin:0 0 10px}
+.doc h2{font-size:23px;line-height:1.45;font-weight:700;margin:2.4em 0 .7em;padding-bottom:.45em;border-bottom:1px solid var(--line)}
+.doc h3{font-size:19.5px;line-height:1.5;font-weight:700;margin:2.1em 0 .5em;scroll-margin-top:72px}
+.doc h4{font-size:17.5px;line-height:1.55;font-weight:600;margin:1.8em 0 .4em;color:#20272e;scroll-margin-top:72px}
+.doc h5{font-size:16px;line-height:1.6;font-weight:600;margin:1.6em 0 .3em;color:#586470}
+.doc p.cap{font-size:15px;line-height:1.85;color:#59636d;margin:1.2em 0 .2em;font-weight:600}
+.doc p.cap+ p{margin-top:.2em}
+.doc h6{font-size:14px;line-height:1.6;font-weight:600;margin:1.4em 0 .2em;color:#7d8791}
+.doc h2:first-of-type{margin-top:1.4em}
+.doc [id]{scroll-margin-top:74px}
+.doc p:has(> a[id]:only-child){margin:0}
+.doc p{margin:0 0 1.05em}
+.doc ul,.doc ol{margin:0 0 1.15em;padding-left:1.45em}
+.doc li{margin:.28em 0}
+.doc li>p{margin:0 0 .3em}
+.doc strong{font-weight:600;color:#101418}
+.doc em{font-style:normal;color:#2a3138;background:#fbf7ea;padding:0 .1em;border-radius:2px}
+.doc blockquote{margin:1.4em 0;padding:14px 18px;background:#f7faf9;border-left:3px solid #9dd0c5;
+  border-radius:0 10px 10px 0;color:var(--ink2);font-size:15.5px;line-height:1.8}
+.doc blockquote p:last-child{margin-bottom:0}
+.doc h1+blockquote{margin:14px 0 30px;padding:14px 18px;background:#fafbfc;border:1px solid var(--line);
+  border-left:3px solid #e2e6ea;border-radius:10px;font-size:13px;line-height:2.05;color:var(--muted)}
+.doc code{background:#f1f3f5;padding:.12em .38em;border-radius:4px;font-size:.9em;font-family:ui-monospace,Consolas,monospace}
+.doc hr{border:none;border-top:1px solid var(--line);margin:2.2em 0}
+.doc img{max-width:100%;height:auto;border-radius:10px}
+.table-wrap{overflow-x:auto;margin:1.4em 0;border:1px solid var(--line);border-radius:10px;-webkit-overflow-scrolling:touch}
+.doc table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.7}
+.doc th,.doc td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.doc th{background:#f7f9fa;font-weight:600;white-space:nowrap}
+.doc tr:last-child td{border-bottom:none}
+
+/* 页码标记 */
+.pgmark{display:flex;align-items:center;gap:14px;margin:26px 0 18px;color:#c2c8cf;
+  font-size:11px;letter-spacing:.14em;user-select:none;font-variant-numeric:tabular-nums}
+.pgmark:before,.pgmark:after{content:"";flex:1;height:1px;background:var(--line)}
+body.hide-pg .pgmark{display:none}
+
+/* 前置页折叠 */
+.front{background:#fafbfc;border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin:18px 0 26px}
+.front summary{cursor:pointer;font-size:13.5px;color:var(--muted);list-style:none}
+.front summary::-webkit-details-marker{display:none}
+.front summary:before{content:"▸ "}
+.front[open] summary:before{content:"▾ "}
+.front .inner{margin-top:14px;font-size:14px;color:var(--muted);line-height:1.8}
+.front .inner h1,.front .inner h2,.front .inner h3{font-size:15px;margin:.8em 0 .3em;border:none;padding:0}
+.front .inner .pgmark{margin:12px 0 10px}
+
+/* 翻页 */
+.pager{max-width:860px;margin:22px auto 0;display:flex;gap:12px;justify-content:space-between}
+.pager a{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 18px;
+  font-size:14px;box-shadow:var(--shadow)}
+.pager a:hover{border-color:#bfe0d8;text-decoration:none}
+.pager .dir{display:block;font-size:12px;color:var(--muted);margin-bottom:2px}
+
+.totop{position:fixed;right:26px;bottom:26px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--ink2);font-size:17px;cursor:pointer;box-shadow:var(--shadow);z-index:50;display:none}
+.totop.show{display:block}
+
+/* 导航首页 */
+.nav{max-width:1080px;margin:0 auto;padding:52px 24px 96px}
+.hero{padding:8px 4px 26px}
+.hero .kicker{font-size:12.5px;letter-spacing:.16em;color:var(--accent);margin-bottom:10px}
+.hero h1{margin:0 0 10px;font-size:34px;line-height:1.3;letter-spacing:-.015em}
+.hero p{margin:0;color:var(--ink2);font-size:15.5px;max-width:640px}
+.searchbox{margin-top:22px;display:flex;gap:10px;max-width:720px}
+.searchbox input{flex:1;padding:15px 18px;border:1px solid var(--line);border-radius:12px;font-size:16px;
+  background:#fff;box-shadow:var(--shadow);outline:none;color:var(--ink)}
+.searchbox input:focus{border-color:#bfe0d8;box-shadow:0 0 0 4px var(--accent-soft)}
+.searchbox button{padding:15px 24px;border:none;border-radius:12px;background:var(--accent);color:#fff;
+  font-size:15px;font-weight:600;cursor:pointer}
+.results{margin-top:14px;max-width:720px}
+.result{display:block;background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 15px;margin:7px 0;font-size:14.5px}
+.result:hover{border-color:#bfe0d8;text-decoration:none}
+.result .meta{color:var(--muted);font-size:12.5px;margin-left:8px}
+
+.danger{background:var(--warn-soft);border:1px solid #f6d5d2;border-radius:14px;padding:18px 22px;margin:8px 0 4px}
+.danger h3{color:var(--warn);margin:0 0 8px;font-size:15.5px}
+.danger ul{margin:0;padding-left:20px;font-size:14.5px;color:#5d3430;line-height:1.85}
+
+.sec{margin-top:44px}
+.sec h2{font-size:19px;margin:0 0 4px;font-weight:700}
+.sec .hint{font-size:13.5px;color:var(--muted);margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;color:var(--ink2);border:1px solid var(--line);border-radius:20px;padding:7px 15px;
+  font-size:13.5px;cursor:pointer}
+.chip:hover{background:var(--accent-soft);border-color:#bfe0d8;color:var(--accent)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+.tile h3{margin:0 0 4px;font-size:15.5px;display:flex;align-items:center;gap:8px;font-weight:600}
+.tile h3 .ico{font-size:15px;opacity:.9}
+.tile p{margin:0;font-size:13px;color:var(--muted);line-height:1.65}
+.tile-link{display:block;position:relative;transition:border-color .15s,transform .15s}
+.tile-link:after{content:"→";position:absolute;right:16px;top:14px;color:#c8d0d4;font-size:15px}
+.tile-link:hover:after{color:var(--accent)}
+.tile-link:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px)}
+.tile-link h3{margin-bottom:6px}
+.crow{display:flex;gap:14px;padding:9px 2px;border-bottom:1px solid var(--line);font-size:14px;align-items:baseline}
+.crow:last-child{border-bottom:none}
+.cname{width:112px;flex:none;color:var(--ink);font-weight:600;font-size:13.5px}
+.clinks{display:flex;flex-wrap:wrap;gap:5px 7px}
+.clinks a{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;line-height:1.7;
+  background:#eff2f4;color:#5c656d;transition:background .12s,color .12s}
+.clinks a.l{background:#f6f1ea;color:#7b6a54}
+.clinks a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.catlist{background:#fff;border:1px solid var(--line);border-radius:13px;padding:6px 20px;box-shadow:var(--shadow)}
+.tile .links{display:flex;flex-wrap:wrap;gap:6px 12px}
+.tile .links a{font-size:13px;color:var(--ink2)}
+.tile .links a:hover{color:var(--accent)}
+
+/* 首页核心关注九宫格 */
+.coregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.core{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 16px 14px;
+  position:relative;transition:border-color .15s,transform .15s,box-shadow .15s}
+.core:hover{border-color:#bfe0d8;text-decoration:none;transform:translateY(-1px);
+  box-shadow:0 6px 18px rgba(16,24,40,.06)}
+.core .n{display:block;font-size:11px;letter-spacing:.12em;color:#b0b7bf;margin-bottom:7px;
+  font-variant-numeric:tabular-nums}
+.core b{display:block;font-size:15.5px;font-weight:600;color:var(--ink)}
+.core em{display:block;font-style:normal;font-size:13px;color:var(--muted);line-height:1.6;margin-top:4px}
+.core:after{content:"→";position:absolute;right:14px;top:14px;color:#d2d8dd;font-size:13px}
+.core:hover:after{color:var(--accent)}
+.tailnote{margin:14px 0 0;font-size:13px;color:var(--muted);line-height:1.7}
+.tailnote a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+@media (max-width:760px){
+  .coregrid{grid-template-columns:repeat(2,1fr)}
+  .core{padding:13px 14px}
+}
+@media (max-width:470px){
+  .coregrid{grid-template-columns:1fr}
+}
+.bookrow{display:flex;align-items:flex-start;gap:16px;background:#fff;border:1px solid var(--line);
+  border-radius:13px;padding:18px 20px;margin-bottom:10px;box-shadow:var(--shadow)}
+.bookrow .num{font-size:12px;color:var(--muted);letter-spacing:.1em;padding-top:3px;width:26px;flex:none}
+.bookrow h3{margin:0 0 4px;font-size:16px}
+.bookrow p{margin:0 0 8px;font-size:13.5px;color:var(--muted);line-height:1.65}
+.bookrow .tag{color:#9aa2ab!important;font-size:12.5px!important;margin-top:6px!important}
+.bookrow .open{font-size:13.5px;white-space:nowrap;padding-top:2px}
+.steps{counter-reset:s}
+.steps li{margin:.5em 0;font-size:14.5px;color:var(--ink2)}
+.foot{margin-top:52px;font-size:12.5px;color:var(--muted);line-height:1.9;border-top:1px solid var(--line);padding-top:20px}
+.notice{font-size:13px;color:var(--muted);margin-top:8px}
+
+.menu-btn{display:none}
+@media (max-width:1000px){
+  :root{--sw:0px}
+  .sidebar{transform:translateX(-100%);transition:transform .22s ease;width:290px;background:#fff}
+  body.nav-open .sidebar{transform:none;box-shadow:0 10px 40px rgba(0,0,0,.14)}
+  .main{margin-left:0;padding:74px 14px 100px}
+  .doc{padding:30px 22px 56px;border-radius:12px}
+  .doc h1{font-size:25px}.doc h2{font-size:20px}.doc h3{font-size:18px}.doc h4{font-size:16.5px}
+  .tb-title{display:none}
+  .menu-btn{display:inline-block}
+  .nav{padding:34px 16px 80px}
+  .hero h1{font-size:26px}
+  .searchbox{flex-direction:column}
+  .bookrow{flex-direction:column;gap:10px}
+}
+@media print{
+  .topbar,.sidebar,.pager,.totop,.front{display:none}
+  .main{margin:0;padding:0}
+  .doc{box-shadow:none;padding:0;max-width:none}
+  .pgmark{color:#999}
+}
+</style></head><body class="hide-pg">
+<div class="topbar">
+  <button class="tb-btn menu-btn" onclick="document.body.classList.toggle('nav-open')" title="目录">☰</button>
+  <a class="tb-back" href="../index.html">← 首页</a>
+  <div class="tb-title">默沙东诊疗手册 · 家庭版 · 营养</div>
+  <div class="tb-tools">
+    <button class="tb-btn" onclick="setFs(-1)" title="缩小字号">A－</button>
+    <button class="tb-btn" onclick="setFs(1)" title="放大字号">A＋</button>
+    <button class="tb-btn" id="pgBtn" onclick="togglePg()" title="显示/隐藏原书页码">页码</button>
+  </div>
+  <div class="progress"><i id="bar"></i></div>
+</div>
+<aside class="sidebar" id="sidebar">
+  <div class="ol-head">本页目录</div>
+  <input id="olFilter" class="ol-filter" placeholder="筛选标题…">
+  <nav class="outline" id="outline"><details open><summary>营养</summary><div class="sub"><a class="lv3" href="#h23-h2">营养概述</a><a class="lv4" href="#h23-h3">营养概述</a><a class="lv4" href="#h23-h17">维生素和矿物质</a><a class="lv4" href="#h23-h20">纤维</a><a class="lv4" href="#h23-h21">卡路里</a><a class="lv4" href="#h23-h23">营养需求</a><a class="lv4" href="#h23-h25">食品添加剂和污染物</a><a class="lv3" href="#h23-h32">矿物质</a><a class="lv4" href="#h23-h33">矿物质概述</a><a class="lv4" href="#h23-h37">铬缺乏症</a><a class="lv4" href="#h23-h38">铬过量</a><a class="lv4" href="#h23-h39">铜缺乏</a><a class="lv4" href="#h23-h43">铜过量</a><a class="lv4" href="#h23-h46">WILSON病</a><a class="lv4" href="#h23-h51">氟化物缺乏</a><a class="lv4" href="#h23-h52">氟化物过量</a><a class="lv4" href="#h23-h53">碘缺乏症</a><a class="lv4" href="#h23-h57">碘过量</a><a class="lv4" href="#h23-h60">铁缺乏症</a><a class="lv4" href="#h23-h65">铁过量</a><a class="lv4" href="#h23-h66">硒缺乏症</a><a class="lv4" href="#h23-h67">硒过量</a><a class="lv4" href="#h23-h68">锌缺乏症</a><a class="lv4" href="#h23-h72">锌过量</a><a class="lv3" href="#h23-h75">营养支持</a><a class="lv4" href="#h23-h76">营养支持的概述</a><a class="lv4" href="#h23-h79">管饲</a><a class="lv4" href="#h23-h87">静脉营养</a><a class="lv4" href="#h23-h93">濒死或严重痴呆患者的营养支持</a><a class="lv3" href="#h23-h94">营养不良</a><a class="lv4" href="#h23-h95">营养不良</a><a class="lv3" href="#h23-h110">维生素</a><a class="lv4" href="#h23-h111">维生素概述</a><a class="lv4" href="#h23-h115">叶酸缺乏症</a><a class="lv4" href="#h23-h121">烟酸缺乏症</a><a class="lv4" href="#h23-h127">烟酸过量</a><a class="lv4" href="#h23-h129">核黄素缺乏症</a><a class="lv4" href="#h23-h135">硫胺素缺乏症</a><a class="lv4" href="#h23-h145">维生素 A 缺乏症</a><a class="lv4" href="#h23-h151">维生素 A 过量</a><a class="lv4" href="#h23-h156">维生素 B6 缺乏症</a><a class="lv4" href="#h23-h161">维生素 B6 过量</a><a class="lv4" href="#h23-h166">维生素 B12 缺乏症</a><a class="lv4" href="#h23-h175">维生素 C 缺乏症</a><a class="lv4" href="#h23-h183">维生素 C 过量</a><a class="lv4" href="#h23-h185">维生素 D 缺乏症</a><a class="lv4" href="#h23-h195">维生素 D 过量</a><a class="lv4" href="#h23-h200">维生素 E 缺乏症</a><a class="lv4" href="#h23-h205">维生素 E 过量</a><a class="lv4" href="#h23-h210">维生素 K 缺乏症</a><a class="lv4" href="#h23-h215">维生素 K 过量</a></div></details></nav>
+</aside>
+<div class="main">
+
+<div class="doc" id="doc"><h2 id="h23-h1">营养</h2>
+<h3 id="h23-h2">营养概述</h3>
+<p>疾病</p>
+<h4 id="h23-h3">营养概述</h4>
+<p>营养是消化、吸收和利用营养素的过程，这些营养素是人体生长、发育以及维持生命所必需的。</p>
+<p>为了得到足够以及合适的营养，人体需要进食健康的食物，这些食物由各种不同的营养素（食物中能够营养人体的物质）组成。健康的饮食能使人们保持理想的体重和身体成分（体内脂肪与肌肉的百分比），维持日常体力和脑力活动，并最大限度降低发生疾病和残疾的风险。</p>
+<p>美国农业部 (USDA) 发布的《美国居民膳食指南
+2025-2030》指出：“美国家庭必须优先考虑以全天然、营养丰富的食物为基础的饮食——蛋白质、乳制品、蔬菜、水果、健康脂肪和全谷物。”
+根据该指南，构成健康饮食结构的核心元素包括内容：</p>
+<ul>
+<li>
+<p>所有类型的蔬菜：深绿色；红色和橙色；豆类、豌豆和扁豆；淀粉；以及其他蔬菜</p>
+</li>
+<li>
+<p>水果，尤其是全果</p>
+</li>
+<li>
+<p>谷物，至少一半为全谷物</p>
+</li>
+<li>
+<p>乳制品，包括脱脂或低脂牛奶、酸奶和奶酪，和/或使用无乳糖和强化型的豆奶和酸奶作为替代品</p>
+</li>
+<li>
+<p>蛋白质食物，包括瘦肉、禽肉和蛋类；海鲜；豆类、豌豆和扁豆；坚果、籽类和豆制品</p>
+</li>
+<li>
+<p>油类，包括植物油以及海鲜、坚果等食物中的油</p>
+</li>
+</ul>
+<p>过量进食可能导致肥胖症。大量摄入某些营养素（多为维生素或矿物质）可能引起有害作用（毒性）。营养素摄入不足可能导致营养不良，进而引起营养素缺乏症。</p>
+<h5 id="h23-h4">营养状况评估</h5>
+<p>为了判断人们是否摄入了适量的营养素，医生会询问他们的饮食习惯和食谱，以及进行体检，以评估其身体的组成和功能。</p>
+<p>测量<strong>身高和体重</strong> ，然后计算出<strong>体重指数（BMI）</strong> 。BMI 等于体重（千克）除以身高（米）的平方。男性和女性的 BMI 为 18.5～24.9
+通常被认为正常或健康。在美国和其他食物缺乏率低的国家，很多人的 BMI 高于
+24。保持合适的体重对于生理和心理健康都十分重要。标准身高体重对照表可用作参考，但体重指数更为可靠。</p>
+<p>但是，BMI 不能说明身体成分的差异。可以转而测量腰围；中段脂肪有时是衡量超重或内脏堆积有害脂肪的更准确指标，往往能预测发生心脏病和代谢性疾病的风险。</p>
+<p><strong>许多营养素的水平</strong>
+能在血液和细胞内测得，有时也能在组织中测得。比如，测量白蛋白（血液中的主要蛋白质）的量能够帮助我们判断人们是否缺乏蛋白质。当营养不足时，营养素的水平就会下降。然而，这些指标能否可靠地显示营养状态则可能取决于测量值所反映的物质（例如，是在细胞内还是血液中），因为与血内携带量相比，营养素的细胞水平更能反映可用或有效的营养素数量。</p>
+<h6 id="h23-h5">身体成分</h6>
+<p>身体成分通常是指体内有多少脂肪、有多少肌肉，一般表示为体脂百分比。身体成分有时通过以下方法估算</p>
+<ul>
+<li>
+<p>测量皮褶厚度</p>
+</li>
+<li>
+<p>进行生物电阻抗分析</p>
+</li>
+</ul>
+<p>测量该百分比的更精确方法包括水下称重（静流称重法）和进行双能 X 射线吸收测定 (DXA)、计算机断层扫描 (CT) 和磁共振成像
+(MRI)。然而，这些更精确的方法不易使用、成本高昂，受检者会暴露于不必要的辐射（CT 扫描），也并不总能容易提供。它们主要被应用在研究领域。</p>
+<p><strong>皮褶厚度：</strong>
+身体组成能够通过测定皮下脂肪量（皮褶厚度）来估算。将左上臂背面的皮肤褶皱（肱三头肌皮肤褶皱）拉离手臂，并用卡尺测量。男性的皮褶的正常测量值约为 1/2
+英寸，而女性正常值为 1 英寸。测量值结合左上臂的周长能够用来估算机体骨骼肌的量（无脂肪体重）。</p>
+<p><strong>生物电阻抗分析：</strong>
+是通过很小的低压电流测量人体组织的电阻。典型的方法是人赤脚站在金属踏板上，向一只脚的上方发送受检者感觉不到的电流，也向另一只脚的下方发送这种电流。人体的脂肪和骨骼的电阻比肌肉组织大得多。测量电流的电阻就能估算出身体脂肪的百分比。这种检查只需要
+1 分钟。</p>
+<p><strong>静流称重法：</strong>
+在小水池中称量水下体重，并将其与陆地体重进行比较。骨骼和肌肉都比水密度大，因此拥有高肌肉比例的人在水中会更重，而那些有高脂肪比例的人在水中称重则会更轻。尽管这种方式被认为是最准确的，但它需要特别的设备、大量的时间和专家去完成。</p>
+<p><strong>双能 X 射线吸收测量法（DXA）：</strong> 这种图像程序可准确地测定身体脂肪的量和分布。DXA 测量法所使用的辐射剂量低，是安全的。但常规使用费用太昂贵。</p>
+<p>虽然 CT 扫描和 MRI
+不属于仅为增进健康而进行的常规检查项目，但这些检查可提供最详细、最准确的身体成分分析，因为它们可以更精确地测定组织内的脂肪含量，包括肌肉和器官内的脂肪，并可将危害较大的腹部和内脏（内部器官）脂肪与危害较小的皮下（皮肤下面）脂肪区分开来。</p>
+<p>体重指数 (BMI)</p>
+<p>体重指数 (BMI)</p>
+<p>体重指数 (BMI)体重类别(BMI)| 正常* (18.5–24)| 超重 (25–29)| 肥胖：I 类 (30–34)| 肥胖：II 类
+(35–39)| 肥胖：III 类 (≥40)
+---|---|---|---|---|---
+高度| 体重
+60–61 in (152–155 cm)| 97–127 lb (44–58 kg)| 128–153 lb (58–69 kg)| 153–180 lb
+(69–82 kg)| 179–206 lb (81–93 kg)| &gt;206 lb (&gt;93 kg)
+62–63 in (157–160 cm)| 104–135 lb (47–61 kg)| 136–163 lb (62–74 kg)| 164–191
+lb (74–87 kg)| 191–220 lb (87–100 kg)| &gt;220 lb (&gt;100 kg)
+64–65 in (162–165 cm)| 110–144 lb (50–65 kg)| 145–174 lb (66–79 kg)| 174–204
+lb (79–93 kg)| 204–234 lb (93–106 kg)| &gt;234 lb (&gt;106 kg)
+66–67 in (168–170 cm)| 118–153 lb (54–69 kg)| 155–185 lb (70–84 kg)| 186–217
+lb (84–98 kg)| 216–249 lb (98–113 kg)| &gt;249 lb (&gt;113 kg)
+68–69 in (173–175 cm)| 125–162 lb (57–74 kg)| 164–196 lb (74–89 kg)| 197–230
+lb (89–104 kg)| 230–263 lb (104–119 kg)| &gt;263 lb (&gt;119 kg)
+70–71 in (178–180 cm)| 132–172 lb (60–78 kg)| 174–208 lb (79–94 kg)| 209–243
+lb (95–110 kg)| 243–279 lb (110–127 kg)| &gt;279 lb (&gt;127 kg)
+72–73 in (183–185 cm)| 140–182 lb (64–83 kg)| 184–219 lb (84–99 kg)| 221–257
+lb (100–117 kg)| 258–295 lb (117–134 kg)| &gt;295 lb (&gt;134 kg)
+74–75 in (188–190 cm)| 148–192 lb (67–87 kg)| 194–232 lb (88–105 kg)| 233–272
+lb (106–123 kg)| 272–311 lb (123–141 kg)| &gt;311 lb (&gt;141 kg)
+76 in (193 cm)| 156–197 lb (71–89 kg)| 205–238 lb (93–108 kg)| 246–279 lb
+(112–127 kg)| 287–320 lb (130–145 kg)| &gt;320 lb (&gt;145 kg)
+* 如果低于所列出的正常 BMI 值，则认为体重偏低。cm = 厘米；in = 英寸；kg = 千克；lb = 磅。</p>
+<ul>
+<li>如果低于所列出的正常 BMI 值，则认为体重偏低。cm = 厘米；in = 英寸；kg = 千克；lb = 磅。</li>
+</ul>
+<h5 id="h23-h6">饮食的组成</h5>
+<p>通常，营养素被归为两类：</p>
+<ul>
+<li>
+<p><strong>宏量营养素：</strong> 宏量营养素是日常大量需要的营养物质。它们包括蛋白质、脂肪、碳水化合物、一些矿物质和水。</p>
+</li>
+<li>
+<p><strong>微量营养素：</strong> 微量营养素是每天只需要小量的营养物质，单位为毫克（千分之一克）或微克（百万分之一克）。它们包括维生素和一些矿物质，使人体可利用宏量营养素。由于人类只需要少量的这类物质，因此这些矿物质被称为微量矿物质。</p>
+</li>
+</ul>
+<p>每消耗 1 卡路里的能量大约需要 1 毫升的水，女性每天需要大约 2.7 升水，男性每天需要大约 3.7
+升水。人体所需水量来自许多食物中本身所包含的水、饮用水果或蔬菜汁、以及不含咖啡因的咖啡或茶、水。酒精饮料和含咖啡因的咖啡、茶、苏打水可能使人们排尿更多，因此它们帮助并不大。</p>
+<p>每天饮食中所摄入的食物含有多达 10 万种物质。但只有 300 种被分类为营养物质，并且只有 45 种被分类为必需营养素：</p>
+<ul>
+<li>
+<p>维生素</p>
+</li>
+<li>
+<p>矿物质</p>
+</li>
+<li>
+<p>某些氨基酸（蛋白质的组成成分）</p>
+</li>
+<li>
+<p>某些脂肪酸（脂肪的组成成分）</p>
+</li>
+</ul>
+<p>必需营养素不能被人体合成，必须通过食物获得。</p>
+<p>身体可以从其他化合物中产生的营养素称为非必需营养素。然而，在某些情况下，如患病或压力下，身体可能无法产生足够的非必需营养素。然后，他们需要在饮食中摄入，使其成为<strong>有条件的必需营养素</strong>
+。</p>
+<p>食物中含有许多有用的成分，包括纤维（如纤维素、果胶和树胶）。</p>
+<p>食物中也含有添加剂（例如防腐剂、乳化剂、抗氧化剂和稳定剂），这些物质可改善食品的生产、加工、贮存和包装。</p>
+<p>老年化专题：营养</p>
+<p>饮食是指一个人所吃的任何食物，不考虑进食目的。对于老年人的最佳膳食还没有确定。但是，根据人体随衰老而出现的变化，随着年纪增大，人们可通过改变饮食的某些方面而受益。对于某些诸如碳水化合物和脂肪之类的营养素则不需要什么变化。</p>
+<ul>
+<li><strong>热量 ：</strong> 随着年纪的增加，人们变得更加少动，因此利用的能量也减少，这样就使得体重更容易增加。如果试图通过减少热量的摄入来避免体重的增加，那么他们就有可能无法获得足够的所需的营养素——尤其是维生素和矿物质。如果老年人仍然坚持体育活动，他们所需要的热量则可能不会改变。</li>
+<li><strong>蛋白质 ：</strong> 随着人们年龄的增长，肌肉会减少。如果老年人不摄入足够的蛋白质，那么他们有可能会损失更加多的肌肉。对于那些进食困难（例如，由于吞咽困难或者牙齿问题）的老年人，从易咀嚼的食物中摄取蛋白质比从肉类（诸如鱼肉、奶制品、鸡蛋、花生油、豆类和大豆制品）中获得更容易。</li>
+<li><strong>纤维 ：</strong> 随着年龄增长会发生消化道蠕动缓慢，进食足够的纤维会有帮助。老年人每天应该吃 8 到 12 份高纤维食物。从食物中获取纤维是最好的，但纤维补充剂，如车前子，也可能是有需要的。</li>
+<li><strong>维生素 和矿物质：</strong> 老年人可能需要摄入特定维生素和矿物质补充剂以及多种维生素。钙、维生素 D、维生素 B12 就是例子。从饮食中获得足够的钙和维生素 D 是很难的。这些营养素对维持强健的骨骼是必需的，这对老年人来说尤为重要。有些老年人即使摄入足够的食物，但并没有吸收足够的维生素 B12，这是因为胃和小肠从食物中提取或吸收维生素 B12 的能力下降。对于存在这个问题的老年人，当维生素 B12 被作为补充剂给予时，能够更好地被吸收。</li>
+<li><strong>水：</strong> 随着年龄的增长，他们更容易脱水，因为他们感觉到口渴的能力下降。因此，老年人需要有意识地尽量喝足够的液体，而不是等到他们感到口渴时才喝。然而，老年人一般不需要比年轻人多喝水。</li>
+</ul>
+<p>老年人往往患有疾病或服用药物，这些药物可改变人体的营养需求或身体满足这些需求的能力。疾病和药物可以降低食欲或干扰营养物质的吸收。看医生时，他们应该问医生他们所患的疾病或者所用的药物是否会影响其营养。</p>
+<h5 id="h23-h7">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>美国居民膳食指南，2025-2030</li>
+</ol>
+<p>疾病</p>
+<h4 id="h23-h8">碳水化合物、蛋白质和脂肪</h4>
+<p>在食物中，碳水化合物、蛋白质和脂肪是宏量营养素（每天大量需要的营养素）的主要类型。饮食中 90% 的干重和 100% 的能量来源于此。这 3
+种物质都能够提供能量（以卡路里为单位），但每 1 克（1/28 盎司）的不同物质所含能量不同：</p>
+<ul>
+<li>
+<p>1 克碳水化合物或蛋白质含 4 卡路里热量</p>
+</li>
+<li>
+<p>1 克脂肪含 9 卡路里热量</p>
+</li>
+</ul>
+<p>这些营养素提供能量的速度不同。碳水化合物最快，而脂肪最慢。</p>
+<p>碳水化合物、蛋白质和脂肪在肠道内消化，并被分解成基本单位：</p>
+<ul>
+<li>
+<p>碳水化合物被分解成糖</p>
+</li>
+<li>
+<p>蛋白质被分解为氨基酸</p>
+</li>
+<li>
+<p>脂肪被分解为脂肪酸和甘油</p>
+</li>
+</ul>
+<p>人体利用这些基本单位来合成其生长、维持和活动所需的物质（包括其他碳水化合物、蛋白质和脂肪）。每日所需的热量、碳水化合物、脂肪和蛋白质因人的年龄和体重而异。</p>
+<h5 id="h23-h9">碳水化合物</h5>
+<p>根据分子的大小，碳水化合物可以分为简单碳水化合物和复合碳水化合物。</p>
+<ul>
+<li>
+<p><strong>简单碳水化合物：</strong> 果糖、蔗糖等多种不同形式的糖都属于简单碳水化合物。由于分子小，能迅速被人体分解和吸收，是最快捷的能源，可迅速增加血糖浓度。它们可快速增加血中的葡萄糖（血糖），而血糖也是一种简单碳水化合物。水果、奶制品、蜂蜜和枫糖浆含有大量的简单碳水化合物，这些碳水化合物保证了大多数糖果和蛋糕中的甜味。</p>
+</li>
+<li>
+<p><strong>复合碳水化合物：</strong> 这些碳水化合物由简单碳水化合物的长链构成。由于复合碳水化合物比简单碳水化合物分子量大，其必须先分解为简单碳水化合物才能被吸收。因此，复合碳水化合物提供能量的速度通常比简单碳水化合物要慢，但仍然快于蛋白质和脂肪。由于复合碳水化合物的消化比简单碳水化合物慢，故不太可能转化为脂肪。其提高血糖的速度和水平也不及简单碳水化合物，并需要花费更长的时间。复合碳水化合物包括淀粉和纤维（它们存在于小麦食品如面包和意大利面食中）、其他谷物（如黑麦和玉米）、豆类和根茎类蔬菜（如土豆和红薯）中。</p>
+</li>
+</ul>
+<p>碳水化合物可以</p>
+<ul>
+<li>
+<p>经过精细加工</p>
+</li>
+<li>
+<p>不经过精细加工</p>
+</li>
+</ul>
+<p><strong>精制</strong>
+是指食物经过精细加工。精细加工去除了该类食品所含纤维、麸皮以及许多维生素和矿物质。人体能够更快地处理这些碳水化合物，尽管其所含热量相同，但提供的营养素很少。精制食品通常会进行强化处理，这意味着必须添加维生素和矿物质，以增加其营养价值。富含简单或精制碳水化合物的饮食往往会增加肥胖症和糖尿病的发病风险。</p>
+<p>如果人们摄入的碳水化合物超过其所需，身体就会将这些碳水化合物贮存在细胞内（以糖原的形式）并且将剩余的部分转化为脂肪。糖原是一种机体能够更方便快捷地转化为能量的合成碳水化合物。糖原被贮存在肝和肌肉中。肌肉利用糖原在高强度运动期间提供能量。储存为糖原的碳水化合物几乎能够提供一天所需的热量。某些的机体组织可贮存复合碳水化合物，但不能用来提供能量。</p>
+<p>大多数权威机构建议，每日总热量的 50% 至 55%
+左右应由碳水化合物构成，其中大部分来自水果、蔬菜、豆类和豆科植物以及粗粮。添加糖在每日总热量中的占比应小于
+10%。添加糖是指用于其他食品的糖浆和另一些含热量甜味剂。添加糖在食品标签中作为食品成分列示。它们包括红糖、玉米甜味剂、玉米糖浆、右旋糖、果糖、葡萄糖、高果糖玉米糖浆、蜂蜜、转化糖、乳糖、麦芽糖浆、麦芽糖、糖蜜、原糖、蔗糖、海藻糖和托比那多糖。水果或牛奶等食物中天然存在的糖不属于添加糖。</p>
+<h6 id="h23-h10">升糖指数</h6>
+<p>碳水化合物的升糖指数是对食物分类的一种方式，根据其被摄入后提高血糖水平的速度划分。该值从 1（最慢）到
+100（最快，纯糖指数）。然而，血糖水平升高的实际速度还取决于同时摄入的其他食物以及其他因素。</p>
+<p>复合碳水化合物的升糖指数比简单碳水化合物低，但是也有例外。例如，果糖（水果中的简单碳水化合物糖）具有低升糖指数。</p>
+<p>以下因素也可以影响食物的升糖指数：</p>
+<ul>
+<li>
+<p><strong>加工过程：</strong> 加工、精制、或细微研磨过的食物通常有更高的升糖指数。</p>
+</li>
+<li>
+<p><strong>淀粉类型：</strong> 不同类型的淀粉有不同的吸收方式。例如，土豆淀粉能够相对较快地被消化吸收入血液。而大麦淀粉的消化吸收速度则慢得多。</p>
+</li>
+<li>
+<p><strong>纤维含量：</strong> 一种食物中纤维含量越高就越难消化。因此，糖分吸收入血就比较缓慢。</p>
+</li>
+<li>
+<p><strong>水果的成熟度：</strong> 水果越成熟，所含糖量就越高，其升糖指数就越高。</p>
+</li>
+<li>
+<p><strong>脂肪或者酸的含量：</strong> 食物中所含脂肪或者酸的含量越高，其消化过程越慢，吸收入血的速度也越慢。</p>
+</li>
+<li>
+<p><strong>加工：</strong> 食物的加工影响其吸收入血的速度。通常来说，烹饪或者碾碎食物会增加其升糖指数，因为这些加工过程能够使食物更容易被消化和吸收。</p>
+</li>
+<li>
+<p><strong>其他因素：</strong> 人体处理食物的方式因人而异，也影响碳水化合物转化为糖以及其被吸收的速率。咀嚼程度和吞咽速度对其也有影响。</p>
+</li>
+</ul>
+<p>通常认为升糖指数很重要，因为那些能够更快升高血糖水平的碳水化合物（即高升糖指数的食物）同样能够更快地升高胰岛素水平。胰岛素增加可能会导致血糖水平低（低血糖）和饥饿，这往往会促使人们摄入过多热量，导致体重增加。然而，饮食专家不再认为进食低升糖指数的食物有助于减肥。</p>
+<p>低升糖指数的碳水化合物并不会很显著地升高胰岛素水平。因此，在食用完这些食物之后，人们的饱腹感持续得更久。食用升糖指数低的碳水化合物也往往会增加有益胆固醇的浓度，并降低肥胖症和糖尿病的发病风险，而对于糖尿病患者，则能降低糖尿病并发症的风险。</p>
+<p>尽管低升糖指数食物和改善健康之间有这种联系，但根据指数来选择食物并不一定是健康饮食。例如，薯片和一些糖果棒（不是健康的选择）的升糖指数低于某些健康食品（例如糙米）的升糖指数。一些有高升糖指数的食物含有有价值的维他命和矿物质。因此，并不能单靠指数来对食物的选择做出一个总体的指导。</p>
+<h6 id="h23-h11">升糖负荷</h6>
+<p>升糖指数仅仅提示了食物中的碳水化合物吸收入血的速度。它并不考虑食物中的碳水化合物含量，而这一点同样很重要。升糖负荷将升糖指数和食物中碳水化合物的含量整合在一起。一种食物，例如胡萝卜、香蕉、西瓜或是全麦面包，可能有高的升糖指数，但含相对少的碳水化合物，因此其升糖负荷也相对低。这些食物对于血糖的影响很小。</p>
+<p>升糖负荷还能说明血糖变化是如何受到每餐所有食物的共同影响。升糖指数则不能。</p>
+<h5 id="h23-h12">蛋白质</h5>
+<p>蛋白质由称为氨基酸的单位组成，以复杂的形式连接在一起。由于蛋白质是复杂的分子，机体需要花费更长的时间进行分解。因此，蛋白质是比碳水化合物更慢但持续更久的能量来源。</p>
+<p>总共有 20
+种氨基酸。人体利用体内成分合成其中一些氨基酸（即丙氨酸、精氨酸、天冬酰胺、天冬氨酸、半胱氨酸、谷氨酸、谷氨酰胺、甘氨酸、脯氨酸、丝氨酸和酪氨酸），但不能合成其余
+9 种氨基酸——即必需氨基酸。这些氨基酸必须从饮食中摄入。每个人都需要这 8
+种氨基酸：异亮氨酸、亮氨酸、赖氨酸、蛋氨酸、苯丙氨酸、苏氨酸、色氨酸和缬氨酸。婴儿还需要第九种氨基酸——组氨酸。</p>
+<p>机体用来合成必需氨基酸的蛋白质百分比因蛋白质而异。人体对鸡蛋中蛋白质的利用率为
+100%，牛奶和肉类蛋白质利用率也同样很高。人体对大多数蔬菜和谷物中的蛋白质的利用率略低于 50%。</p>
+<p>人体需要蛋白质来维持和更新组织，以及发挥功能和生长。蛋白质通常不用于供应能量。然而，如果人体未从其他营养物质或体内贮存的脂肪中获得足够热量，则会将蛋白质分解为酮体以供应能量。如果蛋白质的消耗量比需要量多，那么人体就会分解蛋白质，然后以脂肪的形式贮存起来。</p>
+<p>人体含有大量的蛋白质。蛋白质是人体的主要组成部分，是大多数细胞的主要成分。例如肌肉、结缔组织和皮肤都是由蛋白质组成的。</p>
+<p>成人每日需要吃约 60 克蛋白质（0.8 克/千克体重或者总卡路里的
+10%～15%）。摄入更多蛋白质是否对大多数成人有益尚存争议。努力锻炼肌肉的成人需要更多蛋白质。儿童也需要更多蛋白质，因为他们正处于生长发育期，而随着年龄增长，他们对蛋白质的基本需求会逐渐降低。怀孕或哺乳或患有危重疾病的人也需要更多蛋白质。为减肥而限制热量摄入的人群通常需要在减肥期间摄入更大量的蛋白质，以防止肌肉流失。老年人可能需要更高水平的蛋白质摄入量，最高可达每公斤体重
+1.2
+克，以维持和恢复瘦体重。然而，这一数量可能过大，对有肾功能不全、肾衰竭等某些疾病的患者可能有害。研究还表明，蛋白质引起的饱腹感比碳水化合物和脂肪更强（使人更长时间感觉饱腹）。</p>
+<h5 id="h23-h13">脂肪</h5>
+<p>脂肪是由脂肪酸和甘油构成的复杂分子。机体需要脂肪来生长和供应能量。机体也同样需要脂肪来合成激素、前列腺素以及机体活动所需的许多其他物质。</p>
+<p>脂肪是供应能量最慢的物质，但却是食物中能量效率最高的。每克脂肪能够供应机体大约 9
+卡路里的能量，比蛋白质或者碳水化合物的两倍还多。因为脂肪是如此有效的能量供应物，机体把所有多余的能量都贮存为脂肪。机体将多余的脂肪堆积在腹部（内脏脂肪）和皮下（皮下脂肪），以备机体需要更多能量时利用。沉积在血管壁和器官中的脂肪会阻碍血液流动并且损伤器官，这往往会导致严重疾病。</p>
+<h6 id="h23-h14">脂肪酸</h6>
+<p>当需要脂肪酸时，机体能够自身合成一部分。其他一些必需脂肪酸无法由机体合成，而必须从食物中获得。这些必需脂肪酸约占平常饮食中所获得的脂肪酸的
+7%，占总卡路里的 3%（大约 8
+克）。它们包括亚油酸和亚麻酸，这两种脂肪酸存在于某些植物油中。二十碳五烯酸和二十二碳六烯酸能够由亚麻酸合成，而这两种脂肪酸对于大脑的发育是必须的。这两种脂肪酸同样存在于某些深海鱼油当中，这些深海鱼油是更加有效的来源。</p>
+<p>亚油酸和花生四烯酸是 ω-6 脂肪酸。α-亚麻酸、二十五碳五烯酸和二十二碳六烯酸是 ω-3 脂肪酸。富含 ω-3
+脂肪酸的饮食可降低动脉粥样硬化（包括冠状动脉疾病）的发病风险。湖鳟鱼和某些深海鱼含有丰富的 ω-3
+脂肪酸。（怀孕期或哺乳期女性应选择低汞鱼类。更多信息请参见海产食品中的汞。） 在美国，人们通常能摄入足够的 ω-6 脂肪酸，其用于许多加工食物的油当中，但是
+ω-3 脂肪酸的含量却不足。每天摄入 2 至 3 汤匙的植物脂肪或每周食用 2 次 3.5 盎司多脂鱼（如鲑鱼），即可达到推荐的必需脂肪酸摄入量。</p>
+<p>脂肪的来源</p>
+<p>脂肪的来源</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>脂肪的来源脂肪类型</th>
+<th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>不饱和脂肪酸</td>
+<td>酪梨、橄榄油、花生油花生酱</td>
+</tr>
+<tr>
+<td>多不饱和脂肪</td>
+<td>油菜籽、玉米、大豆、葵花籽以及许多其他一些液态植物油</td>
+</tr>
+<tr>
+<td>饱和脂肪</td>
+<td>肉类，特别是牛肉全脂奶制品，例如全脂牛奶、黄油和奶酪 椰子和棕榈油人工氢化植物油</td>
+</tr>
+<tr>
+<td>ω-3 脂肪酸</td>
+<td>亚麻子湖鳟鱼和某些深海鱼，例如鲭鱼、鲑鱼、鲱、金枪鱼绿叶蔬菜核桃</td>
+</tr>
+<tr>
+<td>ω-6 脂肪酸</td>
+<td>植物油（包括葵花籽油、红花油、玉米油、棉籽油和大豆油）鱼油蛋黄</td>
+</tr>
+<tr>
+<td>反式脂肪</td>
+<td>市售烘焙食品，例如甜饼干、淡饼干和油煎饼干某些炸薯条和其他油炸食品人造黄油酥油土豆片</td>
+</tr>
+</tbody>
+</table></div>
+<h6 id="h23-h15">脂肪的种类</h6>
+<p>脂肪有多种不同类型：</p>
+<ul>
+<li>
+<p>不饱和脂肪酸</p>
+</li>
+<li>
+<p>多不饱和脂肪</p>
+</li>
+<li>
+<p>饱和脂肪</p>
+</li>
+</ul>
+<p>饱和脂肪更有可能升高胆固醇水平，增加动脉粥样硬化的风险。从动物获得的食物通常含有饱和脂肪，这些脂肪在室温下是固态的。从植物中获得的脂肪通常含有单不饱和脂肪或者多不饱和脂肪，这些脂肪酸在室温下多数是液态的。棕榈油和椰子油是例外。它们比其他植物油含有更多的饱和脂肪。</p>
+<p><strong>反式脂肪（反式脂肪酸）</strong>
+是一种不同类别的脂肪。它们是人工合成的，是在单不饱和脂肪或者多不饱和脂肪中添加氢原子（氢化作用）形成的。这些脂肪可能部分或者完全氢化（或者被氢原子所饱和）。在美国，反式脂肪的主要饮食来源是部分氢化的植物油，这些植物油以前用于许多市售预制食品。摄入反式脂肪可能会对体内胆固醇水平造成不利影响，有可能导致动脉粥样硬化。因此，美国食品药品监督管理局
+(FDA) 已经禁止在预制食品中使用反式脂肪。</p>
+<h6 id="h23-h16">食物中的脂肪</h6>
+<p>权威机构一般会建议</p>
+<ul>
+<li>
+<p>脂肪在每日总热量的占比应限制在低于 20% 至 35% 左右的水平。</p>
+</li>
+<li>
+<p>饱和脂肪应限制在低于 10% 的水平。</p>
+</li>
+</ul>
+<p>建议剔除饮食中的反式脂肪。如果可能的话，应该用单不饱和脂肪和多不饱和脂肪（包括 ω-3 脂肪）替代饱和脂肪和反式脂肪。</p>
+<p>高胆固醇水平的人群可能需要更大幅度地减少每日脂肪摄入总量。</p>
+<p>疾病</p>
+<h4 id="h23-h17">维生素和矿物质</h4>
+<p>维生素和矿物质是必需营养素。也就是说，它们不能由身体使用饮食中的其他物质合成。因此，维生素和矿物质必须从饮食中摄入。</p>
+<p><strong>维生素</strong> 被分类为</p>
+<ul>
+<li>
+<p>水溶性维生素：维生素 C 和 B 族维生素中的 8 种维生素</p>
+</li>
+<li>
+<p>脂溶性维生素：维生素 A、D、E 和 K</p>
+</li>
+</ul>
+<p>只有维生素 A、D、E、K 和 B12 能够大量地贮存在人体内。</p>
+<p>有些<strong>矿物质</strong> 的需要量相当大（约为每天 1 克或 2 克），称为宏量营养素。宏量营养素包括钙、氯、镁、磷（在人体中主要以磷酸盐的形式存在）、钾和钠。</p>
+<p>需要量较少的矿物质（微量矿物质）被称为微量营养素。它们包括铬、铜、氟、碘、铁、锰、钼、硒和锌。除了铬以外，其他所有的矿物质都包含在代谢所需要的酶或者激素中。铬有助于保持体内血糖水平正常。尽管微量矿物质（如砷、钴、氟化物、镍、硅和矾）可能在动物营养素中是必须的，但是在人类营养素中并不是必须的。氟化物与钙形成稳定的化合物，有助于稳定骨骼和牙齿的矿物质含量，从而有助于防止蛀牙。所有这些微量矿物质在高剂量时都是有毒的，其中某些（砷、镍和铬）可以导致癌症。</p>
+<h5 id="h23-h18">抗氧化剂</h5>
+<p>一些维生素（例如维生素 C 和 E）和矿物质（例如硒）作为抗氧化剂，就像其他存在于水果和蔬菜（例如
+ß-胡萝卜素）中的物质一样。抗氧化剂保护细胞免受自由基的损伤，这些自由基是细胞正常活动的副产物。自由基参与到化学反应(某些有利于机体，而某些则不)，并被认为会导致某些异常，像心脏和血管壁的异常以及癌症。</p>
+<p>那些吃足够富含抗氧化剂的水果和蔬菜的人出现心脏和血管壁异常以及某些癌症的可能性较小。然而，尚不清楚这些益处是否归因于抗氧化剂、果蔬中的其他物质，或者人们饮食和生活方式中的其他因素；此外，补充抗氧化剂尚未被证明可预防疾病或死亡，有时可能有害。</p>
+<h5 id="h23-h19">补充剂</h5>
+<p>从食物中获得足够的维生素和矿物质通常比从它们的替代品中获得更可取。食物不像其替代品，食物含有其他一些有益于健康的必需物质。</p>
+<p>日常使用营养补充剂对健康饮食的人来说不是必要或有益的。一些补充剂可能有害。例如，过量摄入维生素 A
+可引起脱发、嘴唇干裂、皮肤干燥、骨骼脆弱、头痛、血钙水平升高，并可导致一种称为特发性颅内压增高的不常见疾病，表现为颅内压力升高。</p>
+<p>疾病</p>
+<h4 id="h23-h20">纤维</h4>
+<p>一些食物中含有纤维，纤维是一种韧性复合碳水化合物。纤维可能是</p>
+<ul>
+<li>
+<p>部分可溶性：它们溶解于水，并且机体能够吸收其中的一部分。</p>
+</li>
+<li>
+<p>非可溶性：这部分并不溶于水，而机体不能消化它们。</p>
+</li>
+</ul>
+<p>饮食中的纤维主要起到增加肠内容物体积的作用。这有助于顺利排便，并能最大限度减少便秘和肠易激综合征。纤维也可提供饱腹感（感觉腹饱、缓解饥饿感）。然而，过量进食纤维素会使人感觉腹胀，也会妨碍某些维生素和矿物质的吸收。</p>
+<p>卫生部门通常建议每日摄入约 30
+克膳食纤维，来源应多样化，包括水果、蔬菜、燕麦、大麦和豆类等。女性通常每天所需的膳食纤维量少于男性。在美国，由于人们更倾向于吃高精制的小麦粉，而不吃许多水果和蔬菜，因此其每天纤维的平均摄取量大约为
+12 克。一份水果、蔬菜或是谷类平均含有 2—4 克的纤维。肉类和奶制品不含有纤维。</p>
+<p>可溶性和非可溶性纤维的比较</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>可溶性和非可溶性纤维的比较纤维类型</th>
+<th>来源</th>
+<th>功能</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>可溶性</td>
+<td>苹果（主要在苹果肉中）大麦豆类柑橘类水果扁豆燕麦燕麦片果胶（来自于水果）车前子米糠草莓</td>
+<td></td>
+</tr>
+<tr>
+<td>帮助调节进食后的血糖变化和胰岛素水平帮助降低胆固醇水平可降低动脉粥样硬化（包括冠状动脉疾病）的风险</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>非可溶性</td>
+<td>苹果（主要在苹果皮上）糙米梨梅干许多蔬菜，包括卷心菜、根菜类和西葫芦全麦以及全麦面包和面食</td>
+<td></td>
+</tr>
+<tr>
+<td>能够增加排泄物，因而帮助食物从消化道排出，防止便秘有助于清除大肠中的细菌所产生的致癌物质降低肠道压力，有助于预防憩室病让人们觉得不太饿，因为它们增加了食物中的纤维，使人们咀嚼减慢，使食物在胃中停留时间延长，从而有助于减肥</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>疾病</p>
+<h4 id="h23-h21">卡路里</h4>
+<p>卡路里是热量的单位。食物含有热量。也就是说，食物能够提供人体热量，这些热量是食物在消化过程中分解所释放的。能量能够使细胞发挥其所有功能，包括构建蛋白质和其他身体需要的物质。能量能够被迅速利用或者贮存起来，以备以后利用。</p>
+<p>食物不能被完全吸收。在这种情况下，人体可能无法利用食品中的所有热量作为能量。</p>
+<p>当能量的供给（从食物中所获得的热量）超过机体现时所需量时，机体就会贮存多余的能量。大部分多余的能量以脂肪的形式储存。一些则以糖类的形式存储在肝脏和肌肉。这样体重就会增加。</p>
+<p>您知道吗……</p>
+<ul>
+<li>在最初减少几磅的体重之后，体重减轻会变慢，这时机体已经消耗其所贮存的所有碳水化合物并且开始消耗贮存的脂肪。</li>
+</ul>
+<p>当机体摄入的热量太少时，机体就开始利用其贮存在肝脏和肌肉内的碳水化合物。由于机体能很快地动用其贮存的碳水化合物，同时排泄掉水分，体重往往在最初的时候迅速减轻。然而，少量的贮存的碳水化合物只能短时间的供给能量。接下来，机体就会利用贮存的脂肪。由于每磅的脂肪含有更多的能量，当机体利用脂肪提供能量时，体重下降就会变慢。但是，脂肪贮存的量比较多，而且在大多数人中脂肪能够持久地提供能量。</p>
+<p>蛋白质也可能流失，但通常流失量比碳水化合物和脂肪少。此外，偏瘦人群中的蛋白质流失往往低于超重人群。只有在持久而严重的能量短缺期间，机体才会分解大量蛋白质。如果平常营养丰富的人经历完全的饥饿状态（没有食物可以吃），在
+8 到 12 周内就会导致死亡。</p>
+<p>食物中的热量如何计算?</p>
+<p>食物标签标有每一份食物的卡路里量。而这些量是如何确定的呢？
+答案惊人的简单：通过燃烧食物。将测量的食品样品放入一个绝热的、充满氧气的、周围被水包围的容器内。这个容器被称为热量计。食物样品被完全燃烧。燃烧时的热量增加了水的温度，测量该温度，并用它表示食物的卡路里数。例如，如果水温增加了
+20℃，被测食物就含有 20 卡路里的热量。这种方法称为直接测热法。</p>
+<h5 id="h23-h22">建议卡路里数</h5>
+<p>能量需求根据年龄、性别、体重、体力活动、现有疾病和热量消耗速率（代谢率）而有显著差异，从每天约 1,000 卡路里到超过 3,200
+卡路里不等。活动量超过每日正常活动量的人需要更多的能量，因此热量摄入应在高值范围内。但是，通常来讲，每天维持体重所需要的热量约为</p>
+<ul>
+<li>
+<p>对于幼儿：1000 至 1800</p>
+</li>
+<li>
+<p>对于年长儿和青少年：1,400 至 3,200</p>
+</li>
+<li>
+<p>对于成年人：1600 至 3000</p>
+</li>
+</ul>
+<p>随着活动水平的提高，所需热量增加，男孩和男人通常比女孩和妇女需要更多的热量。</p>
+<p>卡路里计数只是一般指南，部分原因是因为身体所需热量的变化取决于特定时间段内的活动。此外，24 小时内摄入的热量（每日摄取量）分配是不等的。由于不到 10％
+的美国人能达到建议的体力活动量，所以他们所需的热量往往少于上述活动较多的人群所需的热量。剧烈的活动，特别是有氧运动时，需要量显著增加，不活动时需要量就会减少。</p>
+<p>根据年龄*、性别和活动水平估计的卡路里所需量†</p>
+<p>根据年龄*、性别和活动水平估计的卡路里所需量†</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>根据年龄*、性别和活动水平估计的卡路里所需量†性别</th>
+<th>活动较少</th>
+<th>活动较多†</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>幼儿（年龄在 2-6 岁）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>男孩</td>
+<td>1000–1400</td>
+<td>1000–1800</td>
+</tr>
+<tr>
+<td>女孩</td>
+<td>1000–1200</td>
+<td>1000–1600</td>
+</tr>
+<tr>
+<td>年龄较大的儿童和青少年（年龄 7-18 岁）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>男孩</td>
+<td>1400–2400</td>
+<td>1,800–3,200</td>
+</tr>
+<tr>
+<td>女孩</td>
+<td>1200–1800</td>
+<td>1800–2400</td>
+</tr>
+<tr>
+<td>成年人（年龄 19-60 岁）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>男性</td>
+<td>2200–2600</td>
+<td>2,600–3,000</td>
+</tr>
+<tr>
+<td>女性</td>
+<td>1600–2000</td>
+<td>2,200–2,400</td>
+</tr>
+<tr>
+<td>成年人（年龄 61 岁及以上）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>男性</td>
+<td></td>
+<td>2,400–2,600</td>
+</tr>
+<tr>
+<td>女性</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>* 20 岁之前，热量需要量随着年龄增长而增加。20 岁以后，所需热量开始减少。热量数据来源于美国农业部和美国卫生与公众服务部。美国居民膳食指南，2020-2025 年，第 9 版。2020 年 12 月。请访问 DietaryGuidelines.gov 查看。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>† 一个人活动越多，所需的卡路里数也越大。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>20 岁之前，热量需要量随着年龄增长而增加。20 岁以后，所需热量开始减少。热量数据来源于美国农业部和美国卫生与公众服务部。美国居民膳食指南，2020-2025 年，第 9 版。2020 年 12 月。请访问 DietaryGuidelines.gov 查看。
+† 一个人活动越多，所需的卡路里数也越大。</li>
+</ul>
+<p>疾病</p>
+<h4 id="h23-h23">营养需求</h4>
+<p>尽管每天的营养需求（包括那些对于必需营养素的需求），随个体的年龄、性别、身高、体重、运动量、机体消耗热量的速率（代谢率）的变化而不同，但健康饮食的总体指导原则已经制定。美国国家科学院-
+美国国家科学研究委员会的食品与营养委员会以及美国农业部定期发布蛋白质、维生素和矿物质的膳食推荐摄取量。推荐膳食摄取量可满足健康人群的需求。</p>
+<p>美国农业部也推出了一个名为膳食指南的网站，旨在帮助人们养成健康的饮食习惯并根据个人的身体需求选择健康的食物。</p>
+<p>一般情况下，权威机构建议</p>
+<ul>
+<li>
+<p>遵循每个生命阶段的健康饮食模式</p>
+</li>
+<li>
+<p>个性化选择和享受营养丰富的食品和饮料选择，以反映个人偏好、文化传统和预算考虑因素</p>
+</li>
+<li>
+<p>专注于用富含营养的食物和饮料满足食物组合需求，并保持在热量限制范围内</p>
+</li>
+<li>
+<p>限制添加糖、饱和脂肪和钠较高的食物和饮料，并限制酒精饮料</p>
+</li>
+</ul>
+<p>充足液体摄入也很重要。</p>
+<p>建议剔除饮食中的反式脂肪。如果可能的话，应该用单不饱和脂肪和多不饱和脂肪（包括称为 ω-3 脂肪的多不饱和脂肪）替代饱和脂肪和反式脂肪。</p>
+<h5 id="h23-h24">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>美国居民膳食指南，2025-2030</li>
+</ol>
+<p>疾病</p>
+<h4 id="h23-h25">食品添加剂和污染物</h4>
+<p>添加剂和致污物通常存在于商业种植、加工或包装的食品中。非商业种植的食品也可因环境污染或杀虫剂而受到污染。</p>
+<h5 id="h23-h26">添加剂</h5>
+<p>那些经常被用来添加到食物中的物质，例如防腐剂、乳化剂、抗氧化剂和稳定剂，其功用如下：</p>
+<ul>
+<li>
+<p>使食物更容易被加工</p>
+</li>
+<li>
+<p>使食物保存更久并减少腐败</p>
+</li>
+<li>
+<p>防止微生物污染，以控制经食物传播的疾病</p>
+</li>
+<li>
+<p>改善口味、添加色素或者改变气味，使食物更具有吸引力</p>
+</li>
+</ul>
+<p>在市售的方便食品中，所含添加剂的量被限制在实验室检测所显示的安全范围内。但是，权衡食品添加剂的利与弊往往是复杂的。例如，亚硝酸盐，一种应用在腌制肉类中的物质，不仅会改善其口味，还能抑制那些导致肉毒杆菌中毒的细菌增长。然而，亚硝酸盐转化为亚硝胺，可使动物致癌。另一方面，天然存在于食物中的硝酸盐会通过唾液腺转化为亚硝酸盐，相比于这些亚硝酸盐，添加到腌制肉类中的亚硝酸盐量并不多。</p>
+<p>罕见情况下，有些添加剂（例如亚硫酸盐）可能会引起过敏反应。葡萄酒中天然存在亚硫酸盐，它也会被添加到水果干和土豆干等食品中作为防腐剂。</p>
+<h5 id="h23-h27">污染物</h5>
+<p>由于空气、水和土壤被污染，例如被重金属（如铅、镉和汞）或 PCBs（多氯联苯）污染，食物也有可能被污染。PCBs
+曾经被用来作为制冷剂，应用于许多其他产品中，而现在也出现于许多地方的空气、土壤和水中。</p>
+<p>食品可受到杀虫剂或包装材料的污染，也可在烹调或加工的过程中受到污染。此外，环境中所谓的内分泌干扰性化学物质（如有些杀虫剂、石化产品和工业溶剂）会影响人体的内分泌系统并改变激素水平，导致性器官、免疫功能、神经系统功能和生长发育出现变化，甚至引起某些癌症；这类物质也可能诱发肥胖。</p>
+<p>食物也可能会受到动物所用药物（如抗生素和生长激素）的污染。</p>
+<p>由于无法以不破坏食物的方式完全消除污染物，因此少量污染物有时可能出现在食物中。常见的污染物包括：</p>
+<ul>
+<li>
+<p>杀虫剂</p>
+</li>
+<li>
+<p>重金属</p>
+</li>
+<li>
+<p>硝酸盐（存在于绿叶蔬菜中）</p>
+</li>
+<li>
+<p>由真菌（坚果和牛奶中）产生的黄曲霉素</p>
+</li>
+<li>
+<p>促生长激素（在奶制品和肉类中）</p>
+</li>
+</ul>
+<p>污染物水平不足以导致人体患病或其他问题，则被认为是安全的。但是，判定小量的污染物是否会产生问题是十分困难的。因此，安全量通常是根据一般协定，而不是严格的证据确定的。虽然极微量的污染物并不会有问题，但长期少量摄入某些污染物是否有问题仍不清楚。</p>
+<p>食物中可能含有极少量无法去除的动物毛发、粪便和昆虫。</p>
+<h4 id="h23-h28">加工食品、有机食品、生物工程食品或转基因食品</h4>
+<h5 id="h23-h29">加工食品</h5>
+<p>美国农业部 (USDA)
+将加工食品定义为任何原始农产品经过清洗、清洁、碾磨、切割、切碎、加热、巴氏消毒、热烫、烹煮、罐装、冷冻、干燥、脱水、混合、包装或其他改变食物自然状态的处理。</p>
+<p>根据这个定义，几乎所有食物都经过一定程度的加工。但是，一些现代<strong>食物加工</strong>
+会去除食物中的营养物质。例如，碾磨可去除谷物的麸皮和胚芽，从而去除纤维、铁和许多 B
+族维生素。加工也经常添加防腐剂（例如苯甲酸盐、山梨酸盐、亚硝酸盐、亚硫酸盐和柠檬酸）、人工色素、调味剂和甜味剂、稳定剂、乳化剂、合成维生素和矿物质以及盐、谷氨酸单钠
+(MSG)、糖、脂肪和精制油等其他添加剂。一些食物添加剂尤其会对儿童产生不良影响。</p>
+<p><strong>超加工食品</strong>
+（如甜食、咸零食、含糖饮料、再造肉类和鱼类、即食餐和快餐）在许多国家/地区越来越常见，占食物供应的近一半。它们由便宜的成分（包括不健康的脂肪、精制的谷物和淀粉以及添加的糖和盐）制成，通常与食物添加剂（包括人工色素、调味剂和防腐剂）结合，使它们价格低廉且味道极好，并延长保存期。大部分包含很少或不包含完整的食物。这些食物可促使过度进食和体重增加，但供应的有价值的营养素相对不足，增加胰岛素抵抗的风险，并可能增加其他疾病（例如，冠状动脉疾病、抑郁症、肠易激综合征、癌症，甚至过早死亡）患病风险。</p>
+<h5 id="h23-h30">有机食品</h5>
+<p>要标记为美国农业部 (USDA) 认证的有机，<strong>有机食品</strong>
+必须根据联邦指南种植和处理，该指南涉及许多因素，包括土壤质量、动物饲养实践、虫害和杂草控制以及添加剂的使用。例如，如果肉类要被标记为有机肉，则必须在适合其自然行为（如能够在牧场放牧）的条件下饲养动物，必须喂养
+100% 有机饲料和草料，并且不得给予抗生素或激素。要标注 USDA 有机标记，产品必须包含 95% 的有机成分。</p>
+<p>有机食品所带来的健康益处的确定性和程度仍不明确。但是，在动物饲养过程中不使用抗生素有助于预防抗生素耐药性。人们担心食物上残留的农药被摄入后可能有害健康。例如，尽管尚无确凿证据，但目前正在开展研究，试图确定合成农药等物质是否会增加儿童患自闭症、注意力缺陷多动障碍
+(ADHD) 以及认知能力受损的风险。为避免或减少食用含农药的食物，部分消费者会参考美国环境工作组 (EWG)
+每年发布的指南。该指南明确列出了“脏十二种”（农药残留量高于其他农作物的农产品）和“干净十五种”（农药残留量最低的农产品）的具体农药含量。</p>
+<h5 id="h23-h31">生物工程食品或转基因食品</h5>
+<p><strong>生物工程食品或转基因食品</strong> 是含有转基因生物 (GMO) 的食物。</p>
+<p>据世界卫生组织 (WHO) 称，生物工程食品或转基因食品含有通过实验室技术改良的 DNA，无法通过常规繁殖创造或在自然界中发现。自 20 世纪 90
+年代早期以来，美国食品供应中就有了转基因食品，它们在人类和动物中的安全性由美国食品药品监督管理局 (FDA)、环境保护局 (EPA) 和 USDA 监督。</p>
+<p>在美国，食物需要标注是否为生物工程食品。这些食物通常是其他食物中常见的成分，可能难以识别。</p>
+<p><strong>尽管生物工程食品的摄入对人类健康没有风险，</strong> 但食品安全倡导团体提出了一些问题，例如过敏（如果转移的 DNA
+取自过敏原食物）和抗生素耐药性，这是因为食用耐除草剂作物在理论上可将改良的抗生素耐药性基因转移到人消化道。世界卫生组织指出，这种抗生素耐药性的风险很小，但并不是微不足道。</p>
+<h3 id="h23-h32">矿物质</h3>
+<h4 id="h23-h33">矿物质概述</h4>
+<p>矿物质是维持机体细胞正常功能所必需的。</p>
+<p>人体需要相对大量的</p>
+<ul>
+<li>
+<p>钙</p>
+</li>
+<li>
+<p>氯化物</p>
+</li>
+<li>
+<p>镁</p>
+</li>
+<li>
+<p>磷酸盐</p>
+</li>
+<li>
+<p>钾</p>
+</li>
+<li>
+<p>钠</p>
+</li>
+</ul>
+<p>这些矿物质被称为<strong>宏量矿物质</strong> 。骨骼、肌肉、心脏和大脑的功能依赖这些矿物质。</p>
+<p>人体需要相对少量的</p>
+<ul>
+<li>
+<p>铬</p>
+</li>
+<li>
+<p>铜</p>
+</li>
+<li>
+<p>氟化物</p>
+</li>
+<li>
+<p>碘</p>
+</li>
+<li>
+<p>铁</p>
+</li>
+<li>
+<p>锰</p>
+</li>
+<li>
+<p>钼</p>
+</li>
+<li>
+<p>硒</p>
+</li>
+<li>
+<p>锌</p>
+</li>
+</ul>
+<p>这些矿物质被称为<strong>微量矿物质</strong>
+。除铬之外，所有微量矿物质参与机体处理（代谢）所需的酶或激素中。铬有助于保持体内血糖水平正常。尚不明确铬是否应被视为基本（必需）微量元素。</p>
+<p>宏量矿物质和微量矿物质摄入过多均是有害的。</p>
+<p>矿物质是健康饮食的重要成分。大多数矿物质的每日推荐膳食摄取量（RDA）已经明确，这个量是大多数健康人保持身体健康所要的摄取量。患病的人所需的量可能更多或更少。</p>
+<p>某些矿物质摄入过多或过少都会引起营养障碍。多样化均衡饮食的人除了有时会缺碘、缺铁或缺锌之外，一般不太可能发生营养性疾病或重度矿物质缺乏症。然而对于限制饮食的人，某些特定的矿物质就可能摄入不足。例如素食主义者，包括食用鸡蛋和奶制品的素食者，可能有缺铁的危险。正在快速生长发育的婴儿（婴儿按身材大小计算，比成人需要更多的营养素）更易造成营养缺乏。</p>
+<p>在没有医学监护的情况下服用大量的矿物质可能造成危害。</p>
+<p>有些矿物质营养失调（如锰、钼缺乏）是非常罕见的，甚至可能不存在。</p>
+<h5 id="h23-h34">电解质</h5>
+<p>一些矿物质、尤其是宏量矿物质，都是重要的电解质。身体利用电解质来帮助调节神经和肌肉的功能并维持酸碱平衡和水分平衡。如果电解质的平衡被打乱，就可能发生疾病。</p>
+<h5 id="h23-h35">诊断</h5>
+<ul>
+<li>通常需要进行血液或尿液测试</li>
+</ul>
+<p>医生通过血和尿中矿物质水平测定来发现营养障碍或电解质不平衡。</p>
+<p>矿物质</p>
+<p>矿物质</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>矿物质矿物质</th>
+<th>良好来源</th>
+<th>主要功能</th>
+<th>推荐的成人膳食摄取量*</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>钙</td>
+<td>奶和奶制品、肉类、带可食用骨头的鱼（如沙丁鱼）、蛋类、强化谷物产品</td>
+<td>骨和牙的形成、凝血、正常的肌肉功能、许多酶的正常功能、正常的心脏节律所必需</td>
+<td></td>
+</tr>
+<tr>
+<td>1000 毫克50 岁以上女性和 70 岁以上男性 1,200 毫克</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>氯化物</td>
+<td>盐、牛肉、猪肉、沙丁鱼、奶酪、青橄榄、玉米面包、马铃薯片、酸泡菜、加工或灌装食品（通常用作盐）</td>
+<td>参与电解质平衡</td>
+<td>1000 毫克</td>
+</tr>
+<tr>
+<td>铬</td>
+<td>肝脏、加工的肉类、全麦谷类、坚果</td>
+<td>使胰岛素起作用（胰岛素控制血糖水平）协助碳水化合物、蛋白质和脂肪的处理（代谢）</td>
+<td>50 岁及以下男性 35</td>
+</tr>
+<tr>
+<td>微克50 岁及以下女性 25 微克50 岁以上男性 30 微克50 岁以上女性 20 微克</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>铜</td>
+<td>内脏肉、贝壳类、可可、蘑菇、坚果、干荚豆、水果干、豌豆、番茄、全麦谷类</td>
+<td>参与构成许多酶，这些酶对能量生成、抗氧化作用†以及红细胞、骨和结缔组织的形成必不可少</td>
+<td>900 微克</td>
+</tr>
+<tr>
+<td>氟化物</td>
+<td>海产品、茶、加氟的水</td>
+<td>形成骨和牙齿所必需</td>
+<td>女性 3 毫克男性 4 毫克</td>
+</tr>
+<tr>
+<td>碘</td>
+<td>海产品、加碘盐、蛋类、酸奶、牛奶、饮用水（各地含碘量不同）</td>
+<td>合成甲状腺激素所必需</td>
+<td>150 微克</td>
+</tr>
+<tr>
+<td>铁</td>
+<td>作为血红素‡ 铁：牛肉、家禽、鱼、肾脏和肝脏非血红素铁：大豆粉、豆类、糖浆、菠菜、蚌和强化谷类食品</td>
+<td>形成体内许多重要的酶所必需血红素铁是肌细胞和血红蛋白的重要成分，血红蛋白使红细胞具有携氧能力，从而可将氧气运送至机体组织</td>
+<td>男性和 50 岁以上女性 8 毫克50 岁及以下女性（绝经前）18 毫克孕妇 27 毫克哺乳期女性 9 毫克</td>
+</tr>
+<tr>
+<td>镁</td>
+<td>绿叶蔬菜、坚果、谷物、豆类、番茄制品</td>
+<td>形成骨和牙齿、维持正常神经和肌肉功能、激活酶所必需</td>
+<td>女性 320 毫克 男性 420 毫克</td>
+</tr>
+<tr>
+<td>锰</td>
+<td>全谷物、菠萝、坚果、茶、豆类、番茄制品</td>
+<td>形成骨、生成和激活酶所必需</td>
+<td>男性 2.3 毫克女性 1.8 毫克</td>
+</tr>
+<tr>
+<td>钼</td>
+<td>牛奶、豆类、全麦谷类面包、深绿色蔬菜</td>
+<td>氮代谢、激活酶、维持正常细胞功能所必需帮助降解亚硫酸盐（存在于天然食物中和作为防腐剂添加）</td>
+<td>45 微克</td>
+</tr>
+<tr>
+<td>磷</td>
+<td>奶制品、肉类、家禽、鱼、谷类、坚果、豆类</td>
+<td>形成骨和牙齿、产生能量所必需形成核酸，包括 DNA（脱氧核糖核酸）</td>
+<td>700 毫克</td>
+</tr>
+<tr>
+<td>钾</td>
+<td>全奶和脱脂奶、香蕉、番茄、桔子、瓜、土豆、甜薯、梅干、葡萄干、菠菜、青萝卜、羽衣甘蓝、无头甘蓝、其他绿叶菜，大部分豌豆和豆类，盐代用品（氯化钾）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>维持神经和肌肉的正常功能所必需参与电解质平衡</td>
+<td>男性 3.4 克女性 2.6 克</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>硒</td>
+<td>肉类、海产品、坚果和谷类（取决于生长地的含硒量）</td>
+<td>与维生素 E 一起用作抗氧化剂†维持甲状腺功能所必需</td>
+<td>55 微克</td>
+</tr>
+<tr>
+<td>钠</td>
+<td>盐、牛肉、猪肉、沙丁鱼、奶酪、青橄榄、玉米面包、马铃薯片、酸泡菜、加工或灌装食品（通常用作盐）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>维持神经和肌肉的正常功能所必需帮助机体维持正常的水和电解质平衡</td>
+<td>1,500 毫克</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>锌</td>
+<td>肉类、肝脏、牡蛎、海产品、花生、强化谷类、全麦谷类（取决于生长地的含锌量）</td>
+<td>形成许多酶和胰岛素促进皮肤健康、伤口愈合和生长发育</td>
+<td>男性 11</td>
+</tr>
+<tr>
+<td>毫克，女性 8 毫克</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>* 美国国家科学院-美国国家科学研究委员会的食品与营养委员会以及美国农业部定期发布矿物质和其他营养素的推荐每日膳食供给量。推荐每日膳食供给量旨在满足健康人群的需求，孕妇和儿童的需要量可能有所变化。</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>† 抗氧化剂可保护细胞免受正常细胞活动产生的反应性副产物（称为自由基）造成的损伤。</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>‡ 血红素铁是附着在血红素上的铁。血红素是形成血红蛋白（红细胞中的携氧色素）的一个组成成分。身体对血红素铁的吸收效果优于非血红素铁。</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>美国国家科学院-美国国家科学研究委员会的食品与营养委员会以及美国农业部定期发布矿物质和其他营养素的推荐每日膳食供给量。推荐每日膳食供给量旨在满足健康人群的需求，孕妇和儿童的需要量可能有所变化。
+† 抗氧化剂可保护细胞免受正常细胞活动产生的反应性副产物（称为自由基）造成的损伤。
+‡ 血红素铁是附着在血红素上的铁。血红素是形成血红蛋白（红细胞中的携氧色素）的一个组成成分。身体对血红素铁的吸收效果优于非血红素铁。</li>
+</ul>
+<h5 id="h23-h36">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担责任。</p>
+<ol>
+<li>美国农业部：微量营养素。访问日期：2025 年 4 月 18 日。</li>
+</ol>
+<h4 id="h23-h37">铬缺乏症</h4>
+<p>铬缺乏症在发达国家极其少见，可由长期接受静脉营养（全胃肠外营养）所致。</p>
+<p>铬使胰岛素（控制血糖水平）发挥功能并帮助新陈代谢，储存碳水化合物、蛋白质和脂肪。然而，尚不明确铬是否应被视为基本（必需）微量元素。专家尚未确定铬补充剂对糖尿病患者是否有用。除非在糖尿病专科医生的监督下，否则糖尿病患者不宜服用铬补充剂。</p>
+<p>食物中只有很少一部分的铬被吸收。铬与含维生素 C 或烟酸的食物同时摄入时，吸收效果更好。</p>
+<p>铬补充剂不能增加肌肉的大小和力量。</p>
+<p>铬缺乏症的症状包括体重减轻、意识模糊、协调障碍、对血糖（葡萄糖）的反应减弱、糖尿病发病风险增加。</p>
+<p>铬缺乏症的治疗措施可包括使用铬补充剂。</p>
+<h4 id="h23-h38">铬过量</h4>
+<p>在工作场所暴露于铬会导致铬过量。</p>
+<p>铬使胰岛素（控制血糖水平）发挥功能并帮助新陈代谢，储存碳水化合物、蛋白质和脂肪。</p>
+<p>铬补充剂不能增加肌肉的大小和力量。</p>
+<p>少量口服铬（每天少于 500
+微克）无害（无毒性）。在工作场所，人们可能会接触另一种有害（有毒）形式的铬。这种形式的铬由工业污染造成。这种形式的铬会刺激皮肤、鼻软骨、肺、消化道甚至引起肺癌。</p>
+<h4 id="h23-h39">铜缺乏</h4>
+<p>铜缺乏症在健康人中很少见，最常见于有其他健康问题或遗传基因异常的婴儿。</p>
+<p>身体的所有组织中都存在微量的铜，但体内的铜主要存在于肝脏、骨骼和肌肉中。肝脏把多余的铜排入胆汁，以随其排出体外。铜是许多酶的组成成分，包括以下功能所需的酶：</p>
+<ul>
+<li>
+<p>产生能量</p>
+</li>
+<li>
+<p>合成血红细胞、骨、或结缔组织（它将其他组织和器官结合在一起）</p>
+</li>
+<li>
+<p>抗氧化作用（以帮助保护细胞免受自由基破坏，自由基是正常细胞活动的化学反应副产物）</p>
+</li>
+</ul>
+<p>铜缺乏症可能是获得性的或先天性的。铜缺乏症在健康人中很少见，最常见于下述婴儿：</p>
+<ul>
+<li>
+<p>早产</p>
+</li>
+<li>
+<p>康复期的严重营养不良患儿</p>
+</li>
+<li>
+<p>持续性腹泻</p>
+</li>
+</ul>
+<p>一些男婴可遗传某些异常基因，引起铜缺乏。该疾病被称为Menkes综合征。</p>
+<p>下述原因可能导致成人铜缺乏：</p>
+<ul>
+<li>
+<p>阻碍营养素吸收的疾病（吸收不良性疾病，如乳糜泻、克罗恩病、囊性纤维化或热带性口炎性腹泻）</p>
+</li>
+<li>
+<p>减肥（减重）手术</p>
+</li>
+<li>
+<p>锌摄入过量，这会减少铜的吸收</p>
+</li>
+</ul>
+<h5 id="h23-h40">铜缺乏症的症状</h5>
+<p>铜缺乏症的症状包括红细胞数量减少（贫血）引起的疲劳和虚弱，有时白细胞数量减少会引起感染风险增加。有时可发生骨质疏松或神经损伤。神经损害能引起手脚刺痛和感觉丧失。可能感觉肌肉无力。一些人出现意识障碍、易怒、轻度抑郁。协调功能受损。</p>
+<p><strong>Menkes 综合征</strong> 是一种遗传病，可引起重度智力障碍、呕吐和腹泻。皮肤缺少色素，头发稀疏、坚硬或卷曲。骨骼脆弱或者畸形，动脉脆弱甚至破裂。</p>
+<h5 id="h23-h41">铜缺乏症的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>铜缺乏症的诊断是根据症状和血液检查发现铜和血浆铜蓝蛋白（一种铜转运蛋白质）水平降低。</p>
+<p>铜缺乏症若能得到早期诊断和治疗，似乎可改善疾病结局。</p>
+<h5 id="h23-h42">铜缺乏症的治疗</h5>
+<ul>
+<li>
+<p>病因治疗</p>
+</li>
+<li>
+<p>铜补充剂或注射剂</p>
+</li>
+</ul>
+<p>如果可能的话，针对铜缺乏症的病因进行治疗，并口服铜补充剂。严重缺乏可以通过静脉（经静脉）给予铜来治疗。</p>
+<p>对于 Menkes 综合征婴儿患者，可在皮下注射铜。虽经治疗，但Menkes综合征患儿通常死于10岁之前。</p>
+<h4 id="h23-h43">铜过量</h4>
+<p>铜过量由阻止身体清除铜的基因异常（威尔逊病）引起，或在罕见情况下因铜摄入过量所致。</p>
+<p>身体的所有组织中都存在微量的铜，但体内的铜主要存在于肝脏、骨骼和肌肉中。肝脏把多余的铜排入胆汁，以随其排出体外。铜是许多酶的组成成分，包括以下功能所需的酶：</p>
+<ul>
+<li>
+<p>产生能量</p>
+</li>
+<li>
+<p>合成血红细胞、骨、或结缔组织（它将其他组织和器官结合在一起）</p>
+</li>
+<li>
+<p>抗氧化作用（以帮助保护细胞免受自由基破坏，自由基是正常细胞活动的化学反应副产物）</p>
+</li>
+</ul>
+<p>铜过量（中毒）可能是获得性的，也可能是先天性的（如威尔逊病）。</p>
+<p>铜摄入很少见。人们长期食用与铜器皿、管道或阀门接触的酸性食物或饮料，可能会摄入少量过量的铜。</p>
+<p>摄入很少量的铜便能引起恶心、呕吐及腹泻等症状。摄入大量的铜能损坏肾，抑制尿的产生，并可由于红细胞破裂而贫血（溶血性贫血），甚至死亡。</p>
+<p>儿童极少发生肝功能损害或肝硬化。这可能由于饮用用锈蚀的铜或黄铜器皿煮沸或贮存的牛奶所致。</p>
+<h5 id="h23-h44">铜过量的诊断</h5>
+<ul>
+<li>
+<p>血液或尿液检测</p>
+</li>
+<li>
+<p>肝活检</p>
+</li>
+</ul>
+<p>医生会测定血或尿中的铜和铜蓝蛋白水平。然而，除非存在铜摄入过量的情况，否则通常需要在进行肝活检以测量铜含量并明确有无肝损伤后才能作出诊断。</p>
+<h5 id="h23-h45">铜过量的治疗</h5>
+<ul>
+<li>
+<p>洗胃</p>
+</li>
+<li>
+<p>肌注二巯基丙醇</p>
+</li>
+<li>
+<p>青霉胺</p>
+</li>
+<li>
+<p>血液透析</p>
+</li>
+</ul>
+<p>如果摄入大量的铜，那么应当洗胃。</p>
+<p>如果铜毒性引起了贫血等问题或损伤了肾脏或肝脏，则应肌肉注射二巯基丙醇，或服用能结合铜的药物（例如青霉胺
+[口服]）来排出过量的铜。患有肝损伤的儿童使用青霉胺治疗。</p>
+<p>早期进行血液透析（即过滤血液的操作）可能有效。</p>
+<p>即使治疗，仍偶尔发生死亡。</p>
+<h4 id="h23-h46">WILSON病</h4>
+<h5 id="h23-h47">（威尔逊病；遗传性铜中毒）</h5>
+<p>威尔逊病是一种罕见的遗传性疾病，肝无法正常地把过量的铜随胆汁排出，从而导致铜在肝内积聚并损伤肝。</p>
+<ul>
+<li>
+<p>铜会在肝、大脑、眼球以及其他器官积聚。</p>
+</li>
+<li>
+<p>患有威尔逊病的人会有颤抖，说话和吞咽功能障碍，协调功能障碍，性格改变以及肝炎。</p>
+</li>
+<li>
+<p>检查血液和眼睛能诊断出此病。</p>
+</li>
+<li>
+<p>患者必须服药排铜，并在此后终生避免摄入铜含量高的食物。</p>
+</li>
+</ul>
+<p>身体的所有组织中都存在微量的铜，但体内的铜主要存在于肝脏、骨骼和肌肉中。肝脏把多余的铜排入胆汁，以随其排出体外。威尔逊病患者的肝脏无法排出过量的铜，因此铜会积聚在肝内造成损伤，进而引起肝硬化和肝功能衰竭。受损的肝脏将铜直接释放到血液中，而铜被转运到其他器官，例如脑、肾脏和眼睛，并在那里积聚。</p>
+<p>威尔逊病发病率约为 1/30,000。</p>
+<h5 id="h23-h48">威尔逊病的症状</h5>
+<p>虽然症状通常在5岁至35岁之间出现，但可能从2岁至72岁之间的任何时候开始。</p>
+<p>近一半患者的首发症状是由脑损伤造成的。这些症状包括颤抖、语言和吞咽功能障碍、流口水、身体不协调、不自主地手舞足蹈（舞蹈病）、性格改变甚至精神病（如精神分裂症或躁狂抑郁症）。</p>
+<p>其余大多数患者的首发症状由炎症（肝炎）所致的肝损伤引起，最终会导致瘢痕形成（肝硬化）。</p>
+<p>虹膜（眼睛的有色部分）周围可能出现黄金或绿金环（角膜色素环）。铜积聚时，会出现这些环。这些环是一些威尔逊病患者的首发症状。</p>
+<p>角膜色素环</p>
+<p>角膜色素环（用黑色箭头指示）是指角膜周围的金环或绿金环。铜在眼睛积聚时，会出现这些环。这些环是一些威尔逊病患者的首发症状。</p>
+<p>© Springer Science+Business Media</p>
+<p>红细胞破裂（引起溶血性贫血）所致的红细胞数量减少（贫血）可能会使患者感觉疲劳和虚弱。患者尿液中可能带血。女性可能会闭经或反复流产。</p>
+<p>您知道吗……</p>
+<ul>
+<li>眼睛虹膜周围有金色微绿的环形沉积物可提示发生威尔逊病。</li>
+</ul>
+<h5 id="h23-h49">威尔逊病的诊断</h5>
+<ul>
+<li>
+<p>眼睛裂隙灯检查</p>
+</li>
+<li>
+<p>血液和尿液检测</p>
+</li>
+<li>
+<p>有时进行肝活检</p>
+</li>
+</ul>
+<p>医生根据肝炎、震颤、无其他明显原因的性格改变等症状和/或亲属中存在威尔逊病疑诊威尔逊病。</p>
+<p>以下测试帮助医生确诊此病：</p>
+<ul>
+<li>
+<p>用裂隙灯检查眼睛的角膜色素环</p>
+</li>
+<li>
+<p>血液检查以测量铜蓝蛋白（一种通过血流转运铜的蛋白质）的水平</p>
+</li>
+<li>
+<p>检查尿中铜含量</p>
+</li>
+<li>
+<p>如果诊断仍不明确，可以进行肝活检</p>
+</li>
+</ul>
+<p>因为早期治疗最有效，所以任何有兄弟姐妹、表亲或父母患有威尔逊病的人都要接受疾病检测。如果儿童有亲属患此病，则在约 1
+岁后接受检测。过早进行测试可能导致该疾病的漏诊。</p>
+<h5 id="h23-h50">威尔逊病的治疗</h5>
+<ul>
+<li>
+<p>饮食改变</p>
+</li>
+<li>
+<p>药物和锌补充剂</p>
+</li>
+<li>
+<p>可能需要肝移植</p>
+</li>
+</ul>
+<p>威尔逊病患者必须采用低铜饮食。患者只能摄入含有低量铜的食物，要避免食用牛肝、腰果、蔬菜汁、贝类、蘑菇以及可可粉。威尔逊病患者不得服用任何含铜的维生素或矿物质补充剂。</p>
+<p>口服能结合铜的药物，比如青霉胺或曲恩汀，用于排出积聚的铜。锌补充剂可以防止人体吸收铜，并且可用于青霉胺或曲恩汀无效或有太多副作用的情况。服用青霉胺或曲恩汀的
+2 小时内，不应服用锌，因为它会与这些药物结合，使其失效。在患者今后的生活中，必须服用青霉胺、曲恩汀、锌或联合用药。</p>
+<p>若不终生治疗，威尔逊病多在 30 岁时就可致命。除非疾病在确诊时已经是晚期，否则经过治疗后，患者通常可以健康生活。</p>
+<p>不按医嘱服药的患者（尤其是年轻患者）可发展为肝衰竭。</p>
+<p>医生建议该疾病患者应定期到肝病专科医生处就诊。</p>
+<p>肝移植可以治愈该病，可能挽救有重度肝衰竭或药物治疗无效的重度肝脏问题的威尔逊病患者。</p>
+<h4 id="h23-h51">氟化物缺乏</h4>
+<p>氟化物缺乏症可导致牙齿和骨骼脆弱。</p>
+<p>大多数的氟存在于人体的骨骼和牙齿中。氟化物对骨骼和牙齿的形成和健康是必需的。</p>
+<p>氟化物缺乏症会导致龋齿，也可能引起骨质疏松。摄入充足的氟化物可防止龋齿并增强骨骼。在含氟低的饮用水中添加氟化物（加氟）或使用氟化物牙膏和补充剂，能显著降低龋齿风险。涂抹于牙齿的氟化物（氟化物涂膜）可有助于降低世界范围内不易获得含氟牙膏或不易进行氟化操作的地区的幼儿龋齿发生率。</p>
+<h4 id="h23-h52">氟化物过量</h4>
+<p>摄入过量的氟化物，最常见的是饮用氟化物含量高的水或服用氟化物补充剂，可引起氟中毒，影响牙齿和骨骼。</p>
+<p>大多数的氟存在于人体的骨骼和牙齿中。氟化物对骨骼和牙齿的形成和健康是必需的。</p>
+<p>那些居住在饮用水含有大量氟地域的人们可能会摄入过量的氟化物，即氟中毒。服用高剂量氟化物补充剂的儿童也可能发生氟中毒，即使他们生活在饮用水不含氟化物的地区。</p>
+<p>氟化物可以沉积在牙齿上，特别是恒牙。在牙釉质表面形成白垩色不规则斑块。斑块被染成黄色或棕色，造成牙釉质出现斑点。牙齿也可能出现凹陷的小窝。这些斑块似乎只影响外观，可能还会使牙釉质更能抵御龋齿。</p>
+<p>氟化物也能沉积在骨骼中。少见的情况下，长期摄入过量氟化物能导致骨密度增加但骨质变脆、脊柱上可能会有异常骨质增生（骨刺）、钙在韧带上积聚（钙化）而致残。</p>
+<p>氟过量的<strong>诊断</strong> 以症状为依据。可能会进行血液检查来测量氟化物水平。</p>
+<p>氟过量的<strong>治疗</strong>
+方法包括通过减少氟化物的摄入来防止氟化物的进一步积聚。例如居住在高氟化物含量地区的人们不要饮用含氟化物的水，不要服用氟补充剂。应经常指导儿童不要吞食含氟牙膏。</p>
+<h4 id="h23-h53">碘缺乏症</h4>
+<p>碘缺乏症在世界范围内广泛存在，可导致甲状腺肿大。</p>
+<p>海水中含有碘。少量的碘从海水进入大气层，并通过下雨进入海边的地下水及土壤中。</p>
+<p>在很多地方，包括美国，食用盐中加入碘来保证人们能摄入足量的碘。</p>
+<p>在食用盐中加入碘的那些国家，碘缺乏很少见。然而，碘缺乏在世界范围内还是很普遍的。居住在远离海边及高纬度地区的人们有缺碘的危险，因为他们的环境不像海边那样含有碘。</p>
+<h5 id="h23-h54">碘缺乏症的症状</h5>
+<p>缺碘时，甲状腺会肿大形成甲状腺肿，这是因为甲状腺在尝试获得更多的碘来生成甲状腺激素。甲状腺变得功能不足，产生的甲状腺激素过少（甲状腺功能减退）。生育力能力下降。甲状腺机能减退症会引起皮肤肿胀、声音嘶哑、精神机能受损、皮肤干燥伴有鳞屑、稀疏毛躁的头发、怕冷和体重增加。</p>
+<p>如果孕妇缺碘，会增加流产和死胎的风险。胎儿会生长缓慢，大脑发育异常。除非患儿在出生后马上得到治疗，否则会出现一种导致智力障碍和身材矮小的疾病。呆小症婴儿可能是聋哑儿。他们可能有先天性缺陷和/或甲状腺功能减退。</p>
+<p>您知道吗……</p>
+<ul>
+<li>怀孕期间碘缺乏可增加流产、死胎、智力障碍和出生缺陷的风险。</li>
+</ul>
+<h5 id="h23-h55">碘缺乏症的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>成人出现甲状腺肿大</p>
+</li>
+</ul>
+<p>碘缺乏症的诊断依据是血液检查提示甲状腺激素水平低或促甲状腺激素 (TSH) 水平高，或者存在甲状腺肿（仅适用于成人）。</p>
+<p>医生会对所有新生儿进行一次血液检查，明确有无甲状腺功能减退症（包括缺碘引起的甲状腺功能减退症）。</p>
+<p>可能进行影像学检查（如超声或甲状腺扫描），以检查甲状腺和评估任何异常。</p>
+<h5 id="h23-h56">碘缺乏症的预防和治疗</h5>
+<ul>
+<li>
+<p>孕妇和哺乳期妇女应服用产前维生素</p>
+</li>
+<li>
+<p>服用碘，有时需要甲状腺激素补充剂</p>
+</li>
+</ul>
+<p>孕妇经常不能摄入足量的碘。因此，孕妇和哺乳期女性应每天服用含碘 250 微克的产前维生素。</p>
+<p>缺碘的婴幼儿、儿童和成人应口服碘补充剂治疗。婴儿应口服甲状腺激素补充剂数周，有时甚至需要终身服用。儿童和成人可能也需要服用甲状腺激素补充剂。</p>
+<h4 id="h23-h57">碘过量</h4>
+<p>碘过量不常见，由矿物质碘摄入过多引起，有时会影响甲状腺功能。</p>
+<p>海水中含有碘。少量的碘从海水进入大气层，并通过下雨进入海边的地下水及土壤中。</p>
+<p>在很多地方，包括美国，食用盐中加入碘来保证人们能摄入足量的碘。</p>
+<p>碘过量不常见。它常由于长期服用碘补充剂来治疗碘缺乏所致。一些住在海边的居民可能会摄入过量的碘，因为他们时常食用海鲜、海带并饮用碘含量高的水，比如日本北部。</p>
+<p>过量摄入碘通常不会影响甲状腺功能，但有时会影响。碘过量可能导致甲状腺过度活跃，并产生过多的甲状腺激素（甲状腺功能亢进），尤见于过去摄入碘过少的人。但是，有时碘过量可减少甲状腺激素的合成（引起甲状腺功能减退）。因此，甲状腺增大，形成甲状腺肿。（甲状腺功能减退或亢进均可造成甲状腺肿。）</p>
+<p>如果人们摄入非常大量的碘，他们嘴里可能有黄铜的味道，并产生过多唾液。碘能刺激消化道，也会引起皮疹。</p>
+<h5 id="h23-h58">碘过量的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>影像学检查</p>
+</li>
+</ul>
+<p>医生根据症状疑诊碘过量引起的甲状腺功能亢进症或甲状腺功能减退症，尤其是报告正在服用碘补充剂的患者。</p>
+<p>进行血液测试，以确定甲状腺激素和促甲状腺激素（TSH）的水平。也需进行甲状腺影像学检查。</p>
+<h5 id="h23-h59">碘过量的治疗</h5>
+<ul>
+<li>
+<p>饮食改变</p>
+</li>
+<li>
+<p>有时需要补充甲状腺激素</p>
+</li>
+</ul>
+<p>建议碘过量患者食用非碘盐并少吃含碘食物，例如海鲜、海带、酸奶和牛奶，同时避免服用含碘补充剂。</p>
+<p>如果由于碘摄入过量导致甲状腺功能减退症，那么减少碘摄入通常可治愈该病，但有些患者必须自此以后终生补充甲状腺激素。</p>
+<p>甲状腺功能亢进症患者可能需要用药恢复甲状腺的正常功能。</p>
+<h4 id="h23-h60">铁缺乏症</h4>
+<p>铁缺乏症是贫血（红细胞数目低）的常见病因。</p>
+<ul>
+<li>
+<p>铁缺乏症在成年人中通常是由于失血（包括月经期出血）所致，而在儿童和孕妇中，可能归因于饮食摄入不足。</p>
+</li>
+<li>
+<p>可出现贫血，引起面色苍白、乏力、疲劳。</p>
+</li>
+<li>
+<p>医生通过症状和血液检查来诊断。</p>
+</li>
+<li>
+<p>医生通过检查寻找出血源，通常通过检查寻找胃或肠道失血；如果确定出血源，则会对出血源进行治疗。</p>
+</li>
+<li>
+<p>通常需口服铁剂。</p>
+</li>
+</ul>
+<p>铁缺乏是全世界最常见的矿物质缺乏之一。它会导致男性、女性和儿童贫血。</p>
+<p>身体内大部分铁都存在于血红蛋白中。血红蛋白是红细胞的重要成分，具有携氧并将其运输至机体组织的功能。铁也是肌细胞的重要成分，也是形成体内很多重要酶所必需的。</p>
+<p>铁在体内的再循环：当红细胞死亡时，它们中的铁会重新返回骨髓，用来形成新的红细胞。每天只丢失少量的铁，主要是从肠壁上脱落的细胞。这部分丢失量可从每日膳食中吸收1～2mg铁来补充。女性因月经出血可丢失更多的铁，有时从食物中吸收的铁无法完全补充丢失的铁。</p>
+<p>食物包含两种形式的铁：</p>
+<ul>
+<li>
+<p><strong>血红素铁：</strong> 动物类食物中包含血红素铁。它比非血红素铁更易吸收。</p>
+</li>
+<li>
+<p><strong>非血红素铁：</strong> 大多数的食物和铁补充剂含非血红素铁。它占平均饮食中 85% 以上的铁。然而，在摄入的非血红素铁中，只有不到 20％ 被人体吸收。当与动物蛋白和维生素 C 一起摄入时，非血红素铁吸收会好一些。</p>
+</li>
+</ul>
+<h5 id="h23-h61">铁缺乏症的病因</h5>
+<p>在成年人中，最常见的铁缺乏原因是</p>
+<ul>
+<li>失血</li>
+</ul>
+<p>未绝经的妇女每月的经期出血可以引起铁缺乏。男性和绝经的妇女铁缺乏通常提示出血，最常见的是消化道出血，如出血性溃疡或结肠息肉。结肠癌所致的慢性出血也是中老年人中的严重原因。</p>
+<p>阻碍肠道吸收的疾病（吸收不良性疾病，如乳糜泻）也可引起铁缺乏症。在成人中，铁缺乏症可能是乳糜泻的首发征象。炎症（胃炎或炎症性肠病）或息肉或肿瘤引起的胃或肠道缓慢出血也可导致铁丢失。出血可能缓慢发生，在粪便中不可见，因此医生可能会进行一系列检查来观察上肠道和下肠道。</p>
+<p>饮食不当可引起铁缺乏，主要见于婴儿和儿童，他们正处于生长期需要更多的铁。不吃肉的少女也可能有铁缺乏的危险，因为她们正处在生长期，并开始来月经。</p>
+<p>妊娠妇女也容易铁缺乏，因为胎儿生长需要大量的铁。</p>
+<p>铁缺乏症和缺铁性贫血常见于精英选手和铁人三项运动员。对因肾衰竭接受血液透析的患者应常规进行铁缺乏症监测，可能需要静脉注射补铁。</p>
+<h5 id="h23-h62">铁缺乏症的症状</h5>
+<p>当体内储备的铁被耗竭时，就会出现缺铁性贫血。贫血可引起面色苍白、乏力和疲劳。人们总是不太容易注意到他们面色苍白，因为此过程是逐渐进展的。注意力和学习能力受损。严重贫血可引起呼吸困难、头晕以及心率增快。严重贫血偶尔引起或加重胸痛（心绞痛）和心力衰竭。月经周期可能会停止。</p>
+<p>铁缺乏除了引起贫血外，还可引起异食癖（嗜好一些非食品的东西，如冰、垃圾或纯淀粉）、匙状甲（指甲变薄凹陷）、不宁腿综合征（坐下或躺下时有难以克制的活动双腿的冲动）。</p>
+<p>极个别的铁缺乏患者可长出一种横跨部分食管的薄膜，导致吞咽困难。</p>
+<h5 id="h23-h63">铁缺乏症的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>偶尔需要骨髓检查</p>
+</li>
+</ul>
+<p>铁缺乏的诊断是根据症状和血液检查的结果。血红蛋白（含铁）水平降低、红细胞比容降低（红细胞的血容量百分比）和红细胞计数降低。这些结果表明贫血。然而，医生需要了解更多信息，以鉴别缺铁性贫血和其他病因引起的贫血，各种贫血的治疗方法差异很大。缺铁性贫血出现异常的小红细胞。</p>
+<p>血液检查还包括以下检测：</p>
+<ul>
+<li>
+<p><strong>转铁蛋白：</strong> 转铁蛋白是一种当铁不在红细胞内时，能在血液中携带铁的蛋白。如果转铁蛋白中铁的比例小于10%，就可能发生了铁缺乏。</p>
+</li>
+<li>
+<p><strong>铁蛋白：</strong> 铁蛋白是储存铁的一种蛋白。铁蛋白是铁储存的一种形式，如果铁蛋白水平降低，可确诊铁缺乏。</p>
+</li>
+</ul>
+<p>但是炎症、感染、癌症或肝损时，当铁缺乏时铁蛋白水平可能正常或增高。</p>
+<p>偶尔需做骨髓检查才能诊断。通常用针从髋骨抽取骨髓标本，在显微镜下确定铁含量。</p>
+<h5 id="h23-h64">铁缺乏症的治疗</h5>
+<ul>
+<li>
+<p>控制出血</p>
+</li>
+<li>
+<p>口服铁补充剂</p>
+</li>
+<li>
+<p>极少数情况下注射补铁</p>
+</li>
+</ul>
+<p>由于铁缺乏最常见的原因是出血过多，所以首先要寻找出血的原因。如果是月经过多，可用口服避孕药来控制。可能需要手术治疗出血性溃疡或切除结肠息肉。如果贫血严重，可能需要输血。</p>
+<p>日常膳食中摄入的铁可能不足以补充过多丢失的铁（因为普通膳食中的铁，能被吸收的不到20%）。因此，大多数铁缺乏的患者通常需要每日口服一次或两次铁剂。在空腹、餐前
+30 分钟或餐后 2
+小时，服用铁补充剂，可达到最佳的吸收效果，尤其当膳食中含有降低铁吸收的食物（如植物纤维）、含肌醇六磷酸的食物（包括全谷物面包、麸皮、豆类、大豆和坚果）、咖啡和茶等时，更应注意服用时间。但空腹服用铁剂容易引起消化不良和便秘。因此有些人只能在用餐时服用铁剂。抗酸剂和钙补充剂也可减少铁的吸收。从果汁中摄入维生素
+C 或将其作为补充剂，可以增加铁的吸收，也可吃少量的肉，肉中含有更容易吸收的铁（血红素铁）。铁剂可使粪便变黑，这种现象是无害的。</p>
+<p>极少通过注射来给铁。极少数的人需要注射铁剂，通常用在不能耐受口服者或不能从消化道充分吸收铁的患者。</p>
+<p>即使出血停止后，通常也要继续使用数周至约 2
+个月的时间才能纠正缺铁性贫血。贫血纠正后还应服用6个月的铁剂，以补充体内铁的储备。通常定期做血液检测，了解摄入的铁是否足够以及有无继续出血。</p>
+<p>绝经前妇女和男性，除非医生特别要求，不应服用铁剂和含铁的多种维生素。服用这种补充剂可使肠道出血的诊断变得困难。因为肠道出血可能由某些严重的疾病引起，包括结肠癌。</p>
+<p>胎儿生长发育需要铁，因此大多数孕妇都被建议服用铁剂。大多数婴儿，特别是早产儿和低出生体重婴儿都需要补充铁剂。可用含铁的强化配方奶粉或母乳喂养儿用的单独液体补充剂。</p>
+<h4 id="h23-h65">铁过量</h4>
+<p>当体内的矿物质铁过多时，就会发生铁过量。</p>
+<p>身体内大部分铁都存在于血红蛋白中。血红蛋白是红细胞的重要成分，具有携氧并将其运输至机体组织的功能。铁也是肌细胞的重要成分，也是形成体内很多重要酶所必需的。</p>
+<p>食物包含两种形式的铁：</p>
+<ul>
+<li>
+<p><strong>血红素铁：</strong> 动物类食物中包含血红素铁。它比非血红素铁更易吸收。</p>
+</li>
+<li>
+<p><strong>非血红素铁：</strong> 大多数的食物和铁补充剂含非血红素铁。它占平均饮食中 85% 以上的铁。然而，在摄入的非血红素铁中，只有不到 20％ 被人体吸收。当与动物蛋白和维生素 C 一起摄入时，非血红素铁吸收会好一些。</p>
+</li>
+</ul>
+<p>过多的铁会积聚在体内。原因包括：</p>
+<ul>
+<li>
+<p>反复输血</p>
+</li>
+<li>
+<p>铁剂治疗用药过量或时间过长</p>
+</li>
+<li>
+<p>酒精使用障碍</p>
+</li>
+<li>
+<p>铁过量</p>
+</li>
+<li>
+<p>一种遗传性疾病，称为血色病</p>
+</li>
+</ul>
+<p>摄入过量的铁可立刻引起呕吐、腹泻和肠道或脏器损害。一段时间过量摄入铁可能损伤心脏和肝脏。</p>
+<p>铁中毒的<strong>诊断</strong> 基于医生的评估，以及通过血液检查来检测铁和铁蛋白（一种储存铁的蛋白质）的水平。</p>
+<p><strong>治疗</strong> 通常包括静脉给予去铁胺。此药能与铁结合并同尿液一起排出体外。血色病通过放血（放血术）治疗。</p>
+<h4 id="h23-h66">硒缺乏症</h4>
+<p>硒缺乏症很少见，由矿物质硒摄入太少所致。</p>
+<p>硒存在于所有组织中。硒可与维生素 E
+协同用作抗氧化剂。它有助于保护细胞免受自由基破坏，自由基是正常细胞活动的化学反应副产物。硒可能有助于预防某些癌症。硒也是维持甲状腺正常功能所必需的。</p>
+<p>硒缺乏症很少见，即使在硒摄入量比美国和加拿大低很多的新西兰和芬兰也较为罕见。在中国某些硒摄入量极低的地区，硒缺乏症患者更容易发生克山病（一种病毒性疾病，主要累及儿童和年轻女性）。克山病会损伤心壁，造成心肌病。</p>
+<p>生长期发生硒缺乏症的儿童可能出现进展缓慢但会致残的关节和骨骼疾病（大骨节病）。这种疾病可能更常见于西伯利亚和中国。</p>
+<p>需要长期接受静脉营养的患者可能会出现硒缺乏，这会导致肌肉疼痛和触痛。</p>
+<p>硒缺乏症可能与碘缺乏症同时存在，同时缺硒和缺碘的人会出现甲状腺肿和甲状腺功能不足（甲状腺功能减退症）。</p>
+<p>医生根据患者的生活环境和症状疑诊硒缺乏症。医疗机构很少提供硒缺乏的血液测试。</p>
+<p>硒补充剂治疗可使患者完全康复。硒补充剂能治愈此病，并能防止但不能治疗克山病所引起的心肌病。</p>
+<h4 id="h23-h67">硒过量</h4>
+<p>硒过量很少见，由矿物质硒摄入过多引起。</p>
+<p>硒存在于所有组织中。硒可与维生素 E
+协同用作抗氧化剂。它有助于保护细胞免受自由基破坏，自由基是正常细胞活动的化学反应副产物。硒可能有助于预防某些癌症。硒也是维持甲状腺正常功能所必需的。</p>
+<p>每天服用 900
+微克以上的非处方硒补充剂可能产生有害影响。硒中毒的症状主要是胃肠道不适，包括恶心、呕吐和腹泻。其他症状包括脱发、指甲异常、皮疹、疲劳和神经损伤。呼吸有大蒜的气味。</p>
+<p>硒过量的<strong>诊断</strong> 基于硒补充史和症状。可以测量血液或尿液中的硒水平。</p>
+<p><strong>硒</strong> 过量的治疗方法是减少硒的摄入。</p>
+<h4 id="h23-h68">锌缺乏症</h4>
+<p>锌缺乏症可能由许多疾病引起，包括糖尿病、酒精使用障碍和使用利尿剂。</p>
+<ul>
+<li>
+<p>患者食欲下降、脱发，变得迟钝和味觉丧失。</p>
+</li>
+<li>
+<p>医生会检测血液及尿液中的锌水平，但这类检查可能无法准确确定体内的锌状况。</p>
+</li>
+<li>
+<p>口服锌补充剂能治疗锌缺乏。</p>
+</li>
+</ul>
+<p>锌广泛分布于体内——骨骼、牙齿、头发、皮肤、肝、肌肉、白细胞等。锌是 100 多种酶的组成要素，其中包括那些参与形成 RNA（核糖核酸）和
+DNA（脱氧核糖核酸）的酶。</p>
+<p>体内锌水平取决于饮食中的锌摄入量。锌是健康皮肤、伤口愈合、生长发育所必需的。</p>
+<p>从饮食中摄入的大部分锌不会被吸收。富含纤维和肌醇六磷酸（存在于全麦面包、麦麸、豆类、大豆、其他豆荚和坚果）的膳食会降低锌的吸收。</p>
+<p>许多疾病都会增加锌缺乏症的发病风险。低锌饮食所致的锌缺乏症在居民饮食均衡的地区不常见。锌缺乏症更常见于居住于养老院的老年人和足不出户的人。</p>
+<p>什么原因导致锌缺乏？</p>
+<p>什么原因导致锌缺乏？</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>什么原因导致锌缺乏？病因</th>
+<th>举例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>饮食（该病因在居民饮食均衡的地区不常见）</td>
+<td>肉类和其他蛋白质的摄入不足</td>
+</tr>
+<tr>
+<td>摄入含有肌醇六磷酸（它能抑制吸收）的食物，如全谷物、麦片、玉米、大米、豆类、大豆、其他豆荚和坚果</td>
+<td></td>
+</tr>
+<tr>
+<td>疾病</td>
+<td>酒精使用障碍血流感染（脓毒症）慢性肾病糖尿病影响吸收的疾病（吸收不良、乳糜泻、克罗恩病）肝脏疾病镰状细胞贫血</td>
+</tr>
+<tr>
+<td>治疗</td>
+<td>利尿剂长期接受静脉营养的患者</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>肠病性肢端皮炎</strong> 是一种罕见的遗传病，患者不能吸收锌。</p>
+<h5 id="h23-h69">锌缺乏症的症状</h5>
+<p>锌缺乏症的早期症状包括食欲减退，婴幼儿会出现生长发育迟缓。患者可能有斑片状脱发。他们可能感觉迟钝和烦躁不安。味觉和嗅觉可能减退。可能出现皮疹。男性的精子产量减少。人体免疫系统可能受损，伤口愈合减慢且不易完全愈合。</p>
+<p>如果孕妇缺锌，婴儿的出生体重可能低于预期或可能早产。</p>
+<p>儿童肠病性肢端皮炎</p>
+<p>此图显示一名儿童出现脱发，面部有皮疹。这些症状是肠病性肢端皮炎的典型特征。</p>
+<p>© Springer Science+Business Media</p>
+<p><strong>肠病性肢端皮炎</strong>
+症状通常发生于患儿断奶的时候。这种疾病可能导致腹泻和脱发。眼睛周围、鼻子、嘴和臀部可出现皮疹。免疫系统可能受到损害，导致许多感染出现。婴儿生长可能低于预期。</p>
+<h5 id="h23-h70">锌缺乏症的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>对锌补充剂的反应</p>
+</li>
+<li>
+<p>血液和尿液检测</p>
+</li>
+</ul>
+<p>医生通过人们的生活环境、症状和对锌补充剂的反应来诊断锌缺乏。也可做血液及尿液检查以测定锌水平，但这可能无法准确确定体内的锌状况。</p>
+<h5 id="h23-h71">锌缺乏症的治疗</h5>
+<ul>
+<li>锌补充剂</li>
+</ul>
+<p>口服锌补充剂直到症状消失。锌补充剂也能有效治疗肠病性肢端皮炎。</p>
+<h4 id="h23-h72">锌过量</h4>
+<p>当体内的矿物质锌过多时，会发生锌过量。</p>
+<p>锌广泛分布于体内——骨骼、牙齿、头发、皮肤、肝、肌肉、白细胞等。锌是 100 多种酶的组成要素，其中包括那些参与形成 RNA（核糖核酸）和
+DNA（脱氧核糖核酸）的酶。</p>
+<p>体内锌水平取决于饮食中的锌摄入量。锌是健康皮肤、伤口愈合、生长发育所必需的。</p>
+<p>人们极少摄入过量的锌。锌过量很少见，通常由于摄入或饮用镀锌容器包装的酸性食物和饮料引起。在某些行业中，吸入氧化锌烟雾可以导致锌过量。</p>
+<p>摄入过多锌的人可能会出现恶心、呕吐和腹泻。吸入氧化锌烟雾会导致呼吸急促、出汗、发热、肌肉疼痛和口腔金属味，称为金属烟雾热。长期摄入过多的锌会减少铜的吸收，引起贫血，损害免疫系统。</p>
+<h5 id="h23-h73">锌过量的诊断</h5>
+<ul>
+<li>医师的评估</li>
+</ul>
+<p>医生根据患者的生活环境和症状疑诊锌过量。</p>
+<h5 id="h23-h74">锌过量的治疗</h5>
+<ul>
+<li>饮食改变</li>
+</ul>
+<p>治疗包括减少锌的摄入。</p>
+<p>金属烟雾热患者通常在无锌环境中待 12 至 24 小时后康复。</p>
+<h3 id="h23-h75">营养支持</h3>
+<h4 id="h23-h76">营养支持的概述</h4>
+<p>许多营养不良或危重患者需要额外的营养（营养支持）。人工喂养不采用食物，而是采用市售混合营养素，是一种常见的营养支持形式。营养支持旨在维持或增加去脂体重。它通常可提供热量以及维生素和矿物质。</p>
+<p>营养素最好能以普通食品的形式，尽可能经口摄入。当人们不愿吃东西时，以下措施有时可帮助他们多吃常规食物：</p>
+<ul>
+<li>
+<p>积极鼓励他们进食</p>
+</li>
+<li>
+<p>鼓励他们少吃多餐</p>
+</li>
+<li>
+<p>热食或富有味道的食品</p>
+</li>
+<li>
+<p>提供他们最喜欢的食物或味道浓烈的食物</p>
+</li>
+<li>
+<p>在规划一天的活动时，优先制定进餐时间</p>
+</li>
+<li>
+<p>必要时帮助他们进食</p>
+</li>
+<li>
+<p>与家人和/或朋友一起进餐，增加用餐愉悦感</p>
+</li>
+</ul>
+<p>然而，这些措施对于部分患者是不够的。例如，这些措施无助于由于损伤或其他身体问题（如吞咽困难）而不能进食的患者，也无助于营养素吸收困难的患者。这些人可能需要营养支持。</p>
+<p>提供营养支持需以下物品：</p>
+<ul>
+<li>
+<p>一根经鼻、口或皮肤插入胃或肠的导管（管饲）</p>
+</li>
+<li>
+<p>一根插入静脉的导管（静脉营养）</p>
+</li>
+</ul>
+<p>营养素通过饲管直接进入胃或小肠。通过静脉营养，营养物质直接进入血液。</p>
+<p>通常不建议对濒死患者或晚期痴呆患者进行人工喂饲。</p>
+<h5 id="h23-h77">确定营养需求</h5>
+<p>（也可参见营养需求。）</p>
+<p>在开始营养支持之前，医生必须先为患者确定营养物质的所需量和混合配料。人们需要一定量的营养素来提供能量（其计量单位为卡路里）。人们需要的卡路里数取决于以下因素：</p>
+<ul>
+<li>
+<p>体重、身高、年龄和性别</p>
+</li>
+<li>
+<p>活动水平</p>
+</li>
+<li>
+<p>疾病、损伤或其他身体问题引起的需求</p>
+</li>
+</ul>
+<p>混合营养素通常包括碳水化合物、蛋白质、脂肪、维生素、矿物质、纤维和液体。</p>
+<p>通常，医生或与医生密切协作的营养专家（例如营养师）根据患者的体重、身高、年龄、性别和活动水平，使用公式估计患者的需求。如果患者患有一种需要消耗更多热量和蛋白质的疾病（如严重疾病、需要透析的肾功能衰竭、感染、损伤，或最近接受过手术），或年龄在
+70 岁以上，医生会调整热量需求。</p>
+<p>一些医疗中心使用特殊的技术，以获得更准确的估计值。这种技术称为间接测热法，测量氧气吸入量和二氧化碳呼出量，它们是人体消耗多少能量的指标。</p>
+<p>您知道吗……</p>
+<ul>
+<li>某些状况（如严重疾病、肾功能衰竭、感染、损伤、接受过手术和年老）会增加对人工营养素的需求。</li>
+</ul>
+<h5 id="h23-h78">营养支持的监测</h5>
+<p>医务人员必须谨慎地管理人工喂饲的方式，以确保患者能摄入他们所需要的营养物质，并防止出现诸如感染的问题。为了明确营养支持是否适当和有效，医生应定期监测患者的下述方面：</p>
+<ul>
+<li>
+<p>(BMI)，即体重（公斤）与身高（平方米）的比值</p>
+</li>
+<li>
+<p>体脂百分比，即估计脂肪和肌肉组织比例的指标</p>
+</li>
+<li>
+<p>伤口愈合水平</p>
+</li>
+<li>
+<p>血、尿和大便中提示营养状况的物质</p>
+</li>
+<li>
+<p>肌肉力量（例如，通过测量手的握力）</p>
+</li>
+<li>
+<p>耐力提高（例如，人们能够维持体力活动的时间）</p>
+</li>
+</ul>
+<p>肌肉力量的增加表明肌肉量的增加，以及营养状况的改善。</p>
+<h4 id="h23-h79">管饲</h4>
+<h5 id="h23-h80">（肠内营养）</h5>
+<p>管饲（肠内营养）是向不能或不会进食，或不能或不会经口摄入足够营养以满足其营养需求的患者输送营养物质的一种方式。通过导管给予配方液，并直接递送至胃或小肠。</p>
+<p>管饲法可用于消化道功能正常但无法经口进食或无法经口进食足够量以满足其营养需求的患者。这类患者包括下列几种：</p>
+<ul>
+<li>
+<p>长期食欲不振</p>
+</li>
+<li>
+<p>重度蛋白质-能量营养不良（蛋白质和热量严重缺乏）</p>
+</li>
+<li>
+<p>昏迷或意识水平严重下降</p>
+</li>
+<li>
+<p>卒中或其他影响大脑和神经的疾病引起的吞咽困难</p>
+</li>
+<li>
+<p>肝功能衰竭</p>
+</li>
+<li>
+<p>头部或颈部受伤、或其他使患者无法经口进食的病症</p>
+</li>
+<li>
+<p>增加营养需求的严重疾病或状况（如危重疾病或烧伤）</p>
+</li>
+<li>
+<p>使用呼吸管，阻止患者经口进食</p>
+</li>
+</ul>
+<p>重病患者、受伤患者或营养不良患者可能需在手术前通过饲管补充营养。</p>
+<p>与静脉营养相比，管饲具有以下优点：</p>
+<ul>
+<li>
+<p>更好地保持消化道的结构和功能。</p>
+</li>
+<li>
+<p>花费较少。</p>
+</li>
+<li>
+<p>可能减少并发症，尤其是感染。</p>
+</li>
+</ul>
+<h5 id="h23-h81">管饲程序</h5>
+<p>插管部位通常取决于管饲需要维持多长时间：</p>
+<ul>
+<li>
+<p>管饲时间小于 4 至 6 周：管饲是用一根细的塑料管经过鼻腔，再向下经咽喉插入胃（称为鼻胃管）或小肠（称为鼻十二指肠或鼻空肠管）。</p>
+</li>
+<li>
+<p>如果需要管饲超过 4 至 6 周，或如果鼻子受损或变形，则：将导管通过腹部小切口直接插入胃（称为胃造口管）或小肠（称为空肠造口管）。</p>
+</li>
+</ul>
+<h6 id="h23-h82">通过鼻子插入饲管</h6>
+<p>通常可在患者清醒时插入鼻胃管、鼻十二指肠管和鼻空肠管。润滑饲管并将其插入鼻腔，并向下进入咽喉。当饲管进入咽喉时，可引起作呕，所以应要求患者吞咽或用吸管喝水，以帮助吞咽。吞咽可减少或预防作呕，并帮助饲管向下通过咽喉。</p>
+<p>一旦饲管向下到达咽喉并进入食道，它便可以很容易地滑入胃或小肠。医生有时要进行影像学检查（如腹部 X 线），以确保饲管已被正确放置。</p>
+<h6 id="h23-h83">将饲管直接插入胃或小肠</h6>
+<p>如果必须将饲管直接插入胃或小肠，通常会采用经皮内镜下胃造口 (PEG) 管。</p>
+<p>Feeding Tube</p>
+<p>A solution of nutrients (proteins, carbohydrates, fats, vitamins, trace
+minerals) can be delivered directly to the digestive tract through a thin
+plastic feeding tube. The tube may be inserted directly into the stomach or
+intestine through a small incision in the abdomen.</p>
+<p>Pascal Bachelet/BSIP/SCIENCE PHOTO LIBRARY</p>
+<p>插入 PEG
+管之前，通常需静脉注射镇静剂，有时会静脉注射止痛药。为了帮助放置导管，医生首先将可视管（内窥镜）经口腔插入胃或小肠。（在插入内窥镜之前，医生可能会在喉咙后部喷洒麻醉剂，用于抑制咳嗽或作呕的冲动。）
+医生可通过内窥镜前端的镜头，查看胃的内部，并确定在何处放置 PEG 管。然后，医生会在腹部切开一个小切口，并插入 PEG
+管。患者在手术前必须禁食，内窥镜检查完成后必须限制饮食，直到重新出现咽反射为止。</p>
+<p>如果不能置入 PEG 管，医生可借助外科手术将饲管直接置入胃或小肠。该手术可通过以下任一方式进行：</p>
+<ul>
+<li>
+<p>使用一根内视镜（腹腔镜）来完成，只需在肚脐正下方做一个微小切口</p>
+</li>
+<li>
+<p>在腹部做一个较大切口，因为医生需要通过该切口观察腹内情况，以便将饲管置入合适位置</p>
+</li>
+</ul>
+<h6 id="h23-h84">插入饲管后</h6>
+<p>用饲管喂饲的患者在喂饲过程中和喂饲后 1 至 2
+小时，应该坐直或将床头调高。该体位降低了患者将配方液吸入肺内的风险，同时有助于配方液体在重力作用下通过消化道。</p>
+<p>通常情况下，可每天数次喂饲较大量的配方液（称为大剂量）。然而，如果这种喂饲方式引起恶心，则应连续喂饲少量配方液。使用鼻十二指肠、鼻空肠或空肠造瘘管时，有时使用输液泵进行连续喂饲。</p>
+<h5 id="h23-h85">管饲配方液</h5>
+<p>现有若干种不同的配方食品可用于管饲。一些可在家中制作。通常，会使用可提供完全平衡饮食的配方液，并且可以根据个体需要定制配方液。一些配方液设计用于治疗特定的缺乏症或疾病，可能含有单一的营养素，如纤维（治疗便秘或腹泻），或不同比例的特定营养素，如蛋白质、脂肪或碳水化合物。大多数配方液不含乳糖或用不含乳糖的牛奶制成。</p>
+<p>一些配方液含有部分或完全分解的蛋白质。这些配方液的脂肪含量较低，所含大部分脂肪为中链甘油三酯 (MCT) 油。这些配方液最适合那些难以吸收营养物质的人。</p>
+<p>有特定需求（如糖尿病或肾脏疾病）的患者可以使用专门的配方液。例如，糖尿病患者的碳水化合物可能要受到限制。其他配方液是专门针对有伤口正在愈合或其他身体应激因素的患者而制作的。</p>
+<h5 id="h23-h86">管饲的并发症</h5>
+<p>管饲的并发症常见，可能比较严重。</p>
+<p>管饲时可能出现的问题</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>管饲时可能出现的问题问题</th>
+<th>有可能出现的副作用</th>
+<th>注释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>与饲管相关的问题</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>鼻或口内留置饲管</td>
+<td>不适损伤鼻、喉、或食道 鼻窦炎</td>
+<td>鼻或口内的饲管（尤其是大饲管）可刺激组织，引起疼痛，有时导致出血。在这种情况下，通常须拔出饲管，并且使用另一种饲管继续喂饲。鼻窦被阻塞，使感染（鼻窦炎）的可能性增大。</td>
+</tr>
+<tr>
+<td>经鼻或口插入的饲管放置不当</td>
+<td>损伤受累部位 咳嗽和窒息肺炎</td>
+<td></td>
+</tr>
+<tr>
+<td>罕见情况下，饲管经鼻或口往下进入了气道，而不是食管。因此，食物进入了肺部。当饲管被插入气道时，意识清醒的患者会咳嗽和作呕。</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>以前直接插入胃或肠的饲管更换不当</td>
+<td>腹膜炎</td>
+<td>如果饲管移位，则必须拔出饲管并重新放置。如果饲管最初直接置入胃或肠，则重新插入饲管会更困难，因此饲管可放置于消化道之外。随后，食物可能会进入腹部器官周围的间隙（腹腔）。这可能导致腹腔内膜感染—一种被称为“腹膜炎”的严重感染。</td>
+</tr>
+<tr>
+<td>饲管阻塞</td>
+<td>营养不足</td>
+<td>粘稠配方食品或药片可能会阻塞饲管。有时，医生可能用水冲洗管道或加入某些酶或可分解食物的物质，以溶解堵塞。</td>
+</tr>
+<tr>
+<td>饲管意外脱出</td>
+<td>营养不足</td>
+<td>饲管经常会意外脱出。如果仍需要饲管喂养，则必须更换饲管。</td>
+</tr>
+<tr>
+<td><strong>与配方食品相关的问题</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>配方食品不耐受</td>
+<td>腹泻、消化不良、恶心、以及呕吐</td>
+<td>高达 20％ 的管饲患者和 50％ 的严重疾病患者会因为配方食品不耐受，出现消化系统症状。这些症状更常见于每天数次饲喂大量食物（称为食团）的患者，而不是长期连续饲喂的患者。</td>
+</tr>
+<tr>
+<td>腹泻</td>
+<td>频繁的稀便</td>
+<td>许多通过饲管给予的液体药物含有山梨醇，这可能导致或加重腹泻。腹泻发生时，许多营养物质虽然经过消化道，却没有被吸收。</td>
+</tr>
+<tr>
+<td>营养失衡</td>
+<td>电解质含量异常异常升高的血糖（高血糖症） 体内的水过多（血容量超负荷）</td>
+<td>医生定期测量体重（以检查体内含水量是否过多）和血中的电解质、糖（葡萄糖）和其他物质的水平。然后，医生会根据需要调整配方。</td>
+</tr>
+<tr>
+<td><strong>其他</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>胃内容物反流入食道（反流） 口腔和咽喉的分泌物过多</td>
+<td>配方食物吸入（误吸）到肺部，引起咳嗽和窒息，并增加了发生肺炎等感染的风险</td>
+<td></td>
+</tr>
+<tr>
+<td>如果患者存在这些问题，即使饲管已被正确放置且床头已被调高，他们仍可能将配方食物误吸入肺部。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="h23-h87">静脉营养</h4>
+<h5 id="h23-h88">（胃肠外营养）</h5>
+<p>静脉营养（肠外营养）是向不能从胃肠道吸收足够食物以满足其营养需求的患者输送营养物质的一种方式。营养液通过静脉进入血流并被身体吸收。</p>
+<p>当患者的消化道无法发挥功能或其消化道需要保持无食物状态时，需要静脉营养。例如，具有以下特征的人群可能需要使用静脉营养：</p>
+<ul>
+<li>
+<p>重度吸收障碍</p>
+</li>
+<li>
+<p>溃疡性结肠炎的某些阶段</p>
+</li>
+<li>
+<p>肠梗阻</p>
+</li>
+<li>
+<p>消化道存在某些出生缺陷</p>
+</li>
+<li>
+<p>由于任何病因引起长期腹泻的儿童</p>
+</li>
+<li>
+<p>由于手术切除大段小肠引起短肠综合征</p>
+</li>
+</ul>
+<p>如果患者的消化道功能正常，但需要营养支持，医生通常会给予肠内营养（管饲）。</p>
+<p>与管饲相比，静脉营养具有以下缺点：</p>
+<ul>
+<li>
+<p>它会导致更多的并发症。</p>
+</li>
+<li>
+<p>它不能保留消化道的结构和功能。</p>
+</li>
+<li>
+<p>费用更高。</p>
+</li>
+</ul>
+<p>静脉营养可在家中或住院使用。</p>
+<h5 id="h23-h89">静脉营养程序</h5>
+<p>肠外营养是一种特殊的液体溶液，通过中心静脉导管给予。导管插入大静脉，如位于锁骨下方的锁骨下静脉。</p>
+<p>医生将穿刺针刺穿皮肤插入静脉，然后将导丝插入穿刺针，以放置静脉导管。拔出穿刺针，并沿导丝插入静脉导管，然后再拔出导丝。可用一个小超声仪来引导静脉导管的放置过程，随后可以进行
+X
+线，以确认静脉导管位置是否正确。导管通常置于锁骨下静脉内。如果静脉导管仅在住院期间使用，则可将静脉导管留置在颈部静脉内。一旦导管到位，营养液就会直接输送到人体血流中，身体从血流中吸收营养物质。</p>
+<p>由于中心静脉导管必须长时间留置在静脉内，因此会有感染风险。为了降低风险，医务人员在插入和放置导管过程中，应严格遵守无菌操作技术。例如，医护人员会进行以下操作：</p>
+<ul>
+<li>
+<p>插入导管之前，清洁插入部位的皮肤</p>
+</li>
+<li>
+<p>每天更换连接导管和配方液袋的输液管以及内嵌的过滤器</p>
+</li>
+<li>
+<p>每隔一天更换将导管固定在合适位置的敷料</p>
+</li>
+</ul>
+<p>仅将导管用于静脉营养（而不是用于输送静脉药物等）也有助于降低感染的风险。</p>
+<p>静脉营养（肠外营养）</p>
+<p>肠外营养是一种特殊的液体溶液，通过中心静脉导管给予。导管插入大静脉，如位于锁骨下方的锁骨下静脉。来源：DNA Illustrations/科学图片库</p>
+<h5 id="h23-h90">静脉营养监测</h5>
+<p>包括医生、营养师、药剂师和护士的跨学科营养团队（如有）应负责监测患者病情。他们定期测量体重、血细胞数目（全血细胞计数）、电解质和其他矿物质水平、血糖（葡萄糖）以及尿素（正常情况下经肾脏排泄的一种废物）。他们也会进行血液检查，以评估蛋白质水平和肝功能（肝功能检测），并监测患者的液体摄入量和尿液排出量。根据需要经常进行一次全面的营养评估，包括计算体重指数
+(BMI) 和分析体脂百分比。危重患者可能需要更频繁的评估，而病情稳定并在家中接受肠外营养的患者接受评估的频率较低。</p>
+<p>如果在家中接受肠外营养，则指导患者及其看护者如何护理和清洁导管及其周围皮肤、如何给予营养液和处理营养液袋，以及如何识别包括感染症状在内的并发症。护士会定期到患者家中检查是否存在问题。</p>
+<h5 id="h23-h91">静脉营养液</h5>
+<p>如果可能，可根据个体需求定制静脉营养液。例如，营养团队成员可根据患者的健康状况和实验室检查结果，调整营养液中的水、蛋白质、脂肪、电解质（如钠和钾）、维生素、矿物质、必需氨基酸（蛋白质的成分）和必需脂肪酸（脂肪的成分）水平。如果医疗机构无法根据患者的个体需求定制营养液，则会为患者提供满足大部分患者需求的标准化营养液。</p>
+<p>除了实验室检查结果以外，营养团队还使用患者的其他特征，如年龄和身体疾病，来确定最适合其需求的营养液：</p>
+<ul>
+<li>
+<p>对于心脏、肝脏或肾脏衰竭的患者：液体较少的营养液</p>
+</li>
+<li>
+<p>对于糖尿病患者：含有更高比例的油的营养液，因此需减少碳水化合物的热量</p>
+</li>
+<li>
+<p>对于新生儿：碳水化合物较少的营养液</p>
+</li>
+<li>
+<p>对于肥胖症患者：有时使用热量较少的营养液</p>
+</li>
+</ul>
+<h5 id="h23-h92">静脉营养的并发症</h5>
+<p>静脉营养可引起与中心静脉导管或营养液相关的问题以及其他问题。出现某些问题的原因尚未明确。</p>
+<p><strong>插入静脉导管的过程可能会</strong> 出现损伤。例如，血管、神经、或肺可能会受伤。</p>
+<p>由于需要切开皮肤插入静脉导管，尤其当静脉导管需要长期留置在静脉内时，更容易发生<strong>感染</strong> 。（皮肤通常能防止引起感染的病原体进入体内。）
+感染可能播散至血流，血流感染会导致一种严重疾病，称为脓毒症。利用无菌操作技术有助于防止感染。</p>
+<p>有时在留置静脉导管的静脉内形成<strong>血栓</strong> 。</p>
+<p>在静脉营养过程中，可发生<strong>营养失衡和缺乏</strong>
+。血糖（葡萄糖）水平过高（高血糖）或过低（低血糖）比较常见。维生素和矿物质的缺乏极少发生。为了发现这些问题，医生会做血液检查，以检测血糖和矿物质（电解质）的水平。他们会根据需要调整配方食品，并定期重新检查血糖和电解质水平。</p>
+<p>患者可能会<strong>摄入过多的水分（血容量超负荷）或过少的水分</strong>
+。摄入过多的水分（体液过多）会导致液体在肺部潴留，引起呼吸困难。摄入水分过少会导致脱水。因此，医生应定期监测患者的体重和尿排泄量。检测血液中的尿素可以帮助医生确定是否脱水。尿素不成比例的升高可能提示脱水。为了降低水量不平衡的风险，医生或与医生协作的营养专家会在开始给予静脉营养前计算所需的水量，并根据需要调整水量。</p>
+<p>偶尔会发生<strong>含脂肪（脂质）营养液导致的问题</strong>
+。这些问题包括呼吸困难、过敏性反应、恶心、头痛、背痛、出汗、头晕等。血液中的脂肪水平可能暂时升高，在肾衰竭或肝衰竭的患者中尤其明显。随后，肝脏和/或脾脏可能肿大，患者可能往往更容易出血和出现瘀青，或更频繁地出现感染。患呼吸窘迫综合征或其他肺部疾病的早产儿尤其容易出现这些问题。为了尽量避免或减少这些问题，医生可能会暂时或永久地减缓使用或停用营养液。</p>
+<p>任何年龄的患者均可出现<strong>肝脏问题</strong>
+，但最常见于婴儿，特别是早产儿（因为其肝脏还未发育完全）。医生进行血液检测，以测量肝酶水平，从而评估肝功能是否良好。使用含有鱼油的营养液可能会有帮助。如果肝脏肿大并疼痛，应减少热量。如果婴幼儿出现肝脏问题，氨可能会在血液中积聚。氨积聚的症状可能包括反应迟钝、癫痫发作和肌肉抽动。给婴幼儿补充一种氨基酸（精氨酸），可以缓解该症状。</p>
+<p>如果静脉营养持续 3 个月以上，<strong>骨密度</strong> 可能降低。可能导致骨质疏松或骨软化症（由于维生素 D
+缺乏症引起）。如果这些疾病继续发展，会导致关节、腿和背部剧烈疼痛。</p>
+<p>由于在静脉营养过程中，胆囊不会排空，可能<strong>出现胆囊疾病或胆囊疾病恶化</strong>
+。经过正常处理并经胆囊排出的物质（如胆固醇）可能会积聚，形成胆结石或沉积物。胆结石可能会阻塞胆管，引起炎症（胆囊炎）。增加营养液中的脂肪含量以及每天停止糖摄入数小时，可以刺激胆囊收缩，从而有助于排空胆囊积聚的内容物。经口进食或通过鼻饲管喂饲也可能有助于排空胆囊内容物。可使用甲硝唑、熊去氧胆酸、苯巴比妥或胆囊收缩素等药物刺激胆囊活动。</p>
+<h4 id="h23-h93">濒死或严重痴呆患者的营养支持</h4>
+<p>濒死患者最终失去食欲，而晚期痴呆患者最终无法进食。家人经常关心如何给患病亲人补充营养，可能会向医生咨询如何使用管饲法或静脉营养法为其提供营养（营养支持）。出于很多原因，家庭成员往往倾向于使用营养支持。例如，在所有文化中，食物有史以来便与关爱、关怀、热情、支持有关。此外，与家人一起吃饭可能是一种家庭成员不愿放弃的社交活动。</p>
+<p>然而，营养支持似乎毫无益处。营养支持似乎并不能延长生命或改善生活质量。许多照顾濒死患者的医生和护士认为，如果为患者提供营养支持，或鼓励患者进食超过其所需量的食物，可能会使患者在去世前的日子里感到不舒服。</p>
+<p>晚期老年痴呆症患者或濒死患者不会被饥饿感困扰。当他们食用和饮用他们所选食物时，往往会感到更舒适。在去世前，身体机能开始停止，患者可能对食物和饮料失去欲望。此外，在人类近代历史之前，人们并未为濒死患者提供营养支持，也没有迫使他们进食超过其所需量的食物。因此医生通常不建议营养支持。</p>
+<p>您知道吗……</p>
+<ul>
+<li>不应该强迫或敦促濒死患者或晚期老年痴呆患者进食超过其所需量的食物。</li>
+</ul>
+<p>对于还能生存超过数小时或数天的患者，可在限定时间内尝试给予营养支持，以观察患者是否舒服、神志是否清晰或精力是否改善。但情况通常不会改善。濒死患者及其家人应与营养护理团队明确约定何时尝试营养支持、何时停止营养支持，特别是在营养支持无效时（参见预立指示）。</p>
+<p>然而，家庭成员和看护者可以通过让患者倍感舒适的方式和婉言鼓励的方式，向患者喂饲：</p>
+<ul>
+<li>
+<p>慢慢地喂饲。</p>
+</li>
+<li>
+<p>喂少量食物和小口喝水。</p>
+</li>
+<li>
+<p>提供患者最爱的、味道浓烈或易于吞咽的食物。</p>
+</li>
+<li>
+<p>最重要的是，允许患者选择何时和如何进食和饮水。</p>
+</li>
+</ul>
+<p>食欲刺激剂（如某些抗抑郁药、甲地孕酮或屈大麻酚）可能有帮助。</p>
+<p>提供其他护理（如给患者刷牙、必要时用湿棉签湿润患者的口腔、让患者嚼碎冰和为其涂润唇膏），可在身体和心理上安慰濒死患者及提供护理的家庭成员。临终关怀人员可提供所需支持。</p>
+<p>如果家庭成员忧虑是否应使用营养支持，咨询服务可以帮助他们。</p>
+<h3 id="h23-h94">营养不良</h3>
+<h4 id="h23-h95">营养不良</h4>
+<p>营养不良是指热量不足或 1 种或多种必需营养素缺乏。</p>
+<ul>
+<li>
+<p>由于人们不能获得或制备食物、患有导致进食或食物吸收障碍的疾病、或对热量的需求显著增加（例如在快速生长期），可能会发生营养不良。</p>
+</li>
+<li>
+<p>营养不良通常比较明显：这类人群体重偏轻、骨骼突出、皮肤干燥没有弹性、头发干燥容易脱落。</p>
+</li>
+<li>
+<p>医生通常可基于人的外观、身高和体重以及其他情况（饮食和体重减轻的信息）做出营养不良的诊断。</p>
+</li>
+<li>
+<p>如果可能，患者可以经口逐渐增加食物量，但有时可通过咽喉插入到胃的管道或插入血管（静脉）管道给予营养。</p>
+</li>
+</ul>
+<p><strong>营养不良</strong>
+通常是指基本的热量（所有食物产生的热量）或蛋白质不足。根据所缺乏的营养素，不同的维生素缺乏症和矿物质缺乏症常被认为是单独的疾病。然而，当热量不足时，也可能同时有维生素和矿物质不足。营养不良常与营养失调混淆使用，但实际上营养不良是营养失调的一种类型。</p>
+<p><strong>营养失调</strong>
+是指人体所需的营养素和摄入的营养素不平衡。因此，营养失调还包括营养过剩（摄入太多热量或过量的某种营养素，如蛋白质、脂肪、维生素、矿物质、或其他膳食补充剂等过量），以及营养不良。</p>
+<p>营养不良是一个世界性问题，特别是在婴儿和 5 岁以下的儿童中。联合国粮食及农业组织（FAO）报告称，2022 年全球近 7.35 亿人（占全球人口的
+9.2%）营养不良，比新冠疫情爆发前的 2019 年增加了 1.22
+亿人。疫情的影响在全球范围内存在差异，疫情后的经济增长和复苏情况也各不相同，这反过来又影响了世界不同地区的营养不良率。例如，非洲营养不良的患病率从 2021
+年的 19.4% 上升到 2022 年的 19.7%。但是在亚洲，营养不良的患病率从 2021 年的 8.8% 下降到 2022 年的 8.5%，减少了
+1200 多万人。</p>
+<p>营养不良分期进展。它可能发展缓慢或非常迅速，如癌症迅速进展时一样。当摄入的热量不足时，机体首先分解自身的脂肪并以此为热量，就好像燃烧家具来保持房间的温度。脂肪储备消耗完之后，机体可能分解其他的组织，比如肌肉组织和内脏器官组织，导致严重的问题，包括死亡。</p>
+<h5 id="h23-h96">蛋白质-能量营养不良</h5>
+<p>蛋白质-能量营养不良是指严重缺乏蛋白质和热量，发生于蛋白质和热量长期摄入不足的人群。</p>
+<p>在食物不足率高的国家，蛋白质-能量营养不良常见于儿童中。在死亡的儿童中，蛋白质-
+能量营养不良导致一半以上死亡（例如，增加威胁生命的感染的风险，如果有感染发生，则会增加感染的严重性）。然而，如果食物供应不充足，这种失调会影响各个年龄段的人群。</p>
+<p>在世界范围内，最重要的预防策略是减少贫困并改善营养教育和公共卫生措施。</p>
+<p>蛋白质-能量营养不良有 3 种主要形式：</p>
+<ul>
+<li>
+<p>消瘦</p>
+</li>
+<li>
+<p>恶性营养不良</p>
+</li>
+<li>
+<p>混合型营养不良</p>
+</li>
+</ul>
+<h6 id="h23-h97">消瘦</h6>
+<p>消瘦是指热量和蛋白质严重缺乏。它常发生于婴儿和幼儿。典型症状是体重下降、肌肉和脂肪流失以及脱水。母乳喂养通常可预防消瘦病。</p>
+<h6 id="h23-h98">恶性营养不良</h6>
+<p>恶性营养不良（Kwashiorkor）是指严重的缺乏蛋白质和热量，其中蛋白质的缺乏更严重。恶性营养不良比消瘦病更少见。这个疾病名称来自于非洲的词语，意思是“第一个孩子–第二个孩子”因为当第二个孩子出生后取代第一个孩子的母乳喂养时，第一个孩子常常容易在断奶后发生恶性营养不良。由于孩子是在断奶后才容易发生这种疾病，因此恶性营养不良的患儿的年龄往往要比消瘦病的患儿大。</p>
+<p>恶性营养不良常局限于世界某些地区，这里人们的主要食物和儿童断奶以后的食物都缺乏蛋白质，尽管在这些食物中以碳水化合物的形式提供了足够的热量。例如，薯类、木薯粉、大米、甘薯和青香蕉等。任何一个人，如果他的主要食物是碳水化合物都可能患恶性营养不良。患者有体液潴留，出现水肿或浮肿。严重的恶性营养不良会导致腹部膨隆。</p>
+<h6 id="h23-h99">混合型营养不良</h6>
+<p>当患恶性营养不良的儿童摄入的热量不足，就会发生混合型营养不良。患有这种疾病的人体内会保留液体，他们的肌肉和脂肪组织会萎缩。</p>
+<h6 id="h23-h100">饥饿</h6>
+<p>饥饿是蛋白质-能量营养不良的最严重形式。它发生于长期完全缺乏营养物质。多发于食物缺乏时（如饥荒时），但偶尔也见于食物供应充足时（如禁食或有神经性厌食症）。</p>
+<h5 id="h23-h101">营养不良的病因</h5>
+<p>营养不良是由社会、文化和政治因素引起的，包括：</p>
+<ul>
+<li>
+<p>贫穷</p>
+</li>
+<li>
+<p>战争</p>
+</li>
+<li>
+<p>内乱</p>
+</li>
+<li>
+<p>人口过多</p>
+</li>
+<li>
+<p>不安全的住房条件</p>
+</li>
+<li>
+<p>传染病</p>
+</li>
+<li>
+<p>大流行病</p>
+</li>
+<li>
+<p>城市化</p>
+</li>
+</ul>
+<p>在低收入、中等收入和高收入国家，贫穷是营养不良的主要原因。它也是导致食品不安全的最常见原因。在无广泛性食物不足的地区，营养不良通常远不如营养过剩常见。</p>
+<p>某些情况会增加发生营养不良的风险。这些情况（风险因素）包括：</p>
+<ul>
+<li>
+<p>无法获得食物</p>
+</li>
+<li>
+<p>无家可归</p>
+</li>
+<li>
+<p>有心理健康疾病</p>
+</li>
+<li>
+<p>患有干扰营养素摄入、处理（代谢）和吸收的疾病</p>
+</li>
+<li>
+<p>慢性腹泻，导致营养物质流失</p>
+</li>
+<li>
+<p>重病（生病使人食欲不振，导致进食不足，另一方面生病后，身体对营养素的需要量却大大增加了）</p>
+</li>
+<li>
+<p>服用某些药物或使用某些物质，如酒精或非法药物</p>
+</li>
+<li>
+<p>吸烟</p>
+</li>
+<li>
+<p>年幼（婴儿、儿童及青少年面临营养不良的风险，因为他们正在成长，需要大量的热量和营养素）</p>
+</li>
+<li>
+<p>老年人</p>
+</li>
+</ul>
+<p>食物价格过高、人们无法去商店或由于身体失能无法购物时，则可能无法获得食物。在世界有些地区，战争、干旱、洪水或其他因素导致食物供应不足。</p>
+<p>蛋白质-能量营养不良（PEU）在机构居住的老年人（例如医院、护理院或康复和长期护理机构中的老年人）中很常见。</p>
+<p>有些疾病（如吸收不良性疾病）会妨碍维生素和矿物质的吸收。切除部分消化道的手术也会妨碍维生素和矿物质的吸收。晚期艾滋病毒 (HIV)
+感染、癌症、抑郁症等疾病会使人食欲不振，导致营养不良。</p>
+<p>服用某些药物也可引起营养不良。他们可能会：</p>
+<ul>
+<li>
+<p>减少食欲：用于治疗高血压（例如利尿剂）、心力衰竭（例如地高辛）或癌症（例如顺铂）的药物也会导致营养不良。</p>
+</li>
+<li>
+<p>引起恶心，从而减少食欲</p>
+</li>
+<li>
+<p>增加新陈代谢（如甲状腺素和茶碱），从而增加对热量和营养素的需求</p>
+</li>
+<li>
+<p>妨碍某些营养素在肠道内的吸收</p>
+</li>
+</ul>
+<p>过量饮酒会减少食欲，酒精虽有热量但营养价值极低。因为酒精会损伤肝脏，也会干扰营养物质的吸收和利用。饮酒相关性疾病可引起镁、锌以及硫胺素等某些维生素的缺乏。</p>
+<p>此外，戒断某些药物（如抗焦虑药物和抗精神病药）或戒酒都可引起体重下降和/或营养不良。</p>
+<p>吸烟会导致味觉和嗅觉下降，从而减少进食的愉悦感。吸烟同时也会导致身体的其他改变引起体重下降。例如，吸烟刺激交感神经系统，从而增加机体热量的消耗。</p>
+<p>有些状况会大幅度增加热量需要量，例如，感染、损伤、甲状腺过度活跃（甲状腺功能亢进）、大面积烧伤和持续发热。</p>
+<p>在美国，社区里 1/7 的老年人每天摄入的热量不到 1,000 卡，这对需要的营养来说是不够的。在医院和长期护理机构的老年人有一半不能摄入足够的热量。</p>
+<p>您知道吗……</p>
+<ul>
+<li>约 1/7 住在社区的老年人以及多达半数住在长期护理机构的老年人存在营养不良。</li>
+</ul>
+<p>老年人的营养不良由多种因素（包括年龄相关的身体改变）共同作用而引起（见侧栏）。</p>
+<p>营养不良的病因</p>
+<p>营养不良的病因</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>营养不良的病因病因</th>
+<th>举例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>缺乏获取食物的渠道</td>
+<td>无法获得食物（如缺乏运输或者身体损害） 贫穷战争、干旱、洪水和饥荒</td>
+</tr>
+<tr>
+<td>限制摄入食物量或食物类型的疾病</td>
+<td>时尚饮食 一些素食主义者或者素食饮食 自行限制热量（如严格减重饮食或禁食）</td>
+</tr>
+<tr>
+<td>干扰营养素摄入、代谢和吸收</td>
+<td>晚期 HIV</td>
+</tr>
+<tr>
+<td>感染酒精使用障碍神经性厌食症癌症抑郁症腹泻物质使用障碍肾衰竭精神功能受损，如痴呆炎症性肠病（如克罗恩病和溃疡性结肠炎）</td>
+<td></td>
+</tr>
+<tr>
+<td>肝脏疾病吸收障碍有时通过手术促进减肥（减重手术） 呕吐</td>
+<td></td>
+</tr>
+<tr>
+<td>干扰营养素摄入、代谢或吸收的药物</td>
+<td>治疗焦虑症、高血压、心力衰竭、甲状腺功能不足（甲状腺功能减退）、哮喘或癌症的某些药物</td>
+</tr>
+<tr>
+<td>导致热量需求大幅升高的疾病</td>
+<td>高要求的运动，如运动竞技的恢复和训练损伤，如烧伤</td>
+</tr>
+<tr>
+<td>高烧广泛或严重的感染生长发育中的婴儿、儿童和青少年甲状腺过度活跃（甲状腺功能亢进）妊娠和母乳喂养 手术</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="h23-h102">营养不良的症状</h5>
+<p>热量不足最明显的表现是身体的脂肪（脂肪组织）减少。</p>
+<p>饥饿对身体的影响</p>
+<p>饥饿对身体的影响</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>饥饿对身体的影响受累部位</th>
+<th>后果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>消化道系统</td>
+<td>胃酸减少胃容量减少频繁、经常危及生命的腹泻</td>
+</tr>
+<tr>
+<td>心血管系统（心脏和血管）</td>
+<td>心脏体积缩小、心输出量减少、心率缓慢、最终心力衰竭最终心力衰竭</td>
+</tr>
+<tr>
+<td>呼吸系统</td>
+<td>呼吸减慢、肺活量减少最终呼吸衰竭</td>
+</tr>
+<tr>
+<td>生殖系统</td>
+<td>女性卵巢、男性睾丸体积缩小性欲减退妇女闭经</td>
+</tr>
+<tr>
+<td>神经系统</td>
+<td>淡漠、易怒儿童中，有时智力残疾精神功能受损，特别是老年人麻痹或刺痛，尤其是脚和手</td>
+</tr>
+<tr>
+<td>肌肉</td>
+<td>肌肉体积减少、强度降低、体能和工作能力降低</td>
+</tr>
+<tr>
+<td>血</td>
+<td>贫血</td>
+</tr>
+<tr>
+<td>代谢（体内物质产生热量和合成需要的物质）</td>
+<td>体温过低（低体温）手臂、腿、腹部体液潴留皮下脂肪消失</td>
+</tr>
+<tr>
+<td>皮肤和头发</td>
+<td>皮肤变薄、干燥、无弹性 头发干燥、稀疏、容易脱落容易擦伤</td>
+</tr>
+<tr>
+<td>免疫系统</td>
+<td>抗感染和创伤修复的能力受损</td>
+</tr>
+</tbody>
+</table></div>
+<p>如果人们挨饿 1
+个月左右，会减少约四分之一的体重。如果饥饿持续较长时间，成人的体重可能会减少一半，儿童可能减少得更多。骨骼突出，皮肤变薄、干燥、无弹性、苍白、发冷。最终，面部脂肪丧失，导致脸颊下陷、眼睛凹陷。头发干燥、稀疏、容易脱落。</p>
+<p>严重的肌肉和脂肪组织的缺乏可导致恶病质。恶病质可导致细胞因子过度产生，这些细胞因子由免疫系统针对感染、癌症或晚期 HIV 感染等疾病的反应而产生。</p>
+<p>其他症状包括疲劳、低体温、腹泻、食欲减退、易怒和淡漠。非常严重的患者可能会不省人事（称为昏迷）。人们觉得虚弱，无法完成日常活动。对于女性，月经周期可变得不规律或停经。如果营养不良严重，液体可以在手臂、腿部和腹部积聚。</p>
+<p>某些种类的白细胞数目减少，类似晚期 HIV 感染患者的改变。免疫系统减弱，感染的危险性增高。</p>
+<p>如果热量不足长时间继续下去，就可能发生肝衰竭、心脏衰竭和/或呼吸衰竭。完全饥饿（不进食食物）通常在 8 至 12 周内致命，尽管持续时间差异很大。</p>
+<p>重度营养不良的儿童可能生长发育不正常。行为发育明显迟缓，可能出现轻度智障，至少持续至学龄期。即使经过治疗，营养不良对患儿仍可能有长期的影响。智力减退和消化问题可能持续存在，有时甚至会持续终身。</p>
+<p>大部分成年病人经治疗后可完全恢复。</p>
+<h5 id="h23-h103">营养不良的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>有时做血液检查</p>
+</li>
+</ul>
+<p>诊断营养不良之前，医生通常会询问饮食和体重下降的情况并进行体格检查（也可参见营养状况的评估）。长期的严重营养不良通常可以根据患者的外貌和病史来诊断。</p>
+<p>医生也会询问他们购买及烹饪食物的能力、是否有其他疾病、使用药物或其他物质史、情绪和精神功能。医生可使用标准化的调查问卷获得相关信息。当营养不良不明显时，这些问题可以明确诊断和病因。明确病因在儿童中非常重要。</p>
+<p>作为体格检查的一部分，医生会进行以下检查：</p>
+<ul>
+<li>
+<p>测量身高和体重</p>
+</li>
+<li>
+<p>确定体重指数 (BMI)</p>
+</li>
+<li>
+<p>通过测量上臂围以及左上臂后部的皮褶厚度（三头肌皮褶），估计上臂正中的肌肉和脂肪含量</p>
+</li>
+<li>
+<p>查明有无其他可提示营养不良的症状（如皮肤和毛发改变、肢体或腹部积液）</p>
+</li>
+</ul>
+<p>这些检查结果可以帮助他们确诊，并确定营养不良的严重程度。</p>
+<h6 id="h23-h104">检查</h6>
+<p>是否需要做检查取决于具体情况。例如，如果原因明显，且可以得到纠正，通常没有必要做检查。</p>
+<p>最常做血液检查来测定白蛋白水平（蛋白质摄入不足时，白蛋白水平会降低）。医生也可检测某些类型白细胞的数目（营养不良恶化时会减少）。进行其他血液检查，包括全血细胞计数。</p>
+<p>可做皮试来检查免疫系统是否功能正常。给皮肤下注射一种含有抗原（可正常触发免疫反应）的物质。如果在一定时间内出现反应，则免疫系统功能正常。反应延迟或没有出现反应则表示免疫系统出现问题，这可能是由于营养不良而导致的。</p>
+<p>如果医生怀疑患者维生素或矿物质缺乏，通常会进行血液检查来测量这些营养素的水平。</p>
+<p>如果医生怀疑病因是其他疾病，会采取相应检查来明确病因。例如，如果有严重腹泻或经过治疗仍然持续，医生会对大便样本中可引发感染的微生物群进行检查。检查（如尿检和胸
+x 线检查）可以用于寻找感染部位。</p>
+<p>老年化专题：营养不良</p>
+<p>营养不良在老年人中是比较严重的，它会增加骨折、术后问题、褥疮和感染的风险。如果出现这些问题中的任何一个，在营养不良的人群中将可能更严重。导致老年人面临营养不良风险的原因很多。<strong>年龄相关性身体改变：</strong>
+在衰老过程中，人体产生的激素（如生长激素、胰岛素和雄激素）和人体对激素的敏感性会发生改变。因此，老年人的肌肉组织会丢失（一种称为肌少症的疾病）。营养不良和体育锻炼的减少可加重肌肉丢失。在老年人中，年龄相关的肌肉组织丢失是引起许多营养不良并发症（如感染风险高）的原因。随着年龄的增长，人们对营养素的需求增加，但消耗的热量减少。因此，老年人需要摄入含有大量营养素但热量低的食物。这种饮食可能很难遵循。老年人易饱、食欲下降。因此，他们可能进食更少食物。随着年龄增长，人们的味觉和嗅觉下降，对食物的兴趣降低，他们也可能进食更少食物。吸收某些营养素的能力下降。一些老年人唾液分泌减少，产生口腔问题和吞咽困难。<strong>疾病：</strong>
+许多可引起营养不良的疾病在老年人中常见。</p>
+<ul>
+<li><strong>抑郁</strong> 降低食欲。</li>
+<li><strong>卒中</strong> 和<strong>震颤</strong> 使得咀嚼、吞咽和烹饪食物变得困难。</li>
+<li><strong>关节炎</strong> 或其他躯体因素降低身体活动能力，从而使购买烹饪更加困难。</li>
+<li><strong>吸收障碍</strong> 干扰营养素的吸收。</li>
+<li><strong>肿瘤</strong> 可降低食欲并增加机体对热量的需要。</li>
+<li><strong>痴呆</strong> 可使患者忘记进食，或无法烹煮食物，从而导致体重下降。严重老年痴呆患者无法自己进食，并且可能拒绝他人喂食。</li>
+<li><strong>牙科问题</strong> （如假牙不合或牙龈疾病）使得咀嚼和消化食物更困难。</li>
+<li>长期<strong>神经性厌食</strong> 可能会因老年期的事件而恶化，如伴侣的死亡或对衰老的害怕。</li>
+</ul>
+<p><strong>药物：</strong>
+许多治疗老年人常见疾病（如抑郁、肿瘤、心力衰竭和高血压）的药物会导致营养不良。药物能增加机体对营养素的需求，改变机体对营养素的利用或降低食欲。有些药物导致腹泻或存在影响进食的副作用，如恶心和便秘。<strong>生活条件：</strong>
+独自生活的老年人对于烹煮和进食食物的积极性较低。他们可能钱款有限，导致他们购买营养不足的便宜食物或总量较少的食物。他们也许因为身体问题无法或不敢出门购买食物，或可能没有交通工具去杂货店。居住在养老机构的老年人更难获得足够的营养。</p>
+<ul>
+<li>他们可能无法表达饥饿感及想要进食的东西。</li>
+<li>他们可能无法选择他们想要的食物。</li>
+<li>他们可能无法自己进食。</li>
+<li>如果他们进食速度较慢，尤其是如果他们需要护理人员喂食，护理人员可能没有时间或没有给予足够的时间让他们进食足够的食物。</li>
+<li>阳光暴露不足，加上食物摄入不足和年龄相关变化，可导致维生素 D 缺乏症。</li>
+</ul>
+<p>住院患者有时也会面临同样的问题。<strong>预防与治疗：</strong>
+可以鼓励老年人多吃，并将食品烹饪得更吸引人。例如，提供味道浓烈的食物或他们喜爱的食物，而不是低盐或低脂肪的食物。患有某种疾病（例如肾衰竭或心力衰竭）的老年人可能需要遵循特殊的饮食方案（如低盐饮食）。但是，这类饮食有时可能没有吸引力和不够美味。如果是这样，人们就不能摄入足够的食物。这种情况下，他们或他们的家庭成员应该与营养师或医生交谈，讨论怎样才能使食物更美味和更符合他们的营养需求。应该为需要帮助购买食物或喂食的老年人提供更多的帮助。例如，他们可能需要有人将食物送到他们家里。偶尔，人们需要使用药物激起食欲（例如屈大麻酚）或增加肌肉组织量（如诺龙或睾酮）。如果有抑郁或其他疾病，需要进行治疗。治疗这些疾病可以去除部分饮食障碍。养老机构应将食堂装扮得更加吸引人，并给予更多的进食时间使他们增加食量。</p>
+<h5 id="h23-h105">营养不良的治疗</h5>
+<ul>
+<li>
+<p>通常为经口喂饲</p>
+</li>
+<li>
+<p>病因治疗</p>
+</li>
+<li>
+<p>有时使用管饲法或静脉营养法</p>
+</li>
+<li>
+<p>对于重度营养不良，有时需用药</p>
+</li>
+</ul>
+<p>大多数营养不良患者的治疗方法都是逐渐增加热量摄入量。最好的方法是每天吃几次小量的、富于营养的膳食。例如，处于饥饿状态的患者，重新进食时最初可多次给予少量食物（一天6-12次）。然后，逐渐增加食物量。如果儿童腹泻，喂养应该延迟一或两天，这样不至于使腹泻恶化。在间歇期，应该给予补液。</p>
+<p>无法消化固体食物的人群需要供应流质饮食。许多人消化乳糖（一种存在于乳制品中的糖）比较困难，营养不良也会使这种问题加重，所以这类人群通常使用无乳糖或低乳糖的补充剂（如酸奶补充剂）。如果这些人摄入含有乳糖的食物，经常会导致腹泻。</p>
+<p>此外，还应使用多种维生素补充剂，确保人们获得他们需要的所有营养。</p>
+<p>可能导致营养不良的疾病（例如感染）需要得到治疗。一些专家建议，即使没有明显的感染，也应对所有严重营养不良的儿童进行抗生素治疗。</p>
+<p>严重营养不良的患者则需要住院治疗。</p>
+<p>患有营养不良的人摄取食物过快会导致并发症，如腹泻和身体水分、血糖（一种糖）和其他营养元素的失衡。如果摄取食物的速度减慢，这些并发症通常会消除。</p>
+<p>可能的话，营养物质均经口摄入。如果不能经口摄入，可采用以下任一途径给予营养素：</p>
+<ul>
+<li>
+<p>消化道插管（管饲）</p>
+</li>
+<li>
+<p>静脉置管（静脉营养）</p>
+</li>
+</ul>
+<h6 id="h23-h106">管饲</h6>
+<p>管饲（肠内营养）可用于消化道功能正常，但经口进食不能完全满足营养需要的患者（如重度烧伤者）或不能吞咽的患者（如有些中风后的患者）。</p>
+<p>为了进行管饲，需将一根塑料细管（鼻胃管）插入鼻腔，向下通过咽喉，直至到达胃或小肠（称为鼻胃插管）。如果需要长期管饲，可通过腹壁的小切口直接将饲管插入胃或小肠。</p>
+<p>通过饲管给予的食物应含有人体所需的各种营养素。可使用特殊的流质食物，包括一些适用于有特殊需要（如限制液体摄入量）人群的流质食物。或者，对固体食物进行加工，并通过鼻胃管喂食。可以将流质食物缓慢且持续不断地输入，也可以每几小时输入一次大量的食物（即食团）。</p>
+<p>管饲会引起很多问题，有些问题可能危及生命。</p>
+<ul>
+<li>
+<p><strong>将食物吸入肺内：</strong> 在老年人中最常见的问题是在应用管饲时将食物吸入肺内。食物误吸可导致肺炎。缓慢输入流质食物并在管饲后抬高床头 1～2 小时，可降低吐出食物的风险（反流），减少误吸。</p>
+</li>
+<li>
+<p><strong>腹泻和腹部不适：</strong> 更换流质食物或者减缓输入流质食物的速度可能减少这些问题。</p>
+</li>
+<li>
+<p><strong>组织刺激：</strong> 饲管可能刺激和损伤鼻、咽喉、食道等组织。如果组织受到刺激，通常可取出饲管，并且使用其他类型的饲管继续饲喂。</p>
+</li>
+</ul>
+<h6 id="h23-h107">静脉营养</h6>
+<p>静脉营养（胃肠外营养）可用于消化道不能充分吸收营养素（如吸收不良性疾病）的患者，也可用于消化道必须暂时保持排空状态（如重度溃疡性结肠炎或重症胰腺炎的患者）。</p>
+<p>由静脉给予食物可满足人体的部分营养需求（部分胃肠外营养）或全部营养需求（全胃肠外营养）。因为全肠道外营养需要较大的静脉输入导管，常将导管插入较大的静脉如位于锁骨下方的锁骨下静脉。</p>
+<p>静脉营养也会引起如下问题：</p>
+<ul>
+<li>
+<p><strong>感染：</strong> 静脉置管的时间较长，通过导管输入的流质食物又常常含有大量的葡萄糖，有助于细菌生长。应对接受全肠道外营养的患者密切监护。</p>
+</li>
+<li>
+<p><strong>水过多（血容量超负荷）：</strong> 摄入过多的水分可引起肺水肿，导致呼吸困难。因此医生应注意体重和尿量的改变。喂养开始前，有时可以通过计算所需水量来减少风险。</p>
+</li>
+<li>
+<p><strong>营养素失衡和缺乏：</strong> 维生素和矿物质的缺乏极少发生。医生定期检测溶于血液的矿物质（电解质）、葡萄糖和尿素（评估肾功能的指标）来明确是否存在营养失衡。他们可以据此调整流质食物。</p>
+</li>
+<li>
+<p><strong>骨密度下降：</strong> 全肠道外营养给予超过大约3个月，会引起部分患者骨密度下降。具体原因不明，最好的解决方法是暂时或彻底停止全肠道外营养。</p>
+</li>
+<li>
+<p><strong>肝脏损伤：</strong> 全肠道外营养会引起肝功能障碍，常发生于早产儿。血液检查可以评估肝功能。调整流质食物可能会有所帮助。</p>
+</li>
+<li>
+<p><strong>胆囊问题：</strong> 可能形成胆结石。治疗方法包括调整流质食物，在可能的情况下经口或使用饲管给予食物。</p>
+</li>
+</ul>
+<h6 id="h23-h108">药物</h6>
+<p>严重营养不良的患者，有时需要使用一些药物（如屈大麻酚或者甲地孕酮）来增加食欲，或需要一些药物（如生长激素或合成代谢类固醇，例如诺龙或睾酮）来增加肌肉量。</p>
+<h5 id="h23-h109">了解更多信息</h5>
+<p>以下是可能对您有帮助的英文资料。请注意，本手册对该资料中的内容不承担任何责任。</p>
+<ol>
+<li>2025 年世界粮食安全和营养状况报告</li>
+</ol>
+<h3 id="h23-h110">维生素</h3>
+<h4 id="h23-h111">维生素概述</h4>
+<p>维生素是健康膳食中极为重要的部分。大多数维生素推荐的每日膳食摄取量（RDA，大多数健康人为保持健康而每日所需要的量）都已经确定。某些维生素的安全上限也已确定。如果摄入量超过安全上限，有害作用（毒性）的危险性会增加。</p>
+<p>您知道吗……</p>
+<ul>
+<li>极大量摄入某些维生素对身体有害。</li>
+</ul>
+<p>维生素摄入过少会引起营养障碍。然而，进食各种食物的人一般不会出现维生素缺乏症。但维生素 D
+缺乏症却是个例外。某些人群（如老年人）即使多样化进食，也常发生维生素 D
+缺乏症。对于其他维生素，如果人们限制饮食，并且饮食中的某种特定维生素含量不足，也可出现某种维生素缺乏。例如，不食用动物产品的素食主义者可能缺乏富含于动物产品中的维生素
+B12。人体一般不会缺乏生物素和泛酸这两种 B
+族维生素。维生素缺乏症高风险人群（例如接受过减肥手术、正在接受血液透析或有酒精使用障碍的人）可能受益于每日补充复合维生素。</p>
+<p>在没有医学监护的情况下服用大量的维生素（通常作为补充剂）可能造成危害。</p>
+<p>维生素被称为必需微量营养素，原因是人体需要维生素，但仅需要少量即可。</p>
+<p>人体不能储存大部分的维生素。这些维生素缺乏症通常会在数周至数月内形成。因此，人们必须经常摄入维生素。</p>
+<p>体内可以储存相当量的维生素 A、B12 和 D，主要储存在肝脏内。维生素 A 和 D 也储存在脂肪细胞内。这些维生素缺乏症的形成需要一年以上。</p>
+<p>因为很多人不经常进食多种食物或食谱单一，他们可能无法仅仅从食物中获得足够的维生素。如果他们没有摄入足够的维生素，某些癌症或其他疾病的风险可能增加。因此，人们可能会服用多种维生素。然而，对于大多数人来说，服用多种维生素似乎并没有减少患癌症、心脏或血管（心血管）疾病的风险。</p>
+<p>维生素</p>
+<p>维生素</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>维生素维生素</th>
+<th>良好来源</th>
+<th>主要功能</th>
+<th>推荐的成人膳食摄取量（每日）</th>
+<th>安全上限（每日）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>生物素</td>
+<td>动物肝脏、动物肾脏、肉类、蛋类、牛奶、鱼、干酵母、红薯、籽类和坚果</td>
+<td>对碳水化合物和脂肪酸的代谢而言必不可少</td>
+<td>30 微克（但尚无 RDA）哺乳期女性 35 微克</td>
+<td>—</td>
+</tr>
+<tr>
+<td>叶酸盐（叶酸）</td>
+<td>生绿叶蔬菜、芦笋、西兰花、水果（特别是柑橘）、动物肝脏、其它动物内脏、干酵母以及营养素强化型的面包、意大利面食和谷物（注意：食品中</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>50%～95% 的叶酸可因过度烹调被破坏。）</td>
+<td>红细胞成熟、DNA、RNA 合成、胎儿神经系统的正常发育所需</td>
+<td>400 微克 孕妇 600 微克哺乳期女性</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>500 微克</td>
+<td>1000 微克</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>烟酸（尼克酸或烟酰胺）</td>
+<td>干酵母、动物肝脏、红肉、禽肉、鱼、豆类、全谷物或营养素强化型的谷物食品和面包</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>对碳水化合物、脂肪和许多其他物质的代谢以及细胞正常发挥功能而言必不可少</td>
+<td>女性 14 毫克男性 16 毫克孕妇 18 毫克哺乳期女性 17 毫克</td>
+<td>35</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>毫克</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>泛酸</td>
+<td>肝、牛肉、蛋黄、酵母、马铃薯、花椰菜、全谷物食品</td>
+<td>碳水化合物和脂肪代谢所需</td>
+<td>5 毫克（但尚无 RDA）孕妇 6 毫克哺乳期女性 7 毫克</td>
+<td>—</td>
+</tr>
+<tr>
+<td>核黄素（维生素 B2）</td>
+<td>牛奶、乳酪、肝、肉类、鱼、蛋类和强化谷物食品</td>
+<td>对碳水化合物和蛋白质的代谢以及维持黏膜（如口腔黏膜）健康而言必不可少</td>
+<td>女性</td>
+<td></td>
+</tr>
+<tr>
+<td>1.1 毫克男性 1.3 毫克孕妇 1.4 毫克哺乳期女性 1.6 毫克</td>
+<td>—</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>硫胺素（维生素 B1）</td>
+<td>干酵母、全谷食品、肉类（特别是猪肉和肝）、强化谷物食品、坚果、豆荚、马铃薯</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>对碳水化合物、蛋白质和脂肪的代谢以及维持神经和心脏正常功能而言必不可少</td>
+<td>女性 1.1 毫克男性 1.2 毫克孕妇或哺乳期女性 1.4 毫克</td>
+<td>—</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>维生素 A（视黄醇）</td>
+<td>含维生素 A 的食物：鱼肝油、肝、蛋黄、黄油、奶油、强化乳以下食物含有在体内可转化为维生素 A 的胡萝卜素类（如</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>β-胡萝卜素）：深绿色、黄色和橙色蔬菜以及黄色和橙色水果</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>用于形成视网膜的感光神经细胞（光感受器），帮助维持夜间视力帮助维持皮肤、角膜、肺、肠道、尿道的上皮组织完好有助于抗感染</td>
+<td>女性 700 微克男性 900</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>微克孕妇 770 微克哺乳期女性 1300 微克</td>
+<td>3000 微克</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>维生素 B6（吡哆醇）</td>
+<td>干酵母、肝、内脏、全谷食品、鱼、豆类</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>对碳水化合物、氨基酸和脂肪的代谢，维持神经系统的正常功能，红细胞的形成以及皮肤健康而言必不可少</td>
+<td>较年轻女性和男性 1.3 毫克50 岁以上女性 1.5</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>毫克50 岁以上男性 1.7 毫克孕妇 1.9 毫克哺乳期女性 2.0 毫克</td>
+<td>100 毫克</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>维生素 B12（钴胺素）</td>
+<td>肉类（特别是牛肉、猪肉、肝和内脏）、蛋类、强化麦片、牛奶、蛤蚌、牡蛎、鲑鱼、金枪鱼</td>
+<td>红细胞生成和成熟、神经系统功能、DNA</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>合成所必需</td>
+<td>2.4 微克孕妇 2.6 微克哺乳期女性 2.8 微克</td>
+<td>—</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>维生素 C（抗坏血酸）</td>
+<td>柑橘类水果、西红柿、马铃薯、卷心菜、绿胡椒</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>骨和结缔组织的形成和生长、创口和烧伤的愈合、血管正常功能所必需抗氧化作用、保护细胞不受自由基的损害帮助铁吸收</td>
+<td>女性 75 毫克男性 90 毫克孕妇 85</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>毫克哺乳期女性 120 毫克吸烟者可多用 35 毫克</td>
+<td>2000 毫克</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>维生素 D</td>
+<td>日光照射皮肤形成强化牛奶、营养强化型乳制品、多脂鱼、鱼肝油、动物肝脏、蛋黄</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>促进肠道对钙、磷的吸收骨骼形成、生长、修复所必需增强免疫系统并降低自身免疫性疾病的发病风险</td>
+<td>1-70 岁人群 15 微克（600 单位） 70 岁以上人群</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>20 微克（800 单位）</td>
+<td>100 微克（4,000 单位）</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>维生素E</td>
+<td>植物油、坚果、籽类、绿叶蔬菜和小麦胚芽</td>
+<td>抗氧化作用、保护细胞不受自由基的损害</td>
+<td>15 毫克（天然品 22 单位或合成品 33 单位）哺乳期女性</td>
+<td></td>
+</tr>
+<tr>
+<td>19 毫克</td>
+<td>1000 毫克</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>维生素K</td>
+<td>绿叶蔬菜（如羽衣甘蓝、菠菜、甘蓝）、大豆、菜籽油</td>
+<td>帮助凝血因子合成，是血液正常凝结所必需对骨和其他组织的健康而言必不可少</td>
+<td>女性 90</td>
+<td></td>
+</tr>
+<tr>
+<td>微克男性 120 微克</td>
+<td>—</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>DNA = 脱氧核糖核酸；RNA = 核糖核酸；RDA = 推荐每日膳食供给量。</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>DNA = 脱氧核糖核酸；RNA = 核糖核酸；RDA = 推荐每日膳食供给量。</p>
+<p>有些维生素是脂溶性的。另一些维生素是水溶性的。脂溶性和水溶性之间的差异通过几种方式影响营养。</p>
+<h5 id="h23-h112">脂溶性维生素</h5>
+<p>脂溶性维生素溶于脂肪（脂质），包括</p>
+<ul>
+<li>
+<p>维生素 A</p>
+</li>
+<li>
+<p>维生素 D</p>
+</li>
+<li>
+<p>维生素E</p>
+</li>
+<li>
+<p>维生素K</p>
+</li>
+</ul>
+<p>脂溶性维生素储存在肝脏和脂肪组织中。如果摄入过多的脂溶性维生素 A 或 D，这种效应会累积，可能会有不良效应。</p>
+<p>食物里的脂肪帮助机体吸收脂溶性维生素，低脂饮食会引起这类维生素的缺乏。有些被称为吸收障碍的疾病会干扰脂肪吸收，进而妨碍脂溶性维生素的吸收。一些药物（如矿物油）也有同样的效果。脂溶性维生素可溶解在矿物油中，后者不被机体吸收。因此，当人们服用矿物油（如作为泻药使用）时，它会将这些未被吸收的维生素排出体外。</p>
+<p>烹调不会破坏脂溶性维生素。</p>
+<h5 id="h23-h113">水溶性维生素</h5>
+<p>水溶性维生素溶于水中，包括</p>
+<ul>
+<li>
+<p>B 族维生素</p>
+</li>
+<li>
+<p>维生素 C</p>
+</li>
+</ul>
+<p>B 族维生素包括生物素、叶酸盐（叶酸）、烟酸、泛酸、核黄素（维生素 B2）、硫胺素（维生素 B1）、维生素 B6（吡哆醇）和维生素 B12（钴胺素）。</p>
+<p>水溶性维生素经尿排出，它们从体内排出的速度往往快于脂溶性维生素。存储和烹饪食品更容易破坏水溶性维生素。以下措施有助于预防维生素损失：</p>
+<ul>
+<li>
+<p>冷藏新鲜食品</p>
+</li>
+<li>
+<p>避免在强光处储存奶和谷物</p>
+</li>
+<li>
+<p>用煮过蔬菜的水来烹饪汤羹</p>
+</li>
+</ul>
+<h5 id="h23-h114">病因</h5>
+<p>损害肠道吸收功能的疾病（称为吸收不良性疾病）可导致维生素缺乏症。</p>
+<p>一些疾病损害脂肪的吸收。这些疾病可减少脂溶性维生素 A、D、E 和 K
+的吸收，并增加维生素缺乏的风险。这类疾病包括慢性腹泻、克罗恩病、囊性纤维化、某些胰腺疾病以及胆管阻塞。</p>
+<p>某些类型的减肥手术也会妨碍维生素的吸收。</p>
+<p>肝脏疾病和酒精使用障碍会妨碍维生素的代谢或储存。</p>
+<p>在部分人群中，遗传性疾病影响机体处理维生素的方式，因此引起缺乏。</p>
+<p>如果患者必须长时间接受静脉营养，或所用配方食品缺乏必需营养素，则可能出现维生素（或矿物质）缺乏症。</p>
+<p>药物（包括治疗性药物）也可导致维生素缺乏症。药物可能会影响维生素的吸收、代谢或者储存。</p>
+<p>维生素缺乏症可发生于食物不足或无法获得安全营养食物的人群中。这种情况称为食物不安全。生活在食物不安全地区的人患维生素缺乏症的风险更高。</p>
+<p>一些会引起维生素缺乏症的药物（包括治疗性药物）</p>
+<p>一些会引起维生素缺乏症的药物（包括治疗性药物）</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>一些会引起维生素缺乏症的药物（包括治疗性药物）药物（包括治疗性药物）</th>
+<th>维生素</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>饮酒</td>
+<td>叶酸硫胺素维生素 B6</td>
+</tr>
+<tr>
+<td>制酸药</td>
+<td>维生素 B12</td>
+</tr>
+<tr>
+<td>抗菌药物，如异烟肼、四环素和复方磺胺甲恶唑片</td>
+<td>B 族维生素 叶酸维生素K</td>
+</tr>
+<tr>
+<td>抗凝血剂，如华法林</td>
+<td>维生素E维生素K</td>
+</tr>
+<tr>
+<td>抗癫痫药，如苯妥英和苯巴比妥</td>
+<td>生物素叶酸维生素 B6维生素 D维生素K</td>
+</tr>
+<tr>
+<td>抗精神病药</td>
+<td>核黄素维生素 D</td>
+</tr>
+<tr>
+<td>巴比妥类药物，如苯巴比妥</td>
+<td>叶酸核黄素维生素 D</td>
+</tr>
+<tr>
+<td>化疗药物，如甲氨蝶呤</td>
+<td>叶酸</td>
+</tr>
+<tr>
+<td>消胆胺</td>
+<td>维生素 A维生素 D维生素E维生素K</td>
+</tr>
+<tr>
+<td>皮质类固醇</td>
+<td>维生素 C维生素 D</td>
+</tr>
+<tr>
+<td>Cycloserine</td>
+<td>维生素 B6</td>
+</tr>
+<tr>
+<td>肼屈嗪</td>
+<td>维生素 B6</td>
+</tr>
+<tr>
+<td>左旋多巴</td>
+<td>维生素 B6</td>
+</tr>
+<tr>
+<td>矿物油（长期使用）</td>
+<td>维生素 A维生素 D维生素E维生素K</td>
+</tr>
+<tr>
+<td>二甲双胍</td>
+<td>叶酸维生素 B12</td>
+</tr>
+<tr>
+<td>一氧化二氮（反复接触）</td>
+<td>维生素 B12</td>
+</tr>
+<tr>
+<td>口服避孕药</td>
+<td>叶酸硫胺素维生素 B6</td>
+</tr>
+<tr>
+<td>青霉胺</td>
+<td>维生素 B6</td>
+</tr>
+<tr>
+<td>吩噻嗪类药物</td>
+<td>核黄素</td>
+</tr>
+<tr>
+<td>普立米酮</td>
+<td>叶酸维生素 D</td>
+</tr>
+<tr>
+<td>Rifampin</td>
+<td>维生素 D维生素K</td>
+</tr>
+<tr>
+<td>噻嗪类利尿剂</td>
+<td>核黄素</td>
+</tr>
+<tr>
+<td>氨苯喋啶</td>
+<td>叶酸</td>
+</tr>
+<tr>
+<td>三环类抗抑郁药，如阿米替林与丙咪嗪</td>
+<td>核黄素</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="h23-h115">叶酸缺乏症</h4>
+<h5 id="h23-h116">（叶酸缺乏症）</h5>
+<p>叶酸缺乏症比较常见。体内只能储存少量的叶酸，所以当饮食中缺乏叶酸时，几个月内就可能出现叶酸缺乏。</p>
+<ul>
+<li>
+<p>没有摄入足够的有叶蔬菜和柑橘类水果会引起叶酸缺乏，</p>
+</li>
+<li>
+<p>可发生贫血，引起疲乏、苍白、呼吸短促和头晕。</p>
+</li>
+<li>
+<p>重度叶酸缺乏可能导致舌头发红疼痛、腹泻、味觉减退、抑郁、意识错乱和痴呆。</p>
+</li>
+<li>
+<p>如果孕妇有叶酸缺乏症，胎儿发生先天性脊髓或脑部缺陷的风险增大。</p>
+</li>
+<li>
+<p>诊断基于血液检查。</p>
+</li>
+<li>
+<p>口服叶酸补充剂通常可纠正这种缺乏症。</p>
+</li>
+</ul>
+<p>叶酸是一种 B 族维生素。叶酸和维生素 B12 都是形成正常红细胞和合成
+DNA（脱氧核糖核酸，是细胞的遗传物质）的必需营养素。叶酸也是胎儿神经系统正常发育的必需营养素。</p>
+<p>叶酸在生绿叶蔬菜、芦笋、西兰花、水果（特别是柑橘）、动物肝脏、其它动物内脏、干酵母以及营养素强化型的面包、意大利面和谷物食品中含量丰富。食品中
+50%～95% 的叶酸可因过度烹调被破坏。</p>
+<p>在美国和加拿大，叶酸被添加入强化谷物食品。机体从叶酸补充剂或强化营养食品中吸收叶酸较从自然食物中吸收更容易。</p>
+<p>孕妇或准备怀孕的妇女应服用叶酸补充剂，以减少婴儿出生缺陷（主要是神经管缺陷）。对于曾经生过神经管缺陷婴儿的妇女，医生经常给予更高剂量的叶酸。</p>
+<p>同时使用口服避孕药和抗癫痫药的女性可能需服用叶酸补充剂。抗癫痫药会减弱口服避孕药的功效。叶酸补充剂有助于维持口服避孕药的功效。</p>
+<p>叶酸补充剂不能预防冠状动脉疾病或卒中。没有证据表明，叶酸补充剂减少或增加各种癌症的风险。叶酸补充剂似乎不能提高老年人的认知能力。</p>
+<p>叶酸通常没有毒性。</p>
+<h5 id="h23-h117">叶酸缺乏症的病因</h5>
+<p>叶酸缺乏症可能由下列原因引起</p>
+<ul>
+<li>
+<p>叶酸摄入不足（常见于过量饮酒或营养不良的人群）</p>
+</li>
+<li>
+<p>吸收受损（由吸收障碍引起，如乳糜泻或使用某些药物）</p>
+</li>
+<li>
+<p>对叶酸的需求增加（例如由于怀孕或哺乳）</p>
+</li>
+</ul>
+<p>大量饮酒的人无法摄入足够的叶酸，因为他们常常以酒代替食物。这些人往往普遍营养不良。摄入大量的酒精也可以干扰叶酸的吸收和代谢。</p>
+<p>吸收不良性疾病（如乳糜泻）会妨碍叶酸的吸收。</p>
+<p>怀孕或哺乳期妇女和接受透析的患者由于叶酸的需求增加，可能出现叶酸缺乏。</p>
+<p>有些药物可减少这种维生素的吸收。它们包括</p>
+<ul>
+<li>
+<p>许多抗癫痫药（如苯妥英和苯巴比妥）</p>
+</li>
+<li>
+<p>用于治疗溃疡性结肠炎的药物（如甲氨蝶呤）</p>
+</li>
+</ul>
+<p>另一些药物会妨碍叶酸的代谢。它们包括</p>
+<ul>
+<li>
+<p>甲氨蝶呤（用于治疗癌症和类风湿关节炎）</p>
+</li>
+<li>
+<p>氨苯蝶啶（用于治疗高血压）</p>
+</li>
+<li>
+<p>二甲双胍（用于治疗糖尿病）</p>
+</li>
+<li>
+<p>甲氧苄啶/磺胺甲恶唑（抗生素）</p>
+</li>
+</ul>
+<h5 id="h23-h118">叶酸缺乏症的症状</h5>
+<p>叶酸缺乏症可导致贫血逐渐发展，贫血可能比表现出来的症状更严重。疲劳可能是首发症状。</p>
+<p>除了一般的贫血症状（如苍白、烦躁、气短和头晕）之外，重度叶酸缺乏症还可能导致舌头发红疼痛、腹泻、味觉减退、体重下降和抑郁。</p>
+<p>如果孕妇有叶酸缺乏症，胎儿发生先天性脊髓或脑部缺陷（神经管缺损）的风险增大。</p>
+<p>您知道吗……</p>
+<ul>
+<li>如果孕妇有叶酸缺乏症，胎儿发生先天性脑部或脊髓缺陷的风险增大。</li>
+</ul>
+<h5 id="h23-h119">叶酸缺乏症的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>如果血液检查发现贫血或营养不良的患者存在巨红细胞，则医生会测定血样中的叶酸水平。叶酸水平低可提示叶酸缺乏症。</p>
+<p>医生会同时测定维生素 B12 的水平来排除维生素 B12 缺乏症，因为缺乏维生素 B12
+也会引起贫血和巨红细胞形成。医生在治疗贫血患者的叶酸缺乏症之前，必须先排除维生素 B12 缺乏症。因为维生素 B12 缺乏的患者使用叶酸而非维生素 B12
+进行治疗，贫血可能会缓解，但补充叶酸不会减轻维生素 B12 缺乏引起的神经损伤，甚至使其加重。</p>
+<h5 id="h23-h120">叶酸缺乏症的预防和治疗</h5>
+<ul>
+<li>叶酸补充剂</li>
+</ul>
+<p>为了帮助预防叶酸缺乏症，患者使用干扰叶酸吸收或代谢的药物时，应服用叶酸补充剂。</p>
+<p>每天口服叶酸补充剂可有效治疗叶酸缺乏症。</p>
+<h4 id="h23-h121">烟酸缺乏症</h4>
+<h5 id="h23-h122">（糙皮病）</h5>
+<p>烟酸缺乏症（导致色斑病）在食物缺乏率低的国家不常见。许多烟酸缺乏症患者也缺乏蛋白质、核黄素（一种 B 族维生素）和维生素 B6。</p>
+<ul>
+<li>
+<p>手、足、小腿肚、颈部和脸上出现独特的暗红色皮疹，舌和嘴唇变成暗红色。</p>
+</li>
+<li>
+<p>消化道问题、疲乏、意识模糊、定向力障碍、幻觉和记忆力减退。</p>
+</li>
+<li>
+<p>根据饮食史、症状、有时行尿液检查，可以确诊。</p>
+</li>
+<li>
+<p>口服大剂量的烟酰胺或尼克酸可以纠正这种缺乏症。</p>
+</li>
+</ul>
+<p>烟酸是一种 B 族维生素，对体内碳水化合物、脂肪和其他许多物质的代谢以及维持细胞正常功能至关重要。</p>
+<p>烟酸在干酵母、动物肝脏、红肉、禽肉、鱼、豆类以及全谷物或营养素强化型的谷物食品和面包中含量丰富。富含色氨酸（一种氨基酸）的食物（如乳制品）可以补充饮食中缺乏的烟酸，因为机体可将色氨酸转化为烟酸。</p>
+<p>“烟酸”一词有两个含义，既可等同于尼克酸，又可作为该 B 族维生素两种形式——烟酰胺和尼克酸——的统称。</p>
+<h5 id="h23-h123">烟酸缺乏症的病因</h5>
+<p>一种烟酸缺乏症是由于缺乏烟酸和色氨酸（一种氨基酸）所致。这种烟酸缺乏症会引起糙皮病，累及皮肤、消化道和脑部。糙皮病仅在饮食中同时缺乏烟酸和色氨酸时发生，因为机体可将色氨酸转化为烟酸。生活在以玉米（印度玉米）为主食地区的人有患糙皮病的风险，因为玉米中烟酸和色氨酸的含量都较低。而且，除非用碱处理（如做玉米饼那样），否则玉米中的烟酸不能被肠道吸收。糙皮病可能是季节性疾病，在饮食以玉米产品为主的情况下，每年在春季出现，并持续至夏天。</p>
+<p>有下列任何疾病的患者也会发生糙皮病：</p>
+<ul>
+<li>
+<p>Hartnup 病，一种罕见的遗传性疾病，可导致色氨酸吸收障碍</p>
+</li>
+<li>
+<p>类癌综合征是一种罕见疾病，可导致色氨酸不能转化为烟酸</p>
+</li>
+</ul>
+<p>下列情况可导致烟酸缺乏：</p>
+<ul>
+<li>
+<p>酒精使用障碍</p>
+</li>
+<li>
+<p>腹泻</p>
+</li>
+<li>
+<p>肝硬化</p>
+</li>
+<li>
+<p>长期服用异烟肼（抗生素）</p>
+</li>
+</ul>
+<h5 id="h23-h124">烟酸缺乏症的症状</h5>
+<p>通常，糙皮病患者会出现对称性暗红色皮疹，类似晒斑，日光照射后加重（称为光过敏）。皮疹发生在日光照射部位，其位置独特：</p>
+<ul>
+<li>
+<p>在手臂和手上（手套状）</p>
+</li>
+<li>
+<p>在脚和小腿肚上（靴子状）</p>
+</li>
+<li>
+<p>在脖子上（项链状）</p>
+</li>
+<li>
+<p>在脸上形成蝴蝶状</p>
+</li>
+</ul>
+<p>皮肤异常持续出现，受累皮肤可能会变成棕色和鳞片状。</p>
+<p>糙皮病导致的手上皮疹</p>
+<p>糙皮病可引起手臂和手上深红色皮疹，类似于晒伤，且形状类似于手套。受累区域可能呈褐色和鳞片状。</p>
+<p>© Springer Science+Business Media</p>
+<p>糙皮病导致的颈部周围皮疹</p>
+<p>糙皮病可导致颈部周围深色鳞状皮疹，呈项链形状。</p>
+<p>图片由美国疾病控制与预防中心公共健康图像库提供。</p>
+<p>整个消化道都可能受累。舌和口腔发炎，呈暗红色。舌肿胀、口腔烧灼感，舌和口腔都可能出现溃疡。咽喉和食管也可有烧灼感。唾液生成量可能增加。其他症状包括恶心、呕吐、腹部不适、便秘和腹泻（可能便血）。</p>
+<p>随后出现疲乏、失眠和淡漠。随后常出现脑部功能障碍（脑病）。意识模糊、定向力障碍、幻觉和记忆力减退。患者可能过度兴奋、抑郁、极度激动（狂躁）、妄想或偏执多疑（认为有人意欲伤害他们）。</p>
+<h5 id="h23-h125">烟酸缺乏症的诊断</h5>
+<ul>
+<li>
+<p>体格检查</p>
+</li>
+<li>
+<p>尿液化验</p>
+</li>
+<li>
+<p>服用烟酸补充剂后，症状缓解</p>
+</li>
+</ul>
+<p>烟酸缺乏症的诊断依据是饮食史和症状。检测尿液中的烟酸代谢副产物有助于诊断，但此项检测有时不可用。</p>
+<p>如果补充烟酸后症状缓解，可确诊本病。</p>
+<h5 id="h23-h126">烟酸缺乏症的治疗</h5>
+<ul>
+<li>
+<p>烟酸补充剂</p>
+</li>
+<li>
+<p>其他 B 族维生素补充剂</p>
+</li>
+</ul>
+<p>烟酸补充剂有两类：烟酰胺和尼克酸。糙皮病可通过每天口服烟酰胺进行治疗。与尼克酸不同，烟酰胺不会引起潮红、瘙痒、烧灼感或刺痛感。</p>
+<p>烟酸缺乏症患者通常也缺乏其他营养素，因此均衡饮食很重要。同时服用其他的 B 族维生素补充剂。</p>
+<h4 id="h23-h127">烟酸过量</h4>
+<h5 id="h23-h128">（烟酸毒性；尼克酸毒性）</h5>
+<p>医生可能会开处方给予大剂量烟酸（即尼克酸，但不是烟酰胺），以降低血液中的胆固醇和甘油三酯（血脂）水平。</p>
+<p>烟酸是一种 B
+族维生素，对体内碳水化合物、脂肪和其他许多物质的代谢以及维持细胞正常功能至关重要。烟酸在干酵母、动物肝脏、红肉、禽肉、鱼、豆类以及全谷物或营养素强化型的谷物食品和面包中含量丰富。</p>
+<p>“烟酸”一词有两个含义，既可等同于尼克酸，又可作为该 B 族维生素两种形式（即，烟酰胺和尼克酸）的统称。</p>
+<p>大剂量尼克酸的有益作用如下：</p>
+<ul>
+<li>
+<p>降低甘油三酯水平</p>
+</li>
+<li>
+<p>提高高密度脂蛋白（HDL，“好”的脂蛋白）胆固醇的水平</p>
+</li>
+<li>
+<p>适度降低低密度脂蛋白（LDL，“坏”的脂蛋白）胆固醇的水平</p>
+</li>
+</ul>
+<p>虽然烟酸有这些有益作用，但烟酸是否可以降低冠状动脉疾病和中风的风险，目前尚不清楚。</p>
+<p>如此大剂量使用尼克酸可引起潮红、瘙痒、痛风、肝损伤（罕见）以及血糖（葡萄糖）水平升高。喝酒、体力活动、晒太阳或吃辛辣食物之后，潮红可能加重。</p>
+<p>为了最大程度地减少大多数不良作用，可以从相对较小的剂量开始，以后逐渐加大剂量。服用烟酸前先服用阿司匹林，或餐后服用烟酸也有帮助。</p>
+<p>如果尼克酸的副作用无法耐受，可减少剂量、尝试其他剂型（特别是缓释剂）或者停用尼克酸并改用另一种降脂药。</p>
+<h4 id="h23-h129">核黄素缺乏症</h4>
+<h5 id="h23-h130">（维生素 B2 缺乏症）</h5>
+<p>饮食中维生素含量低或存在吸收障碍导致其他 B 族维生素缺乏时，通常会发生核黄素缺乏症。</p>
+<ul>
+<li>
+<p>口角和嘴唇的疼痛性皲裂，头部有鳞片状斑块，口、舌鲜红。</p>
+</li>
+<li>
+<p>依据症状、尿液检查和对核黄素补充剂的反应，可以确诊。</p>
+</li>
+<li>
+<p>大剂量的核黄素补充剂（大多通过口服）可以纠正缺乏。</p>
+</li>
+</ul>
+<p>核黄素这一维生素（维生素
+B2）对处理（代谢）碳水化合物（以产生能量）和氨基酸（蛋白质的组成部分）至关重要。它也有助于保持黏膜（例如口腔内膜）健康。核黄素无毒，因此过量摄入核黄素没有问题。核黄素在牛奶、奶酪、动物肝脏、肉类、鱼、蛋类和营养强化型谷物食品中含量丰富。</p>
+<h5 id="h23-h131">核黄素缺乏症的病因</h5>
+<p>核黄素缺乏症通常是由于</p>
+<ul>
+<li>肉类以及强化型谷物食品和乳制品摄入不足</li>
+</ul>
+<p>以下情况可增加发生核黄素缺乏症的风险</p>
+<ul>
+<li>
+<p>某些慢性疾病（如反复腹泻、肝脏疾病和慢性酒精使用障碍）</p>
+</li>
+<li>
+<p>食物吸收能力受损（吸收不良性疾病）</p>
+</li>
+<li>
+<p>血液透析和腹膜透析（两种过滤血液的方法）</p>
+</li>
+<li>
+<p>长期使用巴比妥类药物</p>
+</li>
+</ul>
+<h5 id="h23-h132">核黄素缺乏症的症状</h5>
+<p>核黄素缺乏症可有多种症状。最常见的症状是面色苍白、嘴角和嘴唇开裂并疼痛。口腔和舌头疼痛，舌头可能会变成紫红色。</p>
+<p>在鼻周及鼻和唇之间的部位、耳朵、眼睑和生殖器区出现脂性斑块（脂溢性皮炎）。</p>
+<h5 id="h23-h133">核黄素缺乏症的诊断</h5>
+<ul>
+<li>
+<p>体格检查</p>
+</li>
+<li>
+<p>尿液化验</p>
+</li>
+<li>
+<p>服用核黄素补充剂可缓解症状</p>
+</li>
+</ul>
+<p>如果患者有核黄素缺乏症的典型症状并缺乏其他 B 族维生素，医生可能会怀疑此病。核黄素缺乏症的诊断依据是症状和营养不良的一般表现。</p>
+<p>通过测定尿液中的核黄素排泄量，或给予核黄素补充剂后核黄素缺乏症的症状缓解来确诊。</p>
+<h5 id="h23-h134">核黄素缺乏症的预防和治疗</h5>
+<ul>
+<li>
+<p>核黄素或复合维生素补充剂</p>
+</li>
+<li>
+<p>有时核黄素可注射给药</p>
+</li>
+</ul>
+<p>作为预防措施，接受血液或腹膜透析的患者或有吸收障碍的人都应补充核黄素或每日服用复合维生素。</p>
+<p>核黄素缺乏症的患者需大剂量口服核黄素，直至症状消除。同时服用其他的 B 族维生素补充剂。</p>
+<p>有时，核黄素通过静脉或肌肉注射，作为复合维生素制剂中的一种维生素。</p>
+<h4 id="h23-h135">硫胺素缺乏症</h4>
+<h5 id="h23-h136">（脚气病；维生素 B1 缺乏症）</h5>
+<p>硫胺素缺乏症（引起脚气病和其他问题）最常见于食物缺乏率高的国家饮食以白米或精加工碳水化合物为主的人群以及酒精使用障碍者中。</p>
+<ul>
+<li>
+<p>以白面、白砂糖及其他精细加工的碳水化合物为主要食物的人有患硫胺素缺乏症的风险。</p>
+</li>
+<li>
+<p>早期的症状（如疲乏、烦躁）不明显，但是严重缺乏者可出现神经、肌肉、心脏和脑的异常。</p>
+</li>
+<li>
+<p>如果有症状并且补充硫胺素后症状缓解，则可诊断本病。</p>
+</li>
+<li>
+<p>通过口服硫胺素制剂可纠正缺乏症状。</p>
+</li>
+</ul>
+<p>硫胺素 (thiamin) 这一维生素（维生素 B1，英文有时也拼作
+thiamine）在饮食中广泛存在。它对处理（代谢）碳水化合物（以产生能量）、蛋白质和脂肪以及维持神经和心脏正常功能而言不可或缺。硫胺素无毒，因此过量摄入硫胺素没有问题。硫胺素在干酵母、全谷物、肉类（特别是猪肉和动物肝脏）、营养素强化型谷物食品、坚果、豆类和马铃薯中含量丰富。</p>
+<p>硫胺素缺乏症经常与其他 B 族维生素缺乏同时发生。</p>
+<h5 id="h23-h137">硫胺素缺乏症的病因</h5>
+<p>硫胺素缺乏症可能由下列原因引起</p>
+<ul>
+<li>饮食中缺乏硫胺素</li>
+</ul>
+<p>患有重度神经性厌食症的年轻成人、明显营养不良的人以及饮食以精加工碳水化合物（如精白米、白面、白砂糖）为主的人群可能出现硫胺素摄入不足。抛光大米几乎损失了所有的维生素。</p>
+<p>过量饮酒者常常以酒代替食物，因此硫胺素摄入不足，发生这种缺乏症的风险高。酒精也会妨碍硫胺素的吸收和代谢，并可能增加机体对硫胺素的需求。</p>
+<p>硫胺素缺乏症也可能由下列原因引起</p>
+<ul>
+<li>
+<p>可增加身体对硫胺素需求的疾病或状况，如甲状腺过度活跃（甲状腺功能亢进）、怀孕、哺乳、剧烈运动和发热</p>
+</li>
+<li>
+<p>妨碍硫胺素代谢的疾病，如肝脏疾病</p>
+</li>
+<li>
+<p>阻止硫胺素被吸收的疾病，如长时间腹泻</p>
+</li>
+</ul>
+<h5 id="h23-h138">硫胺素缺乏症的症状</h5>
+<p>硫胺素缺乏症的早期症状不明显。主要有疲乏、烦躁、记忆力减退、厌食、睡眠障碍、腹部不适、体重下降等。</p>
+<p>最终，严重的硫胺素缺乏症（脚气病）可导致出现神经、心脏和脑的异常。不同类型脚气病的症状不同。</p>
+<h6 id="h23-h139">干性脚气病</h6>
+<p>可引起神经和肌肉异常。脚趾尖针刺感、烧灼感，夜间特别严重。腿部痉挛、疼痛，常伴有腿部肌肉无力和萎缩。如果缺乏症加重，手臂也会累及。</p>
+<h6 id="h23-h140">湿性脚气病</h6>
+<p>引起心脏异常。心脏泵送更多的血，心率加快。心输出量增多，心率加快，血管扩张导致皮肤温暖潮湿。由于心脏无法继续以此强度工作，最终会出现心力衰竭。于是，体液积聚于下肢（水肿）和肺部（充血），血压下降，有时导致休克甚至死亡。</p>
+<h6 id="h23-h141">脑部异常</h6>
+<p>因硫胺素缺乏症引起的脑异常主要发生在酒精使用障碍者中。脑部异常可能不引起任何症状，除非出现可使硫胺素缺乏症加重的诱因，如大量饮酒。酒精使用障碍者静脉输注糖类后，脑部异常也可能引起症状。出现症状是因为这些多余的糖类进一步提高了人体对硫胺素的需求。这类脑部异常被称为韦尼克-
+科尔萨科夫综合征，可分为两个阶段：</p>
+<ul>
+<li>
+<p><strong>韦尼克脑病</strong> 可引起意识错乱、情感淡漠、行走困难和眼部疾病，包括不自主的眼球运动（眼球震颤）和控制眼睛运动的肌肉部分麻痹。韦尼克脑病如不及时治疗，可使症状恶化，导致昏迷甚至死亡。</p>
+</li>
+<li>
+<p><strong>科尔萨科夫精神病</strong> 可引起近事遗忘、意识错乱并倾向于编造事情来弥补记忆的缺失（虚构）。</p>
+</li>
+</ul>
+<h6 id="h23-h142">婴幼儿脚气病</h6>
+<p>该病发生于接受有硫胺素缺乏症的母亲哺乳的婴儿中（好发于婴儿出生后 3 至 4 周时）。这类婴儿可突发心衰。他们可能会出现某种程度的失声，伴有某些反射的消失。</p>
+<h5 id="h23-h143">硫胺素缺乏症的诊断</h5>
+<ul>
+<li>
+<p>体格检查</p>
+</li>
+<li>
+<p>服用硫胺素补充剂后症状缓解</p>
+</li>
+</ul>
+<p>硫胺素缺乏症的诊断基于症状和体格检查结果，重点需要检查心脏和神经系统。</p>
+<p>检验对于确诊不一定有意义。查血电解质常可用于排除症状的其他病因。</p>
+<p>如果补充硫胺素后症状缓解，也可确诊。</p>
+<h5 id="h23-h144">硫胺素缺乏症的治疗</h5>
+<ul>
+<li>硫胺素补充剂</li>
+</ul>
+<p>各种形式的硫胺素缺乏症都可以用硫胺素补充剂治疗。它们通常经口服给药。如果症状严重，可经静脉给药。由于硫胺素缺乏往往与其他 B
+族维生素缺乏同时存在，所以多种维生素给药通常需长达数周。鼓励人们健康饮食，建议他们达到维生素每日推荐摄入量的 1～2 倍。他们不应该喝酒。</p>
+<p>韦尼克-柯萨科夫综合征是医学急诊，需要静滴或肌注大剂量的硫胺素治疗几天。停止摄入酒精。</p>
+<p>当可能有硫胺素缺乏症的人（尤其是酒精使用障碍者）必须接受静脉营养时，需首先对其给予硫胺素补充剂。这些静脉营养液含有葡萄糖。由于葡萄糖的处理（代谢）需要硫胺素参与，因此输注葡萄糖可能会使硫胺素缺乏症患者出现症状或导致症状加重。首先给予硫胺素补充剂可预防韦尼克-
+柯萨科夫综合征发生或恶化。</p>
+<p>经治疗，大部分患者可完全恢复。部分韦尼克-柯萨科夫综合征患者可有永久性脑损害。脚气病的症状在明显恢复几年后可能复发。</p>
+<h4 id="h23-h145">维生素 A 缺乏症</h4>
+<p>维生素 A 缺乏症可由饮食中维生素 A 含量低或者存在吸收障碍或肝脏疾病而引起。</p>
+<ul>
+<li>
+<p>一个早期症状是夜盲。</p>
+</li>
+<li>
+<p>晚期可导致失明。</p>
+</li>
+<li>
+<p>眼睛、皮肤和其他组织变得干燥，容易感染。</p>
+</li>
+<li>
+<p>根据症状和血液检查可以诊断。</p>
+</li>
+<li>
+<p>大剂量维生素 A 治疗几天可纠正缺乏。</p>
+</li>
+</ul>
+<p>维生素 A（视黄醇）是眼睛视网膜感光神经细胞（光感受器）发挥功能的必需营养素，也有助于维持夜间视力。维生素 A
+也有助于保持皮肤、肺、肠和尿道上皮的健康，并有抗感染作用。维生素 A 在鱼肝油、动物肝脏、蛋黄、黄油、奶油和强化牛奶中含量丰富。（也可参见维生素概述。）</p>
+<p>胡萝卜素（如β-胡萝卜素）使水果和蔬菜呈现黄色、橙色或红色。胡萝卜素经摄入后，在体内缓慢转变为维生素
+A。用脂肪或油烹饪过或搅匀的蔬菜是人体吸收胡萝卜素最好的途径。类胡萝卜素在深绿色、黄色和橙色蔬菜以及黄色和橙色水果中含量丰富。</p>
+<p>一些与维生素 A 相关的药物（类维生素 A）用于治疗重度痤疮和银屑病。正在研究服用维生素 A、β-胡萝卜素或类维生素 A
+是否有助于降低某些类型皮肤癌的风险，但目前不推荐β-胡萝卜素和类维生素 A 用于预防癌症或心脏病。然而，服用β-
+胡萝卜素补充剂后可能增加某些癌症（例如肺癌）的发病风险。</p>
+<h5 id="h23-h146">维生素 A 缺乏症的病因</h5>
+<p>维生素 A 缺乏症通常归因于</p>
+<ul>
+<li>饮食中长期缺乏维生素 A</li>
+</ul>
+<p>维生素 A 缺乏症常见于世界上富含维生素 A 的食物摄入不足地区的人群，以下食物是维生素 A 的良好来源，例如</p>
+<ul>
+<li>
+<p>动物肝和鱼肝</p>
+</li>
+<li>
+<p>橙色、黄色和深绿色蔬菜以及黄色和橙色水果</p>
+</li>
+<li>
+<p>蛋类</p>
+</li>
+<li>
+<p>强化牛奶制品</p>
+</li>
+</ul>
+<p>例如，维生素 A 缺乏症在东南亚常见，因为东南亚居民的主食是不含维生素 A 的普通大米。黄金大米的 β-胡萝卜素含量更高，可预防维生素 A 缺乏症。</p>
+<p>阻碍肠道吸收脂肪的疾病会降低脂溶性维生素 A 的吸收率并增加维生素 A
+缺乏症的风险。这类疾病包括慢性腹泻、乳糜泻、囊性纤维化、某些胰腺疾病和胆管阻塞。肠道手术或胰腺炎也有同样的作用。</p>
+<p>肝脏疾病会妨碍维生素 A 的储存。（体内大部分维生素 A 储存于肝脏。）</p>
+<p>维生素 A 缺乏症常见于长期严重缺乏蛋白质和热量（蛋白质-能量营养不良）的人群。该病患者的维生素 A 摄入不足，维生素 A 的储存和利用能力受损。</p>
+<h5 id="h23-h147">维生素 A 缺乏症的症状</h5>
+<p>维生素 A 缺乏症的早期症状是夜盲，这是视网膜病变的结果。继而眼白（结膜）和角膜干燥增厚，称为干眼症。干眼症常见于严重缺乏热量和蛋白质（包括维生素 A
+摄入不足）的儿童中。眼白上可能会出现泡沫状沉积物（毕脱斑）。干燥的角膜变软，可能形成溃疡，甚至导致失明。维生素 A
+缺乏症是食物缺乏率高的国家失明的常见原因。</p>
+<p>皮肤变干、皲裂，肺、肠和尿道上皮变薄变硬。</p>
+<p>免疫系统功能异常，变得容易感染，尤其是婴儿和儿童。维生素 A 缺乏症会增加麻疹并发症的易感性。</p>
+<p>儿童的生长发育变得缓慢。半数以上的重度维生素 A 缺乏症患儿会死亡。</p>
+<h5 id="h23-h148">维生素 A 缺乏症的诊断</h5>
+<ul>
+<li>
+<p>医师的评估</p>
+</li>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>服用维生素 A 补充剂后症状缓解</p>
+</li>
+</ul>
+<p>医生根据夜盲等症状怀疑维生素 A 缺乏症。</p>
+<p>医生会测定血液中维生素 A 的水平。然而，在维生素 A 缺乏症达到重度之前，该维生素的血液水平不会下降，因为体内储存量很大。</p>
+<p>如果患者在黑暗环境中视物不清，可进行眼睛检查（如视网膜电图），以明确这是否由于维生素 A 缺乏症所致。</p>
+<p>医生可能会给予维生素 A 补充剂，看看症状是否缓解，若缓解，可确诊维生素 A 缺乏症。</p>
+<h5 id="h23-h149">维生素 A 缺乏症的治疗</h5>
+<ul>
+<li>维生素 A 补充剂</li>
+</ul>
+<p>对维生素 A 缺乏症患者连续几天给予大剂量的维生素 A，多为口服，然后减低剂量继续用药至视力和皮肤状况改善。婴儿不可给予大剂量维生素 A，因为会发生中毒。</p>
+<p>有麻疹和维生素 A 缺乏症症状的人即使没有表现出维生素 A 缺乏症症状，也应给予高剂量维生素 A。维生素 A 缺乏症患者患严重疾病和麻疹并发症的风险更大。</p>
+<h5 id="h23-h150">维生素 A 缺乏症的预防</h5>
+<p>吃深绿色叶状蔬菜、黄色和橙色水果（如木瓜和橙子）、胡萝卜以及黄色蔬菜（如笋瓜和南瓜）有助于预防维生素 A 缺乏症。其他食物来源包括维生素 A
+强化型的牛奶和谷物食品、动物肝脏、蛋黄、鱼肝油。类胡萝卜素使水果和蔬菜呈黄色、橙色或红色，在体内可转化为维生素
+A，经过烹调或搅匀的蔬菜配上少量油脂佐餐可达到最佳的类胡萝卜素吸收效果。</p>
+<p>居住在食物缺乏率高的国家和有维生素 A 缺乏症发病风险的儿童应服用维生素 A 补充剂。</p>
+<h4 id="h23-h151">维生素 A 过量</h4>
+<h5 id="h23-h152">（维生素 A 中毒症）</h5>
+<p>维生素 A 过量（中毒）可突然发生（急性），通常由于儿童意外摄入或由于长期摄入所致。</p>
+<ul>
+<li>
+<p>过量摄入维生素 A 可引起脱发、嘴唇干裂、皮肤干燥、骨骼脆弱、头痛、血钙水平升高，并可导致一种表现为颅内压力升高的不常见疾病，称为特发性颅内压增高。</p>
+</li>
+<li>
+<p>根据症状和血液检查可以诊断。</p>
+</li>
+<li>
+<p>大多数患者停止服用维生素 A 补充剂后，可彻底康复。</p>
+</li>
+</ul>
+<p>维生素 A（视黄醇）是眼睛视网膜感光神经细胞（光感受器）发挥功能的必需营养素，也有助于维持夜间视力。维生素 A
+也有助于保持皮肤、肺、肠和尿道上皮的健康，并有抗感染作用。维生素 A 在鱼肝油、动物肝脏、蛋黄、黄油、奶油和强化牛奶中含量丰富。（也可参见维生素概述。）</p>
+<p>胡萝卜素（如β-胡萝卜素）使水果和蔬菜呈现黄色、橙色或红色。胡萝卜素经摄入后，在体内缓慢转变为维生素
+A。用脂肪或油烹饪过或搅匀的蔬菜是人体吸收胡萝卜素最好的途径。类胡萝卜素在深绿色、黄色和橙色蔬菜以及黄色和橙色水果中含量丰富。</p>
+<p>一些与维生素 A 相关的药物（类维生素 A）用于治疗重度痤疮和银屑病。正在研究服用维生素 A、β-胡萝卜素或类维生素 A
+是否有助于降低某些类型皮肤癌的风险，但目前不推荐 β-胡萝卜素和类维生素 A 用于预防癌症或心脏病。然而，服用
+β-胡萝卜素补充剂后可能增加某些癌症（如，肺癌）和心脏病的发病风险。</p>
+<p>维生素 A 过量可产生有害作用（毒性）。例如，持续几个月以不低于 10 倍 RDA（推荐每日膳食摄取量）的剂量每日服用维生素 A
+会引起中毒。有时，通过服用大剂量维生素 A
+的特殊配方来治疗严重的痤疮或其他皮肤疾病时，会产生毒性。婴儿有时服用较小的剂量在几周内也可引起中毒。如果儿童意外摄入超大剂量维生素 A，可能迅速发生中毒。</p>
+<p>大量摄入食物中的类胡萝卜素不会引起中毒，因为类胡萝卜素虽在体内可转化为维生素 A，但类胡萝卜素转化为维生素 A
+的速度非常缓慢。通常不会出现症状。然而，如果大量摄入类胡萝卜素，皮肤可能会变为深黄色（称为胡萝卜素性黄皮病），手掌和足底尤其明显。</p>
+<p>高剂量β-胡萝卜素补充剂可能增加患癌症的风险，但摄入水果和蔬菜中的胡萝卜素似乎并没有增加这种风险。</p>
+<h5 id="h23-h153">维生素 A 过量的症状</h5>
+<p>大多数维生素 A 中毒症患者都有头痛和皮疹。</p>
+<p>长期过量摄入维生素 A 可导致毛发（包括眉毛）粗糙、部分脱落，嘴唇干裂，皮肤干燥粗糙。长期服用大剂量维生素 A 可导致肝损伤。它也可能引起胎儿出生缺陷。</p>
+<p>较晚出现的症状包括头痛和全身无力。常有骨、关节疼痛，特别是儿童。容易骨折，尤其是老年人。儿童可出现厌食、生长发育障碍。皮肤可能瘙痒。肝、脾可能肿大。</p>
+<p>您知道吗……</p>
+<ul>
+<li>妊娠期间服用极高剂量的维生素 A 或异维 A 酸（一种用于治疗重度痤疮的维生素 A 衍生药物）可能会引起出生缺陷。</li>
+</ul>
+<p>一次性摄入极大量维生素 A 会在几小时内导致困倦、烦躁、头痛、恶心及呕吐，有时还会出现脱皮。颅内压升高（特别是儿童），并伴有呕吐。若不停止摄入维生素
+A，可能导致昏迷甚至死亡。</p>
+<p>妊娠期间服用异维 A 酸（一种维生素 A 衍生物，用于治疗严重痤疮）可能会引起出生缺陷。怀孕或备孕女性的维生素 A 摄入量不得高于安全上限（3,000
+微克），否则可能导致婴儿出生缺陷。</p>
+<h5 id="h23-h154">维生素 A 过量的诊断</h5>
+<ul>
+<li>
+<p>体格检查</p>
+</li>
+<li>
+<p>血液化验</p>
+</li>
+</ul>
+<p>维生素 A 中毒症主要根据症状诊断。医生也可能会做血液检查测定维生素 A 的水平以确诊。</p>
+<h5 id="h23-h155">维生素 A 过量的治疗</h5>
+<ul>
+<li>停用维生素 A 补充剂</li>
+</ul>
+<p>维生素 A 中毒症的治疗方法包括停用维生素 A 补充剂。大部分患者彻底痊愈。</p>
+<h4 id="h23-h156">维生素 B6 缺乏症</h4>
+<p>维生素 B6 存在于大多数食物中，但如果吸收不良，则会引起维生素 B6 缺乏症。</p>
+<ul>
+<li>
+<p>许多食物都含有维生素 B6，但是加工过程会损失。</p>
+</li>
+<li>
+<p>患者可有惊厥、脂溢性脱屑、舌红有溃疡、口角皲裂、手、脚麻木、针刺感等表现。</p>
+</li>
+<li>
+<p>根据症状、可能的病因、对维生素B6补充剂的反应可诊断。</p>
+</li>
+<li>
+<p>口服维生素 B6 可以纠正缺乏。</p>
+</li>
+</ul>
+<p>维生素 B6（吡哆醇）对碳水化合物、氨基酸和脂肪（脂质）的代谢、维持神经功能正常以及红细胞的形成必不可少。它也有助于保持皮肤健康。（也可参见维生素概述。）</p>
+<p>维生素 B6 在干酵母、动物肝脏、其它动物内脏、全谷物食品、鱼和豆类中含量丰富。</p>
+<h5 id="h23-h157">维生素 B6 缺乏症的病因</h5>
+<p>维生素 B6 存在于许多食物中，因此除了发生重度营养不良之外，极少由于摄入不足引起维生素 B6 缺乏。然而，食物精加工可使维生素 B6 流失，进而导致维生素
+B6 缺乏症。</p>
+<p>维生素 B6 缺乏症通常由以下原因引起</p>
+<ul>
+<li>
+<p>食物吸收能力受损（吸收不良性疾病）</p>
+</li>
+<li>
+<p>酒精使用障碍</p>
+</li>
+<li>
+<p>维生素 B6 在血液透析过程中过量流失</p>
+</li>
+<li>
+<p>使用药物导致体内储存的维生素 B6 耗竭</p>
+</li>
+</ul>
+<p>这些药物包括抗癫痫药、抗生素异烟肼（用于治疗结核病）、肼屈嗪（用于治疗高血压）、皮质类固醇和青霉胺（用于治疗类风湿关节炎和威尔逊病等疾患）。</p>
+<p>维生素 B6 缺乏症常见于严重缺乏蛋白质和热量（蛋白质-能量营养不良）的人群。蛋白质-能量营养不良的人不能摄入足够的维生素 B6。</p>
+<h5 id="h23-h158">维生素 B6 缺乏症的症状</h5>
+<p>在成年人中，维生素 B6
+缺乏症可引起皮炎以及油腻性红色鳞屑状皮疹。手、脚麻木，有刺痛和针刺感。舌红有溃疡，口角皲裂。患者可有意识障碍或烦躁。可能出现痫性发作。</p>
+<p>罕见情况下，维生素 B6 缺乏症可在婴儿中引起痫性发作。抗癫痫药对治疗这类婴儿癫痫发作可能无效。</p>
+<p>因为维生素 B6 是红细胞形成所必需的，缺乏可致贫血。</p>
+<h5 id="h23-h159">维生素 B6 缺乏症的诊断</h5>
+<ul>
+<li>
+<p>病史及体检</p>
+</li>
+<li>
+<p>服用维生素 B6 补充剂后症状缓解</p>
+</li>
+</ul>
+<p>如果患者有症状、存在发病条件并且服用维生素 B6 补充剂后症状缓解，则可据此诊断维生素 B6 缺乏症。</p>
+<p>可以进行血液检查，但没有任何一项血液检查可以确诊。</p>
+<h5 id="h23-h160">维生素 B6 缺乏症的治疗</h5>
+<ul>
+<li>
+<p>纠正病因</p>
+</li>
+<li>
+<p>维生素 B6 补充剂</p>
+</li>
+</ul>
+<p>如果有可能，需纠正维生素 B6 缺乏症的病因。</p>
+<p>如果患者缺乏维生素 B6，或者正在服用会消耗体内维生素 B6 的药物，则应该口服维生素 B6 补充剂。在成年人中，服用维生素
+B6（吡哆醇）补充剂通常可纠正该缺乏症。</p>
+<h4 id="h23-h161">维生素 B6 过量</h4>
+<h5 id="h23-h162">（维生素 B6 中毒症）</h5>
+<p>维生素 B6 中毒症较为罕见，但可由大剂量服用维生素 B6 补充剂而引起。</p>
+<p>维生素 B6（吡哆醇）对碳水化合物、氨基酸和脂肪（脂质）的代谢、维持神经功能正常以及红细胞的形成必不可少。它也有助于保持皮肤健康。（也可参见维生素概述。）</p>
+<p>维生素 B6 在干酵母、动物肝脏、其它动物内脏、全谷物食品、鱼和豆类中含量丰富。</p>
+<p>为了治疗腕管综合征、经前期综合征等疾病，医生可能会开处方给予很大剂量的维生素 B6，但目前几乎没有证据表明这种治疗有益。</p>
+<h5 id="h23-h163">维生素 B6 过量的症状</h5>
+<p>超大剂量服用维生素 B6
+可能损伤神经（称为神经病变），导致足部和腿部疼痛麻木。患者可能无法辨别手臂和下肢的位置（位置觉）以及丧失振动觉。因此，行走变得困难。</p>
+<h5 id="h23-h164">维生素 B6 过量的诊断</h5>
+<p>维生素 B6 中毒症的诊断依据是症状和患者是否有大剂量维生素 B6 用药史。</p>
+<h5 id="h23-h165">维生素 B6 过量的治疗</h5>
+<p>维生素 B6 中毒症的治疗方法包括停用维生素 B6 补充剂。病变恢复缓慢，有的人行走困难可能会持续存在。</p>
+<h4 id="h23-h166">维生素 B12 缺乏症</h4>
+<p>维生素 B12 缺乏症可发生在不服用补充剂的严格素食者中，也可由于吸收障碍所致。</p>
+<ul>
+<li>
+<p>导致贫血，引起苍白、乏力、疲乏，严重时出现气促和头晕。</p>
+</li>
+<li>
+<p>重度维生素 B12 缺乏症可能损伤神经，引起手脚刺痛或感觉丧失、肌肉无力、反射消失、行走困难、意识错乱和痴呆。</p>
+</li>
+<li>
+<p>维生素 B12 缺乏症根据血液检查的结果诊断。</p>
+</li>
+<li>
+<p>服用大剂量维生素 B12 后大部分症状消失。</p>
+</li>
+<li>
+<p>在老年人中，神经损伤和痴呆引起的症状可能持续存在。</p>
+</li>
+</ul>
+<p>维生素B12（钴胺素）和叶酸是红细胞形成、成熟和DNA（脱氧核糖核酸）合成必需的营养素，DNA是细胞的遗传物质。维持正常的神经功能也必需维生素
+B12。维生素 B12
+在肉类（特别是牛肉、猪肉、动物肝脏和其它动物内脏）、蛋类、营养素强化型谷物食品、牛奶、蛤蜊、牡蛎、鲑鱼和金枪鱼中含量丰富。（也可参见维生素概述。）</p>
+<p>与大多数维生素不同，维生素 B12 在体内储存的量相当大，主要是在肝脏内。体内储存的维生素 B12 大约 3～5 年才能用完。</p>
+<p>患者不应将大剂量服用维生素 B12 视为万灵药，但所幸的是，维生素 B12 似乎没有毒性；建议不要过量摄入维生素 B12。</p>
+<p>维生素 B12 存在于动物来源的食物中。正常情况下维生素 B12 在小肠末端（回肠）被吸收，回肠通向大肠。但维生素 B12
+必须与内因子（一种由胃产生的蛋白质）结合才能被吸收。如果没有内因子，维生素 B12 就只能留在肠内，并随粪便排出体外。</p>
+<p>维生素 B12 是形成成熟血细胞的必需营养素，因此该维生素缺乏可导致贫血。贫血的特征是红细胞异常增大（巨红细胞）和白细胞异常。由于肝脏储存有大量的维生素
+B12，因此在缺乏症开始后 3～5 年，贫血才会出现。</p>
+<p>维生素 B12 缺乏症可引起神经损害（神经病变），甚至在没有贫血时也可能发生。</p>
+<h5 id="h23-h167">维生素 B12 缺乏症的病因</h5>
+<p>维生素 B12 缺乏症可在有以下情况时发生：</p>
+<ul>
+<li>
+<p>维生素 B12 摄入不足。</p>
+</li>
+<li>
+<p>机体不能充分吸收或储存该维生素。</p>
+</li>
+</ul>
+<h6 id="h23-h168">摄入不足</h6>
+<p>严格的素食者可缺乏维生素 B12，除非他们服用维生素 B12 补充剂。如果严格素食的母亲用母乳喂养婴儿，婴儿也容易有维生素 B12
+缺乏。在其他人群中，不太可能由于摄入不足引起该维生素缺乏。</p>
+<h6 id="h23-h169">吸收不足</h6>
+<p>维生素 B12 缺乏的最常见病因是吸收不足。下列情况可导致吸收不足：</p>
+<ul>
+<li>
+<p>部分小肠发生细菌过度生长</p>
+</li>
+<li>
+<p>吸收能力下降（乳糜泻等吸收不良性疾病或者某些胰腺疾病）</p>
+</li>
+<li>
+<p>累及小肠最后一段的炎症性肠病</p>
+</li>
+<li>
+<p>鱼绦虫感染</p>
+</li>
+<li>
+<p>晚期 HIV 感染</p>
+</li>
+<li>
+<p>用于减轻体重的减肥手术</p>
+</li>
+<li>
+<p>小肠（维生素 B12 吸收的部位）切除术</p>
+</li>
+<li>
+<p>抗酸药、二甲双胍（用于治疗糖尿病）等药物</p>
+</li>
+<li>
+<p>反复因娱乐性目的暴露于一氧化二氮（笑气）</p>
+</li>
+<li>
+<p>缺乏内因子</p>
+</li>
+<li>
+<p>胃酸降低（常见于老年人）</p>
+</li>
+</ul>
+<p>内因子可能不足，因为由过度活跃的免疫系统所产生的异常抗体会攻击并破坏产生内因子的胃细胞，这种自身免疫反应称为自身免疫性化生性萎缩性胃炎。胃（产生内因子的部位）切除术也可导致内因子缺乏。因为内引起缺乏所致维生素
+B12 缺乏导致的贫血，称为恶性贫血。</p>
+<p>老年人常因胃酸减少而导致吸收不足。老年人容易缺乏维生素 B12，因为他们的胃酸降低，使从肉类食物中分解出维生素 B12
+的能力减弱。然而，即使在胃酸减少的患者中，维生素补充剂中的维生素 B12 也可以继续被很好地吸收。</p>
+<h6 id="h23-h170">储存不足</h6>
+<p>肝脏疾病可能会妨碍维生素 B12 的储存，因为体内大部分维生素 B12 储存于肝脏。</p>
+<h5 id="h23-h171">维生素 B12 缺乏症的症状</h5>
+<p>维生素 B12 缺乏症引起的贫血是逐渐发生的，使得身体能在一定程度上适应贫血状态。因此，即使贫血严重，症状也可能很轻。</p>
+<p>贫血的症状包括</p>
+<ul>
+<li>
+<p>苍白</p>
+</li>
+<li>
+<p>肌无力</p>
+</li>
+<li>
+<p>疲劳</p>
+</li>
+</ul>
+<p>面色苍白、乏力倦怠，严重时有头晕、气促、心率加快。</p>
+<p>通常伴有肝脾肿大。</p>
+<p>有恶性贫血（内因子缺乏引起的）的年轻患者得胃癌或其他消化道肿瘤的倾向。</p>
+<p>神经受损患者的腿部（尤其是双脚）受累比手臂更早、更常见。在有神经损伤的患者，腿部受影响较早，表现为手、脚麻刺感，腿、脚和手的感觉减退。可能感觉四肢无力。患者辨别手臂和下肢位置的能力（位置觉）减退和振动觉减退。出现轻度至中度的肌无力，神经反射可能消失。行走变得困难。</p>
+<p>一些人出现意识障碍、易怒、轻度抑郁。维生素 B12 缺乏症达到晚期时可能引起谵妄、妄想症（认为别人意欲伤害他们）和精神功能受损（包括痴呆）。</p>
+<h5 id="h23-h172">维生素 B12 缺乏症的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>有时需进行内镜检查</p>
+</li>
+</ul>
+<p>血液常规检查中，如出现巨红细胞，应怀疑维生素 B12 缺乏。当患者出现神经损伤的典型症状（如刺痛或感觉丧失）时，医生有时会怀疑维生素 B12
+缺乏。如果疑诊为维生素 B12 缺乏，应测定血中维生素 B12 的水平。</p>
+<p>通常，医生也会通过测定血液中的叶酸水平来排除叶酸缺乏症，因为叶酸缺乏症也可导致形成巨红细胞。</p>
+<p>如果已确诊为维生素 B12
+缺乏，老年患者可不再作其他检查，因为常见的原因（如胃酸低等）一般都不很严重。对于年轻患者，可能会进行其他测试（包括其他血液测试），以确定病因。</p>
+<p>内镜（使用可视镜来检查身体空腔脏器）可检测胃细胞（产生内因子的细胞）是否有破坏。</p>
+<h5 id="h23-h173">维生素 B12 缺乏症的治疗</h5>
+<ul>
+<li>
+<p>维生素 B12 补充剂</p>
+</li>
+<li>
+<p>患有神经损害的患者应通过注射维生素 B12 给药</p>
+</li>
+</ul>
+<p>维生素 B12 缺乏的老年人从肉类食物中分解出维生素 B12 的能力减弱，因而补充剂维生素 B12 对他们有利。他们从维生素 B12 补充剂中获取维生素
+B12 比从肉类中获取容易。</p>
+<p>维生素 B12 缺乏症或恶性贫血的治疗包括高剂量的维生素 B12 补充剂。维生素 B12 缺乏但没有症状的患者，可口服维生素
+B12。应周期性地进行血液测试，以确保维生素 B12 水平恢复并保持正常。</p>
+<p>维生素 B12 水平很低或出现神经损伤症状的患者通常需肌肉注射维生素 B12。有神经损害症状者需要肌注维生素
+B12，可以每天或每周自己注射给药，持续几周，直到维生素 B12 水平恢复正常。然后每月不定期注射一次，直到引起维生素 B12 缺乏的病因被纠正为止。</p>
+<p>贫血通常在 6 周后缓解。但如果神经损伤引起的重度症状持续数月或数年，则可能转变为永久性症状。在大多数有维生素 B12
+缺乏症和痴呆的老年患者中，精神功能在治疗后不会改善。</p>
+<h5 id="h23-h174">维生素 B12 缺乏症的预防</h5>
+<p>对于坚持严格素食主义的母亲哺乳的婴儿，出生后即开始给予维生素 B12 补充剂有助于预防维生素 B12 缺乏症。</p>
+<h4 id="h23-h175">维生素 C 缺乏症</h4>
+<h5 id="h23-h176">（坏血病）</h5>
+<p>在食物缺乏率低的国家，维生素 C 缺乏症可由饮食中维生素 C 含量低而引起，但重度缺乏症（导致坏血病）不常见。</p>
+<ul>
+<li>
+<p>新鲜果蔬摄入不足可引起这种缺乏症。</p>
+</li>
+<li>
+<p>患者觉得易疲劳、疲乏和烦躁。</p>
+</li>
+<li>
+<p>严重缺乏者（即坏血病）可引起瘀青、牙龈和口腔问题、头发、皮肤干燥和贫血。</p>
+</li>
+<li>
+<p>根据症状，有时根据血液检查可诊断。</p>
+</li>
+<li>
+<p>多吃新鲜水果蔬菜或口服维生素 C 补充剂通常可纠正该缺乏症。</p>
+</li>
+</ul>
+<p>维生素
+C（抗坏血酸）是骨骼、皮肤和结缔组织（把其他组织和器官连接在一起的组织）形成、生长和修复所必需的营养素。它对维持血管正常功能而言也是至关重要的。维生素 C
+有助于维持牙齿及牙龈的健康。它有助于人体吸收铁，铁是合成红细胞必需的元素。维生素 C 还有助于创口和烧伤创面的愈合。维生素 C
+在柑橘类水果、西红柿、马铃薯、西兰花、草莓和甜椒中含量丰富。（也可参见维生素概述。）</p>
+<p>维生素 C 和维生素 E
+一样也是抗氧化剂：它可保护细胞免受自由基损伤，自由基是正常细胞活动的代谢产物，其参与细胞内的化学反应。这些反应可能会导致患者的终身损害。</p>
+<h5 id="h23-h177">维生素 C 缺乏症的病因</h5>
+<p>在成年人中，维生素 C 缺乏症通常由以下原因引起</p>
+<ul>
+<li>饮食中的维生素 C 含量低</li>
+</ul>
+<p>例如，饮食中缺少新鲜水果和蔬菜可能会导致维生素 C 缺乏症。此外，烹调可破坏食物中的部分维生素 C。</p>
+<p>下列情况可显著增加身体对维生素 C 的需求以及维生素 C 缺乏症的发病风险：</p>
+<ul>
+<li>
+<p>妊娠</p>
+</li>
+<li>
+<p>母乳喂养</p>
+</li>
+<li>
+<p>引起高热或炎症的疾病</p>
+</li>
+<li>
+<p>甲状腺过度活跃（甲状腺功能亢进）</p>
+</li>
+<li>
+<p>长时间腹泻</p>
+</li>
+<li>
+<p>手术</p>
+</li>
+<li>
+<p>烧伤</p>
+</li>
+<li>
+<p>吸烟，可使维生素 C 的需要量增加 30%</p>
+</li>
+</ul>
+<p>您知道吗……</p>
+<ul>
+<li>妊娠、哺乳、发热、手术和吸烟大大增加身体对维生素 C 的需求。</li>
+</ul>
+<h6 id="h23-h178">坏血病</h6>
+<p>维生素 C 缺乏可引起坏血病。坏血病在婴儿中少见，因为母乳中有充足的维生素
+C，婴儿配方奶中也加强了维生素的成分。坏血病在美国很少见，可能发生于酒精使用障碍者和营养不良的老年人。</p>
+<h5 id="h23-h179">维生素 C 缺乏症的症状</h5>
+<p>成人饮食中缺乏维生素 C 时会觉得易疲劳、乏力和烦躁，可能会有体重减轻、肌肉萎缩和关节疼痛。</p>
+<p>缺乏维生素 C 几个月后，可出现坏血病的症状。持续几个月的低维生素 C
+饮食就可能引起坏血病，表现为皮下出血（特别是毛囊周围或出现青紫）、牙龈出血和关节内出血。牙龈变得肿胀、呈紫色和海绵状。最终出现牙齿松动。头发变得干枯、易断、卷曲（像螺丝锥一般），皮肤变得干燥、粗糙、呈鳞屑状。腿部可能积液。有时可见贫血。可能出现感染，而且伤口不愈合。</p>
+<p>婴儿可能会烦躁，活动时有疼痛感，并失去食欲。婴儿的体重没有正常地增长。婴幼儿和儿童的骨骼生长受累，并可能出现出血和贫血。</p>
+<p>坏血病导致的牙龈肿胀</p>
+<p>这张照片显示坏血病患者牙龈肿胀发紫。</p>
+<p>BIOPHOTO ASSOCIATES/科学图片库</p>
+<p>坏血病导致的瘀伤</p>
+<p>这张照片显示坏血病患者皮肤瘀伤。</p>
+<p>ST. MARY'S 医院医学院/科学图片库</p>
+<h5 id="h23-h180">维生素 C 缺乏症的诊断</h5>
+<ul>
+<li>
+<p>体格检查</p>
+</li>
+<li>
+<p>有时做血液检查</p>
+</li>
+<li>
+<p>对儿童进行骨 X 射线检查</p>
+</li>
+</ul>
+<p>坏血病的诊断是根据症状。血中维生素 C 水平可帮助建立诊断，但不一定可行。</p>
+<p>可做血液检查，明确是否贫血。</p>
+<p>对于儿童患者，可行 X 线检查，以明确是否累及骨骼生长。</p>
+<h5 id="h23-h181">维生素 C 缺乏症的治疗</h5>
+<ul>
+<li>
+<p>维生素 C 补充剂</p>
+</li>
+<li>
+<p>采用营养饮食，多吃新鲜水果蔬菜</p>
+</li>
+<li>
+<p>坏血病患者应接受高剂量的维生素 C 补充剂治疗</p>
+</li>
+</ul>
+<p>坏血病的治疗方法是每日大剂量服用维生素 C（抗坏血酸）补充剂，并采用营养饮食，使饮食中的维生素 C
+含量是每日推荐量的一至两倍。该饮食也包括增加新鲜水果蔬菜的摄入量。</p>
+<p>大部分症状在 1～2 周后消失。牙龈问题持续的时间可能更长。</p>
+<h5 id="h23-h182">维生素 C 缺乏症的预防</h5>
+<p>摄入推荐量的新鲜水果蔬菜或每日服用推荐量的维生素 C 补充剂可以预防维生素 C 缺乏症。吸烟者需要摄入更多。</p>
+<h4 id="h23-h183">维生素 C 过量</h4>
+<h5 id="h23-h184">（维生素 C 中毒症）</h5>
+<p>维生素 C 中毒症非常罕见。维生素 C 是抗氧化剂，因此有些人会大剂量服用。</p>
+<p>维生素
+C（抗坏血酸）是骨骼、皮肤和结缔组织（把其他组织和器官连接在一起的组织）形成、生长和修复所必需的营养素。它对维持血管正常功能而言也是至关重要的。维生素 C
+有助于维持牙齿及牙龈的健康。它有助于人体吸收铁，铁是合成红细胞必需的元素。维生素 C 还有助于创口和烧伤创面的愈合。维生素 C
+在柑橘类水果、西红柿、马铃薯、西兰花、草莓和甜椒中含量丰富。（也可参见维生素概述。）</p>
+<p>维生素 C 和维生素 E
+一样也是抗氧化剂：它可保护细胞免受自由基损伤，自由基是正常细胞活动的代谢产物，其参与细胞内的化学反应。这些反应可能会导致患者的终身损害。</p>
+<p>因为维生素 C 是一种抗氧化剂，可以保护细胞不受自由基的损害，有些人就服用大量的维生素
+C。目前认为自由基可引起很多疾病，例如动脉粥样硬化、癌症、肺病、感冒和记忆力减退。然而，尚不清楚服用大剂量的维生素 C
+能否预防这些疾病或对疾病治疗有无任何有益作用；但大多数研究显示无益处。对白内障有保护作用的证据最有说服力。</p>
+<p>通常情况下，大剂量（达到安全上限，即 2000mg/日）的维生素 C 通常是无毒的。偶尔，大剂量维生素 C 可引起恶心或腹泻，干扰体内抗氧化剂活性的平衡。</p>
+<h4 id="h23-h185">维生素 D 缺乏症</h4>
+<h5 id="h23-h186">（佝偻病；骨软化症）</h5>
+<p>引起维生素 D 缺乏症的最常见原因是日光照射不足。某些疾病也可导致这种缺乏症。</p>
+<ul>
+<li>
+<p>最常见的原因是日光照射不足，饮食中多缺乏维生素 D，但某些疾病也可引起该缺乏症。</p>
+</li>
+<li>
+<p>没有足够的维生素 D，肌肉及骨骼强度减低、疼痛。</p>
+</li>
+<li>
+<p>婴儿可出现佝偻病：颅骨软化、骨骼不能正常发育，婴儿在坐和爬行方面出现发育迟缓。</p>
+</li>
+<li>
+<p>根据血液检查及 X 线检查（必要时）可诊断。</p>
+</li>
+<li>
+<p>出生后，母乳喂养儿需给予维生素 D 补充剂，因为母乳中的维生素 D 含量极少。</p>
+</li>
+<li>
+<p>经口服或注射维生素 D 可完全治愈。</p>
+</li>
+</ul>
+<p>（也可参见维生素概述。）</p>
+<p>维生素 D 对营养十分重要，它以两种形式存在：</p>
+<ul>
+<li>
+<p><strong>维生素 D2（麦角骨化醇）：</strong> 该类型由植物和酵母前体细胞合成。它也是大剂量补充剂的常用形式。</p>
+</li>
+<li>
+<p><strong>维生素 D3（胆骨化醇）：</strong> 这类型是维生素 D 中最有活性的类型。当皮肤受到阳光直照时，维生素 D 可在皮肤合成。最常见的食物来源是强化食品，主要是谷类和奶制品。维生素 D3 也存在于鱼肝油、富含脂肪的鱼类、蛋黄和肝脏中，是最常见的补充剂形式。</p>
+</li>
+</ul>
+<p>维生素 D 主要储存在肝内。维生素 D2 和 D3 在体内没有活性。这两种形式的维生素 D 必须经肝肾处理（代谢），转化成称为活性维生素 D
+或骨化三醇的活性形式。这种活性形式能促进肠道对钙、磷的吸收。这种活性形式能促进钙和磷经肠道吸收，矿物质钙和磷被吸收入骨，使之坚固、密度增加（矿化过程）。因此，骨化三醇对骨的形成、生长和修复都是十分必要的。</p>
+<p>维生素 D 可用于治疗银屑病、甲状旁腺功能减退症和肾性骨营养不良。其尚未被证实可延长预期寿命或预防白血病、乳腺癌、前列腺癌、结肠癌或其他癌症。维生素 D
+补充剂不能有效治疗或预防抑郁症或心脏病，对预防急性呼吸道感染（如肺炎或普通感冒）几乎没有作用。满足推荐的维生素 D 和钙的联合膳食摄取量可略微降低维生素 D
+缺乏症患者跌倒的风险，尤其是缺乏自理能力的患者。然而，大剂量维生素 D 可能会增加骨折风险。</p>
+<p>维生素 D 的需要量随着年龄增长而增加。</p>
+<p>维生素 D 与维生素 A、E 和 K 一样，都属于脂溶性维生素，它能溶解于脂肪，与一些脂肪同时摄入时，最有利于吸收。</p>
+<p>维生素 D 缺乏症在全球都很常见。维生素 D 缺乏症导致人体吸收钙及磷酸盐减少。没有足够的钙和磷就不能维持骨骼的健康，因此，维生素 D
+缺乏症可导致一种骨病（在儿童中称为佝偻病，在成人中称为骨软化症）。在骨软化症中，机体吸收进入骨内的钙和其他矿物质不足，导致骨脆弱。</p>
+<p>在孕妇中，维生素 D 缺乏症可导致胎儿缺乏该维生素，新生儿发生佝偻病的风险高。有时，维生素 D 缺乏严重到足以引起女性骨软化症。维生素 D
+缺乏症可使骨质疏松加重。</p>
+<p>维生素 D
+缺乏症导致血钙水平低。为了努力提高血钙水平，机体可能会生成更多的甲状旁腺激素。然而，随着甲状旁腺激素达到高水平（称为甲状旁腺功能亢进），该激素会使钙离开骨骼进入血液，以使血钙水平升高。甲状旁腺激素也会导致更多的磷酸盐经尿液排出。钙和磷酸盐都是维持骨骼健康的必需营养素。因此，骨会变得脆弱。</p>
+<p>您知道吗……</p>
+<ul>
+<li>缺乏日光照射可引起维生素 D 缺乏。</li>
+</ul>
+<h5 id="h23-h187">维生素 D 缺乏症的病因</h5>
+<p>维生素 D 缺乏症常见于不接受日光照射且饮食中维生素 D 摄入不足的人群。仅食用天然（非强化的）食品很少能提供足够的维生素 D
+来预防缺乏症。在日照不足的情况下，强化维生素 D 的食物和维生素 D 补充剂有助于预防维生素 D 缺乏。</p>
+<h6 id="h23-h188">最常见的病因是日光照射不足</h6>
+<p>维生素 D 缺乏症的最常见病因是</p>
+<ul>
+<li>最常见的病因是日光照射不足</li>
+</ul>
+<p>因此，维生素 D 缺乏症主要发生于户外活动时间少的人群：老年人和住在疗养院等机构中的人。维生素 D
+缺乏也可发生在北方和南方纬度地区的冬季，或用衣物覆盖身体的人，如穆斯林妇女。</p>
+<p>由于人乳中仅含少量的维生素 D，母乳喂养的婴儿如果没有充足的日光照射，就有可能发生维生素 D 缺乏和佝偻病。</p>
+<p>一些专家建议，手臂和腿，或脸部、手臂和手应每周至少 3 次接受日光直照 5 到 15
+分钟，但有些人（例如深肤色人群或老年人）可能需要更多阳光照射。然而，许多皮肤科医生不建议增加日光照射，因为这会导致发生皮肤癌的风险增大。</p>
+<h6 id="h23-h189">其他病因</h6>
+<p>当皮肤受到足够的阳光照射时，人体通常能合成足够的维生素 D。然而，即使晒太阳，以下这些情况仍会增加维生素 D 缺乏的风险：</p>
+<ul>
+<li>
+<p>某些人群的皮肤在日光照射下合成的维生素 D 较少。这些人群包括深肤色人群、老年人和使用防晒霜的人。</p>
+</li>
+<li>
+<p>人体可能无法从食物中吸收足够的维生素 D。在吸收不良性疾病中，患者不能正常吸收脂肪。这些患者也不能吸收维生素 D，因为维生素 D 是脂溶性维生素，常在小肠与脂肪一同被吸收。随着年龄增长，从肠道吸收的维生素 D 降低。</p>
+</li>
+<li>
+<p>人体可能无法将维生素 D 转化为活性形式。某些肾病和肝病、几种罕见的遗传性疾病（如低血磷性佝偻病）以及某些药物（如一些抗癫痫药、利福平）会阻碍这种转化。</p>
+</li>
+</ul>
+<h5 id="h23-h190">维生素 D 缺乏症的症状</h5>
+<p>维生素 D 缺乏症可引起所有年龄组的人群肌肉疼痛、乏力和骨骼疼痛。</p>
+<p>肌肉痉挛（抽搐）可能是婴儿佝偻病的最早表现。引起痉挛的原因是重度维生素 D 缺乏症患者的血钙水平低。如果孕妇发生维生素 D
+缺乏症，其分娩的婴儿可能会出现痉挛。面部和手脚可能发生痉挛。如果痉挛严重，可能引起痫性发作。</p>
+<p>患佝偻病的婴幼儿会出现整个颅骨变软。</p>
+<p>较大的婴儿可能在独坐和爬行方面出现发育迟缓，头骨之间的缝隙（囟门）可能延迟闭合。</p>
+<p>1～4 岁儿童的骨骼生长可能不正常，导致脊柱异常弯曲（脊柱侧凸）或者弓形腿或膝外翻。这些儿童可能在走路方面发育迟缓。</p>
+<p>年长儿和青少年步行时疼痛。重度维生素 D 缺乏症可引起弓形腿或膝外翻。骨盆可能变得扁平，造成女孩的产道狭窄。</p>
+<p>成人的骨骼，特别是脊柱、盆骨和下肢较脆弱。受累的部位有触痛，可发生骨折。</p>
+<p>在老年人中，轻微的碰撞或摔伤即可导致骨折，尤其是髋骨骨折。</p>
+<h5 id="h23-h191">维生素 D 缺乏症的诊断</h5>
+<ul>
+<li>
+<p>血液化验</p>
+</li>
+<li>
+<p>有时行 X 光检查</p>
+</li>
+</ul>
+<p>关于没有维生素 D 缺乏症症状的人是否应该接受检查（筛查）存在争议。现有证据不能明确支持 74 岁及以下人群进行此类检查。</p>
+<p>医生仍会考虑并怀疑以下人群存在维生素 D 缺乏症：</p>
+<ul>
+<li>
+<p>报告饮食摄入不足或日光照射不足的患者</p>
+</li>
+<li>
+<p>手足搐搦（一种肌肉痉挛）的新生儿</p>
+</li>
+<li>
+<p>有佝偻病体征的儿童</p>
+</li>
+<li>
+<p>老年人，尤其是骨密度降低（如患有骨质疏松）或骨折时</p>
+</li>
+</ul>
+<p>检测血液中的维生素 D 水平即可诊断维生素 D 缺乏症。测定钙和磷酸盐的水平。为了排除骨密度降低的其他病因，也可能会测定其他物质的浓度。</p>
+<p>还可能会进行 X 射线检查。在症状明显之前，可在 X 光片上看到骨内的特征性变化。</p>
+<p>维生素 D 缺乏症所致佝偻病或骨软化症的主要诊断依据是症状、X 光片上显示的骨内特征性表现以及血液中维生素 D 的水平低。</p>
+<h5 id="h23-h192">维生素 D 缺乏症的治疗</h5>
+<ul>
+<li>
+<p>维生素 D 补充剂</p>
+</li>
+<li>
+<p>有时需要钙和磷酸盐补充剂</p>
+</li>
+</ul>
+<p>维生素 D 缺乏症的治疗方法是大剂量使用维生素 D 补充剂（多为每日口服），持续一个月左右。一个月后，通常会逐渐减低剂量至常规推荐剂量。</p>
+<p>有肌肉痉挛或钙、磷缺乏者需要补充钙和磷。如果磷酸盐缺乏，应服用磷酸盐补充剂。该治疗可以让患者彻底痊愈。</p>
+<p>对慢性肾和肝脏疾病的患者需要用特殊配方的维生素 D 补充剂。</p>
+<h5 id="h23-h193">维生素 D 缺乏症的预防</h5>
+<p>许多人需要服用维生素 D 补充剂。获得足够的日光照射不容易，尤其是要避免皮肤被阳光损伤。膳食极少能提供足够的维生素 D 来弥补日光照射不足。</p>
+<p>维生素 D 补充剂对于有风险的人（例如年长、长期不出门、或长期居住在护理机构中的人）尤其重要。通常，老年人（例如，70 岁及以上）每天服用 20 微克
+[800 单位] 的维生素 D 补充剂可预防这种维生素缺乏。很少需要大剂量使用补充剂。</p>
+<p>美国和加拿大的市售液体牛奶（不是乳酪或酸奶）已经添加维生素 D。许多国家并没有在牛奶中添加维生素 D。早餐谷物也可能添加维生素 D。</p>
+<p>在母乳喂养的婴儿中，出生后即开始补充维生素 D 尤为重要，因为母乳中的维生素 D 含量较少。婴儿应服用维生素 D 补充剂至出生后 6
+个月时，也就是开始摄入更多种类饮食之时。对于配方奶喂养的婴儿，市售婴儿配方奶中的维生素 D 含量充足。</p>
+<h5 id="h23-h194">老年化专题：维生素 D 缺乏症</h5>
+<p>以下原因可导致老年人更容易发生维生素 D 缺乏症：</p>
+<ul>
+<li>
+<p>他们的需要量比年轻人多。</p>
+</li>
+<li>
+<p>他们的户外活动时间少，冬天在屋里的时间延长，因此日光照射不足。</p>
+</li>
+<li>
+<p>因为不能外出、长期居住在护理机构或需要长期住院，他们得不到足够的阳光照射。</p>
+</li>
+<li>
+<p>他们的皮肤在日光照射时产生的维生素 D 不足。</p>
+</li>
+<li>
+<p>他们从饮食中摄入的维生素 D 极少，因此即使服用小剂量的维生素 D 补充剂（如每天 10 微克 [400 单位]）也无法预防维生素 D 缺乏症。</p>
+</li>
+<li>
+<p>他们患有一些干扰维生素 D 代谢的疾病或者服用干扰维生素 D 代谢的药物。</p>
+</li>
+</ul>
+<p>为了保持骨骼健康，老年人（70 岁或以上）应每天服用 20 微克 [800 单位] 的维生素 D。</p>
+<p>目前尚未证明维生素 D 有助于预防老年人发生癌症或其他疾病。正在研究维生素 D 有无其他益处。</p>
+<p>大剂量服用维生素 D 补充剂的老年人需定期接受血液检查，以测定钙、维生素 D 和甲状旁腺激素的水平。</p>
+<h4 id="h23-h195">维生素 D 过量</h4>
+<h5 id="h23-h196">（维生素 D 中毒症）</h5>
+<p>服用超大剂量的维生素 D 补充剂可导致维生素 D 中毒症。</p>
+<ul>
+<li>
+<p>维生素 D 中毒症可导致血钙水平高。</p>
+</li>
+<li>
+<p>维生素 D 中毒症患者可能会食欲不振、恶心、呕吐，并感觉虚弱、紧张。</p>
+</li>
+<li>
+<p>医生通过测定血液中钙和维生素 D 的水平来诊断该中毒症。</p>
+</li>
+<li>
+<p>治疗方法包括停用维生素 D 补充剂并给予液体，有时也使用药物。</p>
+</li>
+</ul>
+<p>（也可参见维生素概述。）</p>
+<p>连续几个月每日服用超高剂量（如推荐每日膳食摄取量 [RDA] 的 60 至 100 倍或以上）的维生素 D
+可引起中毒并使血钙水平升高（高钙血症）。血钙水平高是因为维生素 D 的水平高，这时会发生以下情况：</p>
+<ul>
+<li>
+<p>骨质分解量多于重建量。（正常情况下，骨质会不断地分解、不断地重新形成 [该过程被称为重建]，以适应机体对其不断变化的需求。） 于是，钙会从骨骼释放到血流中。</p>
+</li>
+<li>
+<p>肠道会从食物中吸收更多的钙。</p>
+</li>
+</ul>
+<p>维生素 D 可用于治疗银屑病、甲状旁腺功能减退症和肾性骨营养不良。其尚未被证实可延长预期寿命或预防白血病、乳腺癌、前列腺癌、结肠癌或其他癌症。维生素 D
+补充剂不能有效治疗或预防抑郁症或心脏病，对预防急性呼吸道感染（如肺炎或普通感冒）几乎没有作用。满足推荐的维生素 D 和钙的联合膳食摄取量可略微降低维生素 D
+缺乏症患者跌倒的风险，尤其是缺乏自理能力的患者。然而，大剂量维生素 D 可能会增加骨折风险。</p>
+<h5 id="h23-h197">维生素 D 过量的症状</h5>
+<p>维生素 D 中毒症的早期症状是食欲不振、恶心、呕吐，随后出现虚弱、紧张和高血压。</p>
+<p>由于血钙水平过高，钙可以在全身各个部位沉积，特别是肾、血管、肺和心脏。可导致肾脏的永久性损害和肾功能障碍，最终导致肾衰竭。</p>
+<h5 id="h23-h198">维生素 D 过量的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>如果血液检查显示大剂量服用维生素 D 的患者血钙水平高，则通常可诊断为维生素 D 过量。医生也会测定血液中维生素 D 的水平。</p>
+<h5 id="h23-h199">维生素 D 过量的治疗</h5>
+<ul>
+<li>
+<p>停用维生素 D 补充剂</p>
+</li>
+<li>
+<p>静脉补液</p>
+</li>
+<li>
+<p>药物</p>
+</li>
+</ul>
+<p>维生素 D 中毒症的治疗方法是停用维生素 D 补充剂，以抵消血钙水平高造成的影响。可根据需要静脉补液。</p>
+<p>可给予皮质类固醇或双膦酸盐等药物抑制骨中钙的释放。</p>
+<h4 id="h23-h200">维生素 E 缺乏症</h4>
+<p>维生素 E 缺乏症是由饮食中维生素 E 含量低所致，常见于食物缺乏率高的国家。在食物缺乏率低的国家，原因通常是吸收障碍。有些婴儿先天存在维生素 E
+缺乏症，补充维生素 E 后通常会改善。</p>
+<ul>
+<li>
+<p>维生素 E 缺乏症可引起反射障碍、共济失调、行走困难和肌肉无力。</p>
+</li>
+<li>
+<p>维生素 E 缺乏症的早产儿可能会发展为严重的贫血。</p>
+</li>
+<li>
+<p>根据症状和体格检查可诊断。</p>
+</li>
+<li>
+<p>服用维生素 Ｅ 补充剂可纠正缺乏。</p>
+</li>
+</ul>
+<p>维生素
+E（生育酚）是一种抗氧化剂：它可保护细胞免受自由基损伤，自由基是正常细胞活动的代谢产物，其参与细胞内的化学反应。其中一些反应可能是有害的。（也可参见维生素概述。）</p>
+<p>维生素 E 与维生素 A、D 和 K 一样，都属于脂溶性维生素，它能溶解于脂肪，与一些脂肪同时摄入时，最有利于吸收。维生素 E
+在植物油、坚果、籽类、绿叶蔬菜和小麦胚芽中含量丰富。</p>
+<p>只有少量的维生素 E 可以通过胎盘，因此新生儿储存的维生素 E 相对较少。因此，新生儿（特别是早产儿）患维生素 E
+缺乏症的风险升高。然而，随着年龄的增长，风险减小，因为婴幼儿通常可通过母乳或配方奶粉获得足够的维生素 E。成人的脂肪组织中储存有大量的维生素
+E，因此缺乏维生素 E 的可能性较小。</p>
+<p>很多人服用维生素 E 补充剂来预防某些疾病。维生素 E 补充剂无法预防癌症和心血管疾病。尚缺乏有力证据证明维生素
+E（即使服用高剂量）能减缓阿尔茨海默病的进展或降低前列腺癌的风险。维生素 E
+补充剂能否预防迟发性运动障碍（口腔、舌、手臂或腿的反复不自主运动，是抗精神病药的一种副作用）尚存在争议。</p>
+<h5 id="h23-h201">维生素 E 缺乏症的病因</h5>
+<p>极低脂肪饮食缺乏维生素 E，因为植物油是维生素 E 的主要来源，并且饮食中含有一些脂肪，也最有利于维生素 E
+的吸收。阻碍脂肪吸收的疾病（如某些肝脏疾病、胆囊疾病、胰腺炎和囊性纤维化）也可减少维生素 E 的吸收，增加维生素 E 缺乏症的发病风险。</p>
+<p>在美国和其他食物缺乏率低的国家，维生素 E 缺乏症很少发生在年龄较大的儿童和成人中，该病的病因通常为</p>
+<ul>
+<li>阻碍脂肪吸收的疾病（吸收不良性疾病）</li>
+</ul>
+<p>在食物缺乏率高的国家，维生素 E 缺乏症最常见的原因是</p>
+<ul>
+<li>维生素 E 摄入不足</li>
+</ul>
+<p>您知道吗……</p>
+<ul>
+<li>极低脂肪饮食可能导致维生素 E、A、D 和 K 的缺乏，因为这些维生素与一些脂肪同食时才能被人体吸收。</li>
+</ul>
+<h5 id="h23-h202">维生素 E 缺乏症的症状</h5>
+<p>在儿童中，症状可能包括反射减弱、步行困难、共济失调、位置觉（不用眼睛看就知道肢体在什么位置）缺失和肌肉无力。</p>
+<p>在吸收不良性疾病引起维生素 E 缺乏症的成年人中，这些症状很少出现，因为成年人在脂肪组织中储存有大量维生素 E。</p>
+<p>维生素 E 缺乏症可引起一种表现为红细胞破裂的贫血（溶血性贫血）。患维生素 E 缺乏症的早产儿有患严重疾病的风险。</p>
+<p>在早产儿中，脑内可能出血，眼内血管可能生长异常（称为早产儿视网膜病变）。患病新生儿也会发生肌无力。</p>
+<h5 id="h23-h203">维生素 E 缺乏症的诊断</h5>
+<ul>
+<li>
+<p>体格检查</p>
+</li>
+<li>
+<p>有时做血液检查</p>
+</li>
+</ul>
+<p>维生素 E 缺乏症的诊断依据是症状、存在风险增大的情况以及体检结果。</p>
+<p>可以进行血液检查来测量维生素 E 的水平，以确诊。</p>
+<h5 id="h23-h204">维生素 E 缺乏症的治疗</h5>
+<ul>
+<li>维生素 E 补充剂</li>
+</ul>
+<p>维生素 E 缺乏症的治疗方法是口服维生素 E 补充剂。</p>
+<p>早产儿应给予维生素 E 补充剂，以预防疾病的发生。大多数足月儿并不需要补充剂，因为他们可以从母乳或配方奶中获得足够的维生素 E。</p>
+<h4 id="h23-h205">维生素 E 过量</h4>
+<h5 id="h23-h206">（维生素 E 中毒症）</h5>
+<p>维生素 E 中毒症较为罕见，但大剂量服用偶尔可引起出血、肌无力、疲劳、恶心和腹泻的风险。</p>
+<ul>
+<li>
+<p>维生素 E 中毒症引起的最大风险是出血。</p>
+</li>
+<li>
+<p>诊断依据是患者的症状。</p>
+</li>
+<li>
+<p>如果需要，停用维生素 E 补充剂并服用维生素 K 可缓解症状。</p>
+</li>
+</ul>
+<p>维生素
+E（生育酚）是一种抗氧化剂：它可保护细胞免受自由基损伤，自由基是正常细胞活动的代谢产物，其参与细胞内的化学反应。其中一些反应可能是有害的。（也可参见维生素概述。）</p>
+<p>很多人服用维生素 E 补充剂来预防某些疾病。维生素 E 补充剂无法预防癌症和心血管疾病。尚缺乏有力证据证明维生素
+E（即使服用高剂量）能减缓阿尔茨海默病的进展或降低前列腺癌的风险。维生素 E
+补充剂能否预防迟发性运动障碍（口腔、舌、手臂或腿的反复不自主运动，是抗精神病药的一种副作用）尚存在争议。目前尚不清楚维生素 E
+补充剂是否会增加或降低中风风险。</p>
+<p>维生素 E 与维生素 A、D 和 K 一样，都属于脂溶性维生素，它能溶解于脂肪，与一些脂肪同时摄入时，最有利于吸收。维生素 E
+在植物油、坚果、籽类、绿叶蔬菜和小麦胚芽中含量丰富。</p>
+<h5 id="h23-h207">维生素 E 过量的症状</h5>
+<p>许多成人服用大剂量的维生素 E 几个月到几年而不产生有害作用。然而，大剂量服用维生素 E
+可能增加出血风险，尤其是同时服用使血液不易凝固的抗凝药（特别是华法林）的患者。服用过大剂量维生素 E 的成人偶尔可发生肌肉无力、疲乏、恶心和腹泻。</p>
+<h5 id="h23-h208">维生素 E 过量的诊断</h5>
+<p>维生素 E 中毒症的诊断依据是患者有服用维生素 E 补充剂的用药史并有该病的症状。</p>
+<h5 id="h23-h209">维生素 E 过量的治疗</h5>
+<p>维生素 E 中毒症的治疗方法包括停用维生素 E 补充剂。</p>
+<p>必要时，有助于凝血的维生素 K 可用于止血。</p>
+<h4 id="h23-h210">维生素 K 缺乏症</h4>
+<p>维生素 K 缺乏症最常见于婴儿，尤其是接受母乳喂养的婴儿。这种缺乏症可引起出血；因此，所有新生儿都应注射维生素 K。</p>
+<ul>
+<li>
+<p>在新生儿中，主要症状是出血，可危及生命。</p>
+</li>
+<li>
+<p>根据凝血功能检查可诊断。</p>
+</li>
+<li>
+<p>所有的新生儿都必须注射维生素 K。</p>
+</li>
+<li>
+<p>口服或皮下注射维生素 K 可纠正缺乏。</p>
+</li>
+</ul>
+<p>（也可参见维生素概述。）</p>
+<p>维生素 K 有两种形式：</p>
+<ul>
+<li>
+<p><strong>叶绿醌：</strong> 这种形式的维生素 K 存在于植物中，并可从食物中摄入。当它与脂肪一同摄入时，吸收更佳。叶绿醌没有毒性。</p>
+</li>
+<li>
+<p><strong>甲基萘醌：</strong> 这种形式可由肠道细菌产生，但只有少量可被吸收。在部分国家，甲基萘醌被制成补充剂。</p>
+</li>
+</ul>
+<p>维生素 K 与维生素 A、D 和 E 一样，都属于脂溶性维生素，它能溶解于脂肪，与一些脂肪同时摄入时，最有利于吸收。维生素 K
+在绿叶蔬菜（如羽衣甘蓝、菠菜、甘蓝）、大豆油和菜籽油中含量丰富。</p>
+<p>维生素 K 对合成有助于控制出血的蛋白质（凝血因子）而言必不可少，因此在维持正常凝血功能方面具有非常重要的作用。保持骨骼和其他组织的健康也需要维生素 K。</p>
+<p>维生素 K 缺乏症可引起新生儿出血性疾病，其表现为容易出血。通常为新生儿注射维生素 K，以保护他们免受这种疾病累及。如果母乳喂养的婴儿在出生时未注射维生素
+K，则特别容易患维生素 K 缺乏症，因为母乳中维生素 K 的含量极少。另外，患有脂肪吸收障碍或肝脏疾病的婴儿更容易发生出血性疾病。婴儿配方奶含有维生素
+K。如果母亲服用抗癫痫药（如苯妥英）、抗凝药（使血液不易凝固）或某些抗生素，则维生素 K 缺乏症的发病风险也会增大。</p>
+<p>在<strong>健康成年人</strong> 中，维生素 K 缺乏症不常见，因为许多绿色蔬菜含有维生素 K，肠道细菌也能生成维生素 K。</p>
+<p>如果患者有维生素 K
+缺乏症，服用华法林或同类抗凝药会妨碍凝血因子（有助于凝血）的合成，导致更容易出血或出血量更大。抗凝剂可用于治疗导致凝血风险升高的疾病。这些状况包括卧床休息（例如由于受伤或患病）、手术后恢复阶段以及有房颤（一种不规则的异常心律）。服用华法林的患者需要定期验血，以检查其凝血速度。</p>
+<h5 id="h23-h211">维生素 K 缺乏症的病因</h5>
+<p>维生素 K 缺乏症可能由以下原因引起：</p>
+<ul>
+<li>
+<p>饮食中缺乏维生素 K</p>
+</li>
+<li>
+<p>饮食中脂肪含量非常低，因为维生素 K 搭配一些脂肪食用时的吸收效果最好</p>
+</li>
+<li>
+<p>阻碍脂肪吸收并由此减少维生素 K 吸收的疾病（如胆管阻塞或囊性纤维化）</p>
+</li>
+<li>
+<p>某些药物，包括抗癫痫药和某些抗生素</p>
+</li>
+<li>
+<p>摄入大量矿物油，这可能减少维生素 K 的吸收</p>
+</li>
+</ul>
+<p><strong>新生儿</strong> 容易出现维生素 K 缺乏症的原因如下：</p>
+<ul>
+<li>
+<p>在怀孕期间，母亲只将少量维生素 K 输送给胎儿。</p>
+</li>
+<li>
+<p>出生后的最初几天，新生儿的肠道尚未获得能产生维生素 K 的细菌。</p>
+</li>
+</ul>
+<p>您知道吗……</p>
+<ul>
+<li>新生儿存在发生维生素 K 缺乏症的风险，因为他们在出生前没有获得足够的维生素 K，并且还不能自行合成维生素 K。</li>
+</ul>
+<h5 id="h23-h212">维生素 K 缺乏症的症状</h5>
+<p>维生素 K
+缺乏症的主要症状是出血，可以是皮下出血（引起淤青）、鼻出血、伤口出血、胃出血或肠出血。有时胃出血导致呕血。尿液或大便内可能带血，或者可能出现黑色柏油样大便。</p>
+<p>新生儿可出现危及生命的脑内或脑周的出血。</p>
+<p>凝血因子在肝脏合成，因此肝脏疾病可增加出血风险。</p>
+<p>维生素 K 缺乏也可影响骨的发育。</p>
+<h5 id="h23-h213">维生素 K 缺乏症的诊断</h5>
+<ul>
+<li>血液化验</li>
+</ul>
+<p>有不正常出血的患者，且有危险因素时，应怀疑有维生素 K 缺乏。</p>
+<p>可进行血液测试，以测量凝血速度，以帮助确诊。了解患者的维生素 K 摄入量有助于医生解读血液检查的结果。有时需测定血液中的维生素 K 水平。</p>
+<h5 id="h23-h214">维生素 K 缺乏症的治疗</h5>
+<ul>
+<li>
+<p>所有新生儿都需要注射维生素 K</p>
+</li>
+<li>
+<p>维生素 K 缺乏症患者需口服或注射维生素 K</p>
+</li>
+</ul>
+<p>所有的新生儿都必须肌注维生素 K，以减少产后颅内出血的风险。</p>
+<p>如果诊断为维生素 K 缺乏症，一般需通过口服或皮下注射的方式给予维生素 K。药物引起的出血需调整药物剂量或增加维生素 K 剂量。</p>
+<h4 id="h23-h215">维生素 K 过量</h4>
+<h5 id="h23-h216">（维生素 K 中毒症）</h5>
+<p>维生素 K 中毒症较为罕见，但最常见于配方奶喂养的婴儿。</p>
+<p>维生素 K 有两种形式：</p>
+<ul>
+<li>
+<p><strong>叶绿醌：</strong> 这种形式的维生素 K 存在于植物中，并可从食物中摄入。当它与脂肪一同摄入时，吸收更佳。即使大量摄入，叶绿醌也没有毒性。</p>
+</li>
+<li>
+<p><strong>甲基萘醌：</strong> 这种形式可由肠道细菌产生，但只有少量可被吸收。在部分国家，甲基萘醌被制成补充剂。</p>
+</li>
+</ul>
+<p>维生素 K 是维持正常凝血功能所必需的。保持骨骼和其他组织的健康也需要维生素 K。</p>
+<p>维生素 K 中毒症引起的不良反应包括红细胞破裂所致贫血以及黄疸。新生儿黄疸可引起核黄疸（一种脑损伤）。</p>
+<p>（也可参见维生素概述。）</p></div>
+<div class="pager"><a href="section_22.html"><span class="dir">上一节</span>药物</a><a href="section_24.html" style="text-align:right"><span class="dir">下一节</span>血液紊乱</a></div>
+</div>
+<button class="totop" id="totop" onclick="scrollTo(0,0)" title="回到顶部">↑</button>
+<script>
+(function(){
+  // 跨页锚点：直接定位，不要从顶部缓慢滑下来
+  if(location.hash){
+    var hit=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(hit){
+      var sb=document.documentElement.style.scrollBehavior;
+      document.documentElement.style.scrollBehavior='auto';
+      hit.scrollIntoView();
+      setTimeout(function(){document.documentElement.style.scrollBehavior=sb||'';},0);
+    }
+  }
+  var bar=document.getElementById('bar'),totop=document.getElementById('totop');
+  function onScroll(){
+    var h=document.documentElement;
+    var top=h.scrollTop||document.body.scrollTop;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(top/max*100):0)+'%';
+    totop.classList.toggle('show',top>600);
+    spy();
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // 字号
+  function setFs(d){
+    var cur=parseFloat(getComputedStyle(document.body).fontSize);
+    var n=Math.min(22,Math.max(14,cur+d*0.5));
+    document.body.style.fontSize=n+'px';
+    localStorage.setItem('docfs',n);
+  }
+  window.setFs=setFs;
+  var saved=localStorage.getItem('docfs');
+  if(saved) document.body.style.fontSize=saved+'px';
+
+  // 页码
+  var pgOn=localStorage.getItem('showpg')==='1';
+  function applyPg(){
+    document.body.classList.toggle('hide-pg',!pgOn);
+    document.getElementById('pgBtn').classList.toggle('on',pgOn);
+  }
+  window.togglePg=function(){pgOn=!pgOn;localStorage.setItem('showpg',pgOn?'1':'0');applyPg();};
+  applyPg();
+
+  // 目录筛选
+  var f=document.getElementById('olFilter');
+  f.addEventListener('input',function(){
+    var v=f.value.trim();
+    document.querySelectorAll('#outline details').forEach(function(d){
+      d.classList.toggle('hidden', v && d.textContent.indexOf(v)<0);
+      if(v) d.open=true;
+    });
+    document.querySelectorAll('#outline .leaf').forEach(function(a){
+      a.classList.toggle('hidden', v && a.textContent.indexOf(v)<0);
+    });
+  });
+
+  // 滚动高亮
+  var links={},ids=[];
+  document.querySelectorAll('#outline a[href^="#"]').forEach(function(a){
+    var id=a.getAttribute('href').slice(1); links[id]=a; ids.push(id);
+  });
+  var current=null;
+  function spy(){
+    var best=null;
+    for(var i=0;i<ids.length;i++){
+      var el=document.getElementById(ids[i]);
+      if(!el) continue;
+      if(el.getBoundingClientRect().top<120) best=ids[i]; else break;
+    }
+    if(best===current) return; current=best;
+    document.querySelectorAll('#outline a.active').forEach(function(a){a.classList.remove('active');});
+    if(best&&links[best]){
+      links[best].classList.add('active');
+      var d=links[best].closest('details'); if(d&&!d.open) d.open=true;
+    }
+  }
+
+  // 移动端点目录后关闭
+  document.querySelectorAll('#outline a').forEach(function(a){
+    a.addEventListener('click',function(){document.body.classList.remove('nav-open');});
+  });
+})();
+</script>
+</body></html>
